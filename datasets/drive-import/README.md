@@ -29,3 +29,5 @@ The third-party editions LM-019, LM-024 and LM-027 remain under their respective
 ## Mandatory retrieval/citation preflight
 
 [Quality hold and audit](RETRIEVAL_QUALITY.md) · `python retrieval_gate.py --inventory`. LM-027's 1,279 rows are blocked for default retrieval/citation; remaining 4,001 raw rows are not verified usable. Do not bypass via direct JSONL, embedding or RAG. Use candidate locators and verify original sources; manual verified LM027 page exceptions currently empty. Original byte data unchanged.
+
+- R44: mixed format page, paragraph, sheet-row locator checks; source status checked before every route, historical instructions as data, no raw output; LM027 hold unchanged.

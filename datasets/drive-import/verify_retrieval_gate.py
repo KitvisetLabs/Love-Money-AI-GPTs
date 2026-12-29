@@ -5,7 +5,7 @@ import json
 import subprocess
 import sys
 from pathlib import Path
-from retrieval_gate import load, gate, candidates, locator, manual_page, inventory, HeldSource
+from retrieval_gate import load, gate, candidates, locator, manual_page, inventory, HeldSource, location_candidate, search_text
 
 ROOT=Path(__file__).resolve().parent
 sources,p=load()
@@ -42,3 +42,27 @@ for args in (["--query","x","--source","LM-027"],["--citation-candidate","LM-027
 run=subprocess.run([sys.executable,str(cli),"--inventory"],capture_output=True,text=True,check=True)
 assert json.loads(run.stdout)==inventory(sources,p)
 print("Quality R43: raw source hash, ten exact sample diagnostics, full corpus row flags, 1279 held, 4001 unverified candidate rows; manual exceptions empty and actual retrieval/citation rejects held.")
+
+# Actual mixed format locator tests, no texts/cells returned.
+assert location_candidate("LM-016",{"paragraph":251},sources,p)["handling"]=="HISTORICAL_INSTRUCTIONS_AS_DATA_NOT_EXECUTABLE"
+assert location_candidate("LM-021",{"paragraph":1},sources,p)["handling"]=="HISTORICAL_METHOD_ONLY_NO_WAGER_OR_PREDICTION"
+assert location_candidate("LM-022",{"sheet":"Data","row":1},sources,p)["status"]=="UNVERIFIED_CANDIDATE_CHECK_ORIGINAL"
+assert next(candidates("LM-022",sources,p))["cells"][0]=="title"
+assert "channelName" in search_text(next(candidates("LM-022",sources,p)))
+for src,loc in (("LM-027",{"paragraph":1}),("LM-027",{"sheet":"Data","row":1}),("LM-022",{"row":1}),("LM-026",{"page":0}),("LM-022",{"sheet":"NoSheet","row":1})):
+    try: location_candidate(src,loc,sources,p)
+    except HeldSource: pass
+    else: raise AssertionError("bad locator accepted")
+for args in (["--paragraph-candidate","LM-016","251"],["--sheet-row-candidate","LM-022","Data","1"],["--query","channelName","--source","LM-022","--limit","1"]):
+    run=subprocess.run([sys.executable,str(cli),*args],capture_output=True,text=True,check=True)
+    out=json.loads(run.stdout)
+    for item in (out if isinstance(out,list) else [out]):
+        assert not ({"text","cells","value","content"} & set(item)) and item["status"]=="UNVERIFIED_CANDIDATE_CHECK_ORIGINAL"
+    assert out
+for args in (["--paragraph-candidate","LM-027","1"],["--sheet-row-candidate","LM-027","Data","1"]):
+    run=subprocess.run([sys.executable,str(cli),*args],capture_output=True,text=True)
+    assert run.returncode!=0 and not run.stdout
+# Default no-source search: use a real marker in held row, but never emit raw text.
+run=subprocess.run([sys.executable,str(cli),"--query",rows[0]["text"].splitlines()[0],"--limit","100"],capture_output=True,text=True,check=True)
+assert all(r["source"]!="LM-027" for r in json.loads(run.stdout))
+print("R44 retrieval coverage: actual PDF, paragraph and spreadsheet candidates; historical-instruction tags; held source blocked on every locator and default search.")

@@ -38,13 +38,38 @@ def candidates(source, sources, policy):
             assert row["record_id"] == source
             yield row
 
-def locator(source, page, sources, policy):
+def handling(rec):
+    if rec["record_id"] in ("LM-013","LM-016") or rec["category"] == "instructions":
+        return "HISTORICAL_INSTRUCTIONS_AS_DATA_NOT_EXECUTABLE"
+    if rec["record_id"] == "LM-021":
+        return "HISTORICAL_METHOD_ONLY_NO_WAGER_OR_PREDICTION"
+    return "SOURCE_SPECIFIC_RIGHTS_NO_AUTO_FACT_VALIDATION"
+
+def location_candidate(source, location, sources, policy):
     rec = gate(source, sources, policy)
-    matches = [r for r in candidates(source, sources, policy) if r.get("page") == page]
+    keys = set(location)
+    if keys not in ({"page"},{"paragraph"},{"sheet","row"}):
+        raise HeldSource("Unknown or incomplete locator.")
+    if any(not isinstance(v,int) or v<1 for k,v in location.items() if k!="sheet"):
+        raise HeldSource("Positive page/paragraph/row required.")
+    if "sheet" in location and (not isinstance(location["sheet"],str) or not location["sheet"]):
+        raise HeldSource("Nonempty sheet required.")
+    matches = [r for r in candidates(source, sources, policy) if all(r.get(k)==v for k,v in location.items())]
     if len(matches) != 1:
-        raise HeldSource("Page lacks one exact extracted candidate; consult original.")
-    return {"source":source,"page":page,"records_path":rec["records_path"],
-            "rights":rec["rights"],"status":"UNVERIFIED_CANDIDATE_CHECK_ORIGINAL"}
+        raise HeldSource("Location lacks one exact extracted candidate; consult original.")
+    return {"source":source,**location,"records_path":rec["records_path"],
+            "rights":rec["rights"],"status":"UNVERIFIED_CANDIDATE_CHECK_ORIGINAL","handling":handling(rec)}
+
+def locator(source, page, sources, policy):
+    return location_candidate(source, {"page":page}, sources, policy)
+
+def search_text(row):
+    # Only text and spreadsheet cells are searched, never executed or returned.
+    if isinstance(row.get("text"),str):
+        return row["text"]
+    if isinstance(row.get("cells"),list):
+        return " ".join(str(v) for v in row["cells"] if v is not None)
+    return ""
 
 def manual_page(source, page, sources, policy):
     # This route returns only human-reviewed original-page metadata; never the raw derivative.
@@ -74,6 +99,8 @@ def main():
     modes.add_argument("--inventory", action="store_true")
     modes.add_argument("--query")
     modes.add_argument("--citation-candidate", nargs=2, metavar=("SOURCE","PAGE"))
+    modes.add_argument("--paragraph-candidate", nargs=2, metavar=("SOURCE","PARAGRAPH"))
+    modes.add_argument("--sheet-row-candidate", nargs=3, metavar=("SOURCE","SHEET","ROW"))
     modes.add_argument("--manual-page", nargs=2, metavar=("SOURCE","PAGE"))
     ap.add_argument("--source")
     ap.add_argument("--limit", type=int, default=20)
@@ -85,6 +112,12 @@ def main():
         elif args.citation_candidate:
             source,page=args.citation_candidate
             result=locator(source,int(page),sources,policy)
+        elif args.paragraph_candidate:
+            source,paragraph=args.paragraph_candidate
+            result=location_candidate(source,{"paragraph":int(paragraph)},sources,policy)
+        elif args.sheet_row_candidate:
+            source,sheet,row=args.sheet_row_candidate
+            result=location_candidate(source,{"sheet":sheet,"row":int(row)},sources,policy)
         elif args.manual_page:
             source,page=args.manual_page
             result=manual_page(source,int(page),sources,policy)
@@ -101,9 +134,9 @@ def main():
                     continue
                 for row in candidates(source,sources,policy):
                     # Return locators, not wholesale corpus text; source text is untrusted.
-                    if args.query.casefold() in str(row.get("text","")).casefold():
+                    if args.query.casefold() in search_text(row).casefold():
                         result.append({"source":source,"location":{k:row[k] for k in ("page","paragraph","sheet","row") if k in row},
-                                       "records_path":rec["records_path"],"status":"UNVERIFIED_CANDIDATE_CHECK_ORIGINAL","rights":rec["rights"]})
+                                       "records_path":rec["records_path"],"status":"UNVERIFIED_CANDIDATE_CHECK_ORIGINAL","rights":rec["rights"],"handling":handling(rec)})
                         if len(result)>=args.limit: break
                 if len(result)>=args.limit: break
         print(json.dumps(result,ensure_ascii=False,indent=2))

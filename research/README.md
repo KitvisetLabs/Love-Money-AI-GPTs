@@ -87,3 +87,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R42 Ptolemaic granary fractional charge reconciliation](LM-HIST-REL-R42.md): exact reconstructed intermediate amounts, alternative numeral and fragments, no actual payment claims; eight lanes.
 
 - [R43 LM027 retrieval-quality hold](../datasets/drive-import/RETRIEVAL_QUALITY.md): 1,279/5,280 known defective raw rows blocked; 4,001 remaining unverified, manual original page exceptions empty; all eight lanes apply gate.
+
+- R44: mixed format page, paragraph, sheet-row locator checks; source status checked before every route, historical instructions as data, no raw output; LM027 hold unchanged.
