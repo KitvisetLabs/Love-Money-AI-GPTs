@@ -1,0 +1,195 @@
+{
+  "packet": "LM-HIST-REL-R17",
+  "input": "ff12e4d93c8a6f3d35f1b777f7f2634041293f0e",
+  "sources": [
+    {
+      "id": "X17",
+      "creator": "Daniel Werning, Ruth Duttenhöfer, ERC ELEPHANTINE",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=307144",
+      "version": "dataset 307144 last change 2022-07-29, Pap. Berlin P.13507, P.Eleph.17, TM5850",
+      "rights": "CC BY-NC-SA 4.0 source dataset; facts and locators only."
+    },
+    {
+      "id": "X17B",
+      "creator": "Berlin Papyrus Database, DDbDP Greek text contributors",
+      "url": "https://berlpap.smb.museum/03740/",
+      "version": "P.13507, P.Eleph.17, Rubensohn 1907; BL XII 66",
+      "rights": "DDbDP text CC BY as stated; no text or image reproduced."
+    },
+    {
+      "id": "X20",
+      "creator": "Berlin Papyrus Database, DDbDP Greek text contributors",
+      "url": "https://berlpap.smb.museum/03739/",
+      "version": "P.13506, P.Eleph.20, TM5853; Rubensohn 1907, Clarysse 2003 no11 alternate dating",
+      "rights": "DDbDP text CC BY as stated; factual numerical observations and locators only."
+    },
+    {
+      "id": "F16B",
+      "creator": "Berlin Papyrus Database, DDbDP Greek text contributors",
+      "url": "https://berlpap.smb.museum/03764/?lang=en",
+      "version": "P.13533 / Cairo EM CG50162, P.Eleph.16, TM2789, BL IX 79",
+      "rights": "DDbDP text CC BY as stated; facts and locators only."
+    }
+  ],
+  "rows": [
+    {
+      "id": "R17-1",
+      "source": "X17",
+      "locator": "R 7–22",
+      "claim": "Same family names and Tmounpsobthis 30 arourae; Xenon reports 80 drachmas first installment.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R17-2",
+      "source": "X17",
+      "locator": "R 23–32, V 33–42",
+      "claim": "240 drachmas remaining described in copper with 24-obol qualifier; intends payment over three years, Epeiph wording deleted, date 18 Dec 223 BCE.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R17-3",
+      "source": "X17B",
+      "locator": "R 18–32, V 33–42; catalogue description",
+      "claim": "Same object: three outstanding payments, 80/240 Greek readings, canceled date phrase; not independent second payment.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R17-4",
+      "source": "X20",
+      "locator": "R 11–22",
+      "claim": "Three unpaid installments, 1080 drachmas, quarter 270 gold or new silver currency.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R17-5",
+      "source": "X20",
+      "locator": "R 23–33, V 1–3",
+      "claim": "Three years, 90 gold and 270 copper against silver notation, sum 360 reported.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R17-6",
+      "source": "X20",
+      "locator": "V 4–26",
+      "claim": "Several properties including house, lands and pastophorion; 680 and 400 allocations, 1080 total stated.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R17-7",
+      "source": "X20",
+      "locator": "date / bibliography",
+      "claim": "13 Dec 223 BCE uncertain, alternative 3 Dec attributed to Clarysse.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R17-8",
+      "source": "F16B",
+      "locator": "catalogue date / Greek 1–4",
+      "claim": "Same final petition as R16 from priestly brothers, 16 Dec catalogue vs Elephantine 12 Dec, internal 25 Phaophi 30.",
+      "actual_independent_settlement": null
+    }
+  ],
+  "revision": {
+    "earlier": "LM-HIST-REL-R16: actual paid principal fraction and Xenon payment unknown; installment count only.",
+    "new": "Xenon's own request independently corroborates first amount and intended remaining total, but not bank payment, acceptances or repossession.",
+    "same_family_and_location": true,
+    "identical_all_plots": null,
+    "actual_xenon_payment": null
+  },
+  "case17": {
+    "reported_first": 80,
+    "reported_remaining": 240,
+    "remaining_years": 3,
+    "conditional_total": 320,
+    "conditional_first_fraction": 0.25,
+    "conditional_mean_annual": 80,
+    "first_metal": null,
+    "due_month_deleted": "Epeiph",
+    "actual_total": null,
+    "actual_paid_fraction": null
+  },
+  "case20": {
+    "reported_total": 1080,
+    "quarter": 270,
+    "gold_amount": 90,
+    "copper_against_silver": 270,
+    "reported_annual": 360,
+    "years": 3,
+    "property_allocations": [
+      680,
+      400
+    ],
+    "alternate_date_days": [
+      13,
+      3
+    ],
+    "actual_total": null,
+    "common_denomination_verified": null
+  },
+  "final_date": {
+    "elephantine_day": 12,
+    "berlin_day": 16,
+    "difference": 4,
+    "internal": "25 Phaophi 30"
+  },
+  "method": {
+    "primary": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb8_root-pli-ms.json",
+    "locators": [
+      "vb8:1.2",
+      "vb8:8.8",
+      "vb8:14.7",
+      "vb8:16.7"
+    ],
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara",
+    "rights": "Pinned LICENSE.md CC0 supported translations, separate rights; locators only.",
+    "analogy": [
+      "Prevent conflation",
+      "Correct assumptions",
+      "Develop comparisons",
+      "Preserve reviewable results"
+    ]
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_XENON_COUNTERPARTY",
+      "next_action": "Review P.Eleph.17/20 and possible archive acceptance; convert dates independently."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_XENON_COUNTERPARTY",
+      "next_action": "Find Milon decision and bank ledgers."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_XENON_COUNTERPARTY",
+      "next_action": "Check actual outcome for brothers, not assume transfer."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_XENON_COUNTERPARTY",
+      "next_action": "Temple revenue and property roles only."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_XENON_COUNTERPARTY",
+      "next_action": "Separate denominations, actual payments and offer schedules."
+    },
+    {
+      "id": "LM-AI",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Distinguish source and event identities including alternative catalogue dates."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "No occult causation or motive inference."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "No modern extrapolation without data."
+    }
+  ],
+  "limits": "Two offers distinct, overlapping assets and persons not proven identical. Actual approval/payment and exchange basis unknown."
+}

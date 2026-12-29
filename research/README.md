@@ -31,3 +31,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 [R15 royal linen oath and receipt](LM-HIST-REL-R15.md) · [register](datasets/LM-HIST-REL-R15.json): pre/post-decree distinct records, document-local 20 drachmas/kite ratio, date variants; no verified implementation or divine efficacy.
 
 [R16 Milon guaranty and petition](LM-HIST-REL-R16.md) · [register](datasets/LM-HIST-REL-R16.json): four primary record locators, two petition events and explicit date/unit/amount boundaries; no verified release.
+
+[R17 Xenon's own offers](LM-HIST-REL-R17.md) · [register](datasets/LM-HIST-REL-R17.json): 80/240 and distinct 1080 nominal offer arithmetic, two source-date differences, counterparty evidence not settlement.

@@ -305,6 +305,27 @@ def verify_r16():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("R16: four primary record locators, nine observations, source-date variant, conditional parallel amount and installment count; eight lanes.")
 
+def verify_r17():
+    p=json.loads((DATA / "LM-HIST-REL-R17.json").read_text(encoding="utf-8"))
+    assert len({r["id"] for r in p["sources"]})==4 and len({r["id"] for r in p["rows"]})==8
+    assert {r["source"] for r in p["rows"]}=={r["id"] for r in p["sources"]}
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"])
+    a=p["case17"]
+    assert a["reported_first"]+a["reported_remaining"]==a["conditional_total"]==320
+    assert a["reported_first"]/a["conditional_total"]==a["conditional_first_fraction"]==0.25
+    assert a["reported_remaining"]/a["remaining_years"]==a["conditional_mean_annual"]==80
+    assert all(a[k] is None for k in ("first_metal","actual_total","actual_paid_fraction"))
+    b=p["case20"]
+    assert b["reported_total"]/4==b["quarter"]==270
+    assert b["gold_amount"]+b["copper_against_silver"]==b["reported_annual"]==360
+    assert b["reported_annual"]*b["years"]==sum(b["property_allocations"])==b["reported_total"]==1080
+    assert b["alternate_date_days"][0]-b["alternate_date_days"][1]==10
+    assert b["actual_total"] is None and b["common_denomination_verified"] is None
+    d=p["final_date"]
+    assert d["berlin_day"]-d["elephantine_day"]==d["difference"]==4
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("R17: 4 record locators, 8 observations, seven nominal checks and two date differences; eight lanes, no actual settlement.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -322,3 +343,4 @@ if __name__=="__main__":
     verify_r14()
     verify_r15()
     verify_r16()
+    verify_r17()
