@@ -1027,6 +1027,33 @@ def verify_r58():
     assert all(v is None for x in (a,b,c,m) for k,v in x.items() if k.startswith("actual_")) and all(x["actual_independent_settlement"] is None for x in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R58: three TEI checks, installment schedule, prior cancellation scope and 124/24 discrepancy.")
 
+
+def verify_r59():
+    from fractions import Fraction as F
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    p=json.loads((DATA / "LM-HIST-REL-R59.json").read_text(encoding="utf-8")); m=p["model"]; a=m["muench"]; b=m["bgu"]; c=m["lond"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert [a["base_drachmas"],a["extra_obols"]+a["receipt_obols"]]==a["conditional_native_vector"]==[8,6]
+    assert F(b["claimed_poll_per_person"],b["claimed_years"])==b["conditional_equal_annual_poll"]==16 and b["petitioners"]*b["claimed_poll_per_person"]==b["conditional_poll_total"]==256
+    assert b["conditional_poll_total"]+b["dike_amount"]==b["conditional_if_dike_collective"]==364 and b["petitioners"]*(b["claimed_poll_per_person"]+b["dike_amount"])==b["conditional_if_dike_per_person"]==688
+    assert sum(c["base_drachmas"])==c["conditional_base_sum"]==28 and sum(F(*r) for r in c["explicit_obol_components"])==F(*c["conditional_partial_obols"])
+    assert all(v is None for x in (a,b,c,m) for k,v in x.items() if k.startswith("actual_")) and len({r["id"] for r in p["lane_status"]})==8 and all(r["actual_independent_settlement"] is None for r in p["rows"])
+    print("R59: three primary tax TEI hashes, admission vs petition, uncertain fee and dike scope.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -1085,3 +1112,4 @@ if __name__=="__main__":
     verify_r56()
     verify_r57()
     verify_r58()
+    verify_r59()

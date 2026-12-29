@@ -1,0 +1,219 @@
+{
+  "packet": "LM-HIST-REL-R59",
+  "input": "cac198d9ae83e3177dd28c37276ab8e505702d34",
+  "sources": [
+    {
+      "id": "MUENCH107",
+      "tm": 12457,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/12/12457.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/12/12457.xml",
+      "blob": "1b606603474e4d247a4f3a1c69d5a1cf057af970",
+      "creator": "Duke Databank of Documentary Papyri contributors and DC3",
+      "version": "P.Münch.3.1 107 (1986); C.Clergé1 48 (2017)",
+      "rights": "DDbDP TEI CC BY 3.0 explicit XML; no copied translations/images"
+    },
+    {
+      "id": "BGU1198",
+      "tm": 18648,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/18/18648.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/18/18648.xml",
+      "blob": "a81aaf51726a7c8665e6a821e95b1b5c54aea425",
+      "creator": "Duke Databank of Documentary Papyri contributors and DC3",
+      "version": "BGU4 1198 (1912); C.Clergé3 148a (2020)",
+      "rights": "DDbDP TEI CC BY 3.0 explicit XML; no copied translations/images"
+    },
+    {
+      "id": "LOND329",
+      "tm": 11710,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/11/11710.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/11/11710.xml",
+      "blob": "643dbcbf681bac1d822ff6648ea5c43348dd0e90",
+      "creator": "Duke Databank of Documentary Papyri contributors and DC3",
+      "version": "P.Lond.2 p113 no329 (1898); C.Clergé1 51 (2017)",
+      "rights": "DDbDP TEI CC BY 3.0 explicit XML; no copied translations/images"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "MUENCH107",
+      "tokens": [
+        "εἰσκρίσεως",
+        "Ἑρμαίου",
+        "<num value=\"8\">η</num>",
+        "<num value=\"3\"><expan><ex>τριώβολον</ex></expan></num>"
+      ],
+      "counts": {
+        "<num value=\"3\"><expan><ex>τριώβολον</ex></expan></num>": 2
+      }
+    },
+    {
+      "source": "BGU1198",
+      "tokens": [
+        "<num value=\"4\"/>",
+        "<num value=\"64\">ξδ</num>",
+        "<num value=\"108\">",
+        "ἐξυπηρετοῦντες",
+        "<rdg><choice><reg>ἓξ <num value=\"6\"/> ὑπηρετοῦντες"
+      ]
+    },
+    {
+      "source": "LOND329",
+      "tokens": [
+        "<num value=\"20\">κ</num>",
+        "<num value=\"8\">η</num>",
+        "<num value=\"1\">α</num>",
+        "<num value=\"1/2\">",
+        "<lem>Ἑρμοῦ</lem>",
+        "<rdg><num value=\"80\">π</num>"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "MUENCH107",
+      "locator": "4–10",
+      "observation": "Priest third phyle, Hermaion admission tax preceding year, tax collectors; 8 drachmas and two distinct 3-obol fees. A source acknowledgment not independent transfer.",
+      "id": "R59-1",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "BGU1198",
+      "locator": "1–17",
+      "observation": "Four priests petition prefect, claim prior poll-tax non-harassment through year25 and new assessment year26; editorial reading service vs prior 'six' variant, no verified decree/exemption.",
+      "id": "R59-2",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "BGU1198",
+      "locator": "18–20",
+      "observation": "Claim four years each64 silver drachmas; dike-tax numeral108 with damaged syntax and unclear scope; separate conditional per-person vs collective sums, no actual collection verified.",
+      "id": "R59-3",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "LOND329",
+      "locator": "7–9",
+      "observation": "Admission receipts two temples stated bases20 and8; separate charges, first unit numeral1 ambiguous and earlier reading variants; no full combined payable reconstructed.",
+      "id": "R59-4",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "muench": {
+      "base_drachmas": 8,
+      "extra_obols": 3,
+      "receipt_obols": 3,
+      "conditional_native_vector": [
+        8,
+        6
+      ],
+      "actual_payment": null
+    },
+    "bgu": {
+      "petitioners": 4,
+      "claimed_years": 4,
+      "claimed_poll_per_person": 64,
+      "dike_amount": 108,
+      "conditional_equal_annual_poll": 16,
+      "conditional_poll_total": 256,
+      "conditional_if_dike_collective": 364,
+      "conditional_if_dike_per_person": 688,
+      "actual_exemption": null,
+      "actual_dike_scope": null,
+      "actual_outcome": null
+    },
+    "lond": {
+      "base_drachmas": [
+        20,
+        8
+      ],
+      "conditional_base_sum": 28,
+      "ambiguous_surcharge_num": 1,
+      "explicit_obol_components": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "conditional_partial_obols": [
+        21,
+        2
+      ],
+      "actual_total": null,
+      "actual_ambiguous_unit": null,
+      "actual_payment": null
+    },
+    "actual_common_tax_rule": null
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_CLERGY_TAX_RECEIPT_PETITION_CONTRAST",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare independent decrees, actual account/receipt files, primary metrology and dated legal contexts."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_CLERGY_TAX_RECEIPT_PETITION_CONTRAST",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Compare independent decrees, actual account/receipt files, primary metrology and dated legal contexts."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_CLERGY_TAX_RECEIPT_PETITION_CONTRAST",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Compare independent decrees, actual account/receipt files, primary metrology and dated legal contexts."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_CLERGY_TAX_RECEIPT_PETITION_CONTRAST",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Compare independent decrees, actual account/receipt files, primary metrology and dated legal contexts."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_CLERGY_TAX_RECEIPT_PETITION_CONTRAST",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Compare independent decrees, actual account/receipt files, primary metrology and dated legal contexts."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_CLERGY_TAX_RECEIPT_PETITION_CONTRAST",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Compare independent decrees, actual account/receipt files, primary metrology and dated legal contexts."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_CLERGY_TAX_RECEIPT_PETITION_CONTRAST",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Compare independent decrees, actual account/receipt files, primary metrology and dated legal contexts."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_CLERGY_TAX_RECEIPT_PETITION_CONTRAST",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Compare independent decrees, actual account/receipt files, primary metrology and dated legal contexts."
+    }
+  ],
+  "limits": [
+    "Religious institutions as historical administrative roles, not spiritual status",
+    "No modern tax recommendation or actual validated payment",
+    "LM027 hold; R01–05 preserved"
+  ]
+}

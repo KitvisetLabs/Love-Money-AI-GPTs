@@ -128,3 +128,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [R58 pinned installment and prior cancellation scope](LM-HIST-REL-R58.md): three exact XML hashes, 180/300 current principal and distinct past agreements, 124/24 discrepancy, all lanes.
 
 - 2026-12-29 ICT 19:57: Research owner Kanutsanan Pongpanna; R05 cross-project 14 exact pins, three transfer groups and future quality/retention sensitivity; no outcome proof.
+
+- [R59 priesthood fees and poll-tax protest](LM-HIST-REL-R59.md): three primary hashes and fee/petition scope, all eight lanes and R05.

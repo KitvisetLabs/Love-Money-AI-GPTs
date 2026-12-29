@@ -124,3 +124,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R58 pinned installment and prior cancellation scope](LM-HIST-REL-R58.md): three exact XML hashes, 180/300 current principal and distinct past agreements, 124/24 discrepancy, all lanes.
 
 - [Cross-project integration R05](integration/CROSS_PROJECT_INTEGRATION_R05.md) — 14 exact artifacts across all eleven projects; original conditional stock sensitivity.
+
+- [R59 priesthood fees and poll-tax protest](LM-HIST-REL-R59.md): three primary hashes and fee/petition scope, all eight lanes and R05.
