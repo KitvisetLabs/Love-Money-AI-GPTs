@@ -273,3 +273,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 
 ## 2026-12-29 23:40 ICT — R28
 - [Integration](integration/CROSS_PROJECT_INTEGRATION_R28.md): 27 exact pins, 4 review slices, actual printed siglum and source cost closure.
+
+- [R103 temple reporting and wage petition](LM-HIST-REL-R103.md): distinct documentary stages and missing amounts.

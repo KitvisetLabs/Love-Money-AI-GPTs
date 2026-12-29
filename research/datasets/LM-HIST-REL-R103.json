@@ -1,0 +1,204 @@
+{
+  "packet": "LM-HIST-REL-R103",
+  "input": "1221cdd8a7e0fd7d02de33cd09e226a007afe9f7",
+  "sources": [
+    {
+      "id": "ELEPH10",
+      "tm": 5844,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/5/5844.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/5/5844.xml",
+      "blob": "e7a95a707dce55f6894772fc81850ac812d868f9",
+      "creator": "DDbDP contributors; precise editions in TEI",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    },
+    {
+      "id": "BACCH18",
+      "tm": 14144,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/14/14144.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/14/14144.xml",
+      "blob": "6efc995a4d3ac4af200955797c3e40285405933e",
+      "creator": "DDbDP contributors; precise editions in TEI",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    },
+    {
+      "id": "ENTEUX47",
+      "tm": 3322,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3322.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3322.xml",
+      "blob": "1daff200fb19954f0aa4e0630c277e5368b59bec",
+      "creator": "DDbDP contributors; precise editions in TEI",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "ELEPH10",
+      "tokens": [
+        "τραπεζιτῶν",
+        "εἰσμεμετρημένου σίτου",
+        "κατὰ μῆνα",
+        "διεστάλθω",
+        "<num value=\"25\">κε",
+        "<num value=\"24\">κδ"
+      ]
+    },
+    {
+      "source": "BACCH18",
+      "tokens": [
+        "β</unclear>ασιλ<ex>ικῷ",
+        "γραφὴν",
+        "χει<unclear>ρ</unclear>ισμοῦ",
+        "ἔσχον τὴν ἀπο",
+        "<supplied reason=\"lost\">χή</supplied>"
+      ]
+    },
+    {
+      "source": "ENTEUX47",
+      "tokens": [
+        "τῆς Ἀθηνᾶς ἱερὸν",
+        "μὴ κεκομίσθαι",
+        "<num value=\"26\">κϛ",
+        "δι<ex>άλυσον",
+        "κριτηρίου",
+        "περὶ μισθοῦ"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "ELEPH10",
+      "id": "R103-1",
+      "scope": {
+        "year": 25,
+        "day": 24,
+        "periods": [
+          "month",
+          "year"
+        ],
+        "channels": [
+          "temple bankers money",
+          "granary officials grain"
+        ],
+        "received_amount": null,
+        "report_transmitted": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "BACCH18",
+      "id": "R103-2",
+      "scope": {
+        "document_types": [
+          "priest list",
+          "temple administration"
+        ],
+        "year": null,
+        "filing_receipt_asserted": true,
+        "financial_discharge": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "ENTEUX47",
+      "id": "R103-3",
+      "scope": {
+        "prior_year": 26,
+        "receipt_year": 1,
+        "amount": null,
+        "oath_at_temple": true,
+        "administrative_response": "reconcile else refer tribunal",
+        "final_judgment": null
+      },
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "orders": {
+      "year": 25,
+      "day": 24,
+      "periods": [
+        "month",
+        "year"
+      ],
+      "channels": [
+        "temple bankers money",
+        "granary officials grain"
+      ],
+      "received_amount": null,
+      "report_transmitted": null
+    },
+    "filing": {
+      "document_types": [
+        "priest list",
+        "temple administration"
+      ],
+      "year": null,
+      "filing_receipt_asserted": true,
+      "financial_discharge": null
+    },
+    "petition": {
+      "prior_year": 26,
+      "receipt_year": 1,
+      "amount": null,
+      "oath_at_temple": true,
+      "administrative_response": "reconcile else refer tribunal",
+      "final_judgment": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Seek actual temple account in same date/region."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Compare royal scribe oversight and tribunal referral."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Seek labor contract and compensation, no identity/ethnicity speculation."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Distinguish temple as oath location, banker and filing authority."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "No rate or balance where numeral missing."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Encode reporting request vs filed receipt; LM027 gate."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "No spiritual power or validity from oath alone."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Find actual adjudication and transmitted account."
+    }
+  ],
+  "limits": [
+    "No actual amount, independent settlement or tribunal outcome established."
+  ]
+}

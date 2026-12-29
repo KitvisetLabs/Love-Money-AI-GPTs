@@ -2179,6 +2179,32 @@ def verify_r102():
     assert sum(d["rooms"])==d["total_rooms"]==4 and d["annual_gold_rent"] is None and not d["church_as_landlord"] and d["contract_term"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R102: church receipt forwarding to civic/military/estate recipients, private lease distinguished.")
+def verify_r103():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R103.json").read_text(encoding="utf-8")); m=p["model"]; a=m["orders"]; b=m["filing"]; c=m["petition"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert a["year"]==25 and a["day"]==24 and a["periods"]==["month","year"] and len(a["channels"])==2 and a["received_amount"] is None and a["report_transmitted"] is None
+    assert b["filing_receipt_asserted"] and b["year"] is None and b["financial_discharge"] is None
+    assert c["prior_year"]==26 and c["receipt_year"]==1 and c["oath_at_temple"] and c["amount"] is None and c["final_judgment"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R103: reporting request vs filing acknowledgment vs wage petition and contingent referral.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -2281,3 +2307,4 @@ if __name__=="__main__":
     verify_r100()
     verify_r101()
     verify_r102()
+    verify_r103()
