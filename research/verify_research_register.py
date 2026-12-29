@@ -553,6 +553,21 @@ def verify_r31():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("R31: three primary records, eight observations, ritual listing/negative restoration and unit-safe conditional amount; eight lanes.")
 
+def verify_r32():
+    p=json.loads((DATA / "LM-HIST-REL-R32.json").read_text(encoding="utf-8"))
+    assert len({r["id"] for r in p["sources"]})==5 and len({r["id"] for r in p["rows"]})==8
+    assert {r["source"] for r in p["rows"]}=={r["id"] for r in p["sources"]}
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"])
+    m=p["model"]; c=p["chronology"]
+    assert m["land_penalty_karsh"]//m["bequest_penalty_karsh"]==m["land_to_bequest_nominal_ratio"]==2
+    assert m["bequest_penalty_karsh"]//m["goods_penalty_karsh"]==m["bequest_to_goods_nominal_ratio"]==2
+    assert m["hyr_penalty_karsh"]==m["hyr_price_shekel"]==5 and m["bequest_repeat_count"]==2
+    assert m["land_bequest_document_link_explicit"] and m["identity_of_boundary_orientation_unresolved"]
+    assert c["bequest_candidates_bce"]==[460,459] and c["goods_catalogue_display"]=="440 August 26 CE" and c["goods_proposed_year_bce"]==440
+    assert all(x is None for x in (m["bequest_clauses_cumulative"],m["all_actual_penalty_payments"],m["hyr_actual_payment_independent"],c["independent_calendar_recalculation"]))
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("R32: four primary records and one date witness, eight observations, explicit legal chain, conditional ratios and date conflict; eight lanes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -585,3 +600,4 @@ if __name__=="__main__":
     verify_r29()
     verify_r30()
     verify_r31()
+    verify_r32()

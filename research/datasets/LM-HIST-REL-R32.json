@@ -1,0 +1,187 @@
+{
+  "packet": "LM-HIST-REL-R32",
+  "input": "460f690e4719cfaf8f5aea0906810329599ba4bd",
+  "sources": [
+    {
+      "id": "LAND",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=309596",
+      "creator": "James D. Moore, Verena Lepper, ERC ELEPHANTINE",
+      "version": "Cairo JdE37107, TAD B2.2, TM89442, 2022-07-29 record",
+      "rights": "CC BY-NC-SA 4.0 catalogue; factual paraphrase and quantities only, no translation/image reuse."
+    },
+    {
+      "id": "BEQUEST",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=309598",
+      "creator": "James D. Moore (collated/re-edited), Verena Lepper, ERC ELEPHANTINE",
+      "version": "Cairo JdE37114, TAD B2.3, TM89443, 2022-07-29 record",
+      "rights": "CC BY-NC-SA 4.0 catalogue; factual paraphrase and quantities only, no translation/image reuse."
+    },
+    {
+      "id": "GOODS",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=309597",
+      "creator": "James D. Moore, Verena Lepper, ERC ELEPHANTINE",
+      "version": "Cairo JdE37112, TAD B2.8, TM89448, 2022-07-29 record",
+      "rights": "CC BY-NC-SA 4.0 catalogue; factual paraphrase and quantities only, no translation/image reuse."
+    },
+    {
+      "id": "HYR",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=308118",
+      "creator": "Verena Lepper, James D. Moore (collated/re-edited), ERC ELEPHANTINE",
+      "version": "Brooklyn 47.218.152, TAD B3.2, TM89453, 2022-07-29 record",
+      "rights": "CC BY-NC-SA 4.0 catalogue; factual paraphrase and quantities only, no translation/image reuse."
+    },
+    {
+      "id": "DATE_WITNESS",
+      "url": "https://www.attalus.org/egypt/mibtahiah.html",
+      "creator": "André Dollinger page reproduced by Attalus; cites J. B. Pritchard Ancient Near Eastern Texts p.491",
+      "version": "Section B, page update 2020-03-30",
+      "rights": "Online access only, no reuse license established; date/edition fact only."
+    }
+  ],
+  "rows": [
+    {
+      "id": "R32-1",
+      "source": "LAND",
+      "locator": "R4–7, R11–16, date",
+      "claim": "Family oath by YHW before judges, claimant reports satisfaction; 20 karsh conditional later suit; 464 BCE catalogue.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R32-2",
+      "source": "LAND",
+      "locator": "R8–11",
+      "claim": "Four adjacent property references; orientation differs from later bequest wording and must not be silently reconciled.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R32-3",
+      "source": "BEQUEST",
+      "locator": "R3–11, date",
+      "claim": "Transfer to daughter and children; property measurements 13 cubits + handbreadth by 11 cubits; catalogue offers two dates 460/459 BCE, no fixed conversion.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R32-4",
+      "source": "BEQUEST",
+      "locator": "R12–22",
+      "claim": "10 karsh for stated future claims including grantor; two clauses repeat this amount, not proven cumulative.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R32-5",
+      "source": "BEQUEST",
+      "locator": "R23–27",
+      "claim": "Explicit earlier Dargamana withdrawal and oath; father states document given daughter for use in a later claim.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R32-6",
+      "source": "GOODS",
+      "locator": "R1–11; date; religion comment",
+      "claim": "Oath to Sati and waiver of goods claim; 5 karsh future suit penalty, not remittance. Catalogue dating conflicts with other edition. Motive for deity selection unresolved.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R32-7",
+      "source": "HYR",
+      "locator": "R2–9, fragments, date",
+      "claim": "451 BCE catalogue; 5 shekels price reported paid; 5 karsh conditional litigation penalty, distinct units and roles; unknown commodity hyr. Fragment placements uncertain.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R32-8",
+      "source": "DATE_WITNESS",
+      "locator": "Section B; Pritchard p491",
+      "claim": "440 BCE heading contradicts catalogue's 440 CE and Artaxerxes II field; textual regnal year25 retained; proposed date 440 BCE not independently recalculated.",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "land_penalty_karsh": 20,
+    "bequest_penalty_karsh": 10,
+    "bequest_repeat_count": 2,
+    "bequest_clauses_cumulative": null,
+    "goods_penalty_karsh": 5,
+    "hyr_penalty_karsh": 5,
+    "hyr_price_shekel": 5,
+    "land_to_bequest_nominal_ratio": 2,
+    "bequest_to_goods_nominal_ratio": 2,
+    "all_actual_penalty_payments": null,
+    "hyr_actual_payment_independent": null,
+    "land_bequest_document_link_explicit": true,
+    "identity_of_boundary_orientation_unresolved": true
+  },
+  "chronology": {
+    "land_year_bce": 464,
+    "bequest_candidates_bce": [
+      460,
+      459
+    ],
+    "hyr_year_bce": 451,
+    "goods_primary_regnal_year": 25,
+    "goods_catalogue_ruler": "Artaxerxes II",
+    "goods_catalogue_display": "440 August 26 CE",
+    "goods_proposed_year_bce": 440,
+    "goods_correction_witness": "DATE_WITNESS",
+    "independent_calendar_recalculation": null
+  },
+  "method": {
+    "primary": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb8_root-pli-ms.json",
+    "locators": [
+      "vb8:1.2",
+      "vb8:8.8",
+      "vb8:14.7",
+      "vb8:16.7"
+    ],
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara",
+    "rights": "Pinned LICENSE.md CC0 supported translations, separate rights; locators only.",
+    "analogy": [
+      "Keep legal conditions distinct from actual outcomes; accepted oath not evidence divine causality",
+      "Recheck source chronology against textual dates and conflicting edition",
+      "Do not infer equal contractual risk from equal nominal penalties or repeated clauses"
+    ]
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_OATH_WITHDRAWAL_AND_DOCUMENT_CHAIN",
+      "next_action": "Resolve date field conflict from original calendrical edition"
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_OATH_WITHDRAWAL_AND_DOCUMENT_CHAIN",
+      "next_action": "Compare court/withdrawal and later title transfer"
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_OATH_WITHDRAWAL_AND_DOCUMENT_CHAIN",
+      "next_action": "Trace daughter document possession and changed boundary descriptors"
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_OATH_WITHDRAWAL_AND_DOCUMENT_CHAIN",
+      "next_action": "Compare oath deity selection alternatives; no efficacy inference"
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_OATH_WITHDRAWAL_AND_DOCUMENT_CHAIN",
+      "next_action": "Per-case units/triggers; no aggregate penalty"
+    },
+    {
+      "id": "LM-AI",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Store original vs proposed normalized dates and relationship edges"
+    },
+    {
+      "id": "LM-ATH",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "No magical proof or causal claim from religious oath"
+    },
+    {
+      "id": "LM-FUT",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Independent modern judicial outcome evidence"
+    }
+  ],
+  "limits": "Document assertions and legal conditions, not independent event or penalty payment verification. No inference about religious superiority, divine efficacy or penalty collection."
+}

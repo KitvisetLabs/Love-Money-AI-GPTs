@@ -65,3 +65,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - R30 (2026-12-29): [Private boat accounts and hereditary lease repair](LM-HIST-REL-R30.md); two primary records, one scholarly comparison, eight claims, distinct branches and subtotal checks, all eight lane handoffs.
 
 - [R31 temple petition, memorandum and draft](LM-HIST-REL-R31.md): ritual listing vs restored restriction, rhetorical vs conditional amounts; eight-lane handoff.
+
+- [R32 legal oaths, withdrawal and documentary inheritance](LM-HIST-REL-R32.md): explicit title record link, nominal conditional ratios, date error and boundary discrepancy; eight lanes.
