@@ -2127,6 +2127,31 @@ def verify_r100():
     assert norm(b["nominal_vector"])*b["conditional_count"]==norm(b["conditional_total"])==585 and b["restored_line"]==7 and b["scope_equivalence"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R100: segregated grain species and six local nominal monetary rows; no aggregate inference.")
+def verify_r101():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R101.json").read_text(encoding="utf-8")); m=p["model"]; a=m["four"]; b=m["three"]; c=m["single"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert a["amounts"]==[22.75,22.5,7.5,22.75] and a["assessment"]==[12]*4 and a["receipt_labels"]==[12,12,10,None] and a["alexandrian_explicit"]==[False,True,False,False] and a["combined_total"] is None and a["identity_link_b_d"] is None
+    assert sum(b["amounts"])==b["conditional_sum"]==92 and b["standard"]==c["standard"]=="Alexandrian" and b["full_discharge"] is None and c["numeral_restored"]
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R101: church estate rent receipts with local named standard and restored date contrast.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -2227,3 +2252,4 @@ if __name__=="__main__":
     verify_r98()
     verify_r99()
     verify_r100()
+    verify_r101()
