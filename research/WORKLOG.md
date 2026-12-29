@@ -30,3 +30,6 @@ undefined
 - [Cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R36.md): 24 exact artifacts, four review slices, conditional uncertainty ranking and independent domains. Ongoing.
 
 - [R113 Fiscal correction and measure differences](LM-HIST-REL-R113.md): active sums and partial grain scope.
+
+## 2026-12-30 ICT R37
+- [Cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R37.md): 29 exact artifacts, four review slices; source boundaries and actual host controls ongoing.

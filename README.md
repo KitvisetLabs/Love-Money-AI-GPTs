@@ -109,3 +109,5 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 - [R35 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R35.md) — 29 exact pins, four bounded reviews, positive printed controls and variable annual cost sensitivity.
 
 - [R36 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R36.md) — 24 exact pins, four bounded reviews, measured-vs-conditioned cost and evidence boundaries.
+
+- [R37 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R37.md) — 29 exact pins, four bounded reviews, direct 1893 positive controls and capital threshold.
