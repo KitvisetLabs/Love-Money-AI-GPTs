@@ -742,6 +742,28 @@ def verify_r40():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("R40: seven local tax sums, added withdrawal and conditional opening, role/identity uncertainty; eight lanes.")
 
+def verify_visual_r41():
+    import hashlib
+    p=json.loads((DATA / "LM-VISUAL-R41.json").read_text(encoding="utf-8"))
+    manifest=json.loads((ROOT/"datasets/drive-import/manifest.json").read_text(encoding="utf-8"))
+    by={r["record_id"]:r for r in manifest["records"]}
+    assert len(p["rows"])==6 and sum(r["observed"] for r in p["rows"])==5
+    for r in p["rows"]:
+        assert r["sha256"]==by[r["id"]]["sha256"] and r["path"]=="datasets/drive-import/"+by[r["id"]]["original_path"]
+        assert all(r[k] is None for k in ("unclear_amounts","person_identity","causal_coefficient")) and not r["full_transcription"]
+        if r["observed"]:
+            raw=(ROOT/r["path"]).read_bytes()
+            assert hashlib.sha256(raw).hexdigest()==r["sha256"]
+            assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==r["blob"]
+        else: assert r["id"]=="LM-012" and r["blob"] is None and r["review"]=="PRIVACY_HOLD_NOT_ACCESSED"
+    x=p["corroboration"]; raw=(ROOT/x["path"]).read_bytes()
+    assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==x["blob"]
+    page=next(r["text"] for r in jsonl(ROOT/x["path"]) if r["page"]==x["page"])
+    assert len(x["terms"])==6 and all(t in page for t in x["terms"])
+    assert not x["independent_evidence"] and all(v is None for k,v in x.items() if k.startswith("actual_"))
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("Visual R41: five original binary hashes checked; six source anchors; portrait metadata only; eight lanes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -784,3 +806,4 @@ if __name__=="__main__":
     verify_common_corpus_29()
     verify_plan_r39()
     verify_r40()
+    verify_visual_r41()

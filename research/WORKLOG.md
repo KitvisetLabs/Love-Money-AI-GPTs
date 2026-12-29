@@ -85,3 +85,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [Plan R39: LM002 capital gates and LM025 gross/partial-margin](LM-PLAN-R39.md): actual AWG/KC links, staged readiness and unknown outcomes, eight lanes.
 
 - [R40 Persepolis tax-in-kind reconciliation](LM-HIST-REL-R40.md): seven local sums, scope/role alternatives and eight lanes.
+
+- 2026-12-29 [R41 visual locator review](LM-VISUAL-R41.md): five source images manually inspected, portrait metadata hold; six exact text anchors, no OCR/identities/bank claims.
