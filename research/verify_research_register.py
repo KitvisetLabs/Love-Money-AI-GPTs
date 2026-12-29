@@ -780,6 +780,27 @@ def verify_r42():
     assert all(v is None for k,v in m.items() if k.startswith("actual_")) and len({r["id"] for r in p["lane_status"]})==8
     print("R42: exact twelfth-unit reconstruction, four-row subtotal, restoration uncertainty and eight lanes.")
 
+def verify_r45():
+    p=json.loads((DATA / "LM-HIST-REL-R45.json").read_text(encoding="utf-8"))
+    assert len(p["sources"])==1 and len(p["rows"])==8
+    assert all(r["source"]=="PHAMB56" and r["actual_independent_settlement"] is None for r in p["rows"])
+    m=p["model"]; a=m["col5"]; b=m["col6_public"]; c=m["col6_canal"]; d=m["combined"]
+    assert len(a["nom_components"])==len(a["ker_twelfths"])==17
+    assert sum(a["nom_components"])==a["nom_sum"]==38
+    assert sum(a["ker_twelfths"])==a["ker_twelfths_sum"]==2234
+    assert divmod(288*a["nom_sum"]+a["ker_twelfths_sum"],288)==(a["normalized_nom"],a["normalized_ker_twelfths"])==(45,218)
+    for x in (b,c):
+        assert sum(x["nom_components"])==x["nom_sum"] and sum(x["ker_components"])==x["ker_sum"]
+        assert divmod(24*x["nom_sum"]+x["ker_sum"],24)==(x["normalized_nom"],x["normalized_ker"])
+    assert (b["normalized_nom"],b["normalized_ker"],c["normalized_nom"],c["normalized_ker"])==(32,8,3,8)
+    assert b["normalized_nom"]+c["normalized_nom"]==d["nom"]==35 and b["normalized_ker"]+c["normalized_ker"]==d["ker"]==16
+    assert d["nom"]+d["service_nom"]==d["with_service_nom"]==47 and d["ker"]==d["with_service_ker"]
+    assert (d["collected_nom"],d["collected_ker_twelfths"])==(a["normalized_nom"],a["normalized_ker_twelfths"])
+    assert divmod(288*d["with_service_nom"]+12*d["with_service_ker"]-288*d["collected_nom"]-d["collected_ker_twelfths"],288)==(d["remainder_nom"],d["remainder_ker_twelfths"])==(1,262)
+    assert d["remainder_nom"]+d["extra_lines28_29_nom"]==d["conditional_if_added_remainder_nom"]==3
+    assert all(v is None for k,v in m.items() if k.startswith("actual_")) and len({r["id"] for r in p["lane_status"]})==8
+    print("R45: exact normalization of guild/public/canal groups, recorded collection and balance, separate scope and eight lanes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -824,3 +845,4 @@ if __name__=="__main__":
     verify_r40()
     verify_visual_r41()
     verify_r42()
+    verify_r45()

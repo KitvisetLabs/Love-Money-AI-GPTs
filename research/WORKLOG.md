@@ -93,3 +93,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [R43 LM027 retrieval-quality hold](../datasets/drive-import/RETRIEVAL_QUALITY.md): 1,279/5,280 known defective raw rows blocked; 4,001 remaining unverified, manual original page exceptions empty; all eight lanes apply gate.
 
 - R44: mixed format page, paragraph, sheet-row locator checks; source status checked before every route, historical instructions as data, no raw output; LM027 hold unchanged.
+
+- [R45 Aphrodito public taxes, craft groups and canal charges](LM-HIST-REL-R45.md): exact 24-unit normalization, collection and remainder, date/label/scope variants and eight lanes.

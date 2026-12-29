@@ -1,0 +1,246 @@
+{
+  "packet": "LM-HIST-REL-R45",
+  "input": "0a0a52dd671dd88ebde987283cd973dbc6171801",
+  "sources": [
+    {
+      "id": "PHAMB56",
+      "url": "https://papyri.info/current/37265",
+      "creator": "Paul M. Meyer (1913); Duke Databank of Documentary Papyri; HGV and Trismegistos",
+      "version": "P.Hamb. 1 56, DDbDP/TM 37265, current edition accessed 2026-12-29; BL V 40 and XII 82 apparatus",
+      "rights": "DDbDP text and HGV metadata CC BY 3.0; manuscript image rights separate. Numeric transcription and original analysis only."
+    }
+  ],
+  "rows": [
+    {
+      "id": "R45-1",
+      "source": "PHAMB56",
+      "locator": "HGV/TM metadata",
+      "observation": "Aphrodito, village monetary tax accounts; HGV late 6th/early 7th century range 576–625 CE, TM 575 CE; preserve date difference",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R45-2",
+      "source": "PHAMB56",
+      "locator": "col5 lines1–19",
+      "observation": "Craft associations grouped, several repeated categories, crossed-out line18a not added; nominal individual amounts",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R45-3",
+      "source": "PHAMB56",
+      "locator": "col5 line20",
+      "observation": "38 nomismata plus 186 1/6 keratia, normalized 45 nomismata 18 1/6 keratia",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R45-4",
+      "source": "PHAMB56",
+      "locator": "col6 lines1–14",
+      "observation": "Different public-tax group subtotal: 26 nomismata 152 keratia normalizes to 32 nomismata 8 keratia",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R45-5",
+      "source": "PHAMB56",
+      "locator": "col6 lines15–23",
+      "observation": "Canal customary charge group: 1 nomisma 56 keratia normalizes to 3 nomismata 8 keratia",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R45-6",
+      "source": "PHAMB56",
+      "locator": "col6 lines24–27",
+      "observation": "35 nomismata 16 keratia combined, add 12 from public-service group; 45 nomismata 18 1/6 keratia recorded collected, remainder 1 nomisma 21 5/6 keratia",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R45-7",
+      "source": "PHAMB56",
+      "locator": "col6 lines10,20 and col6 lines28–29",
+      "observation": "Gravedigger occupational entries 19 and 7 keratia respectively scoped public/canal; separate additional lines 28–29 1 nomisma each, do not silently include in earlier balance",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R45-8",
+      "source": "PHAMB56",
+      "locator": "col1 line1 / col2 line1 apparatus; col5/6 occupations",
+      "observation": "BL correction page terminology versus earlier salary reading; funerary occupation alone not proof of temple revenue or religious motive",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "units": "twelfths of keration; displayed conversion 24 keratia per nomisma, no modern conversion",
+    "col5": {
+      "nom_components": [
+        9,
+        2,
+        2,
+        0,
+        1,
+        1,
+        3,
+        1,
+        1,
+        0,
+        2,
+        4,
+        2,
+        0,
+        0,
+        9,
+        1
+      ],
+      "ker_twelfths": [
+        0,
+        12,
+        144,
+        252,
+        84,
+        24,
+        120,
+        114,
+        96,
+        144,
+        180,
+        90,
+        183,
+        252,
+        120,
+        252,
+        167
+      ],
+      "nom_sum": 38,
+      "ker_twelfths_sum": 2234,
+      "normalized_nom": 45,
+      "normalized_ker_twelfths": 218
+    },
+    "col6_public": {
+      "nom_components": [
+        11,
+        9,
+        2,
+        1,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ker_components": [
+        16,
+        0,
+        16,
+        16,
+        12,
+        18,
+        21,
+        19,
+        21,
+        6,
+        7
+      ],
+      "nom_sum": 26,
+      "ker_sum": 152,
+      "normalized_nom": 32,
+      "normalized_ker": 8
+    },
+    "col6_canal": {
+      "nom_components": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "ker_components": [
+        20,
+        6,
+        7,
+        7,
+        10,
+        6
+      ],
+      "nom_sum": 1,
+      "ker_sum": 56,
+      "normalized_nom": 3,
+      "normalized_ker": 8
+    },
+    "combined": {
+      "nom": 35,
+      "ker": 16,
+      "service_nom": 12,
+      "with_service_nom": 47,
+      "with_service_ker": 16,
+      "collected_nom": 45,
+      "collected_ker_twelfths": 218,
+      "remainder_nom": 1,
+      "remainder_ker_twelfths": 262,
+      "extra_lines28_29_nom": 2,
+      "conditional_if_added_remainder_nom": 3
+    },
+    "actual_tax_rate": null,
+    "actual_assessment_base": null,
+    "actual_independent_transfer": null,
+    "actual_religious_allocation": null,
+    "actual_per_person_burden": null
+  },
+  "method": "Document scope and exact monetary-unit arithmetic, compare earlier labels and contemporary date resolution; non-harm and alternative interpretation, no historical Buddhist influence.",
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_APHRODITO_TAX_ROLE_AND_RECONCILIATION",
+      "next_action": "Check original papyrus and date variant.",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_APHRODITO_TAX_ROLE_AND_RECONCILIATION",
+      "next_action": "Trace receiver and subsequent transfer.",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_APHRODITO_TAX_ROLE_AND_RECONCILIATION",
+      "next_action": "Distinct craft group categories and possible shared obligations, no per-person inference.",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_APHRODITO_TAX_ROLE_AND_RECONCILIATION",
+      "next_action": "Compare actual church account separately; funerary occupation insufficient.",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_APHRODITO_TAX_ROLE_AND_RECONCILIATION",
+      "next_action": "Test local nominal conversions and separate column scopes.",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_APHRODITO_TAX_ROLE_AND_RECONCILIATION",
+      "next_action": "Source edition and uncertain entities; LM027 hold remains.",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_APHRODITO_TAX_ROLE_AND_RECONCILIATION",
+      "next_action": "No supernatural or punitive spiritual interpretation.",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_APHRODITO_TAX_ROLE_AND_RECONCILIATION",
+      "next_action": "Compare independent public accountability records.",
+      "next": "Independent contemporary records and rights"
+    }
+  ],
+  "limits": [
+    "No actual tax rate, wage, individual liability, modern valuation or religious allocation",
+    "No double count repeated guild figures",
+    "LM027 raw held; all residual candidate sources require independent checks"
+  ]
+}
