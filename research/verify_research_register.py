@@ -1592,6 +1592,32 @@ def verify_r80():
     assert sum(map(F,nums("LOND1563",1,13)))==F(c["twelfths"],12)+F(c["thirds"],3)==F(*c["visible"]) and sum(map(F,nums("LOND1563",27,27)))==F(*c["terminal"]) and c["same_account_scope"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R80: three bilingual accounts, source-digit fractions and distinct authorization/scope.")
+def verify_r81():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R81.json").read_text(encoding="utf-8")); m=p["model"]; a=m["sixths"]; b=m["commodities"]; c=m["hold"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert F(a["n"],6)==F(*a["visible"]) and F(a["n"]-a["uncertain"],6)==F(*a["without_uncertain"])
+    assert F(*b["oil"])/b["measure"]/(F(*b["vinegar"])/b["measure"])==b["ratio"]==4 and F(*b["declared"])==F(301,2) and b["receipt_received"] is None
+    assert not c["transcribed"] and c["amount"] is None and "<lb " not in documents["LOND1574"].split("<text>")[1]
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R81: partial amounts and dated witness clauses, untranscribed edition held.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -1672,3 +1698,4 @@ if __name__=="__main__":
     verify_r78()
     verify_r79()
     verify_r80()
+    verify_r81()

@@ -190,3 +190,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R80 bilingual village ledger scope](LM-HIST-REL-R80.md): three original accounts and formal order vs settlement.
 
 - [Cross-project integration R16](integration/CROSS_PROJECT_INTEGRATION_R16.md) — 30 exact artifacts, source-specific capacity bounds and citation handoff.
+
+- [R81 scribal agency and receipt scope](LM-HIST-REL-R81.md): actual partial numerals, bilingual roles, blocked untranscribed edition.
