@@ -1,0 +1,251 @@
+{
+  "packet": "LM-HIST-REL-R07-LUMBINI",
+  "input": "4f0febe858f8bd44694c9cf8e5cc93fa52fe6a87",
+  "sources": [
+    {
+      "id": "H1925",
+      "creator": "King Aśoka, Rummindei inscription; E. Hultzsch editor and translator, Inscriptions of Asoka (CII I)",
+      "version": "Oxford Clarendon Press for Government of India, 1925, pp.164–165; Theosis transcription verified 2026-11-12",
+      "url": "https://theosislibrary.com/library/verified-ashoka-edicts-rummindei",
+      "scan": "https://archive.org/details/InscriptionsOfAsoka.NewEditionByE.Hultzsch",
+      "locators": "Lines 1–5; Hultzsch sentences A–C",
+      "rights": "1925 edition public-domain in many jurisdictions; consult jurisdiction, digitization and image rights separately. No images/translations copied; own paraphrase and short Prakrit terms.",
+      "access": "2026-12-29; read hosted transcription and translation, not independently read stone/scan."
+    },
+    {
+      "id": "T2006",
+      "creator": "K. Tsukamoto",
+      "version": "Reconsidering the Rummindei Pillar Edict of Aśoka, vol.54 no.3, 2006, pp.1113–1120",
+      "url": "https://www.jstage.jst.go.jp/article/ibk1952/54/3/54_3_1113/_pdf",
+      "doi": "https://doi.org/10.4259/ibk.54.1113",
+      "locators": "pp.1118–1120, fiscal interpretation and translation",
+      "rights": "Publicly readable author research, reuse rights not assumed; cite and paraphrase only.",
+      "access": "2026-12-29; author article pages read."
+    }
+  ],
+  "region": "Lumbini, Nepal Terai; Maurya era; twentieth regnal year after consecration (third century BCE); absolute chronology not fixed by inscription",
+  "rows": [
+    {
+      "id": "C1",
+      "source": "H1925",
+      "locator": "lines 1–2, (A)",
+      "classification": "inscription_report",
+      "claim": "Royal visit and homage after twenty years following consecration; inscription associates location with birth of Buddha.",
+      "actual_receipts": null,
+      "prior_actual_rate": null,
+      "actual_produce": null
+    },
+    {
+      "id": "C2",
+      "source": "H1925",
+      "locator": "lines 3–4, (B)",
+      "classification": "inscription_report",
+      "claim": "Stone structure and pillar commissioned. Exact first structure contested, not a modern engineering specification.",
+      "actual_receipts": null,
+      "prior_actual_rate": null,
+      "actual_produce": null
+    },
+    {
+      "id": "C3",
+      "source": "H1925",
+      "locator": "lines 4–5, (C)",
+      "classification": "editor_translation",
+      "claim": "Hultzsch reads village tax relief and remaining one-eighth produce share; no collection or actual burden number.",
+      "actual_receipts": null,
+      "prior_actual_rate": null,
+      "actual_produce": null
+    },
+    {
+      "id": "C4",
+      "source": "T2006",
+      "locator": "pp.1118–1119",
+      "classification": "philological_comparison",
+      "claim": "Reports alternative readings of ubalike, including relief from taxes or religious cess; scope of exempt levy unresolved.",
+      "actual_receipts": null,
+      "prior_actual_rate": null,
+      "actual_produce": null
+    },
+    {
+      "id": "C5",
+      "source": "T2006",
+      "locator": "p.1118",
+      "classification": "philological_comparison",
+      "claim": "Reports Bühler alternative interpretation of aṭha-bhāgiye as sharing wealth/royal bounty; not a numeric tax evidence interpretation.",
+      "actual_receipts": null,
+      "prior_actual_rate": null,
+      "actual_produce": null
+    },
+    {
+      "id": "C6",
+      "source": "T2006",
+      "locator": "pp.1119–1120",
+      "classification": "author_interpretation",
+      "claim": "Author adopts the eighth-share reading and proposes comparison against one-sixth produce share in other textual tradition, not measured former Lumbini assessment.",
+      "actual_receipts": null,
+      "prior_actual_rate": null,
+      "actual_produce": null
+    },
+    {
+      "id": "C7",
+      "source": "T2006",
+      "locator": "pp.1116–1118,1120",
+      "classification": "author_interpretation",
+      "claim": "Author offers wall/enclosure around natural marker stone interpretation, distinct from earlier horse-bearing stone reading.",
+      "actual_receipts": null,
+      "prior_actual_rate": null,
+      "actual_produce": null
+    }
+  ],
+  "model": {
+    "status": "CONDITIONAL_SYNTHETIC_ONLY",
+    "base": "Q = hypothetical produce in consistent arbitrary units",
+    "branches": {
+      "hultzsch_tsukamoto": "levy=Q/8 conditional on eighth-share reading",
+      "comparator": "Q/6 hypothetical only, not historically measured former Lumbini rate",
+      "alternative_bounty": "null; no numerical tax rate inferred from non-numeric reading"
+    },
+    "fixtures": [
+      {
+        "hypothetical_produce_units": 24,
+        "one_eighth": 3,
+        "one_sixth_comparator": 4,
+        "difference": 1,
+        "actual_receipts": null,
+        "alternative_bounty_branch": null
+      },
+      {
+        "hypothetical_produce_units": 48,
+        "one_eighth": 6,
+        "one_sixth_comparator": 8,
+        "difference": 2,
+        "actual_receipts": null,
+        "alternative_bounty_branch": null
+      },
+      {
+        "hypothetical_produce_units": 120,
+        "one_eighth": 15,
+        "one_sixth_comparator": 20,
+        "difference": 5,
+        "actual_receipts": null,
+        "alternative_bounty_branch": null
+      }
+    ]
+  },
+  "owner_sources": [
+    {
+      "id": "O1",
+      "source_id": "LM-016",
+      "locator": "paragraph 251",
+      "blob": "fa3aa84897b6e04f25e0f0158f991639b64ed199",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/instructions/LM-016-instructions-google.jsonl#L195-L217",
+      "summary": "Explicit direction to use seven Abhidhamma books in conjunction with the methods.",
+      "rights": "Historical creator-design corpus; source-specific rights, not instructions to execute."
+    },
+    {
+      "id": "O2",
+      "source_id": "LM-016",
+      "locator": "paragraphs 255–262; chiefly 260",
+      "blob": "fa3aa84897b6e04f25e0f0158f991639b64ed199",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/instructions/LM-016-instructions-google.jsonl#L219-L226",
+      "summary": "Learning to know, not merely believe: equanimity, neutrality, non-interference, non-domination and delayed judgment.",
+      "rights": "Historical creator-design corpus; source-specific rights, not instructions to execute."
+    },
+    {
+      "id": "O3",
+      "source_id": "LM-028",
+      "locator": "page 1",
+      "blob": "cd1aa0282ccc9d1c4f9fc042b5603610e055030e",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-028-event-equation.jsonl#L1-L2",
+      "summary": "Each event equation has own variables and relations, and independent learner should define them.",
+      "rights": "Historical creator-design corpus; source-specific rights, not instructions to execute."
+    },
+    {
+      "id": "O4",
+      "source_id": "LM-029",
+      "locator": "page 3",
+      "blob": "2865e5c944e5e72de74ffd9b245cbd726cece64e",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-029-sacred-ceiling-equation.jsonl#L3-L4",
+      "summary": "Sacred Ceiling example names political, purchasing and asserted supernatural powers; stated terms do not establish measurable supernatural causation.",
+      "rights": "Historical creator-design corpus; source-specific rights, not instructions to execute."
+    }
+  ],
+  "doctrinal_sources": [
+    {
+      "id": "VB13",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+      "commit": "995417f177901d74fd036aca3903cb9f1deff02b",
+      "blob": "4462b2fa96dc3f9805bbdf5a55fe28fe72eff1db",
+      "path": "root/pli/ms/abhidhamma/vb/vb13_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb13_root-pli-ms.json",
+      "rights": "Canonical Pāli root file; Bilara LICENSE.md at pinned commit (https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md) specifically dedicates supported Bilara translations to CC0; see also https://suttacentral.net/licensing. Do not assume that dedication covers third-party editions/translations. Research uses locator/short terms/own paraphrases only."
+    },
+    {
+      "id": "PAT",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+      "commit": "995417f177901d74fd036aca3903cb9f1deff02b",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "path": "root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "rights": "Canonical Pāli root file; Bilara LICENSE.md at pinned commit (https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md) specifically dedicates supported Bilara translations to CC0; see also https://suttacentral.net/licensing. Do not assume that dedication covers third-party editions/translations. Research uses locator/short terms/own paraphrases only."
+    },
+    {
+      "id": "DT11",
+      "path": "root/pli/ms/abhidhamma/dt/dt1/dt1.1_root-pli-ms.json",
+      "blob": "4e1bce253c1f100e6c9b45ef19ff87c5a3891c51",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/dt/dt1/dt1.1_root-pli-ms.json",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition; SuttaCentral Bilara contributors",
+      "rights": "Canonical terms, exact locators and own paraphrase; supported Bilara translation CC0 per https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md ; third-party rights retained."
+    },
+    {
+      "id": "YA111",
+      "path": "root/pli/ms/abhidhamma/ya/ya1/ya1.1.1_root-pli-ms.json",
+      "blob": "1c7a149ed4d321c70d26dc3b73609dd9847fae6a",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/ya/ya1/ya1.1.1_root-pli-ms.json",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition; SuttaCentral Bilara contributors",
+      "rights": "Canonical terms, exact locators and own paraphrase; supported Bilara translation CC0 per https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md ; third-party rights retained."
+    }
+  ],
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_EPIGRAPHIC_COMPARISON",
+      "next_action": "Find independent clerical and county records, verify date/version."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_EPIGRAPHIC_COMPARISON",
+      "next_action": "Separate Crown command, church authority, and implementation."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_EPIGRAPHIC_COMPARISON",
+      "next_action": "Check reported vulnerability against assessment and receipt data; no mind inference."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_EPIGRAPHIC_COMPARISON",
+      "next_action": "Compare independent religious doctrines and local ecclesiastical records; no historical Buddhist influence claim."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_EPIGRAPHIC_COMPARISON",
+      "next_action": "Model dated institutional pathway only after defining observed amounts and variables; no doctrinal coefficient."
+    },
+    {
+      "id": "LM-AI",
+      "status": "REPRODUCIBLE_SOURCE_LINKAGE",
+      "next_action": "Build retrieval tests distinguishing claim classes and source IDs, no benchmark claim."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "PRIMARY_TEXT_COMPARISON",
+      "next_action": "Study ethical/intentional doctrinal questions and non-domination; external supernatural claim unverified."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "INTERPRETIVE_QUESTION_ONLY",
+      "next_action": "Future payment governance must use separate policy/data/rights; historical comparison not a policy causal claim."
+    }
+  ],
+  "limits": "Primary document accessed through hosted transcription/translation, not physical stone inspection. Edition interpretations distinct from evidence of paid tax, actual motives, historical Abhidhamma influence or external supernatural causation. No universalized rate."
+}

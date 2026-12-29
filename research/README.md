@@ -11,3 +11,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 [R05 1297–1306](LM-HIST-REL-R05.md) · [register](datasets/LM-HIST-REL-R05.json): new royal consent, enforcement and papal revocation primary records, seven scoped claims. Compare implementation records next.
 
 [R06 1295–1297 disputed tax consent](LM-HIST-POL-R06.md) · [register](datasets/LM-HIST-POL-R06.json): three new primary documents, seven coded rows; classify documentary conflict without inferring actual consent.
+
+[R07 Lumbini fiscal inscription](LM-HIST-REL-R07.md) · [register](datasets/LM-HIST-REL-R07.json): ancient South Asian fiscal/religious primary inscription, competing readings and conditional 1/8 produce arithmetic, no realized tax inferred.

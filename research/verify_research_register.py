@@ -121,6 +121,22 @@ def verify_r06():
     assert len({r["id"] for r in p["lane_status"]}) == 8
     print("R06: 3 primary source IDs, 7 rows, 4 coding fixtures, 2 distinct dated events, 8 lanes. Actual consent and receipts unknown.")
 
+def verify_r07():
+    p = json.loads((DATA / "LM-HIST-REL-R07.json").read_text(encoding="utf-8"))
+    assert len({r["id"] for r in p["sources"]}) == 2
+    assert len({r["id"] for r in p["rows"]}) == 7
+    assert {r["source"] for r in p["rows"]} == {r["id"] for r in p["sources"]}
+    assert all(r[k] is None for r in p["rows"] for k in ("actual_receipts","prior_actual_rate","actual_produce"))
+    m = p["model"]
+    assert m["status"] == "CONDITIONAL_SYNTHETIC_ONLY" and len(m["fixtures"]) == 3
+    for r in m["fixtures"]:
+        assert r["one_eighth"] * 8 == r["hypothetical_produce_units"]
+        assert r["one_sixth_comparator"] * 6 == r["hypothetical_produce_units"]
+        assert r["difference"] == r["one_sixth_comparator"] - r["one_eighth"]
+        assert r["actual_receipts"] is None and r["alternative_bounty_branch"] is None
+    assert len({r["id"] for r in p["lane_status"]}) == 8
+    print("R07: one inscribed primary record and one scholarly re-reading, seven located claims, three conditional arithmetic fixtures, eight lanes. No actual fiscal receipts.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -128,3 +144,4 @@ if __name__=="__main__":
     verify_r04()
     verify_r05()
     verify_r06()
+    verify_r07()
