@@ -156,3 +156,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [R67 temple allowance disputes and bank report](LM-HIST-REL-R67.md): four exact primary XMLs; possible duplicate principal and unresolved residual, all eight lanes.
 
 - [R68 repayment base disagreement and loan rate scope](LM-HIST-REL-R68.md): four exact historical sources, 300/356 discrepancy, no implied balance; all eight lanes.
+
+- 2026-12-29 ICT: Research owner Kanutsanan Pongpanna; R10 records 27 exact artifacts, 11 repositories and new shared-weight and scalarization counterexamples.

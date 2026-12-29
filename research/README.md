@@ -152,3 +152,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R67 temple allowance disputes and bank report](LM-HIST-REL-R67.md): four exact primary XMLs; possible duplicate principal and unresolved residual, all eight lanes.
 
 - [R68 repayment base disagreement and loan rate scope](LM-HIST-REL-R68.md): four exact historical sources, 300/356 discrepancy, no implied balance; all eight lanes.
+
+- [Cross-project integration R10](integration/CROSS_PROJECT_INTEGRATION_R10.md) — 27 exact artifacts and shared weighting/metric controls.

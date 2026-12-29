@@ -50,3 +50,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [Cross-project integration R08](research/integration/CROSS_PROJECT_INTEGRATION_R08.md): independent freshness, shared witnesses and joint uncertainty.
 
 - [Cross-project integration R09](research/integration/CROSS_PROJECT_INTEGRATION_R09.md): independent anchors and common normalization counterexamples.
+
+- [Cross-project integration R10](research/integration/CROSS_PROJECT_INTEGRATION_R10.md): independent current evidence and incompatible common year weights.
