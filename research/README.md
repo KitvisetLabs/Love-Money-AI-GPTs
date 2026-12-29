@@ -226,3 +226,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R91 local ledger corrections and denomination carry](LM-HIST-REL-R91.md): four distinct documentary parts and source-bound unit vectors.
 
 - [R22 cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R22.md) — 11 repos, 27 exact source artifacts.
+
+- [R92 interim receipts versus public bank endpoint](LM-HIST-REL-R92.md): four new original records and distinct obligation/receipt states.

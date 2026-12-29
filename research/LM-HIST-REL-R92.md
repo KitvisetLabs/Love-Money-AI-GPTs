@@ -1,0 +1,12 @@
+# LM HIST REL R92: interim receipts versus public bank endpoint
+
+- [HAMB42 TM 11388](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/11/11388.xml) — DDbDP contributors, exact edition/date in TEI; DDbDP TEI CC BY 3.0 exact URI; original analysis.
+- [HAMB44 TM 11390](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/11/11390.xml) — DDbDP contributors, exact edition/date in TEI; DDbDP TEI CC BY 3.0 exact URI; original analysis.
+- [HAMB45 TM 11391](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/11/11391.xml) — DDbDP contributors, exact edition/date in TEI; DDbDP TEI CC BY 3.0 exact URI; original analysis.
+- [IFAO34B TM 11503](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/11/11503.xml) — DDbDP contributors, exact edition/date in TEI; DDbDP TEI CC BY 3.0 exact URI; original analysis.
+
+Three Roman-period intermediary tax documents from different villages and years. HAMB42 lines5–9 states80 drachmas (pasture/sheep tax, year22), with future public-bank transfer and official receipt delivery. HAMB44 lines5–8 states12 (goods tax, year23), explicit future public-bank transfer and official receipt. HAMB45 lines6–9 states32 (tax year22), but public bank transfer phrase supplied by editor; official receipt vocabulary retained. Earlier named payer appears similar, but identity/assessment match not independently proved. Face sum124 conditional only for comparison, not annual obligation or aggregated settlement. 
+
+IFAO34B lines3–8 describes public bank payment and accounting period year21 for a crown tax relating to year20; amount lacuna. A textual bank receipt differs from intermediaries' future promises; cannot match this document to above events or substitute missing amount. Counterexample: written promise, delivered receipt and actual clearing represent different evidence states; absence of independent final proof not fraud or zero. 
+
+Abhidhamma method compares known conditions and absent endpoint, revise on independent proof, non-harm; LM028 event-specific equations and LM029 symbolic hypothesis not actual transfer or spiritual authority. All eight lanes in [structured record](datasets/LM-HIST-REL-R92.json). Verify `python3 research/verify_research_register.py`. Next actual matching bank record and source-specific date/property scope. No current payment instructions.

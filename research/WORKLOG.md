@@ -233,3 +233,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 
 ## 2026-12-29 22:40 ICT — R22
 - [Integration](integration/CROSS_PROJECT_INTEGRATION_R22.md): 27 exact artifacts and finite inventory bound, qualified results only.
+
+- [R92 interim receipts versus public bank endpoint](LM-HIST-REL-R92.md): four new original records and distinct obligation/receipt states.

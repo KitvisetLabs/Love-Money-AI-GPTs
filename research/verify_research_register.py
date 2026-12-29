@@ -1885,6 +1885,31 @@ def verify_r91():
     assert d["prior"]==8 and d["retained"]==4 and d["actual_payment"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R91: ledger local vectors and explicit erasures/conditional denomination carry.")
+def verify_r92():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R92.json").read_text(encoding="utf-8")); m=p["model"]; a=m["interim"]; b=m["bank"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert sum(a["amounts"])==a["conditional_face_sum"]==124 and a["assessment_years"]==[22,23,22] and a["bank_final"]==[None,None,None] and a["same_tax_scope"] is None
+    assert b["period_year"]==21 and b["assessment_year"]==20 and b["amount"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R92: three intermediate receipts and distinct final bank record with missing amount.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -1976,3 +2001,4 @@ if __name__=="__main__":
     verify_r89()
     verify_r90()
     verify_r91()
+    verify_r92()
