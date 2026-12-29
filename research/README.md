@@ -13,3 +13,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 [R06 1295–1297 disputed tax consent](LM-HIST-POL-R06.md) · [register](datasets/LM-HIST-POL-R06.json): three new primary documents, seven coded rows; classify documentary conflict without inferring actual consent.
 
 [R07 Lumbini fiscal inscription](LM-HIST-REL-R07.md) · [register](datasets/LM-HIST-REL-R07.json): ancient South Asian fiscal/religious primary inscription, competing readings and conditional 1/8 produce arithmetic, no realized tax inferred.
+
+[R08 Old Babylonian agricultural credit](LM-HIST-POL-R08.md) · [register](datasets/LM-HIST-POL-R08.json): King/Harper clauses and Louvre inventory, nine claims, six conditional fixtures, eight lanes.

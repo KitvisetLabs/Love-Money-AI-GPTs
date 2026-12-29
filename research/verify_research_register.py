@@ -137,6 +137,26 @@ def verify_r07():
     assert len({r["id"] for r in p["lane_status"]}) == 8
     print("R07: one inscribed primary record and one scholarly re-reading, seven located claims, three conditional arithmetic fixtures, eight lanes. No actual fiscal receipts.")
 
+def verify_r08():
+    p = json.loads((DATA / "LM-HIST-POL-R08.json").read_text(encoding="utf-8"))
+    assert len({r["id"] for r in p["sources"]}) == 3
+    assert len({r["id"] for r in p["rows"]}) == 9
+    assert {r["source"] for r in p["rows"]} == {r["id"] for r in p["sources"]}
+    assert all(r["actual_payment"] is None and r["actual_enforcement"] is None for r in p["rows"])
+    m = p["models"]
+    assert m["status"] == "CONDITIONAL_SYNTHETIC_ONLY"
+    assert len(m["share"]) == 4
+    for r in m["share"]:
+        assert r["den"] in (2,3) and r["owner"] * r["den"] == r["yield"]
+        assert r["owner"] + r["cultivator"] == r["yield"] and r["actual_paid"] is None
+    assert {r["qualifying_loss"] for r in m["relief_harper"]} == {True,False}
+    for r in m["relief_harper"]:
+        expected = 0 if r["qualifying_loss"] else None
+        assert r["grain_return_due_for_year"] == r["interest_due_for_year"] == expected
+        assert r["principal_forgiven"] is None and r["actual_paid"] is None
+    assert len({r["id"] for r in p["lane_status"]}) == 8
+    print("R08: 3 source IDs, 9 claims, 4 share fixtures, 2 legal branches, 8 lanes; no actual payments.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -145,3 +165,4 @@ if __name__=="__main__":
     verify_r05()
     verify_r06()
     verify_r07()
+    verify_r08()

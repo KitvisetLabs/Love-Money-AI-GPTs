@@ -17,3 +17,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 2026-12-29 — [LM-HIST-POL-R06](LM-HIST-POL-R06.md) adds three primary records and two-event four-state consent coding, with unknown actual receipts and consent; source-specific comparison, not historical Buddhist influence. Next original assent writ, parliamentary and county rolls.
 
 2026-12-29 — [LM-HIST-REL-R07](LM-HIST-REL-R07.md), distinct Maurya-era case. Seven located claims spanning 1925 edition and 2006 scholarly re-reading, three conditional arithmetic cases and alternative nonnumeric reading; all eight lanes explicit. Next independent scan/plate collation and payment/produce records.
+
+2026-12-29 — [LM-HIST-POL-R08](LM-HIST-POL-R08.md), new region/era; nine source-linked claims, translation variation, four synthetic share and two legally conditioned branches, no actual payments. Next direct dated contracts/payment records and original Akkadian check.

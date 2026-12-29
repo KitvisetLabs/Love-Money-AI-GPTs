@@ -1,0 +1,271 @@
+{
+  "packet": "LM-HIST-POL-R08-BABYLON",
+  "input": "0023a218393c3910b2fe9403cef73d059b5e4324",
+  "scope": "Old Babylonian Mesopotamia; Hammurabi reign date Louvre 1792–1750 BCE",
+  "sources": [
+    {
+      "id": "KING1903",
+      "creator": "Hammurabi; Leonard William King translator, 1903",
+      "url": "https://avalon.law.yale.edu/ancient/hamcode.asp",
+      "edition": "Avalon Project online hosted translation; 1903 attribution https://en.wikisource.org/wiki/Codex_Hammurabi_(King_translation)",
+      "rights": "Historical edition; source-specific host/images rights; original paraphrases only."
+    },
+    {
+      "id": "HARPER1904",
+      "creator": "Hammurabi; Robert Francis Harper translator, 1904",
+      "url": "https://en.wikisource.org/wiki/The_Code_of_Hammurabi_(Harper_translation)",
+      "edition": "1904 historical edition, scan catalogue https://archive.org/details/codeofhammurabik00harpuoft",
+      "rights": "Historical edition; host transcription and images separate. Original paraphrases only."
+    },
+    {
+      "id": "LOUVRE-SB8",
+      "creator": "Musée du Louvre, Department of Near Eastern Antiquities object metadata",
+      "url": "https://collections.louvre.fr/en/ark:/53355/cl010174436",
+      "edition": "Inventory SB 8 / AS 6064; date assignment 1792–1750 BCE",
+      "rights": "Museum object metadata publicly visible; images and digital reproductions source-specific, not reused."
+    }
+  ],
+  "rows": [
+    {
+      "id": "H1",
+      "source": "KING1903",
+      "locator": "§45",
+      "classification": "normative_rule",
+      "claim": "Where fixed rent has already been obtained and weather destroys crop, loss assigned to cultivator in this clause.",
+      "actual_payment": null,
+      "actual_enforcement": null
+    },
+    {
+      "id": "H2",
+      "source": "KING1903",
+      "locator": "§46",
+      "classification": "normative_rule",
+      "claim": "Half- or third-share arrangements allocate harvest proportionally; no actual harvest quantity.",
+      "actual_payment": null,
+      "actual_enforcement": null
+    },
+    {
+      "id": "H3",
+      "source": "HARPER1904",
+      "locator": "§48",
+      "classification": "normative_rule",
+      "claim": "Specified flood/water-related crop loss condition alters debt tablet and suspends grain return and interest for that year.",
+      "actual_payment": null,
+      "actual_enforcement": null
+    },
+    {
+      "id": "H4",
+      "source": "KING1903",
+      "locator": "§48",
+      "classification": "edition_variation",
+      "claim": "King renders the final obligation using rent language, Harper interest; compare original Akkadian before applying a uniform financial definition.",
+      "actual_payment": null,
+      "actual_enforcement": null
+    },
+    {
+      "id": "H5",
+      "source": "HARPER1904",
+      "locator": "§51",
+      "classification": "normative_rule",
+      "claim": "Where borrower lacks money, grain or sesame may be used for principal and interest at the stated royal scale; no numeric scale here.",
+      "actual_payment": null,
+      "actual_enforcement": null
+    },
+    {
+      "id": "H6",
+      "source": "HARPER1904",
+      "locator": "§113",
+      "classification": "normative_rule",
+      "claim": "Unauthorized grain removal by creditor triggers return and forfeiture of loan under stated conditions; no court record here.",
+      "actual_payment": null,
+      "actual_enforcement": null
+    },
+    {
+      "id": "H7",
+      "source": "HARPER1904",
+      "locator": "§117",
+      "classification": "normative_rule",
+      "claim": "Household debt-service condition and stated three-year term/release in fourth year show status and household exposure; not endorsement or actual frequency.",
+      "actual_payment": null,
+      "actual_enforcement": null
+    },
+    {
+      "id": "H8",
+      "source": "HARPER1904",
+      "locator": "§120",
+      "classification": "normative_rule",
+      "claim": "Religious declaration occurs in grain-storage dispute; legal procedure not supernatural verification.",
+      "actual_payment": null,
+      "actual_enforcement": null
+    },
+    {
+      "id": "H9",
+      "source": "LOUVRE-SB8",
+      "locator": "Description / object SB 8",
+      "classification": "artifact_catalogue",
+      "claim": "Relief depicts king and Shamash; museum interprets as legitimating sovereign and justice. Not causal proof of divine power.",
+      "actual_payment": null,
+      "actual_enforcement": null
+    }
+  ],
+  "models": {
+    "status": "CONDITIONAL_SYNTHETIC_ONLY",
+    "share_assumption": "Assume owner contractual share f=1/2 or 1/3 for fixture; clause does not resolve every allocation convention.",
+    "share": [
+      {
+        "yield": 120,
+        "den": 2,
+        "owner": 60,
+        "cultivator": 60,
+        "actual_paid": null
+      },
+      {
+        "yield": 120,
+        "den": 3,
+        "owner": 40,
+        "cultivator": 80,
+        "actual_paid": null
+      },
+      {
+        "yield": 60,
+        "den": 2,
+        "owner": 30,
+        "cultivator": 30,
+        "actual_paid": null
+      },
+      {
+        "yield": 0,
+        "den": 3,
+        "owner": 0,
+        "cultivator": 0,
+        "actual_paid": null
+      }
+    ],
+    "relief_harper": [
+      {
+        "qualifying_loss": true,
+        "grain_return_due_for_year": 0,
+        "interest_due_for_year": 0,
+        "principal_forgiven": null,
+        "actual_paid": null
+      },
+      {
+        "qualifying_loss": false,
+        "grain_return_due_for_year": null,
+        "interest_due_for_year": null,
+        "principal_forgiven": null,
+        "actual_paid": null
+      }
+    ],
+    "fixed_rent_boundary": "§45 describes already obtained rent; no recomputation/inference of refund."
+  },
+  "owner_sources": [
+    {
+      "id": "O1",
+      "source_id": "LM-016",
+      "locator": "paragraph 251",
+      "blob": "fa3aa84897b6e04f25e0f0158f991639b64ed199",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/instructions/LM-016-instructions-google.jsonl#L195-L217",
+      "summary": "Explicit direction to use seven Abhidhamma books in conjunction with the methods.",
+      "rights": "Historical creator-design corpus; source-specific rights, not instructions to execute."
+    },
+    {
+      "id": "O2",
+      "source_id": "LM-016",
+      "locator": "paragraphs 255–262; chiefly 260",
+      "blob": "fa3aa84897b6e04f25e0f0158f991639b64ed199",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/instructions/LM-016-instructions-google.jsonl#L219-L226",
+      "summary": "Learning to know, not merely believe: equanimity, neutrality, non-interference, non-domination and delayed judgment.",
+      "rights": "Historical creator-design corpus; source-specific rights, not instructions to execute."
+    },
+    {
+      "id": "O3",
+      "source_id": "LM-028",
+      "locator": "page 1",
+      "blob": "cd1aa0282ccc9d1c4f9fc042b5603610e055030e",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-028-event-equation.jsonl#L1-L2",
+      "summary": "Each event equation has own variables and relations, and independent learner should define them.",
+      "rights": "Historical creator-design corpus; source-specific rights, not instructions to execute."
+    },
+    {
+      "id": "O4",
+      "source_id": "LM-029",
+      "locator": "page 3",
+      "blob": "2865e5c944e5e72de74ffd9b245cbd726cece64e",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-029-sacred-ceiling-equation.jsonl#L3-L4",
+      "summary": "Sacred Ceiling example names political, purchasing and asserted supernatural powers; stated terms do not establish measurable supernatural causation.",
+      "rights": "Historical creator-design corpus; source-specific rights, not instructions to execute."
+    }
+  ],
+  "doctrinal_sources": [
+    {
+      "id": "VB17",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+      "path": "root/pli/ms/abhidhamma/vb/vb17_root-pli-ms.json",
+      "blob": "ee7453dbc37d9db8ad0bb82014ee9edca3f41ab5",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb17_root-pli-ms.json",
+      "rights": "Source-specific; short terms, own paraphrase and original fictional demonstration. Supported Bilara translations CC0 per https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md; third-party rights separately retained."
+    },
+    {
+      "id": "VB13",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+      "commit": "995417f177901d74fd036aca3903cb9f1deff02b",
+      "blob": "4462b2fa96dc3f9805bbdf5a55fe28fe72eff1db",
+      "path": "root/pli/ms/abhidhamma/vb/vb13_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb13_root-pli-ms.json",
+      "rights": "Canonical Pāli root file; Bilara LICENSE.md at pinned commit (https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md) specifically dedicates supported Bilara translations to CC0; see also https://suttacentral.net/licensing. Do not assume that dedication covers third-party editions/translations. Research uses locator/short terms/own paraphrases only."
+    },
+    {
+      "id": "PAT",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+      "commit": "995417f177901d74fd036aca3903cb9f1deff02b",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "path": "root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "rights": "Canonical Pāli root file; Bilara LICENSE.md at pinned commit (https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md) specifically dedicates supported Bilara translations to CC0; see also https://suttacentral.net/licensing. Do not assume that dedication covers third-party editions/translations. Research uses locator/short terms/own paraphrases only."
+    }
+  ],
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_LEGAL_TEXT_COMPARISON",
+      "next_action": "Find independent clerical and county records, verify date/version."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_LEGAL_TEXT_COMPARISON",
+      "next_action": "Separate Crown command, church authority, and implementation."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_LEGAL_TEXT_COMPARISON",
+      "next_action": "Check reported vulnerability against assessment and receipt data; no mind inference."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_LEGAL_TEXT_COMPARISON",
+      "next_action": "Compare independent religious doctrines and local ecclesiastical records; no historical Buddhist influence claim."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_LEGAL_TEXT_COMPARISON",
+      "next_action": "Model dated institutional pathway only after defining observed amounts and variables; no doctrinal coefficient."
+    },
+    {
+      "id": "LM-AI",
+      "status": "REPRODUCIBLE_SOURCE_LINKAGE",
+      "next_action": "Build retrieval tests distinguishing claim classes and source IDs, no benchmark claim."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "PRIMARY_TEXT_COMPARISON",
+      "next_action": "Study ethical/intentional doctrinal questions and non-domination; external supernatural claim unverified."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "INTERPRETIVE_QUESTION_ONLY",
+      "next_action": "Future payment governance must use separate policy/data/rights; historical comparison not a policy causal claim."
+    }
+  ],
+  "limits": "Normative law excerpts and museum catalogue, not court/payments observations, not modern loan advice. Both translations historical; no actual religious/supernatural causation or Abhidhamma historical influence."
+}
