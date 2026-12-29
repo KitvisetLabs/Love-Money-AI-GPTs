@@ -1,0 +1,195 @@
+{
+  "packet": "LM-HIST-REL-R28",
+  "input": "49562ca1e23bf909e097778236914b57c7af68f7",
+  "sources": [
+    {
+      "id": "RATION",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=308146",
+      "creator": "James D. Moore, ERC ELEPHANTINE",
+      "version": "Cairo EM JdE 43479 + Berlin B-AM x518g, TAD C3.14, Cowley 24; TM89531, updated 2022-07-29",
+      "rights": "CC BY-NC-SA 4.0 dataset; factual paraphrase only, no transcription/translation/images."
+    },
+    {
+      "id": "JOIN",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=312369",
+      "creator": "James D. Moore, ERC ELEPHANTINE",
+      "version": "Berlin B/AM x518g; NAP 2.2.3; updated 2022-07-29",
+      "rights": "CC BY-NC-SA 4.0 dataset; metadata only, no images."
+    },
+    {
+      "id": "MOORE",
+      "url": "https://dlato.osu.edu/sites/default/files/2026-09/9781646024001.pdf#page=76",
+      "creator": "James D. Moore; Penn State University Press/Eisenbrauns",
+      "version": "Aspects of Judean Life, 2026 DOI 10.1515/9781646024001, p.53 fig.3 and discussion",
+      "rights": "Open access PDF, figure CC BY-NC-ND; rights for text not verified; own paraphrase only, no figure copied."
+    }
+  ],
+  "rows": [
+    {
+      "id": "R28-1",
+      "source": "RATION",
+      "locator": "Collection/metadata; col ii",
+      "claim": "Four main columns, 46 main lines, fragmented Cairo and Berlin. List amounts mostly one ardab with some 1+2 quarters; missing and restored parts retained.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R28-2",
+      "source": "RATION",
+      "locator": "col iii 9–10",
+      "claim": "Total reported 54 persons; restored two persons each one ardab plus 2 quarters; group total 3 ardabs.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R28-3",
+      "source": "RATION",
+      "locator": "col iii 11–12",
+      "claim": "22 persons each one ardab; 30 each two ardabs plus restored two quarters; subtotals 22 and 75.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R28-4",
+      "source": "RATION",
+      "locator": "col iii 13–14",
+      "claim": "Recorded total 100 ardabs; matches subtotals conditional on restored quarter amounts.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R28-5",
+      "source": "RATION",
+      "locator": "col iv 1–11; Dates",
+      "claim": "Separate period expenditure year4 to year5, named Syene/Thebes/Teshetres regions and damaged large quantities; precise calendar date and scope unresolved; catalogue 525–399 BCE range.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R28-6",
+      "source": "JOIN",
+      "locator": "Inventory/Biblio",
+      "claim": "Berlin B-AM x518g listed as fragment, integrated in RATION heading. Do not count as a second independent list or second set of receipts.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R28-7",
+      "source": "MOORE",
+      "locator": "p.53 fig.3 discussion",
+      "claim": "Slash marks possibly task completion/distribution, not confirmed receipt; K possibly silver equivalent vs grain designation, not proven currency conversion.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R28-8",
+      "source": "MOORE",
+      "locator": "p.53 discussion",
+      "claim": "Separate itemized rations, subtotal and period-level notes; variable scribal conventions undermine universal mark meanings.",
+      "actual_independent_settlement": null
+    }
+  ],
+  "ration": {
+    "reported_people": 54,
+    "reported_total_ardabs": 100,
+    "groups": [
+      {
+        "people": 2,
+        "ardabs": 1,
+        "quarters": 2,
+        "reported_subtotal": 3,
+        "restored": true
+      },
+      {
+        "people": 22,
+        "ardabs": 1,
+        "quarters": 0,
+        "reported_subtotal": 22,
+        "restored": false
+      },
+      {
+        "people": 30,
+        "ardabs": 2,
+        "quarters": 2,
+        "reported_subtotal": 75,
+        "restored": true
+      }
+    ],
+    "conditional_quarters_per_ardab": 4,
+    "conditional_weighted_mean": [
+      50,
+      27
+    ],
+    "actual_grain_paid": null,
+    "actual_silver_paid": null,
+    "actual_receipt": null
+  },
+  "period": {
+    "regnal_year_start": 4,
+    "regnal_year_end": 5,
+    "calendar_range_bce": [
+      525,
+      399
+    ],
+    "same_scope_as_group": null,
+    "actual_total": null
+  },
+  "fragment": {
+    "joined_heading": true,
+    "independent_records_count": 1,
+    "physical_join_verified_by_us": false
+  },
+  "method": {
+    "primary": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb8_root-pli-ms.json",
+    "locators": [
+      "vb8:1.2",
+      "vb8:8.8",
+      "vb8:14.7",
+      "vb8:16.7"
+    ],
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara",
+    "rights": "Pinned LICENSE.md CC0 supported translations, separate rights; locators only.",
+    "analogy": [
+      "Prevent mixing itemized ration with annual total",
+      "Check exact restored group sums, revise if alternative unit reading",
+      "Separate hypothesis about slash and currency from recorded quantity",
+      "Preserve uncertain participants and no coercion/identity ranking"
+    ]
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_RATION_REGISTER_RECONCILIATION",
+      "next_action": "Collate restored quantities, B/AM fragment and year range."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_RATION_REGISTER_RECONCILIATION",
+      "next_action": "Compare ration allowance, treasury payments and yearly expenditure separately."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_RATION_REGISTER_RECONCILIATION",
+      "next_action": "Document varied participant grouping; no inferred social worth."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_RATION_REGISTER_RECONCILIATION",
+      "next_action": "Compare regional temple collection/R27 only on established account scope."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_RATION_REGISTER_RECONCILIATION",
+      "next_action": "No barley-to-silver or peras-to-ardab conversion inferred."
+    },
+    {
+      "id": "LM-AI",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Preserve restored brackets, check marks and same-artifact join."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "No supernatural or religious causal attribution."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Independent contemporary ration/finance evidence."
+    }
+  ],
+  "limits": "This compares nominal account subtotals, not actual physical disbursement or status hierarchy. No universal conversion, payer identities or annual total inferred."
+}

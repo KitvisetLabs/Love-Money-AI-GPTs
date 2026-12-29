@@ -57,3 +57,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - R26 (2026-12-29): [Conditional freedom, grain ration and silver credit](LM-HIST-REL-R26.md); three primary records, eight observations, exact grain vector and restored interest check, eight lane handoffs.
 
 - R27 (2026-12-29): [Religious collection accounting and edition conflict](LM-HIST-REL-R27.md); two primary object records, alternative edition, scholarship, eight observations, alternative balances and stage-specific calculations, eight lane handoffs.
+
+- R28 (2026-12-29): [Syene ration register and restored subtotal reconciliation](LM-HIST-REL-R28.md); three source records, eight observations, conditional matching 54 persons/100 ardabs, eight lanes.

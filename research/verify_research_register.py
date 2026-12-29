@@ -491,6 +491,24 @@ def verify_r27():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("R27: four primary/edition/scholarly sources, eight observations, competing allocation totals and staged contributor scope; eight lanes.")
 
+def verify_r28():
+    from fractions import Fraction
+    p=json.loads((DATA / "LM-HIST-REL-R28.json").read_text(encoding="utf-8"))
+    assert len({r["id"] for r in p["sources"]})==3 and len({r["id"] for r in p["rows"]})==8
+    assert {r["source"] for r in p["rows"]}=={r["id"] for r in p["sources"]}
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"])
+    r=p["ration"]; q=r["conditional_quarters_per_ardab"]
+    assert sum(g["people"] for g in r["groups"])==r["reported_people"]==54
+    for g in r["groups"]:
+        assert g["people"]*(g["ardabs"]+Fraction(g["quarters"],q))==g["reported_subtotal"]
+    assert sum(g["reported_subtotal"] for g in r["groups"])==r["reported_total_ardabs"]==100
+    assert Fraction(r["reported_total_ardabs"],r["reported_people"])==Fraction(*r["conditional_weighted_mean"])
+    assert sum(g["restored"] for g in r["groups"])==2
+    assert p["fragment"]["joined_heading"] and p["fragment"]["independent_records_count"]==1
+    assert all(x is None for x in (r["actual_grain_paid"],r["actual_silver_paid"],r["actual_receipt"],p["period"]["same_scope_as_group"],p["period"]["actual_total"]))
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("R28: 3 sources, 8 observations, three conditional group subtotals and matching 54/100 totals, eight lanes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -519,3 +537,4 @@ if __name__=="__main__":
     verify_r25()
     verify_r26()
     verify_r27()
+    verify_r28()
