@@ -178,3 +178,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - 2026-12-29 ICT: Research owner Kanutsanan Pongpanna; R13, 28 exact artifacts across 11 repositories, printed rounding and conditional accepted-cost sensitivity.
 
 - [R75 shipping load versus endpoint receipts](LM-HIST-REL-R75.md): exact four XMLs; religious/social roles and independent arrival scope; all lanes.
+
+- [R76 granary receiving-side receipts](LM-HIST-REL-R76.md): exact primary column fractions and sheet boundaries; all lanes.
