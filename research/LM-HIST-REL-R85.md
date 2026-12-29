@@ -1,0 +1,13 @@
+# LM HIST REL R85: counted coin receipts, credits and fractional readings
+
+- [LOND1745 TM 38849](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/38/38849.xml) — DDbDP contributors, exact edition/date in TEI; DDbDP TEI CC BY 3.0 exact URI; original analysis.
+- [LOND1746 TM 38850](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/38/38850.xml) — DDbDP contributors, exact edition/date in TEI; DDbDP TEI CC BY 3.0 exact URI; original analysis.
+- [LOND1749 TM 38852](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/38/38852.xml) — DDbDP contributors, exact edition/date in TEI; DDbDP TEI CC BY 3.0 exact URI; original analysis.
+- [LOND1738 TM 19751](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/19/19751.xml) — DDbDP contributors, exact edition/date in TEI; DDbDP TEI CC BY 3.0 exact URI; original analysis.
+- [LEID374 TM 39710](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/39/39710.xml) — DDbDP contributors, exact edition/date in TEI; DDbDP TEI CC BY 3.0 exact URI; original analysis.
+
+P.Lond.5.1745 explicitly records 1/3 counted solidus, word third repeats it; receipt dated Epeiph11 indiction12, assessment tenth indiction partly supplied, transfer to assistant written. P.Lond.5.1746 line2 also explicitly 1/3 plus word third, **not 3⅓**; receipt and assessment both13. Equal local face amounts do not identify same dates, same payer or actual balances. P.Lond.5.1749 lines3–6 one counted solidus and word one, also written credited to wages by order, not additive to receipt (1 ≠ 2), seal notation separate from independent confirmation.
+
+P.Lond.5.1738 line3 has explicit **1/4** fraction, not4. Other numbers390 and359 occur without established unit/role; one includes unclear/restored characters. Expense indictions7/8/9 include restoration. No arithmetic aggregation or debt calculation. O.Leid.374 line3 exact half annotation; BL8.521 lemma and older reading differ in wording including unit term, not a confirmed unit conversion. Assent preserved distinct from actual settlement. 
+
+Research method: exact receipt wording and date scope, documentary credits and uncertain units are different conditions; alternative readings retained, non-harm and no spiritual or economic ranking. LM028 event-specific equations remain conditional; LM029 symbolic hypothesis not empirical proof. Eight lanes [structured data](datasets/LM-HIST-REL-R85.json), verifier `python3 research/verify_research_register.py`. Next independent edition/source for quarter and other untyped marks, avoid generic rate or present-day advice.

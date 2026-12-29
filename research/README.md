@@ -202,3 +202,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [Cross-project integration R18](integration/CROSS_PROJECT_INTEGRATION_R18.md) — 28 exact artifacts and paired-event volume bounds.
 
 - [R84 monastic orders and group receipt scope](LM-HIST-REL-R84.md): four primary documents, conditional monetary vector and edition alternatives.
+
+- [R85 counted coin receipts and fractional readings](LM-HIST-REL-R85.md): five primary records, credit and uncertainty distinctions.
