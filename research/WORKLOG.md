@@ -134,3 +134,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [R60 clergy arrears and erased surcharge](LM-HIST-REL-R60.md): exact primary XMLs, restored subtotal and separate units, all lanes/R05.
 
 - 2026-12-29 ICT 20:06: Research owner Kanutsanan Pongpanna; R06 integrates 17 exact source records, four compatible groups and independent gate and accepted-resource calculations.
+
+- [R61 parallel clergy arrears witnesses and labor petition](LM-HIST-REL-R61.md): four exact XMLs, no duplicate event or claims of actual outcome, all lanes and R06.

@@ -1,0 +1,228 @@
+{
+  "packet": "LM-HIST-REL-R61",
+  "input": "c20c9b1d91e2487bfd1e787de0cae15bbaf5f733",
+  "sources": [
+    {
+      "id": "LUND7",
+      "tm": 28119,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/28/28119.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/28/28119.xml",
+      "blob": "dde2b75ddfde0f555656e2a5be966efc59db6019",
+      "creator": "Duke Databank of Documentary Papyri contributors / DC3",
+      "version": "P.Lund4 7 (Knudtzon 1946), SB6 9344 (1961), C.Clergé3 155 (2020)",
+      "rights": "DDbDP TEI CC BY 3.0 explicit XML header; no translation or image copied"
+    },
+    {
+      "id": "BACCH24",
+      "tm": 28597,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/28/28597.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/28/28597.xml",
+      "blob": "d8b3267ced36e69a927514edb60826e898e8adc2",
+      "creator": "Duke Databank of Documentary Papyri contributors / DC3",
+      "version": "P.Fouad1 14 (1939), P.Bacch24 (1947), C.Clergé3 156 (2020)",
+      "rights": "DDbDP TEI CC BY 3.0 explicit XML header; no translation or image copied"
+    },
+    {
+      "id": "BACCH21",
+      "tm": 14157,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/14/14157.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/14/14157.xml",
+      "blob": "21e70c89a46cf79f3a31cf8ff6193eebfde80ac9",
+      "creator": "Duke Databank of Documentary Papyri contributors / DC3",
+      "version": "P.Lund3 8 (1938), P.Bacch21 (1947), SB6 9339 (1961)",
+      "rights": "DDbDP TEI CC BY 3.0 explicit XML header; no translation or image copied"
+    },
+    {
+      "id": "BGU194",
+      "tm": 8955,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/8/8955.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/8/8955.xml",
+      "blob": "11a2f78de4ada83a428989b6e3f85e40dc20e55f",
+      "creator": "Duke Databank of Documentary Papyri contributors / DC3",
+      "version": "BGU1 194 (1895), Chrest.Wilck84 (1912)",
+      "rights": "DDbDP TEI CC BY 3.0 explicit XML header; no translation or image copied"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "LUND7",
+      "tokens": [
+        "<num value=\"68\">ξη</num>",
+        "<supplied reason=\"lost\"><expan><ex>δραχμαὶ</ex></expan> <num value=\"1652\">Αχνβ</num></supplied>",
+        "<num value=\"1826\">Αωκϛ</num>",
+        "<supplied reason=\"lost\"><num value=\"3\">",
+        "ἀντέχειν"
+      ]
+    },
+    {
+      "source": "BACCH24",
+      "tokens": [
+        "<num value=\"68\">ξη</num>",
+        "<num value=\"1652\">Αχνβ</num>",
+        "<num value=\"1826\">Αωκϛ</num>",
+        "<num value=\"3\"><expan><ex>τριώβολον</ex></expan></num>",
+        "<reg>ἐντυχεῖν</reg>"
+      ]
+    },
+    {
+      "source": "BACCH21",
+      "tokens": [
+        "<num value=\"3\">γ</num>",
+        "<num value=\"15\">ιε</num> ἀφῆλιξ <num value=\"1\">α</num>",
+        "σωματικῶς",
+        "χωματικὰ ἔργα",
+        "<num value=\"18\">ιη</num>"
+      ],
+      "counts": {
+        "<num value=\"3\">γ</num>": 2
+      }
+    },
+    {
+      "source": "BGU194",
+      "tokens": [
+        "<num value=\"1000\">Α</num>",
+        "<num value=\"2\">δύο</num>",
+        "πρακτορίαν ἀργυρικῶν",
+        "ἀφεθέντων",
+        "<add place=\"above\">ἱερέως</add>"
+      ],
+      "counts": {
+        "<num value=\"1000\">Α</num>": 2
+      }
+    }
+  ],
+  "rows": [
+    {
+      "source": "LUND7",
+      "locator": "4–11,15",
+      "observation": "Roll1 sheet68, 1652 supplied lost, final1826+3 obols with 3 supplied; ending capacity wording.",
+      "id": "R61-1",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "BACCH24",
+      "locator": "1–9",
+      "observation": "Separate TM with same roll1 sheet68 and amounts, 1652 and 3 encoded outside supplied lost unlike LUND7; 31 and added2.5 supplied here. Ending wording differs. Likely parallel witness to same extract, cannot treat as independent transaction.",
+      "id": "R61-2",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "BACCH21",
+      "locator": "1–16,21–35",
+      "observation": "Copies of petition and letter about exemption from personal dike work; named three represented twice; roster 15 men one minor; documentary request and record retention, no actual award/service or dues.",
+      "id": "R61-3",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "BGU194",
+      "locator": "5–25",
+      "observation": "Village scribe states prior nominee priest released from liturgies, names two wealthy replacement candidates, each1000; nomination not selection, actual assessment or wealth unknown.",
+      "id": "R61-4",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "parallel": {
+      "tm_ids": [
+        28119,
+        28597
+      ],
+      "roll": 1,
+      "sheet": 68,
+      "matched_drachmas": [
+        1652,
+        31,
+        1683,
+        143,
+        1826
+      ],
+      "matched_final_native": [
+        1826,
+        3
+      ],
+      "conditional_false_duplicate": [
+        3652,
+        6
+      ],
+      "likely_same_record": true,
+      "actual_independent_event_count": null
+    },
+    "bacch21": {
+      "named_representatives": 3,
+      "representative_number_mentions": 2,
+      "roster_adult": 15,
+      "roster_minor": 1,
+      "conditional_roster_total": 16,
+      "actual_award": null,
+      "actual_personal_service": null,
+      "actual_tax_waiver": null
+    },
+    "bgu194": {
+      "candidate_value_markers": [
+        1000,
+        1000
+      ],
+      "conditional_total_if_compatible": 2000,
+      "actual_selection": null,
+      "actual_candidate_wealth": null,
+      "actual_payment": null
+    },
+    "actual_general_exemption_rule": null
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_PARALLEL_EXTRACT_AND_LABOR_EXEMPTION_SCOPE",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Confirm physical witness relationship, legal decisions, dated district records and separate tax types."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_PARALLEL_EXTRACT_AND_LABOR_EXEMPTION_SCOPE",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Confirm physical witness relationship, legal decisions, dated district records and separate tax types."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_PARALLEL_EXTRACT_AND_LABOR_EXEMPTION_SCOPE",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Confirm physical witness relationship, legal decisions, dated district records and separate tax types."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_PARALLEL_EXTRACT_AND_LABOR_EXEMPTION_SCOPE",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Confirm physical witness relationship, legal decisions, dated district records and separate tax types."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_PARALLEL_EXTRACT_AND_LABOR_EXEMPTION_SCOPE",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Confirm physical witness relationship, legal decisions, dated district records and separate tax types."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_PARALLEL_EXTRACT_AND_LABOR_EXEMPTION_SCOPE",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Confirm physical witness relationship, legal decisions, dated district records and separate tax types."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_PARALLEL_EXTRACT_AND_LABOR_EXEMPTION_SCOPE",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Confirm physical witness relationship, legal decisions, dated district records and separate tax types."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_PARALLEL_EXTRACT_AND_LABOR_EXEMPTION_SCOPE",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Confirm physical witness relationship, legal decisions, dated district records and separate tax types."
+    }
+  ],
+  "limits": [
+    "Parallel TM IDs not proof different events; do not deduplicate physical objects without further evidence",
+    "Nomination and exemption request not actual payment or selection",
+    "No contemporary coercive use, faith ranking or spiritual control",
+    "LM027 hold R01–06 preserved"
+  ]
+}

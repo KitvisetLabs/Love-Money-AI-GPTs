@@ -1081,6 +1081,31 @@ def verify_r60():
     assert all(v is None for x in (a,b,m) for k,v in x.items() if k.startswith("actual_")) and len({r["id"] for r in p["lane_status"]})==8 and all(r["actual_independent_settlement"] is None for r in p["rows"])
     print("R60: two exact ledger TEI hashes, restored starting amount, subtotal chain, erased surcharge and unknown collection.")
 
+
+def verify_r61():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    p=json.loads((DATA / "LM-HIST-REL-R61.json").read_text(encoding="utf-8")); m=p["model"]; a=m["parallel"]; b=m["bacch21"]; c=m["bgu194"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert a["tm_ids"]==[28119,28597] and a["roll"]==1 and a["sheet"]==68 and [2*x for x in a["matched_final_native"]]==a["conditional_false_duplicate"]==[3652,6]
+    assert b["roster_adult"]+b["roster_minor"]==b["conditional_roster_total"]==16 and b["named_representatives"]==3 and b["representative_number_mentions"]==2
+    assert sum(c["candidate_value_markers"])==c["conditional_total_if_compatible"]==2000
+    assert all(v is None for x in (a,b,c,m) for k,v in x.items() if k.startswith("actual_")) and len({r["id"] for r in p["lane_status"]})==8 and all(r["actual_independent_settlement"] is None for r in p["rows"])
+    print("R61: four exact TEI hashes, parallel witness not duplicate payment, labor petition and nomination scope.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -1141,3 +1166,4 @@ if __name__=="__main__":
     verify_r58()
     verify_r59()
     verify_r60()
+    verify_r61()

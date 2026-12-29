@@ -130,3 +130,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R60 clergy arrears and erased surcharge](LM-HIST-REL-R60.md): exact primary XMLs, restored subtotal and separate units, all lanes/R05.
 
 - [Cross-project integration R06](integration/CROSS_PROJECT_INTEGRATION_R06.md) — 17 exact artifacts, typed evidence and denominator controls.
+
+- [R61 parallel clergy arrears witnesses and labor petition](LM-HIST-REL-R61.md): four exact XMLs, no duplicate event or claims of actual outcome, all lanes and R06.
