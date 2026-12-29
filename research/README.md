@@ -222,3 +222,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R21 supplement](integration/CROSS_PROJECT_INTEGRATION_R21_SUPPLEMENT.md) — 24 total exact artifacts.
 
 - [R90 bank allocation and collection reports](LM-HIST-REL-R90.md): four new documents, conditional shares and local scope.
+
+- [R91 local ledger corrections and denomination carry](LM-HIST-REL-R91.md): four distinct documentary parts and source-bound unit vectors.
