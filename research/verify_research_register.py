@@ -524,6 +524,21 @@ def verify_r29():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("R29: 3 source records, 8 observations, 4 local matched subtotals and conditional reconstructed row gap, eight lanes.")
 
+def verify_r30():
+    p=json.loads((DATA / "LM-HIST-REL-R30.json").read_text(encoding="utf-8"))
+    assert len({r["id"] for r in p["sources"]})==3 and len({r["id"] for r in p["rows"]})==8
+    assert {r["source"] for r in p["rows"]}=={r["id"] for r in p["sources"]}
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"])
+    a=p["private"]; b=p["lease"]
+    assert [x+y for x,y in zip(a["grain_for_house"],a["grain_for_jathma"])]==a["stated_sum"]==[1,8]
+    assert len(a["branches"])==3 and a["boat_share_fraction"] is None and a["actual_branch"] is None
+    assert sum(b["recorded_nail_groups"])==b["stated_nail_subtotal"]==425
+    assert b["other_nail_counts"]==[200,200] and b["unit_role"]=="material weight under Persian standard"
+    assert b["completion_catalogue_assertion"] and b["completion_translation_fragmentary"] and b["independent_lease_count"]==1
+    assert all(x is None for x in (a["actual_grain_value"],a["actual_rent"],b["independent_completion"],b["actual_cash_payment"]))
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("R30: two primary records and one scholarly locator, eight claims, component sum, subset reconciliation and conditional branches; eight lanes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -554,3 +569,4 @@ if __name__=="__main__":
     verify_r27()
     verify_r28()
     verify_r29()
+    verify_r30()

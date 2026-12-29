@@ -1,0 +1,192 @@
+{
+  "packet": "LM-HIST-REL-R30",
+  "input": "41f9641b35de584cc826f7a62a411918ee39bcfe",
+  "sources": [
+    {
+      "id": "PRIVATE",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=700000",
+      "creator": "Lisa Cleath and Verena Lepper, ERC ELEPHANTINE",
+      "version": "Berlin P.23000, TAD A3.10, 2022-07-29 record",
+      "rights": "CC BY-NC-SA 4.0 dataset; own paraphrase/amount facts only."
+    },
+    {
+      "id": "LEASE",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=307171",
+      "creator": "Lisa Cleath, Jan Moje, James D. Moore, Emil Joubert, ERC ELEPHANTINE",
+      "version": "Cairo EM43469, TAD A6.2, TM48747, 2022-07-29 record",
+      "rights": "CC BY-NC-SA 4.0 dataset; factual paraphrase, no reserved image/translation."
+    },
+    {
+      "id": "MOORE",
+      "url": "https://dlato.osu.edu/sites/default/files/2026-09/9781646024001.pdf#page=180",
+      "creator": "James D. Moore; Penn State University Press/Eisenbrauns",
+      "version": "Aspects of Judean Life 2026 DOI 10.1515/9781646024001 p.157 n61",
+      "rights": "Open access page; reuse license not established, factual paraphrase only."
+    }
+  ],
+  "rows": [
+    {
+      "id": "R30-1",
+      "source": "PRIVATE",
+      "locator": "R1–3; Dates",
+      "claim": "Private letter greeting invokes all gods, mentions shared boat and rent share, no share fraction. Palaeographic range 424–375 BCE, not exact date.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R30-2",
+      "source": "PRIVATE",
+      "locator": "R4–5",
+      "claim": "Distinct reported 8 shekels grain for writer's house and 1 karsh grain for Jathma, total 1 karsh+8 shekels.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R30-3",
+      "source": "PRIVATE",
+      "locator": "R5–7",
+      "claim": "Conditional branches: already bought/brought, otherwise remit silver, if grain held then notify and sell. No actual branch outcome.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R30-4",
+      "source": "LEASE",
+      "locator": "R1–9; Dates",
+      "claim": "13 Tebeth year12 Darius II, catalogue Jan12 411 BCE, hereditary lease request and delegated treasury/foremen inspection among Carian boatholders.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R30-5",
+      "source": "LEASE",
+      "locator": "R13–16; V5",
+      "claim": "Different items in materials register; 150+275 nails subtotal425, additional separately specified counts not included; quantities not prices; listed linen/plating weight according to Persian standard.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R30-6",
+      "source": "LEASE",
+      "locator": "V5–9",
+      "claim": "Administrative authorizes materials, repair direction, appended Aramaic/Demotic scribe notation interpreted by catalogue as work done, translated phrase fragmentary; no independent inspection outcome.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R30-7",
+      "source": "LEASE",
+      "locator": "V9–12, metadata",
+      "claim": "One bilingual artifact Demotic sign/ship term plus Aramaic letter, not duplicate contract. Named treasury, scribe, delegation.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R30-8",
+      "source": "MOORE",
+      "locator": "p.157 note61",
+      "claim": "Scholarly identifies a balance statement in A3.10 as comparison to R27 temple balance; no common account or legal ownership inference.",
+      "actual_independent_settlement": null
+    }
+  ],
+  "private": {
+    "grain_for_house": [
+      0,
+      8
+    ],
+    "grain_for_jathma": [
+      1,
+      0
+    ],
+    "stated_sum": [
+      1,
+      8
+    ],
+    "boat_share_fraction": null,
+    "branches": [
+      "grain_bought_and_delivered",
+      "silver_remit_if_not",
+      "sell_grain_if_held"
+    ],
+    "actual_branch": null,
+    "actual_grain_value": null,
+    "actual_rent": null,
+    "date_bce_range": [
+      424,
+      375
+    ]
+  },
+  "lease": {
+    "date_bce": 411,
+    "recorded_nail_groups": [
+      150,
+      275
+    ],
+    "stated_nail_subtotal": 425,
+    "other_nail_counts": [
+      200,
+      200
+    ],
+    "listed_linen_karsh": 180,
+    "listed_plating_karsh": 250,
+    "unit_role": "material weight under Persian standard",
+    "completion_catalogue_assertion": true,
+    "completion_translation_fragmentary": true,
+    "independent_completion": null,
+    "actual_cash_payment": null,
+    "independent_lease_count": 1
+  },
+  "method": {
+    "primary": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb8_root-pli-ms.json",
+    "locators": [
+      "vb8:1.2",
+      "vb8:8.8",
+      "vb8:14.7",
+      "vb8:16.7"
+    ],
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara",
+    "rights": "Pinned LICENSE.md CC0 supported translations, separate rights; locators only.",
+    "analogy": [
+      "Distinguish alternative conditions and separate items",
+      "Test component sum and count subset; preserve fragmentary action outcome",
+      "Separate public and private status labels and balance analogy",
+      "Neutral religion and no proof of supernatural outcomes"
+    ]
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_TRANSPORT_AND_LEASE_CONDITIONS",
+      "next_action": "Collate private boat material date and public lease completion note."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_TRANSPORT_AND_LEASE_CONDITIONS",
+      "next_action": "Compare royal treasury and hereditary lease, with independent delivery receipts."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_TRANSPORT_AND_LEASE_CONDITIONS",
+      "next_action": "Different named officials and leaseholders; no ethnic motive inference."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_TRANSPORT_AND_LEASE_CONDITIONS",
+      "next_action": "Greeting formula not evidence actual religious collaboration or efficacy."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_TRANSPORT_AND_LEASE_CONDITIONS",
+      "next_action": "Retain amount vectors and alternative branch; distinguish weight from price."
+    },
+    {
+      "id": "LM-AI",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Do not flatten bilingual endorsement and action stages."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "No occult causation proof."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Modern logistics data independently."
+    }
+  ],
+  "limits": "Private and government ship documents not same event; do not infer cash payment from material weight, ownership fraction, or actual outcome."
+}

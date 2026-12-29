@@ -57,3 +57,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - R28 (2026-12-29): [Syene ration register and restored subtotal reconciliation](LM-HIST-REL-R28.md); three source records, eight observations, conditional matching 54 persons/100 ardabs, eight lanes.
 
 - R29 (2026-12-29): [Egyptian family register, reconstruction and fiscal status](LM-HIST-REL-R29.md); 3 primary/edition/source records, 8 observations, four scoped subtotal matches, conditional row gap and no population/tax extrapolation.
+
+- R30 (2026-12-29): [Private boat accounts and hereditary lease repair](LM-HIST-REL-R30.md); two primary records, one scholarly comparison, eight claims, distinct branches and subtotal checks, all eight lane handoffs.
