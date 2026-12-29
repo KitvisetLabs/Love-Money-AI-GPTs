@@ -223,6 +223,24 @@ def verify_r11():
     assert len(p["method"]) == 5 and len({r["id"] for r in p["lane_status"]}) == 8
     print("R11: 8 document claims, 8 group-cost rows, 6 accounting checks, explicit source error correction, 8 lanes; conditional reading not silently substituted.")
 
+def verify_r12():
+    p = json.loads((DATA / "LM-HIST-REL-R12.json").read_text(encoding="utf-8"))
+    assert len({r["id"] for r in p["sources"]}) == 2 and len({r["id"] for r in p["rows"]}) == 8
+    assert {r["source"] for r in p["rows"]} == {r["id"] for r in p["sources"]}
+    a=p["case1156"]
+    v=a["repair_credit"]-a["countervalue"]-a["rent_due"]
+    h=a["additional_repair"]/2
+    vals=[v,h,v+a["translated_share"],v+h,a["monthly_offset"]*a["months"]]
+    assert len(p["checks"])==5
+    for x,r in zip(vals,p["checks"]):
+        assert x==r["computed"] and x-r["stated"]==r["difference"]
+        assert (x==r["stated"])==r["result"].startswith("MATCH")
+    assert sum(r["result"]=="MISMATCH" for r in p["checks"])==2
+    assert a["actual_offset_completed"] is None and a["actual_cash_received"] is None
+    assert p["case1180"]["actual_independent_cash"] is None
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("R12: 2 source records, 8 claims, 5 numeric checks, 2 mismatches; source variants and unknown outcomes preserved.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -235,3 +253,4 @@ if __name__=="__main__":
     verify_r09()
     verify_r10()
     verify_r11()
+    verify_r12()
