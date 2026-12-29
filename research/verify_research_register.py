@@ -830,6 +830,18 @@ def verify_r47():
     assert all(v is None for k,v in m.items() if k.startswith("actual_")) and len({r["id"] for r in p["lane_status"]})==8
     print("R47: two physical roll pairs, conditional fractional readings, no inferred links or settlement, eight lanes.")
 
+def verify_r48():
+    from fractions import Fraction
+    p=json.loads((DATA / "LM-HIST-REL-R48.json").read_text(encoding="utf-8"))
+    assert len(p["sources"])==1 and len(p["rows"])==8
+    assert all(r["source"]=="PETRA37" and r["actual_independent_settlement"] is None for r in p["rows"])
+    m=p["model"]; d=m["denominator"]
+    assert sum(m["annual_area_parts_twentyfourths"])==m["annual_area_numerator"]==37
+    assert m["annual_area_numerator"]*m["years_mentioned"]==m["conditional_area_years_numerator"]==925
+    assert d==24 and Fraction(1)-Fraction(*m["receipt_plot_fraction"])-Fraction(*m["other_tax_fraction"])==Fraction(*m["conditional_same_denominator_remainder"])==Fraction(1,6)
+    assert all(v is None for k,v in m.items() if k.startswith("actual_")) and len({r["id"] for r in p["lane_status"]})==8
+    print("R48: distinct receipt shares, conditional annual measure and area-time, actual amount/denominator null, eight lanes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -877,3 +889,4 @@ if __name__=="__main__":
     verify_r45()
     verify_r46()
     verify_r47()
+    verify_r48()
