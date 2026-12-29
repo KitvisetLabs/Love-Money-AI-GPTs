@@ -923,6 +923,18 @@ def verify_r53():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("R53: edition revision 1/24, separately scoped rent, loan promise not repayment.")
 
+
+def verify_r54():
+    p=json.loads((DATA / "LM-HIST-REL-R54.json").read_text(encoding="utf-8")); m=p["model"]; a=m["loan"]; b=m["ber"]
+    assert len(p["sources"])==4 and len(p["rows"])==5 and len({r["stage"] for r in p["rows"]})==5
+    assert sum(a["duplicate_total_terms"])==a["naive_double"]==262 and a["stated_principal"]==a["promised_return_scope"]==131
+    assert sum(b["receipt_terms"])==b["naive_double"]==12 and b["unique_document_amount"]==6
+    assert m["full"]["document_scope"]!=m["partial"]["document_scope"] and m["full"]["amount"] is m["partial"]["amount"] is m["partial"]["denominator"] is None
+    assert all(v is None for x in (a,b,m["full"],m["partial"],m) for k,v in x.items() if k.startswith("actual_"))
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"])
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("R54: five distinct documentary stages, duplicate amount checks, full/share scope and actual outcomes held.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -976,3 +988,4 @@ if __name__=="__main__":
     verify_r51()
     verify_r52()
     verify_r53()
+    verify_r54()

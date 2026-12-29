@@ -1,0 +1,177 @@
+{
+  "packet": "LM-HIST-REL-R54",
+  "input": "fc666c29da10a3df48b84a5d01cec78be9213dfd",
+  "sources": [
+    {
+      "id": "PRINC33",
+      "url": "https://papyri.info/editions/p.princ/2/33",
+      "creator": "P.Princ. volume 2 historical editors (1936), Duke Databank of Documentary Papyri",
+      "version": "P.Princ.2 33, TM17359, historical 1936 edition inspected 2026-12-29",
+      "rights": "DDbDP CC BY 3.0; no translation/image copied"
+    },
+    {
+      "id": "PRINC34",
+      "url": "https://papyri.info/editions/p.princ/2/34",
+      "creator": "P.Princ. volume 2 historical editors (1936), Duke Databank of Documentary Papyri",
+      "version": "P.Princ.2 34, TM12830, historical 1936 edition inspected 2026-12-29",
+      "rights": "DDbDP CC BY 3.0; no translation/image copied"
+    },
+    {
+      "id": "PRINC35",
+      "url": "https://papyri.info/editions/p.princ/2/35",
+      "creator": "P.Princ. volume 2 historical editors (1936), Duke Databank of Documentary Papyri",
+      "version": "P.Princ.2 35, TM12831, historical 1936 edition inspected 2026-12-29",
+      "rights": "DDbDP CC BY 3.0; no translation/image copied"
+    },
+    {
+      "id": "BER102",
+      "url": "https://papyri.info/current/70879?p=8190&rows%3D3%26start%3D8189%26fl%3Did%2Ctitle%26fq%3Dlatest_date%3A%5B-2500%2BTO%2B650%5D%26fq%3Dlatest_date%3A%5B-2500%2BTO%2B650%5D%26fq%3Dcollection%3Acurrent%26sort%3Dseries%2Basc%2Cvolume%2Basc%2Citem%2Basc=&t=68575",
+      "creator": "Roger S. Bagnall, Christina Helms, Arthur M. F. W. Verhoogt (2000); DDbDP/HGV/TM",
+      "version": "O.Berenike I102, TM70879, current edition inspected 2026-12-29",
+      "rights": "DDbDP/HGV CC BY 3.0, APIS CC BY-NC 3.0, translation/image rights separate"
+    }
+  ],
+  "rows": [
+    {
+      "id": "R54-1",
+      "source": "PRINC33",
+      "locator": "1–14",
+      "stage": "ACKNOWLEDGED_LOAN",
+      "amount": 131,
+      "commodity": "wheat",
+      "observation": "Loan received with a prior order and measure wording; 131 repeated written and numeral total.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R54-2",
+      "source": "PRINC33",
+      "locator": "15–24",
+      "stage": "PROMISED_RETURN",
+      "amount": 131,
+      "commodity": "wheat",
+      "observation": "Relative pronoun refers to received wheat, promised future return; incomplete timing, no actual observed repayment.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R54-3",
+      "source": "PRINC34",
+      "locator": "1–6,14–26",
+      "stage": "CLAIMED_FULL_PRIOR_SETTLEMENT",
+      "amount": null,
+      "commodity": null,
+      "observation": "144 CE Theadelphia; receipt acknowledgment covers all earlier documented debts with no further claims up to present day, no summed figure.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R54-4",
+      "source": "PRINC35",
+      "locator": "1–6",
+      "stage": "CLAIMED_PARTIAL_SCOPE_RECEIPT",
+      "amount": null,
+      "commodity": null,
+      "observation": "Acknowledges addressee’s share of an amount owed, via a named intermediary; fragment does not specify amount or total obligation.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R54-5",
+      "source": "BER102",
+      "locator": "1–7",
+      "stage": "ACKNOWLEDGED_GUARANTEED_DELIVERY",
+      "amount": 6,
+      "commodity": "barley",
+      "observation": "33 CE Berenike, 6 artabas barley twice as amount and total; prior surety named, no proof he himself paid or guarantee called.",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "loan": {
+      "stated_principal": 131,
+      "duplicate_total_terms": [
+        131,
+        131
+      ],
+      "naive_double": 262,
+      "promised_return_scope": 131,
+      "actual_repayment": null,
+      "actual_interest": null
+    },
+    "ber": {
+      "receipt_terms": [
+        6,
+        6
+      ],
+      "unique_document_amount": 6,
+      "naive_double": 12,
+      "actual_guarantor_payment": null,
+      "actual_guarantee_discharge": null
+    },
+    "full": {
+      "document_scope": "ALL_EARLIER_DOCUMENTED_DEBTS_TO_DATE",
+      "amount": null,
+      "actual_external_reconciliation": null
+    },
+    "partial": {
+      "document_scope": "ADDRESSEE_SHARE",
+      "amount": null,
+      "denominator": null,
+      "actual_balance": null
+    },
+    "actual_shared_debt": null
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENTARY_DEBT_STAGE_AND_GUARANTEE_SCOPE",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Search independent evidence of specific payments and discharge; no person or religion grade."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENTARY_DEBT_STAGE_AND_GUARANTEE_SCOPE",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Search independent evidence of specific payments and discharge; no person or religion grade."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENTARY_DEBT_STAGE_AND_GUARANTEE_SCOPE",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Search independent evidence of specific payments and discharge; no person or religion grade."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENTARY_DEBT_STAGE_AND_GUARANTEE_SCOPE",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Search independent evidence of specific payments and discharge; no person or religion grade."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENTARY_DEBT_STAGE_AND_GUARANTEE_SCOPE",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Search independent evidence of specific payments and discharge; no person or religion grade."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENTARY_DEBT_STAGE_AND_GUARANTEE_SCOPE",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Search independent evidence of specific payments and discharge; no person or religion grade."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENTARY_DEBT_STAGE_AND_GUARANTEE_SCOPE",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Search independent evidence of specific payments and discharge; no person or religion grade."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENTARY_DEBT_STAGE_AND_GUARANTEE_SCOPE",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Search independent evidence of specific payments and discharge; no person or religion grade."
+    }
+  ],
+  "limits": [
+    "Distinct parties, dates and places not same loan",
+    "Historical acknowledgments not bank/ledger settlement evidence",
+    "No unproven legal discharge or faith attribution",
+    "LM027 hold"
+  ]
+}

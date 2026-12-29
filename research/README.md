@@ -110,3 +110,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [Cross-project integration R02](integration/CROSS_PROJECT_INTEGRATION_R02.md) — additive to R01 with eleven verified exact pins.
 
 - [R53 Roman Egypt tax-rent editorial fractions and presbyter loan promise](LM-HIST-REL-R53.md): edition sensitivity, conditional arithmetic, repayment unknown. Eight lanes and R02 integration retained.
+
+- [R54 Roman Egypt documentary loan/receipt/guarantee stages](LM-HIST-REL-R54.md): five distinct legal-document states, two repeated quantity checks, unknown actual settlement, all lanes.
