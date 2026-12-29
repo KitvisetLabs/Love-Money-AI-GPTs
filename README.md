@@ -40,3 +40,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [Cross-project integration R02](research/integration/CROSS_PROJECT_INTEGRATION_R02.md): latest five compatible extensions, 11 exact source artifacts.
 - [Cross-project integration R03](research/integration/CROSS_PROJECT_INTEGRATION_R03.md): observed host memory and sink resource evidence, 17 exact artifact pins and five compatible extensions.
 - [Cross-project integration R04](research/integration/CROSS_PROJECT_INTEGRATION_R04.md): owner credit Kanutsanan Pongpanna, exact source research integration and commit-trailer policy.
+
+- [Cross-project integration R05](research/integration/CROSS_PROJECT_INTEGRATION_R05.md): exact consumer, context and conditional stock evidence across eleven projects.

@@ -126,3 +126,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [R57 pinned Ptolemaic date and market branch](LM-HIST-REL-R57.md): four primary XML hashes, current/older due-day and same-artifact distinctions, all lanes.
 
 - [R58 pinned installment and prior cancellation scope](LM-HIST-REL-R58.md): three exact XML hashes, 180/300 current principal and distinct past agreements, 124/24 discrepancy, all lanes.
+
+- 2026-12-29 ICT 19:57: Research owner Kanutsanan Pongpanna; R05 cross-project 14 exact pins, three transfer groups and future quality/retention sensitivity; no outcome proof.
