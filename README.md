@@ -115,3 +115,5 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 - [R38 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R38.md) — 29 exact pins, accepted-output rank reversal and host evidence.
 
 - [R39 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R39.md) — 22 exact pins and source denominator audit.
+
+- [R40 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R40.md) — 26 exact pins, partial coverage and actual host identity bounds.

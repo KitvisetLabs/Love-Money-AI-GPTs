@@ -310,3 +310,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R39 cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R39.md) — rounding and conversion decision reversals, actual host scopes.
 
 - [R116 Petition, temple tax and grain fraction apparatus](LM-HIST-REL-R116.md): distinct assertion, receipt and disputed quantity scope.
+
+- [R40 cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R40.md) — partial coverage, identity and textual grouping scope.
