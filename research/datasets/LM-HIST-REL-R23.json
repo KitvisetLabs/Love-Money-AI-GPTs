@@ -1,0 +1,174 @@
+{
+  "packet": "LM-HIST-REL-R23",
+  "input": "edcd51596cf5fd25f0c688328c79c2c04c2fb42e",
+  "sources": [
+    {
+      "id": "DEBT",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=308154",
+      "creator": "James D. Moore and Verena Lepper, ERC ELEPHANTINE",
+      "version": "dataset 308154 updated 2022-07-29, Pap.Cairo EM JdE43487, TAD B4.5 (Porten/Yardeni 1989), TM89475",
+      "rights": "CC BY-NC-SA 4.0 dataset; only facts/locators and independent paraphrase, no transcription/images."
+    },
+    {
+      "id": "SALE",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=307767",
+      "creator": "Verena Lepper and James D. Moore, ERC ELEPHANTINE",
+      "version": "data 307767 updated 2022-07-29, Brooklyn Museum 47.218.95a-b, TAD B3.4 (Porten/Yardeni 1989), TM89455",
+      "rights": "CC BY-NC-SA 4.0 dataset; factual paraphrase, no translation/images."
+    }
+  ],
+  "rows": [
+    {
+      "id": "R23-1",
+      "source": "DEBT",
+      "locator": "R1–3",
+      "claim": "Nathan to Islah deed. Regnal 16/17 Darius II, 1 karsh +4 shekels, restored 7 staters.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R23-2",
+      "source": "DEBT",
+      "locator": "R3–4",
+      "claim": "Banit temple valuation reference uncertain, and portion wording unclear.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R23-3",
+      "source": "DEBT",
+      "locator": "R5–8",
+      "claim": "Repeat 1 karsh+4 shekels obligation with damaged due date and default clause, summary omits karsh.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R23-4",
+      "source": "DEBT",
+      "locator": "Dates",
+      "claim": "Catalogue start 408 BCE ends displayed 407 CE; inconsistent with Darius II regnal years, exact dating unresolved.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R23-5",
+      "source": "SALE",
+      "locator": "R1–6",
+      "claim": "Artaxerxes year28, catalogue 17 Sep 437 BCE; Caspian man and woman sell house to YHW servitor; corrected 4 shekels, erased +1, plus one karsh.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R23-6",
+      "source": "SALE",
+      "locator": "R7–10",
+      "claim": "Property boundaries mention royal treasury and Khnum/YHW temple areas; neighboring institutions not payment recipients.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R23-7",
+      "source": "SALE",
+      "locator": "R11–19",
+      "claim": "Ownership/suit clauses, contingent 20 karsh penalty; repeat clause not separate actual payment.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R23-8",
+      "source": "SALE",
+      "locator": "R20–23",
+      "claim": "Thirty-day cure, comparable replacement house or specified payment plus improvements under distinct conditions.",
+      "actual_independent_settlement": null
+    }
+  ],
+  "debt": {
+    "karsh": 1,
+    "shekels": 4,
+    "summary_shekels": 4,
+    "summary_karsh_missing": true,
+    "restored_staters": 7,
+    "banit_valuation_uncertain": true,
+    "actual_rate": null,
+    "actual_repayment": null,
+    "date_start": "408 BCE",
+    "display_end": "407 CE",
+    "resolved_date": null
+  },
+  "sale": {
+    "karsh": 1,
+    "shekels": 4,
+    "erased_shekel_increment": 1,
+    "conditional_before_erasure": 5,
+    "penalty_karsh": 20,
+    "cure_days": 30,
+    "restored_or_corrected_price": true,
+    "actual_fine": null,
+    "actual_title_outcome": null,
+    "actual_cash_independent": null
+  },
+  "model": {
+    "conditional_shekel_per_karsh": 10,
+    "conditional_karsh_shekel_total": 14,
+    "conditional_shekels_per_stater": 2,
+    "conditional_penalty_ratio": {
+      "num": 100,
+      "den": 7
+    },
+    "same_unit_assumed": true,
+    "actual_market_rate": null
+  },
+  "method": {
+    "primary": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb8_root-pli-ms.json",
+    "locators": [
+      "vb8:1.2",
+      "vb8:8.8",
+      "vb8:14.7",
+      "vb8:16.7"
+    ],
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara",
+    "rights": "Pinned LICENSE.md CC0 supported translations, separate rights; locators only.",
+    "analogy": [
+      "Prevent conflation",
+      "Correct assumptions",
+      "Develop comparisons",
+      "Preserve reviewable results"
+    ]
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_ARAMAIC_VALUATION_AND_TITLE",
+      "next_action": "Compare TAD/Cowley readings, date display anomaly, actual source image."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_ARAMAIC_VALUATION_AND_TITLE",
+      "next_action": "Compare title dispute clauses and adjudicated records."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_ARAMAIC_VALUATION_AND_TITLE",
+      "next_action": "Study female co-seller and ownership rights without universal equality claim."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_ARAMAIC_VALUATION_AND_TITLE",
+      "next_action": "Confirm Banit valuation reading and separate temple adjacency vs treasury payment."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_ARAMAIC_VALUATION_AND_TITLE",
+      "next_action": "Conditional units only, no inferred penalty payment or FX."
+    },
+    {
+      "id": "LM-AI",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Preserve erasures, restoration, catalogue omissions."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "No magical monetary influence proof."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Independent modern evidence."
+    }
+  ],
+  "limits": "Different documents, dates, persons and roles; restored readings and hypothetical conversion not universal, fulfillment unknown."
+}

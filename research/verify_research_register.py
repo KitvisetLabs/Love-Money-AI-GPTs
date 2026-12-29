@@ -407,6 +407,22 @@ def verify_r22():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("R22: three source records, eight claims, original/copy, two share fixtures, conditional fraction sum, eight lanes.")
 
+def verify_r23():
+    from fractions import Fraction
+    p=json.loads((DATA / "LM-HIST-REL-R23.json").read_text(encoding="utf-8"))
+    assert len({r["id"] for r in p["sources"]})==2 and len({r["id"] for r in p["rows"]})==8
+    assert {r["source"] for r in p["rows"]}=={r["id"] for r in p["sources"]}
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"])
+    d=p["debt"]; s=p["sale"]; m=p["model"]
+    assert d["summary_karsh_missing"] and d["resolved_date"] is None
+    assert s["shekels"]+s["erased_shekel_increment"]==s["conditional_before_erasure"]==5
+    assert d["karsh"]*m["conditional_shekel_per_karsh"]+d["shekels"]==m["conditional_karsh_shekel_total"]==14
+    assert m["conditional_karsh_shekel_total"]/d["restored_staters"]==m["conditional_shekels_per_stater"]==2
+    assert Fraction(s["penalty_karsh"]*m["conditional_shekel_per_karsh"],m["conditional_karsh_shekel_total"])==Fraction(m["conditional_penalty_ratio"]["num"],m["conditional_penalty_ratio"]["den"])
+    assert d["actual_repayment"] is None and d["actual_rate"] is None and s["actual_fine"] is None and m["actual_market_rate"] is None
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("R23: two source locators, eight claims, restored/erased values and conditional arithmetic, eight lanes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -430,3 +446,4 @@ if __name__=="__main__":
     verify_r20()
     verify_r21()
     verify_r22()
+    verify_r23()

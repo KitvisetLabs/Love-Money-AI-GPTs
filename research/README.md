@@ -43,3 +43,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 [R21 Persian-era temple appointment](LM-HIST-REL-R21.md) · [register](datasets/LM-HIST-REL-R21.json): satrap directive/priests' response, actual 1/2 deben receipt and distinct earlier record; date and fee scope unresolved.
 
 [R22 Persian temple office income](LM-HIST-REL-R22.md) · [register](datasets/LM-HIST-REL-R22.json): woman income rights, original/copy, later documentary chain, unit/date alternatives and conditional arithmetic.
+
+[R23 Aramaic debt/title](LM-HIST-REL-R23.md) · [register](datasets/LM-HIST-REL-R23.json): uncertain Banit valuation, house sale near temple precinct, erasures and conditional scale without actual enforcement.
