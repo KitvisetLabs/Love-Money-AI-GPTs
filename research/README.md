@@ -126,3 +126,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [Cross-project integration R05](integration/CROSS_PROJECT_INTEGRATION_R05.md) — 14 exact artifacts across all eleven projects; original conditional stock sensitivity.
 
 - [R59 priesthood fees and poll-tax protest](LM-HIST-REL-R59.md): three primary hashes and fee/petition scope, all eight lanes and R05.
+
+- [R60 clergy arrears and erased surcharge](LM-HIST-REL-R60.md): exact primary XMLs, restored subtotal and separate units, all lanes/R05.

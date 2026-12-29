@@ -1,0 +1,191 @@
+{
+  "packet": "LM-HIST-REL-R60",
+  "input": "23f0ae341d538bbb5b3aed64d6ce135a1981da6c",
+  "sources": [
+    {
+      "id": "LUND7",
+      "tm": 28119,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/28/28119.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/28/28119.xml",
+      "blob": "dde2b75ddfde0f555656e2a5be966efc59db6019",
+      "creator": "Duke Databank of Documentary Papyri contributors / DC3",
+      "version": "P.Lund4 7 (Knudtzon 1946), SB6 9344 (1961), C.Clergé3 155 (2020)",
+      "rights": "DDbDP TEI CC BY 3.0 explicit XML, no copied translations/images"
+    },
+    {
+      "id": "LOND347",
+      "tm": 19988,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/19/19988.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/19/19988.xml",
+      "blob": "b339218b0447a904b65e3ccf8df6d8ee40895482",
+      "creator": "Duke Databank of Documentary Papyri contributors / DC3",
+      "version": "P.Lond2 p70–71 347 (1898)",
+      "rights": "DDbDP TEI CC BY 3.0 explicit XML, no copied translations/images"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "LUND7",
+      "tokens": [
+        "<supplied reason=\"lost\"><expan><ex>δραχμαὶ</ex></expan> <num value=\"1652\">",
+        "<num value=\"31\">λα</num>",
+        "<num value=\"1683\">",
+        "<num value=\"143\">",
+        "<num value=\"1826\">",
+        "<supplied reason=\"lost\"><num value=\"3\"><expan><ex>τριώβολον</ex></expan></num></supplied>",
+        "κώμης <supplied reason=\"lost\">π</supplied>άντων"
+      ]
+    },
+    {
+      "source": "LOND347",
+      "tokens": [
+        "<num value=\"477\">",
+        "<num value=\"185\">",
+        "<num value=\"328\">",
+        "<num value=\"174\">",
+        "<num value=\"5500\">",
+        "<del rend=\"erasure\"><num value=\"4\"><expan><ex>τετρώβολον</ex></expan></num> <num value=\"1/2\">",
+        "<num value=\"5\"><expan><ex>πεντώβολον</ex></expan></num>",
+        "<num value=\"2\"/>",
+        "ὑπερ"
+      ],
+      "counts": {
+        "<del rend=\"erasure\"><num value=\"4\"><expan><ex>τετρώβολον</ex></expan></num> <num value=\"1/2\">": 2
+      }
+    }
+  ],
+  "rows": [
+    {
+      "source": "LUND7",
+      "locator": "1–9",
+      "observation": "Official extract, roll1 sheet68 epistatikon priests; initial1652 amount entirely restored in XML, not independently visible.",
+      "id": "R60-1",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "LUND7",
+      "locator": "9–11",
+      "observation": "Added31 drachmas2.5 obols, subtotal1683 drachmas2.5 obols; surcharge143 drachmas0.5 obol; final1826 drachmas3 obols (3 restored). Arithmetic confirms reconstruction, not payment.",
+      "id": "R60-2",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "LUND7",
+      "locator": "12–15",
+      "observation": "Village scribe reports collection from all villagers jointly because priests reduced in number/capacity; damaged text, actual collection and population unknown.",
+      "id": "R60-3",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "LOND347",
+      "locator": "sections1–2 lines5–16",
+      "observation": "Distinct tax/payment heads including excess-priest poll477 and epistatikon5500, other heads185/328/174; deleted4.5 obols twice on185 head not current surcharge; 328 includes two chalkoi,174 five obols; totals repeated not additive.",
+      "id": "R60-4",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "lund": {
+      "base_restored": 1652,
+      "addition_drachmas": 31,
+      "addition_obols": [
+        5,
+        2
+      ],
+      "subtotal_drachmas": 1683,
+      "subtotal_obols": [
+        5,
+        2
+      ],
+      "surcharge_drachmas": 143,
+      "surcharge_obols": [
+        1,
+        2
+      ],
+      "final_drachmas": 1826,
+      "final_obols": 3,
+      "final_obols_restored": true,
+      "actual_total_collection": null,
+      "actual_village_population": null,
+      "actual_per_capita": null
+    },
+    "lond": {
+      "nominal_heads": [
+        477,
+        185,
+        328,
+        174,
+        5500
+      ],
+      "conditional_sum_if_compatible": 6664,
+      "retained_chalkoi": 2,
+      "retained_obols": 5,
+      "erased_obols_per_duplicate": [
+        9,
+        2
+      ],
+      "erased_duplicate_count": 2,
+      "actual_total": null,
+      "actual_poll_head_unit_confirmation": null,
+      "actual_tax_base": null,
+      "actual_current_transfer": null
+    },
+    "actual_shared_rule": null
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_CLERGY_COLLECTIVE_ARREARS_RESTORATION_ERASURE",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Physical critical edition and matching records, denominator and evidence-stage verification."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_CLERGY_COLLECTIVE_ARREARS_RESTORATION_ERASURE",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Physical critical edition and matching records, denominator and evidence-stage verification."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_CLERGY_COLLECTIVE_ARREARS_RESTORATION_ERASURE",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Physical critical edition and matching records, denominator and evidence-stage verification."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_CLERGY_COLLECTIVE_ARREARS_RESTORATION_ERASURE",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Physical critical edition and matching records, denominator and evidence-stage verification."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_CLERGY_COLLECTIVE_ARREARS_RESTORATION_ERASURE",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Physical critical edition and matching records, denominator and evidence-stage verification."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_CLERGY_COLLECTIVE_ARREARS_RESTORATION_ERASURE",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Physical critical edition and matching records, denominator and evidence-stage verification."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_CLERGY_COLLECTIVE_ARREARS_RESTORATION_ERASURE",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Physical critical edition and matching records, denominator and evidence-stage verification."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_CLERGY_COLLECTIVE_ARREARS_RESTORATION_ERASURE",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Physical critical edition and matching records, denominator and evidence-stage verification."
+    }
+  ],
+  "limits": [
+    "Reconstructed ledger amount not payment",
+    "Ancient joint liability not recommendation or religious classification",
+    "Separate tax heads and erased text, units not pooled without compatibility",
+    "LM027 hold R01–05 preserved"
+  ]
+}
