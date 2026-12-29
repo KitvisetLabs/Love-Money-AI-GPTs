@@ -584,6 +584,21 @@ def verify_r33():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("R33: 3 primary records, 2 supporting notes, 8 observations, alternative dowry total and rights branch; eight lanes.")
 
+def verify_r34():
+    p=json.loads((DATA / "LM-HIST-REL-R34.json").read_text(encoding="utf-8"))
+    assert len({r["id"] for r in p["sources"]})==4 and len({r["id"] for r in p["rows"]})==8
+    assert {r["source"] for r in p["rows"]}=={r["id"] for r in p["sources"]}
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"])
+    m=p["model"]; c=p["chronology"]
+    assert m["nominal_penalty_karsh"]==[10,10,10] and m["distinct_trigger_count"]==3
+    assert m["goods_house_qualification"]!=m["division_qualification"]
+    assert m["division_record_assigned_count"]+m["division_record_deferred_count"]==m["division_record_people_count"]==4
+    assert m["house_exception"] and not m["house_universal_waiver"] and m["goods_claim_satisfaction_recorded"]
+    assert c["goods_catalogue_display"]=="416 December 16 CE" and c["goods_publisher_year_bce"]==420 and c["prior_r33_marriage_publisher_year_bce"]==449
+    assert all(x is None for x in (m["cumulative_actual_penalty"],m["goods_actual_compensation"],m["division_future_actual"],m["division_person_value_model"],c["independent_calendar_recalculation"]))
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("R34: 3 primary records, publisher chronology, 8 observations, distinct conditional penalties and claim exception; eight lanes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -618,3 +633,4 @@ if __name__=="__main__":
     verify_r31()
     verify_r32()
     verify_r33()
+    verify_r34()

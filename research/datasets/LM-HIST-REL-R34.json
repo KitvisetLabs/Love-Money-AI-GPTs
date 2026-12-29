@@ -1,0 +1,182 @@
+{
+  "packet": "LM-HIST-REL-R34",
+  "input": "1c3e206abc5d7836815985366c5b81ebe188899c",
+  "sources": [
+    {
+      "id": "GOODS",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=308131",
+      "creator": "James D. Moore, Verena Lepper, ERC ELEPHANTINE",
+      "version": "Cairo JdE37111, TAD B2.9, TM89449, 2022-07-29",
+      "rights": "CC BY-NC-SA 4.0 catalogue; independent factual paraphrase only."
+    },
+    {
+      "id": "HOUSE",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=308132",
+      "creator": "James D. Moore, Verena Lepper, ERC ELEPHANTINE",
+      "version": "Cairo JdE37113, TAD B2.10, TM89450, 2022-07-29",
+      "rights": "CC BY-NC-SA 4.0 catalogue; independent factual paraphrase only."
+    },
+    {
+      "id": "DIVISION",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=308129",
+      "creator": "James D. Moore, Verena Lepper, ERC ELEPHANTINE",
+      "version": "Cairo JdE37109, TAD B2.11, TM89451, 2022-07-29",
+      "rights": "CC BY-NC-SA 4.0 catalogue; independent factual paraphrase only."
+    },
+    {
+      "id": "EDITION",
+      "url": "https://www.sbl-site.org/assets/pdfs/pubs/069552P.front.pdf#page=6",
+      "creator": "Bezalel Porten et al., The Elephantine Papyri in English",
+      "version": "Publisher front matter, B28–B33, SBL edition ISBN 9781589836280",
+      "rights": "Open-access publisher preview only; dates/edition facts, no copyrighted text."
+    }
+  ],
+  "rows": [
+    {
+      "id": "R34-1",
+      "source": "GOODS",
+      "locator": "R1–9; date metadata",
+      "claim": "Year4 Darius; two claimants allege goods deposited/retained by father of two respondents, report satisfaction after interrogation before chief and troop commander. Catalogue date 416 CE contradicts body and published edition.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R34-2",
+      "source": "GOODS",
+      "locator": "R10–16",
+      "claim": "Future-suit waiver protects respondents and descendants; 10 karsh with two quarters per karsh; no payment recorded.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R34-3",
+      "source": "HOUSE",
+      "locator": "R1–8",
+      "claim": "416 BCE catalogue dual year8/9; withdrawal before troop commander to two brothers, sons of Nathan and Mibtahiah. Temple and royal road adjoining, mother's house distinct.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R34-4",
+      "source": "HOUSE",
+      "locator": "R9–17",
+      "claim": "Future-suit 10 karsh with two quarters per karsh; explicit exception for children of Jezaniah. No inference that all possible claimants barred.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R34-5",
+      "source": "DIVISION",
+      "locator": "R1–7",
+      "claim": "410 BCE; coercive institution of inherited enslaved people, two individuals assigned to respective brothers; count does not reflect worth or justify ownership.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R34-6",
+      "source": "DIVISION",
+      "locator": "R8–14; V1",
+      "claim": "10 karsh pure silver future suit over one assigned individual; two related individuals left for later allocation; unilateral voice and endorsement for one brother, later allocation not recorded.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R34-7",
+      "source": "EDITION",
+      "locator": "p.6 B28–B33",
+      "claim": "Publisher date index gives B2.9 Sep2–30 420 BCE, B2.10 Dec16 416 BCE, B2.11 Feb10 410 BCE; also B2.6 Oct14 449 BCE (R33 prior conflicting date witness), B2.8 Aug26 440 BCE (R32).",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R34-8",
+      "source": "EDITION",
+      "locator": "p.6 B29",
+      "claim": "Publisher date index B2.7 Nov17 446 BCE, previous R33 retained year19 only; edition-specific date not re-derived.",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "nominal_penalty_karsh": [
+      10,
+      10,
+      10
+    ],
+    "goods_house_qualification": "two quarters per karsh",
+    "division_qualification": "pure silver; no same surcharge specified",
+    "distinct_trigger_count": 3,
+    "cumulative_actual_penalty": null,
+    "goods_claim_satisfaction_recorded": true,
+    "goods_actual_compensation": null,
+    "house_exception": "children of Jezaniah son of Uriah",
+    "house_universal_waiver": false,
+    "division_record_people_count": 4,
+    "division_record_assigned_count": 2,
+    "division_record_deferred_count": 2,
+    "division_future_actual": null,
+    "division_person_value_model": null
+  },
+  "chronology": {
+    "goods_body_regnal_year": 4,
+    "goods_catalogue_display": "416 December 16 CE",
+    "goods_publisher_year_bce": 420,
+    "house_catalogue_year_bce": 416,
+    "division_catalogue_year_bce": 410,
+    "prior_r33_marriage_publisher_year_bce": 449,
+    "prior_r32_goods_publisher_year_bce": 440,
+    "prior_r33_transfer_publisher_year_bce": 446,
+    "independent_calendar_recalculation": null
+  },
+  "method": {
+    "primary": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb8_root-pli-ms.json",
+    "locators": [
+      "vb8:1.2",
+      "vb8:8.8",
+      "vb8:14.7",
+      "vb8:16.7"
+    ],
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara",
+    "rights": "Pinned LICENSE.md CC0 supported translations, separate rights; locators only.",
+    "analogy": [
+      "Keep claim, response, waiver and actual compensation distinct",
+      "Explicit exception falsifies universal protection",
+      "Historical record of coercion, no human value or exploitation inference; non-harm"
+    ]
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_INTERGENERATIONAL_WITHDRAWAL_AND_SCOPE",
+      "next_action": "Reconcile source catalogue date errors by publisher/edition and original calendar"
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_INTERGENERATIONAL_WITHDRAWAL_AND_SCOPE",
+      "next_action": "Distinguish official presence from adjudication record"
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_INTERGENERATIONAL_WITHDRAWAL_AND_SCOPE",
+      "next_action": "Track related named people with dignity and coercion context, no value model"
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_INTERGENERATIONAL_WITHDRAWAL_AND_SCOPE",
+      "next_action": "Temple-road boundary not religious causation"
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_INTERGENERATIONAL_WITHDRAWAL_AND_SCOPE",
+      "next_action": "Conditional nominal penalties, exclusions and units"
+    },
+    {
+      "id": "LM-AI",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Record temporal/claim scope and unresolved date"
+    },
+    {
+      "id": "LM-ATH",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "No occult inference or spiritual ranking"
+    },
+    {
+      "id": "LM-FUT",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Modern human rights/legal history independent sources"
+    }
+  ],
+  "limits": "Historical coercive contracts evidence only. No optimization, commodification, or person valuation; penalties not actual payment; no causal religion claims."
+}

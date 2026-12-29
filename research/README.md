@@ -65,3 +65,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R32 legal oaths, withdrawal and documentary inheritance](LM-HIST-REL-R32.md): explicit title record link, nominal conditional ratios, date error and boundary discrepancy; eight lanes.
 
 - [R33 household rights and dowry reconciliation](LM-HIST-REL-R33.md): matching body and discrepant summary, conditional property branches, variants and eight lanes.
+
+- [R34 intergenerational withdrawals and claim exceptions](LM-HIST-REL-R34.md): three primary texts, publisher date corrections and non-harm; eight lanes.
