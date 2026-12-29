@@ -599,6 +599,21 @@ def verify_r34():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("R34: 3 primary records, publisher chronology, 8 observations, distinct conditional penalties and claim exception; eight lanes.")
 
+def verify_r35():
+    p=json.loads((DATA / "LM-HIST-REL-R35.json").read_text(encoding="utf-8"))
+    assert len({r["id"] for r in p["sources"]})==5 and len({r["id"] for r in p["rows"]})==8
+    assert {r["source"] for r in p["rows"]}=={r["id"] for r in p["sources"]}
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"])
+    m=p["model"]
+    assert len(m["cases"])==4 and all(c["grain"]//c["sheep"]==c["ratio"] and c["grain"]%c["sheep"]==0 for c in m["cases"])
+    assert sorted({c["ratio"] for c in m["cases"]})==m["observed_ratio_set"]==[10,20]
+    assert {c["ratio"] for c in m["cases"] if c["year"]==24}=={10,20} and m["same_year_counterexample"] and not m["ratio_is_universal"]
+    assert sum(m["pf352_allocations"])==m["cases"][0]["sheep"]==8
+    a=m["pf362"]; assert a["grain"]//10==a["possible_if_ratio10"]==4 and a["grain"]//20==a["possible_if_ratio20"]==2
+    assert all(x is None for x in (a["sheep"],a["actual"],m["pf365"]["grain"],m["pf366"]["sheep"],m["actual_market_price"],m["actual_silver_price"],m["actual_ritual_outcome"]))
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("R35: five edition locators, eight observations, four exact exchange cases, same-year counterexample and missing quantity branches; eight lanes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -634,3 +649,4 @@ if __name__=="__main__":
     verify_r32()
     verify_r33()
     verify_r34()
+    verify_r35()

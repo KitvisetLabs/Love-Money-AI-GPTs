@@ -71,3 +71,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [R33 household rights and dowry reconciliation](LM-HIST-REL-R33.md): matching body and discrepant summary, conditional property branches, variants and eight lanes.
 
 - [R34 intergenerational withdrawals and claim exceptions](LM-HIST-REL-R34.md): three primary texts, publisher date corrections and non-harm; eight lanes.
+
+- [R35 Persepolis regional commodity exchange and ceremony contexts](LM-HIST-REL-R35.md): four cases, same-year counterexample, unknown sheep count branches, eight lanes.

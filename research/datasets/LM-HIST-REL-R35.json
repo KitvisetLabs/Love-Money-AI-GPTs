@@ -1,0 +1,221 @@
+{
+  "packet": "LM-HIST-REL-R35",
+  "input": "823b1872c94c5b6d3971cf3eaea91dad4f9fc120",
+  "sources": [
+    {
+      "id": "PF352",
+      "url": "https://oi.uchicago.edu/sites/default/files/uploads/shared/docs/oip92.pdf#page=164",
+      "creator": "Richard T. Hallock, Oriental Institute, University of Chicago",
+      "version": "Persepolis Fortification Tablets, OIP92 (1969), DOI 10.83354/9b6c-t494; PF352 pp153–154",
+      "rights": "CC BY-NC-ND 4.0 publisher; factual quantities and independently authored analysis only; no translation, transcription or image reproduction."
+    },
+    {
+      "id": "PF362",
+      "url": "https://oi.uchicago.edu/sites/default/files/uploads/shared/docs/oip92.pdf#page=165",
+      "creator": "Richard T. Hallock, Oriental Institute, University of Chicago",
+      "version": "Persepolis Fortification Tablets, OIP92 (1969), DOI 10.83354/9b6c-t494; PF362 p155",
+      "rights": "CC BY-NC-ND 4.0 publisher; factual quantities and independently authored analysis only; no translation, transcription or image reproduction."
+    },
+    {
+      "id": "PF363_367",
+      "url": "https://oi.uchicago.edu/sites/default/files/uploads/shared/docs/oip92.pdf#page=166",
+      "creator": "Richard T. Hallock, Oriental Institute, University of Chicago",
+      "version": "Persepolis Fortification Tablets, OIP92 (1969), DOI 10.83354/9b6c-t494; PF363,364,365,366,367 p156",
+      "rights": "CC BY-NC-ND 4.0 publisher; factual quantities and independently authored analysis only; no translation, transcription or image reproduction."
+    },
+    {
+      "id": "COMPARISON",
+      "url": "https://oi.uchicago.edu/sites/default/files/uploads/shared/docs/oip92.pdf#page=27",
+      "creator": "Richard T. Hallock, Oriental Institute, University of Chicago",
+      "version": "Persepolis Fortification Tablets, OIP92 (1969), DOI 10.83354/9b6c-t494; Editorial comparison p17",
+      "rights": "CC BY-NC-ND 4.0 publisher; factual quantities and independently authored analysis only; no translation, transcription or image reproduction."
+    },
+    {
+      "id": "SEMANTICS",
+      "url": "https://oi.uchicago.edu/sites/default/files/uploads/shared/docs/oip92.pdf#page=28",
+      "creator": "Richard T. Hallock, Oriental Institute, University of Chicago",
+      "version": "Persepolis Fortification Tablets, OIP92 (1969), DOI 10.83354/9b6c-t494; Editorial discussion p18",
+      "rights": "CC BY-NC-ND 4.0 publisher; factual quantities and independently authored analysis only; no translation, transcription or image reproduction."
+    }
+  ],
+  "rows": [
+    {
+      "id": "R35-1",
+      "source": "PF352",
+      "locator": "lines 1–16",
+      "claim": "Year22, 80 BAR grain exchanged for 8 sheep, priest Ururu; four allocations each 2, named recipient/site readings partly uncertain.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R35-2",
+      "source": "PF362",
+      "locator": "lines 1–8",
+      "claim": "Year22, 40 BAR grain exchanged for sheep, count of sheep not given; seal and left edge damage.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R35-3",
+      "source": "PF363_367",
+      "locator": "PF363 lines 1–10",
+      "claim": "Year23 30 BAR and 3 sheep, Manyakka and Aksimasra, Pumu; uncertain shrine reading, seal154.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R35-4",
+      "source": "PF363_367",
+      "locator": "PF364 lines 1–9",
+      "claim": "Year24 same quantities and named counterparties, seal154; erasures, distinguish separate record by date; actual disbursement independently unverified.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R35-5",
+      "source": "PF363_367",
+      "locator": "PF365–366",
+      "claim": "PF365 quantity lost, possible seed-related presentation uncertain; PF366 200 BAR grain for ritual specified, no sheep exchange quantity.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R35-6",
+      "source": "PF363_367",
+      "locator": "PF367 lines 1–11",
+      "claim": "Year24 120 BAR grain and 6 sheep; priest Kitindu, ceremony; explicit 20 BAR per sheep.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R35-7",
+      "source": "COMPARISON",
+      "locator": "p17",
+      "claim": "Editor identifies five 10:1 and two 20:1 barley/sheep cases, with ceremony context for 20:1; missing PF362 sheep number not given.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R35-8",
+      "source": "SEMANTICS",
+      "locator": "p18",
+      "claim": "Editor flags alternative meanings of utilization verb, including possession-related vs ritual act; commodity entry is not evidence actual spiritual outcome.",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "region": "Persepolis / Achaemenid Persia",
+    "grain_unit": "BAR (as edition)",
+    "cases": [
+      {
+        "tablet": "PF352",
+        "year": 22,
+        "grain": 80,
+        "sheep": 8,
+        "ratio": 10
+      },
+      {
+        "tablet": "PF363",
+        "year": 23,
+        "grain": 30,
+        "sheep": 3,
+        "ratio": 10
+      },
+      {
+        "tablet": "PF364",
+        "year": 24,
+        "grain": 30,
+        "sheep": 3,
+        "ratio": 10
+      },
+      {
+        "tablet": "PF367",
+        "year": 24,
+        "grain": 120,
+        "sheep": 6,
+        "ratio": 20
+      }
+    ],
+    "pf352_allocations": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "pf362": {
+      "grain": 40,
+      "sheep": null,
+      "possible_if_ratio10": 4,
+      "possible_if_ratio20": 2,
+      "actual": null
+    },
+    "pf365": {
+      "grain": null
+    },
+    "pf366": {
+      "grain": 200,
+      "sheep": null
+    },
+    "observed_ratio_set": [
+      10,
+      20
+    ],
+    "same_year_counterexample": true,
+    "ratio_is_universal": false,
+    "actual_market_price": null,
+    "actual_silver_price": null,
+    "actual_ritual_outcome": null
+  },
+  "method": {
+    "primary": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb8_root-pli-ms.json",
+    "locators": [
+      "vb8:1.2",
+      "vb8:8.8",
+      "vb8:14.7",
+      "vb8:16.7"
+    ],
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara",
+    "rights": "Pinned LICENSE.md CC0 supported translations, separate rights; locators only.",
+    "analogy": [
+      "Test alternative ratio on missing quantity, retain null actual",
+      "Same regnal year with different context disproves single observed exchange rate",
+      "Separate commodity transaction evidence and religious inference; neutrality"
+    ]
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_PERSEPOLIS_COMMODITY_AND_RELIGIOUS_RECORDS",
+      "next_action": "Inspect tablet witnesses and broader PF chronological context"
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_PERSEPOLIS_COMMODITY_AND_RELIGIOUS_RECORDS",
+      "next_action": "Track seal and administrative actors without equating offices across regions"
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_PERSEPOLIS_COMMODITY_AND_RELIGIOUS_RECORDS",
+      "next_action": "Examine religious personnel and independent labor/ration evidence"
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_PERSEPOLIS_COMMODITY_AND_RELIGIOUS_RECORDS",
+      "next_action": "Compare ritual types and editor lexical uncertainty"
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_PERSEPOLIS_COMMODITY_AND_RELIGIOUS_RECORDS",
+      "next_action": "Test contextual rates against more cases; no imputed actual missing number"
+    },
+    {
+      "id": "LM-AI",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Represent source editions, missing quantity and contextual rate"
+    },
+    {
+      "id": "LM-ATH",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "No efficacy or divine causation"
+    },
+    {
+      "id": "LM-FUT",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Separate modern commodities/FX from ancient ratios"
+    }
+  ],
+  "limits": "Selected ancient administrative records; no generalized market price or spiritual causal effect, no independent payment or ritual performance verified."
+}
