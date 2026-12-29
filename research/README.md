@@ -41,3 +41,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 [R20 Milon receipt assertions](LM-HIST-REL-R20.md) · [register](datasets/LM-HIST-REL-R20.json): two receipt events and four witnesses, 20/21 drachmas, no duplicate transfer or auction nexus.
 
 [R21 Persian-era temple appointment](LM-HIST-REL-R21.md) · [register](datasets/LM-HIST-REL-R21.json): satrap directive/priests' response, actual 1/2 deben receipt and distinct earlier record; date and fee scope unresolved.
+
+[R22 Persian temple office income](LM-HIST-REL-R22.md) · [register](datasets/LM-HIST-REL-R22.json): woman income rights, original/copy, later documentary chain, unit/date alternatives and conditional arithmetic.

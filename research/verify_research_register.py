@@ -389,6 +389,24 @@ def verify_r21():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("R21: four Persian-era records, eight claims, receipt total and date boundaries; eight lanes.")
 
+def verify_r22():
+    from fractions import Fraction
+    p=json.loads((DATA / "LM-HIST-REL-R22.json").read_text(encoding="utf-8"))
+    assert len({r["id"] for r in p["sources"]})==3 and len({r["id"] for r in p["rows"]})==8
+    assert {r["source"] for r in p["rows"]}=={r["id"] for r in p["sources"]}
+    assert all(r["independent_actual_income"] is None and r["actual_penalty"] is None for r in p["rows"])
+    g=p["grant"]
+    assert g["independent_contracts"]==1 and g["summary_unit"]!=g["line_unit"] and g["resolved_unit"] is None
+    assert g["witnesses_original"]==g["witnesses_copy"]==8
+    for r in g["fixtures"]:
+        assert 3*r["daughter_chest"]==r["father_chest"] and 3*r["daughter_allotment"]==r["father_allotment"]
+    e=p["exchange"]
+    assert sum(Fraction(x,y) for x,y in e["fractions"])==e["same_unit_conditional_sum"]==1
+    assert e["intermediate_deben"]+e["same_unit_conditional_sum"]==e["penalty_deben"]==20
+    assert e["received_days"] is None and e["actual_unit_conversion"] is None and e["actual_outcome"] is None
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("R22: three source records, eight claims, original/copy, two share fixtures, conditional fraction sum, eight lanes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -411,3 +429,4 @@ if __name__=="__main__":
     verify_r19()
     verify_r20()
     verify_r21()
+    verify_r22()

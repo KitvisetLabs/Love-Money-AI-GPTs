@@ -45,3 +45,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 2026-12-29 — [R20](LM-HIST-REL-R20.md): two actual receipt assertions, four source locators/eight claims, two recorded balance checks; date variant and independent bank evidence open.
 
 2026-12-29 — [R21](LM-HIST-REL-R21.md): four Darius-era source records/eight claims, cumulative receipt difference, date/source uncertainty; separate from Milon and no actual appointment-fee rate.
+
+2026-12-29 — [R22](LM-HIST-REL-R22.md): three direct document locators, eight claims, 1/3 paternal share, penalty unit variant, documentary chain and alternative dates. No actual payment or enforcement.

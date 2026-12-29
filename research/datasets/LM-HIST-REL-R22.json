@@ -1,0 +1,221 @@
+{
+  "packet": "LM-HIST-REL-R22",
+  "input": "f261401cc6d66fd645cf8e75dcb723502ed7a6db",
+  "sources": [
+    {
+      "id": "ORIG",
+      "creator": "Jan Moje, ERC ELEPHANTINE",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=307650",
+      "version": "dataset 307650 last change 2022-07-29; Pap.Vindob. D10150 TM45743; Erichsen 1963 A; Martin 1996 C28",
+      "rights": "CC BY-NC-SA 4.0 dataset; independently phrased facts and precise locators only, no images or translation reproduced."
+    },
+    {
+      "id": "COPY",
+      "creator": "Jan Moje, ERC ELEPHANTINE",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=307651",
+      "version": "dataset 307651 last change 2022-07-29; Pap.Vindob. D10152+10153+unnumbered fragment TM45745; Erichsen 1963 B/C",
+      "rights": "CC BY-NC-SA 4.0 dataset; independently phrased facts and precise locators only, no images or translation reproduced."
+    },
+    {
+      "id": "LATER",
+      "creator": "Jan Moje, ERC ELEPHANTINE",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=307665",
+      "version": "dataset 307665 last change 2022-07-29; Pap.Vindob. D10151 TM45744; Lüddeckens 1965 no5; Martin 1996 C29",
+      "rights": "CC BY-NC-SA 4.0 dataset; independently phrased facts and precise locators only, no images or translation reproduced."
+    }
+  ],
+  "rows": [
+    {
+      "id": "R22-1",
+      "source": "ORIG",
+      "locator": "R1–3",
+      "claim": "Darius year12 Mesore, 510 BCE catalogue interval; father transfers 1/3 of his inherited shares in two temple administrative offices to daughter Seniah.",
+      "independent_actual_income": null,
+      "actual_penalty": null
+    },
+    {
+      "id": "R22-2",
+      "source": "ORIG",
+      "locator": "R4–7, verso 1–8",
+      "claim": "Conditional penalty 5 silver deben in line/translation vs 5 kite in summary; eight witness names, donor autographic endorsement.",
+      "independent_actual_income": null,
+      "actual_penalty": null
+    },
+    {
+      "id": "R22-3",
+      "source": "COPY",
+      "locator": "R1–3",
+      "claim": "Same transfer and penalty line, same summary/translation unit discrepancy; fragmentary copied version.",
+      "independent_actual_income": null,
+      "actual_penalty": null
+    },
+    {
+      "id": "R22-4",
+      "source": "COPY",
+      "locator": "verso 1–8 and handwriting",
+      "claim": "Names copied in one hand, not eight new witnesses; no second transfer.",
+      "independent_actual_income": null,
+      "actual_penalty": null
+    },
+    {
+      "id": "R22-5",
+      "source": "LATER",
+      "locator": "R1–2, summary",
+      "claim": "Separate exchange contract 6 months+25 days office income for 7 months and missing days in other temple office.",
+      "independent_actual_income": null,
+      "actual_penalty": null
+    },
+    {
+      "id": "R22-6",
+      "source": "LATER",
+      "locator": "R4",
+      "claim": "Conditional penalty 20 silver deben; stated intermediate 19 deben plus fractional signs, last label kite. No actual fine.",
+      "independent_actual_income": null,
+      "actual_penalty": null
+    },
+    {
+      "id": "R22-7",
+      "source": "LATER",
+      "locator": "R5–6",
+      "claim": "Mentions earlier Seniah 1/3 contract and another copy, total 5 papyrus rolls; supports documentary chain, no actual income realization.",
+      "independent_actual_income": null,
+      "actual_penalty": null
+    },
+    {
+      "id": "R22-8",
+      "source": "LATER",
+      "locator": "Dates / Comments",
+      "claim": "Catalogue Artaxerxes I 460 BCE; alternative Artaxerxes III 339/338 BCE attributed to Lüddeckens.",
+      "independent_actual_income": null,
+      "actual_penalty": null
+    }
+  ],
+  "grant": {
+    "share_fraction": {
+      "num": 1,
+      "den": 3
+    },
+    "actual_father_share": null,
+    "actual_income": null,
+    "summary_unit": "kite",
+    "line_unit": "silver deben",
+    "penalty_numeral": 5,
+    "resolved_unit": null,
+    "witnesses_original": 8,
+    "witnesses_copy": 8,
+    "independent_contracts": 1,
+    "fixtures": [
+      {
+        "father_chest": 9,
+        "father_allotment": 12,
+        "daughter_chest": 3,
+        "daughter_allotment": 4
+      },
+      {
+        "father_chest": 6,
+        "father_allotment": 3,
+        "daughter_chest": 2,
+        "daughter_allotment": 1
+      }
+    ]
+  },
+  "exchange": {
+    "given_months": 6,
+    "given_days": 25,
+    "received_months": 7,
+    "received_days": null,
+    "penalty_deben": 20,
+    "intermediate_deben": 19,
+    "fractions": [
+      [
+        2,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        30
+      ],
+      [
+        1,
+        60
+      ],
+      [
+        1,
+        60
+      ]
+    ],
+    "same_unit_conditional_sum": 1,
+    "actual_unit_conversion": null,
+    "date_catalogue": "460 BCE",
+    "date_alternative": "339/338 BCE",
+    "actual_outcome": null
+  },
+  "method": {
+    "primary": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb8_root-pli-ms.json",
+    "locators": [
+      "vb8:1.2",
+      "vb8:8.8",
+      "vb8:14.7",
+      "vb8:16.7"
+    ],
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara",
+    "rights": "Pinned LICENSE.md CC0 supported translations, separate rights; locators only.",
+    "analogy": [
+      "Prevent conflation",
+      "Correct assumptions",
+      "Develop comparisons",
+      "Preserve reviewable results"
+    ]
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_OFFICE_INCOME_AND_WOMAN_CONTRACT",
+      "next_action": "Compare editions and regnal dating, check unit ambiguity."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_OFFICE_INCOME_AND_WOMAN_CONTRACT",
+      "next_action": "Distinguish office rights and actual appointments."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_OFFICE_INCOME_AND_WOMAN_CONTRACT",
+      "next_action": "Trace Seniah income rights and implementation, no general equality claim."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_OFFICE_INCOME_AND_WOMAN_CONTRACT",
+      "next_action": "Office income/property and treasury roles; not actual spiritual rank."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_OFFICE_INCOME_AND_WOMAN_CONTRACT",
+      "next_action": "Keep father share, fraction, penalty, and income separate; do not convert units."
+    },
+    {
+      "id": "LM-AI",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Group original/copy and later chain without duplication."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "No magical enforcement or domination claim."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Independent modern evidence."
+    }
+  ],
+  "limits": "Three source records, first two versions of one contract. Later record possible chronological variants. No actual income/penalty or unit conversion."
+}
