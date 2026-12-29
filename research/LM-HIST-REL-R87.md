@@ -1,0 +1,10 @@
+# LM HIST REL R87: priestly craft tax and civic collective license
+
+- [YOUTIE35 TM 10575](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/10/10575.xml) — DDbDP contributors; edition/date in TEI; DDbDP TEI CC BY 3.0 exact URI; original analysis.
+- [LOUVRE38 TM 11851](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/11/11851.xml) — DDbDP contributors; edition/date in TEI; DDbDP TEI CC BY 3.0 exact URI; original analysis.
+
+P.Coll.Youtie 1.35 (177 CE catalogue context) lines4–6 reads priest of first phyle and craft-tax term, year17; 4 drachmas partly unclear/restored and 3-obol surcharge separate. Face vector (4 dr,3 ob) conditional on reading, not a universally charged trade tax. Compare earlier R86 P.Lond.2.478 (100dra, revised tax-term alternative) from same locality, no proof same individual despite repeated name or same assessment base. 
+
+P.Louvre 1.38 (216/217 CE catalogue context), lines3–9: abbreviated priestly title and councillor, appointed by council as meridarch; fishermen collective donkey-license payment, year25, words and numerals repeat 16 drachmas16 obols. Do not double to32/32; no group member count or individual allocation. The abbreviation does not justify precisely reconstructing clerical office. 
+
+Face vector difference relative to first text (12dr,13ob) is simple arithmetic across unrelated records, **not** a burden difference or tax rate: categories/dates/group denominators differ. This provides real historical overlap of religious roles, civic administration and economic activity while avoiding causal claim (religion did not demonstrably cause the fee). Abhidhamma condition/comparison method guides limits, LM028 event-specific models and LM029 symbolic hypothesis remain separate. Eight lanes [structured data](datasets/LM-HIST-REL-R87.json); verify `python3 research/verify_research_register.py`. Next genuinely matched receipt/assessment event and group denominator, no live finance or supernatural claims.

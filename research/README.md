@@ -208,3 +208,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [Cross-project integration R19](integration/CROSS_PROJECT_INTEGRATION_R19.md) — 30 exact artifacts, corrected LKL pins and recurring supply control.
 
 - [R86 tax bases, bank endpoints and separate fee columns](LM-HIST-REL-R86.md): four historical documents across Ptolemaic and Roman settings.
+
+- [R87 priestly craft tax and civic collective license](LM-HIST-REL-R87.md): two new documents, distinct group and fee scope.

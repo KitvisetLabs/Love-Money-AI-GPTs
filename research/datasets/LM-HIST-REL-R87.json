@@ -1,0 +1,158 @@
+{
+  "packet": "LM-HIST-REL-R87",
+  "input": "db7e1eef2fbada2224d6d8a4ff6a0f0847f9f550",
+  "sources": [
+    {
+      "id": "YOUTIE35",
+      "tm": 10575,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/10/10575.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/10/10575.xml",
+      "blob": "91c66c69a0639311f4ce42bccefc6cc9810d6357",
+      "creator": "DDbDP contributors; edition/date in TEI",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0 exact URI; original analysis"
+    },
+    {
+      "id": "LOUVRE38",
+      "tm": 11851,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/11/11851.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/11/11851.xml",
+      "blob": "0a80db517bd456d4603c0e8197cb8d860f3800b8",
+      "creator": "DDbDP contributors; edition/date in TEI",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0 exact URI; original analysis"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "YOUTIE35",
+      "tokens": [
+        "<num value=\"17\">ιζ</num>",
+        "<num value=\"4\"><unclear>δ</unclear></num>",
+        "<num value=\"3\"><expan><ex>τριώβολον</ex></expan></num>",
+        "<reg>ἱερεὺς</reg>"
+      ],
+      "counts": {
+        "<num value=\"17\">ιζ</num>": 2
+      }
+    },
+    {
+      "source": "LOUVRE38",
+      "tokens": [
+        "<expan>ἀρχι<ex>ερ-  </ex></expan>",
+        "<expan>μεριδ<ex>άρχῃ</ex></expan>",
+        "<expan>διπ<ex>λώματος</ex></expan>",
+        "<num value=\"16\">ιϛ</num>",
+        "<num value=\"25\">κε</num>"
+      ],
+      "counts": {
+        "<num value=\"16\">ιϛ</num>": 2,
+        "<num value=\"25\">κε</num>": 2
+      }
+    }
+  ],
+  "rows": [
+    {
+      "source": "YOUTIE35",
+      "locator": "4–6",
+      "claim": "Priest/craft tax, written 4 drachma partly unclear plus3 obols, separate surcharge.",
+      "id": "R87-1",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "LOUVRE38",
+      "locator": "3–9",
+      "claim": "Council-appointed official with abbreviated priestly title, collective fishermen license 16dr16ob repeated word/numeral.",
+      "id": "R87-2",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "craft": {
+      "year": 17,
+      "base": [
+        4,
+        0
+      ],
+      "surcharge": [
+        0,
+        3
+      ],
+      "vector": [
+        4,
+        3
+      ],
+      "actual_payment": null
+    },
+    "license": {
+      "year": 25,
+      "vector": [
+        16,
+        16
+      ],
+      "word_numeral_duplicate": true,
+      "group_count": null,
+      "individual_allocation": null
+    },
+    "comparison": {
+      "same_tax_scope": null,
+      "conditional_face_vector_difference": [
+        12,
+        13
+      ]
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal.; seek debtor decree and actual settlement, damaged bank rows and individual vs aggregate distinction.; compare duplicate receipts and source disagreements, distinguish asserted cancellation from broad discharge.; distinguish explicit remaining-payment language from ambiguous original base and broad release.; compare monetary standard, obligation/receipt, explicit principal/rate and conditional security.; compare public tax, private monastery allowance, intermediary role, coin standard and repeated amount.; discriminate recurring indiction/levy/payment, receipt scope and restored lines.; preserve revision lemma/rdg, freight charges and settlement roles.; compare account vs partial receipt, local unit conversions and independent evidence for discrepancy.; distinguish loaded, transport oath, requested endpoint acknowledgment and independently observed arrival.; match exact cargo/route/date before endpoint claim, distinguish recipient granary receipts and sheet identifiers.; isolate deleted attribution, subtotal versus header, mixed unit and unknown scope.; distinguish written order, advance price, promised crop delivery and receipt.; check encoded numeral vs displayed glyph and local subtotal before aggregate.; compare bilingual authorization/assessment clauses and independent settlement.; distinguish witness, scribe, receipt promise, and edition availability before inference.; compare dated declarations/receipts and independently confirm matching events.; compare sealed demand vs receipt and distinct tax account categories.; preserve groups, names vs allocations, missing amount and alternative tax terms.; do not equate credit, receipt, unit alternative or untyped numbers.; historical petition average alternatives, bank endpoint and fee vectors.; compare civic/clerical office labels and collective license scope without rate inference."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal.; seek debtor decree and actual settlement, damaged bank rows and individual vs aggregate distinction.; compare duplicate receipts and source disagreements, distinguish asserted cancellation from broad discharge.; distinguish explicit remaining-payment language from ambiguous original base and broad release.; compare monetary standard, obligation/receipt, explicit principal/rate and conditional security.; compare public tax, private monastery allowance, intermediary role, coin standard and repeated amount.; discriminate recurring indiction/levy/payment, receipt scope and restored lines.; preserve revision lemma/rdg, freight charges and settlement roles.; compare account vs partial receipt, local unit conversions and independent evidence for discrepancy.; distinguish loaded, transport oath, requested endpoint acknowledgment and independently observed arrival.; match exact cargo/route/date before endpoint claim, distinguish recipient granary receipts and sheet identifiers.; isolate deleted attribution, subtotal versus header, mixed unit and unknown scope.; distinguish written order, advance price, promised crop delivery and receipt.; check encoded numeral vs displayed glyph and local subtotal before aggregate.; compare bilingual authorization/assessment clauses and independent settlement.; distinguish witness, scribe, receipt promise, and edition availability before inference.; compare dated declarations/receipts and independently confirm matching events.; compare sealed demand vs receipt and distinct tax account categories.; preserve groups, names vs allocations, missing amount and alternative tax terms.; do not equate credit, receipt, unit alternative or untyped numbers.; historical petition average alternatives, bank endpoint and fee vectors.; compare civic/clerical office labels and collective license scope without rate inference."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal.; seek debtor decree and actual settlement, damaged bank rows and individual vs aggregate distinction.; compare duplicate receipts and source disagreements, distinguish asserted cancellation from broad discharge.; distinguish explicit remaining-payment language from ambiguous original base and broad release.; compare monetary standard, obligation/receipt, explicit principal/rate and conditional security.; compare public tax, private monastery allowance, intermediary role, coin standard and repeated amount.; discriminate recurring indiction/levy/payment, receipt scope and restored lines.; preserve revision lemma/rdg, freight charges and settlement roles.; compare account vs partial receipt, local unit conversions and independent evidence for discrepancy.; distinguish loaded, transport oath, requested endpoint acknowledgment and independently observed arrival.; match exact cargo/route/date before endpoint claim, distinguish recipient granary receipts and sheet identifiers.; isolate deleted attribution, subtotal versus header, mixed unit and unknown scope.; distinguish written order, advance price, promised crop delivery and receipt.; check encoded numeral vs displayed glyph and local subtotal before aggregate.; compare bilingual authorization/assessment clauses and independent settlement.; distinguish witness, scribe, receipt promise, and edition availability before inference.; compare dated declarations/receipts and independently confirm matching events.; compare sealed demand vs receipt and distinct tax account categories.; preserve groups, names vs allocations, missing amount and alternative tax terms.; do not equate credit, receipt, unit alternative or untyped numbers.; historical petition average alternatives, bank endpoint and fee vectors.; compare civic/clerical office labels and collective license scope without rate inference."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal.; seek debtor decree and actual settlement, damaged bank rows and individual vs aggregate distinction.; compare duplicate receipts and source disagreements, distinguish asserted cancellation from broad discharge.; distinguish explicit remaining-payment language from ambiguous original base and broad release.; compare monetary standard, obligation/receipt, explicit principal/rate and conditional security.; compare public tax, private monastery allowance, intermediary role, coin standard and repeated amount.; discriminate recurring indiction/levy/payment, receipt scope and restored lines.; preserve revision lemma/rdg, freight charges and settlement roles.; compare account vs partial receipt, local unit conversions and independent evidence for discrepancy.; distinguish loaded, transport oath, requested endpoint acknowledgment and independently observed arrival.; match exact cargo/route/date before endpoint claim, distinguish recipient granary receipts and sheet identifiers.; isolate deleted attribution, subtotal versus header, mixed unit and unknown scope.; distinguish written order, advance price, promised crop delivery and receipt.; check encoded numeral vs displayed glyph and local subtotal before aggregate.; compare bilingual authorization/assessment clauses and independent settlement.; distinguish witness, scribe, receipt promise, and edition availability before inference.; compare dated declarations/receipts and independently confirm matching events.; compare sealed demand vs receipt and distinct tax account categories.; preserve groups, names vs allocations, missing amount and alternative tax terms.; do not equate credit, receipt, unit alternative or untyped numbers.; historical petition average alternatives, bank endpoint and fee vectors.; compare civic/clerical office labels and collective license scope without rate inference."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal.; seek debtor decree and actual settlement, damaged bank rows and individual vs aggregate distinction.; compare duplicate receipts and source disagreements, distinguish asserted cancellation from broad discharge.; distinguish explicit remaining-payment language from ambiguous original base and broad release.; compare monetary standard, obligation/receipt, explicit principal/rate and conditional security.; compare public tax, private monastery allowance, intermediary role, coin standard and repeated amount.; discriminate recurring indiction/levy/payment, receipt scope and restored lines.; preserve revision lemma/rdg, freight charges and settlement roles.; compare account vs partial receipt, local unit conversions and independent evidence for discrepancy.; distinguish loaded, transport oath, requested endpoint acknowledgment and independently observed arrival.; match exact cargo/route/date before endpoint claim, distinguish recipient granary receipts and sheet identifiers.; isolate deleted attribution, subtotal versus header, mixed unit and unknown scope.; distinguish written order, advance price, promised crop delivery and receipt.; check encoded numeral vs displayed glyph and local subtotal before aggregate.; compare bilingual authorization/assessment clauses and independent settlement.; distinguish witness, scribe, receipt promise, and edition availability before inference.; compare dated declarations/receipts and independently confirm matching events.; compare sealed demand vs receipt and distinct tax account categories.; preserve groups, names vs allocations, missing amount and alternative tax terms.; do not equate credit, receipt, unit alternative or untyped numbers.; historical petition average alternatives, bank endpoint and fee vectors.; compare civic/clerical office labels and collective license scope without rate inference."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal.; seek debtor decree and actual settlement, damaged bank rows and individual vs aggregate distinction.; compare duplicate receipts and source disagreements, distinguish asserted cancellation from broad discharge.; distinguish explicit remaining-payment language from ambiguous original base and broad release.; compare monetary standard, obligation/receipt, explicit principal/rate and conditional security.; compare public tax, private monastery allowance, intermediary role, coin standard and repeated amount.; discriminate recurring indiction/levy/payment, receipt scope and restored lines.; preserve revision lemma/rdg, freight charges and settlement roles.; compare account vs partial receipt, local unit conversions and independent evidence for discrepancy.; distinguish loaded, transport oath, requested endpoint acknowledgment and independently observed arrival.; match exact cargo/route/date before endpoint claim, distinguish recipient granary receipts and sheet identifiers.; isolate deleted attribution, subtotal versus header, mixed unit and unknown scope.; distinguish written order, advance price, promised crop delivery and receipt.; check encoded numeral vs displayed glyph and local subtotal before aggregate.; compare bilingual authorization/assessment clauses and independent settlement.; distinguish witness, scribe, receipt promise, and edition availability before inference.; compare dated declarations/receipts and independently confirm matching events.; compare sealed demand vs receipt and distinct tax account categories.; preserve groups, names vs allocations, missing amount and alternative tax terms.; do not equate credit, receipt, unit alternative or untyped numbers.; historical petition average alternatives, bank endpoint and fee vectors.; compare civic/clerical office labels and collective license scope without rate inference."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal.; seek debtor decree and actual settlement, damaged bank rows and individual vs aggregate distinction.; compare duplicate receipts and source disagreements, distinguish asserted cancellation from broad discharge.; distinguish explicit remaining-payment language from ambiguous original base and broad release.; compare monetary standard, obligation/receipt, explicit principal/rate and conditional security.; compare public tax, private monastery allowance, intermediary role, coin standard and repeated amount.; discriminate recurring indiction/levy/payment, receipt scope and restored lines.; preserve revision lemma/rdg, freight charges and settlement roles.; compare account vs partial receipt, local unit conversions and independent evidence for discrepancy.; distinguish loaded, transport oath, requested endpoint acknowledgment and independently observed arrival.; match exact cargo/route/date before endpoint claim, distinguish recipient granary receipts and sheet identifiers.; isolate deleted attribution, subtotal versus header, mixed unit and unknown scope.; distinguish written order, advance price, promised crop delivery and receipt.; check encoded numeral vs displayed glyph and local subtotal before aggregate.; compare bilingual authorization/assessment clauses and independent settlement.; distinguish witness, scribe, receipt promise, and edition availability before inference.; compare dated declarations/receipts and independently confirm matching events.; compare sealed demand vs receipt and distinct tax account categories.; preserve groups, names vs allocations, missing amount and alternative tax terms.; do not equate credit, receipt, unit alternative or untyped numbers.; historical petition average alternatives, bank endpoint and fee vectors.; compare civic/clerical office labels and collective license scope without rate inference."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal.; seek debtor decree and actual settlement, damaged bank rows and individual vs aggregate distinction.; compare duplicate receipts and source disagreements, distinguish asserted cancellation from broad discharge.; distinguish explicit remaining-payment language from ambiguous original base and broad release.; compare monetary standard, obligation/receipt, explicit principal/rate and conditional security.; compare public tax, private monastery allowance, intermediary role, coin standard and repeated amount.; discriminate recurring indiction/levy/payment, receipt scope and restored lines.; preserve revision lemma/rdg, freight charges and settlement roles.; compare account vs partial receipt, local unit conversions and independent evidence for discrepancy.; distinguish loaded, transport oath, requested endpoint acknowledgment and independently observed arrival.; match exact cargo/route/date before endpoint claim, distinguish recipient granary receipts and sheet identifiers.; isolate deleted attribution, subtotal versus header, mixed unit and unknown scope.; distinguish written order, advance price, promised crop delivery and receipt.; check encoded numeral vs displayed glyph and local subtotal before aggregate.; compare bilingual authorization/assessment clauses and independent settlement.; distinguish witness, scribe, receipt promise, and edition availability before inference.; compare dated declarations/receipts and independently confirm matching events.; compare sealed demand vs receipt and distinct tax account categories.; preserve groups, names vs allocations, missing amount and alternative tax terms.; do not equate credit, receipt, unit alternative or untyped numbers.; historical petition average alternatives, bank endpoint and fee vectors.; compare civic/clerical office labels and collective license scope without rate inference."
+    }
+  ],
+  "limits": [
+    "Unrelated dates and tax types; vector difference arithmetic only, no burden comparison."
+  ]
+}
