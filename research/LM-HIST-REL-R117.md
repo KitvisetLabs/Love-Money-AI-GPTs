@@ -1,0 +1,14 @@
+# LM-HIST-REL-R117: Grain type, authorization and deductions
+Owner Kanutsanan Pongpanna. Four newly examined ancient documentary editions, with no modern balance inference.
+
+- DDbDP contributors; O.Trim. 1 10 (2012): [TM 131058, pinned TEI](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/131/131058.xml), blob `bd31f3b56a7f6001dc4eda39fba688806b5a337b`; DDbDP TEI CC BY 3.0; original analysis.
+- DDbDP contributors; P.Oxy. 12 1514 (1916): [TM 21888, pinned TEI](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/21/21888.xml), blob `48ccba5bc7627c751037606aa78c7571cb610de6`; DDbDP TEI CC BY 3.0; original analysis.
+- DDbDP contributors; P.Tebt. 3 1023 descr. (1938): [TM 8013, pinned TEI](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/8/8013.xml), blob `fcc0d7a2c4549537d8433426e505678bd39c4923`; DDbDP TEI CC BY 3.0; original analysis.
+- DDbDP contributors; O.Ashm. Shelton 198 (1988): [TM 70746, pinned TEI](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/70/70746.xml), blob `09a53b740a8d9dc7fd8faa8b2506ec033607ff23`; DDbDP TEI CC BY 3.0; original analysis.
+
+- O.Trim. 1 10, ll.2–4: winter rent account gives wheat 5⅓ artabas and barley 2½ by public measure. Shared measure does not make these identical commodities. Keep vector (16/3 wheat, 5/2 barley); no price or homogeneous grain total.
+- P.Oxy. 12 1514, recto ll.2–5: order to give two artabas barley to a driver, amount restated as two, second hand notes two. Distinct instruction and acknowledgement roles; neither summing repeated amounts to six nor independent delivery confirmation is supported. Verso addresses role; do not use as payment receipt.
+- P.Tebt. 3 1023 descr., ll.7–8 conditional restoration: initial 11+1/2+1/12, editorially supplied 1/3 charge, remaining 11+1/4, cleaning/sieving deductions 1/6+1/12=1/4, residual 11. This checks exact rational consistency, not proof of restored words. Independent displayed entries ll.24–28: 9+1/4, 9, 5+1/12, 11+1/2 plus 1/2 (12), yielding 35+1/3, matching stated subtotal. Both fragments remain documentary record not current actual transfer or aggregate account.
+- O.Ashm. Shelton 198, ll.1–6: Chi-Rho graphic, estate/household steward title and granary issue of barley, twelve restated; first twelve uncertain, numeric restatement explicit. Religious marker and steward role are evidence of document conventions, not identity of institution or personal faith. No verified independent delivery.
+
+LM-028 event-specific conditional model, LM-029 conceptual; types, action role, editorial restoration and institutional identity must be established separately. Abhidhamma-inspired question/condition distinction is a reasoning method not causal proof. All eight lanes in dataset, LM027 hold retained. Run `python3 research/verify_research_register.py` for source pins and fractions.

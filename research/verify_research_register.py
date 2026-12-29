@@ -2558,6 +2558,34 @@ def verify_r116():
     assert v==F(d["conditional_sum"]) and w==F(d["alternate_sum"]) and w-v==F(d["difference"]) and d["actual_reconciliation"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R116 petition, temple-tax amount gap, handshift and grain apparatus.")
+def verify_r117():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R117.json").read_text(encoding="utf-8")); m=p["model"]; a=m["rent"]; b=m["order"]; c=m["seed"]; d=m["store"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert F(a["wheat"])==F(16,3) and F(a["barley"])==F(5,2) and a["common_measure"] and a["commodity_total"] is None and a["price_conversion"] is None
+    assert b["ordered"]==b["restated_total"]==b["second_hand_noted"]==2 and b["actual_transfer"] is None
+    assert F(c["initial"])-F(c["first_deduction"])==F(c["intermediate"]) and F(c["intermediate"])-sum(map(F,c["second_deduction_parts"]))==c["final"]==11 and c["deduction_reconstructed"]
+    assert sum(map(F,c["subtotal_entries"]))==F(c["stated_subtotal"])==F(106,3) and c["actual_reconciliation"] is None
+    assert d["amount"]==d["restatement"]==12 and d["chi_rho"] and d["institution_identity"] is None and d["actual_transfer"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R117: grain type, order acknowledgment, supplied deductions, store issue.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -2674,3 +2702,4 @@ if __name__=="__main__":
     verify_r114()
     verify_r115()
     verify_r116()
+    verify_r117()
