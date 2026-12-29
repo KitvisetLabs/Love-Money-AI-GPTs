@@ -437,6 +437,21 @@ def verify_r24():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("R24: two primary excerpts, two museum metadata records, eight observations, conditional dual notation, no actual payment or whole property assumption.")
 
+def verify_r25():
+    p=json.loads((DATA / "LM-HIST-REL-R25.json").read_text(encoding="utf-8"))
+    assert len({r["id"] for r in p["sources"]})==3 and len({r["id"] for r in p["rows"]})==8
+    assert {r["source"] for r in p["rows"]}=={r["id"] for r in p["sources"]}
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"])
+    t=p["tam"]; w=p["wife"]; g=p["gift"]; m=p["model"]
+    assert t["text_regnal_year"]!=t["metadata_regnal_year"] and t["resolved_regnal_year"] is None and t["resolved_total"] is None and t["erased_half"]
+    assert t["wife_dissolution_shekels"]==t["husband_dissolution_shekels"]==[15,2]
+    assert w["total"]==w["husband_initiated_restitution"]
+    assert [a-b for a,b in zip(w["total"],w["wife_initiated_restitution"])]==m["component_difference"]==[w["bridewealth_karsh"],0,0]
+    assert g["distinct_from_marriage_contract"] and g["donor_penalty_karsh"]==g["challenger_penalty_karsh"]==30
+    assert all(x is None for x in (t["actual_payment"],w["actual_payment"],w["actual_dissolution"],g["actual_penalty"],m["actual_conversion"],m["summed_penalty"]))
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("R25: three primary records, eight observations, exact component difference, separate clauses and unresolved variants, eight lanes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -462,3 +477,4 @@ if __name__=="__main__":
     verify_r22()
     verify_r23()
     verify_r24()
+    verify_r25()

@@ -47,3 +47,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 [R23 Aramaic debt/title](LM-HIST-REL-R23.md) · [register](datasets/LM-HIST-REL-R23.json): uncertain Banit valuation, house sale near temple precinct, erasures and conditional scale without actual enforcement.
 
 - R24 (2026-12-29): [linked house gift/sale, dual silver notation and conditional revision](LM-HIST-REL-R24.md); eight observations, excerpt-only limitations, separate event equations, all eight lane handoffs.
+
+- R25 (2026-12-29): [Marriage and separate house gift, conditional restitution vectors](LM-HIST-REL-R25.md); three primary records, eight observations, two date/amount conflicts, eight lane handoffs.

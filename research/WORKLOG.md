@@ -51,3 +51,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 2026-12-29 — [R23](LM-HIST-REL-R23.md): direct Persian-era debt and sale, eight claims, restored/erased amount and date anomaly; conditional arithmetic only, no actual settlement/FX.
 
 - R24 (2026-12-29): [linked house gift/sale, dual silver notation and conditional revision](LM-HIST-REL-R24.md); eight observations, excerpt-only limitations, separate event equations, all eight lane handoffs.
+
+- R25 (2026-12-29): [Marriage and separate house gift, conditional restitution vectors](LM-HIST-REL-R25.md); three primary records, eight observations, two date/amount conflicts, eight lane handoffs.
