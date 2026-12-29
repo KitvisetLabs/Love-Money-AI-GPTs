@@ -118,3 +118,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 
 - [R56 pinned DDbDP TEI bank/loan/repayment](LM-HIST-REL-R56.md): exact primary XML hashes and conditional rate arithmetic, all lanes and R03 retained.
 - [Cross-project integration R04](integration/CROSS_PROJECT_INTEGRATION_R04.md) — 15 exact source artifacts; owner attribution audit and five compatible extensions.
+
+- [R57 pinned Ptolemaic date and market branch](LM-HIST-REL-R57.md): four primary XML hashes, current/older due-day and same-artifact distinctions, all lanes.

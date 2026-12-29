@@ -976,6 +976,32 @@ def verify_r56():
     assert all(v is None for x in (a,b,c,m) for k,v in x.items() if k.startswith("actual_")) and len({r["id"] for r in p["lane_status"]})==8
     print("R56: three exact TEI hashes, bank variant, repeated amount and conditional rate/default, actual settlement held.")
 
+
+def verify_r57():
+    from fractions import Fraction as F
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    p=json.loads((DATA / "LM-HIST-REL-R57.json").read_text(encoding="utf-8")); m=p["model"]; a=m["amh47"]; b=m["dion"]; c=m["amh50"]; d=m["dry"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in txt and all(token in txt for token in r["tokens"]),s["id"]
+    assert sum(a["recto_verso_quantity"])==a["false_double"]==24 and a["earlier_day"]-a["current_day"]==a["day_of_month_difference"]==29
+    assert a["wheat_artabas"]*F(*a["default_price_multiplier"])*a["conditional_example_price_per_artaba"]==a["conditional_example_full_price"]==180
+    assert b["principal"]+b["interest"]==b["total"]==81 and sum(b["repeated_same_artifact_total"])==b["false_double"]==162 and b["unit_expansions_low_certainty"]
+    assert c["native_principal"]==c["repeat_same_artifact"] and d["recto_restored"] and d["surety_low_certainty"] and a["market_unit_price"] is None
+    assert all(v is None for x in (a,b,c,d,m) for k,v in x.items() if k.startswith("actual_")) and len({r["id"] for r in p["lane_status"]})==8
+    print("R57: four exact TEI hashes, due date 1/30, market branch, same-artifact and certainty distinctions.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -1032,3 +1058,4 @@ if __name__=="__main__":
     verify_r54()
     verify_r55()
     verify_r56()
+    verify_r57()

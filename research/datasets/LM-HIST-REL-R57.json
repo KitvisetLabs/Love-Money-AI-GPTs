@@ -1,0 +1,230 @@
+{
+  "packet": "LM-HIST-REL-R57",
+  "input": "0c3442f9d519aa532b3b10667f28ffc9db4a4466",
+  "sources": [
+    {
+      "id": "AMH47",
+      "tm": 122,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/0/122.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/0/122.xml",
+      "blob": "80a4d5c49450515f9e905cce2c2ae30bd90a0db4",
+      "creator": "Duke Databank of Documentary Papyri contributors; Duke Collaboratory for Classics Computing",
+      "version": "P.Amh.2 47 (1901), current TEI BL1.2 date correction",
+      "rights": "DDbDP TEI CC BY 3.0 explicitly in header; no copied translations/images"
+    },
+    {
+      "id": "DION25",
+      "tm": 3109,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3109.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3109.xml",
+      "blob": "4bb3dc4f7ac809a2f389269e11598feec6ff1d91",
+      "creator": "Duke Databank of Documentary Papyri contributors; Duke Collaboratory for Classics Computing",
+      "version": "P.Dion25 (1982), P.Rein1 26 (1905), Chrest.Mitt164 (1912)",
+      "rights": "DDbDP TEI CC BY 3.0 explicitly in header; no copied translations/images"
+    },
+    {
+      "id": "AMH50",
+      "tm": 124,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/0/124.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/0/124.xml",
+      "blob": "2ebf1e1e325f9ded1eda9389ddbbf21ae9d84ee1",
+      "creator": "Duke Databank of Documentary Papyri contributors; Duke Collaboratory for Classics Computing",
+      "version": "P.Amh.2 50 (1901)",
+      "rights": "DDbDP TEI CC BY 3.0 explicitly in header; no copied translations/images"
+    },
+    {
+      "id": "DRY17",
+      "tm": 255,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/0/255.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/0/255.xml",
+      "blob": "22a65572b6d08bfb9228cfbade29258fdc5bd48e",
+      "creator": "Duke Databank of Documentary Papyri contributors; Duke Collaboratory for Classics Computing",
+      "version": "P.Dryton17 (2002), multiple earlier editions listed in TEI",
+      "rights": "DDbDP TEI CC BY 3.0 explicitly in header; no copied translations/images"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "AMH47",
+      "tokens": [
+        "<num value=\"12\"/>",
+        "<num value=\"12\">ιβ</num>",
+        "<lem resp=\"BL 1.2\"><num value=\"1\">α</num></lem><rdg><num value=\"30\">λ</num></rdg>",
+        "ἡμιόλιον",
+        "ἀγοραῖ τιμήν"
+      ]
+    },
+    {
+      "source": "DION25",
+      "tokens": [
+        "<supplied reason=\"omitted\">τέσσαρας</supplied>",
+        "<num value=\"54\"/>",
+        "<num value=\"27\"/>",
+        "<num value=\"81\"/>",
+        "<num value=\"81\">π",
+        "<ex cert=\"low\">ἀρτάβης</ex>",
+        "<num value=\"3000\"/>"
+      ]
+    },
+    {
+      "source": "AMH50",
+      "tokens": [
+        "<num value=\"5\"/>",
+        "<num value=\"2000\"/>",
+        "<num value=\"30\"/>",
+        "<num value=\"5\">ε</num>  <num value=\"2000\">Β</num> ἡμιόλιον",
+        "διδράχμους"
+      ]
+    },
+    {
+      "source": "DRY17",
+      "tokens": [
+        "<supplied reason=\"lost\"><num value=\"1\">α</num>",
+        "<num value=\"5030\">Ελ</num>",
+        "<supplied reason=\"lost\"> Ἀ</supplied>πόδοσις",
+        "<supplied reason=\"lost\" cert=\"low\">ἔγγυοι"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "AMH47",
+      "locator": "r5–14, v19–20",
+      "observation": "Interest-free 12 wheat artabas, current Pachon day1 versus old day30; day difference29 within named month; verso repeats12; default price 1.5 times market price unknown.",
+      "id": "R57-1",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "DION25",
+      "locator": "r13–18, 28–29, v39",
+      "observation": "Current TEI explicitly supplies omitted four, numeric54/27/81, repeats81 verso; low-certainty expansions per-artaba and bronze drachmas distinguished from numeric3000.",
+      "id": "R57-2",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "AMH50",
+      "locator": "r9–20",
+      "observation": "Native principal 5 talents+2000 appears twice, ordinary interest-free and default markup multiplier separate; no cap or real price.",
+      "id": "R57-3",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "DRY17",
+      "locator": "r18–20, v1–3, v2.2",
+      "observation": "Principal native 1 talent+5030 confirmed verso same artifact, recto amount and interest-free wording restored; mutual surety low certainty; separate repayment annotation not full release.",
+      "id": "R57-4",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "amh47": {
+      "wheat_artabas": 12,
+      "recto_verso_quantity": [
+        12,
+        12
+      ],
+      "false_double": 24,
+      "earlier_day": 30,
+      "current_day": 1,
+      "day_of_month_difference": 29,
+      "default_price_multiplier": [
+        3,
+        2
+      ],
+      "market_unit_price": null,
+      "conditional_example_price_per_artaba": 10,
+      "conditional_example_full_price": 180,
+      "actual_market_unit_price": null,
+      "actual_default": null
+    },
+    "dion": {
+      "principal": 54,
+      "interest": 27,
+      "total": 81,
+      "repeated_same_artifact_total": [
+        81,
+        81
+      ],
+      "false_double": 162,
+      "default_numeric": 3000,
+      "unit_expansions_low_certainty": true,
+      "actual_default": null
+    },
+    "amh50": {
+      "native_principal": [
+        5,
+        2000
+      ],
+      "repeat_same_artifact": [
+        5,
+        2000
+      ],
+      "actual_default": null
+    },
+    "dry": {
+      "native_verso": [
+        1,
+        5030
+      ],
+      "recto_restored": true,
+      "surety_low_certainty": true,
+      "actual_repayment": null
+    },
+    "actual_shared_event": null
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_TEI_EDITION_DATE_AND_PRICE_BASE_DISTINCTIONS",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Independent unit/market data and physical edition collation; no claimed performance."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_TEI_EDITION_DATE_AND_PRICE_BASE_DISTINCTIONS",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Independent unit/market data and physical edition collation; no claimed performance."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_TEI_EDITION_DATE_AND_PRICE_BASE_DISTINCTIONS",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Independent unit/market data and physical edition collation; no claimed performance."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_TEI_EDITION_DATE_AND_PRICE_BASE_DISTINCTIONS",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Independent unit/market data and physical edition collation; no claimed performance."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_TEI_EDITION_DATE_AND_PRICE_BASE_DISTINCTIONS",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Independent unit/market data and physical edition collation; no claimed performance."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_TEI_EDITION_DATE_AND_PRICE_BASE_DISTINCTIONS",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Independent unit/market data and physical edition collation; no claimed performance."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_TEI_EDITION_DATE_AND_PRICE_BASE_DISTINCTIONS",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Independent unit/market data and physical edition collation; no claimed performance."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_TEI_EDITION_DATE_AND_PRICE_BASE_DISTINCTIONS",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Independent unit/market data and physical edition collation; no claimed performance."
+    }
+  ],
+  "limits": [
+    "Same artifact sides not independent documents or duplicate transactions",
+    "Market price example synthetic only",
+    "No spiritual or personal inference; LM027 held, R01–04 preserved"
+  ]
+}
