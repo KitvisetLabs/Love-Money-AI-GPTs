@@ -263,3 +263,6 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [Integration](integration/CROSS_PROJECT_INTEGRATION_R26.md): 29 exact pins, 4 bounded review slices, accepted-cost threshold and actual source results.
 
 - [R100 grain species and repeated monetary entries](LM-HIST-REL-R100.md): local conditional totals, missing and restored rows.
+
+## 2026-12-29 23:30 ICT — R27
+- [Integration](integration/CROSS_PROJECT_INTEGRATION_R27.md): 18 exact pins, 4 bounded review slices, verified print apparatus and seasonal acceptance threshold.

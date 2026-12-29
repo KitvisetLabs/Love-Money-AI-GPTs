@@ -89,3 +89,5 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 - [R25 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R25.md) — 29 exact pins, four bounded reviews and uncertain cost crossover.
 
 - [R26 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R26.md) — 29 exact pins, four bounded reviews, contested electronic reading and accepted-cost reversal.
+
+- [R27 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R27.md) — 18 exact pins, four bounded reviews, visually verified PTS print apparatus and seasonal accepted cost.

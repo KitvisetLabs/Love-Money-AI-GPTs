@@ -252,3 +252,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R26 cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R26.md) — competing textual edition and acceptance cost scope.
 
 - [R100 grain species and repeated monetary entries](LM-HIST-REL-R100.md): local conditional totals, missing and restored rows.
+
+- [R27 cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R27.md) — genuine print critical apparatus and seasonal cost reversal.
