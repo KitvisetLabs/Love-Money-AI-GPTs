@@ -244,3 +244,6 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [R94 imperial image levy and grouped fiscal services](LM-HIST-REL-R94.md): local conditional sums and absent allocation.
 
 - [R95 installment qualification](LM-HIST-REL-R95.md): untyped versus denomination-specific conditional totals.
+
+## 2026-12-29 23:00 ICT — R24
+- [Integration](integration/CROSS_PROJECT_INTEGRATION_R24.md): 27 exact artifacts and 4 bounded review slices; update prior peace evidence.
