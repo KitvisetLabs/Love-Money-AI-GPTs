@@ -18,3 +18,5 @@ undefined
 
 ## 2026-12-30 ICT R34
 - [Cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R34.md): 29 pins, four review slices, material lifetime threshold and source print difference; ongoing.
+
+- [R111 Temple share and bank account](LM-HIST-REL-R111.md): explicit historical 1/10 transfer-tax ratio and incomplete fiscal totals.

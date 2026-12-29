@@ -1,0 +1,223 @@
+{
+  "packet": "LM-HIST-REL-R111",
+  "input": "e0815d5acf3e6eeb3ee2a69e7e8955b0cdfb3056",
+  "sources": [
+    {
+      "id": "GRENF35",
+      "tm": 115,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/0/115.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/0/115.xml",
+      "blob": "c853161cd4915de7179d1ff78a940c794fb60655",
+      "creator": "DDbDP contributors; P.Grenf.2 35 (1897), P.Lond.3 p.XXV 679 (1907)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    },
+    {
+      "id": "ERL48",
+      "tm": 20947,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/20/20947.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/20/20947.xml",
+      "blob": "b3f7b7dada86644196ba48f14e79f6ce3f4873a5",
+      "creator": "DDbDP contributors; P.Erl.48 (1942)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "GRENF35",
+      "tokens": [
+        "ἱερεὺς Σούχου καὶ Ἀφροδίτης",
+        "μέρος τέταρτον",
+        "<num value=\"3000\"/>",
+        "<handShift new=\"m2\"/>",
+        "<ex>δεκάτης</ex>",
+        "τρά<ex>πεζαν</ex>",
+        "<num value=\"3000\">Γ</num>",
+        "<num value=\"300\">τ</num>"
+      ]
+    },
+    {
+      "source": "ERL48",
+      "tokens": [
+        "<num value=\"6300\">",
+        "<num value=\"523\">",
+        "πρακ<ex>τόρων</ex>",
+        "<num value=\"4021\">",
+        "<expan>ἱερ<ex>ατικῶν</ex></expan>",
+        "<num value=\"48\">",
+        "<num value=\"3494\">",
+        "<num value=\"231\">",
+        "<num value=\"76\">",
+        "<num value=\"3600\">",
+        "<num value=\"1133\">",
+        "<num value=\"47\">μζ</num><gap reason=\"lost\" quantity=\"2\" unit=\"character\"/>",
+        "<num value=\"4506\">"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "GRENF35",
+      "id": "R111-1",
+      "scope": {
+        "share": [
+          1,
+          4
+        ],
+        "price_bronze": 3000,
+        "bank_value": 3000,
+        "tax": 300,
+        "nominal_rate": [
+          1,
+          10
+        ],
+        "document_date_day": 18,
+        "docket_day": 30,
+        "whole_property_price": null,
+        "independent_bank_settlement": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "ERL48",
+      "id": "R111-2",
+      "scope": {
+        "visible_bank_drachmas": [
+          4021,
+          48,
+          3494,
+          231,
+          76
+        ],
+        "visible_obols": [
+          4,
+          3
+        ],
+        "mixed_years": [
+          11,
+          10
+        ],
+        "actual_bank_total": null,
+        "collector_talents": 8,
+        "collector_drachma_visible": 523,
+        "bank_talents": 3,
+        "bank_drachma_visible": 2,
+        "bank_drachma_missing_characters": 3,
+        "subtotal_talents": 12,
+        "subtotal_drachma_supplied": 3600,
+        "additional_drachma": 1133,
+        "additional_obols": 4,
+        "final_visible_digits": "47",
+        "final_missing_characters": 2,
+        "conditional_drachma": 4733,
+        "full_reconciliation": null
+      },
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "sale": {
+      "share": [
+        1,
+        4
+      ],
+      "price_bronze": 3000,
+      "bank_value": 3000,
+      "tax": 300,
+      "nominal_rate": [
+        1,
+        10
+      ],
+      "document_date_day": 18,
+      "docket_day": 30,
+      "whole_property_price": null,
+      "independent_bank_settlement": null
+    },
+    "ledger": {
+      "visible_bank_drachmas": [
+        4021,
+        48,
+        3494,
+        231,
+        76
+      ],
+      "visible_obols": [
+        4,
+        3
+      ],
+      "mixed_years": [
+        11,
+        10
+      ],
+      "actual_bank_total": null,
+      "collector_talents": 8,
+      "collector_drachma_visible": 523,
+      "bank_talents": 3,
+      "bank_drachma_visible": 2,
+      "bank_drachma_missing_characters": 3,
+      "subtotal_talents": 12,
+      "subtotal_drachma_supplied": 3600,
+      "additional_drachma": 1133,
+      "additional_obols": 4,
+      "final_visible_digits": "47",
+      "final_missing_characters": 2,
+      "conditional_drachma": 4733,
+      "full_reconciliation": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare dated tax docket to separate bank ledger."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Distinguish public fiscal mechanism and temple property rights."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Separate legal share from whole property."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Temple location and priest role only, no individual belief claim."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Preserve conditional partial sum and lacuna."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "No automatic fill of digit gaps; LM027 hold."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "No spiritual causation or religious ranking."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Find actual independent bank receipt and complete fiscal account."
+    }
+  ],
+  "limits": [
+    "Historical written contract and account, not present financial/tax advice or authority.",
+    "A numerical coincidence or source-docket agreement does not validate entire account or spiritual hypothesis."
+  ]
+}

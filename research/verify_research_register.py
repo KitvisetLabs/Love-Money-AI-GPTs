@@ -2397,6 +2397,32 @@ def verify_r110():
     assert c["amount"]==4 and c["amount_supplied"] and c["liability_month_supplied"] and c["explicit_tax_type"] is None and c["receipt_year"]==c["liability_year"] and c["actual_receipt_confirmed"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R110: occupational taxes, regnal-year scope, editorial alternatives and supplied category limits.")
+def verify_r111():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R111.json").read_text(encoding="utf-8")); m=p["model"]; a=m["sale"]; b=m["ledger"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert F(a["tax"],a["price_bronze"])==F(*a["nominal_rate"])==F(1,10) and a["bank_value"]==a["price_bronze"] and a["docket_day"]-a["document_date_day"]==12 and a["whole_property_price"] is None and a["independent_bank_settlement"] is None
+    assert sum(b["visible_bank_drachmas"])==7870 and sum(b["visible_obols"])==7 and len(b["mixed_years"])==2 and b["actual_bank_total"] is None
+    assert b["subtotal_drachma_supplied"]+b["additional_drachma"]==b["conditional_drachma"]==4733 and str(b["conditional_drachma"]).startswith(b["final_visible_digits"]) and b["final_missing_characters"]==2 and b["full_reconciliation"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R111: temple share transfer ratio and lacunose multi-channel fiscal totals.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -2507,3 +2533,4 @@ if __name__=="__main__":
     verify_r108()
     verify_r109()
     verify_r110()
+    verify_r111()
