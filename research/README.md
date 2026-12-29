@@ -25,3 +25,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 [R12 rent offset](LM-HIST-REL-R12.md) · [register](datasets/LM-HIST-REL-R12.json): two distinct Fustat contracts, eight observations and five calculations with two mismatches, conditional reconciliation and no actual offset inference.
 
 [R13 Memphis decree](LM-HIST-REL-R13.md) · [register](datasets/LM-HIST-REL-R13.json): Greek/Demotic variant year eight/nine, three historical source locators, nine claims and conditional two-thirds linen relief.
+
+[R14 Ptolemaic receipts](LM-HIST-REL-R14.md) · [register](datasets/LM-HIST-REL-R14.json): bilingual cloth-tax discrepancy and separate property-transfer 5% conditional model.

@@ -257,6 +257,21 @@ def verify_r13():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("R13: 3 locators, 9 claims, preserved year variant, 3 clause-specific fixtures, 8 lanes. Actual tax receipts unknown.")
 
+def verify_r14():
+    p=json.loads((DATA / "LM-HIST-REL-R14.json").read_text(encoding="utf-8"))
+    assert len({r["id"] for r in p["sources"]})==3 and len({r["id"] for r in p["rows"]})==8
+    assert {r["source"] for r in p["rows"]}=={r["id"] for r in p["sources"]}
+    assert all(r["actual_cash_independently_verified"] is None for r in p["rows"])
+    a=p["account"]
+    assert a["greek_tax_year"]-a["demotic_translation_year"]==p["checks"]["year_delta"]==1
+    assert a["demotic_translation_year"]-a["demotic_transcription_numeral"]==p["checks"]["transcription_delta"]==7
+    assert a["same_obligation"] is None and a["conversion"] is None
+    t=p["transfer"]
+    assert t["price"] is None and t["actual_tax"] is None
+    assert len(t["fixtures"])==3 and all(x*5==y*100 for x,y in t["fixtures"])
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("R14: 3 sources, 8 claims, 2 preserved numeral discrepancies, 3 conditional fixtures, 8 lanes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -271,3 +286,4 @@ if __name__=="__main__":
     verify_r11()
     verify_r12()
     verify_r13()
+    verify_r14()

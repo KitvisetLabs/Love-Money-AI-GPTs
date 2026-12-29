@@ -1,0 +1,179 @@
+{
+  "packet": "LM-HIST-REL-R14",
+  "input": "af0010c6af6b4c3fd845fea8ec83691e30a3c5d7",
+  "sources": [
+    {
+      "id": "O13",
+      "creator": "Jan Moje (Demotic); BerlPap-Team, Ruth Duttenhöfer (Greek), ERC ELEPHANTINE; Ostr. Berlin P.12009, O.Varia13, TM3009",
+      "version": "dataset 100243 last change 2022-07-29; BGU VI 1375 (1922), Vleeming O.Varia13 (1994)",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=100243",
+      "rights": "CC BY-NC-SA 4.0 dataset; only facts and locators, no text/images copied."
+    },
+    {
+      "id": "E8054",
+      "creator": "Global Egyptian Museum / RMAH Brussels",
+      "version": "E.8054; Bingen 1977 p31 no57; Van Rengen 1988 pp11–13",
+      "url": "https://www.globalegyptianmuseum.org/detail.aspx?id=1413",
+      "rights": "Public access, no reuse license established; factual paraphrase."
+    },
+    {
+      "id": "TM445",
+      "creator": "Trismegistos Archives, archive 445, Amenothes",
+      "version": "archive PDF p3, citing Ryholt 2022",
+      "url": "https://www.trismegistos.org/arch/archives/pdf/445.pdf#page=3",
+      "rights": "Publicly readable; licensing not established, facts/IDs only."
+    }
+  ],
+  "rows": [
+    {
+      "id": "R14-1",
+      "source": "O13",
+      "locator": "Greek 1–5",
+      "claim": "248 BCE catalogue date; Syene bank receipt for Totoes, cloth tax year 38.",
+      "actual_cash_independently_verified": null
+    },
+    {
+      "id": "R14-2",
+      "source": "O13",
+      "locator": "Greek 6–7",
+      "claim": "5 copper drachmas and 2.5 obols surcharge.",
+      "actual_cash_independently_verified": null
+    },
+    {
+      "id": "R14-3",
+      "source": "O13",
+      "locator": "Demotic 8–9 English rendering",
+      "claim": "2.5 silver kite, tax year 37; receipt issue year 38.",
+      "actual_cash_independently_verified": null
+    },
+    {
+      "id": "R14-4",
+      "source": "O13",
+      "locator": "Demotic 8 posted transcription",
+      "claim": "Numeral 30 displayed, but English rendering 37; original glyph not checked.",
+      "actual_cash_independently_verified": null
+    },
+    {
+      "id": "R14-5",
+      "source": "E8054",
+      "locator": "Catalogue description",
+      "claim": "5% transfer tax on ruined-house sale at Thebes, sellers attached to Amun temple.",
+      "actual_cash_independently_verified": null
+    },
+    {
+      "id": "R14-6",
+      "source": "E8054",
+      "locator": "E.8051/E.8053 associated documents",
+      "claim": "Demotic sale and cession, not three separate transactions.",
+      "actual_cash_independently_verified": null
+    },
+    {
+      "id": "R14-7",
+      "source": "TM445",
+      "locator": "p3 E.8054",
+      "claim": "Receipt dated 26 Sep 170 BCE.",
+      "actual_cash_independently_verified": null
+    },
+    {
+      "id": "R14-8",
+      "source": "TM445",
+      "locator": "p3 sale personnel",
+      "claim": "Two butchers and one weaver attached to Amun estate; no individual belief inferred.",
+      "actual_cash_independently_verified": null
+    }
+  ],
+  "account": {
+    "greek_tax_year": 38,
+    "demotic_translation_year": 37,
+    "demotic_transcription_numeral": 30,
+    "issue_year": 38,
+    "copper_drachmas": 5,
+    "surcharge_obols": 2.5,
+    "silver_kite": 2.5,
+    "same_obligation": null,
+    "conversion": null
+  },
+  "checks": {
+    "year_delta": 1,
+    "transcription_delta": 7
+  },
+  "transfer": {
+    "rate": 5,
+    "price": null,
+    "actual_tax": null,
+    "fixtures": [
+      [
+        100,
+        5
+      ],
+      [
+        250,
+        12.5
+      ],
+      [
+        400,
+        20
+      ]
+    ]
+  },
+  "method": {
+    "primary": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb8_root-pli-ms.json",
+    "locators": [
+      "vb8:1.2",
+      "vb8:8.8",
+      "vb8:14.7",
+      "vb8:16.7"
+    ],
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara",
+    "rights": "Pinned LICENSE.md CC0 supported translations, separate rights; locators only.",
+    "analogy": [
+      "Prevent conflation",
+      "Correct assumptions",
+      "Develop comparisons",
+      "Preserve reviewable results"
+    ]
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_RECEIPT_CASE",
+      "next_action": "Check original glyph and editions 1922/1994."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_RECEIPT_CASE",
+      "next_action": "Identify state versus temple collecting authorities."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_RECEIPT_CASE",
+      "next_action": "Compare taxpayer occupations without imputing belief."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_RECEIPT_CASE",
+      "next_action": "Check separate temple own tax receipts."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_RECEIPT_CASE",
+      "next_action": "Retrieve price before computing actual tax; no metal conversion."
+    },
+    {
+      "id": "LM-AI",
+      "status": "HANDOFF_ONLY",
+      "next_action": "Test source-class retrieval."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "HANDOFF_ONLY",
+      "next_action": "Study non-domination, no supernatural efficacy."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "HANDOFF_ONLY",
+      "next_action": "Separate modern data and policy."
+    }
+  ],
+  "limits": "Descriptive source/object and posted line reading, not palaeography; no union of tax obligations, independent cash or magical effects."
+}

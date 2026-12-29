@@ -29,3 +29,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 2026-12-29 — [LM-HIST-REL-R12](LM-HIST-REL-R12.md). 1156 repair/lease offset and distinct 1180 prepayment; 5.5 vs half-share 5.25 discrepancy preserved; intended cross-court lease not verified. Next original numerals/actual offsets.
 
 2026-12-29 — [LM-HIST-REL-R13](LM-HIST-REL-R13.md), distinct 196 BCE Egyptian primary decree parallel translations, variant year labels and specific linen relief. No actual receipts; compare original scripts/temple accounts next.
+
+2026-12-29 — [R14](LM-HIST-REL-R14.md): eight receipt claims, two numeral discrepancies, three conditional tax fixtures; original glyph and actual transfer base open.
