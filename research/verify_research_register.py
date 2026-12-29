@@ -949,6 +949,33 @@ def verify_r55():
     assert len(p["sources"])==3 and len(p["rows"])==5 and len({r["id"] for r in p["lane_status"]})==8
     print("R55: Ptolemaic loan source-restoration arithmetic and conditional default units, no actual outcomes.")
 
+
+def verify_r56():
+    from fractions import Fraction as F
+    from urllib.request import urlopen
+    from urllib.error import HTTPError, URLError
+    from time import sleep
+    import hashlib
+    p=json.loads((DATA / "LM-HIST-REL-R56.json").read_text(encoding="utf-8")); m=p["model"]; a=m["harr"]; b=m["diog"]; c=m["oxy"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in txt and all(token in txt for token in r["tokens"])
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items())
+    assert F(a["principal"]*a["stated_rate_drachma_per_mina_month"],a["hypothesized_drachmas_per_mina"])==F(*a["conditional_monthly_interest"])
+    assert F(b["principal"]*b["term_months"]*b["stated_rate_drachma_per_mina_month"],b["hypothesized_drachmas_per_mina"])==b["conditional_simple_interest"]==6
+    assert b["principal"]+b["conditional_simple_interest"]==b["conditional_due"]==106 and b["principal"]*F(*b["conditional_default_principal_multiplier"])==b["conditional_default_principal"]==150
+    assert c["principal"]==125 and c["interest_amount"] is None and c["receipt_claim"]
+    assert all(v is None for x in (a,b,c,m) for k,v in x.items() if k.startswith("actual_")) and len({r["id"] for r in p["lane_status"]})==8
+    print("R56: three exact TEI hashes, bank variant, repeated amount and conditional rate/default, actual settlement held.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -1004,3 +1031,4 @@ if __name__=="__main__":
     verify_r53()
     verify_r54()
     verify_r55()
+    verify_r56()

@@ -1,0 +1,199 @@
+{
+  "packet": "LM-HIST-REL-R56",
+  "input": "ecd7691039b98b68e19e84d786ced1cb4eddf1d3",
+  "sources": [
+    {
+      "id": "HARR85",
+      "tm": 21070,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/21/21070.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/21/21070.xml",
+      "blob": "408f5c4c9bc4e2e74bf826ab75e7b94f68d5e223",
+      "creator": "Duke Databank of Documentary Papyri contributors, Duke Collaboratory for Classics Computing",
+      "version": "P.Harr.1 85 (1936), line8 revised 2017-09-28 by M.C.D. Paganini ZPE165 (2008)172",
+      "rights": "DDbDP XML CC BY 3.0 explicitly in TEI header; no translation/image copied"
+    },
+    {
+      "id": "DIOG25",
+      "tm": 10697,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/10/10697.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/10/10697.xml",
+      "blob": "0c9ebdc9ac4f4a0b5cd3a390c30aa274961a9e16",
+      "creator": "Duke Databank of Documentary Papyri contributors, Duke Collaboratory for Classics Computing",
+      "version": "P.Diog.25 (1990)",
+      "rights": "DDbDP XML CC BY 3.0 explicitly in TEI header; no translation/image copied"
+    },
+    {
+      "id": "OXY2834",
+      "tm": 22224,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/22/22224.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/22/22224.xml",
+      "blob": "c4ae2fe8aa99ae6f0fc274566ab94f4971308cfd",
+      "creator": "Duke Databank of Documentary Papyri contributors, Duke Collaboratory for Classics Computing",
+      "version": "P.Oxy.38 2834 (1971)",
+      "rights": "DDbDP XML CC BY 3.0 explicitly in TEI header; no translation/image copied"
+    }
+  ],
+  "rows": [
+    {
+      "id": "R56-1",
+      "source": "HARR85",
+      "locator": "7–10",
+      "observation": "84 silver drachmas through named bank and partners; current line8 editorial reading Sarapieion versus earlier personal-name reading; no automatic temple ownership.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R56-2",
+      "source": "HARR85",
+      "locator": "10–16",
+      "observation": "Interest one drachma per mina monthly from Choiak; interest payment monthly, principal due Mesore30; no observed payments or exact period count.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R56-3",
+      "source": "DIOG25",
+      "locator": "1–9,21–23",
+      "observation": "100 silver drachmas, six months, repeated amount confirmation; rate partly supplied at line6 and month phrase; woman freed status damaged, no broad legal conclusion.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R56-4",
+      "source": "DIOG25",
+      "locator": "10–17",
+      "observation": "Default branch principal +half and overdue interest, duplicate document treated as public registered in agreement; actual court record absent.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R56-5",
+      "source": "OXY2834",
+      "locator": "2–8",
+      "observation": "Claim of receipt of 125 wheat artabas plus interest under handwritten agreement and claim restriction to present date; actual interest amount and independent settlement not stated.",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "harr": {
+      "principal": 84,
+      "stated_rate_drachma_per_mina_month": 1,
+      "hypothesized_drachmas_per_mina": 100,
+      "conditional_monthly_interest": [
+        21,
+        25
+      ],
+      "actual_interest_total": null,
+      "actual_bank_ownership": null,
+      "actual_payment": null
+    },
+    "diog": {
+      "principal": 100,
+      "term_months": 6,
+      "stated_rate_drachma_per_mina_month": 1,
+      "hypothesized_drachmas_per_mina": 100,
+      "conditional_simple_interest": 6,
+      "conditional_due": 106,
+      "conditional_default_principal_multiplier": [
+        3,
+        2
+      ],
+      "conditional_default_principal": 150,
+      "actual_interest": null,
+      "actual_payment": null,
+      "actual_registration": null
+    },
+    "oxy": {
+      "principal": 125,
+      "interest_amount": null,
+      "receipt_claim": true,
+      "actual_independent_receipt": null
+    },
+    "actual_same_transaction": null
+  },
+  "source_anchors": [
+    {
+      "source": "HARR85",
+      "tokens": [
+        "<num value=\"84\"/>",
+        "Σαραπιείου",
+        "<rdg>σοῦ Ἑρμαίου</rdg>",
+        "2017-09-28"
+      ]
+    },
+    {
+      "source": "DIOG25",
+      "tokens": [
+        "<num value=\"100\"/>",
+        "<num value=\"6\"/>",
+        "δραχμιαίων ἑκάστης μνᾶς",
+        "σὺν ἡμιολίᾳ"
+      ],
+      "counts": {
+        "num value=\"100\"": 2,
+        "num value=\"6\"": 2
+      }
+    },
+    {
+      "source": "OXY2834",
+      "tokens": [
+        "<num value=\"125\"/>",
+        "διάφορα",
+        "ἐγκαλῶ",
+        "<num value=\"2\">β</num>"
+      ]
+    }
+  ],
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_PINNED_TEI_BANK_ROLE_LOAN_RECEIPT",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare independent bank institutions and validated historical units; actual outcomes remain unknown."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_PINNED_TEI_BANK_ROLE_LOAN_RECEIPT",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Compare independent bank institutions and validated historical units; actual outcomes remain unknown."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_PINNED_TEI_BANK_ROLE_LOAN_RECEIPT",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Compare independent bank institutions and validated historical units; actual outcomes remain unknown."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_PINNED_TEI_BANK_ROLE_LOAN_RECEIPT",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Compare independent bank institutions and validated historical units; actual outcomes remain unknown."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_PINNED_TEI_BANK_ROLE_LOAN_RECEIPT",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Compare independent bank institutions and validated historical units; actual outcomes remain unknown."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_PINNED_TEI_BANK_ROLE_LOAN_RECEIPT",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Compare independent bank institutions and validated historical units; actual outcomes remain unknown."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_PINNED_TEI_BANK_ROLE_LOAN_RECEIPT",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Compare independent bank institutions and validated historical units; actual outcomes remain unknown."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_PINNED_TEI_BANK_ROLE_LOAN_RECEIPT",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Compare independent bank institutions and validated historical units; actual outcomes remain unknown."
+    }
+  ],
+  "limits": [
+    "Conditional arithmetic uses explicit hypothetical 100 drachmas per mina, not universal conversion",
+    "Source-encoded readings, not physical artifact collation",
+    "No religious control or personal faith",
+    "LM027 hold and central R01–03 preserved"
+  ]
+}

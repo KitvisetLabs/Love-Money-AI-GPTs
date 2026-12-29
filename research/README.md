@@ -115,3 +115,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [Cross-project integration R03](integration/CROSS_PROJECT_INTEGRATION_R03.md) — additive source and observed-host integration, all eleven projects.
 
 - [R55 Ptolemaic interest/default branches and source-restored arithmetic](LM-HIST-REL-R55.md): wheat and bronze distinct, all lanes and R03 integration preserved.
+
+- [R56 pinned DDbDP TEI bank/loan/repayment](LM-HIST-REL-R56.md): exact primary XML hashes and conditional rate arithmetic, all lanes and R03 retained.
