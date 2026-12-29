@@ -81,3 +81,5 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 - [R21 supplementary exact evidence](research/integration/CROSS_PROJECT_INTEGRATION_R21_SUPPLEMENT.md) — five additional pins.
 
 - [R22 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R22.md) — repeated stock/accepted scope, 27 pins.
+
+- [R23 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R23.md) — 29 exact pins, 4 fixed review slices, chronological stock.
