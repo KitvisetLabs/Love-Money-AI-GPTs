@@ -14,14 +14,36 @@
       "download_size_bytes": 24796680,
       "sha256": "d86cd9fba0ffd6cd15037f86b3e3dffb9b9d4603c0ca1e9e52818b1fd142cc18",
       "format": "pdf",
-      "original_status": "pending_large_file_transfer",
+      "original_status": "available_split",
       "rights": "Source-specific terms retained; not blanket Apache-2.0.",
       "content_status": "extracted",
       "pages": 297,
       "text_pages": 242,
       "records_path": "records/finance/LM-001-love-money.jsonl",
       "record_count": 242,
-      "planned_original_path": "originals/finance/LM-001-love-money.pdf"
+      "original_parts": [
+        {
+          "path": "originals/finance/LM-001-love-money.pdf.part000",
+          "size_bytes": 8000000,
+          "sha256": "67a076915922d1806c76fcfa5579e7e5ab0248da333ad51e6bd7c5204f2382d0"
+        },
+        {
+          "path": "originals/finance/LM-001-love-money.pdf.part001",
+          "size_bytes": 8000000,
+          "sha256": "d97979464bd772ecd0371954cce3f4ab2f132950fafa8749efaae527efa312fe"
+        },
+        {
+          "path": "originals/finance/LM-001-love-money.pdf.part002",
+          "size_bytes": 8000000,
+          "sha256": "9f4467c1574611624d0609935142339620937f037c8c342bbe6bb871a432bfd3"
+        },
+        {
+          "path": "originals/finance/LM-001-love-money.pdf.part003",
+          "size_bytes": 796680,
+          "sha256": "73497fcbe3ce6c97c715fe778a6c12cce979358389cde2fc4f32466258bfa7ae"
+        }
+      ],
+      "reconstructed_path": "originals/finance/LM-001-love-money.pdf"
     },
     {
       "record_id": "LM-002",
@@ -34,14 +56,26 @@
       "download_size_bytes": 14946409,
       "sha256": "33a63a1571b37f283b47242951c7332241c1dfe4f74505214a63e0b06fc08eba",
       "format": "pdf",
-      "original_status": "pending_large_file_transfer",
+      "original_status": "available_split",
       "rights": "Source-specific terms retained; not blanket Apache-2.0.",
       "content_status": "extracted",
       "pages": 697,
       "text_pages": 697,
       "records_path": "records/finance/LM-002-chulamani-financial-plan.jsonl",
       "record_count": 697,
-      "planned_original_path": "originals/finance/LM-002-chulamani-financial-plan.pdf"
+      "original_parts": [
+        {
+          "path": "originals/finance/LM-002-chulamani-financial-plan.pdf.part000",
+          "size_bytes": 8000000,
+          "sha256": "2829d80c846b58c8a0b8369f9beda2d9b4af8b5bfefd1ff2750ec565260c6084"
+        },
+        {
+          "path": "originals/finance/LM-002-chulamani-financial-plan.pdf.part001",
+          "size_bytes": 6946409,
+          "sha256": "961dbf1d253959d31df1e29b6943b9659d7bca68c2b12ac14a0e1fe377ed912d"
+        }
+      ],
+      "reconstructed_path": "originals/finance/LM-002-chulamani-financial-plan.pdf"
     },
     {
       "record_id": "LM-003",
@@ -54,14 +88,14 @@
       "download_size_bytes": 10490730,
       "sha256": "676d8141180b77026186a36010d01b3dd9fa7daf2c673ad53b5c84aefe6ec4ed",
       "format": "pdf",
-      "original_status": "pending_large_file_transfer",
+      "original_status": "available",
       "rights": "Source declares CC BY 4.0 for document and MIT for example code.",
       "content_status": "extracted",
+      "original_path": "originals/business/LM-003-ai-infrastructure-startup.pdf",
       "pages": 350,
       "text_pages": 349,
       "records_path": "records/business/LM-003-ai-infrastructure-startup.jsonl",
-      "record_count": 349,
-      "planned_original_path": "originals/business/LM-003-ai-infrastructure-startup.pdf"
+      "record_count": 349
     },
     {
       "record_id": "LM-004",
@@ -74,7 +108,7 @@
       "download_size_bytes": 6519,
       "sha256": "65571428ae6b995a36c0383112740d99a7a05b02354c33f3ddb8d2fc8cce3582",
       "format": "docx",
-      "original_status": "committed_original",
+      "original_status": "available",
       "rights": "Source-specific terms retained; not blanket Apache-2.0.",
       "content_status": "empty_or_no_extractable_text",
       "original_path": "originals/instructions/LM-004-untitled-document.docx",
@@ -91,7 +125,7 @@
       "download_size_bytes": 161854,
       "sha256": "0bc9e046f9afc607d4218adc6ca940e7c744d471acdc1ddd38c863c0bbc78e97",
       "format": "pdf",
-      "original_status": "committed_original",
+      "original_status": "available",
       "rights": "Source-specific terms retained; not blanket Apache-2.0.",
       "content_status": "extracted",
       "original_path": "originals/finance/LM-005-kanutsananfx-app.pdf",
@@ -111,7 +145,7 @@
       "download_size_bytes": 325413,
       "sha256": "e61a535a35d5eff8feb2d7acbdfea128c5037ea678b6e88d4ec80b4eca1c8f54",
       "format": "pdf",
-      "original_status": "committed_original",
+      "original_status": "available",
       "rights": "Source-specific terms retained; not blanket Apache-2.0.",
       "content_status": "extracted",
       "original_path": "originals/finance/LM-006-financial-infrastructure-prompt.pdf",
@@ -131,7 +165,7 @@
       "download_size_bytes": 127764,
       "sha256": "8191eea80c63329b07ccb11776cf4f19f5c7409c52c6da66d97de3244fe0537a",
       "format": "jpg",
-      "original_status": "committed_original",
+      "original_status": "available",
       "rights": "Source-specific terms retained; not blanket Apache-2.0.",
       "content_status": "image_only",
       "original_path": "originals/images/LM-007-framework-diagram-01.jpg",
@@ -152,7 +186,7 @@
       "download_size_bytes": 67615,
       "sha256": "c220c1da0461f2678837d0ad9995fb51d976a97ebae195fa7fa9c46da6dc1b50",
       "format": "jpg",
-      "original_status": "committed_original",
+      "original_status": "available",
       "rights": "Source-specific terms retained; not blanket Apache-2.0.",
       "content_status": "image_only",
       "original_path": "originals/images/LM-008-framework-diagram-02.jpg",
@@ -173,7 +207,7 @@
       "download_size_bytes": 20251,
       "sha256": "a5dc22d00db423a1f03d1bbf9172c63ff9150598986e17810e0cc2258c16709b",
       "format": "jpg",
-      "original_status": "committed_original",
+      "original_status": "available",
       "rights": "Source-specific terms retained; not blanket Apache-2.0.",
       "content_status": "image_only",
       "original_path": "originals/images/LM-009-life-and-financial-leverage.jpg",
@@ -194,7 +228,7 @@
       "download_size_bytes": 28260,
       "sha256": "b1b648fa0bd97cfc170bb102f0b09b7307192e013628640864d15bfe4c74462f",
       "format": "jpg",
-      "original_status": "committed_original",
+      "original_status": "available",
       "rights": "Source-specific terms retained; not blanket Apache-2.0.",
       "content_status": "image_only",
       "original_path": "originals/images/LM-010-brahmavihara-framework.jpg",
@@ -215,7 +249,7 @@
       "download_size_bytes": 163809,
       "sha256": "d01469b96785fb4a3dd31eca3bfd570fc55716f70f58251db03549b2d97c3ade",
       "format": "jpg",
-      "original_status": "committed_original",
+      "original_status": "available",
       "rights": "Source-specific terms retained; not blanket Apache-2.0.",
       "content_status": "image_only",
       "original_path": "originals/images/LM-011-spiritual-illustration.jpg",
@@ -236,7 +270,7 @@
       "download_size_bytes": 60455,
       "sha256": "37c5fb84bc42b29c6b7fd04dd3daa9ef316624d37d70bc29598eb30809972ce1",
       "format": "jpg",
-      "original_status": "committed_original",
+      "original_status": "available",
       "rights": "Source-specific terms retained; not blanket Apache-2.0.",
       "content_status": "image_only",
       "original_path": "originals/images/LM-012-portrait.jpg",
@@ -257,7 +291,7 @@
       "download_size_bytes": 789241,
       "sha256": "ccb61505a94bea44af0523a148739cfcda9ad5ddbd9202bb9359759b13d8f2c4",
       "format": "docx",
-      "original_status": "committed_original",
+      "original_status": "available",
       "rights": "Source-specific terms retained; not blanket Apache-2.0.",
       "content_status": "extracted",
       "original_path": "originals/instructions/LM-013-instructions-word.docx",
@@ -276,7 +310,7 @@
       "download_size_bytes": 1703780,
       "sha256": "376573c95a6ad468ae59007ce82178bb3a592e4d3e13b9b8677bf9e107278822",
       "format": "pdf",
-      "original_status": "committed_original",
+      "original_status": "available",
       "rights": "Source-specific terms retained; not blanket Apache-2.0.",
       "content_status": "extracted",
       "original_path": "originals/dhamma/LM-014-dhamma-practice.pdf",
@@ -296,7 +330,7 @@
       "download_size_bytes": 881066,
       "sha256": "3b0bc26b6d3d298d6e3ba7309a41ad4805b4f394fa2c8fa23b6be430625b08f5",
       "format": "pdf",
-      "original_status": "committed_original",
+      "original_status": "available",
       "rights": "Source-specific terms retained; not blanket Apache-2.0.",
       "content_status": "extracted",
       "original_path": "originals/business/LM-015-business-growth.pdf",
@@ -316,7 +350,7 @@
       "download_size_bytes": 26658,
       "sha256": "4ec84c4acf0648451e887e75af902164b8bd1bd711e244a3cee820228fc831bd",
       "format": "docx",
-      "original_status": "committed_original",
+      "original_status": "available",
       "rights": "Source-specific terms retained; not blanket Apache-2.0.",
       "content_status": "extracted",
       "original_path": "originals/instructions/LM-016-instructions-google.docx",
@@ -335,7 +369,7 @@
       "download_size_bytes": 1364860,
       "sha256": "324c7937ffde7828711356f1d918c04f1f92fea5d0ce978b010121916039c58b",
       "format": "pdf",
-      "original_status": "committed_original",
+      "original_status": "available",
       "rights": "Source-specific terms retained; not blanket Apache-2.0.",
       "content_status": "extracted",
       "original_path": "originals/finance/LM-017-civilization-financial-infrastructure.pdf",
@@ -355,7 +389,7 @@
       "download_size_bytes": 774676,
       "sha256": "646352379a028e39dd29f727f6b5d911200f6881d8ceb2a61884aa971ce53a8b",
       "format": "pdf",
-      "original_status": "committed_original",
+      "original_status": "available",
       "rights": "Source-specific terms retained; not blanket Apache-2.0.",
       "content_status": "extracted",
       "original_path": "originals/finance/LM-018-global-economic-crisis.pdf",
@@ -375,10 +409,14 @@
       "download_size_bytes": 485714,
       "sha256": "f35d98bfd42a32d62a7bcbede6e431a378ae322e09b1b1de329e14eef52d155d",
       "format": "pdf",
-      "original_status": "held_rights_review",
-      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
-      "content_status": "reference_only",
-      "note": "Publication rights for this third-party edition are not established."
+      "original_status": "available",
+      "rights": "Third-party edition; source-specific publication rights retained; not Apache-2.0.",
+      "content_status": "extracted",
+      "original_path": "originals/dhamma/LM-019-navakovada.pdf",
+      "pages": 25,
+      "text_pages": 25,
+      "records_path": "records/dhamma/LM-019-navakovada.jsonl",
+      "record_count": 25
     },
     {
       "record_id": "LM-020",
@@ -391,7 +429,7 @@
       "download_size_bytes": 2894551,
       "sha256": "4cd01ce3dc51454ea969a805bb72f5524bc8ad67b2aac69a4081a5c7bbd3dbb7",
       "format": "pdf",
-      "original_status": "committed_original",
+      "original_status": "available",
       "rights": "Source-specific terms retained; not blanket Apache-2.0.",
       "content_status": "extracted",
       "original_path": "originals/dhamma/LM-020-wasana-barami.pdf",
@@ -411,7 +449,7 @@
       "download_size_bytes": 783698,
       "sha256": "8afc8bfc85aff6c9f408ec885a4515beb6f0ab34f3c1ef52508cbc54448deb44",
       "format": "docx",
-      "original_status": "committed_original",
+      "original_status": "available",
       "rights": "Source-specific terms retained; not blanket Apache-2.0.",
       "content_status": "extracted",
       "original_path": "originals/methods/LM-021-lottery-method.docx",
@@ -430,7 +468,7 @@
       "download_size_bytes": 15502,
       "sha256": "596163a14768c89c184b81175557cb55fed9a90e3b13464ff26cee1d7eb3a604",
       "format": "xlsx",
-      "original_status": "committed_original",
+      "original_status": "available",
       "rights": "Source-specific terms retained; not blanket Apache-2.0.",
       "content_status": "extracted",
       "original_path": "originals/media/LM-022-love-money-youtube.xlsx",
@@ -449,7 +487,7 @@
       "download_size_bytes": 268768,
       "sha256": "cab13c6898b4711e8610ae2be55c4aa48edbd077f4f9963bbcd2078f6b62f1b8",
       "format": "xlsx",
-      "original_status": "committed_original",
+      "original_status": "available",
       "rights": "Source-specific terms retained; not blanket Apache-2.0.",
       "content_status": "extracted",
       "original_path": "originals/media/LM-023-black-sheep-youtube.xlsx",
@@ -468,10 +506,14 @@
       "download_size_bytes": 755275,
       "sha256": "3e52687f85cd488dac41d7962f970267a3e020248728001051b924bd277f9e6c",
       "format": "pdf",
-      "original_status": "held_rights_review",
-      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
-      "content_status": "reference_only",
-      "note": "Publication rights for this source compilation are not established."
+      "original_status": "available",
+      "rights": "Third-party edition; source-specific publication rights retained; not Apache-2.0.",
+      "content_status": "extracted",
+      "original_path": "originals/dhamma/LM-024-chanting-manual.pdf",
+      "pages": 357,
+      "text_pages": 356,
+      "records_path": "records/dhamma/LM-024-chanting-manual.jsonl",
+      "record_count": 356
     },
     {
       "record_id": "LM-025",
@@ -484,7 +526,7 @@
       "download_size_bytes": 1056004,
       "sha256": "117af3a4fbd21f22e19c93a850924341570561e350e54f063d7283a3e1413924",
       "format": "pdf",
-      "original_status": "committed_original",
+      "original_status": "available",
       "rights": "Source-specific terms retained; not blanket Apache-2.0.",
       "content_status": "extracted",
       "original_path": "originals/business/LM-025-trade-innovation.pdf",
@@ -504,7 +546,7 @@
       "download_size_bytes": 2164401,
       "sha256": "88dc4c497496bc1fd348de6723e25a107f97ab2d7dde7d7cf18e5097bcfac673",
       "format": "pdf",
-      "original_status": "committed_original",
+      "original_status": "available",
       "rights": "Source-specific terms retained; not blanket Apache-2.0.",
       "content_status": "extracted",
       "original_path": "originals/agriculture/LM-026-pangola-grass.pdf",
@@ -524,10 +566,32 @@
       "download_size_bytes": 20880592,
       "sha256": "9087cd873ac6df9fd79f8e5e953b065260a233df1b01d261d2e2733026e8a318",
       "format": "pdf",
-      "original_status": "held_rights_review",
-      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
-      "content_status": "reference_only",
-      "note": "Third-party translated and printed edition; publication rights not established."
+      "original_status": "available_split",
+      "rights": "Third-party edition; source-specific publication rights retained; not Apache-2.0.",
+      "content_status": "extracted_needs_encoding_repair",
+      "pages": 1281,
+      "text_pages": 1279,
+      "records_path": "records/dhamma/LM-027-visuddhimagga.jsonl",
+      "record_count": 1279,
+      "note": "Legacy Thai font encoding corrupts automated extraction; use original PDF as authoritative, text needs OCR/encoding repair.",
+      "original_parts": [
+        {
+          "path": "originals/dhamma/LM-027-visuddhimagga.pdf.part000",
+          "size_bytes": 8000000,
+          "sha256": "9c9bc0efe0784ccbc8a18dc819d352f9ecd2b73c0f519dd2c9417f9f9ad70839"
+        },
+        {
+          "path": "originals/dhamma/LM-027-visuddhimagga.pdf.part001",
+          "size_bytes": 8000000,
+          "sha256": "7309d026ce41e317a50dcab8753211e9e4edcd038ae824f62e1bcaf53d1df11d"
+        },
+        {
+          "path": "originals/dhamma/LM-027-visuddhimagga.pdf.part002",
+          "size_bytes": 4880592,
+          "sha256": "b18a3f723c7f76e678a9849f76492b626e921d56fe842c59d6480b2c43594a03"
+        }
+      ],
+      "reconstructed_path": "originals/dhamma/LM-027-visuddhimagga.pdf"
     },
     {
       "record_id": "LM-028",
@@ -540,7 +604,7 @@
       "download_size_bytes": 84892,
       "sha256": "0025d561518b7b2d1a2dac740f95d065906ee129bb3f62976afde360158c271a",
       "format": "pdf",
-      "original_status": "committed_original",
+      "original_status": "available",
       "rights": "Source-specific terms retained; not blanket Apache-2.0.",
       "content_status": "extracted",
       "original_path": "originals/methods/LM-028-event-equation.pdf",
@@ -560,7 +624,7 @@
       "download_size_bytes": 389883,
       "sha256": "8fd03ddda9fb62aabfb66fd9aba005d93a5bdce7c902e57d91c2ff046a33ca27",
       "format": "pdf",
-      "original_status": "committed_original",
+      "original_status": "available",
       "rights": "Source-specific terms retained; not blanket Apache-2.0.",
       "content_status": "extracted",
       "original_path": "originals/methods/LM-029-sacred-ceiling-equation.pdf",
@@ -569,5 +633,7 @@
       "records_path": "records/methods/LM-029-sacred-ceiling-equation.jsonl",
       "record_count": 23
     }
-  ]
+  ],
+  "extracted_record_count": 5280,
+  "original_count": 29
 }
