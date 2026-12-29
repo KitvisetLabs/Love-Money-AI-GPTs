@@ -49,10 +49,19 @@
       "candidate_projects": [
         "KitvisetLabs/Love-Money-AI-GPTs",
         "KitvisetLabs/Ketskaew-Chulamani-Research",
-        "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research"
+        "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+        "KitvisetLabs/Agro-Atmospheric-Water-Research"
       ],
       "hold": null,
-      "boundary": "Owner-source research question only, independently verify claims."
+      "boundary": "Owner-source research question only, independently verify claims.",
+      "actual_integration": {
+        "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+        "sha": "dd28b43468a47c29769a889e9c2661a2c135fea6",
+        "path": "docs/AW_M03X_LM002_MOF_SOURCE_CROSSWALK_2026-12-29.md",
+        "url": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/dd28b43468a47c29769a889e9c2661a2c135fea6/docs/AW_M03X_LM002_MOF_SOURCE_CROSSWALK_2026-12-29.md",
+        "blob": "4e1998b11b5be1b150da19b7bd3b1d7540800eee",
+        "note": "C28 p690 and p407 owner corpus lead; exact source crosswalk"
+      }
     },
     {
       "id": "LM-003",
@@ -445,7 +454,15 @@
         "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research"
       ],
       "hold": null,
-      "boundary": "Owner-source research question only, independently verify claims."
+      "boundary": "Owner-source research question only, independently verify claims.",
+      "actual_integration": {
+        "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+        "sha": "d58c554a5b80f16390906f50e00b63de99faa73f",
+        "path": "docs/AW_G03L_LM025_PANGOLA_MARGIN_WATER_2026-12-29.md",
+        "url": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/d58c554a5b80f16390906f50e00b63de99faa73f/docs/AW_G03L_LM025_PANGOLA_MARGIN_WATER_2026-12-29.md",
+        "blob": "0432a8509b7becade50eea920c314131536b5566",
+        "note": "Margin/water sensitivity crosswalk"
+      }
     },
     {
       "id": "LM-026",
@@ -611,11 +628,30 @@
         "LM-026",
         "LM-025",
         "LM-028",
-        "LM-016"
+        "LM-016",
+        "LM-002"
       ],
       "q": "What agricultural demand and lifecycle cost questions should be measured independently for machine-first water feasibility?",
       "limit": "Not weather forecasting or machine output proof; no field result from business data.",
-      "anchor": "atmospheric water-generation machines"
+      "anchor": "atmospheric water-generation machines",
+      "actual_integrations": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "dd28b43468a47c29769a889e9c2661a2c135fea6",
+          "path": "docs/AW_M03X_LM002_MOF_SOURCE_CROSSWALK_2026-12-29.md",
+          "url": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/dd28b43468a47c29769a889e9c2661a2c135fea6/docs/AW_M03X_LM002_MOF_SOURCE_CROSSWALK_2026-12-29.md",
+          "blob": "4e1998b11b5be1b150da19b7bd3b1d7540800eee",
+          "note": "C28 p690 and p407 owner corpus lead; exact source crosswalk"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "d58c554a5b80f16390906f50e00b63de99faa73f",
+          "path": "docs/AW_G03L_LM025_PANGOLA_MARGIN_WATER_2026-12-29.md",
+          "url": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/d58c554a5b80f16390906f50e00b63de99faa73f/docs/AW_G03L_LM025_PANGOLA_MARGIN_WATER_2026-12-29.md",
+          "blob": "0432a8509b7becade50eea920c314131536b5566",
+          "note": "Margin/water sensitivity crosswalk"
+        }
+      ]
     },
     {
       "repo": "KitvisetLabs/Love-Money-AI-GPTs",
