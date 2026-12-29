@@ -282,3 +282,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [Integration](integration/CROSS_PROJECT_INTEGRATION_R29.md): 26 exact pins, four review slices, source denominator conflict and combined weather/quality reversal.
 
 - [R105 grain discrepancy and supplied bank total](LM-HIST-REL-R105.md): exact local arithmetic, alternatives unresolved.
+
+- [R106 grain complaint and unresolved balance](LM-HIST-REL-R106.md): distinct documentary claims and arithmetic.

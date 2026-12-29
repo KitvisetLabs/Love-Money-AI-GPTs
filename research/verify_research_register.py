@@ -2262,6 +2262,33 @@ def verify_r105():
     assert sum(c["barley_money"])==c["printed_subtotal"]==8 and c["full_reconciliation"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R105: exact grain arithmetic discrepancy, supplied bank total and fragment subtotal.")
+def verify_r106():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R106.json").read_text(encoding="utf-8")); m=p["model"]; a=m["complaint"]; b=m["acknowledgement"]; c=m["rent"]; d=m["fragment"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert sum(a["installments"])==a["received"]==55 and a["initial"]-a["received"]==a["claimed_balance"]==35 and a["actual_resolution"] is None
+    assert b["initial"]-b["remainder"]==b["inferred_difference"]==152 and b["document_copies"]==2 and b["actual_repayment"] is None
+    assert c["first"]+c["second"]==c["conditional_distinct_total"]==27 and c["second_harvest_years"]==[22,23] and c["per_year_second"] is None
+    assert d["initial"]-d["first_received"]==d["computed_remaining"]==60 and d["computed_remaining"]-d["printed_remaining"]==d["missing_difference"]==9 and d["printed_remaining"]-d["other_payment"]==d["printed_final"]==42 and d["scope_reconciled"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R106: complaint arithmetic, duplicated acknowledgement, dated rent receipts and unresolved balance.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -2367,3 +2394,4 @@ if __name__=="__main__":
     verify_r103()
     verify_r104()
     verify_r105()
+    verify_r106()
