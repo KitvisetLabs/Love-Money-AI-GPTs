@@ -1,0 +1,212 @@
+{
+  "packet": "LM-HIST-REL-R68",
+  "input": "7c96faed1c7cf3e14c5f9709f71995f99adf6b3a",
+  "sources": [
+    {
+      "id": "AMH113",
+      "tm": 10096,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/10/10096.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/10/10096.xml",
+      "blob": "e323ad2495f7dc2d8a83b15123a4cef72cd4a430",
+      "creator": "DDbDP contributors/DC3",
+      "version": "P.Amh.2 113 (1901)",
+      "rights": "DDbDP TEI CC BY 3.0 header; original analysis, no copied translation/image"
+    },
+    {
+      "id": "CPR16",
+      "tm": 9825,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/9/9825.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/9/9825.xml",
+      "blob": "4492d51f57f4957de5eaeb3f3c380d31754d3280",
+      "creator": "DDbDP contributors/DC3",
+      "version": "CPR1 16 (1895)",
+      "rights": "DDbDP TEI CC BY 3.0 header; original analysis, no copied translation/image"
+    },
+    {
+      "id": "MUENCH97",
+      "tm": 12480,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/12/12480.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/12/12480.xml",
+      "blob": "c40c826f42baf4578991adcc8707a57689be3a1a",
+      "creator": "DDbDP contributors/DC3",
+      "version": "P.Münch.3 97 (1986)",
+      "rights": "DDbDP TEI CC BY 3.0 header; original analysis, no copied translation/image"
+    },
+    {
+      "id": "GRENF21",
+      "tm": 218,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/0/218.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/0/218.xml",
+      "blob": "f4059209f444bb63031b1ee892af020fa2e3b7c7",
+      "creator": "DDbDP contributors/DC3",
+      "version": "P.Grenf.2 21 (1897)",
+      "rights": "DDbDP TEI CC BY 3.0 header; original analysis, no copied translation/image"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "AMH113",
+      "tokens": [
+        "<num value=\"300\"/>",
+        "<num value=\"356\"/>",
+        "<num value=\"178\"/>",
+        "ἀθέτησιν καὶ ἀκύρωσιν",
+        "<num value=\"100\"/>"
+      ],
+      "counts": {
+        "<num value=\"178\"/>": 2,
+        "<num value=\"100\"/>": 2
+      }
+    },
+    {
+      "source": "CPR16",
+      "tokens": [
+        "<num value=\"148\"/>",
+        "τῇ μνᾷ",
+        "τὸν μῆνα ἕκαστον",
+        "Ἁθὺρ τοῦ εἰσιόντος"
+      ]
+    },
+    {
+      "source": "MUENCH97",
+      "tokens": [
+        "<num value=\"100\"/>",
+        "τόκου </supplied><gap",
+        "τῇ μν<unclear>ᾷ</unclear>",
+        "<gap reason=\"lost\" quantity=\"5\" unit=\"character\"/>"
+      ]
+    },
+    {
+      "source": "GRENF21",
+      "tokens": [
+        "<num value=\"2300\"/>",
+        "ἄτοκα",
+        "ἡ<supplied reason=\"lost\">μιόλιον",
+        "διδράχ",
+        "χαλκοῦ τάλαντα"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "AMH113",
+      "loc": "12–24,26–40",
+      "claim": "Two hands same 178 plus interest, mother's agreement cancellation, base 300 vs 356. Other 100 deceased brother debt excluded.",
+      "id": "R68-1",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "CPR16",
+      "loc": "7–26",
+      "claim": "Bank intermediary 148 silver loan, one drachma per mina/month, future due.",
+      "id": "R68-2",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "MUENCH97",
+      "loc": "3–16",
+      "claim": "Two priestesses loan 100, monthly interest per mina; rate and due month damaged.",
+      "id": "R68-3",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "GRENF21",
+      "loc": "3–25",
+      "claim": "Priest loan two copper talents plus2300, initial interest-free, later contingent penalty/interest; historical evidence only.",
+      "id": "R68-4",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "receipt": {
+      "base_main": 300,
+      "base_subscription": 356,
+      "claimed_paid_principal": 178,
+      "repeat": 178,
+      "base_difference": 56,
+      "conditional_residuals": [
+        122,
+        178
+      ],
+      "excluded_other_debt": 100,
+      "interest_amount": null,
+      "actual_remaining": null
+    },
+    "bank": {
+      "principal": 148,
+      "drachmas_per_mina_month": 1,
+      "mina_drachmas_assumption": 100,
+      "conditional_month_interest": [
+        37,
+        25
+      ],
+      "months": null
+    },
+    "women": {
+      "principal": 100,
+      "rate": null,
+      "maturity_month": null
+    },
+    "copper": {
+      "talents": 2,
+      "additional_drachmas": 2300,
+      "initial_interest": 0,
+      "actual_late_event": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal.; seek debtor decree and actual settlement, damaged bank rows and individual vs aggregate distinction.; compare duplicate receipts and source disagreements, distinguish asserted cancellation from broad discharge."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal.; seek debtor decree and actual settlement, damaged bank rows and individual vs aggregate distinction.; compare duplicate receipts and source disagreements, distinguish asserted cancellation from broad discharge."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal.; seek debtor decree and actual settlement, damaged bank rows and individual vs aggregate distinction.; compare duplicate receipts and source disagreements, distinguish asserted cancellation from broad discharge."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal.; seek debtor decree and actual settlement, damaged bank rows and individual vs aggregate distinction.; compare duplicate receipts and source disagreements, distinguish asserted cancellation from broad discharge."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal.; seek debtor decree and actual settlement, damaged bank rows and individual vs aggregate distinction.; compare duplicate receipts and source disagreements, distinguish asserted cancellation from broad discharge."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal.; seek debtor decree and actual settlement, damaged bank rows and individual vs aggregate distinction.; compare duplicate receipts and source disagreements, distinguish asserted cancellation from broad discharge."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal.; seek debtor decree and actual settlement, damaged bank rows and individual vs aggregate distinction.; compare duplicate receipts and source disagreements, distinguish asserted cancellation from broad discharge."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal.; seek debtor decree and actual settlement, damaged bank rows and individual vs aggregate distinction.; compare duplicate receipts and source disagreements, distinguish asserted cancellation from broad discharge."
+    }
+  ],
+  "limits": [
+    "Different source base amounts unresolved, no actual residual.",
+    "No copying missing interest rate from another source.",
+    "No reconstruction of penalty for current use; ancient currencies and consent distinct."
+  ]
+}

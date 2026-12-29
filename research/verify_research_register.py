@@ -1255,6 +1255,32 @@ def verify_r67():
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R67: four source XMLs, possible duplicate debt petitions, aggregate report and damaged receipt.")
 
+def verify_r68():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R68.json").read_text(encoding="utf-8")); m=p["model"]; a=m["receipt"]; b=m["bank"]; c=m["women"]; d=m["copper"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert a["base_subscription"]-a["base_main"]==a["base_difference"]==56 and a["claimed_paid_principal"]==a["repeat"]==178
+    assert [a[k]-a["claimed_paid_principal"] for k in ("base_main","base_subscription")]==a["conditional_residuals"]==[122,178] and a["actual_remaining"] is None
+    assert F(b["principal"]*b["drachmas_per_mina_month"],b["mina_drachmas_assumption"])==F(*b["conditional_month_interest"]) and b["months"] is None
+    assert c["rate"] is None and c["maturity_month"] is None and d["initial_interest"]==0 and d["actual_late_event"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R68: four loans/receipt XMLs, base discrepancy and unknown contract rate preserved.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -1322,3 +1348,4 @@ if __name__=="__main__":
     verify_r65()
     verify_r66()
     verify_r67()
+    verify_r68()

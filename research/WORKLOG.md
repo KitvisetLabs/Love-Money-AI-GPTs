@@ -154,3 +154,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - 2026-12-29 ICT 20:36: Research owner Kanutsanan Pongpanna; R09 integrates 17 exact artifacts, four method groups and common-factor sanity controls.
 
 - [R67 temple allowance disputes and bank report](LM-HIST-REL-R67.md): four exact primary XMLs; possible duplicate principal and unresolved residual, all eight lanes.
+
+- [R68 repayment base disagreement and loan rate scope](LM-HIST-REL-R68.md): four exact historical sources, 300/356 discrepancy, no implied balance; all eight lanes.
