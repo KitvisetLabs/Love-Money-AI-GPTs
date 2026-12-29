@@ -75,3 +75,5 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 - [Cross-project integration R19](research/integration/CROSS_PROJECT_INTEGRATION_R19.md): recurring supply balance and corrected source scope.
 
 - [R20 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R20.md) — joint cost/eligibility and 27 exact artifact pins.
+
+- [R21 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R21.md) — startup stock and accepted cost, 19 exact pins.

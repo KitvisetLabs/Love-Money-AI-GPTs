@@ -221,3 +221,6 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [R88 bank deposits and interest scope](LM-HIST-REL-R88.md): three Ptolemaic documentary comparisons and currency boundary.
 
 - [R89 transfer registration and cancellation scope](LM-HIST-REL-R89.md): three primary source roles and distinct nominal ratios.
+
+## 2026-12-29 22:30 ICT — R21
+- [Integration](integration/CROSS_PROJECT_INTEGRATION_R21.md): 19 exact artifacts and conditional net stock energy-cost reversal.
