@@ -1,0 +1,228 @@
+{
+  "packet": "LM-HIST-REL-R102",
+  "input": "f802f2ad45ea268bac9ec8eb0f6ede2284d6400b",
+  "sources": [
+    {
+      "id": "LOND1783",
+      "tm": 38860,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/38/38860.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/38/38860.xml",
+      "blob": "f12cb3639c51f437b1f319cabade7768ce4a07b3",
+      "creator": "DDbDP contributors; named editions 1917/1907/1974/1942",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    },
+    {
+      "id": "LOND1060",
+      "tm": 39589,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/39/39589.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/39/39589.xml",
+      "blob": "c9371b1845156ed977596a9f36f7fd2a59a86d18",
+      "creator": "DDbDP contributors; named editions 1917/1907/1974/1942",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    },
+    {
+      "id": "BGU2193",
+      "tm": 35960,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/35/35960.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/35/35960.xml",
+      "blob": "684786fe380398824db9e4e1190dcc857712a999",
+      "creator": "DDbDP contributors; named editions 1917/1907/1974/1942",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    },
+    {
+      "id": "ERL73",
+      "tm": 20952,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/20/20952.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/20/20952.xml",
+      "blob": "9bf56cf5408bc78714aeb176fa17e1beb3e4bb98",
+      "creator": "DDbDP contributors; named editions 1917/1907/1974/1942",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "LOND1783",
+      "tokens": [
+        "<num value=\"5\">ε",
+        "<subst><add place=\"inline\"><num value=\"1/2\">",
+        "στρατ<ex>ιώτῃ",
+        "<lb n=\"8\"/>",
+        "<num value=\"2\">β"
+      ]
+    },
+    {
+      "source": "LOND1060",
+      "tokens": [
+        "<num value=\"23\">κγ",
+        "περιχ<ex>ύτῃ",
+        "γυμνασίο<ex>υ",
+        "ἐνταγί<ex>ου",
+        "<num value=\"7\">ζ"
+      ]
+    },
+    {
+      "source": "BGU2193",
+      "tokens": [
+        "ἐμφ<ex>υτεύματος",
+        "<num value=\"6\">ϛ",
+        "διαδόχ<ex>ῳ",
+        "<num value=\"13\">ιγ",
+        "κόμ<ex>ης"
+      ]
+    },
+    {
+      "source": "ERL73",
+      "tokens": [
+        "τραπεζίτῃ",
+        "ἐν λαύρᾳ ἐκκλησ",
+        "καμάρας <num value=\"2\">",
+        "ἐφʼ ὃν βούλει χρόνον",
+        "χρυσοῦ",
+        "<gap reason=\"illegible\" quantity=\"1\" unit=\"line\"/>"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "LOND1783",
+      "id": "R102-1",
+      "scope": {
+        "amount": 5.5,
+        "additional_line": 2,
+        "conditional_sum": 7.5,
+        "additional_same_scope": null,
+        "forwarded_claim": true,
+        "indiction": 5
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "LOND1060",
+      "id": "R102-2",
+      "scope": {
+        "amount": 23,
+        "forwarded_claim": true,
+        "explicit_order_month": "Pharmouthi",
+        "receipt_month": "Pachon",
+        "indiction": 7
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "BGU2193",
+      "id": "R102-3",
+      "scope": {
+        "amount": 6,
+        "forwarded_claim": true,
+        "indiction": 13
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "ERL73",
+      "id": "R102-4",
+      "scope": {
+        "rooms": [
+          1,
+          1,
+          2
+        ],
+        "total_rooms": 4,
+        "annual_gold_rent": null,
+        "church_as_landlord": false,
+        "contract_term": null
+      },
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "soldier": {
+      "amount": 5.5,
+      "additional_line": 2,
+      "conditional_sum": 7.5,
+      "additional_same_scope": null,
+      "forwarded_claim": true,
+      "indiction": 5
+    },
+    "gymnasium": {
+      "amount": 23,
+      "forwarded_claim": true,
+      "explicit_order_month": "Pharmouthi",
+      "receipt_month": "Pachon",
+      "indiction": 7
+    },
+    "hereditary": {
+      "amount": 6,
+      "forwarded_claim": true,
+      "indiction": 13
+    },
+    "private_lease": {
+      "rooms": [
+        1,
+        1,
+        2
+      ],
+      "total_rooms": 4,
+      "annual_gold_rent": null,
+      "church_as_landlord": false,
+      "contract_term": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Seek independent forwarded receipt and order calendar."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Separate financial intermediary, military, civic and church roles."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Compare roles without conflating name or status."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Distinguish church as payee, neighborhood marker and institution."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Local corrected and conditional sums only."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Retain restored names, date and amounts; LM027 gate."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "No faith or spiritual efficacy inference."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Find original owner ledger and annual lease term."
+    }
+  ],
+  "limits": [
+    "Forwarding stated in receipt, not independently verified endpoint. No present finance or spiritual claim."
+  ]
+}

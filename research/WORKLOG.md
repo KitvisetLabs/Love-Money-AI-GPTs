@@ -268,3 +268,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [Integration](integration/CROSS_PROJECT_INTEGRATION_R27.md): 18 exact pins, 4 bounded review slices, verified print apparatus and seasonal acceptance threshold.
 
 - [R101 ecclesiastical rent receipts](LM-HIST-REL-R101.md): named standard, dates and local scope.
+
+- [R102 forwarded church receipts](LM-HIST-REL-R102.md): recipient and private lease location distinctions.

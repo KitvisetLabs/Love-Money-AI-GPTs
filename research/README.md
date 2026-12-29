@@ -256,3 +256,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R27 cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R27.md) — genuine print critical apparatus and seasonal cost reversal.
 
 - [R101 ecclesiastical rent receipts](LM-HIST-REL-R101.md): named standard, dates and local scope.
+
+- [R102 forwarded church receipts](LM-HIST-REL-R102.md): recipient and private lease location distinctions.
