@@ -280,3 +280,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R108 Scribe and administrative accounts](LM-HIST-REL-R108.md): discrepancy, matched order subtotal and clerical lacuna.
 
 - [R32 integration](integration/CROSS_PROJECT_INTEGRATION_R32.md) — source scope, unequal fixed cost and second printed witness.
+
+- [R109 Promise, receipt and property scope](LM-HIST-REL-R109.md): repeated amounts, clerical title and historical property reference.

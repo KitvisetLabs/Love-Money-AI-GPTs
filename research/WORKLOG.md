@@ -8,3 +8,5 @@ undefined
 
 ## 2026-12-30 ICT R32
 - [Cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R32.md): 29 exact source artifacts and four review slices; source endpoint and acceptance constraints remain. Research open.
+
+- [R109 Promise, receipt and property scope](LM-HIST-REL-R109.md): repeated amounts, clerical title and historical property reference.

@@ -2343,6 +2343,34 @@ def verify_r108():
     assert F(*d["first_money"])+F(*d["supplied_money"])==sum(F(*x) for x in d["later_remainder"])==F(5,6) and d["same_scope"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R108: discrepancy, matched administrative subtotal, clerical lacuna and fraction without event identity.")
+def verify_r109():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R109.json").read_text(encoding="utf-8")); m=p["model"]; a=m["loan"]; b=m["fragment"]; c=m["surety"]; d=m["landowner"]; e=m["land"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert a["amount"]==a["restated_total"]==28 and a["promise_indiction"]-a["receipt_indiction"]==1 and a["actual_repayment"] is None
+    assert b["words"]==b["numeric"]==118 and b["unit_supplied_low"] and b["digit_supplied"] and b["actual_event"] is None
+    assert c["amount"]==c["restated_total"]==6 and c["receipt_verb_supplied"] and c["actual_independent_delivery"] is None
+    assert d["words"]==[6,6] and d["numeric"]==6 and d["measure_descriptor"]==10 and not d["additive"] and d["scribe_for_other"] and d["actual_independent_delivery"] is None
+    assert e["area_mentions"]==[13,1] and e["grain"]==3 and not e["association_confirmed"] and e["rate"] is None and e["total_area"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R109: restatement distinct from settlement, surety and lacunose property associations.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -2451,3 +2479,4 @@ if __name__=="__main__":
     verify_r106()
     verify_r107()
     verify_r108()
+    verify_r109()
