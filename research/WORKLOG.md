@@ -101,3 +101,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [R47 Petra reused rolls, source identity and fractions](LM-HIST-REL-R47.md): four documentary sources, two physical pairs, no inferred event, date/number/metadata uncertainty; eight lanes.
 
 - [R48 Petra tax receipt shares and land measure](LM-HIST-REL-R48.md): actual receipt statement, conditional fractional denominators/area-time, indiction changes and source scope; eight lanes.
+
+- [R49 Petra request, receipts and vineyard fragments](LM-HIST-REL-R49.md): dated-form mismatch fixture, uncertain receipt boundaries and no approval/paid totals; eight lanes.

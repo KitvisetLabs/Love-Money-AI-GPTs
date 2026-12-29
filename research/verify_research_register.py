@@ -842,6 +842,21 @@ def verify_r48():
     assert all(v is None for k,v in m.items() if k.startswith("actual_")) and len({r["id"] for r in p["lane_status"]})==8
     print("R48: distinct receipt shares, conditional annual measure and area-time, actual amount/denominator null, eight lanes.")
 
+def verify_r49():
+    from datetime import date,timedelta
+    p=json.loads((DATA / "LM-HIST-REL-R49.json").read_text(encoding="utf-8"))
+    assert len(p["sources"])==3 and len(p["rows"])==8 and {r["source"] for r in p["rows"]}=={r["id"] for r in p["sources"]}
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"])
+    m=p["model"]; a=m["request"]; b=m["receipts"]; c=m["vineyard"]
+    base=date.fromisoformat(a["roman_anchor"])
+    assert (base-timedelta(days=a["days_before"]-1)).isoformat()==a["inclusive_fixture"] and (base-timedelta(days=a["days_before"])).isoformat()==a["exclusive_fixture"]
+    assert a["metadata_date"] not in (a["inclusive_fixture"],a["exclusive_fixture"])
+    assert b["minimum_sheets"]==b["editor_document_labels"]==5 and list(b["explicit_indiction_by_doc"].values())==[2,3,None,2,1]
+    assert sum(b["doc4_possible_numeric"])==4.5 and c["apparent_years"]==8 and c["second_sixth_indictions"]==[2,6]
+    assert all(x is None for x in (a["actual_calendar_reconciliation"],a["actual_transfer_approved"],b["actual_unit"],b["actual_total"],b["actual_unique_events"],c["actual_year_span"],c["actual_amount"],m["actual_common_tax_liability"],m["actual_church_allocation"]))
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("R49: request/receipt/fragment scope; actual calendrical mismatch fixture and distinct indiction labels, eight lanes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -890,3 +905,4 @@ if __name__=="__main__":
     verify_r46()
     verify_r47()
     verify_r48()
+    verify_r49()
