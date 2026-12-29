@@ -1,0 +1,174 @@
+{
+  "packet": "LM-HIST-REL-R31",
+  "input": "2030920c5404d0389aeae84196c9751b1377926a",
+  "sources": [
+    {
+      "id": "PETITION",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=100282",
+      "creator": "Lisa Cleath, James D. Moore, Verena Lepper, ERC ELEPHANTINE",
+      "version": "Berlin P.13495, TAD A4.7, 2022-07-29 record",
+      "rights": "CC BY-NC-SA 4.0 catalogue; own factual paraphrase/quantities only; no image or translated passage copied."
+    },
+    {
+      "id": "MEMO",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=100735",
+      "creator": "Lisa Cleath, Verena Lepper, ERC ELEPHANTINE",
+      "version": "Berlin P.13497, TAD A4.9, 2022-07-29 record",
+      "rights": "CC BY-NC-SA 4.0 catalogue; own factual paraphrase/quantities only; no image or translated passage copied."
+    },
+    {
+      "id": "DRAFT",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=308135",
+      "creator": "Verena Lepper, ERC ELEPHANTINE",
+      "version": "Cairo EM JdE43467, TAD A4.10, TM89414, 2022-07-29 record",
+      "rights": "CC BY-NC-SA 4.0 catalogue; own factual paraphrase/quantities only; no image or translated passage copied."
+    }
+  ],
+  "rows": [
+    {
+      "id": "R31-1",
+      "source": "PETITION",
+      "locator": "R1–4; date metadata",
+      "claim": "Petition addressed to governor; year17 Darius II, catalogue 25 Nov 407 BCE.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R31-2",
+      "source": "PETITION",
+      "locator": "V1–5",
+      "claim": "Petitioners report lack of response and interrupted worship; their account, not independent corroboration.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R31-3",
+      "source": "PETITION",
+      "locator": "V6–11",
+      "claim": "Requested three ritual kinds; 1,000 silver talents with gold is rhetorical comparison of merit, not an offer or payment.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R31-4",
+      "source": "PETITION",
+      "locator": "V12–13",
+      "claim": "Other governor's family contacted; satrap reportedly unaware, as petitioner claim only.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R31-5",
+      "source": "MEMO",
+      "locator": "R1–3; date metadata",
+      "claim": "Memorandum names Bagohi and Delaiah and instruction to speak before Arsames; R2 restoration/squeezed text; date range 407–400 BCE.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R31-6",
+      "source": "MEMO",
+      "locator": "R8–11",
+      "claim": "Prior site and two listed ritual kinds; omission of third does not itself prohibit it; no final receipt.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R31-7",
+      "source": "DRAFT",
+      "locator": "R1–7; metadata",
+      "claim": "Damaged draft, five named persons with property; catalogue dates 407 BCE.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R31-8",
+      "source": "DRAFT",
+      "locator": "R8–14",
+      "claim": "Reconstruction conditional on restored negation of animal burnt offerings; meal/incense listed; silver amount missing, 1,000 ardabs barley partly restored, not paid.",
+      "actual_independent_settlement": null
+    }
+  ],
+  "ritual": {
+    "petition": [
+      "meal",
+      "incense",
+      "burnt"
+    ],
+    "memo": [
+      "meal",
+      "incense"
+    ],
+    "draft": [
+      "meal",
+      "incense"
+    ],
+    "memo_omission_explicit_prohibition": false,
+    "draft_negation_restored": true,
+    "listed_intersection_count": 2,
+    "actual_practice": null
+  },
+  "amounts": {
+    "petition_merit_comparison_silver_talents": 1000,
+    "petition_gold_amount": null,
+    "draft_barley_ardabs_restored": 1000,
+    "draft_silver_amount": null,
+    "named_persons": 5,
+    "conditional_equal_share_ardabs": 200,
+    "actual_share": null,
+    "actual_payment": null,
+    "same_measure": false
+  },
+  "method": {
+    "primary": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb8_root-pli-ms.json",
+    "locators": [
+      "vb8:1.2",
+      "vb8:8.8",
+      "vb8:14.7",
+      "vb8:16.7"
+    ],
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara",
+    "rights": "Pinned LICENSE.md CC0 supported translations, separate rights; locators only.",
+    "analogy": [
+      "Separate stages and conditions: request, memorandum and draft",
+      "Counterexample omission need not equal prohibition; restoration separately flagged",
+      "Reconsider amount role before arithmetic and preserve unknown payment"
+    ]
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_RITUAL_NEGOTIATION_AND_AMOUNT_ROLES",
+      "next_action": "Check independent reconstruction and chronology witnesses"
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_RITUAL_NEGOTIATION_AND_AMOUNT_ROLES",
+      "next_action": "Distinguish petition, memorandum, authorization and implementation"
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_RITUAL_NEGOTIATION_AND_AMOUNT_ROLES",
+      "next_action": "Independent property group identities and distributions"
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_RITUAL_NEGOTIATION_AND_AMOUNT_ROLES",
+      "next_action": "Collate restored negation and practice evidence"
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_RITUAL_NEGOTIATION_AND_AMOUNT_ROLES",
+      "next_action": "No conversion between rhetorical silver and barley offer; compare only within unit"
+    },
+    {
+      "id": "LM-AI",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Represent modality, restoration and missing amounts separately"
+    },
+    {
+      "id": "LM-ATH",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "No verification of occult efficacy or religious merit"
+    },
+    {
+      "id": "LM-FUT",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Separate modern institutional data and ethical analysis"
+    }
+  ],
+  "limits": "No actual payment, permission implementation, ritual performance or occult benefit independently verified; no material causal link from doctrinal analogue."
+}

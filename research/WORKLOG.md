@@ -63,3 +63,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - R29 (2026-12-29): [Egyptian family register, reconstruction and fiscal status](LM-HIST-REL-R29.md); 3 primary/edition/source records, 8 observations, four scoped subtotal matches, conditional row gap and no population/tax extrapolation.
 
 - R30 (2026-12-29): [Private boat accounts and hereditary lease repair](LM-HIST-REL-R30.md); two primary records, one scholarly comparison, eight claims, distinct branches and subtotal checks, all eight lane handoffs.
+
+- [R31 temple petition, memorandum and draft](LM-HIST-REL-R31.md): ritual listing vs restored restriction, rhetorical vs conditional amounts; eight-lane handoff.

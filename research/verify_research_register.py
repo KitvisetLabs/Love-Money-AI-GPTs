@@ -539,6 +539,20 @@ def verify_r30():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("R30: two primary records and one scholarly locator, eight claims, component sum, subset reconciliation and conditional branches; eight lanes.")
 
+def verify_r31():
+    p=json.loads((DATA / "LM-HIST-REL-R31.json").read_text(encoding="utf-8"))
+    assert len({r["id"] for r in p["sources"]})==3 and len({r["id"] for r in p["rows"]})==8
+    assert {r["source"] for r in p["rows"]}=={r["id"] for r in p["sources"]}
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"])
+    r=p["ritual"]; a=p["amounts"]
+    assert len(set(r["petition"]) & set(r["memo"]) & set(r["draft"]))==r["listed_intersection_count"]==2
+    assert len(r["petition"])==3 and not r["memo_omission_explicit_prohibition"] and r["draft_negation_restored"]
+    assert a["draft_barley_ardabs_restored"]//a["named_persons"]==a["conditional_equal_share_ardabs"]==200
+    assert a["petition_merit_comparison_silver_talents"]==a["draft_barley_ardabs_restored"]==1000 and not a["same_measure"]
+    assert all(x is None for x in (r["actual_practice"],a["petition_gold_amount"],a["draft_silver_amount"],a["actual_share"],a["actual_payment"]))
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("R31: three primary records, eight observations, ritual listing/negative restoration and unit-safe conditional amount; eight lanes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -570,3 +584,4 @@ if __name__=="__main__":
     verify_r28()
     verify_r29()
     verify_r30()
+    verify_r31()
