@@ -134,3 +134,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R61 parallel clergy arrears witnesses and labor petition](LM-HIST-REL-R61.md): four exact XMLs, no duplicate event or claims of actual outcome, all lanes and R06.
 
 - [R62 local work versus personal exemption scope](LM-HIST-REL-R62.md): exact primary XMLs, requests not actual decisions, all lanes/R06.
+
+- [Cross-project integration R07](integration/CROSS_PROJECT_INTEGRATION_R07.md) — 21 exact artifacts, robust conditional ranking and scope controls.

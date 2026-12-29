@@ -44,3 +44,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [Cross-project integration R05](research/integration/CROSS_PROJECT_INTEGRATION_R05.md): exact consumer, context and conditional stock evidence across eleven projects.
 
 - [Cross-project integration R06](research/integration/CROSS_PROJECT_INTEGRATION_R06.md): verified stage, paired scope and rights-aware outcomes.
+
+- [Cross-project integration R07](research/integration/CROSS_PROJECT_INTEGRATION_R07.md): provenance, directed context and robust acceptance intervals.

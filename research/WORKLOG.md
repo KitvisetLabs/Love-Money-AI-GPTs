@@ -138,3 +138,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [R61 parallel clergy arrears witnesses and labor petition](LM-HIST-REL-R61.md): four exact XMLs, no duplicate event or claims of actual outcome, all lanes and R06.
 
 - [R62 local work versus personal exemption scope](LM-HIST-REL-R62.md): exact primary XMLs, requests not actual decisions, all lanes/R06.
+
+- 2026-12-29 ICT 20:16: Research owner Kanutsanan Pongpanna; R07 21 exact artifacts, four compatible groups and independent interval negative controls.
