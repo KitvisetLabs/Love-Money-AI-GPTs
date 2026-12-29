@@ -1532,6 +1532,30 @@ def verify_r78():
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R78: order versus advance and nine historical receipts, time/commodity scope.")
 
+def verify_r79():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R79.json").read_text(encoding="utf-8")); m=p["model"]; a=m["tax"]; b=m["fraction"]; c=m["daris"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert sum(F(*v) for v in a["components"])==a["total"]==11
+    assert F(b["twelfths"],12)+F(b["twenty_fourths"],24)==F(*b["visible_subtotal"])==F(7,6) and F(*b["erased"])==F(1,64)
+    assert c["greek_value"]-c["attribute"]==1 and c["actual_deduction"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R79: exact tax equation, local fraction scope and conflicting machine numeral retained.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -1610,3 +1634,4 @@ if __name__=="__main__":
     verify_r76()
     verify_r77()
     verify_r78()
+    verify_r79()

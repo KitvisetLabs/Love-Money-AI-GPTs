@@ -188,3 +188,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [R78 church order and crop advance](LM-HIST-REL-R78.md): three exact original documents, evidence stage and multi-receipt scope; all lanes.
 
 - 2026-12-29 ICT: Research owner Kanutsanan Pongpanna, R15 26 exact artifacts, 11 repositories; matched denominator invariant and independent outcome evidence.
+
+- [R79 numeral and local subtotal scope](LM-HIST-REL-R79.md): four primary records and unresolved digit/edition mismatch.

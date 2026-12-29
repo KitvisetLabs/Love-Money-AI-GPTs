@@ -184,3 +184,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R78 church order and crop advance](LM-HIST-REL-R78.md): three exact original documents, evidence stage and multi-receipt scope; all lanes.
 
 - [Cross-project integration R15](integration/CROSS_PROJECT_INTEGRATION_R15.md) — 26 exact artifacts and area-normalization invariant.
+
+- [R79 numeral and local subtotal scope](LM-HIST-REL-R79.md): four primary records and unresolved digit/edition mismatch.
