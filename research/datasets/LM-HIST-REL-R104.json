@@ -1,0 +1,261 @@
+{
+  "packet": "LM-HIST-REL-R104",
+  "input": "fd124440569d048f8e53994da4725b0f4adbb78b",
+  "sources": [
+    {
+      "id": "FAY54",
+      "tm": 10904,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/10/10904.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/10/10904.xml",
+      "blob": "c7404527e2ecc1f52119bd585f3168f13e800981",
+      "creator": "DDbDP contributors; editions 1900/1957 exact TEI",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    },
+    {
+      "id": "OXY2414",
+      "tm": 26965,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/26/26965.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/26/26965.xml",
+      "blob": "678dfe9126990d9e4000bd6df01953247f18b5f5",
+      "creator": "DDbDP contributors; editions 1900/1957 exact TEI",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "FAY54",
+      "tokens": [
+        "μὴ <expan>προσχρή",
+        "ἑτέρωι <expan>συμβόλ",
+        "<num value=\"1/2\"/>",
+        "ἱερ<unclear>α</unclear><ex>τικῶν",
+        "μερισμοῦ ἀπόρων",
+        "<num value=\"25\">κε",
+        "<num value=\"29\">κθ",
+        "<lb n=\"12\"/>"
+      ]
+    },
+    {
+      "source": "OXY2414",
+      "tokens": [
+        "<num value=\"134\">ρλδ",
+        "<num value=\"60\">ξ",
+        "<num value=\"194\">ρϙδ",
+        "πεντα</ex>μήνου",
+        "<num value=\"55\">",
+        "<num value=\"488\">",
+        "<num value=\"16\">",
+        "<num value=\"18\">",
+        "<num value=\"3424\">",
+        "<num value=\"2180\">"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "FAY54",
+      "id": "R104-1",
+      "scope": {
+        "base_entries": [
+          8,
+          8,
+          8,
+          8,
+          8
+        ],
+        "base_sum": 40,
+        "first_printed": [
+          8,
+          0.5,
+          2
+        ],
+        "pig_obols": 1,
+        "temple_obols": 4.5,
+        "conditional_subset": [
+          41,
+          0,
+          2
+        ],
+        "other_tax_years": [
+          1,
+          2
+        ],
+        "day_variant": [
+          25,
+          29
+        ],
+        "full_total": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "OXY2414",
+      "id": "R104-2",
+      "scope": {
+        "printed_talents": [
+          134,
+          60
+        ],
+        "grand_talents": 194,
+        "component_remainders": [
+          null,
+          null
+        ],
+        "grand_remainder": null,
+        "temple_talents": [
+          16,
+          18
+        ],
+        "temple_drachma_fragments": [
+          55,
+          488
+        ],
+        "temple_exact_total": null,
+        "selected_craft_vectors": [
+          [
+            3,
+            3424,
+            5
+          ],
+          [
+            0,
+            2180,
+            4
+          ]
+        ],
+        "conditional_craft": [
+          3,
+          5605,
+          3
+        ]
+      },
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "receipt": {
+      "base_entries": [
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "base_sum": 40,
+      "first_printed": [
+        8,
+        0.5,
+        2
+      ],
+      "pig_obols": 1,
+      "temple_obols": 4.5,
+      "conditional_subset": [
+        41,
+        0,
+        2
+      ],
+      "other_tax_years": [
+        1,
+        2
+      ],
+      "day_variant": [
+        25,
+        29
+      ],
+      "full_total": null
+    },
+    "account": {
+      "printed_talents": [
+        134,
+        60
+      ],
+      "grand_talents": 194,
+      "component_remainders": [
+        null,
+        null
+      ],
+      "grand_remainder": null,
+      "temple_talents": [
+        16,
+        18
+      ],
+      "temple_drachma_fragments": [
+        55,
+        488
+      ],
+      "temple_exact_total": null,
+      "selected_craft_vectors": [
+        [
+          3,
+          3424,
+          5
+        ],
+        [
+          0,
+          2180,
+          4
+        ]
+      ],
+      "conditional_craft": [
+        3,
+        5605,
+        3
+      ]
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Find receipt image and complete account."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Distinguish collective tax authority from local collectors."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Study tax categories without inferring social identity."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Named temple dues distinct from religious beliefs."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Keep nominal vector and partial subtotal separate."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Preserve damaged numerals and day alternatives; LM027 gate."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "No spiritual efficacy or authority."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Seek matched assessment and final discharge."
+    }
+  ],
+  "limits": [
+    "Documentary figures, conditional subset only; no actual settlement or total if damaged remainder."
+  ]
+}

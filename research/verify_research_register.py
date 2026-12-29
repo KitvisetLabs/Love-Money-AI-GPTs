@@ -2205,6 +2205,34 @@ def verify_r103():
     assert c["prior_year"]==26 and c["receipt_year"]==1 and c["oath_at_temple"] and c["amount"] is None and c["final_judgment"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R103: reporting request vs filing acknowledgment vs wage petition and contingent referral.")
+def verify_r104():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R104.json").read_text(encoding="utf-8")); m=p["model"]; a=m["receipt"]; b=m["account"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert sum(a["base_entries"])==a["base_sum"]==40
+    assert F(str(a["first_printed"][1]))+a["pig_obols"]+F(str(a["temple_obols"]))==6
+    assert a["conditional_subset"]==[41,0,2] and a["full_total"] is None and a["day_variant"]==[25,29]
+    assert sum(b["printed_talents"])==b["grand_talents"]==194 and b["component_remainders"]==[None,None] and b["grand_remainder"] is None and b["temple_exact_total"] is None
+    assert sum(v[0] for v in b["selected_craft_vectors"])==3 and sum(6*v[1]+v[2] for v in b["selected_craft_vectors"])==6*b["conditional_craft"][1]+b["conditional_craft"][2]
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R104: conditional tax subset and aggregate printed talent component, damaged remainders held.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -2308,3 +2336,4 @@ if __name__=="__main__":
     verify_r101()
     verify_r102()
     verify_r103()
+    verify_r104()
