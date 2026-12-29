@@ -272,6 +272,22 @@ def verify_r14():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("R14: 3 sources, 8 claims, 2 preserved numeral discrepancies, 3 conditional fixtures, 8 lanes.")
 
+def verify_r15():
+    p=json.loads((DATA / "LM-HIST-REL-R15.json").read_text(encoding="utf-8"))
+    assert len({r["id"] for r in p["sources"]})==2 and len({r["id"] for r in p["rows"]})==9
+    assert {r["source"] for r in p["rows"]}=={r["id"] for r in p["sources"]}
+    assert all(r["actual_payment_independently_verified"] is None for r in p["rows"])
+    a=p["receipt"]
+    assert a["greek_drachmas"]/a["demotic_kite"]==a["derived_document_ratio"]==20
+    assert a["first_date_bce"]-a["alternate_date_bce"]==11
+    assert a["universal_exchange_rate"] is None and a["independent_cash"] is None
+    o=p["oath"]
+    assert o["greek_transcribed_year"]==o["metadata_year"]==24
+    assert o["greek_translated_year"]==o["demotic_year"]==23
+    assert all(o[k] is None for k in ("actual_arrears_amount","actual_collection","actual_punishment"))
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("R15: two source records, nine observations, one document-local ratio, preserved date discrepancies; no cash or oath outcome inferred.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -287,3 +303,4 @@ if __name__=="__main__":
     verify_r12()
     verify_r13()
     verify_r14()
+    verify_r15()

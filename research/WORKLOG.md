@@ -31,3 +31,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 2026-12-29 — [LM-HIST-REL-R13](LM-HIST-REL-R13.md), distinct 196 BCE Egyptian primary decree parallel translations, variant year labels and specific linen relief. No actual receipts; compare original scripts/temple accounts next.
 
 2026-12-29 — [R14](LM-HIST-REL-R14.md): eight receipt claims, two numeral discrepancies, three conditional tax fixtures; original glyph and actual transfer base open.
+
+2026-12-29 — [R15](LM-HIST-REL-R15.md): 9 observations, distinct dated oath/receipt, local bilingual ratio, preserved dates. Next original document and Milon archive implementation.

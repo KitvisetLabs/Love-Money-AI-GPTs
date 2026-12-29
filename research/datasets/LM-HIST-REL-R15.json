@@ -1,0 +1,166 @@
+{
+  "packet": "LM-HIST-REL-R15",
+  "input": "9d8d163aad02f25065c28e6f7b20ace73e39c3d6",
+  "sources": [
+    {
+      "id": "LINEN",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=100143",
+      "creator": "Jan Moje (Demotic), BerlPap-Team, Ruth Duttenhöfer (Greek), ERC ELEPHANTINE",
+      "version": "data 100143 last change 2022-07-29; Ostr. Berlin P.12720, BGU VI 1376 (Schubart/Kühn 1922), TM4675; Bilabel BL2.1 (1929) p9",
+      "rights": "CC BY-NC-SA 4.0 dataset; facts/locators original paraphrase only, no translation or image redistribution."
+    },
+    {
+      "id": "OATH",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=100285",
+      "creator": "Jan Moje; Emil Joubert (bibliography), ERC ELEPHANTINE",
+      "version": "data 100285 last change 2022-07-29; Pap. Berlin P.13529, P.Eleph.26 (Rubensohn/Schubart/Spiegelberg 1907), TM44567; DBL (2005) p202",
+      "rights": "CC BY-NC-SA 4.0 dataset; facts and locators only, independent wording."
+    }
+  ],
+  "rows": [
+    {
+      "id": "R15-1",
+      "source": "LINEN",
+      "locator": "lines 1–4",
+      "claim": "Harpaesis documented as paying royal linen value through Thebes bank.",
+      "actual_payment_independently_verified": null
+    },
+    {
+      "id": "R15-2",
+      "source": "LINEN",
+      "locator": "Greek 5–6",
+      "claim": "2000 drachmas and Herakleides banker endorsement.",
+      "actual_payment_independently_verified": null
+    },
+    {
+      "id": "R15-3",
+      "source": "LINEN",
+      "locator": "Demotic 7",
+      "claim": "100 kite, same year 31 and same day as Greek.",
+      "actual_payment_independently_verified": null
+    },
+    {
+      "id": "R15-4",
+      "source": "LINEN",
+      "locator": "Dates / Literature",
+      "claim": "Catalogue first option 150 BCE; Bilabel 1929 alternative 139 BCE.",
+      "actual_payment_independently_verified": null
+    },
+    {
+      "id": "R15-5",
+      "source": "OATH",
+      "locator": "Demotic 1–6",
+      "claim": "Regnal year 23 and oath involving royal linen and temple scribes; quarter wording uncertain.",
+      "actual_payment_independently_verified": null
+    },
+    {
+      "id": "R15-6",
+      "source": "OATH",
+      "locator": "Demotic 9–14",
+      "claim": "Oath invokes ruler, queen and named deities; Edfu priest arrears for royal linen.",
+      "actual_payment_independently_verified": null
+    },
+    {
+      "id": "R15-7",
+      "source": "OATH",
+      "locator": "Demotic 15–18",
+      "claim": "Intended joint recording and collection responsibility, not proof of completion.",
+      "actual_payment_independently_verified": null
+    },
+    {
+      "id": "R15-8",
+      "source": "OATH",
+      "locator": "Demotic 21–23",
+      "claim": "Royal favor and punishment expressed in oath, not proof they occurred.",
+      "actual_payment_independently_verified": null
+    },
+    {
+      "id": "R15-9",
+      "source": "OATH",
+      "locator": "Greek 24–29 and Dates",
+      "claim": "Greek transcription numeral 24, English rendering 23, metadata 24/224 BCE; assignment of linen debtors and temple arrears.",
+      "actual_payment_independently_verified": null
+    }
+  ],
+  "receipt": {
+    "greek_drachmas": 2000,
+    "demotic_kite": 100,
+    "derived_document_ratio": 20,
+    "regnal_year": 31,
+    "first_date_bce": 150,
+    "alternate_date_bce": 139,
+    "universal_exchange_rate": null,
+    "independent_cash": null
+  },
+  "oath": {
+    "demotic_year": 23,
+    "greek_transcribed_year": 24,
+    "greek_translated_year": 23,
+    "metadata_year": 24,
+    "metadata_bce": 224,
+    "quoted_fraction": "1/4 uncertain context; no model",
+    "actual_arrears_amount": null,
+    "actual_collection": null,
+    "actual_punishment": null
+  },
+  "method": {
+    "primary": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb8_root-pli-ms.json",
+    "locators": [
+      "vb8:1.2",
+      "vb8:8.8",
+      "vb8:14.7",
+      "vb8:16.7"
+    ],
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara",
+    "rights": "Pinned LICENSE.md CC0 supported translations, separate rights; locators only.",
+    "analogy": [
+      "Prevent conflation",
+      "Correct assumptions",
+      "Develop comparisons",
+      "Preserve reviewable results"
+    ]
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_LINEN_OATH_AND_RECEIPT",
+      "next_action": "Collate 1907/1922 editions and 1929 date correction; verify regnal variants."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_LINEN_OATH_AND_RECEIPT",
+      "next_action": "Find related Milon archive documentary implementation and delegated obligations."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_LINEN_OATH_AND_RECEIPT",
+      "next_action": "Study priest, banker and administrator as roles without inner beliefs."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_LINEN_OATH_AND_RECEIPT",
+      "next_action": "Compare oath invocations as recorded claims with actual institution behavior."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_LINEN_OATH_AND_RECEIPT",
+      "next_action": "Event-local 20 drachmas/kite ratio only, find other dated conversion evidence."
+    },
+    {
+      "id": "LM-AI",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Keep oath, receipt and decree as distinct retrieval classifications."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Oath is evidence of invocation, no supernatural mechanism."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Avoid extrapolating modern policy without data."
+    }
+  ],
+  "limits": "Different persons, dates and records; no cross-document same obligation, universal exchange rate or measured causal effect."
+}
