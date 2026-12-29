@@ -93,3 +93,5 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 - [R27 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R27.md) — 18 exact pins, four bounded reviews, visually verified PTS print apparatus and seasonal accepted cost.
 
 - [R28 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R28.md) — 27 exact pins, four review slices, Siamese print siglum and cost closure.
+
+- [R29 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R29.md) — 26 exact pins, four review slices and joint weather/acceptance cost reversal.

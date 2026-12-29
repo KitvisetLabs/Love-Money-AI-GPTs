@@ -277,3 +277,6 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [R103 temple reporting and wage petition](LM-HIST-REL-R103.md): distinct documentary stages and missing amounts.
 
 - [R104 tax receipt and official account subsets](LM-HIST-REL-R104.md): local arithmetic and unknown remainders.
+
+## 2026-12-29 23:50 ICT — R29
+- [Integration](integration/CROSS_PROJECT_INTEGRATION_R29.md): 26 exact pins, four review slices, source denominator conflict and combined weather/quality reversal.

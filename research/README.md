@@ -264,3 +264,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R103 temple reporting and wage petition](LM-HIST-REL-R103.md): distinct documentary stages and missing amounts.
 
 - [R104 tax receipt and official account subsets](LM-HIST-REL-R104.md): local arithmetic and unknown remainders.
+
+- [R29 cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R29.md) — evidence boundaries and conditional cost ranking.
