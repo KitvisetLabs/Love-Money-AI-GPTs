@@ -1556,6 +1556,42 @@ def verify_r79():
     assert c["greek_value"]-c["attribute"]==1 and c["actual_deduction"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R79: exact tax equation, local fraction scope and conflicting machine numeral retained.")
+def verify_r80():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R80.json").read_text(encoding="utf-8")); m=p["model"]; a=m["village"]; b=m["assessment"]; c=m["verso"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    def nums(source, first, last):
+        text=documents[source].split("<text>")[1]
+        result=[]
+        for line in re.split(r'<lb n="',text)[1:]:
+            n=int(line.split('"')[0])
+            if first<=n<=last:
+                line=re.sub(r'<del[^>]*>.*?</del>',"",line,flags=re.S)
+                result.extend(re.findall(r'<num value="([^"]+)"',line))
+        return result
+    assert nums("LOND1555",1,11)==a["lines"] and sum(map(F,a["lines"]))==F(*a["visible"])
+    assert F(*a["written"])-F(*a["visible"])==a["residual"]==18
+    assert sum(map(F,nums("LOND1556",1,13)))==F(b["thirds"],3)+F(2*b["two_thirds"],3)+b["whole"]==F(*b["visible"])
+    assert sum(map(F,nums("LOND1563",1,13)))==F(c["twelfths"],12)+F(c["thirds"],3)==F(*c["visible"]) and sum(map(F,nums("LOND1563",27,27)))==F(*c["terminal"]) and c["same_account_scope"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R80: three bilingual accounts, source-digit fractions and distinct authorization/scope.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -1635,3 +1671,4 @@ if __name__=="__main__":
     verify_r77()
     verify_r78()
     verify_r79()
+    verify_r80()

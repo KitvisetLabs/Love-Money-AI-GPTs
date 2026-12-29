@@ -186,3 +186,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [Cross-project integration R15](integration/CROSS_PROJECT_INTEGRATION_R15.md) — 26 exact artifacts and area-normalization invariant.
 
 - [R79 numeral and local subtotal scope](LM-HIST-REL-R79.md): four primary records and unresolved digit/edition mismatch.
+
+- [R80 bilingual village ledger scope](LM-HIST-REL-R80.md): three original accounts and formal order vs settlement.
