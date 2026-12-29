@@ -290,3 +290,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R34 integration](integration/CROSS_PROJECT_INTEGRATION_R34.md) — direct later print, calendar threshold and actual codec/retry evidence.
 
 - [R111 Temple share and bank account](LM-HIST-REL-R111.md): explicit historical 1/10 transfer-tax ratio and incomplete fiscal totals.
+
+- [R35 integration](integration/CROSS_PROJECT_INTEGRATION_R35.md) — direct positive printed controls, fixed/variable cost and verified host frames.

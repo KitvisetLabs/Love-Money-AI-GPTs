@@ -105,3 +105,5 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 - [R33 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R33.md) — 24 exact pins, four bounded reviews and direct 2470 printed witness.
 
 - [R34 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R34.md) — 29 exact pins, four bounded reviews; second Siam Rath witness and lifetime boundary.
+
+- [R35 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R35.md) — 29 exact pins, four bounded reviews, positive printed controls and variable annual cost sensitivity.
