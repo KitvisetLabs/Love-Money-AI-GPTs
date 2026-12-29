@@ -7,3 +7,5 @@ Latest bounded primary-text packet: [LM-HIST-POL-REL-R02-ENG](LM-HIST-POL-REL-R0
 Latest R03: [1225 administrative primary records](LM-HIST-POL-REL-R03-1225-ADMIN.md), [structured data](datasets/LM-HIST-POL-REL-R03-1225-ADMIN.json). Four primary-source records, seven located claims, documented nominal schedule (not receipts) and three synthetic exclusion checks; all eight lanes have explicit next actions.
 
 Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHIDHAMMA-R04.json). Creator-directed seven-book Abhidhamma integration: explicit own source LM-016 ¶251/260, 16 exact doctrinal passages, 8 historical coding rows including one new 1225 preamble observation, independent evidence boundaries. All eight lanes mapped.
+
+[R05 1297–1306](LM-HIST-REL-R05.md) · [register](datasets/LM-HIST-REL-R05.json): new royal consent, enforcement and papal revocation primary records, seven scoped claims. Compare implementation records next.

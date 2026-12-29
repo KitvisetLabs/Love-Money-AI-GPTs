@@ -93,8 +93,22 @@ def verify_r04():
     assert len({r["id"] for r in p["owner_sources"]}) == 5
     print("R04: 8 historical codings, 5 source records, 16 doctrinal locators, 34 declared token checks, 8 lanes; evidence boundaries verified structurally.")
 
+def verify_r05():
+    p = json.loads((DATA / "LM-HIST-REL-R05.json").read_text(encoding="utf-8"))
+    assert len({s["id"] for s in p["sources"]}) == 3
+    assert len({r["id"] for r in p["rows"]}) == 7
+    assert {r["source"] for r in p["rows"]} == {s["id"] for s in p["sources"]}
+    assert all(set(r["lens"]) <= {s["id"] for s in p["doctrinal_locators"]} for r in p["rows"])
+    assert all(r[k] is None for r in p["rows"] for k in ("actual_tax_receipts","measured_compliance","actor_mental_state","supernatural_effect","historical_buddhist_influence"))
+    d = p["enforcement_design"]
+    assert d["scheduled_readings_per_county_year"] == 4 and d["design_panel_count"] == 3 and d["permitted_attending_count"] == 2
+    assert d["actual_readings"] is None and d["actual_panel_cases"] is None
+    assert len({r["id"] for r in p["lanes"]}) == 8
+    print("R05: three dated primary sources, seven scoped records, nominal design quantities and eight lanes; actual enforcement unknown.")
+
 if __name__=="__main__":
     main()
     verify_r02()
     verify_r03()
     verify_r04()
+    verify_r05()

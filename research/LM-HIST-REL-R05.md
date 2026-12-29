@@ -1,0 +1,23 @@
+# LM-HIST-REL-R05 — 1297–1306 tax consent, enforcement and ecclesiastical reversal
+Input `4bc9127137a78352e488c184ad07dc8d614c4698` • 2026-12-29 • England and papal correspondence, a bounded sequel to R03/R04 1225 materials.
+
+Three new primary documents, all separate instruments: TNA [1297 confirmation](https://www.nationalarchives.gov.uk/image/6c9cfbed-99b1-45de-beb3-1a0fe86714c8/), [1300 Articuli](https://www.nationalarchives.gov.uk/image/2a357558-9d2c-47fb-a250-c38613d98816/), [1306 papal bull](https://www.nationalarchives.gov.uk/image/f3569518-e281-430b-a5c5-cb6703ca8da4/), accessed 2026-12-29. [Collection context](https://www.nationalarchives.gov.uk/education/teaching-resources/magna-carta-1259-1306/). Credits: royal issuers / Pope Clement V and TNA online edition/translation; [rights](https://www.nationalarchives.gov.uk/terms-and-conditions/copyright/use-of-the-national-archives-materials/). No scans or lengthy translated passages reproduced; note translation/source-specific rights.
+
+The creator's original LM-016 ¶251 directs seven-book integration, ¶260 knowing/equanimity and non-domination; LM-028 page 1 requires event-specific variables. See [R04](LM-ABHIDHAMMA-R04.md) for their exact locators. Abhidhamma source lenses are [Vb13](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb13_root-pli-ms.json) and [Paṭṭhāna1.1](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json), pinned SuttaCentral Bilara/Mahāsaṅgīti edition, [rights](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md); exact passage IDs below refer to the R04 register. They offer comparative ethical and conditional questions, not proof of historical Buddhist influence.
+
+| Claim | Source / locator | Documentary observation | Separate lens |
+| --- | --- | --- | --- |
+| R05-01 | TNA1297 [1] | Confirmation invokes Christian religious honor and realm welfare; directs sending charters to county sheriffs. | A06, A07 |
+| R05-02 | TNA1297 [2] | Judicial decisions contrary to charters are declared without effect. | A08, A10 |
+| R05-03 | TNA1297 [6] | Royal undertaking conditions future taxation on common agreement; not a modern universal franchise. | A07, A10 |
+| R05-04 | TNA1297 [7] | The ruler announces revocation of wool tax in response to reported burden. | A04, A11 |
+| R05-05 | TNA1300 intro | Document itself reports earlier non-observance and absence of prescribed penalty, not independently measured frequency. | A08, A12 |
+| R05-06 | TNA1300 [1] | Prescribes quarterly public reading and a county panel of three chosen persons, with two sufficient for duties when all are unavailable. | A08, A09, A10 |
+| R05-07 | TNA1306 translation | Papal order to Worcester bishop directs church publication of revocation of concessions and Edward's absolution from excommunication sentences. | A07, A11, A12 |
+
+**Interpretation:** documentary sequence moves from announced tax restriction and relief, to prescribed implementation and reported prior non-observance, to an ecclesiastical instrument revoking concessions. It does not establish every concession or charter was revoked, actual tax collected, causal efficacy, compliance, inner motivation or universal participation. The role of Christian institutional authority is documented; the actual supernatural effect of an excommunication sentence is not. The doctrinal kamma/vipāka pair remains distinct from empirically measured legal/financial outcomes.
+
+### Testable event model, not doctrinal arithmetic
+Prescribed four readings per county/year and 3 designated members with 2 sufficient when all unavailable: these are nominal legal design quantities only. Actual readings and cases are null. A future compliance ratio would be actual confirmed readings / scheduled readings for the same county/year; denominator must be validated and no numerator inferred. A future tax outcome study needs dated receipt, assessment, exemptions, appeal and royal/clerical records. Alternative explanations include administrative feasibility, fiscal need, political bargaining and institutional jurisdiction. No spiritual coefficients or person-scoring.
+
+[Machine-readable register](datasets/LM-HIST-REL-R05.json). Structural test in combined `research/verify_research_register.py` verifies 3 sources, 7 rows, nominal quantities and null outcomes. Next independently locate assessment rolls, court complaints and actual ecclesiastical publication records; other eight-lane handoffs remain explicit in register and R04.
