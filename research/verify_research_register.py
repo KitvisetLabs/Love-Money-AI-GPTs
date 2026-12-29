@@ -344,6 +344,23 @@ def verify_r18():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("R18: four record locators, eight observations, same-sheet arithmetic and distinct conditional offer; eight lanes.")
 
+def verify_r19():
+    p=json.loads((DATA / "LM-HIST-REL-R19.json").read_text(encoding="utf-8"))
+    assert len({r["id"] for r in p["sources"]})==5 and len({r["id"] for r in p["rows"]})==8
+    assert {r["source"] for r in p["rows"]}=={r["id"] for r in p["sources"]}
+    assert all(r["actual_receipt"] is None and r["actual_outcome"] is None for r in p["rows"])
+    a=p["rule"]
+    assert a["remaining_years"]+1==a["total_instalments"]==4
+    assert a["first_fraction"]==0.25 and a["minimum_post_sale_raise"]==0.10
+    for x in a["fixtures"]:
+        assert x["price"]==4*x["initial"]==x["initial"]+x["remaining"]
+        assert x["price"]*11==x["min_post_sale_bid"]*10
+    assert p["bid"]["new_bid"] is None and p["bid"]["rule_application"] is None
+    assert p["counterexample"]["identical_payment_stage"] is None
+    assert p["revision"]["resolved"] is None and p["revision"]["one_bilingual_event"]
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("R19: 4 primary locators, 1 scholarly interpretation, 8 observations, conditional rule fixtures, source-direction revision; 8 lanes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -363,3 +380,4 @@ if __name__=="__main__":
     verify_r16()
     verify_r17()
     verify_r18()
+    verify_r19()

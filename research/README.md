@@ -35,3 +35,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 [R17 Xenon's own offers](LM-HIST-REL-R17.md) · [register](datasets/LM-HIST-REL-R17.json): 80/240 and distinct 1080 nominal offer arithmetic, two source-date differences, counterparty evidence not settlement.
 
 [R18 instruction and subtenant evidence](LM-HIST-REL-R18.md) · [register](datasets/LM-HIST-REL-R18.json): administrative evidence after offer, canceled bank phrase, separate same-sheet wage order and independent property offer/oath.
+
+[R19 auction rule and contested bid](LM-HIST-REL-R19.md) · [register](datasets/LM-HIST-REL-R19.json): specific initial-quarter and 10% overbid rule, claimant dispute, actual missing bid, R16 source-direction correction.

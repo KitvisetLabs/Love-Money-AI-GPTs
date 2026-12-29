@@ -1,0 +1,214 @@
+{
+  "packet": "LM-HIST-REL-R19",
+  "input": "5063bff506cf433c0565cc9ff845ad7c8fad2b6c",
+  "sources": [
+    {
+      "id": "RULE",
+      "url": "https://berlpap.smb.museum/03744/",
+      "version": "P.13510/P.Eleph.14/TM5848; Rubensohn 1907; BL I126, II.2 52",
+      "creator": "Berlin Papyrus Database and DDbDP Greek text contributors",
+      "rights": "DDbDP text CC BY on catalogue; identifiers, facts and paraphrase only; images not reused."
+    },
+    {
+      "id": "PAT",
+      "url": "https://berlpap.smb.museum/03741/",
+      "version": "P.13508/P.Eleph.19/TM5852; Rubensohn 1907; Clarysse 2003 no25",
+      "creator": "Berlin Papyrus Database and DDbDP Greek text contributors",
+      "rights": "DDbDP text CC BY on catalogue; identifiers, facts and paraphrase only; images not reused."
+    },
+    {
+      "id": "BID",
+      "url": "https://berlpap.smb.museum/03756/?lang=en",
+      "version": "P.13521/P.Eleph.21/TM5854; Rubensohn 1907; Clarysse 2003 no15",
+      "creator": "Berlin Papyrus Database and DDbDP Greek text contributors",
+      "rights": "DDbDP text CC BY on catalogue; identifiers, facts and paraphrase only; images not reused."
+    },
+    {
+      "id": "GUAR",
+      "url": "https://berlpap.smb.museum/03745/",
+      "version": "P.13511/P.Eleph.27a/TM44603; Rubensohn 1907; Sethe-Partsch 1920 no13",
+      "creator": "Berlin Papyrus Database and DDbDP Greek text contributors",
+      "rights": "DDbDP text CC BY on catalogue; identifiers, facts and paraphrase only; images not reused."
+    },
+    {
+      "id": "BAETENS",
+      "url": "https://bazhum.muzhp.pl/media/texts/the-journal-of-juristic-papyrology/2014-tom-44/the_journal_of_juristic_papyrology-r2014-t44-s29-69.pdf#page=35",
+      "creator": "Gert Baetens",
+      "version": "Demotic Petitioning, Journal of Juristic Papyrology 44 (2014), pp59–62, esp pp61–62",
+      "rights": "Public accessible paper; redistribution license not established; attribution and own summary only."
+    }
+  ],
+  "rows": [
+    {
+      "id": "R19-1",
+      "source": "RULE",
+      "locator": "lines 7–12, 18–20",
+      "claim": "Auction conditions: three years with initial quarter and rest over 3 years; clerical revenue partly gold/new silver, other payments copper; costs separately stated.",
+      "status": "SOURCE_OBSERVATION",
+      "actual_receipt": null,
+      "actual_outcome": null
+    },
+    {
+      "id": "R19-2",
+      "source": "RULE",
+      "locator": "lines 23–27, catalogue",
+      "claim": "While bidding open free raise; after sale until first installment, overbid by at least 10% per catalogue interpretation.",
+      "status": "SOURCE_OBSERVATION",
+      "actual_receipt": null,
+      "actual_outcome": null
+    },
+    {
+      "id": "R19-3",
+      "source": "PAT",
+      "locator": "lines 1–13",
+      "claim": "Patus petitions Apollodoros about 30 arura Tmounpsobthis property formerly held by brothers, sale by Milon.",
+      "status": "SOURCE_OBSERVATION",
+      "actual_receipt": null,
+      "actual_outcome": null
+    },
+    {
+      "id": "R19-4",
+      "source": "PAT",
+      "locator": "lines 14–23",
+      "claim": "Reports outstanding payment and requests recall/order of Milon for greater royal proceeds; allegation, no ruling.",
+      "status": "SOURCE_OBSERVATION",
+      "actual_receipt": null,
+      "actual_outcome": null
+    },
+    {
+      "id": "R19-5",
+      "source": "BID",
+      "locator": "lines 13–17",
+      "claim": "Prior bid 600 drachmas, new offer amount missing.",
+      "status": "SOURCE_OBSERVATION",
+      "actual_receipt": null,
+      "actual_outcome": null
+    },
+    {
+      "id": "R19-6",
+      "source": "BID",
+      "locator": "line 20 and Dates",
+      "claim": "Regnal 25 Hathyr 6, Dec22 223 BCE, different bidder identity not preserved.",
+      "status": "SOURCE_OBSERVATION",
+      "actual_receipt": null,
+      "actual_outcome": null
+    },
+    {
+      "id": "R19-7",
+      "source": "GUAR",
+      "locator": "Catalogue and bibliography",
+      "claim": "Demotic/Greek direction of original debated, signatures and Sethe-Partsch 1920 discussion.",
+      "status": "SOURCE_OBSERVATION",
+      "actual_receipt": null,
+      "actual_outcome": null
+    },
+    {
+      "id": "R19-8",
+      "source": "BAETENS",
+      "locator": "pp61–62",
+      "claim": "Spiegelberg preferred Greek original; Sethe proposed Demotic original; Baetens favors Spiegelberg based on linguistic traces and autograph.",
+      "status": "SCHOLARLY_INTERPRETATION",
+      "actual_receipt": null,
+      "actual_outcome": null
+    }
+  ],
+  "rule": {
+    "first_fraction": 0.25,
+    "remaining_years": 3,
+    "total_instalments": 4,
+    "minimum_post_sale_raise": 0.1,
+    "condition": "after sale and before first installment; separate from open bidding",
+    "fixtures": [
+      {
+        "price": 600,
+        "initial": 150,
+        "remaining": 450,
+        "min_post_sale_bid": 660
+      },
+      {
+        "price": 1080,
+        "initial": 270,
+        "remaining": 810,
+        "min_post_sale_bid": 1188
+      }
+    ]
+  },
+  "bid": {
+    "prior_bid": 600,
+    "new_bid": null,
+    "rule_application": null,
+    "actual_sale": null
+  },
+  "counterexample": {
+    "r17_reported_first": 80,
+    "r19_petition_reports_outstanding_bank_payment": true,
+    "identical_payment_stage": null,
+    "ruling": null
+  },
+  "revision": {
+    "r16_original_direction": "ELEPHANTINE catalogue labels Demotic original, Greek translation",
+    "alternate": "Spiegelberg Greek original, Sethe Demotic original; Baetens 2014 favors Greek original",
+    "resolved": null,
+    "one_bilingual_event": true
+  },
+  "method": {
+    "primary": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb8_root-pli-ms.json",
+    "locators": [
+      "vb8:1.2",
+      "vb8:8.8",
+      "vb8:14.7",
+      "vb8:16.7"
+    ],
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara",
+    "rights": "Pinned LICENSE.md CC0 supported translations, separate rights; locators only.",
+    "analogy": [
+      "Prevent conflation",
+      "Correct assumptions",
+      "Develop comparisons",
+      "Preserve reviewable results"
+    ]
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_AUCTION_RULE_AND_COMPLAINT",
+      "next_action": "Find award and bank statement; date P.Eleph.19 uncertain."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_AUCTION_RULE_AND_COMPLAINT",
+      "next_action": "Compare actual auction procedure and disputed compliance without assuming corruption."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_AUCTION_RULE_AND_COMPLAINT",
+      "next_action": "Analyze tenant/bidder perspectives; preserve rival claim."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_AUCTION_RULE_AND_COMPLAINT",
+      "next_action": "Distinguish priest revenue auctions and personal religion."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_AUCTION_RULE_AND_COMPLAINT",
+      "next_action": "Model 10% threshold only under rule conditions, not actual recovered amount."
+    },
+    {
+      "id": "LM-AI",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Retrieve contradictory version, complaint and procedural classes."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Non-domination and fair procedure, no supernatural causation."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Separate modern policy from ancient legal rule."
+    }
+  ],
+  "limits": "Rules and petitions are direct records, scholarly translation interpretation separate. No actual winning amount, adjudication or settlement established; no moral judgment of people or supernatural claim."
+}

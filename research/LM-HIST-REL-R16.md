@@ -35,3 +35,5 @@
 - LM-FUT: METHOD_HANDOFF_ONLY; Separate modern policy evidence.
  
 [Register](datasets/LM-HIST-REL-R16.json) · `python research/verify_research_register.py`; independent original/translation and bank ledger review open.
+
+**Subsequent source correction (R19):** The original/translation designation above follows ELEPHANTINE catalogue. [R19](LM-HIST-REL-R19.md#correction-of-prior-source-direction-assertion) documents actual scholarly debate; direction is unresolved in this dossier, same petition grouping remains. Original R16 observations retained.
