@@ -166,3 +166,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R72 Aphrodite village receipts](LM-HIST-REL-R72.md): four exact originals, repeated total and date discrepancy; all eight lanes.
 
 - [Cross-project integration R12](integration/CROSS_PROJECT_INTEGRATION_R12.md) — 26 exact artifacts and constructive aggregate counterexamples.
+
+- [R73 monastery grain and wages](LM-HIST-REL-R73.md): exact primary fractions and edition correction, all eight lanes.

@@ -1381,6 +1381,32 @@ def verify_r72():
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R72: four Aphrodite public records, component/total distinction and unresolved indiction discrepancy.")
 
+def verify_r73():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R73.json").read_text(encoding="utf-8")); m=p["model"]; a=m["a"]; b=m["b"]; c=m["c"]; d=m["d"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    for r in (a,b,c): assert sum(F(*v) for v in r["components"])==F(*r["total"])
+    assert F(*a["total"])==F(383,48) and a["actual_barley"] is None and a["rejected_old_barley"]==5
+    assert F(*b["total"])==F(85,12) and F(*c["total"])==2*F(*c["conditional_equal_half"])
+    assert d["exchange_rate"] is None and d["complete_total"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R73: four grain/wage sources, 2024 textual correction, exact fractional sums and no inferred exchange rate.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -1453,3 +1479,4 @@ if __name__=="__main__":
     verify_r70()
     verify_r71()
     verify_r72()
+    verify_r73()
