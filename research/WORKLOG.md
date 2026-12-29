@@ -168,3 +168,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [R71 tax receipts and religious intermediaries](LM-HIST-REL-R71.md): five exact primary XMLs, signed adjustment and intermediary scope, all lanes.
 
 - [R72 Aphrodite village receipts](LM-HIST-REL-R72.md): four exact originals, repeated total and date discrepancy; all eight lanes.
+
+- 2026-12-29 ICT: Research owner Kanutsanan Pongpanna; R12, 26 exact artifacts across 11 repositories; same trip totals admit opposite synthetic person-day mode-presence ordering.

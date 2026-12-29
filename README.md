@@ -54,3 +54,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [Cross-project integration R10](research/integration/CROSS_PROJECT_INTEGRATION_R10.md): independent current evidence and incompatible common year weights.
 
 - [Cross-project integration R11](research/integration/CROSS_PROJECT_INTEGRATION_R11.md): conditional shared-capacity and independently current evidence.
+
+- [Cross-project integration R12](research/integration/CROSS_PROJECT_INTEGRATION_R12.md): aggregate-event nonidentification and separate evidence chains.
