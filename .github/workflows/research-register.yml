@@ -21,3 +21,4 @@ jobs:
       - run: python datasets/drive-import/verify_dataset.py
       - run: python research/verify_research_register.py
       - run: python datasets/drive-import/verify_retrieval_gate.py
+      - run: python research/integration/verify_cross_project_integration.py

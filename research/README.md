@@ -101,3 +101,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R49 Petra request, receipts and vineyard fragments](LM-HIST-REL-R49.md): dated-form mismatch fixture, uncertain receipt boundaries and no approval/paid totals; eight lanes.
 
 - [R50 Cross-corpus stage and proxy evidence](LM-CROSS-EVIDENCE-R50.md): LM017 p3, LMH/AISU/KC/LKL actual pins, seven stage fixtures, distinct averages and zero denominator, eight lanes.
+
+- [Cross-project integration R01](integration/CROSS_PROJECT_INTEGRATION_R01.md) — 6 compatible groups covering all 11 projects; machine registry and verification script.

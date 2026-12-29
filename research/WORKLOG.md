@@ -105,3 +105,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [R49 Petra request, receipts and vineyard fragments](LM-HIST-REL-R49.md): dated-form mismatch fixture, uncertain receipt boundaries and no approval/paid totals; eight lanes.
 
 - [R50 Cross-corpus stage and proxy evidence](LM-CROSS-EVIDENCE-R50.md): LM017 p3, LMH/AISU/KC/LKL actual pins, seven stage fixtures, distinct averages and zero denominator, eight lanes.
+
+- 2026-12-29 ICT: Added cross-project integration R01: 11 repositories, 17 read-back-verified pins, six compatible research groups; explicit boundaries and next tests. Offline registry checks added to CI.
