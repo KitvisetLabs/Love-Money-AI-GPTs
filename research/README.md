@@ -91,3 +91,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - R44: mixed format page, paragraph, sheet-row locator checks; source status checked before every route, historical instructions as data, no raw output; LM027 hold unchanged.
 
 - [R45 Aphrodito public taxes, craft groups and canal charges](LM-HIST-REL-R45.md): exact 24-unit normalization, collection and remainder, date/label/scope variants and eight lanes.
+
+- [R46 Private clerical loan, village order and church fragment](LM-HIST-REL-R46.md): distinct obligors, actual nominal deductions and counterexamples, uncertain church scope; eight lanes.

@@ -1,0 +1,180 @@
+{
+  "packet": "LM-HIST-REL-R46",
+  "input": "39bcc45b40e081416cc7a0627ecfa7faaa340c94",
+  "sources": [
+    {
+      "id": "CAIR67162",
+      "url": "https://papyri.info/current/18918",
+      "creator": "Jean Maspero (1913); DDbDP; Law in Social Networks Project (Warsaw) translation; HGV/TM and Oxford APIS",
+      "version": "P.Cair. Masp.2 67162 / TM18918, current text, accessed 2026-12-29",
+      "rights": "DDbDP/HGV CC BY 3.0; APIS CC BY-NC 3.0; translation separate; paraphrase only."
+    },
+    {
+      "id": "LOND1667",
+      "url": "https://papyri.info/hgv/19687",
+      "creator": "Harold Idris Bell (1917); DDbDP including L. Vanderheyden photo corrections finalized 2019-01-10; HGV/TM",
+      "version": "P.Lond.5 1667 / TM19687, current text, accessed 2026-12-29",
+      "rights": "DDbDP/HGV CC BY 3.0; original images separate."
+    },
+    {
+      "id": "PETRA83",
+      "url": "https://papyri.info/current/844353?p=1792&rows%3D3%26start%3D1791%26fl%3Did%2Ctitle%26fq%3Dseries_led_path%3A%2A%3B5%3B%2A%3B%2A%26sort%3Dseries%2Basc%2Cvolume%2Basc%2Citem%2Basc=&t=3519",
+      "creator": "Jorma Kaimio and Marjo Lehtinen (2018); DDbDP finalized 2022-09-11; HGV/TM and Petra APIS",
+      "version": "P.Petra5 83 / TM844353, current text, accessed 2026-12-29",
+      "rights": "DDbDP/HGV CC BY 3.0; APIS CC BY-NC 3.0; imagery separate."
+    }
+  ],
+  "rows": [
+    {
+      "id": "R46-1",
+      "source": "CAIR67162",
+      "locator": "recto 5–14",
+      "observation": "568-05-22 Antinoopolis, deacon explicitly attributes borrowing to own needs, creditor landowner; monastery role ≠ institutional obligor",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R46-2",
+      "source": "CAIR67162",
+      "locator": "recto 15–17 / verso34",
+      "observation": "Two gold nomismata each less five keratia, total less ten in Antinoopolis public measure; same document endorsement, not another loan",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R46-3",
+      "source": "CAIR67162",
+      "locator": "recto18–29",
+      "observation": "Within two months, interest-free promise; fallback pledge/mortgage over own property and rents on default; no actual repayment or execution evidenced",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R46-4",
+      "source": "LOND1667",
+      "locator": "recto1–8",
+      "observation": "Aphrodito public treasury receiver order, first indiction, gold nomisma less 1+1/2+1/4 keratia, goldsmith standard; dated Sep15 537 uncertain year",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R46-5",
+      "source": "LOND1667",
+      "locator": "recto9–10 / verso11–12 / apparatus",
+      "observation": "Two signatures/characters; verso repeats quantity, numeral16 restored by photo omitted prior edition, role spelling corrected; not two transfers",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R46-6",
+      "source": "PETRA83",
+      "locator": "lines1–6 / metadata",
+      "observation": "Church accounting fragment, possible overdue tax; possible Theodoros/St Mary connection, not established identity; HGV 501–600 vs TM500",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R46-7",
+      "source": "PETRA83",
+      "locator": "lines18–26",
+      "observation": "Several incomplete subtotals/debt, line25 124 and line26 202 apparent numerals partly uncertain/truncated; no complete relation or total",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R46-8",
+      "source": "CAIR67162",
+      "locator": "recto13–17,23–29 compared R45",
+      "observation": "Personal liability differs from public or church accounting; document formula not religious institution's balance or rate",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "unit_note": "24 keratia per nomisma conditional fixture informed by R45 local normalization, not demonstrated equivalent measures across institutions",
+    "cair": {
+      "count": 2,
+      "deduction_each": 5,
+      "deduction_total": 10,
+      "nominal_if_24_keratia": 38,
+      "promised_interest": 0,
+      "months": 2,
+      "actual_repayment": null,
+      "actual_default": null,
+      "actual_mortgage_enforcement": null
+    },
+    "lond": {
+      "count": 1,
+      "deduction_quarters": [
+        4,
+        2,
+        1
+      ],
+      "deduction_total_quarters": 7,
+      "nominal_quarters_if_24": 89,
+      "recto_verso_same_amount": true,
+      "actual_payment": null,
+      "verso_numeral_16_meaning": null
+    },
+    "petra": {
+      "displayed_possible_numerals": [
+        124,
+        202
+      ],
+      "actual_sum": null,
+      "same_scope": null,
+      "actual_tax_payment": null,
+      "st_mary_identity": null
+    },
+    "actual_cross_measure_equivalence": null,
+    "actual_institution_burden": null
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DISTINCT_PRIVATE_PUBLIC_CHURCH_ACCOUNT_TYPES",
+      "next_action": "Check original papyrus and date variant.",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DISTINCT_PRIVATE_PUBLIC_CHURCH_ACCOUNT_TYPES",
+      "next_action": "Trace receiver and subsequent transfer.",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DISTINCT_PRIVATE_PUBLIC_CHURCH_ACCOUNT_TYPES",
+      "next_action": "Distinct craft group categories and possible shared obligations, no per-person inference.",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DISTINCT_PRIVATE_PUBLIC_CHURCH_ACCOUNT_TYPES",
+      "next_action": "Compare actual church account separately; funerary occupation insufficient.",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DISTINCT_PRIVATE_PUBLIC_CHURCH_ACCOUNT_TYPES",
+      "next_action": "Test local nominal conversions and separate column scopes.",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DISTINCT_PRIVATE_PUBLIC_CHURCH_ACCOUNT_TYPES",
+      "next_action": "Source edition and uncertain entities; LM027 hold remains.",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DISTINCT_PRIVATE_PUBLIC_CHURCH_ACCOUNT_TYPES",
+      "next_action": "No supernatural or punitive spiritual interpretation.",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DISTINCT_PRIVATE_PUBLIC_CHURCH_ACCOUNT_TYPES",
+      "next_action": "Compare independent public accountability records.",
+      "next": "Independent contemporary records and rights"
+    }
+  ],
+  "limits": [
+    "Nominal promises/order/fragment not settled transfer",
+    "No identity merge, religion ranking or actual spirituality",
+    "No cross-weight conversion validated",
+    "No LM027 use"
+  ]
+}

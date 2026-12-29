@@ -801,6 +801,19 @@ def verify_r45():
     assert all(v is None for k,v in m.items() if k.startswith("actual_")) and len({r["id"] for r in p["lane_status"]})==8
     print("R45: exact normalization of guild/public/canal groups, recorded collection and balance, separate scope and eight lanes.")
 
+def verify_r46():
+    p=json.loads((DATA / "LM-HIST-REL-R46.json").read_text(encoding="utf-8"))
+    assert len(p["sources"])==3 and len(p["rows"])==8 and {r["source"] for r in p["rows"]}=={r["id"] for r in p["sources"]}
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"])
+    m=p["model"]; a=m["cair"]; b=m["lond"]; c=m["petra"]
+    assert a["count"]*a["deduction_each"]==a["deduction_total"]==10 and 24*a["count"]-a["deduction_total"]==a["nominal_if_24_keratia"]==38
+    assert (a["promised_interest"],a["months"])==(0,2)
+    assert sum(b["deduction_quarters"])==b["deduction_total_quarters"]==7 and 24*4*b["count"]-7==b["nominal_quarters_if_24"]==89
+    assert b["recto_verso_same_amount"] and c["displayed_possible_numerals"]==[124,202]
+    assert all(x is None for x in (a["actual_repayment"],a["actual_default"],a["actual_mortgage_enforcement"],b["actual_payment"],b["verso_numeral_16_meaning"],c["actual_sum"],c["same_scope"],c["actual_tax_payment"],c["st_mary_identity"],m["actual_cross_measure_equivalence"],m["actual_institution_burden"]))
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("R46: private loan vs public payment order and church fragment; conditional deductions, no pooled transfers, eight lanes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -846,3 +859,4 @@ if __name__=="__main__":
     verify_visual_r41()
     verify_r42()
     verify_r45()
+    verify_r46()
