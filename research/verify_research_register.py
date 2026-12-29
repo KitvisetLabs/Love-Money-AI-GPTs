@@ -1724,6 +1724,34 @@ def verify_r85():
     assert F(*d["amount"])==F(1,2) and d["unit_confirmed"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R85: scope-preserving third, quarter and half receipt readings.")
+def verify_r86():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R86.json").read_text(encoding="utf-8")); m=p["model"]; a=m["petition"]; b=m["hold"]; c=m["single"]; d=m["ledger"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert a["year_bases"]==[3,2] and F(*a["share"])==F(1,3) and a["claimed_crop_years"]==4 and a["actual_assessment"] is None
+    assert b["amount"] is None and b["bank_endpoint"] is None and c["written"]==100
+    for values,total in zip(d["vectors"],d["totals"]):
+        assert sum(F(*v) for v in values[::2])==total[0] and sum(F(*v) for v in values[1::2])==F(total[1],total[2])
+    assert F(d["totals"][1][1],d["totals"][1][2])-F(d["totals"][2][1],d["totals"][2][2])==F(1,2)
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R86: Ptolemaic petition/pledge and Roman tax-fee vector comparison.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -1809,3 +1837,4 @@ if __name__=="__main__":
     verify_r83()
     verify_r84()
     verify_r85()
+    verify_r86()

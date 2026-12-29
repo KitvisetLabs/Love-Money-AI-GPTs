@@ -206,3 +206,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R85 counted coin receipts and fractional readings](LM-HIST-REL-R85.md): five primary records, credit and uncertainty distinctions.
 
 - [Cross-project integration R19](integration/CROSS_PROJECT_INTEGRATION_R19.md) — 30 exact artifacts, corrected LKL pins and recurring supply control.
+
+- [R86 tax bases, bank endpoints and separate fee columns](LM-HIST-REL-R86.md): four historical documents across Ptolemaic and Roman settings.
