@@ -196,3 +196,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - 2026-12-29 ICT: Research owner Kanutsanan Pongpanna; R16 30 exact pins, 11 repositories; conditional generation days and independent evidence.
 
 - [R81 scribal agency and receipt scope](LM-HIST-REL-R81.md): actual partial numerals, bilingual roles, blocked untranscribed edition.
+
+- [R82 bilingual tax declaration and dated annotation](LM-HIST-REL-R82.md): four primary documents and conditional residuals.
