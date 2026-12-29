@@ -306,3 +306,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R38 cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R38.md) — validated conditional rank reversal and local host evidence.
 
 - [R115 Transport and land tax scope](LM-HIST-REL-R115.md): reconstructed installments and distinct docket amounts.
+
+- [R39 cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R39.md) — rounding and conversion decision reversals, actual host scopes.

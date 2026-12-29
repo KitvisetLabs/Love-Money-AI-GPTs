@@ -40,3 +40,6 @@ undefined
 - 29 exact pins, 11 repos; accepted-output sensitivity, host and peace/text boundaries. [Handoff](integration/CROSS_PROJECT_INTEGRATION_R38.md).
 
 - [R115 Transport and land tax scope](LM-HIST-REL-R115.md): reconstructed installments and distinct docket amounts.
+
+## 2026-12-30 ICT — R39
+- 22 exact pins, 11 repos, four bounded reviews; [source denominator audit](integration/CROSS_PROJECT_INTEGRATION_R39.md).
