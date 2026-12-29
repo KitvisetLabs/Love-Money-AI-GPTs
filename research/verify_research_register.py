@@ -653,6 +653,35 @@ def verify_r37():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("R37: 5 wage cases, 8 observations, precise group reconciliation, mixed media and digital table alternative; eight lanes.")
 
+def verify_r38():
+    from fractions import Fraction
+    import hashlib
+    p=json.loads((DATA / "LM-ATHAN-R38.json").read_text(encoding="utf-8"))
+    assert len(p["source_records"])==2 and len(p["anchors"])==9 and len(p["cross_repo"])==6
+    local={}
+    for r in p["source_records"]:
+        raw=(ROOT/r["original"]).read_bytes()
+        assert raw.startswith(b"%PDF") and len(raw)==r["bytes"] and hashlib.sha256(raw).hexdigest()==r["sha256"]
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==r["original_blob"]
+        rec=(ROOT/r["record"]).read_bytes()
+        assert hashlib.sha1(b"blob "+str(len(rec)).encode()+b"\0"+rec).hexdigest()==r["record_blob"]
+        local[r["id"]]={x["page"]:x["text"] for x in jsonl(ROOT/r["record"])}
+        assert len(local[r["id"]])==r["pages"]
+    for r in p["anchors"]: assert all(x in local[r["source"]][r["page"]] for x in r["terms"])
+    q=lambda x: Fraction(*x) if isinstance(x,list) else Fraction(x)
+    for r in p["fixture_cases"]:
+        a,b,c,d,g,n=map(q,r["inputs"]); e=b+c+d; P=abs(a*e); f=-g*e
+        X=abs(a*f/e) if e else None
+        v=n/(P*X) if P and X else None
+        assert e==q(r["e"]) and P==q(r["P"]) and f==q(r["f"])
+        assert X==(None if r["X"] is None else q(r["X"])) and v==(None if r["reciprocal"] is None else q(r["reciprocal"]))
+        assert bool(all((a,b,c,d,e,f)) and g>=1)==r["valid_source_domain"]
+        if e: assert X==abs(a*g)
+    assert p["source_domain"]["a_through_f_nonzero"] and p["source_domain"]["g_min"]==1
+    assert all(p[k] is None for k in ("actual_empirical_coefficients","actual_person_score","actual_karmic_reflection","actual_kc_effect"))
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("R38: 2 original binary hashes, 25 page extracts, 9 source anchors, 5 domain-safe algebra fixtures; no empirical or personal score; eight lanes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -691,3 +720,4 @@ if __name__=="__main__":
     verify_r35()
     verify_r36()
     verify_r37()
+    verify_r38()

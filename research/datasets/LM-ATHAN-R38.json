@@ -1,0 +1,371 @@
+{
+  "packet": "LM-ATHAN-R38",
+  "input": "5833e59209c997fc7015748f6701b3b694143a98",
+  "source_records": [
+    {
+      "id": "LM-028",
+      "creator": "KitvisetLabs public owner-supplied corpus",
+      "version": "5833e59209c997fc7015748f6701b3b694143a98",
+      "original": "datasets/drive-import/originals/methods/LM-028-event-equation.pdf",
+      "record": "datasets/drive-import/records/methods/LM-028-event-equation.jsonl",
+      "original_blob": "0808d2ba5a357a6caa767b47cf1e4e02d7a57282",
+      "record_blob": "cd1aa0282ccc9d1c4f9fc042b5603610e055030e",
+      "sha256": "0025d561518b7b2d1a2dac740f95d065906ee129bb3f62976afde360158c271a",
+      "bytes": 84892,
+      "pages": 2,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0."
+    },
+    {
+      "id": "LM-029",
+      "creator": "KitvisetLabs public owner-supplied corpus",
+      "version": "5833e59209c997fc7015748f6701b3b694143a98",
+      "original": "datasets/drive-import/originals/methods/LM-029-sacred-ceiling-equation.pdf",
+      "record": "datasets/drive-import/records/methods/LM-029-sacred-ceiling-equation.jsonl",
+      "original_blob": "431be1ad1dbfe642c235249c9a0505a404cf4ed3",
+      "record_blob": "2865e5c944e5e72de74ffd9b245cbd726cece64e",
+      "sha256": "8fd03ddda9fb62aabfb66fd9aba005d93a5bdce7c902e57d91c2ff046a33ca27",
+      "bytes": 389883,
+      "pages": 23,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0."
+    }
+  ],
+  "anchors": [
+    {
+      "id": "LM28-p1",
+      "source": "LM-028",
+      "page": 1,
+      "terms": [
+        "ตัวแปรต้น",
+        "ตัวแปรตาม",
+        "ตัวแปรควบคุม",
+        "ตัวแปรที่ควบคุมไม่ได้",
+        "OP",
+        "VS"
+      ],
+      "meaning": "Define event, variable roles and relations; no preassigned coefficients."
+    },
+    {
+      "id": "LM28-p2",
+      "source": "LM-028",
+      "page": 2,
+      "terms": [
+        "ที่เป็นตัวแปรต้น",
+        "สมการเพดานความศักดิ์สิทธิ์",
+        "การสร้างสมการเหตุการณ์"
+      ],
+      "meaning": "Only controllable independent inputs chosen by actor; qualitative ceiling example; do not impose another's model."
+    },
+    {
+      "id": "LM29-p3",
+      "source": "LM-029",
+      "page": 3,
+      "terms": [
+        "e = b + c + d",
+        "P = | a × (b + c + d) |",
+        "P = | a × e |",
+        "g = การสร้างความเข้าใจผิด"
+      ],
+      "meaning": "Symbolic power/self-assertion and information-disorder variables, no validated measurements."
+    },
+    {
+      "id": "LM29-p4",
+      "source": "LM-029",
+      "page": 4,
+      "terms": [
+        "f = g × (-e)",
+        "X = | (a × f) / e |",
+        "X = | (a × g) |",
+        "St + Pv = n / (P × X)",
+        "และ g มีค่าเป็นบวกตั้งแต่ 1 ขึ้นไป"
+      ],
+      "meaning": "Algebra sign cancellation only e nonzero, original nonzero domain; n context-dependent."
+    },
+    {
+      "id": "LM29-p5",
+      "source": "LM-029",
+      "page": 5,
+      "terms": [
+        "ค่า X หรือดัชนีความวิปลาสเป็น 0",
+        "(St + Pv) เป็น ∞"
+      ],
+      "meaning": "Boundary aspiration not finite arithmetic; original protects personal space and does not equate wealth with moral standing."
+    },
+    {
+      "id": "LM29-p19",
+      "source": "LM-029",
+      "page": 19,
+      "terms": [
+        "e = b + c + d",
+        "X = | (a × g) |"
+      ],
+      "meaning": "Repeated symbolic derivation."
+    },
+    {
+      "id": "LM29-p20",
+      "source": "LM-029",
+      "page": 20,
+      "terms": [
+        "St + Pv = n / (P × X)",
+        "และ g มีค่าเป็นบวกตั้งแต่ 1 ขึ้นไป"
+      ],
+      "meaning": "Repeated original domain and relationship coefficient."
+    },
+    {
+      "id": "LM29-p21",
+      "source": "LM-029",
+      "page": 21,
+      "terms": [
+        "ไม่การันตีความถูกต้อง 100%",
+        "สมมติฐาน",
+        "ปรับปรุงแก้ไขพัฒนาเพิ่มเติม"
+      ],
+      "meaning": "Owner explicitly invites revision; not untouchable proposition."
+    },
+    {
+      "id": "LM29-p22",
+      "source": "LM-029",
+      "page": 22,
+      "terms": [
+        "ลดการก้าวก่ายครอบงำซึ่ง",
+        "อธิปไตยส่วนบุคคล"
+      ],
+      "meaning": "Non-interference, individual autonomy. No authority to profile or punish."
+    }
+  ],
+  "cross_repo": [
+    {
+      "id": "LKL-II",
+      "path": "BOOKS/BOOK-02/OUTLINE.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/d0e182165296465970324fc46b164f3e18c55429/BOOKS/BOOK-02/OUTLINE.md",
+      "blob": "ef74038a61471b24ac35aa124038140e46e9fd57",
+      "anchor": "กระจกกรรมและอาถรรพ์คอนโทรลในฐานะภาพแทนกฎเหตุและผล"
+    },
+    {
+      "id": "LKL-IV",
+      "path": "BOOKS/BOOK-04/OUTLINE.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/d0e182165296465970324fc46b164f3e18c55429/BOOKS/BOOK-04/OUTLINE.md",
+      "blob": "eda82fcd848c0611837d4952a816f6384dacb412",
+      "anchor": "P=|a·e| และ X=|a·g|"
+    },
+    {
+      "id": "LKL-ETHICS",
+      "path": "PHILOSOPHY/ETHICS_PEACE_AND_POWER.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/d0e182165296465970324fc46b164f3e18c55429/PHILOSOPHY/ETHICS_PEACE_AND_POWER.md",
+      "blob": "b41d5c206556e3836c6e7afe8113fe90444196d4",
+      "anchor": "It must not justify controlling people, punishing dissent"
+    },
+    {
+      "id": "LKL-GLOSSARY",
+      "path": "GLOSSARY.md",
+      "url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/d0e182165296465970324fc46b164f3e18c55429/GLOSSARY.md",
+      "blob": "76d5564aa2208bd16957cf4f8611c1502e427066",
+      "anchor": "ไม่ยืนยันพลังเหนือธรรมชาติ"
+    },
+    {
+      "id": "KC-FOUNDATION",
+      "path": "FOUNDATIONAL_PEACE_PRINCIPLE.md",
+      "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/b197d9a1b5f9dcc25713ef19799a855e7b44e33d/FOUNDATIONAL_PEACE_PRINCIPLE.md",
+      "blob": "71ada97bc9c245ed0dfcce4d4235319297d1418a",
+      "anchor": "สันติภาพของโลกมาก่อนการก่อสร้างและทุกสายวิจัย"
+    },
+    {
+      "id": "KC-THEORY",
+      "path": "RESEARCH/ATHAN_CONTROL_PEACE_THEORY.md",
+      "url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/b197d9a1b5f9dcc25713ef19799a855e7b44e33d/RESEARCH/ATHAN_CONTROL_PEACE_THEORY.md",
+      "blob": "6c7008cc4864016482f09955b966dc9d36ef8f59",
+      "anchor": "H1–H2"
+    }
+  ],
+  "variables": {
+    "a": "self-asserting/boastful claim (owner original)",
+    "b": "political/governance power",
+    "c": "economic purchasing/bargaining power",
+    "d": "power described in source as miraculous; unverified empirical construct",
+    "e": "b+c+d, influence/benefit-harm power",
+    "f": "anxiety (symbolic relation)",
+    "g": "misleading information/falsehood/propaganda/fabricated prediction",
+    "P": "sacred-ceiling symbol",
+    "X": "owner's decline/distortion metaphor, not diagnosis",
+    "St": "mindfulness",
+    "Pv": "awareness of four immeasurables",
+    "n": "context-dependent relationship coefficient, unknown"
+  },
+  "formulas": [
+    "e=b+c+d",
+    "P=abs(a*e)",
+    "f=-g*e",
+    "X=abs(a*f/e) for e!=0",
+    "X=abs(a*g) from cancellation for e!=0",
+    "St+Pv=n/(P*X) when P*X!=0"
+  ],
+  "source_domain": {
+    "a_through_f_nonzero": true,
+    "g_min": 1,
+    "n_empirically_known": null
+  },
+  "fixture_cases": [
+    {
+      "id": "VALID",
+      "inputs": [
+        2,
+        3,
+        4,
+        -1,
+        2,
+        96
+      ],
+      "e": 6,
+      "P": 12,
+      "f": -12,
+      "X": 4,
+      "reciprocal": [
+        2,
+        1
+      ],
+      "valid_source_domain": true
+    },
+    {
+      "id": "CANCEL_ZERO",
+      "inputs": [
+        2,
+        3,
+        4,
+        -7,
+        2,
+        96
+      ],
+      "e": 0,
+      "P": 0,
+      "f": 0,
+      "X": null,
+      "reciprocal": null,
+      "valid_source_domain": false
+    },
+    {
+      "id": "G_ZERO",
+      "inputs": [
+        2,
+        3,
+        4,
+        -1,
+        0,
+        96
+      ],
+      "e": 6,
+      "P": 12,
+      "f": 0,
+      "X": 0,
+      "reciprocal": null,
+      "valid_source_domain": false
+    },
+    {
+      "id": "A_ZERO",
+      "inputs": [
+        0,
+        3,
+        4,
+        -1,
+        2,
+        96
+      ],
+      "e": 6,
+      "P": 0,
+      "f": -12,
+      "X": 0,
+      "reciprocal": null,
+      "valid_source_domain": false
+    },
+    {
+      "id": "LIMIT",
+      "inputs": [
+        [
+          1,
+          10
+        ],
+        3,
+        4,
+        -1,
+        2,
+        96
+      ],
+      "e": 6,
+      "P": [
+        3,
+        5
+      ],
+      "f": -12,
+      "X": [
+        1,
+        5
+      ],
+      "reciprocal": [
+        800,
+        1
+      ],
+      "valid_source_domain": true
+    }
+  ],
+  "actual_empirical_coefficients": null,
+  "actual_person_score": null,
+  "actual_karmic_reflection": null,
+  "actual_kc_effect": null,
+  "method": {
+    "primary": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb8_root-pli-ms.json",
+    "locators": [
+      "vb8:1.2",
+      "vb8:8.8",
+      "vb8:14.7",
+      "vb8:16.7"
+    ],
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara",
+    "rights": "Pinned LICENSE.md CC0 supported translations, separate rights; locators only.",
+    "analogy": [
+      "LM028 classify and test conditions, choice of own controllable independent inputs only",
+      "LM029 model as author hypothesis, not empirical validation",
+      "Abhidhamma contextual distinctions and revision; no coercion"
+    ]
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Continue primary historical datasets, never assign sacred ceiling values to events without independent constructs"
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_SOURCE_AND_DOMAIN_CROSSWALK",
+      "next_action": "Political institution accountability and right to dissent; compare alternatives"
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_SOURCE_AND_DOMAIN_CROSSWALK",
+      "next_action": "Voluntary institution level aggregate indicators, no person scoring"
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_SOURCE_AND_DOMAIN_CROSSWALK",
+      "next_action": "Distinguish owner spiritual hypothesis, doctrine and historical religious institutions"
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_SOURCE_AND_DOMAIN_CROSSWALK",
+      "next_action": "Separate domain, units, n and unknowns; hold zero singularities explicitly"
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_SOURCE_AND_DOMAIN_CROSSWALK",
+      "next_action": "Expose model as symbolic and guard real-world/individual scoring; no autonomous instructions"
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_SOURCE_AND_DOMAIN_CROSSWALK",
+      "next_action": "Athan Control non-retaliation, source preservation, no empirical protection or punishment"
+    },
+    {
+      "id": "LM-FUT",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Review independent peace outcome and fiscal/accountability evidence"
+    }
+  ],
+  "limits": "No validated index, coefficient, supernatural component, spiritual classification, automatic reflection, or exclusive peace mechanism. No trials with people, no targeting or punitive use. Source claims preserved as owner hypothesis."
+}
