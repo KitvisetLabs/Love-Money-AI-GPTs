@@ -1,0 +1,327 @@
+{
+  "packet": "LM-HIST-REL-R11-GENIZA-CORRECTION",
+  "input": "95fb068fd06df7641b6504d64675d5a063454142",
+  "sources": [
+    {
+      "id": "PGP517",
+      "side": "recto",
+      "shelfmark": "Bodl. MS heb. b 11/5",
+      "holding": "Bodleian Library",
+      "creator": "Moshe Gil, editor/translator, Documents of the Jewish Pious Foundations from the Cairo Geniza (Brill 1976); PGP",
+      "version": "PGP v4.32.0 observed on verso, accessed 2026-12-29",
+      "locator": "Gil #12 p.175; recto lines 9–24",
+      "date": "ca.1041 inferred; document mentions Elul 1351 (Aug–Sep 1040)",
+      "url": "https://geniza.princeton.edu/en/documents/517/",
+      "rights": "Historical document; PGP hosted edition public access; no translation/images reproduced. Bodleian images CC BY-NC 4.0 per record, not reused. https://geniza.princeton.edu/en/how-to/how-to-cite/; https://geniza.princeton.edu/en/about/technical/ (exports non-commercial)."
+    },
+    {
+      "id": "PGP4414",
+      "side": "verso",
+      "shelfmark": "Bodl. MS heb. b 11/5",
+      "holding": "Bodleian Library",
+      "creator": "Moshe Gil, editor/translator, Documents of the Jewish Pious Foundations from the Cairo Geniza (Brill 1976); PGP",
+      "version": "PGP v4.32.0 observed on verso, accessed 2026-12-29",
+      "locator": "Gil #13 p.179; verso lines 3–23",
+      "date": "account ending 30 Aug 1041 per PGP",
+      "url": "https://geniza.princeton.edu/en/documents/4414/",
+      "rights": "Historical document; PGP hosted edition public access; no translation/images reproduced. Bodleian images CC BY-NC 4.0 per record, not reused. https://geniza.princeton.edu/en/how-to/how-to-cite/; https://geniza.princeton.edu/en/about/technical/ (exports non-commercial)."
+    }
+  ],
+  "rows": [
+    {
+      "id": "C1",
+      "source": "PGP517",
+      "locator": "description",
+      "claim": "The recto records building expenditures and possible public display; date inferred, not direct proof of display."
+    },
+    {
+      "id": "C2",
+      "source": "PGP517",
+      "locator": "recto lines 9–24",
+      "claim": "Eight selected grouped mason/helper wage entries in dirhams and days; no personal wage inferred."
+    },
+    {
+      "id": "C3",
+      "source": "PGP4414",
+      "locator": "description",
+      "claim": "Verso used for annual rent draft with gold and waraq positions; distinct from building expenditure recto."
+    },
+    {
+      "id": "C4",
+      "source": "PGP4414",
+      "locator": "lines 4,7–9",
+      "claim": "English presentation gives 1211½ and 1722½ dirhams, stated difference 511¼; Arabic transcription line 8 bracket includes half and quarter, possible alternative .75; not independently read image."
+    },
+    {
+      "id": "C5",
+      "source": "PGP4414",
+      "locator": "lines 10–14",
+      "claim": "Reported cross-unit adjustment 144½ waraq from gold balance; no universal exchange rate."
+    },
+    {
+      "id": "C6",
+      "source": "PGP4414",
+      "locator": "lines 15–17",
+      "claim": "Account explicitly notes 8 dirham error adjustment; source reports corrected 358¾."
+    },
+    {
+      "id": "C7",
+      "source": "PGP4414",
+      "locator": "lines 18–22",
+      "claim": "Additional listed amounts plus old debt notation; subtotal 531¾; cannot infer all new rent cash."
+    },
+    {
+      "id": "C8",
+      "source": "PGP4414",
+      "locator": "line 23",
+      "claim": "Reported balances owed 916 dirhams, do not automatically net with unrelated recto expenses."
+    }
+  ],
+  "wages": [
+    {
+      "days": 3,
+      "group_cost_dirhams": 8.25,
+      "lines": "9–10",
+      "derived_group_cost_per_day": 2.75,
+      "personal_wage": null
+    },
+    {
+      "days": 4,
+      "group_cost_dirhams": 11,
+      "lines": "10–12",
+      "derived_group_cost_per_day": 2.75,
+      "personal_wage": null
+    },
+    {
+      "days": 5,
+      "group_cost_dirhams": 13.75,
+      "lines": "13–14",
+      "derived_group_cost_per_day": 2.75,
+      "personal_wage": null
+    },
+    {
+      "days": 1,
+      "group_cost_dirhams": 2.75,
+      "lines": "15–16",
+      "derived_group_cost_per_day": 2.75,
+      "personal_wage": null
+    },
+    {
+      "days": 2,
+      "group_cost_dirhams": 5.5,
+      "lines": "16–17",
+      "derived_group_cost_per_day": 2.75,
+      "personal_wage": null
+    },
+    {
+      "days": 1,
+      "group_cost_dirhams": 2.75,
+      "lines": "18–19",
+      "derived_group_cost_per_day": 2.75,
+      "personal_wage": null
+    },
+    {
+      "days": 1,
+      "group_cost_dirhams": 2.75,
+      "lines": "19–20",
+      "derived_group_cost_per_day": 2.75,
+      "personal_wage": null
+    },
+    {
+      "days": 2,
+      "group_cost_dirhams": 5.5,
+      "lines": "23–24",
+      "derived_group_cost_per_day": 2.75,
+      "personal_wage": null
+    }
+  ],
+  "recto": {
+    "selected_group_count": 8,
+    "sum_days": 19,
+    "sum_cost": 52.25,
+    "actual_individual_wage": null,
+    "actual_verified_payment": null
+  },
+  "verso": {
+    "english_base": 1211.5,
+    "english_later": 1722.5,
+    "conditional_alternative_later": 1722.75,
+    "reported_difference": 511.25,
+    "reported_gold_adjustment": 144.5,
+    "reported_balance": 366.75,
+    "explicit_error": 8,
+    "reported_remainder": 358.75,
+    "additional_amounts": [
+      32,
+      40,
+      36,
+      12,
+      32,
+      5,
+      13,
+      3
+    ],
+    "reported_total": 531.75,
+    "reported_owed": 916,
+    "independently_verified_cash": null
+  },
+  "checks": [
+    {
+      "claim": "English collected/rent amount difference",
+      "computed": 511,
+      "stated": 511.25,
+      "result": "MISMATCH",
+      "difference": -0.25
+    },
+    {
+      "claim": "Conditional alternative Arabic fractional reading",
+      "computed": 511.25,
+      "stated": 511.25,
+      "result": "MATCH_IF_READING",
+      "difference": 0
+    },
+    {
+      "claim": "Reported difference minus reported gold adjustment",
+      "computed": 366.75,
+      "stated": 366.75,
+      "result": "MATCH",
+      "difference": 0
+    },
+    {
+      "claim": "Reported net less explicit error",
+      "computed": 358.75,
+      "stated": 358.75,
+      "result": "MATCH",
+      "difference": 0
+    },
+    {
+      "claim": "Remainder plus listed additions including old-debt 3",
+      "computed": 531.75,
+      "stated": 531.75,
+      "result": "MATCH_IF_INCLUDED",
+      "difference": 0
+    },
+    {
+      "claim": "Remainder plus listed additions excluding old-debt 3",
+      "computed": 528.75,
+      "stated": 531.75,
+      "result": "MISMATCH",
+      "difference": -3
+    }
+  ],
+  "method": [
+    {
+      "id": "M1",
+      "name": "Define question and category",
+      "source_ids": [
+        "D1",
+        "D2"
+      ],
+      "check": "Define observable variables/units or explicitly doctrinal/literary category; no cross-type equivalence by naming."
+    },
+    {
+      "id": "M2",
+      "name": "Map conditions and alternatives",
+      "source_ids": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "check": "List necessary/sufficient claims, directions, confounders and alternative conditions; unknowns stay null."
+    },
+    {
+      "id": "M3",
+      "name": "Seek counterexample and reversed question",
+      "source_ids": [
+        "Y1",
+        "Y2",
+        "Y3",
+        "Y4",
+        "Y5",
+        "Y6",
+        "Y7"
+      ],
+      "check": "Test both directions separately; contradictory/failed results retained."
+    },
+    {
+      "id": "M4",
+      "name": "Revise against actual evidence",
+      "source_ids": [
+        "Y2",
+        "Y5",
+        "C1"
+      ],
+      "check": "When checks conflict, record prior and revised scope; new evidence necessary for stronger assertion."
+    },
+    {
+      "id": "M5",
+      "name": "Non-harm and non-domination review",
+      "source_ids": [
+        "E1",
+        "E2"
+      ],
+      "check": "No mind diagnosis, coercion, spiritual score, guarantee or human exclusion; preserve voluntary participation and independent decision."
+    }
+  ],
+  "doctrinal_sources": [
+    {
+      "id": "VB6",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+      "path": "root/pli/ms/abhidhamma/vb/vb6_root-pli-ms.json",
+      "blob": "54d471d16ee497ba24a2fdded2780b3f6f8ae3aa",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb6_root-pli-ms.json",
+      "rights": "Short terms and own paraphrase. Supported Bilara translations CC0 per https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md; third-party rights separate."
+    },
+    {
+      "id": "YA121",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+      "path": "root/pli/ms/abhidhamma/ya/ya1/ya1.2.1_root-pli-ms.json",
+      "blob": "beb5613b7ca7e317ca547a5d3faf54067f54a529",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/ya/ya1/ya1.2.1_root-pli-ms.json",
+      "rights": "Exact primary locator, short terms and paraphrase; supported Bilara translation CC0 per https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md; source-specific rights retained."
+    }
+  ],
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_ACCOUNT_CORRECTION_AND_CONDITIONS",
+      "next_action": "Find independent clerical and county records, verify date/version."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_ACCOUNT_CORRECTION_AND_CONDITIONS",
+      "next_action": "Separate Crown command, church authority, and implementation."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_ACCOUNT_CORRECTION_AND_CONDITIONS",
+      "next_action": "Check reported vulnerability against assessment and receipt data; no mind inference."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_ACCOUNT_CORRECTION_AND_CONDITIONS",
+      "next_action": "Compare independent religious doctrines and local ecclesiastical records; no historical Buddhist influence claim."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_ACCOUNT_CORRECTION_AND_CONDITIONS",
+      "next_action": "Model dated institutional pathway only after defining observed amounts and variables; no doctrinal coefficient."
+    },
+    {
+      "id": "LM-AI",
+      "status": "REPRODUCIBLE_SOURCE_LINKAGE",
+      "next_action": "Build retrieval tests distinguishing claim classes and source IDs, no benchmark claim."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "PRIMARY_TEXT_COMPARISON",
+      "next_action": "Study ethical/intentional doctrinal questions and non-domination; external supernatural claim unverified."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "INTERPRETIVE_QUESTION_ONLY",
+      "next_action": "Future payment governance must use separate policy/data/rights; historical comparison not a policy causal claim."
+    }
+  ],
+  "limits": "Recto and verso distinct uses/time; no inferred paired revenue/expenditure, personal wage, universal exchange rate or cash confirmation. Alternative Arabic reading not independent image collation. Actual source-preserved correction, no moral inference."
+}

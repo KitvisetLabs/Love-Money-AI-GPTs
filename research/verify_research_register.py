@@ -202,6 +202,27 @@ def verify_r10():
     assert len(p["method"]) == 5 and len({r["id"] for r in p["lane_status"]}) == 8
     print("R10: 3 historic source locators, 7 claims, 5 actual accounting checks (4 mismatches), 5-step method, 8 lanes. Original values retained.")
 
+def verify_r11():
+    p = json.loads((DATA / "LM-HIST-REL-R11.json").read_text(encoding="utf-8"))
+    assert len({r["id"] for r in p["sources"]}) == 2 and len({r["id"] for r in p["rows"]}) == 8
+    assert {r["source"] for r in p["rows"]} == {r["id"] for r in p["sources"]}
+    w = p["wages"]
+    assert len(w) == 8 and all(r["group_cost_dirhams"] / r["days"] == r["derived_group_cost_per_day"] == 2.75 and r["personal_wage"] is None for r in w)
+    assert sum(r["days"] for r in w) == p["recto"]["sum_days"] == 19
+    assert sum(r["group_cost_dirhams"] for r in w) == p["recto"]["sum_cost"] == 52.25
+    assert p["recto"]["actual_individual_wage"] is None and p["recto"]["actual_verified_payment"] is None
+    v = p["verso"]
+    calculated = [v["english_later"]-v["english_base"],v["conditional_alternative_later"]-v["english_base"],v["reported_difference"]-v["reported_gold_adjustment"],v["reported_balance"]-v["explicit_error"],v["reported_remainder"]+sum(v["additional_amounts"]),v["reported_remainder"]+sum(v["additional_amounts"][:-1])]
+    assert len(p["checks"]) == 6
+    for x,r in zip(calculated,p["checks"]):
+        assert x == r["computed"] and x-r["stated"] == r["difference"]
+        assert (x == r["stated"]) == r["result"].startswith("MATCH")
+    assert [r["result"] for r in p["checks"]].count("MATCH_IF_READING") == 1
+    assert [r["result"] for r in p["checks"]].count("MATCH_IF_INCLUDED") == 1
+    assert v["independently_verified_cash"] is None
+    assert len(p["method"]) == 5 and len({r["id"] for r in p["lane_status"]}) == 8
+    print("R11: 8 document claims, 8 group-cost rows, 6 accounting checks, explicit source error correction, 8 lanes; conditional reading not silently substituted.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -213,3 +234,4 @@ if __name__=="__main__":
     verify_r08()
     verify_r09()
     verify_r10()
+    verify_r11()
