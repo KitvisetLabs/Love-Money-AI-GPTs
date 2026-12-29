@@ -1398,7 +1398,7 @@ def verify_r73():
                 sleep(2**i)
         assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
         txt=raw.decode("utf-8"); r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
-        assert "Creative Commons Attribution 3.0 License" in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
         assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
     for r in (a,b,c): assert sum(F(*v) for v in r["components"])==F(*r["total"])
     assert F(*a["total"])==F(383,48) and a["actual_barley"] is None and a["rejected_old_barley"]==5
