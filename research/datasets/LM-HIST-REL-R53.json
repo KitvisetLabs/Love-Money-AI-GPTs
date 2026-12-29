@@ -1,0 +1,165 @@
+{
+  "packet": "LM-HIST-REL-R53",
+  "input": "b18c2a99bfc42c6c5e5e06304de4d1bc46ef13d4",
+  "sources": [
+    {
+      "id": "MICH391",
+      "url": "https://papyri.info/current/12198",
+      "creator": "Herbert C. Youtie and Orsamus Merrill Pearl (1944), DDbDP/HGV/TM, P. Heilporn correction",
+      "version": "P.Mich.6 391 TM12198, current DDbDP finalized 2024-02-22, accessed 2026-12-29",
+      "rights": "DDbDP/HGV CC BY 3.0, APIS CC BY-NC 3.0, no translation or image copied"
+    },
+    {
+      "id": "SB15268",
+      "url": "https://papyri.info/current/78938",
+      "creator": "Pieter J. Sijpesteijn (1993), Hans-Albert Rupprecht and Joachim Hengstl (2001), DDbDP/HGV/TM/APIS",
+      "version": "SB22 15268 TM78938, current DDbDP no recent editorial history recorded, accessed 2026-12-29",
+      "rights": "DDbDP/HGV CC BY 3.0, APIS CC BY-NC 3.0, no translation or image copied"
+    }
+  ],
+  "rows": [
+    {
+      "id": "R53-1",
+      "source": "MICH391",
+      "locator": "1–6; HGV/APIS/TM",
+      "observation": "Grain officials associated with Ptolemais Nea; Karanis location and origin differ by metadata; HGV gives Aug30–Sep28 139, referenced Aug16; preserve all date labels.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R53-2",
+      "source": "MICH391",
+      "locator": "7–12 and apparatus",
+      "observation": "Revenue land receipt 76+1/2+1/3+1/24=76 7/8 artabas; previous edition reads 1/12 rather than 1/24, hypothetical alternate 76 11/12; repeated quantity confirms rather than doubles.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R53-3",
+      "source": "MICH391",
+      "locator": "13–17",
+      "observation": "Domain land 2 1/2 artabas and separately Kerkesoucha beginning Thoth 4 7/12 artabas; same nominal commodity but differing land and time scope.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R53-4",
+      "source": "SB15268",
+      "locator": "1–3",
+      "observation": "A presbyter acknowledges borrowing 28 wheat artabas from two named parties; role but not established institutional ownership.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R53-5",
+      "source": "SB15268",
+      "locator": "4–7",
+      "observation": "Promise of future threshing-floor delivery in third indiction, second indiction date; numeric 28 repeated, no actual later return receipt.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R53-6",
+      "source": "SB15268",
+      "locator": "metadata",
+      "observation": "HGV V–VI centuries with October day variants; TM 400 and APIS fifth/sixth century; no forced exact year.",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "mich": {
+      "current": [
+        1845,
+        24
+      ],
+      "prior": [
+        1846,
+        24
+      ],
+      "revision_difference": [
+        1,
+        24
+      ],
+      "other": [
+        [
+          5,
+          2
+        ],
+        [
+          55,
+          12
+        ]
+      ],
+      "conditional_total": [
+        2015,
+        24
+      ],
+      "alternative_total": [
+        2016,
+        24
+      ],
+      "actual_tax_base": null,
+      "actual_tax_rate": null,
+      "actual_common_scope": null
+    },
+    "sb": {
+      "principal_artabas": 28,
+      "stated_return_artabas": 28,
+      "conditional_nominal_increment": 0,
+      "actual_return": null,
+      "actual_interest": null,
+      "actual_religious_ownership": null
+    },
+    "actual_cross_document_transfer": null
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_EDITED_FRACTION_TAX_RENT_AND_LOAN_STAGE",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Find independent settlement record or edition corroboration; no personal inference."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_EDITED_FRACTION_TAX_RENT_AND_LOAN_STAGE",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Find independent settlement record or edition corroboration; no personal inference."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_EDITED_FRACTION_TAX_RENT_AND_LOAN_STAGE",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Find independent settlement record or edition corroboration; no personal inference."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_EDITED_FRACTION_TAX_RENT_AND_LOAN_STAGE",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Find independent settlement record or edition corroboration; no personal inference."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_EDITED_FRACTION_TAX_RENT_AND_LOAN_STAGE",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Find independent settlement record or edition corroboration; no personal inference."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_EDITED_FRACTION_TAX_RENT_AND_LOAN_STAGE",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Find independent settlement record or edition corroboration; no personal inference."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_EDITED_FRACTION_TAX_RENT_AND_LOAN_STAGE",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Find independent settlement record or edition corroboration; no personal inference."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_EDITED_FRACTION_TAX_RENT_AND_LOAN_STAGE",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Find independent settlement record or edition corroboration; no personal inference."
+    }
+  ],
+  "limits": [
+    "No pooling different dates, scopes or legal forms without evidence",
+    "No implied zero actual interest or repayment from text promise",
+    "LM027 held, central integration preserved"
+  ]
+}

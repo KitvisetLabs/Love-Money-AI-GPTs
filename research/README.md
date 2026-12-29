@@ -108,3 +108,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 
 - [R52 Roman Egypt grain receipt measure and repeated amounts](LM-HIST-REL-R52.md): two primary sources, scope/commodity distinctions and source alternatives, eight lanes.
 - [Cross-project integration R02](integration/CROSS_PROJECT_INTEGRATION_R02.md) — additive to R01 with eleven verified exact pins.
+
+- [R53 Roman Egypt tax-rent editorial fractions and presbyter loan promise](LM-HIST-REL-R53.md): edition sensitivity, conditional arithmetic, repayment unknown. Eight lanes and R02 integration retained.

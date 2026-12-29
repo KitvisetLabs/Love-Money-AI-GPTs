@@ -112,3 +112,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 
 - [R52 Roman Egypt grain receipt measure and repeated amounts](LM-HIST-REL-R52.md): two primary sources, scope/commodity distinctions and source alternatives, eight lanes.
 - 2026-12-29 ICT 19:20: R02 integrates exact current evidence across all 11 repos, five groups, counterexamples and next actions; offline structure and arithmetic CI.
+
+- [R53 Roman Egypt tax-rent editorial fractions and presbyter loan promise](LM-HIST-REL-R53.md): edition sensitivity, conditional arithmetic, repayment unknown. Eight lanes and R02 integration retained.

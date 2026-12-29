@@ -907,6 +907,22 @@ def verify_r52():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("R52: grain receipt repeat and commodity/measure vectors, uncertain source and roles, eight lanes.")
 
+
+def verify_r53():
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R53.json").read_text(encoding="utf-8"))
+    a=p["model"]["mich"]; b=p["model"]["sb"]
+    assert 76+F(1,2)+F(1,3)+F(1,24)==F(*a["current"])
+    assert 76+F(1,2)+F(1,3)+F(1,12)==F(*a["prior"])
+    assert F(*a["prior"])-F(*a["current"])==F(*a["revision_difference"])
+    assert F(*a["current"])+sum(F(*x) for x in a["other"])==F(*a["conditional_total"])
+    assert F(*a["prior"])+sum(F(*x) for x in a["other"])==F(*a["alternative_total"])
+    assert b["stated_return_artabas"]-b["principal_artabas"]==b["conditional_nominal_increment"]==0
+    assert all(v is None for x in (a,b,p["model"]) for k,v in x.items() if k.startswith("actual_"))
+    assert len(p["rows"])==6 and all(x["actual_independent_settlement"] is None for x in p["rows"])
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("R53: edition revision 1/24, separately scoped rent, loan promise not repayment.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -959,3 +975,4 @@ if __name__=="__main__":
     verify_cross_r50()
     verify_r51()
     verify_r52()
+    verify_r53()
