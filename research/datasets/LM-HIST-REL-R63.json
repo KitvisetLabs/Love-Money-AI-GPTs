@@ -1,0 +1,218 @@
+{
+  "packet": "LM-HIST-REL-R63",
+  "input": "b95cda32e36ffc5b3038aee4522cc22776122518",
+  "sources": [
+    {
+      "id": "TEBT302",
+      "tm": 13462,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/13/13462.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/13/13462.xml",
+      "blob": "7b23961f34c5054fe648ced00913e5254bc8a59f",
+      "creator": "Duke Databank of Documentary Papyri contributors / DC3",
+      "version": "P.Tebt2 302 (1907), Chrest.Wilck368 (1912), C.Clergé3 149 (2020), accent revision2018",
+      "rights": "DDbDP TEI CC BY 3.0 explicit XML header; no translations/images copied"
+    },
+    {
+      "id": "TEBT311",
+      "tm": 13471,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/13/13471.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/13/13471.xml",
+      "blob": "1770496a59d76aa4e2da63dba6b938ee7b03f8f5",
+      "creator": "Duke Databank of Documentary Papyri contributors / DC3",
+      "version": "P.Tebt2 311 (1907), published corrections and num tag finalized 2024-03-05",
+      "rights": "DDbDP TEI CC BY 3.0 explicit XML header; no translations/images copied"
+    },
+    {
+      "id": "TEBT390",
+      "tm": 13546,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/13/13546.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/13/13546.xml",
+      "blob": "c4abcbd64c70caa942a5ecd774f67b3661a286a3",
+      "creator": "Duke Databank of Documentary Papyri contributors / DC3",
+      "version": "P.Tebt2 390 (1907), Chrest.Mitt251 (1912), data-entry correction2020",
+      "rights": "DDbDP TEI CC BY 3.0 explicit XML header; no translations/images copied"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "TEBT302",
+      "tokens": [
+        "<num value=\"500\">φ</num> <num value=\"1/4\" rend=\"tick\">δ</num>",
+        "ἀντὶ συντάξεως",
+        "<num value=\"200\"/>",
+        "<lem resp=\"BL 1.426\">ὑπὸ</lem><rdg>ἐπὶ</rdg>",
+        "δίμηνον"
+      ],
+      "counts": {
+        "<num value=\"200\"/>": 2
+      }
+    },
+    {
+      "source": "TEBT311",
+      "tokens": [
+        "ἱερευτικῶν",
+        "<num value=\"2\"><choice><reg>δύο</reg>",
+        "ἐὰν ὦσι",
+        "<num value=\"19\">δεκαεννέα</num>",
+        "<num value=\"19\"/>",
+        "<num value=\"19\"><choice>",
+        "κατʼ",
+        "<handShift new=\"m3\"/>",
+        "<handShift new=\"m4\"/>"
+      ]
+    },
+    {
+      "source": "TEBT390",
+      "tokens": [
+        "<del rend=\"cross-strokes\">",
+        "<num value=\"124\"/>",
+        "γῆς βασιλικῆς ἱερευτικῆς",
+        "<num value=\"1/2\">𐅵</num>",
+        "<num value=\"2\"/>",
+        "<num value=\"1/2\"/>",
+        "ἀντὶ <choice><reg>τόκου</reg>"
+      ],
+      "counts": {
+        "<num value=\"124\"/>": 4
+      }
+    }
+  ],
+  "rows": [
+    {
+      "source": "TEBT302",
+      "locator": "5–15,16–32",
+      "observation": "Priests petition claimed500¼ cereal arouras in lieu of public subvention; earlier prefect role variant and heavy restoration. Proposed200 barley artabas repeated in quoted response; no rent/tax actually collected or confirmed grant.",
+      "id": "R63-1",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "TEBT311",
+      "locator": "14–29,31–41",
+      "observation": "Public priestly land two arouras or whatever actual area in specific plot, another19 years after prior leases. Repeated signatures not separate leases. Public dues and ancillary charges but no independent paid quantities.",
+      "id": "R63-2",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "TEBT390",
+      "locator": "r1–42",
+      "observation": "Entire recto marked deleted by cross strokes. Three priest borrowers acknowledged124 principal four repeated markers; default harvest rights for1½ from2 arouras, interest phrase in subscription. Deleted document cannot establish operative loan, default, rights or repayment.",
+      "id": "R63-3",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "tebt302": {
+      "claimed_area": [
+        2001,
+        4
+      ],
+      "proposed_barley": 200,
+      "repeated_barley_terms": [
+        200,
+        200
+      ],
+      "naive_duplicate": 400,
+      "conditional_rate_artaba_per_aroura": [
+        800,
+        2001
+      ],
+      "actual_area": null,
+      "actual_surcharge": null,
+      "actual_grant": null
+    },
+    "tebt311": {
+      "nominal_arouras": 2,
+      "lease_extension_years": 19,
+      "repeated_year_terms": [
+        19,
+        19,
+        19
+      ],
+      "naive_duplicate_years": 57,
+      "area_qualified": true,
+      "conditional_area_years": 38,
+      "actual_area": null,
+      "actual_rent": null,
+      "actual_duration": null
+    },
+    "tebt390": {
+      "principal": 124,
+      "amount_markers": [
+        124,
+        124,
+        124,
+        124
+      ],
+      "naive_duplicate_amount": 496,
+      "land_part": [
+        3,
+        2
+      ],
+      "land_whole": 2,
+      "conditional_area_share": [
+        3,
+        4
+      ],
+      "recto_deleted": true,
+      "actual_contract_validity": null,
+      "actual_repayment": null,
+      "actual_harvest_right": null
+    },
+    "actual_same_property": null
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_TEBTUNIS_TEMPLE_LAND_AND_DELETED_LOAN_SCOPE",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Independent land register and legal order, physical cancellation/edition check, separate rent/loan scope."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_TEBTUNIS_TEMPLE_LAND_AND_DELETED_LOAN_SCOPE",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Independent land register and legal order, physical cancellation/edition check, separate rent/loan scope."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_TEBTUNIS_TEMPLE_LAND_AND_DELETED_LOAN_SCOPE",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Independent land register and legal order, physical cancellation/edition check, separate rent/loan scope."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_TEBTUNIS_TEMPLE_LAND_AND_DELETED_LOAN_SCOPE",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Independent land register and legal order, physical cancellation/edition check, separate rent/loan scope."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_TEBTUNIS_TEMPLE_LAND_AND_DELETED_LOAN_SCOPE",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Independent land register and legal order, physical cancellation/edition check, separate rent/loan scope."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_TEBTUNIS_TEMPLE_LAND_AND_DELETED_LOAN_SCOPE",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Independent land register and legal order, physical cancellation/edition check, separate rent/loan scope."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_TEBTUNIS_TEMPLE_LAND_AND_DELETED_LOAN_SCOPE",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Independent land register and legal order, physical cancellation/edition check, separate rent/loan scope."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_TEBTUNIS_TEMPLE_LAND_AND_DELETED_LOAN_SCOPE",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Independent land register and legal order, physical cancellation/edition check, separate rent/loan scope."
+    }
+  ],
+  "limits": [
+    "Petition, lease and deleted loan not same event/piece of land",
+    "Conditional ratios not tax rates or actual returns",
+    "No religious authority/financial advice, LM027 held R01–07 preserved"
+  ]
+}

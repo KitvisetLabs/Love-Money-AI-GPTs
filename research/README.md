@@ -136,3 +136,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R62 local work versus personal exemption scope](LM-HIST-REL-R62.md): exact primary XMLs, requests not actual decisions, all lanes/R06.
 
 - [Cross-project integration R07](integration/CROSS_PROJECT_INTEGRATION_R07.md) — 21 exact artifacts, robust conditional ranking and scope controls.
+
+- [R63 Tebtunis temple land lease and deleted loan](LM-HIST-REL-R63.md): exact primary XMLs, area/term/amount controls and no actual outcomes, all lanes/R07.

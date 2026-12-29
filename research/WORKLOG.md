@@ -140,3 +140,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [R62 local work versus personal exemption scope](LM-HIST-REL-R62.md): exact primary XMLs, requests not actual decisions, all lanes/R06.
 
 - 2026-12-29 ICT 20:16: Research owner Kanutsanan Pongpanna; R07 21 exact artifacts, four compatible groups and independent interval negative controls.
+
+- [R63 Tebtunis temple land lease and deleted loan](LM-HIST-REL-R63.md): exact primary XMLs, area/term/amount controls and no actual outcomes, all lanes/R07.
