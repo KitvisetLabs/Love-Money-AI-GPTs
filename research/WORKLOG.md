@@ -235,3 +235,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [Integration](integration/CROSS_PROJECT_INTEGRATION_R22.md): 27 exact artifacts and finite inventory bound, qualified results only.
 
 - [R92 interim receipts versus public bank endpoint](LM-HIST-REL-R92.md): four new original records and distinct obligation/receipt states.
+
+- [R93 grain receipt tax vectors and source holds](LM-HIST-REL-R93.md): three new texts and five explicit missing-transcription holds.

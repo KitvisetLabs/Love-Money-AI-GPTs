@@ -1910,6 +1910,33 @@ def verify_r92():
     assert b["period_year"]==21 and b["assessment_year"]==20 and b["amount"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R92: three intermediate receipts and distinct final bank record with missing amount.")
+def verify_r93():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R93.json").read_text(encoding="utf-8")); m=p["model"]; a=m["grain"]; b=m["dike"]; c=m["tax"]; d=m["hold"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert sum(a["amounts"])==a["conditional_sum"]==21 and a["same_event"] is None
+    assert b["amount"]==[5,2] and b["assessment_year"]==4 and b["receipt_year"]==5 and b["bank_restored"]
+    assert [sum(v) for v in zip(*c["vectors"])]==c["total"]==[11,5,2] and F(*c["secondary_fee_options"][0])-F(*c["secondary_fee_options"][1])==F(1,2)
+    assert d["count"]==5 and not d["all_transcribed"] and all("<lb " not in documents[x].split("<text>")[1] for x in documents if x.startswith("COLBANK"))
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R93: grain vs tax vectors, restored bank phrase, five untranscribed sources held.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -2002,3 +2029,4 @@ if __name__=="__main__":
     verify_r90()
     verify_r91()
     verify_r92()
+    verify_r93()
