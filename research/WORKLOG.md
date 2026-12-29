@@ -97,3 +97,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [R45 Aphrodito public taxes, craft groups and canal charges](LM-HIST-REL-R45.md): exact 24-unit normalization, collection and remainder, date/label/scope variants and eight lanes.
 
 - [R46 Private clerical loan, village order and church fragment](LM-HIST-REL-R46.md): distinct obligors, actual nominal deductions and counterexamples, uncertain church scope; eight lanes.
+
+- [R47 Petra reused rolls, source identity and fractions](LM-HIST-REL-R47.md): four documentary sources, two physical pairs, no inferred event, date/number/metadata uncertainty; eight lanes.

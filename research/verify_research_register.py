@@ -814,6 +814,22 @@ def verify_r46():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("R46: private loan vs public payment order and church fragment; conditional deductions, no pooled transfers, eight lanes.")
 
+def verify_r47():
+    from fractions import Fraction
+    p=json.loads((DATA / "LM-HIST-REL-R47.json").read_text(encoding="utf-8"))
+    assert len(p["sources"])==4 and len(p["rows"])==8 and {r["source"] for r in p["rows"]}=={r["id"] for r in p["sources"]}
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"])
+    m=p["model"]; a=m["row85"]; d=a["denominator"]
+    assert len(m["physical_pairs"])==2 and m["physical_pairs"][0][2]!=m["physical_pairs"][1][2]
+    assert (Fraction(300)+Fraction(1,4))*d==a["r8_scaled"]
+    assert (Fraction(300)+Fraction(1,2)+Fraction(1,3))*d==a["r28_scaled"]
+    assert a["r28_scaled"]-a["r8_scaled"]==a["conditional_difference_28_8"]==175
+    assert sum(a["r17_parts"])==a["r17_scaled"]==(Fraction(3)+Fraction(1,2)+Fraction(1,15)+Fraction(1,75))*d
+    assert a["r34_possible_scaled"]+a["r35_possible_scaled"]==a["conditional_sum34_35"]==5950
+    assert a["sum_in_document"] is a["same_scope"] is None
+    assert all(v is None for k,v in m.items() if k.startswith("actual_")) and len({r["id"] for r in p["lane_status"]})==8
+    print("R47: two physical roll pairs, conditional fractional readings, no inferred links or settlement, eight lanes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -860,3 +876,4 @@ if __name__=="__main__":
     verify_r42()
     verify_r45()
     verify_r46()
+    verify_r47()
