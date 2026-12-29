@@ -2101,6 +2101,32 @@ def verify_r99():
     assert c["grain"]==6 and c["contingent_double"] and c["actually_penalized"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R99: fiscal labels and nil-report scope, exact local multiplication vs unresolved header.")
+def verify_r100():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R100.json").read_text(encoding="utf-8")); m=p["model"]; a=m["grain"]; b=m["money"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert sum(F(str(v)) for v in a["wheat"])==F(str(a["conditional_wheat"]))==F(23,2) and a["barley"]==1.75 and a["missing_barley_line9"] is None and a["allocation_verified"] is None
+    norm=lambda v:F(str(v[0]))*6+F(str(v[1]))
+    assert norm(b["nominal_vector"])*b["conditional_count"]==norm(b["conditional_total"])==585 and b["restored_line"]==7 and b["scope_equivalence"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R100: segregated grain species and six local nominal monetary rows; no aggregate inference.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -2200,3 +2226,4 @@ if __name__=="__main__":
     verify_r97()
     verify_r98()
     verify_r99()
+    verify_r100()

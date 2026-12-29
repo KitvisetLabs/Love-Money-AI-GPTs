@@ -250,3 +250,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R99 treasury, nil report and register](LM-HIST-REL-R99.md): label restoration, local arithmetic and unresolved aggregate.
 
 - [R26 cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R26.md) — competing textual edition and acceptance cost scope.
+
+- [R100 grain species and repeated monetary entries](LM-HIST-REL-R100.md): local conditional totals, missing and restored rows.

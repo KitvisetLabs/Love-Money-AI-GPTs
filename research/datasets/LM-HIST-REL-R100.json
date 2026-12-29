@@ -1,0 +1,193 @@
+{
+  "packet": "LM-HIST-REL-R100",
+  "input": "ed58e3cef6b90aba841495118ae4deb4b97393e3",
+  "sources": [
+    {
+      "id": "COL1V2",
+      "tm": 10471,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/10/10471.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/10/10471.xml",
+      "blob": "1ef8ff17e78fe4607ed1be7427e8b3237f68c138",
+      "creator": "DDbDP contributors; P.Col. 5 1 Vo (1956) exact TEI",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    },
+    {
+      "id": "COL1V6",
+      "tm": 10475,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/10/10475.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/10/10475.xml",
+      "blob": "7b6bf7e124d3a256f601b53abe6fae73fc96a361",
+      "creator": "DDbDP contributors; P.Col. 5 1 Vo (1956) exact TEI",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "COL1V2",
+      "tokens": [
+        "<lb n=\"27\"/>",
+        "<lb n=\"28\"/>",
+        "<num value=\"1/4\"",
+        "<num value=\"3/4\">",
+        "κριθ<ex>ῆς",
+        "<lb n=\"9\"/>",
+        "<gap reason=\"lost\" extent=\"unknown\" unit=\"character\"/>"
+      ]
+    },
+    {
+      "source": "COL1V6",
+      "tokens": [
+        "<lb n=\"2\"/>",
+        "<lb n=\"4\"/>",
+        "<lb n=\"6\"/>",
+        "<lb n=\"7\"/>",
+        "<lb n=\"10\"/>",
+        "<lb n=\"11\"/>",
+        "<num value=\"16\">ιϛ",
+        "<supplied reason=\"lost\"><num value=\"16\">",
+        "<num value=\"20\">κ"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "COL1V2",
+      "id": "R100-1",
+      "scope": {
+        "lines": [
+          27,
+          28
+        ],
+        "wheat": [
+          5,
+          1.25,
+          5.25
+        ],
+        "conditional_wheat": 11.5,
+        "barley": 1.75,
+        "allocation_verified": null,
+        "missing_barley_line9": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "COL1V6",
+      "id": "R100-2",
+      "scope": {
+        "lines": [
+          2,
+          4,
+          6,
+          7,
+          10,
+          11
+        ],
+        "nominal_vector": [
+          16,
+          1.5
+        ],
+        "conditional_count": 6,
+        "conditional_total": [
+          97,
+          3
+        ],
+        "restored_line": 7,
+        "scope_equivalence": null
+      },
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "grain": {
+      "lines": [
+        27,
+        28
+      ],
+      "wheat": [
+        5,
+        1.25,
+        5.25
+      ],
+      "conditional_wheat": 11.5,
+      "barley": 1.75,
+      "allocation_verified": null,
+      "missing_barley_line9": null
+    },
+    "money": {
+      "lines": [
+        2,
+        4,
+        6,
+        7,
+        10,
+        11
+      ],
+      "nominal_vector": [
+        16,
+        1.5
+      ],
+      "conditional_count": 6,
+      "conditional_total": [
+        97,
+        3
+      ],
+      "restored_line": 7,
+      "scope_equivalence": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Audit source image and adjacent columns."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Compare grain ledger administrative scope."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Keep names as documentary entries, not identity claims."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "No religious inference from monetary data."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Preserve species and restoration in local sums."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Retain unknown grain quantities and LM027 hold."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "No spiritual efficacy."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Find independent receipts and assessment denominators."
+    }
+  ],
+  "limits": [
+    "Local conditional sums only, not actual payments or aggregate ledger totals."
+  ]
+}
