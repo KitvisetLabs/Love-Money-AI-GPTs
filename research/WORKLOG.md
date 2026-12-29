@@ -164,3 +164,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [R70 late-antique gold and loan roles](LM-HIST-REL-R70.md): four exact primary XMLs, local standard, installment/acknowledged remainder distinction; all lanes.
 
 - 2026-12-29 ICT: Research owner Kanutsanan Pongpanna; R11 records 26 exact artifacts, 11 repositories; synthetic shared-capacity counterexample prevents double assignment of future public water.
+
+- [R71 tax receipts and religious intermediaries](LM-HIST-REL-R71.md): five exact primary XMLs, signed adjustment and intermediary scope, all lanes.

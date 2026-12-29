@@ -1,0 +1,232 @@
+{
+  "packet": "LM-HIST-REL-R71",
+  "input": "1b876cf6563ef7373cdb8e17abacbac6d6a6944c",
+  "sources": [
+    {
+      "id": "MICH681",
+      "tm": 15710,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/15/15710.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/15/15710.xml",
+      "blob": "87e7b68349c5bedf3d2641d63d0f3ac35a9028e0",
+      "creator": "DDbDP contributors/DC3",
+      "version": "P.Mich.14 681 (1980)",
+      "rights": "DDbDP TEI CC BY 3.0 explicit header; original analysis"
+    },
+    {
+      "id": "MUENCH102",
+      "tm": 21446,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/21/21446.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/21/21446.xml",
+      "blob": "203982e6255f6d2d1b89b16115e4ad8107a72770",
+      "creator": "DDbDP contributors/DC3",
+      "version": "P.Münch.3 102 (1986)",
+      "rights": "DDbDP TEI CC BY 3.0 explicit header; original analysis"
+    },
+    {
+      "id": "GENOVA50",
+      "tm": 35933,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/35/35933.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/35/35933.xml",
+      "blob": "8f759837869a1100f035b862b06384907ec68cfc",
+      "creator": "DDbDP contributors/DC3",
+      "version": "P.Genova1 50 (1974)/SB1 5748 (1915)",
+      "rights": "DDbDP TEI CC BY 3.0 explicit header; original analysis"
+    },
+    {
+      "id": "LOND1753",
+      "tm": 36933,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/36/36933.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/36/36933.xml",
+      "blob": "3b3619c8504873c6257d988ab0061034c6b4f247",
+      "creator": "DDbDP contributors/DC3",
+      "version": "P.Lond.5 1753 (1917)",
+      "rights": "DDbDP TEI CC BY 3.0 explicit header; original analysis"
+    },
+    {
+      "id": "LOND1748",
+      "tm": 38851,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/38/38851.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/38/38851.xml",
+      "blob": "b218d539e21298b6b5a98e59fa987185a9dadcbf",
+      "creator": "DDbDP contributors/DC3",
+      "version": "P.Lond.5 1748 (1917)",
+      "rights": "DDbDP TEI CC BY 3.0 explicit header; original analysis"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "MICH681",
+      "tokens": [
+        "δημοσίῳ σταθμῷ",
+        "<num value=\"11\">ἕνδεκα</num>",
+        "<num value=\"30\">τριάκοντα</num>",
+        "<num value=\"1/2\">ἥμισυ</num>",
+        "<handShift new=\"m2\"/>",
+        "<gap reason=\"illegible\" quantity=\"1\" unit=\"character\"/><gap reason=\"lost\" quantity=\"8\" unit=\"character\"/>"
+      ]
+    },
+    {
+      "source": "MUENCH102",
+      "tokens": [
+        "κουράτορος",
+        "ἀλληλέγγυοι",
+        "λόγου τῆς χέρσου",
+        "<num value=\"2\"/> παρὰ κεράτια δύο <num value=\"2\"/>"
+      ]
+    },
+    {
+      "source": "GENOVA50",
+      "tokens": [
+        "Λευκογίου",
+        "<num value=\"4\">δ</num>",
+        "<num value=\"31\">λα</num>",
+        "πενθεροῦ σου",
+        "βουλευτὴς"
+      ]
+    },
+    {
+      "source": "LOND1753",
+      "tokens": [
+        "<num value=\"5\">ε</num>",
+        "<num value=\"6\">ϛ</num>",
+        "<num value=\"5\"/>",
+        "<num value=\"6\"/>",
+        "<num value=\"14\">ιδ</num>",
+        "πάγαρχ"
+      ]
+    },
+    {
+      "source": "LOND1748",
+      "tokens": [
+        "ψάλτ",
+        "μονάζ",
+        "ἀνδ<ex>ρισμοῦ",
+        "<num value=\"2\"/>",
+        "<handShift new=\"m4\"/>"
+      ],
+      "counts": {
+        "<num value=\"2\"/>": 2
+      }
+    }
+  ],
+  "rows": [
+    {
+      "source": "MICH681",
+      "loc": "1–16",
+      "claim": "Priest payer banker receipt on account public taxes indiction5, 11 solidi less30.5 carats public standard, repeated; second receipt separately damaged.",
+      "id": "R71-1",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "MUENCH102",
+      "loc": "r9–19",
+      "claim": "Woman owner through priest curator, joint villagers acknowledge public dues on uncultivated land ninth indiction, 2 less2 carats.",
+      "id": "R71-2",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "GENOVA50",
+      "loc": "2–14",
+      "claim": "Councillor acknowledges annonae for another councillor's monastery share, through father-in-law, 4 less31 carats, period spanning15th and1st indictions, repeated.",
+      "id": "R71-3",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "LOND1753",
+      "loc": "r1–3,v4",
+      "claim": "Pagarch village levy14th indiction, 5 plus6 carats, three textual occurrences same acknowledged amount.",
+      "id": "R71-4",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "LOND1748",
+      "loc": "1–4",
+      "claim": "Two monk payers, poll-tax fifth indiction, two counted solidi repeated, three witness subscriptions, no individual split.",
+      "id": "R71-5",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "bank": {
+      "solidi": 11,
+      "carat_delta": [
+        -61,
+        2
+      ],
+      "second_amount": null
+    },
+    "curator": {
+      "solidi": 2,
+      "carat_delta": -2
+    },
+    "monastery": {
+      "solidi": 4,
+      "carat_delta": -31
+    },
+    "pagarch": {
+      "solidi": 5,
+      "carat_delta": 6,
+      "occurrences": 3
+    },
+    "monks": {
+      "solidi": 2,
+      "occurrences": 2,
+      "payer_count": 2,
+      "individual_split": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal.; seek debtor decree and actual settlement, damaged bank rows and individual vs aggregate distinction.; compare duplicate receipts and source disagreements, distinguish asserted cancellation from broad discharge.; distinguish explicit remaining-payment language from ambiguous original base and broad release.; compare monetary standard, obligation/receipt, explicit principal/rate and conditional security.; compare public tax, private monastery allowance, intermediary role, coin standard and repeated amount."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal.; seek debtor decree and actual settlement, damaged bank rows and individual vs aggregate distinction.; compare duplicate receipts and source disagreements, distinguish asserted cancellation from broad discharge.; distinguish explicit remaining-payment language from ambiguous original base and broad release.; compare monetary standard, obligation/receipt, explicit principal/rate and conditional security.; compare public tax, private monastery allowance, intermediary role, coin standard and repeated amount."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal.; seek debtor decree and actual settlement, damaged bank rows and individual vs aggregate distinction.; compare duplicate receipts and source disagreements, distinguish asserted cancellation from broad discharge.; distinguish explicit remaining-payment language from ambiguous original base and broad release.; compare monetary standard, obligation/receipt, explicit principal/rate and conditional security.; compare public tax, private monastery allowance, intermediary role, coin standard and repeated amount."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal.; seek debtor decree and actual settlement, damaged bank rows and individual vs aggregate distinction.; compare duplicate receipts and source disagreements, distinguish asserted cancellation from broad discharge.; distinguish explicit remaining-payment language from ambiguous original base and broad release.; compare monetary standard, obligation/receipt, explicit principal/rate and conditional security.; compare public tax, private monastery allowance, intermediary role, coin standard and repeated amount."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal.; seek debtor decree and actual settlement, damaged bank rows and individual vs aggregate distinction.; compare duplicate receipts and source disagreements, distinguish asserted cancellation from broad discharge.; distinguish explicit remaining-payment language from ambiguous original base and broad release.; compare monetary standard, obligation/receipt, explicit principal/rate and conditional security.; compare public tax, private monastery allowance, intermediary role, coin standard and repeated amount."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal.; seek debtor decree and actual settlement, damaged bank rows and individual vs aggregate distinction.; compare duplicate receipts and source disagreements, distinguish asserted cancellation from broad discharge.; distinguish explicit remaining-payment language from ambiguous original base and broad release.; compare monetary standard, obligation/receipt, explicit principal/rate and conditional security.; compare public tax, private monastery allowance, intermediary role, coin standard and repeated amount."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal.; seek debtor decree and actual settlement, damaged bank rows and individual vs aggregate distinction.; compare duplicate receipts and source disagreements, distinguish asserted cancellation from broad discharge.; distinguish explicit remaining-payment language from ambiguous original base and broad release.; compare monetary standard, obligation/receipt, explicit principal/rate and conditional security.; compare public tax, private monastery allowance, intermediary role, coin standard and repeated amount."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal.; seek debtor decree and actual settlement, damaged bank rows and individual vs aggregate distinction.; compare duplicate receipts and source disagreements, distinguish asserted cancellation from broad discharge.; distinguish explicit remaining-payment language from ambiguous original base and broad release.; compare monetary standard, obligation/receipt, explicit principal/rate and conditional security.; compare public tax, private monastery allowance, intermediary role, coin standard and repeated amount."
+    }
+  ],
+  "limits": [
+    "No standard conversion, no sum across unrelated documents, no actual independently verified amount.",
+    "Religion/social roles historical only; no spiritual authority or actual current finance."
+  ]
+}

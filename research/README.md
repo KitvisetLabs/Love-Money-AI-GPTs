@@ -160,3 +160,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R70 late-antique gold and loan roles](LM-HIST-REL-R70.md): four exact primary XMLs, local standard, installment/acknowledged remainder distinction; all lanes.
 
 - [Cross-project integration R11](integration/CROSS_PROJECT_INTEGRATION_R11.md) — 26 exact artifacts, distinct project stages and shared-capacity non-duplication.
+
+- [R71 tax receipts and religious intermediaries](LM-HIST-REL-R71.md): five exact primary XMLs, signed adjustment and intermediary scope, all lanes.
