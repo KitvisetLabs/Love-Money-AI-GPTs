@@ -1,0 +1,204 @@
+{
+  "packet": "LM-HIST-REL-R29",
+  "input": "9e99a7d28959d4016aea5a35a8001eeed11da1b9",
+  "sources": [
+    {
+      "id": "FAM",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=100798",
+      "creator": "James D. Moore and Verena Lepper, ERC ELEPHANTINE",
+      "version": "Berlin P.23128–23132 +23134, glass P.23923 a-f, TAD C3.9, dataset last updated 2022-07-29",
+      "rights": "CC BY-NC-SA 4.0 dataset; factual paraphrase only; publication permission status unknown so no images/transcription."
+    },
+    {
+      "id": "MOORE",
+      "url": "https://dlato.osu.edu/sites/default/files/2026-09/9781646024001.pdf#page=167",
+      "creator": "James D. Moore; Penn State University Press/Eisenbrauns",
+      "version": "Aspects of Judean Life 2026 DOI 10.1515/9781646024001, pp.143–145 PDF pp.166–168; see NAP 2.2.1",
+      "rights": "Open access available, reuse license unverified; independently paraphrased facts, no excerpt copying."
+    },
+    {
+      "id": "NAP",
+      "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/5559/1/Moore_New_Aramaic_Papyri2022.pdf#page=31",
+      "creator": "James D. Moore, Brill",
+      "version": "New Aramaic Papyri from Elephantine in Berlin, 2022 ISBN 9789004505568, p.17; references no.2.2.1",
+      "rights": "Public accessed institutional repository, rights source-specific, no long text reproduced."
+    }
+  ],
+  "rows": [
+    {
+      "id": "R29-1",
+      "source": "FAM",
+      "locator": "Metadata/Preservation",
+      "claim": "Six fragments on one glass plate; only 23132/23134 direct physical join, 3–4 column remnants in older metadata; exact date 474–425 BCE scholarly range.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R29-2",
+      "source": "FAM",
+      "locator": "Text title, comments",
+      "claim": "Family-name list, ration vs silver collection uncertain; role of great lady possibly daughter/wife; child underage reading tentative; metadata notes Egyptian and one Syrian name.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R29-3",
+      "source": "FAM",
+      "locator": "23128 R x+3–6",
+      "claim": "Four-person total, categories 1 YWR, 1 NŠN, two sons below limit; exact numeral sum 1+1+2=4, not verified tax paid.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R29-4",
+      "source": "FAM",
+      "locator": "23128 V x+2–5; 23131 R x+3",
+      "claim": "Verso four persons 1+1+2 and separate two-person line 1+1; record sides/household relation unknown, do not count three totals as independent households.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R29-5",
+      "source": "FAM",
+      "locator": "23134+23132 R x+4–5; 23129 R x+6; 23131 V x+1",
+      "claim": "Additional total four persons 1+2+1; 50-style marginal numeral in 23129, silver unit mention verso 23131; role of monetary datum not complete.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R29-6",
+      "source": "MOORE",
+      "locator": "pp.143–144",
+      "claim": "Later reconstruction six surviving columns and possible seventh vs old 3–4, 26 surviving rows and fiftieth marginal entry, minimum under interpretation not population size.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R29-7",
+      "source": "MOORE",
+      "locator": "pp.144–145",
+      "claim": "YWR proposed taxable male; NŠN proposed taxable female, contrasting great lady status and TḤT MST under taxable limit; possible flat head tax not established tariff.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R29-8",
+      "source": "NAP",
+      "locator": "p.17",
+      "claim": "2022 catalogues P.23923a–f as collection list among records potentially from different temple/state repositories; findspot not proof a particular temple archive.",
+      "actual_independent_settlement": null
+    }
+  ],
+  "subtotals": [
+    {
+      "id": "R23128",
+      "total": 4,
+      "components": [
+        1,
+        1,
+        2
+      ],
+      "certain_independent_household": false
+    },
+    {
+      "id": "V23128",
+      "total": 4,
+      "components": [
+        1,
+        1,
+        2
+      ],
+      "certain_independent_household": false
+    },
+    {
+      "id": "R23131",
+      "total": 2,
+      "components": [
+        1,
+        1
+      ],
+      "certain_independent_household": false
+    },
+    {
+      "id": "R23134_23132",
+      "total": 4,
+      "components": [
+        1,
+        2,
+        1
+      ],
+      "certain_independent_household": false
+    }
+  ],
+  "reconstruction": {
+    "fragments_old": 6,
+    "direct_join_pair": 2,
+    "old_columns_range": [
+      3,
+      4
+    ],
+    "later_surviving_columns": 6,
+    "later_possible_columns": 7,
+    "surviving_person_rows": 26,
+    "marginal_entry_if_ordinal": 50,
+    "conditional_minimum_rows_not_surviving": 24,
+    "actual_household_count": null,
+    "actual_population": null,
+    "actual_tax_rate": null,
+    "actual_collection": null,
+    "independent_household_total": null
+  },
+  "method": {
+    "primary": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb8_root-pli-ms.json",
+    "locators": [
+      "vb8:1.2",
+      "vb8:8.8",
+      "vb8:14.7",
+      "vb8:16.7"
+    ],
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara",
+    "rights": "Pinned LICENSE.md CC0 supported translations, separate rights; locators only.",
+    "analogy": [
+      "Prevent totals of potentially overlapping recto/verso or fragment reconstructions",
+      "Check source-local component sums but preserve role ambiguity",
+      "Develop alternative fiscal interpretation, no population extrapolation",
+      "Study to know: avoid class ranking, coercive governance endorsement"
+    ]
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_FAMILY_REGISTER_AND_STATUS",
+      "next_action": "Collate expanded NAP 2.2.1 and TAD C3.9 material/layout."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_FAMILY_REGISTER_AND_STATUS",
+      "next_action": "Independent fiscal receipts for claimed taxable classes."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_FAMILY_REGISTER_AND_STATUS",
+      "next_action": "Compare gender/status terms and registration without ranking humans."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_FAMILY_REGISTER_AND_STATUS",
+      "next_action": "No temple archive inference from findspot; compare R27 with independent links."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_FAMILY_REGISTER_AND_STATUS",
+      "next_action": "No household sum, rate or population inferred; only local count sums."
+    },
+    {
+      "id": "LM-AI",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Preserve recto/verso scope, material joins and revised column count."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "No magical control inferred from administrative classifications."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Independent contemporary administrative evidence and privacy safeguards."
+    }
+  ],
+  "limits": "Aramaic transcription only for primary FAM; original editorial interpretation distinguished from later scholarly interpretation. No actual tax rates, settlement, religion, human worth, population estimate or total households inferred."
+}

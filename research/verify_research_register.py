@@ -509,6 +509,21 @@ def verify_r28():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("R28: 3 sources, 8 observations, three conditional group subtotals and matching 54/100 totals, eight lanes.")
 
+def verify_r29():
+    p=json.loads((DATA / "LM-HIST-REL-R29.json").read_text(encoding="utf-8"))
+    assert len({r["id"] for r in p["sources"]})==3 and len({r["id"] for r in p["rows"]})==8
+    assert {r["source"] for r in p["rows"]}=={r["id"] for r in p["sources"]}
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"])
+    assert len(p["subtotals"])==4
+    for x in p["subtotals"]:
+        assert sum(x["components"])==x["total"] and not x["certain_independent_household"]
+    r=p["reconstruction"]
+    assert r["old_columns_range"]==[3,4] and r["later_surviving_columns"]==6
+    assert r["marginal_entry_if_ordinal"]-r["surviving_person_rows"]==r["conditional_minimum_rows_not_surviving"]==24
+    assert all(r[k] is None for k in ("actual_household_count","actual_population","actual_tax_rate","actual_collection","independent_household_total"))
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("R29: 3 source records, 8 observations, 4 local matched subtotals and conditional reconstructed row gap, eight lanes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -538,3 +553,4 @@ if __name__=="__main__":
     verify_r26()
     verify_r27()
     verify_r28()
+    verify_r29()

@@ -55,3 +55,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - R27 (2026-12-29): [Religious collection accounting and edition conflict](LM-HIST-REL-R27.md); two primary object records, alternative edition, scholarship, eight observations, alternative balances and stage-specific calculations, eight lane handoffs.
 
 - R28 (2026-12-29): [Syene ration register and restored subtotal reconciliation](LM-HIST-REL-R28.md); three source records, eight observations, conditional matching 54 persons/100 ardabs, eight lanes.
+
+- R29 (2026-12-29): [Egyptian family register, reconstruction and fiscal status](LM-HIST-REL-R29.md); 3 primary/edition/source records, 8 observations, four scoped subtotal matches, conditional row gap and no population/tax extrapolation.
