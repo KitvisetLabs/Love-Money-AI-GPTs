@@ -192,3 +192,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [R79 numeral and local subtotal scope](LM-HIST-REL-R79.md): four primary records and unresolved digit/edition mismatch.
 
 - [R80 bilingual village ledger scope](LM-HIST-REL-R80.md): three original accounts and formal order vs settlement.
+
+- 2026-12-29 ICT: Research owner Kanutsanan Pongpanna; R16 30 exact pins, 11 repositories; conditional generation days and independent evidence.

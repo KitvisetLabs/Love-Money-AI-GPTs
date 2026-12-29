@@ -188,3 +188,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R79 numeral and local subtotal scope](LM-HIST-REL-R79.md): four primary records and unresolved digit/edition mismatch.
 
 - [R80 bilingual village ledger scope](LM-HIST-REL-R80.md): three original accounts and formal order vs settlement.
+
+- [Cross-project integration R16](integration/CROSS_PROJECT_INTEGRATION_R16.md) — 30 exact artifacts, source-specific capacity bounds and citation handoff.
