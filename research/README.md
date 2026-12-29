@@ -178,3 +178,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R76 granary receiving-side receipts](LM-HIST-REL-R76.md): exact primary column fractions and sheet boundaries; all lanes.
 
 - [Cross-project integration R14](integration/CROSS_PROJECT_INTEGRATION_R14.md) — 27 exact artifacts, conditional cost thresholds and scope separation.
+
+- [R77 bishop and religious accounts](LM-HIST-REL-R77.md): four exact primary XMLs, erased/active distinction and signed pair subtotals; all lanes.

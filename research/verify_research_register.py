@@ -1481,6 +1481,32 @@ def verify_r76():
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R76: receiving-side granary columns, exact fractions and distinct sheet scope.")
 
+def verify_r77():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R77.json").read_text(encoding="utf-8")); m=p["model"]; a=m["haun"]; b=m["account"]; c=m["village"]; d=m["festival"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert a["wheat_stated_total"]==6 and sum(a["wheat_mentions"])==11 and a["actual_wheat_split"] is None
+    assert b["active_church_carats"]==3 and F(*b["active_monastery_carats"])==F(103,4) and b["freight_classification"] is None
+    for v in c["pairs"]: assert F(*v["gross"])-F(*v["part"])==F(*v["difference"])
+    assert [sum(v[i] for v in d["visible"]) for i in range(2)]==d["conditional_visible"] and [x-y for x,y in zip(d["stated"],d["conditional_visible"])]==d["conditional_difference"] and d["unobserved_breakdown"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R77: four church-linked primary accounts, erased labels and signed-pair conditional arithmetic.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -1557,3 +1583,4 @@ if __name__=="__main__":
     verify_r74()
     verify_r75()
     verify_r76()
+    verify_r77()
