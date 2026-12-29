@@ -1,0 +1,183 @@
+{
+  "packet": "LM-HIST-REL-R24",
+  "input": "60f019b00dbf1037ce0f1702bb0e7d4505c5b431",
+  "sources": [
+    {
+      "id": "GIFT",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=308122",
+      "creator": "Ananiah son of Azariah (ancient declarant); ERC ELEPHANTINE / Berlin State Museums, edition Porten & Yardeni",
+      "version": "Brooklyn 47.218.91, TAD B3.5 (1989); public indexed excerpts accessed 2026-12-29; full object page inaccessible",
+      "rights": "Factual paraphrase only; project dataset terms CC BY-NC-SA 4.0, record-specific attribution/rights not independently reverified. No translation/image copied."
+    },
+    {
+      "id": "SALE",
+      "url": "https://elephantine.smb.museum/texts/view.php?t=307766",
+      "creator": "Anani family (ancient parties); ERC ELEPHANTINE / Berlin State Museums, edition Porten & Yardeni",
+      "version": "Brooklyn 47.218.94, TAD B3.12 (1989); indexed excerpts accessed 2026-12-29; full page inaccessible",
+      "rights": "Factual paraphrase only; project dataset terms CC BY-NC-SA 4.0, record-specific attribution/rights not independently reverified. No translation/image copied."
+    },
+    {
+      "id": "GDATE",
+      "url": "https://commons.wikimedia.org/wiki/File:Property_Transfer_Document,_434_B.C.E.,47.218.91.jpg",
+      "creator": "Brooklyn Museum contribution, Charles Edwin Wilbour attribution",
+      "version": "2014-06-10 file upload; accession 47.218.91",
+      "rights": "No known copyright restrictions listed for image; metadata facts only, no image reuse."
+    },
+    {
+      "id": "SDATE",
+      "url": "https://commons.wikimedia.org/wiki/File:House_Sale,_December_12,_402_B.C.E.,_47.218.94.jpg",
+      "creator": "Brooklyn Museum contribution, Charles Edwin Wilbour attribution",
+      "version": "2014-06-10 file upload; accession 47.218.94",
+      "rights": "No image reuse; museum date metadata only."
+    }
+  ],
+  "rows": [
+    {
+      "id": "R24-1",
+      "source": "GIFT",
+      "locator": "R1–5",
+      "claim": "Year 31 Artaxerxes; Ananiah, YHW servitor, gives Tamet half of large room and chamber, with children named as succession beneficiaries. Same Caspian sellers as R23.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R24-2",
+      "source": "GIFT",
+      "locator": "R6–11",
+      "claim": "Described portion now built with beams and windows, unlike R23 house condition; boundaries include temple/king's street and Khnum area.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R24-3",
+      "source": "GIFT",
+      "locator": "R15–16",
+      "claim": "Separate contingent 5 and 20 karsh obligations; one donor, other challenger. No fulfillment shown.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R24-4",
+      "source": "GIFT",
+      "locator": "R20–22",
+      "claim": "Future claim by other person against house after donor death triggers 10 karsh provision according to text; erasure marks, exact sequence needs full reading.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R24-5",
+      "source": "SALE",
+      "locator": "R2–6",
+      "claim": "Named YHW servitor sellers, Aramean buyer Anani; 1 karsh + 3 shekels price also expressed as six Ionian staters + one shekel; receipt assertion.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R24-6",
+      "source": "SALE",
+      "locator": "R14,18,30–32",
+      "claim": "Repeated same consideration, daughter's prior transfer boundary, separate contingent 20 karsh; no second price inferred.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R24-7",
+      "source": "GDATE",
+      "locator": "Museum caption",
+      "claim": "Gift dated 30 October 434 BCE in museum metadata.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R24-8",
+      "source": "SDATE",
+      "locator": "Museum caption",
+      "claim": "Sale dated 12 December 402 BCE in museum metadata; no exact harmonization with regnal calendars.",
+      "actual_independent_settlement": null
+    }
+  ],
+  "gift": {
+    "museum_year_bce": 434,
+    "half_room_fraction": [
+      1,
+      2
+    ],
+    "donor_penalty_karsh": 5,
+    "other_challenger_penalty_karsh": 20,
+    "later_claim_karsh": 10,
+    "actual_gift_area": null,
+    "actual_penalty": null
+  },
+  "sale": {
+    "museum_year_bce": 402,
+    "karsh": 1,
+    "shekels": 3,
+    "ionian_staters": 6,
+    "ionian_shekels": 1,
+    "penalty_karsh": 20,
+    "actual_price_cash": null,
+    "actual_penalty": null
+  },
+  "model": {
+    "assumed_shekels_per_karsh": 10,
+    "conditional_document_shekels_per_stater": 2,
+    "conditional_total_shekels": 13,
+    "r23_conditional_shekels_per_stater": 2,
+    "elapsed_year_labels": 32,
+    "whole_house_fraction_sold": null,
+    "actual_market_rate": null
+  },
+  "method": {
+    "primary": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb8_root-pli-ms.json",
+    "locators": [
+      "vb8:1.2",
+      "vb8:8.8",
+      "vb8:14.7",
+      "vb8:16.7"
+    ],
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara",
+    "rights": "Pinned LICENSE.md CC0 supported translations, separate rights; locators only.",
+    "analogy": [
+      "Prevent duplicate price counting; distinguish gift and sale",
+      "Correct prior hypothetical unit conversion with document-specific explicit equivalence",
+      "Develop comparison only with verified same units and property scope",
+      "Preserve alternatives and no universal moral scoring"
+    ]
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_PROPERTY_CHAIN_AND_DUAL_AMOUNT",
+      "next_action": "Verify full TAD B3.5/B3.12, then map other grants in property chain."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_PROPERTY_CHAIN_AND_DUAL_AMOUNT",
+      "next_action": "Compare king's standards and adjudication evidence."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_PROPERTY_CHAIN_AND_DUAL_AMOUNT",
+      "next_action": "Distinguish gift, wife and daughter succession, and enforceable outcomes."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_PROPERTY_CHAIN_AND_DUAL_AMOUNT",
+      "next_action": "Separate temple boundary labels from reconstruction or ritual activity."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_PROPERTY_CHAIN_AND_DUAL_AMOUNT",
+      "next_action": "Validate metal/weight standards; no whole-house price trend from portions."
+    },
+    {
+      "id": "LM-AI",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Record provenance, excerpt-only access and repeated amount role."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "No occult effects inferred from temple association."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Independent modern data only."
+    }
+  ],
+  "limits": "Indexed snippets only; exact dates from museum metadata, property portion/title and physical settlement unresolved. This is an explicitly linked case chain, not general valuation or causal claim."
+}

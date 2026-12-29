@@ -45,3 +45,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 [R22 Persian temple office income](LM-HIST-REL-R22.md) · [register](datasets/LM-HIST-REL-R22.json): woman income rights, original/copy, later documentary chain, unit/date alternatives and conditional arithmetic.
 
 [R23 Aramaic debt/title](LM-HIST-REL-R23.md) · [register](datasets/LM-HIST-REL-R23.json): uncertain Banit valuation, house sale near temple precinct, erasures and conditional scale without actual enforcement.
+
+- R24 (2026-12-29): [linked house gift/sale, dual silver notation and conditional revision](LM-HIST-REL-R24.md); eight observations, excerpt-only limitations, separate event equations, all eight lane handoffs.

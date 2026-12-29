@@ -423,6 +423,20 @@ def verify_r23():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("R23: two source locators, eight claims, restored/erased values and conditional arithmetic, eight lanes.")
 
+def verify_r24():
+    p=json.loads((DATA / "LM-HIST-REL-R24.json").read_text(encoding="utf-8"))
+    assert len({r["id"] for r in p["sources"]})==4 and len({r["id"] for r in p["rows"]})==8
+    assert {r["source"] for r in p["rows"]}=={r["id"] for r in p["sources"]}
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"])
+    g=p["gift"]; s=p["sale"]; m=p["model"]
+    assert s["karsh"]*m["assumed_shekels_per_karsh"]+s["shekels"]==s["ionian_staters"]*m["conditional_document_shekels_per_stater"]+s["ionian_shekels"]==m["conditional_total_shekels"]==13
+    assert m["conditional_document_shekels_per_stater"]==m["r23_conditional_shekels_per_stater"]==2
+    assert g["museum_year_bce"]-s["museum_year_bce"]==m["elapsed_year_labels"]==32
+    assert g["half_room_fraction"]==[1,2] and m["whole_house_fraction_sold"] is None
+    assert all(x is None for x in (g["actual_penalty"],s["actual_penalty"],s["actual_price_cash"],m["actual_market_rate"]))
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("R24: two primary excerpts, two museum metadata records, eight observations, conditional dual notation, no actual payment or whole property assumption.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -447,3 +461,4 @@ if __name__=="__main__":
     verify_r21()
     verify_r22()
     verify_r23()
+    verify_r24()
