@@ -83,3 +83,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R40 Persepolis tax-in-kind reconciliation](LM-HIST-REL-R40.md): seven local sums, scope/role alternatives and eight lanes.
 
 - 2026-12-29 [R41 visual locator review](LM-VISUAL-R41.md): five source images manually inspected, portrait metadata hold; six exact text anchors, no OCR/identities/bank claims.
+
+- [R42 Ptolemaic granary fractional charge reconciliation](LM-HIST-REL-R42.md): exact reconstructed intermediate amounts, alternative numeral and fragments, no actual payment claims; eight lanes.

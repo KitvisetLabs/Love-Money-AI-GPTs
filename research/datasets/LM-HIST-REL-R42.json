@@ -1,0 +1,161 @@
+{
+  "packet": "LM-HIST-REL-R42",
+  "input": "016cb705e9a6cc90b699783c19bb52784460fc82",
+  "sources": [
+    {
+      "id": "PT1023",
+      "url": "https://papyri.info/current/8013",
+      "creator": "Duke Databank of Documentary Papyri; A. S. Hunt, J. G. Smyly, C. C. Edgar (1938 edition); HGV and Berkeley APIS",
+      "version": "P.Tebt. III.2 1023 descriptum, DDbDP 8013, TM 8013; editorial history latest displayed 2011-12-14; accessed 2026-12-29",
+      "rights": "DDbDP transcription/HGV metadata CC BY 3.0; APIS CC BY-NC 3.0; original image rights separate; numeric transcription and independent analysis only."
+    }
+  ],
+  "rows": [
+    {
+      "id": "R42-1",
+      "source": "PT1023",
+      "locator": "HGV/TM/APIS",
+      "observation": "HGV 200–176 BCE range, TM 199 BCE single date, APIS early second century 199–175 BCE; retain resolution differences",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R42-2",
+      "source": "PT1023",
+      "locator": "APIS summary",
+      "observation": "Granary receipts for rent and seed repayment; fragmentary three columns, 28+ lines, not full ledger",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R42-3",
+      "source": "PT1023",
+      "locator": "DDbDP line 7",
+      "observation": "11 + 1/2 + 1/12 wheat total, joint village head and associates, restored name",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R42-4",
+      "source": "PT1023",
+      "locator": "DDbDP line 8",
+      "observation": "Restored charge 1/3, remainder 11 1/4, restored cleaning 1/6, sieve 1/12; quarter charge and 11 remainder",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R42-5",
+      "source": "PT1023",
+      "locator": "DDbDP lines 24–26",
+      "observation": "Four-entry sequence begins 9 1/4 (9 uncertain), 9, 5 1/12, last commodity/context partially lost",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R42-6",
+      "source": "PT1023",
+      "locator": "DDbDP line 27",
+      "observation": "11 1/2 plus 1/2 surcharge forms 12",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R42-7",
+      "source": "PT1023",
+      "locator": "DDbDP line 28",
+      "observation": "35 1/3 stated subtotal; four reconstructed preceding lines match",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R42-8",
+      "source": "PT1023",
+      "locator": "APIS/HGV vs DDbDP lines 7–8,24–28",
+      "observation": "No rent/seed assignment for every individual row; no claim that subtotal includes only rent or only tax",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "unit": "twelfths of nominal artaba; no conversion to kg or price",
+    "row7": {
+      "gross": 139,
+      "restored_surcharge": 4,
+      "intermediate": 135,
+      "restored_cleaning": 2,
+      "sieve": 1,
+      "second_charge": 3,
+      "net": 132
+    },
+    "rows24_27": {
+      "components": [
+        111,
+        108,
+        61,
+        144
+      ],
+      "total": 424,
+      "stated_total": 424,
+      "row24_nine_uncertain": true,
+      "row27_base": 138,
+      "row27_surcharge": 6,
+      "row27_total": 144,
+      "alternative_row24_if_eight": 99,
+      "alternative_total": 412,
+      "alternative_gap": 12
+    },
+    "actual_assessment_base": null,
+    "actual_price": null,
+    "actual_net_revenue": null,
+    "actual_religious_transfer": null,
+    "actual_unseen_rows": null
+  },
+  "method": "Compare internal exact fractional subtotals; keep restored and uncertain reading, do not infer motive/actual cash; Abhidhamma condition and revision method, not historical influence.",
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_PTOLEMAIC_GRANARY_FRACTIONS",
+      "next_action": "Collate tablet image/alternate translation and chronological context",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_PTOLEMAIC_GRANARY_FRACTIONS",
+      "next_action": "Trace tax entrustment, withdrawal, custody and public expenditure",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_PTOLEMAIC_GRANARY_FRACTIONS",
+      "next_action": "Maintain distinct named persons and uncertain categories",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_PTOLEMAIC_GRANARY_FRACTIONS",
+      "next_action": "Compare religious allocations R35 only with explicit connecting record",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_PTOLEMAIC_GRANARY_FRACTIONS",
+      "next_action": "Seven local sums; unknown stock and assessment denominators",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_PTOLEMAIC_GRANARY_FRACTIONS",
+      "next_action": "Map role/dates/seal uncertainties without entity merges",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_PTOLEMAIC_GRANARY_FRACTIONS",
+      "next_action": "No spiritual control or person scoring from taxes",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_PTOLEMAIC_GRANARY_FRACTIONS",
+      "next_action": "Independent modern tax and accountability data",
+      "next": "Independent contemporary records and rights"
+    }
+  ],
+  "limits": [
+    "Do not sum lines 7–8 with the later subtotal",
+    "No actual tax rate, price, commodity conversion or payment guarantee",
+    "No religious allocation or personal spiritual claims"
+  ]
+}

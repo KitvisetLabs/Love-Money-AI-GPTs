@@ -764,6 +764,22 @@ def verify_visual_r41():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("Visual R41: five original binary hashes checked; six source anchors; portrait metadata only; eight lanes.")
 
+def verify_r42():
+    p=json.loads((DATA / "LM-HIST-REL-R42.json").read_text(encoding="utf-8"))
+    assert len(p["sources"])==1 and len(p["rows"])==8
+    assert all(r["source"]=="PT1023" and r["actual_independent_settlement"] is None for r in p["rows"])
+    m=p["model"]; a=m["row7"]; b=m["rows24_27"]
+    assert a["gross"]==11*12+6+1==139
+    assert a["gross"]-a["restored_surcharge"]==a["intermediate"]==135
+    assert a["restored_cleaning"]+a["sieve"]==a["second_charge"]==3
+    assert a["intermediate"]-a["second_charge"]==a["net"]==132
+    assert sum(b["components"])==b["total"]==b["stated_total"]==35*12+4
+    assert b["row27_base"]+b["row27_surcharge"]==b["row27_total"]==144
+    assert b["row24_nine_uncertain"] and sum(b["components"][1:])+b["alternative_row24_if_eight"]==b["alternative_total"]
+    assert b["stated_total"]-b["alternative_total"]==b["alternative_gap"]==12
+    assert all(v is None for k,v in m.items() if k.startswith("actual_")) and len({r["id"] for r in p["lane_status"]})==8
+    print("R42: exact twelfth-unit reconstruction, four-row subtotal, restoration uncertainty and eight lanes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -807,3 +823,4 @@ if __name__=="__main__":
     verify_plan_r39()
     verify_r40()
     verify_visual_r41()
+    verify_r42()
