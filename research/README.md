@@ -140,3 +140,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R63 Tebtunis temple land lease and deleted loan](LM-HIST-REL-R63.md): exact primary XMLs, area/term/amount controls and no actual outcomes, all lanes/R07.
 
 - [R64 temple estate rent, sublease and land-share scope](LM-HIST-REL-R64.md): four pinned XMLs, no same-event pooling or verified payments, all lanes/R07.
+
+- [Cross-project integration R08](integration/CROSS_PROJECT_INTEGRATION_R08.md) — 22 exact artifacts, independent/shared coverage controls.

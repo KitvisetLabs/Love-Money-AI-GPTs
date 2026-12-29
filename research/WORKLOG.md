@@ -144,3 +144,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [R63 Tebtunis temple land lease and deleted loan](LM-HIST-REL-R63.md): exact primary XMLs, area/term/amount controls and no actual outcomes, all lanes/R07.
 
 - [R64 temple estate rent, sublease and land-share scope](LM-HIST-REL-R64.md): four pinned XMLs, no same-event pooling or verified payments, all lanes/R07.
+
+- 2026-12-29 ICT 20:25: Research owner Kanutsanan Pongpanna; R08 integrates 22 artifacts and independently derives common/independent scope and counterfactual sensitivity controls.

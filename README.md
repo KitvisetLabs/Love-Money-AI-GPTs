@@ -46,3 +46,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [Cross-project integration R06](research/integration/CROSS_PROJECT_INTEGRATION_R06.md): verified stage, paired scope and rights-aware outcomes.
 
 - [Cross-project integration R07](research/integration/CROSS_PROJECT_INTEGRATION_R07.md): provenance, directed context and robust acceptance intervals.
+
+- [Cross-project integration R08](research/integration/CROSS_PROJECT_INTEGRATION_R08.md): independent freshness, shared witnesses and joint uncertainty.
