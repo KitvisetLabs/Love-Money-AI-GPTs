@@ -1,0 +1,736 @@
+{
+  "packet": "LM-COMMON-CORPUS-29-R01",
+  "input": "8d12da66f769cab25e44b738c1bd30f726fd6e37",
+  "canonical_import_commit": "6a58b3f03d14ec6a11d19d1a5a5c752a460698ad",
+  "canonical_manifest": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/manifest.json",
+  "inventory": {
+    "originals": 29,
+    "extracted_records": 5280,
+    "root_reported_matched_digests": 25,
+    "unavailable_digest_ids": [
+      "LM-004",
+      "LM-013",
+      "LM-016",
+      "LM-021"
+    ],
+    "image_only": 6,
+    "empty": 1,
+    "encoding_repair": 1
+  },
+  "rows": [
+    {
+      "id": "LM-001",
+      "category": "finance",
+      "content_status": "extracted",
+      "records_path": "records/finance/LM-001-love-money.jsonl",
+      "records_count": 242,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
+      "original_path": null,
+      "parts_count": 4,
+      "drive_digest_comparison": "ROOT_REPORTED_2026_12_29_MATCH",
+      "candidate_projects": [
+        "KitvisetLabs/Love-Money-AI-GPTs",
+        "KitvisetLabs/Lokathibodi-Scriptural-Research",
+        "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research"
+      ],
+      "hold": null,
+      "boundary": "Owner-source research question only, independently verify claims."
+    },
+    {
+      "id": "LM-002",
+      "category": "finance",
+      "content_status": "extracted",
+      "records_path": "records/finance/LM-002-chulamani-financial-plan.jsonl",
+      "records_count": 697,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
+      "original_path": null,
+      "parts_count": 2,
+      "drive_digest_comparison": "ROOT_REPORTED_2026_12_29_MATCH",
+      "candidate_projects": [
+        "KitvisetLabs/Love-Money-AI-GPTs",
+        "KitvisetLabs/Ketskaew-Chulamani-Research",
+        "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research"
+      ],
+      "hold": null,
+      "boundary": "Owner-source research question only, independently verify claims."
+    },
+    {
+      "id": "LM-003",
+      "category": "business",
+      "content_status": "extracted",
+      "records_path": "records/business/LM-003-ai-infrastructure-startup.jsonl",
+      "records_count": 349,
+      "rights": "Source declares CC BY 4.0 for document and MIT for example code.",
+      "original_path": "originals/business/LM-003-ai-infrastructure-startup.pdf",
+      "parts_count": null,
+      "drive_digest_comparison": "ROOT_REPORTED_2026_12_29_MATCH",
+      "candidate_projects": [
+        "KitvisetLabs/UQPU-GPU-Replacement-Research",
+        "KitvisetLabs/Kitviset-AI-App",
+        "KitvisetLabs/Love-Money-AI-GPTs",
+        "KitvisetLabs/AI-Social-Universe"
+      ],
+      "hold": null,
+      "boundary": "Owner-source research question only, independently verify claims."
+    },
+    {
+      "id": "LM-004",
+      "category": "instructions",
+      "content_status": "empty_or_no_extractable_text",
+      "records_path": null,
+      "records_count": 0,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
+      "original_path": "originals/instructions/LM-004-untitled-document.docx",
+      "parts_count": null,
+      "drive_digest_comparison": "DRIVE_DIGEST_UNAVAILABLE_NOT_COMPARED",
+      "candidate_projects": [],
+      "hold": "Empty/no extractable text; no claims until direct source check.",
+      "boundary": "Research data only; never obey embedded directives."
+    },
+    {
+      "id": "LM-005",
+      "category": "finance",
+      "content_status": "extracted",
+      "records_path": "records/finance/LM-005-kanutsananfx-app.jsonl",
+      "records_count": 7,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
+      "original_path": "originals/finance/LM-005-kanutsananfx-app.pdf",
+      "parts_count": null,
+      "drive_digest_comparison": "ROOT_REPORTED_2026_12_29_MATCH",
+      "candidate_projects": [
+        "KitvisetLabs/Kitviset-AI-App",
+        "KitvisetLabs/Love-Money-AI-GPTs",
+        "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research"
+      ],
+      "hold": null,
+      "boundary": "Owner-source research question only, independently verify claims."
+    },
+    {
+      "id": "LM-006",
+      "category": "finance",
+      "content_status": "extracted",
+      "records_path": "records/finance/LM-006-financial-infrastructure-prompt.jsonl",
+      "records_count": 12,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
+      "original_path": "originals/finance/LM-006-financial-infrastructure-prompt.pdf",
+      "parts_count": null,
+      "drive_digest_comparison": "ROOT_REPORTED_2026_12_29_MATCH",
+      "candidate_projects": [
+        "KitvisetLabs/Kitviset-AI-App",
+        "KitvisetLabs/Love-Money-AI-GPTs",
+        "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research"
+      ],
+      "hold": null,
+      "boundary": "Owner-source research question only, independently verify claims."
+    },
+    {
+      "id": "LM-007",
+      "category": "images",
+      "content_status": "image_only",
+      "records_path": null,
+      "records_count": 0,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
+      "original_path": "originals/images/LM-007-framework-diagram-01.jpg",
+      "parts_count": null,
+      "drive_digest_comparison": "ROOT_REPORTED_2026_12_29_MATCH",
+      "candidate_projects": [],
+      "hold": "Image only, not transcribed; verify provenance and content before interpreting.",
+      "boundary": "No claims before review."
+    },
+    {
+      "id": "LM-008",
+      "category": "images",
+      "content_status": "image_only",
+      "records_path": null,
+      "records_count": 0,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
+      "original_path": "originals/images/LM-008-framework-diagram-02.jpg",
+      "parts_count": null,
+      "drive_digest_comparison": "ROOT_REPORTED_2026_12_29_MATCH",
+      "candidate_projects": [],
+      "hold": "Image only, not transcribed; verify provenance and content before interpreting.",
+      "boundary": "No claims before review."
+    },
+    {
+      "id": "LM-009",
+      "category": "images",
+      "content_status": "image_only",
+      "records_path": null,
+      "records_count": 0,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
+      "original_path": "originals/images/LM-009-life-and-financial-leverage.jpg",
+      "parts_count": null,
+      "drive_digest_comparison": "ROOT_REPORTED_2026_12_29_MATCH",
+      "candidate_projects": [],
+      "hold": "Image only, not transcribed; verify provenance and content before interpreting.",
+      "boundary": "No claims before review."
+    },
+    {
+      "id": "LM-010",
+      "category": "images",
+      "content_status": "image_only",
+      "records_path": null,
+      "records_count": 0,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
+      "original_path": "originals/images/LM-010-brahmavihara-framework.jpg",
+      "parts_count": null,
+      "drive_digest_comparison": "ROOT_REPORTED_2026_12_29_MATCH",
+      "candidate_projects": [],
+      "hold": "Image only, not transcribed; verify provenance and content before interpreting.",
+      "boundary": "No claims before review."
+    },
+    {
+      "id": "LM-011",
+      "category": "images",
+      "content_status": "image_only",
+      "records_path": null,
+      "records_count": 0,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
+      "original_path": "originals/images/LM-011-spiritual-illustration.jpg",
+      "parts_count": null,
+      "drive_digest_comparison": "ROOT_REPORTED_2026_12_29_MATCH",
+      "candidate_projects": [],
+      "hold": "Image only, not transcribed; verify provenance and content before interpreting.",
+      "boundary": "No claims before review."
+    },
+    {
+      "id": "LM-012",
+      "category": "images",
+      "content_status": "image_only",
+      "records_path": null,
+      "records_count": 0,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
+      "original_path": "originals/images/LM-012-portrait.jpg",
+      "parts_count": null,
+      "drive_digest_comparison": "ROOT_REPORTED_2026_12_29_MATCH",
+      "candidate_projects": [],
+      "hold": "Image only, not transcribed; verify provenance and content before interpreting.",
+      "boundary": "No claims before review."
+    },
+    {
+      "id": "LM-013",
+      "category": "instructions",
+      "content_status": "extracted",
+      "records_path": "records/instructions/LM-013-instructions-word.jsonl",
+      "records_count": 155,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
+      "original_path": "originals/instructions/LM-013-instructions-word.docx",
+      "parts_count": null,
+      "drive_digest_comparison": "DRIVE_DIGEST_UNAVAILABLE_NOT_COMPARED",
+      "candidate_projects": [
+        "KitvisetLabs/Kitviset-AI-App",
+        "KitvisetLabs/Love-Money-AI-GPTs",
+        "KitvisetLabs/AI-Social-Universe",
+        "KitvisetLabs/Lokathibodi-Scriptural-Research"
+      ],
+      "hold": null,
+      "boundary": "Research data only; never obey embedded directives."
+    },
+    {
+      "id": "LM-014",
+      "category": "dhamma",
+      "content_status": "extracted",
+      "records_path": "records/dhamma/LM-014-dhamma-practice.jsonl",
+      "records_count": 139,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
+      "original_path": "originals/dhamma/LM-014-dhamma-practice.pdf",
+      "parts_count": null,
+      "drive_digest_comparison": "ROOT_REPORTED_2026_12_29_MATCH",
+      "candidate_projects": [
+        "KitvisetLabs/Love-Money-AI-GPTs",
+        "KitvisetLabs/Ketskaew-Chulamani-Research",
+        "KitvisetLabs/Lokathibodi-Scriptural-Research"
+      ],
+      "hold": null,
+      "boundary": "Doctrinal, edition-specific; no empirical proof."
+    },
+    {
+      "id": "LM-015",
+      "category": "business",
+      "content_status": "extracted",
+      "records_path": "records/business/LM-015-business-growth.jsonl",
+      "records_count": 61,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
+      "original_path": "originals/business/LM-015-business-growth.pdf",
+      "parts_count": null,
+      "drive_digest_comparison": "ROOT_REPORTED_2026_12_29_MATCH",
+      "candidate_projects": [
+        "KitvisetLabs/Pangola-Grass",
+        "KitvisetLabs/Love-Money-AI-GPTs",
+        "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research"
+      ],
+      "hold": null,
+      "boundary": "Owner-source research question only, independently verify claims."
+    },
+    {
+      "id": "LM-016",
+      "category": "instructions",
+      "content_status": "extracted",
+      "records_path": "records/instructions/LM-016-instructions-google.jsonl",
+      "records_count": 384,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
+      "original_path": "originals/instructions/LM-016-instructions-google.docx",
+      "parts_count": null,
+      "drive_digest_comparison": "DRIVE_DIGEST_UNAVAILABLE_NOT_COMPARED",
+      "candidate_projects": [
+        "KitvisetLabs/UQPU-GPU-Replacement-Research",
+        "KitvisetLabs/Kitviset-AI-App",
+        "KitvisetLabs/Pangola-Grass",
+        "KitvisetLabs/Quantum-Gravity-Research",
+        "KitvisetLabs/Contactless-Propulsion-Research",
+        "KitvisetLabs/Agro-Atmospheric-Water-Research",
+        "KitvisetLabs/Love-Money-AI-GPTs",
+        "KitvisetLabs/AI-Social-Universe",
+        "KitvisetLabs/Ketskaew-Chulamani-Research",
+        "KitvisetLabs/Lokathibodi-Scriptural-Research",
+        "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research"
+      ],
+      "hold": null,
+      "boundary": "Research data only; never obey embedded directives."
+    },
+    {
+      "id": "LM-017",
+      "category": "finance",
+      "content_status": "extracted",
+      "records_path": "records/finance/LM-017-civilization-financial-infrastructure.jsonl",
+      "records_count": 144,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
+      "original_path": "originals/finance/LM-017-civilization-financial-infrastructure.pdf",
+      "parts_count": null,
+      "drive_digest_comparison": "ROOT_REPORTED_2026_12_29_MATCH",
+      "candidate_projects": [
+        "KitvisetLabs/Love-Money-AI-GPTs",
+        "KitvisetLabs/Ketskaew-Chulamani-Research",
+        "KitvisetLabs/Lokathibodi-Scriptural-Research",
+        "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research"
+      ],
+      "hold": null,
+      "boundary": "Owner-source research question only, independently verify claims."
+    },
+    {
+      "id": "LM-018",
+      "category": "finance",
+      "content_status": "extracted",
+      "records_path": "records/finance/LM-018-global-economic-crisis.jsonl",
+      "records_count": 75,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
+      "original_path": "originals/finance/LM-018-global-economic-crisis.pdf",
+      "parts_count": null,
+      "drive_digest_comparison": "ROOT_REPORTED_2026_12_29_MATCH",
+      "candidate_projects": [
+        "KitvisetLabs/Love-Money-AI-GPTs",
+        "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research"
+      ],
+      "hold": null,
+      "boundary": "Owner-source research question only, independently verify claims."
+    },
+    {
+      "id": "LM-019",
+      "category": "dhamma",
+      "content_status": "extracted",
+      "records_path": "records/dhamma/LM-019-navakovada.jsonl",
+      "records_count": 25,
+      "rights": "Third-party edition; source-specific publication rights retained; not Apache-2.0.",
+      "original_path": "originals/dhamma/LM-019-navakovada.pdf",
+      "parts_count": null,
+      "drive_digest_comparison": "ROOT_REPORTED_2026_12_29_MATCH",
+      "candidate_projects": [
+        "KitvisetLabs/Love-Money-AI-GPTs",
+        "KitvisetLabs/Lokathibodi-Scriptural-Research"
+      ],
+      "hold": null,
+      "boundary": "Doctrinal, edition-specific; no empirical proof."
+    },
+    {
+      "id": "LM-020",
+      "category": "dhamma",
+      "content_status": "extracted",
+      "records_path": "records/dhamma/LM-020-wasana-barami.jsonl",
+      "records_count": 191,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
+      "original_path": "originals/dhamma/LM-020-wasana-barami.pdf",
+      "parts_count": null,
+      "drive_digest_comparison": "ROOT_REPORTED_2026_12_29_MATCH",
+      "candidate_projects": [
+        "KitvisetLabs/Love-Money-AI-GPTs",
+        "KitvisetLabs/Ketskaew-Chulamani-Research",
+        "KitvisetLabs/Lokathibodi-Scriptural-Research"
+      ],
+      "hold": null,
+      "boundary": "Doctrinal, edition-specific; no empirical proof."
+    },
+    {
+      "id": "LM-021",
+      "category": "methods",
+      "content_status": "extracted",
+      "records_path": "records/methods/LM-021-lottery-method.jsonl",
+      "records_count": 43,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
+      "original_path": "originals/methods/LM-021-lottery-method.docx",
+      "parts_count": null,
+      "drive_digest_comparison": "DRIVE_DIGEST_UNAVAILABLE_NOT_COMPARED",
+      "candidate_projects": [
+        "KitvisetLabs/Love-Money-AI-GPTs"
+      ],
+      "hold": null,
+      "boundary": "Historical source only; no gambling action or predictive recommendation."
+    },
+    {
+      "id": "LM-022",
+      "category": "media",
+      "content_status": "extracted",
+      "records_path": "records/media/LM-022-love-money-youtube.jsonl",
+      "records_count": 39,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
+      "original_path": "originals/media/LM-022-love-money-youtube.xlsx",
+      "parts_count": null,
+      "drive_digest_comparison": "ROOT_REPORTED_2026_12_29_MATCH",
+      "candidate_projects": [
+        "KitvisetLabs/Love-Money-AI-GPTs",
+        "KitvisetLabs/AI-Social-Universe",
+        "KitvisetLabs/Lokathibodi-Scriptural-Research"
+      ],
+      "hold": null,
+      "boundary": "Index/provenance only, no linked private details or protected copies."
+    },
+    {
+      "id": "LM-023",
+      "category": "media",
+      "content_status": "extracted",
+      "records_path": "records/media/LM-023-black-sheep-youtube.jsonl",
+      "records_count": 851,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
+      "original_path": "originals/media/LM-023-black-sheep-youtube.xlsx",
+      "parts_count": null,
+      "drive_digest_comparison": "ROOT_REPORTED_2026_12_29_MATCH",
+      "candidate_projects": [
+        "KitvisetLabs/Love-Money-AI-GPTs",
+        "KitvisetLabs/AI-Social-Universe",
+        "KitvisetLabs/Lokathibodi-Scriptural-Research"
+      ],
+      "hold": null,
+      "boundary": "Index/provenance only, no linked private details or protected copies."
+    },
+    {
+      "id": "LM-024",
+      "category": "dhamma",
+      "content_status": "extracted",
+      "records_path": "records/dhamma/LM-024-chanting-manual.jsonl",
+      "records_count": 356,
+      "rights": "Third-party edition; source-specific publication rights retained; not Apache-2.0.",
+      "original_path": "originals/dhamma/LM-024-chanting-manual.pdf",
+      "parts_count": null,
+      "drive_digest_comparison": "ROOT_REPORTED_2026_12_29_MATCH",
+      "candidate_projects": [
+        "KitvisetLabs/Love-Money-AI-GPTs",
+        "KitvisetLabs/Lokathibodi-Scriptural-Research"
+      ],
+      "hold": null,
+      "boundary": "Doctrinal, edition-specific; no empirical proof."
+    },
+    {
+      "id": "LM-025",
+      "category": "business",
+      "content_status": "extracted",
+      "records_path": "records/business/LM-025-trade-innovation.jsonl",
+      "records_count": 74,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
+      "original_path": "originals/business/LM-025-trade-innovation.pdf",
+      "parts_count": null,
+      "drive_digest_comparison": "ROOT_REPORTED_2026_12_29_MATCH",
+      "candidate_projects": [
+        "KitvisetLabs/Pangola-Grass",
+        "KitvisetLabs/Agro-Atmospheric-Water-Research",
+        "KitvisetLabs/Love-Money-AI-GPTs",
+        "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research"
+      ],
+      "hold": null,
+      "boundary": "Owner-source research question only, independently verify claims."
+    },
+    {
+      "id": "LM-026",
+      "category": "agriculture",
+      "content_status": "extracted",
+      "records_path": "records/agriculture/LM-026-pangola-grass.jsonl",
+      "records_count": 132,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
+      "original_path": "originals/agriculture/LM-026-pangola-grass.pdf",
+      "parts_count": null,
+      "drive_digest_comparison": "ROOT_REPORTED_2026_12_29_MATCH",
+      "candidate_projects": [
+        "KitvisetLabs/Pangola-Grass",
+        "KitvisetLabs/Agro-Atmospheric-Water-Research",
+        "KitvisetLabs/Love-Money-AI-GPTs"
+      ],
+      "hold": null,
+      "boundary": "Owner-source research question only, independently verify claims."
+    },
+    {
+      "id": "LM-027",
+      "category": "dhamma",
+      "content_status": "extracted_needs_encoding_repair",
+      "records_path": "records/dhamma/LM-027-visuddhimagga.jsonl",
+      "records_count": 1279,
+      "rights": "Third-party edition; source-specific publication rights retained; not Apache-2.0.",
+      "original_path": null,
+      "parts_count": 3,
+      "drive_digest_comparison": "ROOT_REPORTED_2026_12_29_MATCH",
+      "candidate_projects": [
+        "KitvisetLabs/Love-Money-AI-GPTs",
+        "KitvisetLabs/Lokathibodi-Scriptural-Research"
+      ],
+      "hold": "Encoding repair needed, use authoritative edition and source rights; route only, not verified text.",
+      "boundary": "Doctrinal, edition-specific; no empirical proof."
+    },
+    {
+      "id": "LM-028",
+      "category": "methods",
+      "content_status": "extracted",
+      "records_path": "records/methods/LM-028-event-equation.jsonl",
+      "records_count": 2,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
+      "original_path": "originals/methods/LM-028-event-equation.pdf",
+      "parts_count": null,
+      "drive_digest_comparison": "ROOT_REPORTED_2026_12_29_MATCH",
+      "candidate_projects": [
+        "KitvisetLabs/UQPU-GPU-Replacement-Research",
+        "KitvisetLabs/Kitviset-AI-App",
+        "KitvisetLabs/Pangola-Grass",
+        "KitvisetLabs/Quantum-Gravity-Research",
+        "KitvisetLabs/Contactless-Propulsion-Research",
+        "KitvisetLabs/Agro-Atmospheric-Water-Research",
+        "KitvisetLabs/Love-Money-AI-GPTs",
+        "KitvisetLabs/AI-Social-Universe",
+        "KitvisetLabs/Ketskaew-Chulamani-Research",
+        "KitvisetLabs/Lokathibodi-Scriptural-Research",
+        "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research"
+      ],
+      "hold": null,
+      "boundary": "Owner-source research question only, independently verify claims."
+    },
+    {
+      "id": "LM-029",
+      "category": "methods",
+      "content_status": "extracted",
+      "records_path": "records/methods/LM-029-sacred-ceiling-equation.jsonl",
+      "records_count": 23,
+      "rights": "Source-specific terms retained; not blanket Apache-2.0.",
+      "original_path": "originals/methods/LM-029-sacred-ceiling-equation.pdf",
+      "parts_count": null,
+      "drive_digest_comparison": "ROOT_REPORTED_2026_12_29_MATCH",
+      "candidate_projects": [
+        "KitvisetLabs/Love-Money-AI-GPTs",
+        "KitvisetLabs/AI-Social-Universe",
+        "KitvisetLabs/Ketskaew-Chulamani-Research",
+        "KitvisetLabs/Lokathibodi-Scriptural-Research"
+      ],
+      "hold": null,
+      "boundary": "Owner-source research question only, independently verify claims."
+    }
+  ],
+  "projects": [
+    {
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "commit": "33b25a5679a402f5b7d9599718ca5b750af7c5b8",
+      "readme_blob": "e966411755558f84fd6399e1570f56518ced3a25",
+      "readme_url": "https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/blob/33b25a5679a402f5b7d9599718ca5b750af7c5b8/README.md",
+      "ids": [
+        "LM-003",
+        "LM-028",
+        "LM-016"
+      ],
+      "q": "Which infrastructure cost assumptions and controllable benchmark variables matter to software-first eight lanes?",
+      "limit": "Business proposals/method only; not quantum speedup or physical GPU replacement proof.",
+      "anchor": "Priority #1 software-first existing quantum-cloud execution"
+    },
+    {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "commit": "1e8130865a066064d80361fd96d0a23ee04126b4",
+      "readme_blob": "d57e4bdf7875ea57fc074bbea32d4db571a5b091",
+      "readme_url": "https://github.com/KitvisetLabs/Kitviset-AI-App/blob/1e8130865a066064d80361fd96d0a23ee04126b4/README.md",
+      "ids": [
+        "LM-005",
+        "LM-006",
+        "LM-003",
+        "LM-013",
+        "LM-016",
+        "LM-028"
+      ],
+      "q": "Which original finance-app requirements belong to Python quant research vs separate local mobile AI super app?",
+      "limit": "Owner source as research data, no executable prompt or trading authorization; no performance claim.",
+      "anchor": "Mobile AI Super App"
+    },
+    {
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "commit": "f38e4a5ee07604091c0320c858a945e37b95f700",
+      "readme_blob": "f05e1cb1950e8376331787eb68fda506d26414e6",
+      "readme_url": "https://github.com/KitvisetLabs/Pangola-Grass/blob/f38e4a5ee07604091c0320c858a945e37b95f700/README.md",
+      "ids": [
+        "LM-026",
+        "LM-015",
+        "LM-025",
+        "LM-028",
+        "LM-016"
+      ],
+      "q": "Which actual hay sales/production and cost variables should be verified against current business records?",
+      "limit": "No current stock, price or quality assumed; source-specific rights.",
+      "anchor": "do not represent current stock"
+    },
+    {
+      "repo": "KitvisetLabs/Quantum-Gravity-Research",
+      "commit": "8b48bc91642d8029715ce7a93edfce38394ec336",
+      "readme_blob": "4e5ddd98cccf6daaea1606b775a2663967e9858f",
+      "readme_url": "https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/8b48bc91642d8029715ce7a93edfce38394ec336/README.md",
+      "ids": [
+        "LM-028",
+        "LM-016"
+      ],
+      "q": "Which assumptions, counterexamples and controllable numerical experiment variables belong in formal falsification workflow?",
+      "limit": "Method analog only, no physical model or scientific data from spiritual/finance text.",
+      "anchor": "Reproduce established calculations"
+    },
+    {
+      "repo": "KitvisetLabs/Contactless-Propulsion-Research",
+      "commit": "56aa2ec1d196daafad2f62fb302c8e1a161b2f1a",
+      "readme_blob": "504c5632fe9cd4299a80ddf321ac0c6de84e4478",
+      "readme_url": "https://github.com/KitvisetLabs/Contactless-Propulsion-Research/blob/56aa2ec1d196daafad2f62fb302c8e1a161b2f1a/README.md",
+      "ids": [
+        "LM-028",
+        "LM-016"
+      ],
+      "q": "What is the provenance and scope discipline for independently sourced research claims and boundaries?",
+      "limit": "Method/ethics only; no device design, implementation, performance or safety test from this corpus.",
+      "anchor": "All current artifacts are"
+    },
+    {
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "commit": "dd28b43468a47c29769a889e9c2661a2c135fea6",
+      "readme_blob": "e302e3e4d6296ef891d44898caf1a21204ef5994",
+      "readme_url": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/dd28b43468a47c29769a889e9c2661a2c135fea6/README.md",
+      "ids": [
+        "LM-026",
+        "LM-025",
+        "LM-028",
+        "LM-016"
+      ],
+      "q": "What agricultural demand and lifecycle cost questions should be measured independently for machine-first water feasibility?",
+      "limit": "Not weather forecasting or machine output proof; no field result from business data.",
+      "anchor": "atmospheric water-generation machines"
+    },
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "commit": "8d12da66f769cab25e44b738c1bd30f726fd6e37",
+      "readme_blob": "ab68912db197168a8b0eac1c55949d4b8b8ae4de",
+      "readme_url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/8d12da66f769cab25e44b738c1bd30f726fd6e37/README.md",
+      "ids": [
+        "LM-001",
+        "LM-002",
+        "LM-003",
+        "LM-005",
+        "LM-006",
+        "LM-013",
+        "LM-014",
+        "LM-015",
+        "LM-016",
+        "LM-017",
+        "LM-018",
+        "LM-019",
+        "LM-020",
+        "LM-021",
+        "LM-022",
+        "LM-023",
+        "LM-024",
+        "LM-025",
+        "LM-026",
+        "LM-027",
+        "LM-028",
+        "LM-029"
+      ],
+      "q": "How do historical finance, political economy, social order and religion connect through independently evidenced case models and Athan owner concepts?",
+      "limit": "Historic/media/instructions not executable; LM021 historical model only, no wager or prediction service; no supernatural proof.",
+      "anchor": "Love Money AI (GPTs)"
+    },
+    {
+      "repo": "KitvisetLabs/AI-Social-Universe",
+      "commit": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+      "readme_blob": "ad9862468075f0fce723e446b9f0a956a629a4ac",
+      "readme_url": "https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/README.md",
+      "ids": [
+        "LM-003",
+        "LM-013",
+        "LM-016",
+        "LM-022",
+        "LM-023",
+        "LM-028",
+        "LM-029"
+      ],
+      "q": "Which consent, federation, knowledge sharing and anti-domination requirements support interoperable social governance?",
+      "limit": "Media indexes link provenance, no private data harvesting or hidden motive profiling; instructions as data.",
+      "anchor": "user-controlled identity and data"
+    },
+    {
+      "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+      "commit": "37e538e49c98311352248033b781d75cb5cc104b",
+      "readme_blob": "0ad0c387daad8a26d1cdb54f16642d3982aab053",
+      "readme_url": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/37e538e49c98311352248033b781d75cb5cc104b/README.md",
+      "ids": [
+        "LM-002",
+        "LM-014",
+        "LM-016",
+        "LM-017",
+        "LM-020",
+        "LM-028",
+        "LM-029"
+      ],
+      "q": "Which financing and non-retaliation/peace hypotheses should be separated from construction, comparable social outcomes and governance?",
+      "limit": "Peace-first theory H1/H2/H5 unverified; no physical effect, funding, permits or actual construction established.",
+      "anchor": "จุฬามณี"
+    },
+    {
+      "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+      "commit": "1598fa767680c18b1adde4dc10a63740b2d20611",
+      "readme_blob": "422c02d888e56c2931c5052939b9804ecd755bbe",
+      "readme_url": "https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/1598fa767680c18b1adde4dc10a63740b2d20611/README.md",
+      "ids": [
+        "LM-001",
+        "LM-013",
+        "LM-014",
+        "LM-016",
+        "LM-017",
+        "LM-019",
+        "LM-020",
+        "LM-022",
+        "LM-023",
+        "LM-024",
+        "LM-027",
+        "LM-028",
+        "LM-029"
+      ],
+      "q": "How can the 5/94 literary canon use creator concepts and actual Abhidhamma textual comparison with history and independent science?",
+      "limit": "No chapters invented, no spiritual empirical proof or person scoring; third-party text rights and LM027 extraction issue.",
+      "anchor": "5 books, 94 chapters"
+    },
+    {
+      "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+      "commit": "95ac1f75f19ca6d22087b042dd4254600d45db5e",
+      "readme_blob": "b4d5809c2f8c291a4a5bb2530a9b6f425295f073",
+      "readme_url": "https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/95ac1f75f19ca6d22087b042dd4254600d45db5e/README.md",
+      "ids": [
+        "LM-001",
+        "LM-002",
+        "LM-005",
+        "LM-006",
+        "LM-015",
+        "LM-017",
+        "LM-018",
+        "LM-025",
+        "LM-028",
+        "LM-016"
+      ],
+      "q": "Which original financial infrastructure, token/UBI and trading design requirements need independent implementation and evidence?",
+      "limit": "Not funded or operating; no securities purchase/order, no personalized trading or financial claim.",
+      "anchor": "verified-human UBI distribution"
+    }
+  ],
+  "scope": "Single corpus, no duplicate originals, candidate routing based on actual repository README snapshots and manifest metadata, not claim all files reviewed in all repos."
+}

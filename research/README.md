@@ -75,3 +75,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R37 treasury wage group and mixed media](LM-HIST-REL-R37.md): five reconciled cases, distinct periods, extraction alternative; eight lanes.
 
 - [R38 Athan Control / sacred-ceiling source and KC crosswalk](LM-ATHAN-R38.md): original PDF provenance, event method, domain limits and non-domination, eight lanes.
+
+- [Common 29-source corpus routing across all 11 projects](LM-COMMON-CORPUS-29-R01.md): single manifest, candidate scope questions, explicit holds and rights, no duplicate originals.

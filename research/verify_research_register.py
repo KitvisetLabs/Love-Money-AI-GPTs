@@ -682,6 +682,28 @@ def verify_r38():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("R38: 2 original binary hashes, 25 page extracts, 9 source anchors, 5 domain-safe algebra fixtures; no empirical or personal score; eight lanes.")
 
+def verify_common_corpus_29():
+    p=json.loads((DATA / "LM-COMMON-CORPUS-29-R01.json").read_text(encoding="utf-8"))
+    manifest=json.loads((CORPUS/"manifest.json").read_text(encoding="utf-8"))
+    src={r["record_id"]:r for r in manifest["records"]}
+    assert len(src)==len(p["rows"])==p["inventory"]["originals"]==29
+    assert manifest["extracted_record_count"]==p["inventory"]["extracted_records"]==5280
+    assert {r["id"] for r in p["rows"]}==set(src)
+    assert len({r["repo"] for r in p["projects"]})==11
+    projects={r["repo"]:set(r["ids"]) for r in p["projects"]}
+    assert all(x and x<=set(src) for x in projects.values())
+    for r in p["rows"]:
+        q=src[r["id"]]
+        assert r["content_status"]==q["content_status"] and r["rights"]==q["rights"] and r["records_path"]==q.get("records_path")
+        assert set(r["candidate_projects"])=={k for k,v in projects.items() if r["id"] in v}
+        assert r["candidate_projects"] or r["hold"]
+    assert sum(r["content_status"]=="image_only" for r in p["rows"])==6
+    assert sum(r["content_status"]=="empty_or_no_extractable_text" for r in p["rows"])==1
+    assert sum(r["content_status"]=="extracted_needs_encoding_repair" for r in p["rows"])==1
+    assert {r["id"] for r in p["rows"] if r["drive_digest_comparison"]=="DRIVE_DIGEST_UNAVAILABLE_NOT_COMPARED"}==set(p["inventory"]["unavailable_digest_ids"])
+    assert sum(r["drive_digest_comparison"]=="ROOT_REPORTED_2026_12_29_MATCH" for r in p["rows"])==25
+    print("Common corpus: all 29 source rows and 11 project routes, rights and unknown digest/quality retained; no duplicate originals.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -721,3 +743,4 @@ if __name__=="__main__":
     verify_r36()
     verify_r37()
     verify_r38()
+    verify_common_corpus_29()
