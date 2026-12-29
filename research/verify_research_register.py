@@ -935,6 +935,20 @@ def verify_r54():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("R54: five distinct documentary stages, duplicate amount checks, full/share scope and actual outcomes held.")
 
+
+def verify_r55():
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R55.json").read_text(encoding="utf-8")); m=p["model"]; a=m["dion"]; b=m["amh"]; c=m["dry"]
+    assert a["visible_base_approx"]+a["editorial_restored_addition"]==a["principal"]==54
+    assert a["principal"]+a["stated_interest"]==a["stated_total"]==81 and F(a["stated_interest"],a["principal"])==F(*a["stated_interest_fraction"])
+    assert a["visible_base_approx"]+a["stated_interest"]==a["literal_without_restoration"]==77 and 77!=81
+    assert a["stated_total"]*a["conditional_default_unit_price"]==a["conditional_full_nominal_default_price"]==243000
+    assert b["ordinary_interest"]==0 and b["term_days"]==30 and [F(a)*F(*b["conditional_default_multiplier"]) for a in b["principal_native_vector"]]==[F(*r) for r in b["conditional_default_native_vector"]]
+    assert c["part_restored"] and c["stated_native_vector"]==[1,5030]
+    assert all(v is None for x in (a,b,c,m) for k,v in x.items() if k.startswith("actual_")) and all(x["actual_independent_settlement"] is None for x in p["rows"])
+    assert len(p["sources"])==3 and len(p["rows"])==5 and len({r["id"] for r in p["lane_status"]})==8
+    print("R55: Ptolemaic loan source-restoration arithmetic and conditional default units, no actual outcomes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -989,3 +1003,4 @@ if __name__=="__main__":
     verify_r52()
     verify_r53()
     verify_r54()
+    verify_r55()

@@ -117,3 +117,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 
 - [R54 Roman Egypt documentary loan/receipt/guarantee stages](LM-HIST-REL-R54.md): five distinct legal-document states, two repeated quantity checks, unknown actual settlement, all lanes.
 - 2026-12-29 ICT 19:30: R03 integrates 17 exact artifact pins across all 11 projects, observed host memory/sink, methodological controls, contextual peace evidence and water/accepted cost; verify offline structure and arithmetic.
+
+- [R55 Ptolemaic interest/default branches and source-restored arithmetic](LM-HIST-REL-R55.md): wheat and bronze distinct, all lanes and R03 integration preserved.

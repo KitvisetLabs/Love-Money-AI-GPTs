@@ -1,0 +1,179 @@
+{
+  "packet": "LM-HIST-REL-R55",
+  "input": "2973cf100f65356aa91fa7a0c800a04bc883f63b",
+  "sources": [
+    {
+      "id": "DION25",
+      "url": "https://papyri.info/editions/p.dion/25",
+      "creator": "P.Dion historical editors (1982), Duke Databank of Documentary Papyri",
+      "version": "P.Dion 25 TM3109 historical edition, inspected 2026-12-29",
+      "rights": "DDbDP CC BY 3.0; no translation/image copied"
+    },
+    {
+      "id": "AMH50",
+      "url": "https://papyri.info/editions/p.amh/2/50",
+      "creator": "P.Amh volume II editors (1901), Duke Databank of Documentary Papyri",
+      "version": "P.Amh.2 50 TM124 historical edition, inspected 2026-12-29",
+      "rights": "DDbDP CC BY 3.0; no translation/image copied"
+    },
+    {
+      "id": "DRY17",
+      "url": "https://papyri.info/editions/p.dryton/1/17",
+      "creator": "P.Dryton editors (2002), Duke Databank of Documentary Papyri",
+      "version": "P.Dryton 17 TM255 historical edition, inspected 2026-12-29",
+      "rights": "DDbDP CC BY 3.0; no translation/image copied"
+    }
+  ],
+  "rows": [
+    {
+      "id": "R55-1",
+      "source": "DION25",
+      "locator": "r1–18",
+      "observation": "Ptolemaic Hermopolis, three co-borrowers including two women and guardian relationship; principal written fifty with four supplied, stated interest 27 and total81; contrast raw visible50 plus27 gives77, fails total.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R55-2",
+      "source": "DION25",
+      "locator": "r19–36; v1 lines37–39",
+      "observation": "Repayment specified grain quality, measure, harbor and own transport costs; default price uncertain restored 3000 bronze drachmas per artaba; mutual sureties, no actual enforcement.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R55-3",
+      "source": "AMH50",
+      "locator": "1–14",
+      "observation": "Krokodilopolis notary loan 5 talents 2000 bronze drachmas for 30 days interest-free; due Thoth5 following regnal year.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R55-4",
+      "source": "AMH50",
+      "locator": "15–27",
+      "observation": "Default clause 1.5 times principal next day plus 2 drachmas per mina per month for overdue time; monthly base and realized default unknown; mutual sureties.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R55-5",
+      "source": "DRY17",
+      "locator": "r1–28, v1, v2",
+      "observation": "Pathyris woman lender with guardian, two borrowers; 1 talent 5030 bronze drachmas interest-free partly restored; verso amount annotation supports reading; separate repayment-labeled fragment no amount or complete release.",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "dion": {
+      "visible_base_approx": 50,
+      "editorial_restored_addition": 4,
+      "principal": 54,
+      "stated_interest": 27,
+      "stated_total": 81,
+      "stated_interest_fraction": [
+        1,
+        2
+      ],
+      "literal_without_restoration": 77,
+      "conditional_default_unit_price": 3000,
+      "conditional_full_nominal_default_price": 243000,
+      "actual_default_price": null,
+      "actual_annual_rate": null,
+      "actual_repayment": null
+    },
+    "amh": {
+      "principal_native_vector": [
+        5,
+        2000
+      ],
+      "term_days": 30,
+      "ordinary_interest": 0,
+      "conditional_default_multiplier": [
+        3,
+        2
+      ],
+      "conditional_default_native_vector": [
+        [
+          15,
+          2
+        ],
+        [
+          3000,
+          1
+        ]
+      ],
+      "overdue_rate_native": [
+        2,
+        1
+      ],
+      "actual_overdue_base": null,
+      "actual_default": null,
+      "actual_repayment": null,
+      "actual_cross_currency_conversion": null
+    },
+    "dry": {
+      "stated_native_vector": [
+        1,
+        5030
+      ],
+      "part_restored": true,
+      "actual_repayment": null,
+      "actual_discharge": null
+    },
+    "actual_cross_contract_transfer": null
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_PTOLEMAIC_CONTRACT_INTEREST_DEFAULT_BRANCH",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Check current editions and independently documented performance, institutional role, and unit conversion."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_PTOLEMAIC_CONTRACT_INTEREST_DEFAULT_BRANCH",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Check current editions and independently documented performance, institutional role, and unit conversion."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_PTOLEMAIC_CONTRACT_INTEREST_DEFAULT_BRANCH",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Check current editions and independently documented performance, institutional role, and unit conversion."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_PTOLEMAIC_CONTRACT_INTEREST_DEFAULT_BRANCH",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Check current editions and independently documented performance, institutional role, and unit conversion."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_PTOLEMAIC_CONTRACT_INTEREST_DEFAULT_BRANCH",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Check current editions and independently documented performance, institutional role, and unit conversion."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_PTOLEMAIC_CONTRACT_INTEREST_DEFAULT_BRANCH",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Check current editions and independently documented performance, institutional role, and unit conversion."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_PTOLEMAIC_CONTRACT_INTEREST_DEFAULT_BRANCH",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Check current editions and independently documented performance, institutional role, and unit conversion."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_PTOLEMAIC_CONTRACT_INTEREST_DEFAULT_BRANCH",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Check current editions and independently documented performance, institutional role, and unit conversion."
+    }
+  ],
+  "limits": [
+    "Historical contract arithmetic only, no implementation or advice",
+    "Source-restored readings distinguished from visible wording",
+    "No coercive enforcement, faith attribution or actual loan performance",
+    "LM027 held; central R01–03 preserved"
+  ]
+}

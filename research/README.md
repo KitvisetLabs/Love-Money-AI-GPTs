@@ -113,3 +113,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 
 - [R54 Roman Egypt documentary loan/receipt/guarantee stages](LM-HIST-REL-R54.md): five distinct legal-document states, two repeated quantity checks, unknown actual settlement, all lanes.
 - [Cross-project integration R03](integration/CROSS_PROJECT_INTEGRATION_R03.md) — additive source and observed-host integration, all eleven projects.
+
+- [R55 Ptolemaic interest/default branches and source-restored arithmetic](LM-HIST-REL-R55.md): wheat and bronze distinct, all lanes and R03 integration preserved.
