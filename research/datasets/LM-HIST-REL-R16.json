@@ -1,0 +1,192 @@
+{
+  "packet": "LM-HIST-REL-R16",
+  "input": "5764637127f21a747063ffa6d1eb27057620d6fd",
+  "sources": [
+    {
+      "id": "DEM",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=100286",
+      "creator": "Jan Moje; ERC ELEPHANTINE",
+      "version": "dataset 100286 last change 2022-07-29; Pap. Berlin P.13532, P.Eleph.27b, TM5858; Sethe 1920 no13",
+      "rights": "CC BY-NC-SA 4.0 source dataset; independently paraphrased factual amounts/locators only; no images, transcriptions or translations republished."
+    },
+    {
+      "id": "GRC",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=100288",
+      "creator": "Ruth Duttenhöfer (Greek), Jan Moje (Demotic/metadata); ERC ELEPHANTINE",
+      "version": "dataset 100288 last change 2022-07-29; Pap. Berlin P.13511, P.Eleph.27a, TM44603; Rubensohn/Schubart/Spiegelberg 1907 no27a",
+      "rights": "CC BY-NC-SA 4.0 source dataset; independently paraphrased factual amounts/locators only; no images, transcriptions or translations republished."
+    },
+    {
+      "id": "DRAFT",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=100495",
+      "creator": "Jan Moje; ERC ELEPHANTINE",
+      "version": "dataset 100495 last change 2022-07-29; Pap. Berlin P.13523, TM44604; Sethe 1920 no13bis B",
+      "rights": "CC BY-NC-SA 4.0 source dataset; independently paraphrased factual amounts/locators only; no images, transcriptions or translations republished."
+    },
+    {
+      "id": "FINAL",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=100284",
+      "creator": "Jan Moje (Demotic), Ruth Duttenhöfer (Greek); ERC ELEPHANTINE",
+      "version": "dataset 100284 last change 2022-07-29; Pap. Cairo EM CG50162, P.Eleph.16, TM2789; Sethe 1920 no13bis A; Spiegelberg 1932 no50162",
+      "rights": "CC BY-NC-SA 4.0 source dataset; independently paraphrased factual amounts/locators only; no images, transcriptions or translations republished."
+    }
+  ],
+  "rows": [
+    {
+      "id": "R16-1",
+      "source": "DEM",
+      "locator": "lines 3–8",
+      "claim": "30 arura field security, overdue linen and temple receipts year 23 and other linen years 2 and 19; 16 silver deben.",
+      "independent_bank_receipt": null,
+      "confirmed_release": null
+    },
+    {
+      "id": "R16-2",
+      "source": "DEM",
+      "locator": "10–13",
+      "claim": "Petitioners claim bank paid money and interest under 60-day order; request confirmatory document.",
+      "independent_bank_receipt": null,
+      "confirmed_release": null
+    },
+    {
+      "id": "R16-3",
+      "source": "DEM",
+      "locator": "14, Dates",
+      "claim": "Regnal 25 Phaophi 19, catalogue December 1 223 BCE.",
+      "independent_bank_receipt": null,
+      "confirmed_release": null
+    },
+    {
+      "id": "R16-4",
+      "source": "GRC",
+      "locator": "lines 7–17",
+      "claim": "Parallel Greek petition mentions 30 arouras and 320 silver drachmas, temple/linen debts.",
+      "independent_bank_receipt": null,
+      "confirmed_release": null
+    },
+    {
+      "id": "R16-5",
+      "source": "GRC",
+      "locator": "18–26, Dates",
+      "claim": "Claim bank paid with interest, request release; same internal date but catalogue December 5 223 BCE.",
+      "independent_bank_receipt": null,
+      "confirmed_release": null
+    },
+    {
+      "id": "R16-6",
+      "source": "DRAFT",
+      "locator": "lines 1–6",
+      "claim": "Three brothers report disposition of two fields and first paid installment plus interest/expenses; 30 arura figure in text.",
+      "independent_bank_receipt": null,
+      "confirmed_release": null
+    },
+    {
+      "id": "R16-7",
+      "source": "DRAFT",
+      "locator": "7–10",
+      "claim": "State inability to pay three remaining installments; seek transfer to Xenon to pay on schedule and eventual repossession.",
+      "independent_bank_receipt": null,
+      "confirmed_release": null
+    },
+    {
+      "id": "R16-8",
+      "source": "DRAFT",
+      "locator": "11–16, Dates",
+      "claim": "Draft third memorandum dated regnal 25 Phaophi 30, Dec 12 223 BCE.",
+      "independent_bank_receipt": null,
+      "confirmed_release": null
+    },
+    {
+      "id": "R16-9",
+      "source": "FINAL",
+      "locator": "Greek 15–18 and summary",
+      "claim": "Catalogue identifies original of draft; Greek endorsement identifies third priestly land petition same date. Online Demotic body not transcribed.",
+      "independent_bank_receipt": null,
+      "confirmed_release": null
+    }
+  ],
+  "guaranty": {
+    "demotic_deben": 16,
+    "greek_drachmas": 320,
+    "conditional_notation_ratio": 20,
+    "area_aruras": 30,
+    "internal_date": "25 Phaophi 19",
+    "demotic_catalogue_day": 1,
+    "greek_catalogue_day": 5,
+    "gregorian_discrepancy_days": 4,
+    "demotic_deadline_days": 60,
+    "actual_interest": null,
+    "actual_release": null,
+    "same_amount_interpretation": "Conditional alignment, not proof all debt summed or exact cash conversion."
+  },
+  "installments": {
+    "reported_paid_count": 1,
+    "remaining_count": 3,
+    "implied_total_count": 4,
+    "conditional_equal_principal_paid_fraction": 0.25,
+    "actual_paid_fraction": null,
+    "actual_paid_amount": null,
+    "actual_xenon_payment": null,
+    "original_demotic_online": false
+  },
+  "method": {
+    "primary": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb8_root-pli-ms.json",
+    "locators": [
+      "vb8:1.2",
+      "vb8:8.8",
+      "vb8:14.7",
+      "vb8:16.7"
+    ],
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara",
+    "rights": "Pinned LICENSE.md CC0 supported translations, separate rights; locators only.",
+    "analogy": [
+      "Prevent conflation",
+      "Correct assumptions",
+      "Develop comparisons",
+      "Preserve reviewable results"
+    ]
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_GUARANTY_AND_PETITION",
+      "next_action": "Collate originals and date conversions, identify related bank release."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_GUARANTY_AND_PETITION",
+      "next_action": "Compare enforcement and petition handling in Milon archive."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_GUARANTY_AND_PETITION",
+      "next_action": "Trace reported distress versus actual repossession."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_GUARANTY_AND_PETITION",
+      "next_action": "Distinguish temple income and linen dues; no belief inference."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_GUARANTY_AND_PETITION",
+      "next_action": "Identify installment principal and interest amounts before weighting."
+    },
+    {
+      "id": "LM-AI",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Dedup draft/original and bilingual version without erasing variation."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Distinguish coercive structure from speculative claims."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Separate modern policy evidence."
+    }
+  ],
+  "limits": "Four records, two petition events; neither a bank receipt nor actual release verified; draft/original and source translation not separate transactions; no magical causal claims."
+}

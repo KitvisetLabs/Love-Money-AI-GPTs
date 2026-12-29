@@ -288,6 +288,23 @@ def verify_r15():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("R15: two source records, nine observations, one document-local ratio, preserved date discrepancies; no cash or oath outcome inferred.")
 
+def verify_r16():
+    p=json.loads((DATA / "LM-HIST-REL-R16.json").read_text(encoding="utf-8"))
+    assert len({r["id"] for r in p["sources"]})==4 and len({r["id"] for r in p["rows"]})==9
+    assert {r["source"] for r in p["rows"]}=={r["id"] for r in p["sources"]}
+    assert all(r["independent_bank_receipt"] is None and r["confirmed_release"] is None for r in p["rows"])
+    a=p["guaranty"]
+    assert a["greek_drachmas"]/a["demotic_deben"]==a["conditional_notation_ratio"]==20
+    assert a["greek_catalogue_day"]-a["demotic_catalogue_day"]==a["gregorian_discrepancy_days"]==4
+    assert a["actual_interest"] is None and a["actual_release"] is None
+    b=p["installments"]
+    assert b["reported_paid_count"]+b["remaining_count"]==b["implied_total_count"]==4
+    assert b["reported_paid_count"]/b["implied_total_count"]==b["conditional_equal_principal_paid_fraction"]==0.25
+    assert all(b[k] is None for k in ("actual_paid_fraction","actual_paid_amount","actual_xenon_payment"))
+    assert not b["original_demotic_online"]
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("R16: four primary record locators, nine observations, source-date variant, conditional parallel amount and installment count; eight lanes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -304,3 +321,4 @@ if __name__=="__main__":
     verify_r13()
     verify_r14()
     verify_r15()
+    verify_r16()
