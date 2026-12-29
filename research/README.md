@@ -220,3 +220,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R21 cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R21.md) — 11 repos, source/quality and stock debit boundaries.
 
 - [R21 supplement](integration/CROSS_PROJECT_INTEGRATION_R21_SUPPLEMENT.md) — 24 total exact artifacts.
+
+- [R90 bank allocation and collection reports](LM-HIST-REL-R90.md): four new documents, conditional shares and local scope.

@@ -226,3 +226,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [Integration](integration/CROSS_PROJECT_INTEGRATION_R21.md): 19 exact artifacts and conditional net stock energy-cost reversal.
 
 - [R21 supplement](integration/CROSS_PROJECT_INTEGRATION_R21_SUPPLEMENT.md) 5 more pinned, total24.
+
+- [R90 bank allocation and collection reports](LM-HIST-REL-R90.md): four new documents, conditional shares and local scope.
