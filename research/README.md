@@ -210,3 +210,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R86 tax bases, bank endpoints and separate fee columns](LM-HIST-REL-R86.md): four historical documents across Ptolemaic and Roman settings.
 
 - [R87 priestly craft tax and civic collective license](LM-HIST-REL-R87.md): two new documents, distinct group and fee scope.
+
+- [R20 cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R20.md) — 11 research repositories, 27 pins; inspect original sources and run paired controls.

@@ -214,3 +214,6 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [R86 tax bases, bank endpoints and separate fee columns](LM-HIST-REL-R86.md): four historical documents across Ptolemaic and Roman settings.
 
 - [R87 priestly craft tax and civic collective license](LM-HIST-REL-R87.md): two new documents, distinct group and fee scope.
+
+## 2026-12-29 22:20 ICT — R20
+- [Integration](integration/CROSS_PROJECT_INTEGRATION_R20.md): exact 27 artifacts; joint-source acceptance threshold and counterexamples, all claims bounded; CI to verify.
