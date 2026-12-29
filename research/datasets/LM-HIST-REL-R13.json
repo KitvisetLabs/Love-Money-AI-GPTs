@@ -1,0 +1,251 @@
+{
+  "packet": "LM-HIST-REL-R13-MEMPHIS",
+  "input": "b54cddd7421a31f44d5d953051908ae564ed00ff",
+  "sources": [
+    {
+      "id": "GREEK",
+      "creator": "Memphis priestly synod (196 BCE); E.A.W. Budge, The Decrees of Memphis and Canopus, vol.2, 1904",
+      "url": "https://theosislibrary.com/library/verified-rosetta-stone-greek-decree",
+      "locator": "Greek lines 11–18, 29–31, 35–54; edition pp.100–123",
+      "version": "Hosted 1904 transcript/English rendering, accessed 2026-12-29; scan https://archive.org/details/decreesofmemphis02budg",
+      "rights": "1904 historical edition; modern host/photo rights separate, no images/long text copied."
+    },
+    {
+      "id": "DEMOTIC",
+      "creator": "Memphis priestly synod; S. Quirke, C. Andrews and R.S. Simpson credited on Attalus page",
+      "url": "https://www.attalus.org/egypt/rosettastone1.html",
+      "locator": "Demotic lines 7–10, 17–18, 21–24 (hieroglyphic alternatives separate)",
+      "version": "Attalus Egyptian Texts 8.12, accessed 2026-12-29, exact edition bibliographic detail retained as page credits",
+      "rights": "Modern translation publicly readable, not open license assumed; own paraphrases and source facts only."
+    },
+    {
+      "id": "BM",
+      "creator": "British Museum, exhibition guide",
+      "url": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum_2.pdf#page=43",
+      "locator": "p.43 EA24 and p.45 dissemination context",
+      "version": "2022 exhibition guide; artifact decree date 27 March 196 BCE",
+      "rights": "Museum guide/public facts, source rights retained; images not reproduced."
+    }
+  ],
+  "rows": [
+    {
+      "id": "C1",
+      "source": "BM",
+      "locator": "p.43",
+      "classification": "artifact_catalogue",
+      "claim": "Decree by assembled priests at Memphis, 27 March 196 BCE, under Ptolemy V, one decree across three scripts.",
+      "actual_receipts": null
+    },
+    {
+      "id": "C2",
+      "source": "GREEK",
+      "locator": "11–15",
+      "classification": "decree_report",
+      "claim": "Tax reduction/remission, royal debt relief and continued temple grain/money allowances stated; actual amount of general relief unknown.",
+      "actual_receipts": null
+    },
+    {
+      "id": "C3",
+      "source": "DEMOTIC",
+      "locator": "7–10",
+      "classification": "decree_report",
+      "claim": "Similar royal tax and arrears remission and maintained temple endowment/allowances; no total receipts.",
+      "actual_receipts": null
+    },
+    {
+      "id": "C4",
+      "source": "GREEK",
+      "locator": "17–18",
+      "classification": "decree_rate",
+      "claim": "Two-thirds of temple byssus tax remitted; not total tax rate of state.",
+      "actual_receipts": null
+    },
+    {
+      "id": "C5",
+      "source": "DEMOTIC",
+      "locator": "10",
+      "classification": "parallel_decree_rate",
+      "claim": "Parallel wording two-thirds share of fine linen renounced; specific obligation, not all temple revenue.",
+      "actual_receipts": null
+    },
+    {
+      "id": "C6",
+      "source": "GREEK",
+      "locator": "29–31",
+      "classification": "decree_report",
+      "claim": "Temple arrears remitted up to eighth reign year; associated cloth and land dues relief.",
+      "actual_receipts": null
+    },
+    {
+      "id": "C7",
+      "source": "DEMOTIC",
+      "locator": "17–18",
+      "classification": "edition_variant",
+      "claim": "Temple arrears relief stated up to year nine; differ from Greek hosted translation. No silent harmonization.",
+      "actual_receipts": null
+    },
+    {
+      "id": "C8",
+      "source": "GREEK",
+      "locator": "35–41",
+      "classification": "religious_political_statement",
+      "claim": "Priests attribute benefit and power to gods, decree increased royal honors and temple image; historical rhetoric and institutional arrangement, not divine causal verification.",
+      "actual_receipts": null
+    },
+    {
+      "id": "C9",
+      "source": "GREEK",
+      "locator": "47–54",
+      "classification": "dissemination_rule",
+      "claim": "Monthly and annual honors and inscription in temples across three scripts prescribed; no implementation count.",
+      "actual_receipts": null
+    }
+  ],
+  "variant": {
+    "greek_year": 8,
+    "demotic_year": 9,
+    "difference": 1,
+    "resolved": null
+  },
+  "model": {
+    "scope": "Two-thirds relief only specified temple byssus/fine-linen obligation, under both translated readings; not total tax. Arbitrary hypothetical same units.",
+    "fixtures": [
+      {
+        "original_cloth_dues": 3,
+        "remitted": 2,
+        "remaining": 1,
+        "actual_paid": null
+      },
+      {
+        "original_cloth_dues": 30,
+        "remitted": 20,
+        "remaining": 10,
+        "actual_paid": null
+      },
+      {
+        "original_cloth_dues": 90,
+        "remitted": 60,
+        "remaining": 30,
+        "actual_paid": null
+      }
+    ],
+    "actual_original_dues": null,
+    "actual_paid": null,
+    "universal_tax_rate": null
+  },
+  "method": [
+    {
+      "id": "M1",
+      "name": "Define question and category",
+      "source_ids": [
+        "D1",
+        "D2"
+      ],
+      "check": "Define observable variables/units or explicitly doctrinal/literary category; no cross-type equivalence by naming."
+    },
+    {
+      "id": "M2",
+      "name": "Map conditions and alternatives",
+      "source_ids": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "check": "List necessary/sufficient claims, directions, confounders and alternative conditions; unknowns stay null."
+    },
+    {
+      "id": "M3",
+      "name": "Seek counterexample and reversed question",
+      "source_ids": [
+        "Y1",
+        "Y2",
+        "Y3",
+        "Y4",
+        "Y5",
+        "Y6",
+        "Y7"
+      ],
+      "check": "Test both directions separately; contradictory/failed results retained."
+    },
+    {
+      "id": "M4",
+      "name": "Revise against actual evidence",
+      "source_ids": [
+        "Y2",
+        "Y5",
+        "C1"
+      ],
+      "check": "When checks conflict, record prior and revised scope; new evidence necessary for stronger assertion."
+    },
+    {
+      "id": "M5",
+      "name": "Non-harm and non-domination review",
+      "source_ids": [
+        "E1",
+        "E2"
+      ],
+      "check": "No mind diagnosis, coercion, spiritual score, guarantee or human exclusion; preserve voluntary participation and independent decision."
+    }
+  ],
+  "doctrinal_sources": [
+    {
+      "id": "MS",
+      "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara contributors",
+      "path": "root/pli/ms/abhidhamma/vb/vb6_root-pli-ms.json",
+      "blob": "54d471d16ee497ba24a2fdded2780b3f6f8ae3aa",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb6_root-pli-ms.json",
+      "rights": "Short terms and original paraphrases; supported translations CC0 per pinned LICENSE.md, other rights separate."
+    },
+    {
+      "id": "YA121",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+      "path": "root/pli/ms/abhidhamma/ya/ya1/ya1.2.1_root-pli-ms.json",
+      "blob": "beb5613b7ca7e317ca547a5d3faf54067f54a529",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/ya/ya1/ya1.2.1_root-pli-ms.json",
+      "rights": "Exact primary locator, short terms and paraphrase; supported Bilara translation CC0 per https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md; source-specific rights retained."
+    }
+  ],
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_INSCRIPTION_VARIANT_AND_CONDITIONAL_MODEL",
+      "next_action": "Find independent clerical and county records, verify date/version."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_INSCRIPTION_VARIANT_AND_CONDITIONAL_MODEL",
+      "next_action": "Separate Crown command, church authority, and implementation."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_INSCRIPTION_VARIANT_AND_CONDITIONAL_MODEL",
+      "next_action": "Check reported vulnerability against assessment and receipt data; no mind inference."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_INSCRIPTION_VARIANT_AND_CONDITIONAL_MODEL",
+      "next_action": "Compare independent religious doctrines and local ecclesiastical records; no historical Buddhist influence claim."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_INSCRIPTION_VARIANT_AND_CONDITIONAL_MODEL",
+      "next_action": "Model dated institutional pathway only after defining observed amounts and variables; no doctrinal coefficient."
+    },
+    {
+      "id": "LM-AI",
+      "status": "REPRODUCIBLE_SOURCE_LINKAGE",
+      "next_action": "Build retrieval tests distinguishing claim classes and source IDs, no benchmark claim."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "PRIMARY_TEXT_COMPARISON",
+      "next_action": "Study ethical/intentional doctrinal questions and non-domination; external supernatural claim unverified."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "INTERPRETIVE_QUESTION_ONLY",
+      "next_action": "Future payment governance must use separate policy/data/rights; historical comparison not a policy causal claim."
+    }
+  ],
+  "limits": "One decree, parallel script versions not independent events. Modern translation and original Greek not independently collation of stone image. No actual receipts, universal tax, historical Abhidhamma influence, divine causation or motive inference."
+}

@@ -27,3 +27,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 2026-12-29 — [LM-HIST-REL-R11](LM-HIST-REL-R11.md), actual 1041 account same sheet different purposes; eight group-cost rows, six calculations and stated correction. Candidate numeral interpretation must be independently read, not silently substituted; actual cash/individual pay unknown.
 
 2026-12-29 — [LM-HIST-REL-R12](LM-HIST-REL-R12.md). 1156 repair/lease offset and distinct 1180 prepayment; 5.5 vs half-share 5.25 discrepancy preserved; intended cross-court lease not verified. Next original numerals/actual offsets.
+
+2026-12-29 — [LM-HIST-REL-R13](LM-HIST-REL-R13.md), distinct 196 BCE Egyptian primary decree parallel translations, variant year labels and specific linen relief. No actual receipts; compare original scripts/temple accounts next.

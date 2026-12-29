@@ -241,6 +241,22 @@ def verify_r12():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("R12: 2 source records, 8 claims, 5 numeric checks, 2 mismatches; source variants and unknown outcomes preserved.")
 
+def verify_r13():
+    p=json.loads((DATA / "LM-HIST-REL-R13.json").read_text(encoding="utf-8"))
+    assert len({r["id"] for r in p["sources"]})==3 and len({r["id"] for r in p["rows"]})==9
+    assert {r["source"] for r in p["rows"]}=={r["id"] for r in p["sources"]}
+    assert all(r["actual_receipts"] is None for r in p["rows"])
+    v=p["variant"]
+    assert v["demotic_year"]-v["greek_year"]==v["difference"]==1 and v["resolved"] is None
+    m=p["model"]
+    assert all(m[k] is None for k in ("actual_original_dues","actual_paid","universal_tax_rate"))
+    assert len(m["fixtures"])==3
+    for r in m["fixtures"]:
+        assert 3*r["remitted"]==2*r["original_cloth_dues"] and 3*r["remaining"]==r["original_cloth_dues"]
+        assert r["remitted"]+r["remaining"]==r["original_cloth_dues"] and r["actual_paid"] is None
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("R13: 3 locators, 9 claims, preserved year variant, 3 clause-specific fixtures, 8 lanes. Actual tax receipts unknown.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -254,3 +270,4 @@ if __name__=="__main__":
     verify_r10()
     verify_r11()
     verify_r12()
+    verify_r13()
