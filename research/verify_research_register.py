@@ -157,6 +157,28 @@ def verify_r08():
     assert len({r["id"] for r in p["lane_status"]}) == 8
     print("R08: 3 source IDs, 9 claims, 4 share fixtures, 2 legal branches, 8 lanes; no actual payments.")
 
+def verify_r09():
+    from fractions import Fraction
+    p = json.loads((DATA / "LM-HIST-POL-R09.json").read_text(encoding="utf-8"))
+    assert len({r["id"] for r in p["sources"]}) == 6 and len({r["id"] for r in p["rows"]}) == 9
+    assert {r["source"] for r in p["rows"]} == {r["id"] for r in p["sources"]}
+    a = p["account"]
+    assert sum(a["installments_minas"]) == a["principal_minas"] == 6 and a["case_same_transaction"]
+    assert a["late_shekels_per_mina_per_month"] == 3
+    assert all(a[k] is None for k in ("actual_paid_minas","actual_late_months","actual_interest_shekels"))
+    q = p["quittance"]
+    def f(k):
+        return Fraction(q[k]["num"],q[k]["den"])
+    assert f("larsen_value_minas") - f("museum_case_value_minas") == f("difference_minas") == Fraction(1,6)
+    assert q["actual_cash_silver_received"] is None and q["documented_merchandise_equivalent"]
+    assert q["copper_quittance_separate_talents"] == 10
+    assert len(p["fixtures"]) == 3
+    for x in p["fixtures"]:
+        assert 0 <= x["assumed_late_minas"] <= 6
+        assert x["nominal_interest_shekels"] == 3*x["assumed_late_minas"]*x["months"]
+    assert len({r["id"] for r in p["lane_status"]}) == 8
+    print("R09: 6 source locators, 9 claims, schedule arithmetic, variant fraction, 3 synthetic fixtures, 8 lanes; no cash inferred.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -166,3 +188,4 @@ if __name__=="__main__":
     verify_r06()
     verify_r07()
     verify_r08()
+    verify_r09()

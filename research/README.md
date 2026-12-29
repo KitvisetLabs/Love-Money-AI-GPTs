@@ -15,3 +15,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 [R07 Lumbini fiscal inscription](LM-HIST-REL-R07.md) · [register](datasets/LM-HIST-REL-R07.json): ancient South Asian fiscal/religious primary inscription, competing readings and conditional 1/8 produce arithmetic, no realized tax inferred.
 
 [R08 Old Babylonian agricultural credit](LM-HIST-POL-R08.md) · [register](datasets/LM-HIST-POL-R08.json): King/Harper clauses and Louvre inventory, nine claims, six conditional fixtures, eight lanes.
+
+[R09 Kaneš contracts and quittances](LM-HIST-POL-R09.md) · [register](datasets/LM-HIST-POL-R09.json): actual document schedule, evidence of merchandise-equivalent and copper discharge, conflicting 9⅔/9½ amount, no double counting or actual silver cash inference.

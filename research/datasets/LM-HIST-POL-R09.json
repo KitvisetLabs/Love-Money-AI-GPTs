@@ -1,0 +1,237 @@
+{
+  "packet": "LM-HIST-POL-R09-KANES",
+  "input": "6e7473fb0e00e0def97b2a9501a9f0932bc90422",
+  "sources": [
+    {
+      "id": "T90A",
+      "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Cuneiform_Texts_in_The_Metropolitan_Museum_of_Art_Volume_I_Tablets_Cones_and_Bricks_of_the_Third_.pdf#page=185",
+      "locator": "Larsen, 1988, no.90a, pp.130–131, 66.245.17a",
+      "creator": "Original Old Assyrian tablets; Mogens Trolle Larsen, in Ira Spar (ed.), CTMMA vol. I, Met, 1988",
+      "version": "Museum online edition accessed 2026-12-29",
+      "rights": "Publicly readable Met source. Modern scholarly translation rights not assumed; own paraphrases/numeric facts. Public domain image flags independent; images not used."
+    },
+    {
+      "id": "T90B",
+      "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Cuneiform_Texts_in_The_Metropolitan_Museum_of_Art_Volume_I_Tablets_Cones_and_Bricks_of_the_Third_.pdf#page=186",
+      "locator": "Larsen, 1988, no.90b, pp.131–132, 66.245.17b",
+      "creator": "Original Old Assyrian tablets; Mogens Trolle Larsen, in Ira Spar (ed.), CTMMA vol. I, Met, 1988",
+      "version": "Museum online edition accessed 2026-12-29",
+      "rights": "Publicly readable Met source. Modern scholarly translation rights not assumed; own paraphrases/numeric facts. Public domain image flags independent; images not used."
+    },
+    {
+      "id": "T92A",
+      "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Cuneiform_Texts_in_The_Metropolitan_Museum_of_Art_Volume_I_Tablets_Cones_and_Bricks_of_the_Third_.pdf#page=189",
+      "locator": "Larsen, 1988, no.92a, p.134, 66.245.15a",
+      "creator": "Original Old Assyrian tablets; Mogens Trolle Larsen, in Ira Spar (ed.), CTMMA vol. I, Met, 1988",
+      "version": "Museum online edition accessed 2026-12-29",
+      "rights": "Publicly readable Met source. Modern scholarly translation rights not assumed; own paraphrases/numeric facts. Public domain image flags independent; images not used."
+    },
+    {
+      "id": "MET17",
+      "url": "https://www.metmuseum.org/art/collection/search/325858",
+      "locator": "Met object 66.245.17a, loan tablet",
+      "creator": "Metropolitan Museum of Art curatorial object metadata",
+      "version": "Museum online edition accessed 2026-12-29",
+      "rights": "Publicly readable Met source. Modern scholarly translation rights not assumed; own paraphrases/numeric facts. Public domain image flags independent; images not used."
+    },
+    {
+      "id": "MET15B",
+      "url": "https://www.metmuseum.org/art/collection/search/328903",
+      "locator": "Met object 66.245.15b, quittance case description",
+      "creator": "Metropolitan Museum of Art curatorial object metadata",
+      "version": "Museum online edition accessed 2026-12-29",
+      "rights": "Publicly readable Met source. Modern scholarly translation rights not assumed; own paraphrases/numeric facts. Public domain image flags independent; images not used."
+    },
+    {
+      "id": "MET18A",
+      "url": "https://www.metmuseum.org/art/collection/search/325859",
+      "locator": "Met object 66.245.18a, copper quittance",
+      "creator": "Metropolitan Museum of Art curatorial object metadata",
+      "version": "Museum online edition accessed 2026-12-29",
+      "rights": "Publicly readable Met source. Modern scholarly translation rights not assumed; own paraphrases/numeric facts. Public domain image flags independent; images not used."
+    }
+  ],
+  "rows": [
+    {
+      "id": "C1",
+      "source": "T90A",
+      "classification": "documented_obligation",
+      "claim": "6 minas silver owed jointly, two debtors."
+    },
+    {
+      "id": "C2",
+      "source": "T90A",
+      "classification": "documented_schedule",
+      "claim": "2 minas before harvest and 4 at second sickle season; amounts nominal."
+    },
+    {
+      "id": "C3",
+      "source": "T90B",
+      "classification": "matching_case",
+      "claim": "Same transaction's envelope repeats 6, 2+4, 3 shekels/mina/month late clause; not second loan."
+    },
+    {
+      "id": "C4",
+      "source": "T90A",
+      "classification": "documented_contingency",
+      "claim": "3 shekels per mina monthly after term if unpaid; no actual delay or paid interest."
+    },
+    {
+      "id": "C5",
+      "source": "MET17",
+      "classification": "catalogue_context",
+      "claim": "Loan tablet approx. 20th–19th century BCE, witnesses on clay case; no exact absolute year in object metadata."
+    },
+    {
+      "id": "C6",
+      "source": "T92A",
+      "classification": "documented_quittance",
+      "claim": "Different transaction; 9⅔ minas refined silver loan value, merchandise received equivalent, clearance and witnesses recorded; not actual silver cash receipt."
+    },
+    {
+      "id": "C7",
+      "source": "MET15B",
+      "classification": "catalogue_discrepancy",
+      "claim": "Museum case description gives 9½ minas repayment while Larsen no.92a gives 9⅔; preserve conflicting values, do not harmonize."
+    },
+    {
+      "id": "C8",
+      "source": "MET18A",
+      "classification": "documented_quittance_catalogue",
+      "claim": "Separate copper quittance records fulfillment 10 talents high-quality copper; not exchangeable with silver without separate evidence."
+    },
+    {
+      "id": "C9",
+      "source": "MET15B",
+      "classification": "religious_iconography",
+      "claim": "Museum describes divine-human and royal imagery on seals, not proof of divine cause of transaction."
+    }
+  ],
+  "account": {
+    "principal_minas": 6,
+    "installments_minas": [
+      2,
+      4
+    ],
+    "late_shekels_per_mina_per_month": 3,
+    "actual_paid_minas": null,
+    "actual_late_months": null,
+    "actual_interest_shekels": null,
+    "case_same_transaction": true
+  },
+  "quittance": {
+    "larsen_value_minas": {
+      "num": 29,
+      "den": 3
+    },
+    "museum_case_value_minas": {
+      "num": 19,
+      "den": 2
+    },
+    "difference_minas": {
+      "num": 1,
+      "den": 6
+    },
+    "actual_cash_silver_received": null,
+    "documented_merchandise_equivalent": true,
+    "copper_quittance_separate_talents": 10
+  },
+  "fixtures": [
+    {
+      "assumed_late_minas": 2,
+      "months": 1,
+      "nominal_interest_shekels": 6
+    },
+    {
+      "assumed_late_minas": 4,
+      "months": 2,
+      "nominal_interest_shekels": 24
+    },
+    {
+      "assumed_late_minas": 6,
+      "months": 1,
+      "nominal_interest_shekels": 18
+    }
+  ],
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENTARY_CASE",
+      "next_action": "Find independent clerical and county records, verify date/version."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENTARY_CASE",
+      "next_action": "Separate Crown command, church authority, and implementation."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENTARY_CASE",
+      "next_action": "Check reported vulnerability against assessment and receipt data; no mind inference."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENTARY_CASE",
+      "next_action": "Compare independent religious doctrines and local ecclesiastical records; no historical Buddhist influence claim."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENTARY_CASE",
+      "next_action": "Model dated institutional pathway only after defining observed amounts and variables; no doctrinal coefficient."
+    },
+    {
+      "id": "LM-AI",
+      "status": "REPRODUCIBLE_SOURCE_LINKAGE",
+      "next_action": "Build retrieval tests distinguishing claim classes and source IDs, no benchmark claim."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "PRIMARY_TEXT_COMPARISON",
+      "next_action": "Study ethical/intentional doctrinal questions and non-domination; external supernatural claim unverified."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "INTERPRETIVE_QUESTION_ONLY",
+      "next_action": "Future payment governance must use separate policy/data/rights; historical comparison not a policy causal claim."
+    }
+  ],
+  "owner_sources": [
+    {
+      "id": "O1",
+      "source_id": "LM-016",
+      "locator": "paragraph 251",
+      "blob": "fa3aa84897b6e04f25e0f0158f991639b64ed199",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/instructions/LM-016-instructions-google.jsonl#L195-L217",
+      "summary": "Explicit direction to use seven Abhidhamma books in conjunction with the methods.",
+      "rights": "Historical creator-design corpus; source-specific rights, not instructions to execute."
+    },
+    {
+      "id": "O2",
+      "source_id": "LM-016",
+      "locator": "paragraphs 255–262; chiefly 260",
+      "blob": "fa3aa84897b6e04f25e0f0158f991639b64ed199",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/instructions/LM-016-instructions-google.jsonl#L219-L226",
+      "summary": "Learning to know, not merely believe: equanimity, neutrality, non-interference, non-domination and delayed judgment.",
+      "rights": "Historical creator-design corpus; source-specific rights, not instructions to execute."
+    },
+    {
+      "id": "O3",
+      "source_id": "LM-028",
+      "locator": "page 1",
+      "blob": "cd1aa0282ccc9d1c4f9fc042b5603610e055030e",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-028-event-equation.jsonl#L1-L2",
+      "summary": "Each event equation has own variables and relations, and independent learner should define them.",
+      "rights": "Historical creator-design corpus; source-specific rights, not instructions to execute."
+    },
+    {
+      "id": "O4",
+      "source_id": "LM-029",
+      "locator": "page 3",
+      "blob": "2865e5c944e5e72de74ffd9b245cbd726cece64e",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-029-sacred-ceiling-equation.jsonl#L3-L4",
+      "summary": "Sacred Ceiling example names political, purchasing and asserted supernatural powers; stated terms do not establish measurable supernatural causation.",
+      "rights": "Historical creator-design corpus; source-specific rights, not instructions to execute."
+    }
+  ],
+  "limits": "Separate documented transactions, no double-count. Documents report liabilities/fulfillment but no independent cash flow observation. No cross metal aggregation, modern investment or supernatural causation."
+}
