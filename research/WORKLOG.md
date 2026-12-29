@@ -204,3 +204,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [R83 repeated numerical words and sealed demand](LM-HIST-REL-R83.md): five primary documents, distinct receipt/assessment roles.
 
 - 2026-12-29 ICT: Research owner Kanutsanan Pongpanna; R18 28 exact artifacts across 11 repos; paired volume and asynchronous evidence boundaries; owner-led CFF.
+
+- [R84 monastic orders and group receipt scope](LM-HIST-REL-R84.md): four primary documents, conditional monetary vector and edition alternatives.

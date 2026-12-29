@@ -200,3 +200,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R83 repeated numerical words and sealed demand](LM-HIST-REL-R83.md): five primary documents, distinct receipt/assessment roles.
 
 - [Cross-project integration R18](integration/CROSS_PROJECT_INTEGRATION_R18.md) — 28 exact artifacts and paired-event volume bounds.
+
+- [R84 monastic orders and group receipt scope](LM-HIST-REL-R84.md): four primary documents, conditional monetary vector and edition alternatives.

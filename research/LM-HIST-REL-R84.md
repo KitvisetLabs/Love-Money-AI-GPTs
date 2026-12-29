@@ -1,0 +1,14 @@
+# LM HIST REL R84: monastic administrative orders and group receipt scope
+
+- [BAWIT6 TM 118060](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/118/118060.xml) — DDbDP contributors, edition in TEI; HEID483 A. Delattre CdÉ97 (2022)299 lemma; DDbDP TEI CC BY 3.0 exact URI; original analysis.
+- [BAWIT10 TM 118063](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/118/118063.xml) — DDbDP contributors, edition in TEI; HEID483 A. Delattre CdÉ97 (2022)299 lemma; DDbDP TEI CC BY 3.0 exact URI; original analysis.
+- [LOND1750 TM 38853](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/38/38853.xml) — DDbDP contributors, edition in TEI; HEID483 A. Delattre CdÉ97 (2022)299 lemma; DDbDP TEI CC BY 3.0 exact URI; original analysis.
+- [HEID483 TM 957766](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/957/957766.xml) — DDbDP contributors, edition in TEI; HEID483 A. Delattre CdÉ97 (2022)299 lemma; DDbDP TEI CC BY 3.0 exact URI; original analysis.
+
+BAWIT6 (8th c. catalogue context) lines3–7: written andrismos and entagion, request/order associated with Anoup and children, Hathyr14 indiction11. No amount or actual issued receipt in this text. BAWIT10 lines1–5: written negative injunction in tax context directed to brothers and concerning Abraham; damaged words, Mecheir17 indiction13. Do not equate an order with an executed exemption, or missing amount with zero. Both are limited evidence of monastic documentary agency, not spiritual authority.
+
+LOND1750 line2 gives 12 names, 7 solidi and8 carats (digit7 unclear). Hypothetical equal division yields vector (7/12 solidus, 2/3 carat) per name **only** under equal allocation, not shown. Lines5,8 repeat amounts in word/numeral pairs 5 solidi16 carats and2 solidi17½ carats, but no proof both are subdivisions of first group; no summing across roles or individual burden reconstruction. Notary issuance and written assent separate from independent settlement.
+
+HEID483 lines5–8 records andrismos in context, revised Delattre lemma uses year wording where older reading has public-tax term. Preserve edition alternative and tenth indiction; stated one holokottinos and one tremissis partly restored, no forced conversion or definitive competing category. Priest and co-writer roles documented, no general causal economic ranking.
+
+Abhidhamma method: compare explicit negation, absent amount and actual outcome independently; LM028 scope equations and LM029 symbolic ceiling remain limited hypotheses. Eight lanes in [dataset](datasets/LM-HIST-REL-R84.json); verify via `python3 research/verify_research_register.py`. Next independently dated receipt with explicit aggregate boundary and no conflation of authorizations.
