@@ -7,4 +7,4 @@ undefined
 - [R108 Scribe and administrative accounts](LM-HIST-REL-R108.md): discrepancy, matched order subtotal and clerical lacuna.
 
 ## 2026-12-30 ICT R32
-- [Cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R32.md): 25 exact source artifacts and four review slices; source endpoint and acceptance constraints remain. Research open.
+- [Cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R32.md): 29 exact source artifacts and four review slices; source endpoint and acceptance constraints remain. Research open.

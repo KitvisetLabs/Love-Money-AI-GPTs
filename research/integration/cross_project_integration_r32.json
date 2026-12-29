@@ -154,6 +154,30 @@
       "sha": "5e0eebef73078e4385126a2029bf9a0bc899e1f3",
       "path": "RESEARCH_METHOD/LKL_WP05_R111_VEDANATTIKA_IMMEDIATE_CONDITION.md",
       "blob": "332034ac7b22d2e303b6d31ce6aee3c273ace62b"
+    },
+    {
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "70c247036d86b111acf036cfa1cdaf5040137fb5",
+      "path": "benchmarks/results/qgr-exp05-archive-gate-cost-2026-12-30.json",
+      "blob": "8e653482000cda41bf77e6c19e96ccb89c62af04"
+    },
+    {
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "70c247036d86b111acf036cfa1cdaf5040137fb5",
+      "path": "benchmarks/results/qgr-exp05-archive-pin-provenance-2026-12-30.json",
+      "blob": "ad3306c58b2f4b56f871952a4affdfe789f7321c"
+    },
+    {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "3f5c1243ff52d56b9247166482cc0d5615720ce5",
+      "path": "docs/mobile-ai-super-app/prototypes/gguf-atomic-release-register-v1/validation-result.json",
+      "blob": "eabacf3470be28f1a42de410b560be843fc389b7"
+    },
+    {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "3f5c1243ff52d56b9247166482cc0d5615720ce5",
+      "path": "docs/mobile-ai-super-app/prototypes/gguf-release-permission-transaction-v1/validation-result.json",
+      "blob": "c64c1aca82f86f4412752ebc6d8d61ccc9d790a2"
     }
   ],
   "groups": [
@@ -180,7 +204,11 @@
         14,
         15,
         18,
-        20
+        20,
+        25,
+        26,
+        27,
+        28
       ],
       "finding": "UQ archived exact Git blob verification and cost contrast on matched host route; Kit release/register and single-use permission atomic transactions; AISU versioned review receipt separate terminal floor; LiMeiHua exact V1/V2 scope and later generation. No authenticated signer, production permission, native system or real funds."
     },
@@ -310,5 +338,82 @@
     "actual_qualified_water": null,
     "actual_annual_output": null
   },
-  "scope": "Historical civilian aggregate only; no direct inference of potable water, native compute, actual funds, causal/exclusive peace, physical efficacy, spiritual mechanism, personal predictions or engineering."
+  "scope": "Historical civilian aggregate only; no direct inference of potable water, native compute, actual funds, causal/exclusive peace, physical efficacy, spiritual mechanism, personal predictions or engineering.",
+  "actual_host_gate_results": [
+    {
+      "shape": "mixed-quarter",
+      "pressure": 0,
+      "archive_read_bytes": 3010,
+      "archive_median_ns": 4739650,
+      "literal_median_ns": 4701424,
+      "delta_ns": 38226,
+      "same_output_and_receipt": true
+    },
+    {
+      "shape": "mixed-quarter",
+      "pressure": 262144,
+      "archive_read_bytes": 3010,
+      "archive_median_ns": 4737447,
+      "literal_median_ns": 4682315,
+      "delta_ns": 55132,
+      "same_output_and_receipt": true
+    },
+    {
+      "shape": "dense-alternating",
+      "pressure": 0,
+      "archive_read_bytes": 3010,
+      "archive_median_ns": 8170778,
+      "literal_median_ns": 8050068,
+      "delta_ns": 120710,
+      "same_output_and_receipt": true
+    },
+    {
+      "shape": "dense-alternating",
+      "pressure": 262144,
+      "archive_read_bytes": 3010,
+      "archive_median_ns": 8086112,
+      "literal_median_ns": 8041025,
+      "delta_ns": 45087,
+      "same_output_and_receipt": true
+    }
+  ],
+  "actual_host_permission_rows": [
+    {
+      "mode": "good",
+      "released": true,
+      "token_consumed": true,
+      "replay_denied": true
+    },
+    {
+      "mode": "revoked",
+      "released": false,
+      "token_consumed": false,
+      "replay_denied": true
+    },
+    {
+      "mode": "wrong-token",
+      "released": false,
+      "token_consumed": false,
+      "replay_denied": true
+    },
+    {
+      "mode": "unknown",
+      "released": false,
+      "token_consumed": false,
+      "replay_denied": true
+    },
+    {
+      "mode": "live",
+      "released": false,
+      "token_consumed": false,
+      "replay_denied": true
+    },
+    {
+      "mode": "stale",
+      "released": false,
+      "token_consumed": false,
+      "replay_denied": true
+    }
+  ],
+  "actual_host_limit": "actual ordinary host synthetic ledger/benchmark, cache uncontrolled; no real permission, rights, QPU, native or network evidence"
 }

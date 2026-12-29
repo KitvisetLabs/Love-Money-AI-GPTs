@@ -100,4 +100,4 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 
 - [R31 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R31.md) — 25 exact pins, four bounded reviews and direct 1893 witness root/tail divergence.
 
-- [R32 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R32.md) — 25 exact pins, four bounded reviews, second direct 1893 witness and unequal fixed expense sensitivity.
+- [R32 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R32.md) — 29 exact pins, four bounded reviews, second direct 1893 witness and unequal fixed expense sensitivity.
