@@ -162,3 +162,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [Cross-project integration R11](integration/CROSS_PROJECT_INTEGRATION_R11.md) — 26 exact artifacts, distinct project stages and shared-capacity non-duplication.
 
 - [R71 tax receipts and religious intermediaries](LM-HIST-REL-R71.md): five exact primary XMLs, signed adjustment and intermediary scope, all lanes.
+
+- [R72 Aphrodite village receipts](LM-HIST-REL-R72.md): four exact originals, repeated total and date discrepancy; all eight lanes.

@@ -1356,6 +1356,31 @@ def verify_r71():
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R71: five tax/allowance receipt XMLs, signed gold adjustments and repeated text safeguards.")
 
+def verify_r72():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R72.json").read_text(encoding="utf-8")); m=p["model"]; a=m["a"]; b=m["b"]; c=m["c"]; d=m["d"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert sum(a["parts"])==a["total"]==114 and a["carats"]==18 and a["total_mentions"]==3 and a["unreadable_item"] is None
+    assert b["levy_indiction"]==4 and b["document_indiction"]==3 and b["calendar_resolution"] is None and b["carats"]==-4
+    assert c["solidi"]==36 and d["solidi"]==100 and a["levy_indiction"]!=c["levy_indiction"]!=d["levy_indiction"] and d["installment"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R72: four Aphrodite public records, component/total distinction and unresolved indiction discrepancy.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -1427,3 +1452,4 @@ if __name__=="__main__":
     verify_r69()
     verify_r70()
     verify_r71()
+    verify_r72()
