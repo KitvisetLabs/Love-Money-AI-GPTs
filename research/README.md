@@ -71,3 +71,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R35 Persepolis regional commodity exchange and ceremony contexts](LM-HIST-REL-R35.md): four cases, same-year counterexample, unknown sheep count branches, eight lanes.
 
 - [R36 Persepolis exchanges and nominal wage medium](LM-HIST-REL-R36.md): erasure fixture, conditional cross-time silver rates, alternatives; eight lanes.
+
+- [R37 treasury wage group and mixed media](LM-HIST-REL-R37.md): five reconciled cases, distinct periods, extraction alternative; eight lanes.

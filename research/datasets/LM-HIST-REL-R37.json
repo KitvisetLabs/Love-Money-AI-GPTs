@@ -1,0 +1,336 @@
+{
+  "packet": "LM-HIST-REL-R37",
+  "input": "3e7d94a55c9438d7545dd3b5d78312215d2113cd",
+  "sources": [
+    {
+      "id": "PT17",
+      "url": "https://isac.uchicago.edu/sites/default/files/uploads/shared/docs/oip65.pdf#page=132",
+      "creator": "George G. Cameron, Oriental Institute, University of Chicago",
+      "version": "Persepolis Treasury Tablets OIP65 (1948), DOI 10.83354/fc1m-y987, PT17 pp113–114",
+      "rights": "CC BY-NC-ND 4.0 publisher; factual numbers/independent arithmetic only; no translated text or image reproduction."
+    },
+    {
+      "id": "PT18",
+      "url": "https://isac.uchicago.edu/sites/default/files/uploads/shared/docs/oip65.pdf#page=133",
+      "creator": "George G. Cameron, Oriental Institute, University of Chicago",
+      "version": "Persepolis Treasury Tablets OIP65 (1948), DOI 10.83354/fc1m-y987, PT18 pp115–116",
+      "rights": "CC BY-NC-ND 4.0 publisher; factual numbers/independent arithmetic only; no translated text or image reproduction."
+    },
+    {
+      "id": "PT33_34",
+      "url": "https://isac.uchicago.edu/sites/default/files/uploads/shared/docs/oip65.pdf#page=156",
+      "creator": "George G. Cameron, Oriental Institute, University of Chicago",
+      "version": "Persepolis Treasury Tablets OIP65 (1948), DOI 10.83354/fc1m-y987, PT33–34 pp138–139",
+      "rights": "CC BY-NC-ND 4.0 publisher; factual numbers/independent arithmetic only; no translated text or image reproduction."
+    },
+    {
+      "id": "PT35",
+      "url": "https://isac.uchicago.edu/sites/default/files/uploads/shared/docs/oip65.pdf#page=157",
+      "creator": "George G. Cameron, Oriental Institute, University of Chicago",
+      "version": "Persepolis Treasury Tablets OIP65 (1948), DOI 10.83354/fc1m-y987, PT35 pp139–140",
+      "rights": "CC BY-NC-ND 4.0 publisher; factual numbers/independent arithmetic only; no translated text or image reproduction."
+    }
+  ],
+  "rows": [
+    {
+      "id": "R37-1",
+      "source": "PT17",
+      "locator": "lines1–18, contents/date",
+      "claim": "34 woodwork laborers, Xerxes year4 third/fourth months, 5 karsha9 shekels nominal, sheep medium3 shekels each; reported receipt not independent.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R37-2",
+      "source": "PT17",
+      "locator": "lines12–18, computations",
+      "claim": "10×1.5 +10×.75 +14×.5 =29.5 per month; two months59; editor says 17/20 same number/jobs but different months.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R37-3",
+      "source": "PT18",
+      "locator": "lines1–29, contents",
+      "claim": "239 workers associated with doors, fourth-year four months, 88 karsha5 shekels nominal, sheep substitution at3 by edict; receipt/accounting and sealed order referenced.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R37-4",
+      "source": "PT18",
+      "locator": "lines17–23",
+      "claim": "75×1.5 +107×.75 +57×.5=221.25 per month; ×4=885; count239.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R37-5",
+      "source": "PT33_34",
+      "locator": "PT33 lines1–18, contents",
+      "claim": "Seven artisans, 4.5 shekels, two-thirds substitute sheep; year18 late month unspecified intercalation; exact group rates 3×1 +1×.5 +3×1/3.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R37-6",
+      "source": "PT33_34",
+      "locator": "PT34 lines1–17",
+      "claim": "Year19 eighth month, seven artisans, 4 shekels, two-thirds wine. Group 4×2/3 +2×.5 +1×1/3.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R37-7",
+      "source": "PT35",
+      "locator": "PT35 lines1–17, contents/date",
+      "claim": "Same seven group counts and total4 in next month, near-duplicate different period, last line erasure; presumption remaining one-third cash uncertain.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R37-8",
+      "source": "PT35",
+      "locator": "p140 joint computation table digital presentation",
+      "claim": "Digitized calculation table displays first/second per-person rate as 1/3 vs text 2/3 and 1/2 respectively, row totals 2;40 and 1. Body-based arithmetic reconciles; image verification unavailable, preserve extraction discrepancy.",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "cases": [
+      {
+        "id": "PT17",
+        "groups": [
+          [
+            10,
+            3,
+            2
+          ],
+          [
+            10,
+            3,
+            4
+          ],
+          [
+            14,
+            1,
+            2
+          ]
+        ],
+        "workers": 34,
+        "months": 2,
+        "total": [
+          59,
+          1
+        ],
+        "medium": "sheep"
+      },
+      {
+        "id": "PT18",
+        "groups": [
+          [
+            75,
+            3,
+            2
+          ],
+          [
+            107,
+            3,
+            4
+          ],
+          [
+            57,
+            1,
+            2
+          ]
+        ],
+        "workers": 239,
+        "months": 4,
+        "total": [
+          885,
+          1
+        ],
+        "medium": "sheep"
+      },
+      {
+        "id": "PT33",
+        "groups": [
+          [
+            3,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            2
+          ],
+          [
+            3,
+            1,
+            3
+          ]
+        ],
+        "workers": 7,
+        "months": 1,
+        "total": [
+          9,
+          2
+        ],
+        "medium": "two-thirds sheep"
+      },
+      {
+        "id": "PT34",
+        "groups": [
+          [
+            4,
+            2,
+            3
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            3
+          ]
+        ],
+        "workers": 7,
+        "months": 1,
+        "total": [
+          4,
+          1
+        ],
+        "medium": "two-thirds wine"
+      },
+      {
+        "id": "PT35",
+        "groups": [
+          [
+            4,
+            2,
+            3
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            1,
+            1,
+            3
+          ]
+        ],
+        "workers": 7,
+        "months": 1,
+        "total": [
+          4,
+          1
+        ],
+        "medium": "two-thirds wine"
+      }
+    ],
+    "pt33_in_kind_equivalent": [
+      3,
+      1
+    ],
+    "pt33_remaining_value": [
+      3,
+      2
+    ],
+    "pt34_35_in_kind_equivalent": [
+      8,
+      3
+    ],
+    "pt34_35_remaining_value": [
+      4,
+      3
+    ],
+    "table_display_alternative": [
+      [
+        4,
+        1,
+        3
+      ],
+      [
+        2,
+        1,
+        3
+      ],
+      [
+        1,
+        1,
+        3
+      ]
+    ],
+    "table_display_alternative_sum": [
+      7,
+      3
+    ],
+    "body_rate_sum": [
+      4,
+      1
+    ],
+    "table_image_verified": false,
+    "actual_cash_or_in_kind_distribution": null,
+    "actual_distinct_worker_population": null,
+    "pt34_35_same_worker_group_editor_claim": true,
+    "pt34_35_different_periods": true
+  },
+  "method": {
+    "primary": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb8_root-pli-ms.json",
+    "locators": [
+      "vb8:1.2",
+      "vb8:8.8",
+      "vb8:14.7",
+      "vb8:16.7"
+    ],
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara",
+    "rights": "Pinned LICENSE.md CC0 supported translations, separate rights; locators only.",
+    "analogy": [
+      "Check group rates against subtotals, model alternate extraction separate",
+      "Same headcount across distinct periods not independent population",
+      "Nominal equivalent and medium distinct; unknown balance not cash proof"
+    ]
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_TREASURY_WAGE_RECONCILIATION",
+      "next_action": "Compare exact tablet images and date witnesses"
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_TREASURY_WAGE_RECONCILIATION",
+      "next_action": "Study edict, treasury, receipt scope and accounting offices"
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_TREASURY_WAGE_RECONCILIATION",
+      "next_action": "Compare worker group numbers/rates without assuming individual identities"
+    },
+    {
+      "id": "LM-REL",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Investigate religious allocation vs wage documents separately; no efficacy inference"
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_TREASURY_WAGE_RECONCILIATION",
+      "next_action": "Verify fraction alternatives and medium split, no market quote"
+    },
+    {
+      "id": "LM-AI",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Preserve OCR/edition/body discrepancy and uncertain receipt"
+    },
+    {
+      "id": "LM-ATH",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "No spiritual coercion or ranking inference"
+    },
+    {
+      "id": "LM-FUT",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Separate modern wage law and labor data"
+    }
+  ],
+  "limits": "Nominal warrant/accounts not independently verified receipts or compensation. Actual cash/in-kind counts, unique worker population and table image unresolved."
+}

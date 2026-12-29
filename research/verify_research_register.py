@@ -632,6 +632,27 @@ def verify_r36():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("R36: 5 source locators, 8 observations, exact exchange and wage arithmetic, conditional cross-time valuation; eight lanes.")
 
+def verify_r37():
+    from fractions import Fraction
+    p=json.loads((DATA / "LM-HIST-REL-R37.json").read_text(encoding="utf-8"))
+    assert len({r["id"] for r in p["sources"]})==4 and len({r["id"] for r in p["rows"]})==8
+    assert {r["source"] for r in p["rows"]}=={r["id"] for r in p["sources"]}
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"])
+    m=p["model"]
+    assert len(m["cases"])==5
+    for c in m["cases"]:
+        assert sum(g[0] for g in c["groups"])==c["workers"]
+        assert sum(g[0]*Fraction(g[1],g[2]) for g in c["groups"])*c["months"]==Fraction(*c["total"])
+    assert Fraction(9,2)*Fraction(2,3)==Fraction(*m["pt33_in_kind_equivalent"])==3
+    assert Fraction(9,2)-3==Fraction(*m["pt33_remaining_value"])
+    assert 4*Fraction(2,3)==Fraction(*m["pt34_35_in_kind_equivalent"])
+    assert 4-Fraction(8,3)==Fraction(*m["pt34_35_remaining_value"])
+    assert sum(g[0]*Fraction(g[1],g[2]) for g in m["table_display_alternative"])==Fraction(*m["table_display_alternative_sum"])==Fraction(7,3)!=Fraction(*m["body_rate_sum"])==4
+    assert not m["table_image_verified"] and m["pt34_35_same_worker_group_editor_claim"] and m["pt34_35_different_periods"]
+    assert m["actual_cash_or_in_kind_distribution"] is None and m["actual_distinct_worker_population"] is None
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("R37: 5 wage cases, 8 observations, precise group reconciliation, mixed media and digital table alternative; eight lanes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -669,3 +690,4 @@ if __name__=="__main__":
     verify_r34()
     verify_r35()
     verify_r36()
+    verify_r37()
