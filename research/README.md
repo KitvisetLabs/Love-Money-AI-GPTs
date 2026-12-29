@@ -172,3 +172,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R74 Aphrodito grain accounts](LM-HIST-REL-R74.md): exact local conversion and unresolved discrepancy; all eight lanes.
 
 - [Cross-project integration R13](integration/CROSS_PROJECT_INTEGRATION_R13.md) — 28 exact artifacts and rounding/accepted-output controls.
+
+- [R75 shipping load versus endpoint receipts](LM-HIST-REL-R75.md): exact four XMLs; religious/social roles and independent arrival scope; all lanes.

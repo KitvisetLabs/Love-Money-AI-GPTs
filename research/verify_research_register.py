@@ -1432,6 +1432,30 @@ def verify_r74():
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R74: local grain conversion, exact remainder and conditional discrepancy; full receipt with missing quantity.")
 
+def verify_r75():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R75.json").read_text(encoding="utf-8")); m=p["model"]; a=m["g"]; b=m["b"]; c=m["m"]; d=m["n"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert a["loaded"]==a["repeat"]==25 and a["freight_amount"] is None and F(*b["loaded"])==F(15,2) and b["occurrences"]==3 and b["freight_amount"] is None
+    assert c["loaded"] is None and c["endpoint_receipt"] is None and d["loaded"]==d["repeat"]==d["promised_delivery"]==618 and d["arrival_receipt"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R75: four shipping XMLs, loading versus promised endpoint receipts, no cargo arrival asserted.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -1506,3 +1530,4 @@ if __name__=="__main__":
     verify_r72()
     verify_r73()
     verify_r74()
+    verify_r75()
