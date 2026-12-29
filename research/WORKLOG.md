@@ -174,3 +174,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [R73 monastery grain and wages](LM-HIST-REL-R73.md): exact primary fractions and edition correction, all eight lanes.
 
 - [R74 Aphrodito grain accounts](LM-HIST-REL-R74.md): exact local conversion and unresolved discrepancy; all eight lanes.
+
+- 2026-12-29 ICT: Research owner Kanutsanan Pongpanna; R13, 28 exact artifacts across 11 repositories, printed rounding and conditional accepted-cost sensitivity.

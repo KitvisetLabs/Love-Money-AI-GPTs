@@ -56,3 +56,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [Cross-project integration R11](research/integration/CROSS_PROJECT_INTEGRATION_R11.md): conditional shared-capacity and independently current evidence.
 
 - [Cross-project integration R12](research/integration/CROSS_PROJECT_INTEGRATION_R12.md): aggregate-event nonidentification and separate evidence chains.
+
+- [Cross-project integration R13](research/integration/CROSS_PROJECT_INTEGRATION_R13.md): denominator intervals and noncompensatory evidence.
