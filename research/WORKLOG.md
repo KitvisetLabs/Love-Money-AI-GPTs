@@ -124,3 +124,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - 2026-12-29 ICT 19:40: Research owner Kanutsanan Pongpanna; R04 integrates all eleven projects and records new commit trailer policy and verified active head snapshot.
 
 - [R57 pinned Ptolemaic date and market branch](LM-HIST-REL-R57.md): four primary XML hashes, current/older due-day and same-artifact distinctions, all lanes.
+
+- [R58 pinned installment and prior cancellation scope](LM-HIST-REL-R58.md): three exact XML hashes, 180/300 current principal and distinct past agreements, 124/24 discrepancy, all lanes.

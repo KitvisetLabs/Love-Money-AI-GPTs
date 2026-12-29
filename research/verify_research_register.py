@@ -1002,6 +1002,31 @@ def verify_r57():
     assert all(v is None for x in (a,b,c,d,m) for k,v in x.items() if k.startswith("actual_")) and len({r["id"] for r in p["lane_status"]})==8
     print("R57: four exact TEI hashes, due date 1/30, market branch, same-artifact and certainty distinctions.")
 
+
+def verify_r58():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    p=json.loads((DATA / "LM-HIST-REL-R58.json").read_text(encoding="utf-8")); m=p["model"]; a=m["bgu1156"]; b=m["bgu1053"]; c=m["alex"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    for x in (a,b): assert x["current_principal"]//x["daily"]==x["required_payment_count"]==x["months"]*x["conditional_days_per_month"]
+    assert sum(b["prior_contracts"])==b["claimed_prior_total"]==240 and b["current_principal"]+b["claimed_prior_total"]==b["naive_pooling"]==540
+    assert c["encoded_amounts"].count(124)==3 and c["encoded_amounts"].count(24)==1 and c["dominant_amount"]-c["discrepant_amount"]==c["conditional_difference"]==100
+    assert all(v is None for x in (a,b,c,m) for k,v in x.items() if k.startswith("actual_")) and all(x["actual_independent_settlement"] is None for x in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R58: three TEI checks, installment schedule, prior cancellation scope and 124/24 discrepancy.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -1059,3 +1084,4 @@ if __name__=="__main__":
     verify_r55()
     verify_r56()
     verify_r57()
+    verify_r58()

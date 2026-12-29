@@ -120,3 +120,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [Cross-project integration R04](integration/CROSS_PROJECT_INTEGRATION_R04.md) — 15 exact source artifacts; owner attribution audit and five compatible extensions.
 
 - [R57 pinned Ptolemaic date and market branch](LM-HIST-REL-R57.md): four primary XML hashes, current/older due-day and same-artifact distinctions, all lanes.
+
+- [R58 pinned installment and prior cancellation scope](LM-HIST-REL-R58.md): three exact XML hashes, 180/300 current principal and distinct past agreements, 124/24 discrepancy, all lanes.

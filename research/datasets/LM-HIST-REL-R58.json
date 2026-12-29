@@ -1,0 +1,209 @@
+{
+  "packet": "LM-HIST-REL-R58",
+  "input": "787b0afa66a5fe06d35e2479b3492b0023140ee4",
+  "sources": [
+    {
+      "id": "BGU1156",
+      "tm": 18606,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/18/18606.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/18/18606.xml",
+      "blob": "530f8064f3b29ec73506b70c8498490996fd35f0",
+      "creator": "Duke Databank of Documentary Papyri contributors, Duke Collaboratory for Classics Computing",
+      "version": "BGU4 1156 recto (1912)",
+      "rights": "DDbDP CC BY 3.0 explicit XML header; no translations/images copied"
+    },
+    {
+      "id": "BGU1053",
+      "tm": 18497,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/18/18497.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/18/18497.xml",
+      "blob": "ff04a623c3e6bbfe4cdefa5dc92d4298055511fe",
+      "creator": "Duke Databank of Documentary Papyri contributors, Duke Collaboratory for Classics Computing",
+      "version": "BGU4 1053 (1912), current TEI includes ZPE199 (2016)144–154 edition",
+      "rights": "DDbDP CC BY 3.0 explicit XML header; no translations/images copied"
+    },
+    {
+      "id": "ALEX7",
+      "tm": 10072,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/10/10072.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/10/10072.xml",
+      "blob": "49229f1d3d3b2ccd27e0342ec51df55bd267c836",
+      "creator": "Duke Databank of Documentary Papyri contributors, Duke Collaboratory for Classics Computing",
+      "version": "P.Alex7 (1964)",
+      "rights": "DDbDP CC BY 3.0 explicit XML header; no translations/images copied"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "BGU1156",
+      "tokens": [
+        "<num value=\"180\"/>",
+        "<num value=\"6\"/>",
+        "<num value=\"1\"/>",
+        "<num value=\"120\"/>",
+        "εἶναι ἄ<supplied reason=\"lost\">κυ</supplied>ρον",
+        "Κάστορος"
+      ],
+      "counts": {
+        "<num value=\"180\"/>": 3,
+        "<num value=\"120\"/>": 2
+      }
+    },
+    {
+      "source": "BGU1053",
+      "tokens": [
+        "<num value=\"300\">τ</num>",
+        "<num value=\"10\">ι</num>",
+        "<num value=\"1\">μίαν</num>",
+        "<num value=\"120\">ρκ</num>",
+        "<num value=\"240\">σ",
+        "<num value=\"300\">τριακοσίων</num>",
+        "<reg cert=\"low\">μέρος </reg>",
+        "<unclear>Συ</unclear>"
+      ]
+    },
+    {
+      "source": "ALEX7",
+      "tokens": [
+        "<num value=\"124\"/>",
+        "<num value=\"24\"/>",
+        "τῇ μνᾷ",
+        "<handShift new=\"m3\"/>"
+      ],
+      "counts": {
+        "<num value=\"124\"/>": 3,
+        "<num value=\"24\"/>": 1
+      }
+    }
+  ],
+  "rows": [
+    {
+      "source": "BGU1156",
+      "locator": "8–16,28–36",
+      "observation": "Stated 180 Ptolemaic silver drachmas, daily one six months, earlier 120 agreement declared void; damaged rationale, no evidence previous payment.",
+      "id": "R58-1",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "BGU1053",
+      "locator": "col i 14–47, col ii 13–25",
+      "observation": "Stated 300 current loan via Kastor bank, one daily ten months, two previous120 agreements expressly claimed paid240 in person and to be voided; not additional current principal.",
+      "id": "R58-2",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "BGU1053",
+      "locator": "col i48–56 and col ii2–13",
+      "observation": "Shop and asserted restriction on recourse to protective statuses, one religious wording low certainty; no legal effect verified, no modern enforcement guidance.",
+      "id": "R58-3",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "ALEX7",
+      "locator": "10–13,25–30",
+      "observation": "Three XML numbers124 versus fourth24 in separate subscription partly supplied; do not sum as four loans, discrepancy to confirm physically.",
+      "id": "R58-4",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "bgu1156": {
+      "current_principal": 180,
+      "months": 6,
+      "daily": 1,
+      "required_payment_count": 180,
+      "conditional_days_per_month": 30,
+      "prior_agreement": 120,
+      "prior_void_claim": true,
+      "actual_prior_payment": null,
+      "actual_current_payment": null
+    },
+    "bgu1053": {
+      "current_principal": 300,
+      "months": 10,
+      "daily": 1,
+      "required_payment_count": 300,
+      "conditional_days_per_month": 30,
+      "prior_contracts": [
+        120,
+        120
+      ],
+      "claimed_prior_total": 240,
+      "claimed_paid_in_person": true,
+      "naive_pooling": 540,
+      "actual_prior_payment": null,
+      "actual_current_payment": null,
+      "actual_legal_recourse": null
+    },
+    "alex": {
+      "encoded_amounts": [
+        124,
+        124,
+        124,
+        24
+      ],
+      "dominant_amount": 124,
+      "discrepant_amount": 24,
+      "conditional_difference": 100,
+      "actual_principal": null,
+      "actual_repayment": null
+    },
+    "actual_same_transaction": null
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_INSTALLMENT_PRIOR_CANCELLATION_SCOPE",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Seek independent canceled agreements and physical amount reading; no actual status presumed."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_INSTALLMENT_PRIOR_CANCELLATION_SCOPE",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Seek independent canceled agreements and physical amount reading; no actual status presumed."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_INSTALLMENT_PRIOR_CANCELLATION_SCOPE",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Seek independent canceled agreements and physical amount reading; no actual status presumed."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_INSTALLMENT_PRIOR_CANCELLATION_SCOPE",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Seek independent canceled agreements and physical amount reading; no actual status presumed."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_INSTALLMENT_PRIOR_CANCELLATION_SCOPE",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Seek independent canceled agreements and physical amount reading; no actual status presumed."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_INSTALLMENT_PRIOR_CANCELLATION_SCOPE",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Seek independent canceled agreements and physical amount reading; no actual status presumed."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_INSTALLMENT_PRIOR_CANCELLATION_SCOPE",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Seek independent canceled agreements and physical amount reading; no actual status presumed."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_INSTALLMENT_PRIOR_CANCELLATION_SCOPE",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Seek independent canceled agreements and physical amount reading; no actual status presumed."
+    }
+  ],
+  "limits": [
+    "Historical coercion described without enforcement methods",
+    "Loan claim, cancellation wording and independent settlement not equivalent",
+    "Low-cert religious word no faith or sacred authority claim",
+    "LM027 hold R01–04 preserved"
+  ]
+}
