@@ -1,0 +1,244 @@
+{
+  "packet": "LM-HIST-REL-R98",
+  "input": "d7df618545fede912332851ed95ef21b3cd8d9ba",
+  "sources": [
+    {
+      "id": "GRENF33",
+      "tm": 114,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/0/114.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/0/114.xml",
+      "blob": "ac9023823c0ace2331f462b9adbd47a41756cafc",
+      "creator": "DDbDP contributors; specific edition in TEI",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    },
+    {
+      "id": "BGU1194",
+      "tm": 18644,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/18/18644.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/18/18644.xml",
+      "blob": "2f413d5e3d9cfd1ac66c4450960b6f49c67539d2",
+      "creator": "DDbDP contributors; specific edition in TEI",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    },
+    {
+      "id": "ELEPH302",
+      "tm": 29875,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/29/29875.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/29/29875.xml",
+      "blob": "b9f227e477d4b099f8867554c56ed5340db93dae",
+      "creator": "DDbDP contributors; specific edition in TEI",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    },
+    {
+      "id": "ELEPH300",
+      "tm": 24276,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/24/24276.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/24/24276.xml",
+      "blob": "836e7717004dbfa6759794e94015cfb3567ebb6e",
+      "creator": "DDbDP contributors; specific edition in TEI",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "GRENF33",
+      "tokens": [
+        "Σούχου καὶ Ἀφροδίτης",
+        "γῆς σιτοφόρου",
+        "<num value=\"10\"/>",
+        "<num value=\"4\"/>",
+        "<num value=\"5\"/>",
+        "<num value=\"3300\"/>",
+        "ἐπίτιμον",
+        "<num value=\"100\">ρ"
+      ]
+    },
+    {
+      "source": "BGU1194",
+      "tokens": [
+        "διαγρα<ex>φὴ",
+        "ρα<ex>πέζης",
+        "προφήτου καὶ ἐπιστάτου",
+        "τοῦ ἱεροῦ πύργου",
+        "<num value=\"10\">ι",
+        "<num value=\"8\">η",
+        "<num value=\"134\">ρλδ",
+        "ἀλλαγὴ"
+      ]
+    },
+    {
+      "source": "ELEPH302",
+      "tokens": [
+        "προσ<supplied reason=\"lost\">τάτης",
+        "ἐξοδί<supplied reason=\"lost\">ασον</supplied>",
+        "ὑπὲρ μην",
+        "<gap reason=\"lost\" extent=\"unknown\" unit=\"character\"/>"
+      ]
+    },
+    {
+      "source": "ELEPH300",
+      "tokens": [
+        "ἀρχιερέω<ex>ς",
+        "διοικ<ex>ήσεως",
+        "<num value=\"1/2\">",
+        "<num value=\"31\">λα",
+        "<gap reason=\"illegible\" quantity=\"1\" unit=\"character\"/>"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "GRENF33",
+      "id": "R98-1",
+      "scope": {
+        "price_bronze": [
+          2,
+          3300
+        ],
+        "penalty_bronze": [
+          5,
+          0
+        ],
+        "royal_silver": 100,
+        "penalty_triggered": null,
+        "term_choice": [
+          4,
+          5
+        ],
+        "annual_price": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "BGU1194",
+      "id": "R98-2",
+      "scope": {
+        "ten_items": 10,
+        "bronze_talents": 8,
+        "remainder": null,
+        "fee": 134,
+        "unit_price": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "ELEPH302",
+      "id": "R98-3",
+      "scope": {
+        "amount": null,
+        "settled": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "ELEPH300",
+      "id": "R98-4",
+      "scope": {
+        "vector": [
+          2,
+          0.5,
+          1
+        ],
+        "other_amount": null,
+        "role_connection": null
+      },
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "cession": {
+      "price_bronze": [
+        2,
+        3300
+      ],
+      "penalty_bronze": [
+        5,
+        0
+      ],
+      "royal_silver": 100,
+      "penalty_triggered": null,
+      "term_choice": [
+        4,
+        5
+      ],
+      "annual_price": null
+    },
+    "temple_bank": {
+      "ten_items": 10,
+      "bronze_talents": 8,
+      "remainder": null,
+      "fee": 134,
+      "unit_price": null
+    },
+    "order": {
+      "amount": null,
+      "settled": null
+    },
+    "fragment": {
+      "vector": [
+        2,
+        0.5,
+        1
+      ],
+      "other_amount": null,
+      "role_connection": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Seek paired cession and temple revenue ledger."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Distinguish royal contingency from temple management."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Compare share term wording, no identity profiling."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Investigate temple revenue, priestly roles, not faith inference."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Preserve bronze versus silver and damaged denominators."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Encode source gaps; LM027 hold."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "No spiritual efficacy inferred."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Find paired bank, original assessment or receipt."
+    }
+  ],
+  "limits": [
+    "No contemporary payment or enforcement; no bronze/silver conversion or annual rate from uncertain term."
+  ]
+}

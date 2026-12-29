@@ -244,3 +244,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R97 mixed lease obligations](LM-HIST-REL-R97.md): exact multi-unit subtotal and absent land allocation, labor certificate separate.
 
 - [R25 cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R25.md) — source, uncertainty, alternate edition and review slices.
+
+- [R98 temple finance and contingent obligations](LM-HIST-REL-R98.md): cession, bank, order and receipt.
