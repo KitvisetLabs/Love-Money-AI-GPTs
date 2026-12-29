@@ -66,3 +66,8 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [Cross-project integration R16](research/integration/CROSS_PROJECT_INTEGRATION_R16.md): conditional source capacity and independent evidence.
 
 - [Cross-project integration R17](research/integration/CROSS_PROJECT_INTEGRATION_R17.md): joint acceptance and paid-time thresholds.
+
+- [Cross-project integration R18](research/integration/CROSS_PROJECT_INTEGRATION_R18.md): paired-event volume and asynchronous evidence bounds.
+
+## Cite original owner-led research
+Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute original third-party corpus, editions, sources and contributors separately under their original terms. Metadata shape follows [CFF1.2.0](https://github.com/citation-file-format/citation-file-format/blob/396f738fb025b1d8acdb02a56ffc923f95dc8999/schema.json); no new release or DOI.
