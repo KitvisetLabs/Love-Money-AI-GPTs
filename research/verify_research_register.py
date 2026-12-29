@@ -2316,6 +2316,33 @@ def verify_r107():
     assert sum(b["second_parts"])==b["second_subtotal"] and b["alternative_hypothesis"]-b["second_subtotal"]==b["second_printed_remaining"] and b["second_encoded_initial"]-b["second_subtotal"]!=b["second_printed_remaining"] and b["full_reconciliation"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R107: assignments, explicit grain loss subtotal, conversion and unresolved alternative.")
+def verify_r108():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R108.json").read_text(encoding="utf-8")); m=p["model"]; a=m["scribe"]; b=m["order"]; c=m["priest"]; d=m["bawit"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert sum(a["items"])==4365 and sum(a["items"])-a["printed_total"]==100 and a["printed_remaining"]-(a["printed_total"]-a["agent_amount"])==10 and a["actual_balance"] is None
+    assert sum(b["amounts"])==b["printed_subtotal"]==420 and sum(F(*x) for x in b["second"])==F(*b["second_subtotal"]) and b["printed_subtotal"]+F(*b["second_subtotal"])==F(*b["combined"]) and F(*b["second_order"])==558+F(1,2)+F(1,3) and b["repeat_total"] and b["actual_delivery"] is None
+    assert c["other_unit"] is None and c["priest_amount"] is None and c["actual_total"] is None
+    assert F(*d["first_money"])+F(*d["supplied_money"])==sum(F(*x) for x in d["later_remainder"])==F(5,6) and d["same_scope"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R108: discrepancy, matched administrative subtotal, clerical lacuna and fraction without event identity.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -2423,3 +2450,4 @@ if __name__=="__main__":
     verify_r105()
     verify_r106()
     verify_r107()
+    verify_r108()

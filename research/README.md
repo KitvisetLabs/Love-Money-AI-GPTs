@@ -276,3 +276,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R107 Assignment versus loss accounting](LM-HIST-REL-R107.md): explicit and inferred grain amounts, unresolved encoded numeral.
 
 - [R31 integration](integration/CROSS_PROJECT_INTEGRATION_R31.md) — matched acceptance scope and exact witness divergence.
+
+- [R108 Scribe and administrative accounts](LM-HIST-REL-R108.md): discrepancy, matched order subtotal and clerical lacuna.

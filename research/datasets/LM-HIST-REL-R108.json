@@ -1,0 +1,346 @@
+{
+  "packet": "LM-HIST-REL-R108",
+  "input": "f0e476fe0cf7307fdacf9b002949cfd14de3dcb6",
+  "sources": [
+    {
+      "id": "NYU31",
+      "tm": 121977,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/121/121977.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/121/121977.xml",
+      "blob": "7dfe66a6044c677ec7124fd1b18558ba8d64d5eb",
+      "creator": "DDbDP contributors; P.NYU 2 31 (2010)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    },
+    {
+      "id": "BERL2",
+      "tm": 10205,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/10/10205.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/10/10205.xml",
+      "blob": "69c216a1920ad4a1c3d7b76bc2702352661fe0e7",
+      "creator": "DDbDP contributors; P.Berl.Leihg. 1 2 Ro (1932)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    },
+    {
+      "id": "MICH379",
+      "tm": 12181,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/12/12181.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/12/12181.xml",
+      "blob": "c891f7107433459a918d3f4fde1dfbc3e5d6cdbe",
+      "creator": "DDbDP contributors; P.Mich. 6 379 (1944)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    },
+    {
+      "id": "BAWIT29",
+      "tm": 109846,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/109/109846.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/109/109846.xml",
+      "blob": "554a66dd3e5046edf572ed0ca6b9ba77bd08a2c8",
+      "creator": "DDbDP contributors; P.Brux.Bawit 29 (2007)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "NYU31",
+      "tokens": [
+        "<num value=\"2580\">",
+        "<num value=\"800\">",
+        "<num value=\"385\">",
+        "<num value=\"300\">",
+        "<num value=\"4265\">",
+        "<num value=\"1875\">",
+        "<num value=\"2400\">",
+        "<del rend=\"erasure\">512</del>"
+      ],
+      "counts": {
+        "<num value=\"300\">": 2,
+        "<num value=\"800\">": 2
+      }
+    },
+    {
+      "source": "BERL2",
+      "tokens": [
+        "<num value=\"29\">",
+        "<num value=\"160\">",
+        "<num value=\"198\">",
+        "<num value=\"33\">",
+        "<num value=\"420\">",
+        "<num value=\"81\">",
+        "<num value=\"119\">",
+        "<num value=\"200\">",
+        "<num value=\"620\">",
+        "<num value=\"558\">",
+        "<num value=\"5626\">",
+        "<num value=\"10984\"/>",
+        "<num value=\"1/3\" rend=\"tick\">"
+      ],
+      "counts": {
+        "<num value=\"558\">": 2
+      }
+    },
+    {
+      "source": "MICH379",
+      "tokens": [
+        "<num value=\"1\">α</num>",
+        "<gap reason=\"illegible\" quantity=\"3\" unit=\"character\"/><num value=\"2\">β</num>",
+        "πρ<ex>εσβυτέρου</ex>",
+        "<handShift new=\"m2\"/>"
+      ]
+    },
+    {
+      "source": "BAWIT29",
+      "tokens": [
+        "<num value=\"2/3\">",
+        "<num value=\"1/6\" rend=\"tick\"><unclear>",
+        "<num value=\"1/2\">",
+        "<num value=\"1/3\" rend=\"tick\">",
+        "<handShift new=\"m2\"/>",
+        "<supplied reason=\"lost\"><expan>νομ<ex>ίσματος</ex></expan></supplied>"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "NYU31",
+      "id": "R108-1",
+      "scope": {
+        "items": [
+          2580,
+          800,
+          385,
+          300,
+          300
+        ],
+        "printed_total": 4265,
+        "agent_amount": 1875,
+        "printed_remaining": 2400,
+        "erased_text": "512",
+        "actual_balance": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "BERL2",
+      "id": "R108-2",
+      "scope": {
+        "years": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "amounts": [
+          29,
+          160,
+          198,
+          33
+        ],
+        "printed_subtotal": 420,
+        "second": [
+          [
+            325,
+            4
+          ],
+          [
+            477,
+            4
+          ]
+        ],
+        "second_subtotal": [
+          401,
+          2
+        ],
+        "combined": [
+          1241,
+          2
+        ],
+        "second_order": [
+          3353,
+          6
+        ],
+        "repeat_total": true,
+        "actual_delivery": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "MICH379",
+      "id": "R108-3",
+      "scope": {
+        "visible_artabas": 1,
+        "other_number": 2,
+        "other_unit": null,
+        "priest_amount": null,
+        "actual_total": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "BAWIT29",
+      "id": "R108-4",
+      "scope": {
+        "first_money": [
+          2,
+          3
+        ],
+        "supplied_money": [
+          1,
+          6
+        ],
+        "later_remainder": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "same_scope": null
+      },
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "scribe": {
+      "items": [
+        2580,
+        800,
+        385,
+        300,
+        300
+      ],
+      "printed_total": 4265,
+      "agent_amount": 1875,
+      "printed_remaining": 2400,
+      "erased_text": "512",
+      "actual_balance": null
+    },
+    "order": {
+      "years": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "amounts": [
+        29,
+        160,
+        198,
+        33
+      ],
+      "printed_subtotal": 420,
+      "second": [
+        [
+          325,
+          4
+        ],
+        [
+          477,
+          4
+        ]
+      ],
+      "second_subtotal": [
+        401,
+        2
+      ],
+      "combined": [
+        1241,
+        2
+      ],
+      "second_order": [
+        3353,
+        6
+      ],
+      "repeat_total": true,
+      "actual_delivery": null
+    },
+    "priest": {
+      "visible_artabas": 1,
+      "other_number": 2,
+      "other_unit": null,
+      "priest_amount": null,
+      "actual_total": null
+    },
+    "bawit": {
+      "first_money": [
+        2,
+        3
+      ],
+      "supplied_money": [
+        1,
+        6
+      ],
+      "later_remainder": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "same_scope": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Seek documentary commentary for discrepant scribe subtotal."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Compare governor's grain orders against actual receipts."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Distinguish named intermediaries and scribe roles."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Preserve priest-title evidence without inferring religion of payer."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Keep unit and arithmetic discrepancy separate, no emendation."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Preserve deleted and supplied tokens and LM027 hold."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "No moral or supernatural inference."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Locate independent receipt and image for ledger scope."
+    }
+  ],
+  "limits": [
+    "Historical accounting entries; no modern financial decision or moral/spiritual status evidence.",
+    "No inference of individual belief, actual disbursement or full reconciliation."
+  ]
+}

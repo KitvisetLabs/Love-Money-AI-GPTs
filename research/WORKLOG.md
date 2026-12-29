@@ -3,3 +3,5 @@ undefined
 
 ## 2026-12-30 ICT R31
 - [Cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R31.md): 25 exact pins, four review slices, accepted-cost sensitivity and direct 1893 source collation. Research remains open.
+
+- [R108 Scribe and administrative accounts](LM-HIST-REL-R108.md): discrepancy, matched order subtotal and clerical lacuna.
