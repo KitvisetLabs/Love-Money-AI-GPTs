@@ -251,3 +251,6 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [R96 release and grain fraction](LM-HIST-REL-R96.md): documentary attestations and exact local grain arithmetic.
 
 - [R97 mixed lease obligations](LM-HIST-REL-R97.md): exact multi-unit subtotal and absent land allocation, labor certificate separate.
+
+## 2026-12-29 23:10 ICT — R25
+- [Integration](integration/CROSS_PROJECT_INTEGRATION_R25.md): 29 exact artifacts, 4 review slices, conditional energy/material cost uncertainty and alternate Pāli edition.

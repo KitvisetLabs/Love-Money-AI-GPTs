@@ -242,3 +242,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R96 release and grain fraction](LM-HIST-REL-R96.md): documentary attestations and exact local grain arithmetic.
 
 - [R97 mixed lease obligations](LM-HIST-REL-R97.md): exact multi-unit subtotal and absent land allocation, labor certificate separate.
+
+- [R25 cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R25.md) — source, uncertainty, alternate edition and review slices.
