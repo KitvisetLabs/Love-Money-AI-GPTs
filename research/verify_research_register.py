@@ -1965,6 +1965,31 @@ def verify_r94():
     assert d["printed"]==d["face"]==[14,2] and not d["distinct_second_payment"]
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R94: imperial image levy, grouped services, missing fee unit and repeated face total.")
+def verify_r95():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R95.json").read_text(encoding="utf-8")); m=p["model"]; a=m["untyped"]; b=m["installment"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert sum(a["numbers"])==a["conditional_sum"]==230 and a["monetary_unit"] is None and a["full_discharge"] is None
+    assert sum(b["amounts"])==b["conditional_sum"]==16 and b["rate"] is None and b["full_discharge"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R95: untyped installments vs four drachma installments, no implied assessment/rate.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -2059,3 +2084,4 @@ if __name__=="__main__":
     verify_r92()
     verify_r93()
     verify_r94()
+    verify_r95()

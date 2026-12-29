@@ -234,3 +234,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R23 cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R23.md) — reviewable per-round compares and source packets.
 
 - [R94 imperial image levy and grouped fiscal services](LM-HIST-REL-R94.md): local conditional sums and absent allocation.
+
+- [R95 installment qualification](LM-HIST-REL-R95.md): untyped versus denomination-specific conditional totals.

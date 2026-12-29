@@ -1,0 +1,7 @@
+# LM-HIST-REL-R95 — installment qualification
+
+Primary TEI exact pins, DDbDP contributors and named editions (CC BY 3.0 per source): [MICH742 TM42603](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/42/42603.xml); [MUENCH111 TM12461](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/12/12461.xml). Original analysis.
+
+O.Mich. 2 742 (1944), ll1–3: epistatikon, year21, four numbered entries 40,80,60,50 paired with day-like numerals 2,3,4,7 (fourth in sequence day4 reading unclear, abbreviated month). No explicit unit. Conditional arithmetic 230 in untyped units; no currency conversion or full balance. P.Münch. 3 111 (1986), ll1–8: damaged regnal year under Severus Alexander, money-tax collector of Bakchias, syntaximon; four local drachma entries each 4, with one numeral unclear and dates lost. Conditional 16 drachmas if all distinct recorded installments; no tax rate, final assessment or complete discharge. The four printed subtotal numerals correspond to their amounts, not eight payments.
+
+Control: contrast an untyped numeral series with an explicit denomination; only the latter can enter a nominal local monetary total. If a date/amount is restored differently, revise that event only. No current finance/faith/spiritual efficacy inference. All eight lanes in machine-readable handoff; LM027 hold remains. Run research/verify_research_register.py.

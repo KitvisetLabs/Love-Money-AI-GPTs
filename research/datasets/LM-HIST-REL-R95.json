@@ -1,0 +1,168 @@
+{
+  "packet": "LM-HIST-REL-R95",
+  "input": "424b18e94424347882b185a0d9d079e916bdf32a",
+  "sources": [
+    {
+      "id": "MICH742",
+      "tm": 42603,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/42/42603.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/42/42603.xml",
+      "blob": "9e97af01247cde9e7393b7a6df1a3d6b83dccf99",
+      "creator": "DDbDP contributors; specific edition/version in TEI",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0 exact URI; original analysis"
+    },
+    {
+      "id": "MUENCH111",
+      "tm": 12461,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/12/12461.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/12/12461.xml",
+      "blob": "d967dfcc163bec8e3f90289f52fa60fae729bdef",
+      "creator": "DDbDP contributors; specific edition/version in TEI",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0 exact URI; original analysis"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "MICH742",
+      "tokens": [
+        "ἐπ<ex>ιστατικοῦ",
+        "<num value=\"21\">κα",
+        "<num value=\"40\">μ",
+        "<num value=\"80\">π",
+        "<num value=\"60\">ξ",
+        "<num value=\"50\">ν",
+        "<num value=\"4\"><unclear>δ"
+      ]
+    },
+    {
+      "source": "MUENCH111",
+      "tokens": [
+        "<title>P. Münch. 3 111</title>",
+        "Βακχιάδος",
+        "συ<unclear>ντα</unclear>ξ<supplied reason=\"lost\">ί</supplied>μου",
+        "<num value=\"4\"><unclear>δ</unclear></num>",
+        "<gap reason=\"lost\" quantity=\"2\" unit=\"character\"/>"
+      ],
+      "counts": {
+        "<num value=\"4\">": 4
+      }
+    }
+  ],
+  "rows": [
+    {
+      "source": "MICH742",
+      "tax": "epistatikon",
+      "year": 21,
+      "days": [
+        2,
+        3,
+        4,
+        7
+      ],
+      "numbers": [
+        40,
+        80,
+        60,
+        50
+      ],
+      "unit": null,
+      "uncertainty": "day4 unclear; abbreviated month; numbers are not explicitly denomination typed",
+      "id": "R95-1",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "MUENCH111",
+      "tax": "syntaximon",
+      "year": null,
+      "amounts": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "unit": "drachmas",
+      "uncertainty": "regnal year damaged; four subtotal entries, one numeral unclear, later dates damaged",
+      "id": "R95-2",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "untyped": {
+      "numbers": [
+        40,
+        80,
+        60,
+        50
+      ],
+      "conditional_sum": 230,
+      "monetary_unit": null,
+      "full_discharge": null
+    },
+    "installment": {
+      "amounts": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "conditional_sum": 16,
+      "full_discharge": null,
+      "rate": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Check ostracon physical numerals and short month abbreviation."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Find legal assessment basis for syntaximon."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Compare partial receipts without broad taxpayer inference."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Seek distinct religious evidence; no cult assumption from taxes."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Treat untyped amounts as null currency; avoid repeated line total double-counting."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Retain damaged dates and restoration states; LM027 gate."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Do not infer spiritual efficacy from payment."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Find original assessment and complete discharge."
+    }
+  ],
+  "limits": [
+    "No conversion between untyped numbers and drachmas. Conditional face sum not an actual independent settlement or tax rate."
+  ]
+}
