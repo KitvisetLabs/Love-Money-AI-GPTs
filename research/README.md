@@ -284,3 +284,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R109 Promise, receipt and property scope](LM-HIST-REL-R109.md): repeated amounts, clerical title and historical property reference.
 
 - [R33 integration](integration/CROSS_PROJECT_INTEGRATION_R33.md) — later Siam Rath witness, origin/acceptance rounding and actual host controls.
+
+- [R110 Occupational receipt and sacred gate](LM-HIST-REL-R110.md): fiscal category and editorial uncertainty.
