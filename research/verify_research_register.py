@@ -452,6 +452,23 @@ def verify_r25():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("R25: three primary records, eight observations, exact component difference, separate clauses and unresolved variants, eight lanes.")
 
+def verify_r26():
+    from fractions import Fraction
+    p=json.loads((DATA / "LM-HIST-REL-R26.json").read_text(encoding="utf-8"))
+    assert len({r["id"] for r in p["sources"]})==3 and len({r["id"] for r in p["rows"]})==8
+    assert {r["source"] for r in p["rows"]}=={r["id"] for r in p["sources"]}
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"])
+    f=p["free"]; g=p["grain"]; s=p["silver"]
+    assert f["prior_marriage_year_bce"]-f["declaration_year_bce"]==f["conditional_year_label_difference"]==22
+    assert f["release_trigger"]=="declarant_death" and f["actual_release_date"] is None
+    assert f["other_claim_penalty_karsh"]==f["support_refusal_penalty_karsh"]==50
+    assert g["borrowed"]==g["promised"]==[2,3] and g["default_cure_days"]==20
+    assert Fraction(*s["restored_principal_shekels"])*s["hallurs_per_shekel_month"]==s["reported_month_hallurs"]==s["conditional_month_hallurs"]==7
+    assert s["doubling_uncertain"] and s["capitalization_clause"]
+    assert all(x is None for x in (f["actual_fine"],g["actual_repayment"],g["actual_seizure"],s["actual_hallurs_per_shekel"],s["actual_effective_rate"],s["actual_receipt"]))
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("R26: three primary records, eight observations, conditional release, equal grain vectors, restored interest check; eight lanes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -478,3 +495,4 @@ if __name__=="__main__":
     verify_r23()
     verify_r24()
     verify_r25()
+    verify_r26()

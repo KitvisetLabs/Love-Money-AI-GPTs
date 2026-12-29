@@ -49,3 +49,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - R24 (2026-12-29): [linked house gift/sale, dual silver notation and conditional revision](LM-HIST-REL-R24.md); eight observations, excerpt-only limitations, separate event equations, all eight lane handoffs.
 
 - R25 (2026-12-29): [Marriage and separate house gift, conditional restitution vectors](LM-HIST-REL-R25.md); three primary records, eight observations, two date/amount conflicts, eight lane handoffs.
+
+- R26 (2026-12-29): [Conditional freedom, grain ration and silver credit](LM-HIST-REL-R26.md); three primary records, eight observations, exact grain vector and restored interest check, eight lane handoffs.
