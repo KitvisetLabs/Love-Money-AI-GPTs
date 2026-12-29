@@ -614,6 +614,24 @@ def verify_r35():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("R35: five edition locators, eight observations, four exact exchange cases, same-year counterexample and missing quantity branches; eight lanes.")
 
+def verify_r36():
+    from fractions import Fraction
+    p=json.loads((DATA / "LM-HIST-REL-R36.json").read_text(encoding="utf-8"))
+    assert len({r["id"] for r in p["sources"]})==5 and len({r["id"] for r in p["rows"]})==8
+    assert {r["source"] for r in p["rows"]}=={r["id"] for r in p["sources"]}
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"])
+    m=p["model"]; a=m["pt1"]
+    assert all(Fraction(c["grain_bar"],c["wine_marris"])==c["ratio"]==3 for c in m["wine_cases"])
+    assert Fraction(m["wine_cases"][1]["grain_bar"],m["pf275_previous_erasure_candidate"])==Fraction(*m["pf275_previous_erasure_ratio"])==Fraction(3,4)
+    assert m["pf276"]["tarmu_bar"]==m["pf276"]["barley_bar"]==400 and m["pf278"]["grain_bar"]//m["pf278"]["sheep"]==10
+    assert a["karsha"]*a["shekels_per_karsha"]+Fraction(*a["shekels"])==a["months"]*Fraction(*a["monthly_shekels"])==Fraction(*a["total_shekels"])==Fraction(65,2)
+    assert Fraction(a["sheep_value_shekels"],10)==Fraction(*m["conditional_silver_per_bar"]["sheep10"])
+    assert Fraction(a["sheep_value_shekels"],20)==Fraction(*m["conditional_silver_per_bar"]["sheep20"])
+    assert Fraction(a["wine_value_shekels"],3)==Fraction(*m["conditional_silver_per_bar"]["wine3"])
+    assert m["cross_time_equivalence_assumption"] and all(x is None for x in (a["actual_sheep_count"],a["actual_wine_count"],m["pf277"]["barley_bar"],m["pf279"]["wine_marris"],m["actual_earlier_silver_price"],m["actual_animal_quality"],m["actual_market_externality"]))
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("R36: 5 source locators, 8 observations, exact exchange and wage arithmetic, conditional cross-time valuation; eight lanes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -650,3 +668,4 @@ if __name__=="__main__":
     verify_r33()
     verify_r34()
     verify_r35()
+    verify_r36()
