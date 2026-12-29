@@ -47,4 +47,4 @@ undefined
 - [R116 Petition, temple tax and grain fraction apparatus](LM-HIST-REL-R116.md): distinct assertion, receipt and disputed quantity scope.
 
 ## 2026-12-30 ICT — R40
-- 26 exact pins, 11 repos, four bounded reviews; [partial coverage and identity audit](integration/CROSS_PROJECT_INTEGRATION_R40.md).
+- 27 exact pins, 11 repos, four bounded reviews; [partial coverage and identity audit](integration/CROSS_PROJECT_INTEGRATION_R40.md).

@@ -3,7 +3,7 @@ from pathlib import Path
 from fractions import Fraction as F
 from math import ceil
 d=json.loads(Path(__file__).with_name("cross_project_integration_r40.json").read_text(encoding="utf-8"))
-p=d["pins"]; assert d["research_owner"]=="Kanutsanan Pongpanna" and len(p)==26 and len({x["repo"] for x in p})==11
+p=d["pins"]; assert d["research_owner"]=="Kanutsanan Pongpanna" and len(p)==27 and len({x["repo"] for x in p})==11
 assert len({(x["repo"],x["sha"],x["path"]) for x in p})==len(p)
 assert all(re.fullmatch("[0-9a-f]{40}",x["sha"]) and re.fullmatch("[0-9a-f]{40}",x["blob"]) for x in p)
 assert sorted(i for g in d["groups"] for i in g["indices"])==list(range(len(p)))
@@ -28,4 +28,4 @@ for row in h["consume"]:
     if row["mode"] in ("short","unknown"): assert row["actual_read_bytes"]==0
 for row in h["preflight"]:
     assert row["digest_matches"] and row["candidate"]==row["path_identity_same"] and not row["published"]
-print("R40: 26 exact pins, partial coverage bounds, actual host identity controls")
+print("R40: 27 exact pins, partial coverage bounds, actual host identity controls")
