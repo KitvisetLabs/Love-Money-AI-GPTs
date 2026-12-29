@@ -1,0 +1,15 @@
+# LM-HIST-REL-R116: Petition versus receipt, temple treasury and fraction variants
+
+Owner: Kanutsanan Pongpanna. Source-specific conditional analysis, not a proposed finance product.
+
+- DDbDP contributors; P.Enteux. 90 (1931): [TM 3382, pinned TEI](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3382.xml), blob `f19d948df7c868faeded195b92e8df3fe132f793`; DDbDP TEI CC BY 3.0; original analysis.
+- DDbDP contributors; O.Leid. 127 (1980) and SB 10 10340 (1971): [TM 24696, pinned TEI](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/24/24696.xml), blob `dafdccd6261bb4b0870a9b150c3186b0a2fc7553`; DDbDP TEI CC BY 3.0; original analysis.
+- DDbDP contributors; BGU 3 779 (1903): [TM 28087, pinned TEI](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/28/28087.xml), blob `7e38bda149cd0dddad6c2451c4807fe031cce0d1`; DDbDP TEI CC BY 3.0; original analysis.
+- DDbDP contributors; P.Mich. 6 391 (1944), Heilporn editorial reading: [TM 12198, pinned TEI](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/12/12198.xml), blob `554137bb5df5e9d5300cbfdb488acd846b67a442`; DDbDP TEI CC BY 3.0; original analysis.
+
+1. P.Enteux. 90, lines 1–7: petitioner alleges twenty artabas of wheat were not measured out on his behalf and asks royal intervention conditioned on verification. Twenty occurs twice as claimed quantity, not forty. Neither decision nor independent payment outcome follows.
+2. O.Leid. 127, lines 1–5: collectors associated with a temple treasury acknowledge bath tax for regnal year seven. Amount is absent; no temple income total, spiritual inference or claim about personal faith.
+3. BGU 3 779, lines 1–8: monetary-tax collectors, first stated sixteen drachmas then another eight under a marked second hand. Only if linked same-scope nominal additions, 16+8=24 drachmas; the counterexample is separate docket/date. Full account reconciliation remains unknown.
+4. P.Mich. 6 391, lines 10–17: wheat from different land categories, source/editor marks a fraction alternative at line 12 in both amount and restatement: 76+1/2+1/3+1/24. Separate stated quantities 2+1/2 and 4+1/2+1/12. If all non-overlapping in one reporting scope, total 2015/24 artabas; alternate 1/12 gives 84, difference 1/24. Restated fractions not duplicate payment. No actual reconciled balance, price conversion, or generalized rate.
+
+LM-028 event-specific equation means category identity and document scope must precede sums. LM-029 remains conceptual, not evidence of spiritual causality or financial entitlement. Abhidhamma-inspired conditional inquiry asks what observation would revise: a ruling, independent receipt, separate register, or plate/edition confirmation. All eight lanes tracked in dataset; no personal or religious ranking; LM027 corrupt retrieval remains held. Run `python3 research/verify_research_register.py` to verify pinned edition sources and arithmetic.

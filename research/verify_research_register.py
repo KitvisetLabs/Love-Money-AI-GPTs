@@ -2530,6 +2530,34 @@ def verify_r115():
     assert c["explicit_tenth"] and c["tax_drachmas"]*10==c["implied_base_drachmas"]==12000 and c["further_drachmas"]-c["tax_drachmas"]==c["conditional_difference"]==160 and c["conversion_confirmed"] is None and c["extra_scope"] is None and c["actual_payment"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R115: transport restatement, conditional levy sums and land-tax scope.")
+def verify_r116():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R116.json").read_text(encoding="utf-8")); m=p["model"]; a=m["petition"]; b=m["bath"]; c=m["money"]; d=m["grain"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert a["claimed_artabas"]==a["restated_claim"]==20 and a["verified_delivery"] is None and a["adjudication"] is None
+    assert b["temple_treasury_role"] and b["amount"] is None
+    assert c["first"]+c["second"]==c["conditional_total"]==24 and c["second_hand"] and c["account_reconciliation"] is None
+    v=F(d["base"])+sum(map(F,d["fraction_parts"]))+sum(map(F,d["other_parts"])); w=F(d["base"])+sum(map(F,d["alternate_fraction_parts"]))+sum(map(F,d["other_parts"]))
+    assert v==F(d["conditional_sum"]) and w==F(d["alternate_sum"]) and w-v==F(d["difference"]) and d["actual_reconciliation"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R116 petition, temple-tax amount gap, handshift and grain apparatus.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -2645,3 +2673,4 @@ if __name__=="__main__":
     verify_r113()
     verify_r114()
     verify_r115()
+    verify_r116()

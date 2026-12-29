@@ -43,3 +43,5 @@ undefined
 
 ## 2026-12-30 ICT — R39
 - 22 exact pins, 11 repos, four bounded reviews; [source denominator audit](integration/CROSS_PROJECT_INTEGRATION_R39.md).
+
+- [R116 Petition, temple tax and grain fraction apparatus](LM-HIST-REL-R116.md): distinct assertion, receipt and disputed quantity scope.

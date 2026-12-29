@@ -1,0 +1,258 @@
+{
+  "packet": "LM-HIST-REL-R116",
+  "input": "b8fe8bb1af65788909246e191f39a8629dd76083",
+  "sources": [
+    {
+      "id": "petition",
+      "tm": 3382,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3382.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3382.xml",
+      "blob": "f19d948df7c868faeded195b92e8df3fe132f793",
+      "creator": "DDbDP contributors; P.Enteux. 90 (1931)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    },
+    {
+      "id": "bath",
+      "tm": 24696,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/24/24696.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/24/24696.xml",
+      "blob": "dafdccd6261bb4b0870a9b150c3186b0a2fc7553",
+      "creator": "DDbDP contributors; O.Leid. 127 (1980) and SB 10 10340 (1971)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    },
+    {
+      "id": "money",
+      "tm": 28087,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/28/28087.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/28/28087.xml",
+      "blob": "7e38bda149cd0dddad6c2451c4807fe031cce0d1",
+      "creator": "DDbDP contributors; BGU 3 779 (1903)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    },
+    {
+      "id": "grain",
+      "tm": 12198,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/12/12198.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/12/12198.xml",
+      "blob": "554137bb5df5e9d5300cbfdb488acd846b67a442",
+      "creator": "DDbDP contributors; P.Mich. 6 391 (1944), Heilporn editorial reading",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "petition",
+      "tokens": [
+        "ἀδικοῦμαι",
+        "ἐπαναγκάσαι",
+        "ἀληθῆ",
+        "οὐκ ἀπεμέ"
+      ],
+      "counts": {
+        "<num value=\"20\">κ</num>": 2
+      }
+    },
+    {
+      "source": "bath",
+      "tokens": [
+        "θησ<ex>αυροῦ",
+        "ἱερῶν",
+        "βαλ<ex>ανευτικὸν",
+        "ἐσχήκ<ex>αμεν",
+        "<num value=\"7\">ζ</num>"
+      ]
+    },
+    {
+      "source": "money",
+      "tokens": [
+        "πράκ<ex>τορσιν",
+        "ἀργ<ex>υρικῶν",
+        "<num value=\"16\">ιϛ</num>",
+        "<handShift new=\"m2\"/>",
+        "<num value=\"8\">η</num>"
+      ]
+    },
+    {
+      "source": "grain",
+      "tokens": [
+        "σιτολ<ex>όγοι",
+        "πρ<unclear>οσό</unclear>δ<ex>ου",
+        "δημο<ex>σίων",
+        "<num value=\"76\">οϛ</num>",
+        "<num value=\"4\">δ</num>"
+      ],
+      "counts": {
+        "<num value=\"1/24\" rend=\"tick\">κδ</num>": 2,
+        "<num value=\"1/12\" rend=\"tick\">ιβ</num>": 4
+      }
+    }
+  ],
+  "rows": [
+    {
+      "source": "petition",
+      "id": "R116-1",
+      "scope": {
+        "claimed_artabas": 20,
+        "restated_claim": 20,
+        "verified_delivery": null,
+        "adjudication": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "bath",
+      "id": "R116-2",
+      "scope": {
+        "regnal_year": 7,
+        "tax_received_stated": true,
+        "amount": null,
+        "temple_treasury_role": true
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "money",
+      "id": "R116-3",
+      "scope": {
+        "first": 16,
+        "second": 8,
+        "conditional_total": 24,
+        "second_hand": true,
+        "account_reconciliation": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "grain",
+      "id": "R116-4",
+      "scope": {
+        "base": 76,
+        "fraction_parts": [
+          "1/2",
+          "1/3",
+          "1/24"
+        ],
+        "alternate_fraction_parts": [
+          "1/2",
+          "1/3",
+          "1/12"
+        ],
+        "other_parts": [
+          "2",
+          "1/2",
+          "4",
+          "1/2",
+          "1/12"
+        ],
+        "conditional_sum": "2015/24",
+        "alternate_sum": "84",
+        "difference": "1/24",
+        "actual_reconciliation": null
+      },
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "petition": {
+      "claimed_artabas": 20,
+      "restated_claim": 20,
+      "verified_delivery": null,
+      "adjudication": null
+    },
+    "bath": {
+      "regnal_year": 7,
+      "tax_received_stated": true,
+      "amount": null,
+      "temple_treasury_role": true
+    },
+    "money": {
+      "first": 16,
+      "second": 8,
+      "conditional_total": 24,
+      "second_hand": true,
+      "account_reconciliation": null
+    },
+    "grain": {
+      "base": 76,
+      "fraction_parts": [
+        "1/2",
+        "1/3",
+        "1/24"
+      ],
+      "alternate_fraction_parts": [
+        "1/2",
+        "1/3",
+        "1/12"
+      ],
+      "other_parts": [
+        "2",
+        "1/2",
+        "4",
+        "1/2",
+        "1/12"
+      ],
+      "conditional_sum": "2015/24",
+      "alternate_sum": "84",
+      "difference": "1/24",
+      "actual_reconciliation": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Find ruling linked to the petition."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Separate royal authority from receipt actor."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Examine handshift and payer roles."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Compare temple treasury receipt with secular collectors without faith inference."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Retain variant and alternative totals, no actual balance."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Index apparatus and amount absent; LM027 held."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "No spiritual penalty or wealth prediction."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Seek edition/plate for disputed fraction."
+    }
+  ],
+  "limits": [
+    "Petition assertion not ruling or independent settlement; temple treasury role not faith diagnosis.",
+    "Nominal sums conditional, separate categories, alternative readings not separate entries. LM-028 event-specific; LM-029 symbolic, no causal proof."
+  ]
+}
