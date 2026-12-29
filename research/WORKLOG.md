@@ -184,3 +184,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - 2026-12-29 ICT: Research owner Kanutsanan Pongpanna; R14, 27 exact artifacts across 11 repositories, unresolved source-order robustness and evidence scopes.
 
 - [R77 bishop and religious accounts](LM-HIST-REL-R77.md): four exact primary XMLs, erased/active distinction and signed pair subtotals; all lanes.
+
+- [R78 church order and crop advance](LM-HIST-REL-R78.md): three exact original documents, evidence stage and multi-receipt scope; all lanes.

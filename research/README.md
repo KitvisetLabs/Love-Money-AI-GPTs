@@ -180,3 +180,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [Cross-project integration R14](integration/CROSS_PROJECT_INTEGRATION_R14.md) — 27 exact artifacts, conditional cost thresholds and scope separation.
 
 - [R77 bishop and religious accounts](LM-HIST-REL-R77.md): four exact primary XMLs, erased/active distinction and signed pair subtotals; all lanes.
+
+- [R78 church order and crop advance](LM-HIST-REL-R78.md): three exact original documents, evidence stage and multi-receipt scope; all lanes.
