@@ -2423,6 +2423,33 @@ def verify_r111():
     assert b["subtotal_drachma_supplied"]+b["additional_drachma"]==b["conditional_drachma"]==4733 and str(b["conditional_drachma"]).startswith(b["final_visible_digits"]) and b["final_missing_characters"]==2 and b["full_reconciliation"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R111: temple share transfer ratio and lacunose multi-channel fiscal totals.")
+def verify_r112():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R112.json").read_text(encoding="utf-8")); m=p["model"]; a=m["rent"]; b=m["signed"]; c=m["house"]; d=m["granary"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert a["receipt_year"]-a["liability_year"]==1 and a["first"]+a["second_supplied"]==a["combined_if_distinct"]==40 and a["common_scope"] is None and a["actual_settlement"] is None
+    assert b["receipt_year"]==a["receipt_year"] and b["signoff"] and b["amount"] is None and b["link_to_rent"] is None
+    assert c["amount"]==c["restatement"]==12 and c["house_number_or_day"]==19 and c["actual_settlement"] is None
+    assert d["receipt_year"]-d["liability_year"]==1 and d["amount"]==d["restatement"]==2 and d["priest_role"] and d["actual_settlement"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R112: sacred rent lacunae, signoff without amount, restatement and granary scope.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -2534,3 +2561,4 @@ if __name__=="__main__":
     verify_r109()
     verify_r110()
     verify_r111()
+    verify_r112()
