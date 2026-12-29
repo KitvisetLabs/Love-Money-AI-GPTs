@@ -1407,6 +1407,31 @@ def verify_r73():
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R73: four grain/wage sources, 2024 textual correction, exact fractional sums and no inferred exchange rate.")
 
+def verify_r74():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R74.json").read_text(encoding="utf-8")); m=p["model"]; a=m["account"]; b=m["rent"]; c=m["full"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert F(sum(a["modii"]),a["local_modii_per_arta"])==F(*a["converted"]) and a["due"]-F(*a["converted"])==F(*a["remainder"])
+    assert F(*a["other_due"])-F(*a["other_subtotal"])-a["other_wheat_item"]==F(*a["conditional_remainder"]) and F(a["source_other_remainder"])-F(*a["conditional_remainder"])==F(1,6) and a["actual_other_balance"] is None
+    assert b["stated"]==b["repeat"]==4 and b["crop_indiction"]!=b["receipt_indiction"] and c["numeric_amount"] is None and c["full_acknowledged"]
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R74: local grain conversion, exact remainder and conditional discrepancy; full receipt with missing quantity.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -1480,3 +1505,4 @@ if __name__=="__main__":
     verify_r71()
     verify_r72()
     verify_r73()
+    verify_r74()
