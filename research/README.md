@@ -238,3 +238,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R95 installment qualification](LM-HIST-REL-R95.md): untyped versus denomination-specific conditional totals.
 
 - [R24 cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R24.md) — source, uncertainty, longitudinal update.
+
+- [R96 release and grain fraction](LM-HIST-REL-R96.md): documentary attestations and exact local grain arithmetic.

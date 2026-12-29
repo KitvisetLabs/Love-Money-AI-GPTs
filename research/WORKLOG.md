@@ -247,3 +247,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 
 ## 2026-12-29 23:00 ICT — R24
 - [Integration](integration/CROSS_PROJECT_INTEGRATION_R24.md): 27 exact artifacts and 4 bounded review slices; update prior peace evidence.
+
+- [R96 release and grain fraction](LM-HIST-REL-R96.md): documentary attestations and exact local grain arithmetic.
