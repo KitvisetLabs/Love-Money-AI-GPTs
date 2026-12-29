@@ -200,3 +200,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [R82 bilingual tax declaration and dated annotation](LM-HIST-REL-R82.md): four primary documents and conditional residuals.
 
 - 2026-12-29 ICT: Research owner Kanutsanan Pongpanna; R17, 32 exact pins across 11 repositories; joint acceptance and paid-time threshold.
+
+- [R83 repeated numerical words and sealed demand](LM-HIST-REL-R83.md): five primary documents, distinct receipt/assessment roles.
