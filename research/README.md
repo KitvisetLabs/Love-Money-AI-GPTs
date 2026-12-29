@@ -232,3 +232,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R93 grain receipt tax vectors and source holds](LM-HIST-REL-R93.md): three new texts and five explicit missing-transcription holds.
 
 - [R23 cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R23.md) — reviewable per-round compares and source packets.
+
+- [R94 imperial image levy and grouped fiscal services](LM-HIST-REL-R94.md): local conditional sums and absent allocation.

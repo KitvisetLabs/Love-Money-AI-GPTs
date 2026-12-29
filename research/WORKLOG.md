@@ -240,3 +240,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 
 ## 2026-12-29 22:50 ICT — R23
 - [Integration](integration/CROSS_PROJECT_INTEGRATION_R23.md): 29 exact artifacts, four bounded review slices, chronological dry-run bounds.
+
+- [R94 imperial image levy and grouped fiscal services](LM-HIST-REL-R94.md): local conditional sums and absent allocation.

@@ -1,0 +1,273 @@
+{
+  "packet": "LM-HIST-REL-R94",
+  "input": "dfb6dade4720e2d6a589a74347f2fe06b83cf941",
+  "sources": [
+    {
+      "id": "ELEPH45",
+      "tm": 24225,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/24/24225.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/24/24225.xml",
+      "blob": "5cb013de33b4b08d394fbe69e6a15089cb51d77c",
+      "creator": "DDbDP contributors; specific edition/version in TEI",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0 exact URI; original analysis"
+    },
+    {
+      "id": "LEID100",
+      "tm": 24670,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/24/24670.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/24/24670.xml",
+      "blob": "a6ae1ab8cd3740e0cd1c41473e36e3cce9d2cce1",
+      "creator": "DDbDP contributors; specific edition/version in TEI",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0 exact URI; original analysis"
+    },
+    {
+      "id": "BGU2288",
+      "tm": 9689,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/9/9689.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/9/9689.xml",
+      "blob": "f4e95fa82cd18fe2196279f546e7a9d92b7c2169",
+      "creator": "DDbDP contributors; specific edition/version in TEI",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0 exact URI; original analysis"
+    },
+    {
+      "id": "LEID131",
+      "tm": 24699,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/24/24699.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/24/24699.xml",
+      "blob": "488750ff00b30ae0597b46c09c02dc723313e550",
+      "creator": "DDbDP contributors; specific edition/version in TEI",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0 exact URI; original analysis"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "ELEPH45",
+      "tokens": [
+        "<title>O.Eleph.Wagner 45</title>",
+        "μερισμ<ex>οῦ",
+        "προτομῶν",
+        "<num value=\"1/2\">",
+        "<num value=\"4\"><unclear>δ</unclear></num>",
+        "ἐπὶ <expan>λόγ<ex>ου</ex></expan>",
+        "Ἀντωνίνου καὶ Οὐήρου"
+      ]
+    },
+    {
+      "source": "LEID100",
+      "tokens": [
+        "λαο<ex>γραφίας",
+        "βαλ<ex>ανευτικοῦ",
+        "σκοπ<ex>έλων",
+        "φυλ<ex>άκων",
+        "<num value=\"12\">ιβ",
+        "<num value=\"4\">δ",
+        "<num value=\"5\">ε",
+        "Ἁδριαν"
+      ]
+    },
+    {
+      "source": "BGU2288",
+      "tokens": [
+        "<title>BGU 13 2288</title>",
+        "τιμῆς",
+        "<supplied reason=\"lost\">θ</supplied>",
+        "<num value=\"24\"/>",
+        "ναυβ<ex>ίου",
+        "κο<unclear>λ</unclear><ex>λύβου</ex>"
+      ]
+    },
+    {
+      "source": "LEID131",
+      "tokens": [
+        "<title>O.Leid. 131</title>",
+        "<ex>Ἀγορῶν</ex>",
+        "<num value=\"14\">ιδ",
+        "<ex>διώβολον",
+        "<unclear>ῥυπ</unclear>",
+        "<supplied reason=\"lost\"><expan>Ἀπολλόδ"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "ELEPH45",
+      "assessment_year": 2,
+      "receipt_year": 3,
+      "levy": "general levy and on-account imperial statue/bust levy",
+      "amounts": [
+        [
+          4,
+          2.5
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "uncertainty": "first numeral unclear, no final total or religious practice inferred",
+      "id": "R94-1",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "LEID100",
+      "assessment_year": 7,
+      "receipt_year": 7,
+      "levy": "poll/bath and watchtower/guards/other",
+      "amounts": [
+        [
+          12,
+          0
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "uncertainty": "two categories grouped; no allocation to single services",
+      "id": "R94-2",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "BGU2288",
+      "assessment_year": 11,
+      "receipt_year": 12,
+      "levy": "door-price and additional payments; exchange fee; naubion",
+      "amounts": [
+        [
+          24,
+          0
+        ],
+        null
+      ],
+      "uncertainty": "four fee unit not safely typed; naubion amount missing",
+      "id": "R94-3",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "LEID131",
+      "assessment_year": 11,
+      "receipt_year": 12,
+      "levy": "unnamed tax",
+      "amounts": [
+        [
+          14,
+          2
+        ]
+      ],
+      "uncertainty": "amount repeated as total; no double count; restored official name",
+      "id": "R94-4",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "imperial": {
+      "vectors": [
+        [
+          4,
+          2.5
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "conditional_sum": [
+        7,
+        0.5
+      ],
+      "full_discharge": null
+    },
+    "service": {
+      "vectors": [
+        [
+          12,
+          0
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "sum": [
+        16,
+        5
+      ],
+      "individual_service_allocation": null
+    },
+    "door": {
+      "amount": 24,
+      "fee_number": 4,
+      "fee_unit": null,
+      "naubion_amount": null
+    },
+    "repeat": {
+      "printed": [
+        14,
+        2
+      ],
+      "face": [
+        14,
+        2
+      ],
+      "distinct_second_payment": false
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare imperial levy law and separate assessment year."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Compare administrative assignment and collector accountability."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Seek independent evidence of distribution across taxpayers."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Seek contemporaneous evidence of ritual separately from statue financing."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Preserve grouped sums, unknown allocation and local unit conversion."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Check edition restorations, repeated totals and LM027 gate."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Do not infer belief or spiritual effect from tax classification."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Find independent receipt ledger and dated assessment counterpart."
+    }
+  ],
+  "limits": [
+    "Nominal documentary amounts only, conditional six-obol normalization within document; no currency standard across sources assumed.",
+    "No actual independent settlement, no current financial advice, no inference of cult practice, faith or metaphysical efficacy."
+  ]
+}
