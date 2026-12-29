@@ -882,6 +882,19 @@ def verify_cross_r50():
     assert all(v is None for k,v in m.items() if k.startswith("actual_")) and len({r["id"] for r in p["lane_status"]})==8
     print("Cross R50: exact LM017 p3 terms, seven stage fixtures, equal proxy/different average and zero-hold, ten links, eight lanes.")
 
+def verify_r51():
+    from fractions import Fraction
+    p=json.loads((DATA / "LM-HIST-REL-R51.json").read_text(encoding="utf-8"))
+    assert len(p["sources"])==3 and len(p["rows"])==8 and {r["source"] for r in p["rows"]}=={r["id"] for r in p["sources"]}
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"])
+    m=p["model"]; a=m["p70"]; b=m["p71"]; c=m["p72"]
+    assert sum(Fraction(*x) for x in a["possible_fractions"])==Fraction(*a["conditional_naive_sum"])==Fraction(3,2)
+    assert b["visible_thirty_terms"]*30==b["conditional_if_distinct_nominal_total"]==60 and b["conditional_if_same_amount"]==30
+    assert c["document_sections"]==["A","B","C"] and c["blank_separation_cm_approx"]==20
+    assert all(x is None for x in (a["same_denominator"],a["actual_unique_share"],a["actual_tax_amount"],b["actual_amount"],b["actual_monthly_amount"],b["actual_settlement"],c["actual_relation_to_71"],c["actual_legal_status"],c["actual_church_approval"],m["actual_common_transaction"]))
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("R51: repeated share and capital alternatives, separate manuscript sides, actual outcome unknown, eight lanes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -932,3 +945,4 @@ if __name__=="__main__":
     verify_r48()
     verify_r49()
     verify_cross_r50()
+    verify_r51()

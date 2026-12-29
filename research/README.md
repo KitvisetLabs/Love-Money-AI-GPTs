@@ -103,3 +103,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R50 Cross-corpus stage and proxy evidence](LM-CROSS-EVIDENCE-R50.md): LM017 p3, LMH/AISU/KC/LKL actual pins, seven stage fixtures, distinct averages and zero denominator, eight lanes.
 
 - [Cross-project integration R01](integration/CROSS_PROJECT_INTEGRATION_R01.md) — 6 compatible groups covering all 11 projects; machine registry and verification script.
+
+- [R51 Petra repeated shares, capital and role distinctions](LM-HIST-REL-R51.md): actual three fragments, separate manuscript sides and conditional totals never promoted; eight lanes.

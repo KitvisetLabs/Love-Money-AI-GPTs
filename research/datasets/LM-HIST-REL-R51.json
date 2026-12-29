@@ -1,0 +1,190 @@
+{
+  "packet": "LM-HIST-REL-R51",
+  "input": "4993d27ce8cc7bf72de7588daff79083079498c1",
+  "sources": [
+    {
+      "id": "P70",
+      "url": "https://papyri.info/current/844340?p=1762&rows%3D3%26start%3D1761%26fl%3Did%2Ctitle%26fq%3Dseries_led_path%3A%2A%3B5%3B%2A%3B%2A%26sort%3Dseries%2Basc%2Cvolume%2Basc%2Citem%2Basc=&t=3546",
+      "creator": "Jorma Kaimio (2018); DDbDP, HGV/TM and Petra APIS",
+      "version": "P.Petra V 70, TM844340; current edition finalized March 2024, accessed 2026-12-29",
+      "rights": "DDbDP/HGV CC BY 3.0; APIS CC BY-NC 3.0; images/translation rights separate, paraphrase only"
+    },
+    {
+      "id": "P71",
+      "url": "https://papyri.info/current/844341?p=1764&rows%3D3%26start%3D1763%26fl%3Did%2Ctitle%26fq%3Dseries_led_path%3A%2A%3B5%3B%2A%3B%2A%26sort%3Dseries%2Basc%2Cvolume%2Basc%2Citem%2Basc=&t=3546",
+      "creator": "Marja Vierros (2018); DDbDP, HGV/TM and Petra APIS",
+      "version": "P.Petra V 71, TM844341; current edition finalized March 2024, accessed 2026-12-29",
+      "rights": "DDbDP/HGV CC BY 3.0; APIS CC BY-NC 3.0; images/translation rights separate, paraphrase only"
+    },
+    {
+      "id": "P72",
+      "url": "https://papyri.info/current/844342?p=1766&rows%3D3%26start%3D1765%26fl%3Did%2Ctitle%26fq%3Dseries_led_path%3A%2A%3B5%3B%2A%3B%2A%26sort%3Dseries%2Basc%2Cvolume%2Basc%2Citem%2Basc=&t=3546",
+      "creator": "Marja Vierros (2018); DDbDP, HGV/TM and Petra APIS",
+      "version": "P.Petra V 72, TM844342; current edition finalized March 2024, accessed 2026-12-29",
+      "rights": "DDbDP/HGV CC BY 3.0; APIS CC BY-NC 3.0; images/translation rights separate, paraphrase only"
+    }
+  ],
+  "rows": [
+    {
+      "id": "R51-1",
+      "source": "P70",
+      "locator": "metadata; lines1–9",
+      "observation": "36+37 joined fragment, likely tax receipt, half share uncertain restoration, asserts payment but amount lost",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R51-2",
+      "source": "P70",
+      "locator": "lines10,18,20–22",
+      "observation": "Eleventh and fourteenth indictions, repeated third-part phrases (line20 partly restored), unknown whether repetitions or separate scope",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R51-3",
+      "source": "P70",
+      "locator": "lines19–47",
+      "observation": "Different hands and receipt/security references, Theodoros son of Alpheios tentative; not same identity as another archdeacon solely by given name",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R51-4",
+      "source": "P71",
+      "locator": "metadata; lines15–27",
+      "observation": "29 recto agreement on assets and capital; two thirty terms adjacent to gold/capital phrases, relation uncertain",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R51-5",
+      "source": "P71",
+      "locator": "lines31–47",
+      "observation": "Monthly payment words, grainland, dry gardens, buildings; actual amount per month unknown and no schedule inferred",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R51-6",
+      "source": "P72",
+      "locator": "metadata; texts A/B/C",
+      "observation": "29 verso three texts separated by approximately20cm blanks; after565 APIS vs TM565; same paper as71, different documented texts",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R51-7",
+      "source": "P72",
+      "locator": "B lines4,9,15–21",
+      "observation": "Freedom and enslaved-person term explicitly present amid damaged kinship/estate references; no exact person's legal status, outcome or exploitation instruction",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R51-8",
+      "source": "P72",
+      "locator": "C lines25–43",
+      "observation": "Bishop, church property, oikonomos and approval terms; no complete accounting or approval act proven, no actual financial transfer",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "p70": {
+      "possible_fractions": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "conditional_naive_sum": [
+        3,
+        2
+      ],
+      "same_denominator": null,
+      "actual_unique_share": null,
+      "actual_tax_amount": null
+    },
+    "p71": {
+      "visible_thirty_terms": 2,
+      "conditional_if_distinct_nominal_total": 60,
+      "conditional_if_same_amount": 30,
+      "actual_amount": null,
+      "actual_monthly_amount": null,
+      "actual_settlement": null
+    },
+    "p72": {
+      "document_sections": [
+        "A",
+        "B",
+        "C"
+      ],
+      "blank_separation_cm_approx": 20,
+      "actual_relation_to_71": null,
+      "actual_legal_status": null,
+      "actual_church_approval": null
+    },
+    "actual_common_transaction": null
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_PETRA_REPEATED_SHARE_AND_ROLE_DISTINCTIONS",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_PETRA_REPEATED_SHARE_AND_ROLE_DISTINCTIONS",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_PETRA_REPEATED_SHARE_AND_ROLE_DISTINCTIONS",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_PETRA_REPEATED_SHARE_AND_ROLE_DISTINCTIONS",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_PETRA_REPEATED_SHARE_AND_ROLE_DISTINCTIONS",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_PETRA_REPEATED_SHARE_AND_ROLE_DISTINCTIONS",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_PETRA_REPEATED_SHARE_AND_ROLE_DISTINCTIONS",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_PETRA_REPEATED_SHARE_AND_ROLE_DISTINCTIONS",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Independent contemporary records and rights"
+    }
+  ],
+  "limits": [
+    "No actual aggregation, payment, personal role or faith classification",
+    "No exploitative labor recommendations",
+    "No metaphysical mechanism",
+    "LM027 default hold; central registry retained"
+  ]
+}
