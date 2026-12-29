@@ -77,3 +77,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R38 Athan Control / sacred-ceiling source and KC crosswalk](LM-ATHAN-R38.md): original PDF provenance, event method, domain limits and non-domination, eight lanes.
 
 - [Common 29-source corpus routing across all 11 projects](LM-COMMON-CORPUS-29-R01.md): single manifest, candidate scope questions, explicit holds and rights, no duplicate originals.
+
+- [Plan R39: LM002 capital gates and LM025 gross/partial-margin](LM-PLAN-R39.md): actual AWG/KC links, staged readiness and unknown outcomes, eight lanes.

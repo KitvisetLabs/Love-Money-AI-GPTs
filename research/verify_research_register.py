@@ -704,6 +704,29 @@ def verify_common_corpus_29():
     assert sum(r["drive_digest_comparison"]=="ROOT_REPORTED_2026_12_29_MATCH" for r in p["rows"])==25
     print("Common corpus: all 29 source rows and 11 project routes, rights and unknown digest/quality retained; no duplicate originals.")
 
+def verify_plan_r39():
+    import hashlib
+    p=json.loads((DATA / "LM-PLAN-R39.json").read_text(encoding="utf-8"))
+    assert len(p["sources"])==2 and len(p["anchors"])==9
+    local={}
+    for r in p["sources"]:
+        raw=(ROOT/r["path"]).read_bytes()
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==r["blob"]
+        local[r["id"]]={x["page"]:x["text"] for x in jsonl(ROOT/r["path"])}
+    for r in p["anchors"]: assert all(x in local[r["source"]][r["page"]] for x in r["terms"])
+    a=p["plan"]; m=p["model"]
+    assert len(a["gates"])==4 and len(a["c28_fields"])==len(a["values"])==8 and all(x is None for x in a["values"])
+    assert a["peace_prior"] and not a["plan_schedule_guaranteed"]
+    assert m["bales_per_rai_max"]*(m["hay_price"]-m["hay_listed_cost"])==m["hay_partial_margin"]==3900
+    assert m["rai_assumption"]*m["fresh_gross_per_rai"]==m["fresh_gross_250rai"]==1000000
+    assert m["rai_assumption"]*m["hay_partial_margin"]==m["hay_partial_margin_250rai"]==975000
+    assert m["fresh_gross_250rai"]-m["hay_partial_margin_250rai"]==m["gross_minus_partial_margin_250rai"]==25000
+    assert m["fresh_gross_per_rai"]-m["hay_partial_margin"]==m["break_even_fresh_cost_per_rai"]==100
+    assert all(m["break_even_fresh_cost_per_rai"]-x["other_cost"]==x["water_headroom"] for x in m["scenarios"])
+    assert all(x is None for x in (a["actual_paid_trials"],a["actual_approver"],a["actual_cash"],a["actual_land"],a["actual_readiness"],m["actual_profit"],m["actual_water_cost"],m["actual_current_price"]))
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("Plan R39: 2 original-source records, 9 page checks, 8 readiness nulls, actual cost counterexample; eight lanes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -744,3 +767,4 @@ if __name__=="__main__":
     verify_r37()
     verify_r38()
     verify_common_corpus_29()
+    verify_plan_r39()
