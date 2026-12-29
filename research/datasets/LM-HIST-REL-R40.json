@@ -1,0 +1,246 @@
+{
+  "packet": "LM-HIST-REL-R40",
+  "input": "e01f6cd6d3053cabd27269ef66af4de7da3ac8b2",
+  "sources": [
+    {
+      "id": "PF267_268",
+      "url": "https://oi.uchicago.edu/sites/default/files/uploads/shared/docs/oip92.pdf#page=146",
+      "creator": "Richard T. Hallock, Oriental Institute, University of Chicago",
+      "version": "Persepolis Fortification Tablets, OIP92 (1969), DOI 10.83354/9b6c-t494; PF267–268 p136",
+      "rights": "CC BY-NC-ND 4.0 publisher; factual numbers and independently authored analysis only."
+    },
+    {
+      "id": "PF269_272",
+      "url": "https://oi.uchicago.edu/sites/default/files/uploads/shared/docs/oip92.pdf#page=147",
+      "creator": "Richard T. Hallock, Oriental Institute, University of Chicago",
+      "version": "Persepolis Fortification Tablets, OIP92 (1969), DOI 10.83354/9b6c-t494; PF269–272 p137",
+      "rights": "CC BY-NC-ND 4.0 publisher; factual numbers and independently authored analysis only."
+    },
+    {
+      "id": "PF272_273",
+      "url": "https://oi.uchicago.edu/sites/default/files/uploads/shared/docs/oip92.pdf#page=148",
+      "creator": "Richard T. Hallock, Oriental Institute, University of Chicago",
+      "version": "Persepolis Fortification Tablets, OIP92 (1969), DOI 10.83354/9b6c-t494; PF272 continued, PF273 p138",
+      "rights": "CC BY-NC-ND 4.0 publisher; factual numbers and independently authored analysis only."
+    },
+    {
+      "id": "EDITOR",
+      "url": "https://oi.uchicago.edu/sites/default/files/uploads/shared/docs/oip92.pdf#page=26",
+      "creator": "Richard T. Hallock, Oriental Institute, University of Chicago",
+      "version": "Persepolis Fortification Tablets, OIP92 (1969), DOI 10.83354/9b6c-t494; C4 editorial classification p16",
+      "rights": "CC BY-NC-ND 4.0 publisher; factual numbers and independently authored analysis only."
+    }
+  ],
+  "rows": [
+    {
+      "id": "R40-1",
+      "source": "PF267_268",
+      "locator": "PF267 lines1–9",
+      "claim": "Year17 categories 28 rams, 4 male lambs, 392 ewes, 46 female yearlings, 6 female lambs =476; entrusted alive as tax; seal9.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R40-2",
+      "source": "PF267_268",
+      "locator": "PF268 lines1–10",
+      "claim": "Year17 211 rams,163 ewes,8 yearlings=382; Makama son Nappunda, live tax entrustment.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R40-3",
+      "source": "PF269_272",
+      "locator": "PF269 lines1–12",
+      "claim": "Year19 month6 at Pirritukkas, Makama son Wuntis, 10/5 goats,159/67 sheep=241, seal244.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R40-4",
+      "source": "PF269_272",
+      "locator": "PF270 lines1–11",
+      "claim": "Same year/month/site, probably seal244, different partially read recipient and counts 12/5/156/66=239, cannot merge or infer duplicate.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R40-5",
+      "source": "PF269_272",
+      "locator": "PF271 lines1–12",
+      "claim": "Year16 38+32=70 tax sheep, withdrawal and later receipt; uncertain sut term and actor reading.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R40-6",
+      "source": "PF269_272",
+      "locator": "PF272 lines1–8",
+      "claim": "73+54=127 in year19; editor category summary calls receipt, body says withdrawn. Then year20 another stage sut, preserve source wording discrepancy.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R40-7",
+      "source": "PF272_273",
+      "locator": "PF272 lines15–18 and PF273 lines1–14",
+      "claim": "551 balance withdrawal+288 provisions withdrawal=839, added notation not necessarily same cohort as 127. PF273 year18 35+48=83 distinct named group tax.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R40-8",
+      "source": "EDITOR",
+      "locator": "p16 C4",
+      "claim": "Editor calls sheep/goat classification provisional, paternity disambiguates Makama; other uses of tax word/container term contested. No religious rate or general tax base derived.",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "cases": [
+      [
+        "PF267",
+        17,
+        [
+          28,
+          4,
+          392,
+          46,
+          6
+        ],
+        476
+      ],
+      [
+        "PF268",
+        17,
+        [
+          211,
+          163,
+          8
+        ],
+        382
+      ],
+      [
+        "PF269",
+        19,
+        [
+          10,
+          5,
+          159,
+          67
+        ],
+        241
+      ],
+      [
+        "PF270",
+        19,
+        [
+          12,
+          5,
+          156,
+          66
+        ],
+        239
+      ],
+      [
+        "PF271",
+        16,
+        [
+          38,
+          32
+        ],
+        70
+      ],
+      [
+        "PF272",
+        19,
+        [
+          73,
+          54
+        ],
+        127
+      ],
+      [
+        "PF273",
+        18,
+        [
+          35,
+          48
+        ],
+        83
+      ]
+    ],
+    "pf269_270_count_difference": 2,
+    "pf269_270_same_cohort": null,
+    "pf268_269_distinct_patronymic": true,
+    "pf272": {
+      "year19_amount": 127,
+      "later_withdrawals": [
+        551,
+        288
+      ],
+      "later_total": 839,
+      "conditional_opening_if_same_cohort_no_other_inflow": 712,
+      "actual_opening": null,
+      "actual_common_scope": null,
+      "editor_summary_stage": "receipt",
+      "body_stage": "withdrawn"
+    },
+    "actual_tax_assessment_base": null,
+    "actual_tax_rate": null,
+    "actual_collection": null,
+    "actual_religious_transfer": null
+  },
+  "method": {
+    "primary": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb8_root-pli-ms.json",
+    "locators": [
+      "vb8:1.2",
+      "vb8:8.8",
+      "vb8:14.7",
+      "vb8:16.7"
+    ],
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara",
+    "rights": "Pinned LICENSE.md CC0 supported translations, separate rights; locators only.",
+    "analogy": [
+      "Distinguish administrative entries and subledger scope; never infer missing balance",
+      "Compare matching names by patronymic and distinct time/site/seal",
+      "Source-specific lexical uncertainty and non-domination"
+    ]
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_PERSEPOLIS_TAX_SCOPE_AND_RECONCILIATION",
+      "next_action": "Collate tablet image/alternate translation and chronological context"
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_PERSEPOLIS_TAX_SCOPE_AND_RECONCILIATION",
+      "next_action": "Trace tax entrustment, withdrawal, custody and public expenditure"
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_PERSEPOLIS_TAX_SCOPE_AND_RECONCILIATION",
+      "next_action": "Maintain distinct named persons and uncertain categories"
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_PERSEPOLIS_TAX_SCOPE_AND_RECONCILIATION",
+      "next_action": "Compare religious allocations R35 only with explicit connecting record"
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_PERSEPOLIS_TAX_SCOPE_AND_RECONCILIATION",
+      "next_action": "Seven local sums; unknown stock and assessment denominators"
+    },
+    {
+      "id": "LM-AI",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Map role/dates/seal uncertainties without entity merges"
+    },
+    {
+      "id": "LM-ATH",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "No spiritual control or person scoring from taxes"
+    },
+    {
+      "id": "LM-FUT",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Independent modern tax and accountability data"
+    }
+  ],
+  "limits": "Seven local quantities reconcile, not unique total or assessment rates. No inferred religion tax motive, actual withdrawal funding or human ranking."
+}

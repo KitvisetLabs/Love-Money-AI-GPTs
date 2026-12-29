@@ -83,3 +83,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [Common 29-source corpus routing across all 11 projects](LM-COMMON-CORPUS-29-R01.md): single manifest, candidate scope questions, explicit holds and rights, no duplicate originals.
 
 - [Plan R39: LM002 capital gates and LM025 gross/partial-margin](LM-PLAN-R39.md): actual AWG/KC links, staged readiness and unknown outcomes, eight lanes.
+
+- [R40 Persepolis tax-in-kind reconciliation](LM-HIST-REL-R40.md): seven local sums, scope/role alternatives and eight lanes.

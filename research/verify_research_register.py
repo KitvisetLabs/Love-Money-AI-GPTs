@@ -727,6 +727,21 @@ def verify_plan_r39():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("Plan R39: 2 original-source records, 9 page checks, 8 readiness nulls, actual cost counterexample; eight lanes.")
 
+def verify_r40():
+    p=json.loads((DATA / "LM-HIST-REL-R40.json").read_text(encoding="utf-8"))
+    assert len({r["id"] for r in p["sources"]})==4 and len({r["id"] for r in p["rows"]})==8
+    assert {r["source"] for r in p["rows"]}=={r["id"] for r in p["sources"]}
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"])
+    m=p["model"]
+    assert len(m["cases"])==7 and all(sum(r[2])==r[3] for r in m["cases"])
+    assert m["cases"][2][3]-m["cases"][3][3]==m["pf269_270_count_difference"]==2
+    assert m["pf268_269_distinct_patronymic"] and m["pf269_270_same_cohort"] is None
+    a=m["pf272"]; assert sum(a["later_withdrawals"])==a["later_total"]==839
+    assert a["later_total"]-a["year19_amount"]==a["conditional_opening_if_same_cohort_no_other_inflow"]==712
+    assert a["editor_summary_stage"]!=a["body_stage"] and all(x is None for x in (a["actual_opening"],a["actual_common_scope"],m["actual_tax_assessment_base"],m["actual_tax_rate"],m["actual_collection"],m["actual_religious_transfer"]))
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("R40: seven local tax sums, added withdrawal and conditional opening, role/identity uncertainty; eight lanes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -768,3 +783,4 @@ if __name__=="__main__":
     verify_r38()
     verify_common_corpus_29()
     verify_plan_r39()
+    verify_r40()
