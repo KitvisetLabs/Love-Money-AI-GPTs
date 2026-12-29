@@ -46,4 +46,7 @@ Before starting new research, compare the latest HEAD/CI, read the scope above a
 - **LM-ATH-R02 + LM-REL-R02:** define the creator's terminology from the pinned sources, distinguish doctrine and interpretation, collate exact dated Pāli passages/translation versions, and explain the difference between self-regulation hypotheses and asserted supernatural effects.
 - **LM-SOC-R02 / LM-FUT-R02 / LM-AI-R02:** proceed from the earlier lane backlog with privacy, coverage, rights and evidence gates; do not make investment, gambling, medical or supernatural guarantees.
 
-**Acceptance:** a new contributor can locate the exact source and source-field locators, explain the owner-defined purpose and limits in their own words, distinguish historical app instructions from current research, and identify the next unfinished case-specific task from the current worklog. 
+**Acceptance:** a new contributor can locate the exact source and source-field locators, explain the owner-defined purpose and limits in their own words, distinguish historical app instructions from current research, and identify the next unfinished case-specific task from the current worklog.
+
+## Creator clarification — integration throughout research portfolio
+Abhidhamma is to be integrated across all research projects, based on each project’s existing source data and methods. Love Money's original LM-016 ¶251 already directs seven-book integration; ¶260 specifies learning to know with equanimity and non-domination. [R04](LM-ABHIDHAMMA-R04.md) gives the direct passages and actual historical source matrix. No doctrinal category is an empirical variable without independent operational definition and evidence.

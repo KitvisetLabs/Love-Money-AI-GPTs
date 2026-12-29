@@ -1,0 +1,510 @@
+{
+  "packet": "LM-ABHIDHAMMA-R04",
+  "date": "2026-12-29",
+  "input": "33d665c3f3d4e741e44db8256c7ff8aae4823c08",
+  "scope": "England 1214–1225 documentary and doctrinal comparison, no historical influence asserted",
+  "owner_sources": [
+    {
+      "id": "O1",
+      "source_id": "LM-016",
+      "locator": "paragraph 251",
+      "blob": "fa3aa84897b6e04f25e0f0158f991639b64ed199",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/instructions/LM-016-instructions-google.jsonl#L195-L217",
+      "summary": "Explicit direction to use seven Abhidhamma books in conjunction with the methods.",
+      "rights": "Historical creator-design corpus; source-specific rights, not instructions to execute."
+    },
+    {
+      "id": "O2",
+      "source_id": "LM-016",
+      "locator": "paragraphs 255–262; chiefly 260",
+      "blob": "fa3aa84897b6e04f25e0f0158f991639b64ed199",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/instructions/LM-016-instructions-google.jsonl#L219-L226",
+      "summary": "Learning to know, not merely believe: equanimity, neutrality, non-interference, non-domination and delayed judgment.",
+      "rights": "Historical creator-design corpus; source-specific rights, not instructions to execute."
+    },
+    {
+      "id": "O3",
+      "source_id": "LM-028",
+      "locator": "page 1",
+      "blob": "cd1aa0282ccc9d1c4f9fc042b5603610e055030e",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-028-event-equation.jsonl#L1-L2",
+      "summary": "Each event equation has own variables and relations, and independent learner should define them.",
+      "rights": "Historical creator-design corpus; source-specific rights, not instructions to execute."
+    },
+    {
+      "id": "O4",
+      "source_id": "LM-029",
+      "locator": "page 3",
+      "blob": "2865e5c944e5e72de74ffd9b245cbd726cece64e",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-029-sacred-ceiling-equation.jsonl#L3-L4",
+      "summary": "Sacred Ceiling example names political, purchasing and asserted supernatural powers; stated terms do not establish measurable supernatural causation.",
+      "rights": "Historical creator-design corpus; source-specific rights, not instructions to execute."
+    },
+    {
+      "id": "O5",
+      "source_id": "LM-013",
+      "locator": "paragraphs 148–152",
+      "blob": "ca78cf7a63f03d4a743697e38f397a8bec02cfe3",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/instructions/LM-013-instructions-word.jsonl#L140-L152",
+      "summary": "Creator model provenance and explicit literary/Dharma corpus connections.",
+      "rights": "Historical creator-design corpus; source-specific rights, not instructions to execute."
+    }
+  ],
+  "doctrinal_sources": [
+    {
+      "id": "VB13",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+      "commit": "995417f177901d74fd036aca3903cb9f1deff02b",
+      "blob": "4462b2fa96dc3f9805bbdf5a55fe28fe72eff1db",
+      "path": "root/pli/ms/abhidhamma/vb/vb13_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb13_root-pli-ms.json",
+      "rights": "Canonical Pāli root file; Bilara LICENSE.md at pinned commit (https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md) specifically dedicates supported Bilara translations to CC0; see also https://suttacentral.net/licensing. Do not assume that dedication covers third-party editions/translations. Research uses locator/short terms/own paraphrases only."
+    },
+    {
+      "id": "PAT",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+      "commit": "995417f177901d74fd036aca3903cb9f1deff02b",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "path": "root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "rights": "Canonical Pāli root file; Bilara LICENSE.md at pinned commit (https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md) specifically dedicates supported Bilara translations to CC0; see also https://suttacentral.net/licensing. Do not assume that dedication covers third-party editions/translations. Research uses locator/short terms/own paraphrases only."
+    },
+    {
+      "id": "VB1",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+      "commit": "995417f177901d74fd036aca3903cb9f1deff02b",
+      "blob": "5db03af6dd7e531b34de30c259746bf65bb60fa1",
+      "path": "root/pli/ms/abhidhamma/vb/vb1_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb1_root-pli-ms.json",
+      "rights": "Canonical Pāli root file; Bilara LICENSE.md at pinned commit (https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md) specifically dedicates supported Bilara translations to CC0; see also https://suttacentral.net/licensing. Do not assume that dedication covers third-party editions/translations. Research uses locator/short terms/own paraphrases only."
+    },
+    {
+      "id": "VB7",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+      "commit": "995417f177901d74fd036aca3903cb9f1deff02b",
+      "blob": "3711d40131e84486dd40e3ee2d54077e19fa0edd",
+      "path": "root/pli/ms/abhidhamma/vb/vb7_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb7_root-pli-ms.json",
+      "rights": "Canonical Pāli root file; Bilara LICENSE.md at pinned commit (https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md) specifically dedicates supported Bilara translations to CC0; see also https://suttacentral.net/licensing. Do not assume that dedication covers third-party editions/translations. Research uses locator/short terms/own paraphrases only."
+    },
+    {
+      "id": "DS",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+      "commit": "995417f177901d74fd036aca3903cb9f1deff02b",
+      "blob": "57675a4b505a9acfa6a0b3607069d6d7baac2013",
+      "path": "root/pli/ms/abhidhamma/ds/ds1/ds1.1_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/ds/ds1/ds1.1_root-pli-ms.json",
+      "rights": "Canonical Pāli root file; Bilara LICENSE.md at pinned commit (https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md) specifically dedicates supported Bilara translations to CC0; see also https://suttacentral.net/licensing. Do not assume that dedication covers third-party editions/translations. Research uses locator/short terms/own paraphrases only."
+    },
+    {
+      "id": "VB18",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+      "commit": "995417f177901d74fd036aca3903cb9f1deff02b",
+      "blob": "68ab8e3ebb1f9bc7d6db7f45f6c72cd4e56ee07c",
+      "path": "root/pli/ms/abhidhamma/vb/vb18_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb18_root-pli-ms.json",
+      "rights": "Canonical Pāli root file; Bilara LICENSE.md at pinned commit (https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md) specifically dedicates supported Bilara translations to CC0; see also https://suttacentral.net/licensing. Do not assume that dedication covers third-party editions/translations. Research uses locator/short terms/own paraphrases only."
+    }
+  ],
+  "passages": [
+    {
+      "id": "A01",
+      "source": "VB1",
+      "segment": "vb1:2.2",
+      "tokens": [
+        "rūpakkhandho",
+        "vedanākkhandho",
+        "saññākkhandho",
+        "saṅkhārakkhandho",
+        "viññāṇakkhandho"
+      ],
+      "interpretation": "Five-aggregate enumeration; doctrinal categories, not five particles or four bodies."
+    },
+    {
+      "id": "A02",
+      "source": "VB7",
+      "segment": "vb7:1.2",
+      "tokens": [
+        "kāyānupassī",
+        "vedanānupassī",
+        "cittānupassī",
+        "dhammānupassī"
+      ],
+      "interpretation": "Four establishments of mindfulness; body, feeling, mind and phenomena. Not the 16 breath steps or a clinical outcome."
+    },
+    {
+      "id": "A03",
+      "source": "VB13",
+      "segment": "vb13:1.2",
+      "tokens": [
+        "mettāsahagatena"
+      ],
+      "interpretation": "Loving-kindness orientation in the textual practice."
+    },
+    {
+      "id": "A04",
+      "source": "VB13",
+      "segment": "vb13:1.4",
+      "tokens": [
+        "karuṇāsahagatena"
+      ],
+      "interpretation": "Compassion orientation in the textual practice."
+    },
+    {
+      "id": "A05",
+      "source": "VB13",
+      "segment": "vb13:1.6",
+      "tokens": [
+        "muditāsahagatena"
+      ],
+      "interpretation": "Appreciative joy orientation in the textual practice."
+    },
+    {
+      "id": "A06",
+      "source": "VB13",
+      "segment": "vb13:1.8",
+      "tokens": [
+        "upekkhāsahagatena"
+      ],
+      "interpretation": "Equanimity orientation in the textual practice."
+    },
+    {
+      "id": "A07",
+      "source": "VB13",
+      "segment": "vb13:1.9",
+      "tokens": [
+        "averena",
+        "abyāpajjena"
+      ],
+      "interpretation": "Non-hostility and non-affliction in the pervasive equanimity passage; not passivity or coercion."
+    },
+    {
+      "id": "A08",
+      "source": "PAT",
+      "segment": "patthana1.1:2.1",
+      "tokens": [
+        "hetupaccayo",
+        "upanissayapaccayo",
+        "kammapaccayo",
+        "vipākapaccayo"
+      ],
+      "interpretation": "Twenty-four named conditions in summary; distinctions do not directly identify historical causes."
+    },
+    {
+      "id": "A09",
+      "source": "PAT",
+      "segment": "patthana1.1:7.1",
+      "tokens": [
+        "chandādhipati",
+        "vīriyādhipati",
+        "cittādhipati",
+        "vīmaṁsādhipati"
+      ],
+      "interpretation": "Dominance-condition passage concerns four factors, not a ruler's political authority."
+    },
+    {
+      "id": "A10",
+      "source": "PAT",
+      "segment": "patthana1.1:28.1",
+      "tokens": [
+        "aññamañña"
+      ],
+      "interpretation": "Mutual conditionality in the stated doctrinal categories, not proof of institutional feedback."
+    },
+    {
+      "id": "A11",
+      "source": "PAT",
+      "segment": "patthana1.1:40.1",
+      "tokens": [
+        "kusalākusalaṁ kammaṁ",
+        "cetanā",
+        "vipākānaṁ"
+      ],
+      "interpretation": "Kamma-condition distinguishes intentional action and result in doctrine; not a tax receipt or remote supernatural punishment."
+    },
+    {
+      "id": "A12",
+      "source": "PAT",
+      "segment": "patthana1.1:41.1",
+      "tokens": [
+        "vipākā",
+        "khandhā"
+      ],
+      "interpretation": "Result-condition is a doctrinal category, not a measured empirical event outcome."
+    },
+    {
+      "id": "A13",
+      "source": "DS",
+      "segment": "ds1.1:1.1",
+      "tokens": [
+        "kusalā dhammā"
+      ],
+      "interpretation": "Wholesome category in ethical triad."
+    },
+    {
+      "id": "A14",
+      "source": "DS",
+      "segment": "ds1.1:2.1",
+      "tokens": [
+        "akusalā dhammā"
+      ],
+      "interpretation": "Unwholesome category in ethical triad."
+    },
+    {
+      "id": "A15",
+      "source": "DS",
+      "segment": "ds1.1:3.1",
+      "tokens": [
+        "abyākatā dhammā"
+      ],
+      "interpretation": "Undeclared category: not a direct synonym for equanimity, neutrality or missing evidence."
+    },
+    {
+      "id": "A16",
+      "source": "VB18",
+      "segment": "vb18:167.2",
+      "tokens": [
+        "avīcinirayaṁ",
+        "paranimmitavasavattī"
+      ],
+      "interpretation": "Textual bounds of sense sphere; not a physically measured cosmological map."
+    }
+  ],
+  "historical_sources": [
+    {
+      "id": "TNA-E372-6",
+      "catalogue": "E 372/6",
+      "creator": "Royal Exchequer / sheriff accounting record; English translation Maroula Perisanidi and Marianne Wilson (TNA collection credits)",
+      "title": "Inheritance tax, 1214 (source 2)",
+      "date": "1214",
+      "region": "Shropshire, England",
+      "url": "https://www.nationalarchives.gov.uk/education/teaching-resources/magna-carta-1214-1225/",
+      "locator": "Source 2; translation, New Payments",
+      "rights": "The National Archives (UK) textual material is offered under OGL unless non-Crown copyright identified; see https://www.nationalarchives.gov.uk/terms-and-conditions/copyright/use-of-the-national-archives-materials/ and https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/. Modern English translations credited by TNA to Maroula Perisanidi and Marianne Wilson; source-specific translation/image rights not assumed. Original paraphrases/numerical data and links only; no scans or lengthy quotations.",
+      "version": "Catalogue reference E 372/6, online educational extract accessed 2026-12-29"
+    },
+    {
+      "id": "TNA-E372-60",
+      "catalogue": "E 372/60",
+      "creator": "Royal Exchequer / sheriff accounting record; English translation Maroula Perisanidi and Marianne Wilson (TNA collection credits)",
+      "title": "Marriage tax, 1214 (source 3)",
+      "date": "1214 (TNA caption); source translation dates require checking",
+      "region": "Herefordshire account, England",
+      "url": "https://www.nationalarchives.gov.uk/education/teaching-resources/magna-carta-1214-1225/",
+      "locator": "Source 3; translation of payment arrangement",
+      "rights": "The National Archives (UK) textual material is offered under OGL unless non-Crown copyright identified; see https://www.nationalarchives.gov.uk/terms-and-conditions/copyright/use-of-the-national-archives-materials/ and https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/. Modern English translations credited by TNA to Maroula Perisanidi and Marianne Wilson; source-specific translation/image rights not assumed. Original paraphrases/numerical data and links only; no scans or lengthy quotations.",
+      "version": "Catalogue reference E 372/60, online educational extract accessed 2026-12-29"
+    },
+    {
+      "id": "TNA-C66-32-FEB",
+      "catalogue": "C 66/32",
+      "creator": "Henry III, royal administration; English translation Maroula Perisanidi and Marianne Wilson (TNA collection credits)",
+      "title": "Tax assessment, 1225 (source 15)",
+      "date": "1225 (collection editorial note connects orders 15–16 February)",
+      "region": "Essex and Hertfordshire, England",
+      "url": "https://www.nationalarchives.gov.uk/image/64420e42-ba6c-43ab-9167-bed05e12a369/",
+      "collection_url": "https://www.nationalarchives.gov.uk/education/teaching-resources/magna-carta-1214-1225/",
+      "locator": "Source 15; translated royal order, county court instructions",
+      "rights": "The National Archives (UK) textual material is offered under OGL unless non-Crown copyright identified; see https://www.nationalarchives.gov.uk/terms-and-conditions/copyright/use-of-the-national-archives-materials/ and https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/. Modern English translations credited by TNA to Maroula Perisanidi and Marianne Wilson; source-specific translation/image rights not assumed. Original paraphrases/numerical data and links only; no scans or lengthy quotations.",
+      "version": "Catalogue reference C 66/32; distinct translated extract; accessed 2026-12-29"
+    },
+    {
+      "id": "TNA-C66-32-MAR",
+      "catalogue": "C 66/32",
+      "creator": "Henry III, royal administration; English translation Maroula Perisanidi and Marianne Wilson (TNA collection credits)",
+      "title": "Justification for taxation, 1225 (source 14)",
+      "date": "29 March 1225, Winchester",
+      "region": "Kent, England",
+      "url": "https://www.nationalarchives.gov.uk/image/876eb994-593c-47f6-a317-7e6aceb9a207/",
+      "collection_url": "https://www.nationalarchives.gov.uk/education/teaching-resources/magna-carta-1214-1225/",
+      "locator": "Source 14; translated royal letter to Kent tax justices",
+      "rights": "The National Archives (UK) textual material is offered under OGL unless non-Crown copyright identified; see https://www.nationalarchives.gov.uk/terms-and-conditions/copyright/use-of-the-national-archives-materials/ and https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/. Modern English translations credited by TNA to Maroula Perisanidi and Marianne Wilson; source-specific translation/image rights not assumed. Original paraphrases/numerical data and links only; no scans or lengthy quotations.",
+      "version": "Catalogue reference C 66/32; separate dated translated extract; accessed 2026-12-29"
+    },
+    {
+      "id": "TNA-1225-PREAMBLE",
+      "creator": "King Henry III; Crown charter; The National Archives online transcription/translation",
+      "title": "Magna Carta, 1225, preamble",
+      "url": "https://www.nationalarchives.gov.uk/image/dfc13259-6f72-4492-896e-fd4d64f4b8ef/",
+      "version": "1225 charter preamble, online edition, accessed 2026-12-29",
+      "rights": "TNA modern excerpt; https://www.nationalarchives.gov.uk/terms-and-conditions/copyright/use-of-the-national-archives-materials/; no copying of translation or image. Original paraphrase only.",
+      "locator": "Preamble, address and religious/legal justification"
+    }
+  ],
+  "coding": [
+    {
+      "id": "LM-R03-ENG-01",
+      "source_id": "TNA-E372-6",
+      "record_type": "debt_obligation",
+      "passage_ids": [
+        "A08",
+        "A11"
+      ],
+      "comparison": "Record nominal inheritance debt, investigate conditions of obligation. Do not infer intention or actual payment.",
+      "actual_receipts": null,
+      "inner_intention": null,
+      "supernatural_causation": null,
+      "abhidhamma_historical_influence": null,
+      "classification": "HISTORICAL_TEXT_WITH_SEPARATE_DOCTRINAL_INTERPRETATION"
+    },
+    {
+      "id": "LM-R03-ENG-02",
+      "source_id": "TNA-E372-60",
+      "record_type": "payment_schedule",
+      "passage_ids": [
+        "A08",
+        "A10",
+        "A12"
+      ],
+      "comparison": "Distinguish schedule, financial outcomes and dependence on marriage/estate rights. No receipts or mental states inferred.",
+      "actual_receipts": null,
+      "inner_intention": null,
+      "supernatural_causation": null,
+      "abhidhamma_historical_influence": null,
+      "classification": "HISTORICAL_TEXT_WITH_SEPARATE_DOCTRINAL_INTERPRETATION"
+    },
+    {
+      "id": "LM-R03-ENG-03",
+      "source_id": "TNA-C66-32-FEB",
+      "record_type": "administrative_instruction",
+      "passage_ids": [
+        "A08",
+        "A09"
+      ],
+      "comparison": "Map named clerical/civil collectors; contrast institutional power and adhipati as different constructs.",
+      "actual_receipts": null,
+      "inner_intention": null,
+      "supernatural_causation": null,
+      "abhidhamma_historical_influence": null,
+      "classification": "HISTORICAL_TEXT_WITH_SEPARATE_DOCTRINAL_INTERPRETATION"
+    },
+    {
+      "id": "LM-R03-ENG-04",
+      "source_id": "TNA-C66-32-FEB",
+      "record_type": "administrative_instruction",
+      "passage_ids": [
+        "A08",
+        "A10"
+      ],
+      "comparison": "Map named locations and summons pathway, then verify participants and implementation.",
+      "actual_receipts": null,
+      "inner_intention": null,
+      "supernatural_causation": null,
+      "abhidhamma_historical_influence": null,
+      "classification": "HISTORICAL_TEXT_WITH_SEPARATE_DOCTRINAL_INTERPRETATION"
+    },
+    {
+      "id": "LM-R03-ENG-05",
+      "source_id": "TNA-C66-32-MAR",
+      "record_type": "administrative_instruction",
+      "passage_ids": [
+        "A08",
+        "A10"
+      ],
+      "comparison": "Record conflicting ecclesiastical and royal orders, not hidden motives; test institutional negotiation by independent records.",
+      "actual_receipts": null,
+      "inner_intention": null,
+      "supernatural_causation": null,
+      "abhidhamma_historical_influence": null,
+      "classification": "HISTORICAL_TEXT_WITH_SEPARATE_DOCTRINAL_INTERPRETATION"
+    },
+    {
+      "id": "LM-R03-ENG-06",
+      "source_id": "TNA-C66-32-MAR",
+      "record_type": "stated_justification",
+      "passage_ids": [
+        "A06",
+        "A07",
+        "A11"
+      ],
+      "comparison": "Royal stated common-welfare justification and coercive linkage to rights remain distinct from canonical ethical ideals.",
+      "actual_receipts": null,
+      "inner_intention": null,
+      "supernatural_causation": null,
+      "abhidhamma_historical_influence": null,
+      "classification": "HISTORICAL_TEXT_WITH_SEPARATE_DOCTRINAL_INTERPRETATION"
+    },
+    {
+      "id": "LM-R03-ENG-07",
+      "source_id": "TNA-C66-32-MAR",
+      "record_type": "reported_concern_and_exemption",
+      "passage_ids": [
+        "A04",
+        "A07"
+      ],
+      "comparison": "Compare vulnerable-person protection as ethical question; record reported concern, not measured compliance or compassion.",
+      "actual_receipts": null,
+      "inner_intention": null,
+      "supernatural_causation": null,
+      "abhidhamma_historical_influence": null,
+      "classification": "HISTORICAL_TEXT_WITH_SEPARATE_DOCTRINAL_INTERPRETATION"
+    },
+    {
+      "id": "LM-R04-ENG-08",
+      "source_id": "TNA-1225-PREAMBLE",
+      "record_type": "stated_justification",
+      "passage_ids": [
+        "A06",
+        "A07",
+        "A11"
+      ],
+      "comparison": "New source observation: charter preamble addresses religious and secular offices and frames liberty in Christian religious and kingdom-welfare language. Compare public justifications without inferring inner motivation, historical Buddhist influence or implementation.",
+      "actual_receipts": null,
+      "inner_intention": null,
+      "supernatural_causation": null,
+      "abhidhamma_historical_influence": null,
+      "classification": "HISTORICAL_TEXT_WITH_SEPARATE_DOCTRINAL_INTERPRETATION"
+    }
+  ],
+  "lanes": [
+    {
+      "id": "LM-HIST",
+      "status": "PRIMARY_SOURCE_NEW_PREAMBLE",
+      "next_action": "Find independent clerical and county records, verify date/version."
+    },
+    {
+      "id": "LM-POL",
+      "status": "PRIMARY_SOURCE_COMPARATIVE_CODING",
+      "next_action": "Separate Crown command, church authority, and implementation."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "PRIMARY_SOURCE_COMPARATIVE_CODING",
+      "next_action": "Check reported vulnerability against assessment and receipt data; no mind inference."
+    },
+    {
+      "id": "LM-REL",
+      "status": "PRIMARY_TEXT_CROSS_TRADITION",
+      "next_action": "Compare independent religious doctrines and local ecclesiastical records; no historical Buddhist influence claim."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "STRUCTURAL_EVIDENCE_CHECK",
+      "next_action": "Model dated institutional pathway only after defining observed amounts and variables; no doctrinal coefficient."
+    },
+    {
+      "id": "LM-AI",
+      "status": "REPRODUCIBLE_SOURCE_LINKAGE",
+      "next_action": "Build retrieval tests distinguishing claim classes and source IDs, no benchmark claim."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "PRIMARY_TEXT_COMPARISON",
+      "next_action": "Study ethical/intentional doctrinal questions and non-domination; external supernatural claim unverified."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "INTERPRETIVE_QUESTION_ONLY",
+      "next_action": "Future payment governance must use separate policy/data/rights; historical comparison not a policy causal claim."
+    }
+  ],
+  "checks": {
+    "historical_rows": 8,
+    "distinct_historical_source_ids": 5,
+    "documented_actual_receipts": 0,
+    "documented_inner_intention": 0,
+    "verified_historical_buddhist_influence": 0,
+    "token_hits": 34,
+    "status": "DOCUMENTARY_AND_TEXTUAL_CHECK_NOT_CAUSAL"
+  }
+}

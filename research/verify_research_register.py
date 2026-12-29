@@ -77,7 +77,24 @@ def verify_r03():
         assert x["actual_receipts"] is None
     print("R03: 4 primary-source records, 7 claims, 8 lanes, one nominal schedule and 3 synthetic checks; no receipts inferred.")
 
+def verify_r04():
+    p = json.loads((DATA / "LM-ABHIDHAMMA-R04.json").read_text(encoding="utf-8"))
+    h = {r["id"] for r in p["historical_sources"]}
+    s = {r["id"] for r in p["doctrinal_sources"]}
+    a = {r["id"] for r in p["passages"]}
+    assert len(h) == 5 and len(s) == 6 and len(a) == 16
+    assert sum(len(v["tokens"]) for v in p["passages"]) == p["checks"]["token_hits"] == 34
+    assert all(v["source"] in s for v in p["passages"])
+    assert len({r["id"] for r in p["coding"]}) == 8
+    assert {r["source_id"] for r in p["coding"]} == h
+    assert all(set(r["passage_ids"]) <= a for r in p["coding"])
+    assert all(v[k] is None for v in p["coding"] for k in ("actual_receipts","inner_intention","supernatural_causation","abhidhamma_historical_influence"))
+    assert len({r["id"] for r in p["lanes"]}) == 8
+    assert len({r["id"] for r in p["owner_sources"]}) == 5
+    print("R04: 8 historical codings, 5 source records, 16 doctrinal locators, 34 declared token checks, 8 lanes; evidence boundaries verified structurally.")
+
 if __name__=="__main__":
     main()
     verify_r02()
     verify_r03()
+    verify_r04()

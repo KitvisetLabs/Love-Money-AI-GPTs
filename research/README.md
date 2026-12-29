@@ -5,3 +5,5 @@ Start with the [owner scope and source-first audit](OWNER_SCOPE_AND_READINESS.md
 Latest bounded primary-text packet: [LM-HIST-POL-REL-R02-ENG](LM-HIST-POL-REL-R02-ENG.md) · [structured claims and event-specific synthetic model](datasets/LM-HIST-POL-REL-R02-ENG.json). Continue its documented gaps, not a repetition of R01.
 
 Latest R03: [1225 administrative primary records](LM-HIST-POL-REL-R03-1225-ADMIN.md), [structured data](datasets/LM-HIST-POL-REL-R03-1225-ADMIN.json). Four primary-source records, seven located claims, documented nominal schedule (not receipts) and three synthetic exclusion checks; all eight lanes have explicit next actions.
+
+Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHIDHAMMA-R04.json). Creator-directed seven-book Abhidhamma integration: explicit own source LM-016 ¶251/260, 16 exact doctrinal passages, 8 historical coding rows including one new 1225 preamble observation, independent evidence boundaries. All eight lanes mapped.
