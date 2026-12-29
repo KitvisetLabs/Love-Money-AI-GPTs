@@ -77,3 +77,5 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 - [R20 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R20.md) — joint cost/eligibility and 27 exact artifact pins.
 
 - [R21 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R21.md) — startup stock and accepted cost, 19 exact pins.
+
+- [R21 supplementary exact evidence](research/integration/CROSS_PROJECT_INTEGRATION_R21_SUPPLEMENT.md) — five additional pins.

@@ -224,3 +224,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 
 ## 2026-12-29 22:30 ICT — R21
 - [Integration](integration/CROSS_PROJECT_INTEGRATION_R21.md): 19 exact artifacts and conditional net stock energy-cost reversal.
+
+- [R21 supplement](integration/CROSS_PROJECT_INTEGRATION_R21_SUPPLEMENT.md) 5 more pinned, total24.

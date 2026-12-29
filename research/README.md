@@ -218,3 +218,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R89 transfer registration and cancellation scope](LM-HIST-REL-R89.md): three primary source roles and distinct nominal ratios.
 
 - [R21 cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R21.md) — 11 repos, source/quality and stock debit boundaries.
+
+- [R21 supplement](integration/CROSS_PROJECT_INTEGRATION_R21_SUPPLEMENT.md) — 24 total exact artifacts.
