@@ -38,3 +38,4 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 
 - [Cross-project integration R01](research/integration/CROSS_PROJECT_INTEGRATION_R01.md): 11 research repositories, compatible transfers, exact evidence pins, boundaries and next tests.
 - [Cross-project integration R02](research/integration/CROSS_PROJECT_INTEGRATION_R02.md): latest five compatible extensions, 11 exact source artifacts.
+- [Cross-project integration R03](research/integration/CROSS_PROJECT_INTEGRATION_R03.md): observed host memory and sink resource evidence, 17 exact artifact pins and five compatible extensions.
