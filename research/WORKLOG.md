@@ -15,3 +15,6 @@ undefined
 - [Cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R33.md): 24 exact artifacts, four review slices, later printed collation and joint source/quality scope. Research ongoing.
 
 - [R110 Occupational receipt and sacred gate](LM-HIST-REL-R110.md): fiscal category and editorial uncertainty.
+
+## 2026-12-30 ICT R34
+- [Cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R34.md): 29 pins, four review slices, material lifetime threshold and source print difference; ongoing.
