@@ -302,3 +302,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R37 integration](integration/CROSS_PROJECT_INTEGRATION_R37.md) — 1893 positive roots, cost/quality scope and verified host evidence.
 
 - [R114 Bank returns and fiscal receipt scope](LM-HIST-REL-R114.md): duplicates, corrections and conditional sums.
+
+- [R38 cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R38.md) — validated conditional rank reversal and local host evidence.
