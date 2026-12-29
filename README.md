@@ -24,3 +24,7 @@ Original project materials that the relevant rights holder is authorized to lice
 
 Third-party code, datasets, model weights, images, fonts, quotations, dependencies and other materials are not automatically relicensed; their original licenses and notices remain applicable. See [LICENSE](LICENSE) and [NOTICE](NOTICE). The repository's third-party inventory and provenance records must be checked before redistribution. Apache-2.0 does not grant rights to project trademarks.
 
+## Research continuation / การส่งต่องาน
+
+- [Research handoff — 2026-12-29](docs/RESEARCH_HANDOFF_2026-12-29.md): baseline, reproducible checks, open next task and evidence boundaries for collaborators and AI agents.
+- [Imported 29-source dataset and verification guide](datasets/drive-import/README.md).
