@@ -1,0 +1,282 @@
+{
+  "packet": "LM-HIST-REL-R113",
+  "input": "9c760c780a982c06f6e818a28750b95ae683727a",
+  "sources": [
+    {
+      "id": "ANT33",
+      "tm": 17188,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/17/17188.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/17/17188.xml",
+      "blob": "6f1e44ee6df03c8d395ca1d8d59ed73617bb165e",
+      "creator": "DDbDP contributors; P.Ant.1 33 (1950)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    },
+    {
+      "id": "MASP67055",
+      "tm": 36802,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/36/36802.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/36/36802.xml",
+      "blob": "5ea566320643b0358bb8de82e51fa39d9fa33437",
+      "creator": "DDbDP contributors; P.Cair.Masp.1 67055 Ro (1911)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    },
+    {
+      "id": "MICH717",
+      "tm": 42540,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/42/42540.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/42/42540.xml",
+      "blob": "28b0eb3c0cea0ba5eae91fee55dfee8011f292a1",
+      "creator": "DDbDP contributors; O.Mich.2 717 (1944)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "ANT33",
+      "tokens": [
+        "<num value=\"33\">λγ</num>",
+        "<num value=\"7\">ζ</num>",
+        "<surplus>ἀπὸ τῶν ἀστικῶν</surplus>",
+        "<del rend=\"erasure\"> <num value=\"1\">α</num> <num value=\"1/2\">𐅵</num></del>",
+        "ἐπικριτῶν",
+        "ὑποδεκτῶν",
+        "<num value=\"12\">ιβ</num>",
+        "<num value=\"50\">ν</num>"
+      ]
+    },
+    {
+      "source": "MASP67055",
+      "tokens": [
+        "<num value=\"2097\">",
+        "<num value=\"340\">",
+        "<num value=\"1747\">",
+        "<num value=\"337\">",
+        "<num value=\"281\">",
+        "<num value=\"141\">",
+        "<num value=\"23\">",
+        "<num value=\"118\">",
+        "<num value=\"16\">",
+        "<num value=\"257\">",
+        "<num value=\"41\">"
+      ]
+    },
+    {
+      "source": "MICH717",
+      "tokens": [
+        "<del rend=\"erasure\"><expan><ex>ἔτους</ex></expan> <num value=\"16\">ιϛ</num>",
+        "<num value=\"17\">ιζ</num>",
+        "<expan>σ<ex>ιτωνίου</ex></expan>",
+        "<num value=\"14\">ιδ</num>"
+      ],
+      "counts": {
+        "<num value=\"100\">ρ</num>": 2
+      }
+    }
+  ],
+  "rows": [
+    {
+      "source": "ANT33",
+      "id": "R113-1",
+      "scope": {
+        "printed_amount": 33,
+        "active": [
+          7,
+          2,
+          2,
+          1,
+          1,
+          2,
+          6,
+          12
+        ],
+        "deleted": [
+          3,
+          2
+        ],
+        "active_total": 33,
+        "full_account": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "MASP67055",
+      "id": "R113-2",
+      "scope": {
+        "first_initial": 2097,
+        "first_deduction": [
+          681,
+          2
+        ],
+        "first_printed_remainder": [
+          3495,
+          2
+        ],
+        "first_arithmetic": [
+          3513,
+          2
+        ],
+        "difference": 9,
+        "second_initial": [
+          2027,
+          6
+        ],
+        "second_remainder": [
+          845,
+          3
+        ],
+        "second_implied": [
+          337,
+          6
+        ],
+        "third_initial": [
+          283,
+          2
+        ],
+        "third_deduction": [
+          47,
+          2
+        ],
+        "third_remainder": 118,
+        "scope_confirmed": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "MICH717",
+      "id": "R113-3",
+      "scope": {
+        "deleted_year": 16,
+        "deleted_amount": 100,
+        "active_year": 17,
+        "active_amount": 100,
+        "unit": null,
+        "actual_settlement": null
+      },
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "official": {
+      "printed_amount": 33,
+      "active": [
+        7,
+        2,
+        2,
+        1,
+        1,
+        2,
+        6,
+        12
+      ],
+      "deleted": [
+        3,
+        2
+      ],
+      "active_total": 33,
+      "full_account": null
+    },
+    "grain": {
+      "first_initial": 2097,
+      "first_deduction": [
+        681,
+        2
+      ],
+      "first_printed_remainder": [
+        3495,
+        2
+      ],
+      "first_arithmetic": [
+        3513,
+        2
+      ],
+      "difference": 9,
+      "second_initial": [
+        2027,
+        6
+      ],
+      "second_remainder": [
+        845,
+        3
+      ],
+      "second_implied": [
+        337,
+        6
+      ],
+      "third_initial": [
+        283,
+        2
+      ],
+      "third_deduction": [
+        47,
+        2
+      ],
+      "third_remainder": 118,
+      "scope_confirmed": null
+    },
+    "tax": {
+      "deleted_year": 16,
+      "deleted_amount": 100,
+      "active_year": 17,
+      "active_amount": 100,
+      "unit": null,
+      "actual_settlement": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Seek source image and corrected arithmetic context."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Separate prefect role and public levy categories."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Keep group labels textual, not faith or economic identity."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "No religion inferred from historical fiscal group labels."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Distinguish active/erased records and partial grain measure."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Preserve manuscript corrections, uncertainties and LM027 hold."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "No metaphysical consequences from tax numbers."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Locate complete source for first grain reconciliation."
+    }
+  ],
+  "limits": [
+    "Historical accounts; no actual modern finance or social group characterization.",
+    "Nominal calculations do not establish complete event or external settlement."
+  ]
+}

@@ -2450,6 +2450,33 @@ def verify_r112():
     assert d["receipt_year"]-d["liability_year"]==1 and d["amount"]==d["restatement"]==2 and d["priest_role"] and d["actual_settlement"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R112: sacred rent lacunae, signoff without amount, restatement and granary scope.")
+def verify_r113():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R113.json").read_text(encoding="utf-8")); m=p["model"]; a=m["official"]; b=m["grain"]; c=m["tax"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert sum(a["active"])==a["printed_amount"]==a["active_total"]==33 and sum(a["active"])+F(*a["deleted"])==F(69,2) and a["full_account"] is None
+    assert b["first_initial"]-F(*b["first_deduction"])==F(*b["first_arithmetic"]) and F(*b["first_arithmetic"])-F(*b["first_printed_remainder"])==b["difference"]==9
+    assert F(*b["second_initial"])-F(*b["second_remainder"])==F(*b["second_implied"]) and F(*b["third_initial"])-F(*b["third_deduction"])==b["third_remainder"]==118 and b["scope_confirmed"] is None
+    assert c["active_year"]-c["deleted_year"]==1 and c["active_amount"]==c["deleted_amount"]==100 and c["unit"] is None and c["actual_settlement"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R113: corrected fiscal entries and uncertain grain reconciliation.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -2562,3 +2589,4 @@ if __name__=="__main__":
     verify_r110()
     verify_r111()
     verify_r112()
+    verify_r113()
