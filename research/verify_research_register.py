@@ -59,6 +59,25 @@ def verify_r02():
         assert q["hypothetical_assessed_amount_units"] * 15 == q["assessed_movable_goods_units"]
     print("R02: verified 2 source versions, 8 scoped claims, 8 lane statuses, 4 synthetic assessment checks; no actual tax collection data.")
 
+def verify_r03():
+    p = json.loads((DATA / "LM-HIST-POL-REL-R03-1225-ADMIN.json").read_text(encoding="utf-8"))
+    assert len({s["id"] for s in p["sources"]}) == 4
+    assert len({c["id"] for c in p["claims"]}) == 7
+    assert all(c["source_id"] in {s["id"] for s in p["sources"]} for c in p["claims"])
+    assert len({x["id"] for x in p["lanes"]}) == 8
+    a = p["accounting"]
+    assert sum(a["documented_scheduled_installments_marks"]) == a["documented_obligation_marks"] == a["sum_scheduled_marks"] == 20000
+    assert a["paid_marks"] is None and a["arrears_marks"] is None
+    m = p["illustrative_event_model"]
+    assert m["status"] == "SYNTHETIC_NOT_MEASURED" and len(m["fixtures"]) == 3
+    for x in m["fixtures"]:
+        assert 0 <= x["excluded"] <= x["gross"]
+        assert x["eligible"] == x["gross"] - x["excluded"]
+        assert x["derived_assessment"] * 15 == x["eligible"]
+        assert x["actual_receipts"] is None
+    print("R03: 4 primary-source records, 7 claims, 8 lanes, one nominal schedule and 3 synthetic checks; no receipts inferred.")
+
 if __name__=="__main__":
     main()
     verify_r02()
+    verify_r03()
