@@ -1,0 +1,192 @@
+{
+  "packet": "LM-HIST-REL-R18",
+  "input": "3bba94756e49c515bea55b5e8f266547684a14c0",
+  "sources": [
+    {
+      "id": "R15",
+      "url": "https://berlpap.smb.museum/03742/?lang=en",
+      "creator": "Berlin Papyrus Database / DDbDP Greek contributors",
+      "version": "P.Berlin 13509 recto, P.Eleph.15, TM5849, Rubensohn 1907; BL I 126, BL III 48",
+      "rights": "DDbDP text CC BY on catalogue; facts/locators only, no transcriptions or images reproduced."
+    },
+    {
+      "id": "V28",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=307147",
+      "creator": "Daniel Werning and Ruth Duttenhöfer, ERC ELEPHANTINE",
+      "version": "dataset 307147 updated 2022-07-29, P.Berlin 13509 verso, P.Eleph.28 = WChr451, TM5859; Rubensohn 1907",
+      "rights": "CC BY-NC-SA 4.0 dataset; independently expressed facts/locators only."
+    },
+    {
+      "id": "P24",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=307149",
+      "creator": "Daniel Werning and Ruth Duttenhöfer, ERC ELEPHANTINE",
+      "version": "data 307149 updated 2022-07-29, P.Berlin 13514, P.Eleph.24, TM5856",
+      "rights": "CC BY-NC-SA 4.0 dataset; independently expressed facts/locators only."
+    },
+    {
+      "id": "O23",
+      "url": "https://berlpap.smb.museum/03738/",
+      "creator": "Berlin Papyrus Database / DDbDP Greek contributors",
+      "version": "P.Berlin 13505, P.Eleph.23, TM5855, Rubensohn 1907; BL I 127",
+      "rights": "DDbDP text CC BY as stated; factual paraphrase, no images or text copied."
+    }
+  ],
+  "rows": [
+    {
+      "id": "R18-1",
+      "source": "R15",
+      "locator": "catalogue and recto 1–3",
+      "claim": "20 Dec 223 BCE official instruction references brothers, three installments, Xenon, farmers' hypostasis, amount 240 with denomination marked uncertain.",
+      "actual_receipt_independently_verified": null
+    },
+    {
+      "id": "R18-2",
+      "source": "R15",
+      "locator": "recto 4",
+      "claim": "Instruction to receive and account for amount; bank-in-Arsinoe wording canceled in transcription, catalogue still reports bank forwarding.",
+      "actual_receipt_independently_verified": null
+    },
+    {
+      "id": "R18-3",
+      "source": "V28",
+      "locator": "verso 1–5",
+      "claim": "7 Nov 223 BCE separate wage payment instruction via Arsinoe bank for 231 men and three months, 2 talents + 1860 drachmas.",
+      "actual_receipt_independently_verified": null
+    },
+    {
+      "id": "R18-4",
+      "source": "V28",
+      "locator": "verso 6–11",
+      "claim": "Subtract reported 60 drachmas advance: balance 2 talents + 1800 drachmas; payment order, not independently confirmed payment.",
+      "actual_receipt_independently_verified": null
+    },
+    {
+      "id": "R18-5",
+      "source": "P24",
+      "locator": "lines 3–11",
+      "claim": "Phatres offer: house plus half house, pastophorion, priesthood and landed property; 1200 copper drachmas over four years.",
+      "actual_receipt_independently_verified": null
+    },
+    {
+      "id": "R18-6",
+      "source": "P24",
+      "locator": "lines 12–13",
+      "claim": "Additional Renebeios priest accommodation: 80 drachmas offered, timing and metal not independently specified.",
+      "actual_receipt_independently_verified": null
+    },
+    {
+      "id": "R18-7",
+      "source": "O23",
+      "locator": "lines 8–13",
+      "claim": "29 Sep 222 BCE Paniskos royal oath invokes rulers and gods.",
+      "actual_receipt_independently_verified": null
+    },
+    {
+      "id": "R18-8",
+      "source": "O23",
+      "locator": "lines 14–20",
+      "claim": "Claims land at Petlares (2 arourae reading uncertain) is his rather than Psentaes'; oath claim, not title adjudication.",
+      "actual_receipt_independently_verified": null
+    }
+  ],
+  "revision": {
+    "prior": "R17: only petition/offer, actual approval/payment unknown",
+    "new": "P.Eleph.15 documentary administrative instruction and farmer hypostasis, corroborating cession context; catalogue says farmers paid rent, actual ledger not verified, bank-forward phrase canceled",
+    "actual_final_xenon_payment": null,
+    "actual_title_transfer": null
+  },
+  "recto": {
+    "date": "223 BCE Dec20",
+    "related_amount": 240,
+    "denomination_uncertain": true,
+    "bank_phrase_cancelled": true,
+    "subtenants_reported_payment_catalogue": true
+  },
+  "verso": {
+    "date": "223 BCE Nov7",
+    "talents_before": 2,
+    "talents_after": 2,
+    "drachmas_before": 1860,
+    "advance_drachmas": 60,
+    "drachmas_after": 1800,
+    "persons": 231,
+    "months": 3,
+    "independent_actual_amount": null
+  },
+  "phatres": {
+    "offered_copper_drachmas": 1200,
+    "years": 4,
+    "conditional_mean_per_year": 300,
+    "additional_drachmas": 80,
+    "additional_metal": null,
+    "additional_schedule": null,
+    "actual_payment": null
+  },
+  "oath": {
+    "date": "222 BCE Sep29",
+    "area_reading_arourae": 2,
+    "area_uncertain": true,
+    "ownership_adjudicated": null,
+    "supernatural_outcome": null
+  },
+  "method": {
+    "primary": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb8_root-pli-ms.json",
+    "locators": [
+      "vb8:1.2",
+      "vb8:8.8",
+      "vb8:14.7",
+      "vb8:16.7"
+    ],
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara",
+    "rights": "Pinned LICENSE.md CC0 supported translations, separate rights; locators only.",
+    "analogy": [
+      "Prevent conflation",
+      "Correct assumptions",
+      "Develop comparisons",
+      "Preserve reviewable results"
+    ]
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_ADMIN_INSTRUCTION_AND_OFFER",
+      "next_action": "Original recto corrections and administrative ledger; follow P.Eleph.15."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_ADMIN_INSTRUCTION_AND_OFFER",
+      "next_action": "Trace instruction vs bank authority; seek decision/receipt."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_ADMIN_INSTRUCTION_AND_OFFER",
+      "next_action": "Subtenant perspectives and title adjudication independent."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_ADMIN_INSTRUCTION_AND_OFFER",
+      "next_action": "Priesthood income as asset in offer, no personal belief attribution."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_ADMIN_INSTRUCTION_AND_OFFER",
+      "next_action": "Separate wage, land and property ledgers; actual conversion unknown."
+    },
+    {
+      "id": "LM-AI",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Separate sides/records and struck wording in provenance."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Oath invokes gods, no supernatural causal evidence."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Modern policy requires separate data."
+    }
+  ],
+  "limits": "Recto and verso same physical papyrus, distinct dated texts and events. Phatres and Paniskos separate, no identical all-assets assumption or confirmed release."
+}

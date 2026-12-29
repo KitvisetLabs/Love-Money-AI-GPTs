@@ -33,3 +33,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 [R16 Milon guaranty and petition](LM-HIST-REL-R16.md) · [register](datasets/LM-HIST-REL-R16.json): four primary record locators, two petition events and explicit date/unit/amount boundaries; no verified release.
 
 [R17 Xenon's own offers](LM-HIST-REL-R17.md) · [register](datasets/LM-HIST-REL-R17.json): 80/240 and distinct 1080 nominal offer arithmetic, two source-date differences, counterparty evidence not settlement.
+
+[R18 instruction and subtenant evidence](LM-HIST-REL-R18.md) · [register](datasets/LM-HIST-REL-R18.json): administrative evidence after offer, canceled bank phrase, separate same-sheet wage order and independent property offer/oath.

@@ -326,6 +326,24 @@ def verify_r17():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("R17: 4 record locators, 8 observations, seven nominal checks and two date differences; eight lanes, no actual settlement.")
 
+def verify_r18():
+    p=json.loads((DATA / "LM-HIST-REL-R18.json").read_text(encoding="utf-8"))
+    assert len({r["id"] for r in p["sources"]})==4 and len({r["id"] for r in p["rows"]})==8
+    assert {r["source"] for r in p["rows"]}=={r["id"] for r in p["sources"]}
+    assert all(r["actual_receipt_independently_verified"] is None for r in p["rows"])
+    a=p["recto"]; b=p["verso"]
+    assert a["denomination_uncertain"] and a["bank_phrase_cancelled"] and a["related_amount"]==240
+    assert a["date"]!=b["date"]
+    assert b["talents_before"]==b["talents_after"]==2
+    assert b["drachmas_before"]-b["advance_drachmas"]==b["drachmas_after"]==1800
+    c=p["phatres"]
+    assert c["offered_copper_drachmas"]/c["years"]==c["conditional_mean_per_year"]==300
+    assert c["additional_metal"] is None and c["additional_schedule"] is None and c["actual_payment"] is None
+    assert p["oath"]["area_uncertain"] and p["oath"]["ownership_adjudicated"] is None
+    assert p["revision"]["actual_final_xenon_payment"] is None
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("R18: four record locators, eight observations, same-sheet arithmetic and distinct conditional offer; eight lanes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -344,3 +362,4 @@ if __name__=="__main__":
     verify_r15()
     verify_r16()
     verify_r17()
+    verify_r18()

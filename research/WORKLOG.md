@@ -37,3 +37,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 2026-12-29 — [R16](LM-HIST-REL-R16.md): 223 BCE original/translation and draft/final petition relationships; 9 observations, four-day source-date contradiction, conditional local amount and installment count. Next original body and bank-release record.
 
 2026-12-29 — [R17](LM-HIST-REL-R17.md): direct Xenon offer counterpart and separate property offer; eight observations, seven arithmetic checks and two date differences. R16 narrowed, not overwritten; bank payment/decision unknown.
+
+2026-12-29 — [R18](LM-HIST-REL-R18.md): four source records, eight observations, new administrative instruction and canceled wording, wage order arithmetic, distinct offer and ownership oath. No confirmed settlement/title.
