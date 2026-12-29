@@ -160,3 +160,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - 2026-12-29 ICT: Research owner Kanutsanan Pongpanna; R10 records 27 exact artifacts, 11 repositories and new shared-weight and scalarization counterexamples.
 
 - [R69 adjacent repayment receipts](LM-HIST-REL-R69.md): two distinct new originals, explicit remaining-payment language vs unresolved base, edition attempt documented.
+
+- [R70 late-antique gold and loan roles](LM-HIST-REL-R70.md): four exact primary XMLs, local standard, installment/acknowledged remainder distinction; all lanes.

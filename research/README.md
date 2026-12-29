@@ -156,3 +156,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [Cross-project integration R10](integration/CROSS_PROJECT_INTEGRATION_R10.md) — 27 exact artifacts and shared weighting/metric controls.
 
 - [R69 adjacent repayment receipts](LM-HIST-REL-R69.md): two distinct new originals, explicit remaining-payment language vs unresolved base, edition attempt documented.
+
+- [R70 late-antique gold and loan roles](LM-HIST-REL-R70.md): four exact primary XMLs, local standard, installment/acknowledged remainder distinction; all lanes.

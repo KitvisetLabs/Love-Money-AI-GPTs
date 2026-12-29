@@ -1305,6 +1305,32 @@ def verify_r69():
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R69: two new primary receipt contrasts, prior discrepancy retained, no independent edition claim.")
 
+def verify_r70():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R70.json").read_text(encoding="utf-8")); m=p["model"]; a=m["a"]; b=m["m"]; c=m["o"]; d=m["r"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert a["solidi"]*F(*a["less_each"])==a["less_total"]==15 and a["actual_rate"] is None
+    assert b["solidi"]*b["interest_carats_each_year"]==b["conditional_year_interest_carats"]==9 and b["actual_years"] is None
+    assert sum(c["installments"])==c["solidi"]==3 and c["actual_enforcement"] is None
+    assert d["stated_prior"]-d["acknowledged"]==d["remaining"]==4 and d["actual_independent_receipt"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R70: four late-antique gold primary XMLs, explicit standard and acknowledgment vs promise scopes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -1374,3 +1400,4 @@ if __name__=="__main__":
     verify_r67()
     verify_r68()
     verify_r69()
+    verify_r70()
