@@ -158,3 +158,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [R68 repayment base disagreement and loan rate scope](LM-HIST-REL-R68.md): four exact historical sources, 300/356 discrepancy, no implied balance; all eight lanes.
 
 - 2026-12-29 ICT: Research owner Kanutsanan Pongpanna; R10 records 27 exact artifacts, 11 repositories and new shared-weight and scalarization counterexamples.
+
+- [R69 adjacent repayment receipts](LM-HIST-REL-R69.md): two distinct new originals, explicit remaining-payment language vs unresolved base, edition attempt documented.

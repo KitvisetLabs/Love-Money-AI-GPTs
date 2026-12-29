@@ -1281,6 +1281,30 @@ def verify_r68():
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R68: four loans/receipt XMLs, base discrepancy and unknown contract rate preserved.")
 
+def verify_r69():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R69.json").read_text(encoding="utf-8")); m=p["model"]; a=m["a"]; b=m["b"]; c=m["c"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert a["receipt"]==a["subscription"]==224 and b["original"]-b["final_remaining"]==b["conditional_earlier"]==300 and b["actual_earlier_payment"] is None
+    assert c["base_candidates"]==[300,356] and c["actual_remaining"] is None and p["independent_edition"]["status"]=="OPEN_NOT_VERIFIED"
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R69: two new primary receipt contrasts, prior discrepancy retained, no independent edition claim.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -1349,3 +1373,4 @@ if __name__=="__main__":
     verify_r66()
     verify_r67()
     verify_r68()
+    verify_r69()
