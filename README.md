@@ -79,3 +79,5 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 - [R21 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R21.md) — startup stock and accepted cost, 19 exact pins.
 
 - [R21 supplementary exact evidence](research/integration/CROSS_PROJECT_INTEGRATION_R21_SUPPLEMENT.md) — five additional pins.
+
+- [R22 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R22.md) — repeated stock/accepted scope, 27 pins.

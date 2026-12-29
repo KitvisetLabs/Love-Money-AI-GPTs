@@ -230,3 +230,6 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [R90 bank allocation and collection reports](LM-HIST-REL-R90.md): four new documents, conditional shares and local scope.
 
 - [R91 local ledger corrections and denomination carry](LM-HIST-REL-R91.md): four distinct documentary parts and source-bound unit vectors.
+
+## 2026-12-29 22:40 ICT — R22
+- [Integration](integration/CROSS_PROJECT_INTEGRATION_R22.md): 27 exact artifacts and finite inventory bound, qualified results only.

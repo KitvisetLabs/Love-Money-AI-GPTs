@@ -224,3 +224,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R90 bank allocation and collection reports](LM-HIST-REL-R90.md): four new documents, conditional shares and local scope.
 
 - [R91 local ledger corrections and denomination carry](LM-HIST-REL-R91.md): four distinct documentary parts and source-bound unit vectors.
+
+- [R22 cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R22.md) — 11 repos, 27 exact source artifacts.
