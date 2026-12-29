@@ -1156,6 +1156,33 @@ def verify_r63():
     assert all(v is None for x in (a,b,c,m) for k,v in x.items() if k.startswith("actual_")) and len({r["id"] for r in p["lane_status"]})==8 and all(r["actual_independent_settlement"] is None for r in p["rows"])
     print("R63: three exact Tebtunis XML hashes, petition/lease/deleted loan, conditional ratios only.")
 
+
+def verify_r64():
+    from fractions import Fraction as F
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    p=json.loads((DATA / "LM-HIST-REL-R64.json").read_text(encoding="utf-8")); m=p["model"]; a=m["mil274"]; b=m["mil56"]; c=m["mil221"]; d=m["kron46"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert set(a["odd_years"]).isdisjoint(a["even_years"]) and sorted(a["odd_years"]+a["even_years"])==list(range(1,a["term_years"]+1)) and F(a["nominal_area_restored"],2)==a["conditional_even_half_area"]==2
+    assert b["stated_receipt"]+b["repeat_total"]==b["naive_double"]==120
+    assert c["stated_area"]*F(*c["share"])==c["conditional_share_area"]==5 and F(c["claimed_receipt"],c["conditional_share_area"])==F(*c["conditional_rate"])
+    assert d["advance"]+d["seed_price"]==d["combined_promised_return"]==96 and d["interest_stated"]==0 and d["leased_area"]*2==d["whole_area"]
+    assert all(v is None for x in (a,b,c,d,m) for k,v in x.items() if k.startswith("actual_")) and len({r["id"] for r in p["lane_status"]})==8 and all(r["actual_independent_settlement"] is None for r in p["rows"])
+    print("R64: four exact primary XMLs, lease crop-year scope, rent receipt shares and advance/seed distinction.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -1219,3 +1246,4 @@ if __name__=="__main__":
     verify_r61()
     verify_r62()
     verify_r63()
+    verify_r64()
