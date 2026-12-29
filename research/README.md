@@ -176,3 +176,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R75 shipping load versus endpoint receipts](LM-HIST-REL-R75.md): exact four XMLs; religious/social roles and independent arrival scope; all lanes.
 
 - [R76 granary receiving-side receipts](LM-HIST-REL-R76.md): exact primary column fractions and sheet boundaries; all lanes.
+
+- [Cross-project integration R14](integration/CROSS_PROJECT_INTEGRATION_R14.md) — 27 exact artifacts, conditional cost thresholds and scope separation.
