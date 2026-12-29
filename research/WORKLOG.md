@@ -33,3 +33,5 @@ undefined
 
 ## 2026-12-30 ICT R37
 - [Cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R37.md): 29 exact artifacts, four review slices; source boundaries and actual host controls ongoing.
+
+- [R114 Bank returns and fiscal receipt scope](LM-HIST-REL-R114.md): duplicates, corrections and conditional sums.

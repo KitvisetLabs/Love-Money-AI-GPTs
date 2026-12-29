@@ -1,0 +1,274 @@
+{
+  "packet": "LM-HIST-REL-R114",
+  "input": "c0aa7ee071bf1fb5c4f19acaa5db30b20f743a44",
+  "sources": [
+    {
+      "id": "OXY1435",
+      "tm": 21839,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/21/21839.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/21/21839.xml",
+      "blob": "c5e3a128bfe81c62b47a4bdd9b53202aa5017a56",
+      "creator": "DDbDP contributors; P.Oxy.12 1435 (1916)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    },
+    {
+      "id": "BGU2286",
+      "tm": 22662,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/22/22662.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/22/22662.xml",
+      "blob": "8d22b6dc88768451b251042d96e6c1d5fb93f7a1",
+      "creator": "DDbDP contributors; BGU13 2286 (1976)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    },
+    {
+      "id": "LOND1232",
+      "tm": 11771,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/11/11771.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/11/11771.xml",
+      "blob": "7e88962c46ba08b965a9cb78aa0b7e552c8e194f",
+      "creator": "DDbDP contributors; P.Lond.3 1232 p56–57 (1907)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    },
+    {
+      "id": "ISID53",
+      "tm": 10382,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/10/10382.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/10/10382.xml",
+      "blob": "c8d0b7e961bbbeb4293538e406cb00dc2367b4db",
+      "creator": "DDbDP contributors; P.Cair.Isid.53 (1960)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "OXY1435",
+      "tokens": [
+        "παστο<ex>φόρος</ex></expan> ἱεροῦ Ἀπόλλωνος",
+        "<num value=\"8\">η</num>",
+        "<num value=\"3\"><expan><ex>τριώβολον</ex></expan></num>",
+        "αἱ <expan>π<ex>ροκείμεναι</ex></expan>",
+        "<del rend=\"corrected\"><num value=\"2\"><expan><ex>διώβολον</ex></expan></num></del>",
+        "<num value=\"12\">ιβ</num>"
+      ]
+    },
+    {
+      "source": "BGU2286",
+      "tokens": [
+        "<choice><reg>πρεσβυτέρῳ</reg>",
+        "<expan>ζυτ<ex>ηρᾶς</ex></expan>",
+        "<handShift new=\"m2\"/>",
+        "<num value=\"4\">δ</num>"
+      ],
+      "counts": {
+        "<num value=\"4\">δ</num>": 4
+      }
+    },
+    {
+      "source": "LOND1232",
+      "tokens": [
+        "<num value=\"19\">ιθ</num>",
+        "<num value=\"18\">ιη</num>",
+        "<lem resp=\"BL 7.90\">"
+      ],
+      "counts": {
+        "<num value=\"10\">ι</num>": 4,
+        "<num value=\"20\">κ</num>": 7
+      }
+    },
+    {
+      "source": "ISID53",
+      "tokens": [
+        "<num value=\"2500\"/>",
+        "<num value=\"1200\">Ασ</num>",
+        "<num value=\"940\">ϡμ</num>",
+        "ὑπὲρ θείας διατυπώσεως",
+        "<expan>πριμιπ<ex>ίλου</ex></expan>",
+        "<handShift new=\"m5\"/>"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "OXY1435",
+      "id": "R114-1",
+      "scope": {
+        "record_drachmas": [
+          4,
+          4
+        ],
+        "record_obols": [
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "printed_drachma": 8,
+        "printed_obols": 3,
+        "second_corrected_obol": 1,
+        "second_deleted_obol": 2,
+        "unique_event_count": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "BGU2286",
+      "id": "R114-2",
+      "scope": {
+        "side_amounts": [
+          4,
+          4
+        ],
+        "same_date": true,
+        "other_hand": true,
+        "conditional_distinct_total": 8,
+        "unique_event_count": null,
+        "clerical_title_ambiguity": true
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "LOND1232",
+      "id": "R114-3",
+      "scope": {
+        "tens": 4,
+        "twenties": 7,
+        "conditional_total": 180,
+        "receipt_year": 19,
+        "liability_year": 18,
+        "supplied_or_editorial": true,
+        "actual_total": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "ISID53",
+      "id": "R114-4",
+      "scope": {
+        "visible": [
+          2500,
+          1200,
+          940
+        ],
+        "conditional_sum": 4640,
+        "different_categories": true,
+        "full_reconciliation": null
+      },
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "return": {
+      "record_drachmas": [
+        4,
+        4
+      ],
+      "record_obols": [
+        [
+          3,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "printed_drachma": 8,
+      "printed_obols": 3,
+      "second_corrected_obol": 1,
+      "second_deleted_obol": 2,
+      "unique_event_count": null
+    },
+    "beer": {
+      "side_amounts": [
+        4,
+        4
+      ],
+      "same_date": true,
+      "other_hand": true,
+      "conditional_distinct_total": 8,
+      "unique_event_count": null,
+      "clerical_title_ambiguity": true
+    },
+    "monthly": {
+      "tens": 4,
+      "twenties": 7,
+      "conditional_total": 180,
+      "receipt_year": 19,
+      "liability_year": 18,
+      "supplied_or_editorial": true,
+      "actual_total": null
+    },
+    "isid": {
+      "visible": [
+        2500,
+        1200,
+        940
+      ],
+      "conditional_sum": 4640,
+      "different_categories": true,
+      "full_reconciliation": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Find separately dated fiscal receipts and bank records."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Differentiate declarations, royal scribe and collector roles."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Village elder title not automatic clergy; distinct actors."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Institutional affiliation text only, no belief inference."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Keep subtotal, corrections and possible duplicate sides distinct."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Preserve editorial/supplied numerals and LM027 hold."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "No spiritual financial domination inference."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Seek complete source and actual payment counterparts."
+    }
+  ],
+  "limits": [
+    "Historical written claims, not present-day payment or authority.",
+    "Equal records cannot establish unique events or personal religion."
+  ]
+}

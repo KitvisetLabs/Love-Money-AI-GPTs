@@ -2477,6 +2477,33 @@ def verify_r113():
     assert c["active_year"]-c["deleted_year"]==1 and c["active_amount"]==c["deleted_amount"]==100 and c["unit"] is None and c["actual_settlement"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R113: corrected fiscal entries and uncertain grain reconciliation.")
+def verify_r114():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R114.json").read_text(encoding="utf-8")); m=p["model"]; a=m["return"]; b=m["beer"]; c=m["monthly"]; d=m["isid"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert sum(a["record_drachmas"])==a["printed_drachma"]==8 and sum(F(*x) for x in a["record_obols"])==a["printed_obols"]==3 and a["second_corrected_obol"]!=a["second_deleted_obol"] and a["unique_event_count"] is None
+    assert sum(b["side_amounts"])==b["conditional_distinct_total"]==8 and b["same_date"] and b["other_hand"] and b["unique_event_count"] is None
+    assert 10*c["tens"]+20*c["twenties"]==c["conditional_total"]==180 and c["receipt_year"]-c["liability_year"]==1 and c["actual_total"] is None
+    assert sum(d["visible"])==d["conditional_sum"]==4640 and d["different_categories"] and d["full_reconciliation"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R114: bank-return totals, duplicate-side risk and supplied cumulative amounts.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -2590,3 +2617,4 @@ if __name__=="__main__":
     verify_r111()
     verify_r112()
     verify_r113()
+    verify_r114()

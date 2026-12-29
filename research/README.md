@@ -300,3 +300,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R113 Fiscal correction and measure differences](LM-HIST-REL-R113.md): active sums and partial grain scope.
 
 - [R37 integration](integration/CROSS_PROJECT_INTEGRATION_R37.md) — 1893 positive roots, cost/quality scope and verified host evidence.
+
+- [R114 Bank returns and fiscal receipt scope](LM-HIST-REL-R114.md): duplicates, corrections and conditional sums.
