@@ -272,3 +272,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R106 grain complaint and unresolved balance](LM-HIST-REL-R106.md): distinct documentary claims and arithmetic.
 
 - [R30 cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R30.md) — actual evidence and conditional annual cost.
+
+- [R107 Assignment versus loss accounting](LM-HIST-REL-R107.md): explicit and inferred grain amounts, unresolved encoded numeral.

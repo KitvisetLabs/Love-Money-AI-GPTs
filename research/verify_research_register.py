@@ -2289,6 +2289,33 @@ def verify_r106():
     assert d["initial"]-d["first_received"]==d["computed_remaining"]==60 and d["computed_remaining"]-d["printed_remaining"]==d["missing_difference"]==9 and d["printed_remaining"]-d["other_payment"]==d["printed_final"]==42 and d["scope_reconciled"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R106: complaint arithmetic, duplicated acknowledgement, dated rent receipts and unresolved balance.")
+def verify_r107():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R107.json").read_text(encoding="utf-8")); m=p["model"]; a=m["assessment"]; b=m["shipping"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert a["initial"][0]-a["explicit_assigned"][0]==a["printed_remainder"][0]==5 and a["initial"][1]-F(*a["explicit_assigned"][1])==F(1,2) and a["initial"][2]-a["explicit_assigned"][2]==0
+    assert a["printed_remainder"][1:]==[None]*4 and a["whole_labels"]==2 and a["actual_payment"] is None
+    assert b["sold"]+b["loss"]==b["subtotal"] and b["first_initial"]-b["subtotal"]==b["printed_remainder"]==1306 and F(b["printed_remainder"],b["rate"])==b["conversion"][0]+sum(F(*x) for x in b["conversion"][1:])
+    assert sum(b["second_parts"])==b["second_subtotal"] and b["alternative_hypothesis"]-b["second_subtotal"]==b["second_printed_remaining"] and b["second_encoded_initial"]-b["second_subtotal"]!=b["second_printed_remaining"] and b["full_reconciliation"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R107: assignments, explicit grain loss subtotal, conversion and unresolved alternative.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -2395,3 +2422,4 @@ if __name__=="__main__":
     verify_r104()
     verify_r105()
     verify_r106()
+    verify_r107()

@@ -1,0 +1,240 @@
+{
+  "packet": "LM-HIST-REL-R107",
+  "input": "6eb1dd0a1ee4d6e2b90605e9d2dc09482e67e8cb",
+  "sources": [
+    {
+      "id": "AMST73",
+      "tm": 30099,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/30/30099.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/30/30099.xml",
+      "blob": "64052fb18694f9bfe7ec2bc00ef28e710cffaced",
+      "creator": "DDbDP contributors; P.Amst. 1 73 (1980) or P.Oxy. 16 2023 (1924)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    },
+    {
+      "id": "OXY2023",
+      "tm": 37912,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/37/37912.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/37/37912.xml",
+      "blob": "0ddd05308e4e0b648a45b9494254730b45de3f76",
+      "creator": "DDbDP contributors; P.Amst. 1 73 (1980) or P.Oxy. 16 2023 (1924)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "AMST73",
+      "tokens": [
+        "<lb n=\"4\"/>",
+        "<num value=\"9\">θ</num> <num value=\"1/2\">",
+        "<gap reason=\"illegible\" quantity=\"1\" unit=\"character\"/>",
+        "<lb n=\"6\"/>",
+        "<lb n=\"11\"/>",
+        "<ex>άγησαν</ex>"
+      ],
+      "counts": {
+        "αἱ <expan>π<ex>άσαι</ex></expan>": 2
+      }
+    },
+    {
+      "source": "OXY2023",
+      "tokens": [
+        "<num value=\"121614\">",
+        "<num value=\"115576\">",
+        "<num value=\"4732\">",
+        "<num value=\"120308\">",
+        "<num value=\"1306\">",
+        "<num value=\"108\">ρη</num> <num value=\"1/2\">",
+        "<num value=\"1/3\" rend=\"tick\">γ</num>",
+        "<num value=\"303372\"><num value=\"300000\">γ</num> <num value=\"3372\">",
+        "<num value=\"136934\">",
+        "<num value=\"21358\"/>",
+        "<num value=\"2366\">",
+        "<num value=\"23724\"/>",
+        "<num value=\"9648\">"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "AMST73",
+      "id": "R107-1",
+      "scope": {
+        "initial": [
+          10,
+          10,
+          14,
+          10,
+          20
+        ],
+        "explicit_assigned": [
+          5,
+          [
+            19,
+            2
+          ],
+          14
+        ],
+        "printed_remainder": [
+          5,
+          null,
+          null,
+          null,
+          null
+        ],
+        "whole_labels": 2,
+        "actual_payment": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "OXY2023",
+      "id": "R107-2",
+      "scope": {
+        "first_initial": 121614,
+        "sold": 115576,
+        "loss": 4732,
+        "subtotal": 120308,
+        "printed_remainder": 1306,
+        "retained_choinikes": 8,
+        "rate": 12,
+        "conversion": [
+          108,
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "second_encoded_initial": 303372,
+        "alternative_hypothesis": 33372,
+        "additional_replenishment": 136934,
+        "second_parts": [
+          21358,
+          2366
+        ],
+        "second_subtotal": 23724,
+        "second_printed_remaining": 9648,
+        "full_reconciliation": null
+      },
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "assessment": {
+      "initial": [
+        10,
+        10,
+        14,
+        10,
+        20
+      ],
+      "explicit_assigned": [
+        5,
+        [
+          19,
+          2
+        ],
+        14
+      ],
+      "printed_remainder": [
+        5,
+        null,
+        null,
+        null,
+        null
+      ],
+      "whole_labels": 2,
+      "actual_payment": null
+    },
+    "shipping": {
+      "first_initial": 121614,
+      "sold": 115576,
+      "loss": 4732,
+      "subtotal": 120308,
+      "printed_remainder": 1306,
+      "retained_choinikes": 8,
+      "rate": 12,
+      "conversion": [
+        108,
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "second_encoded_initial": 303372,
+      "alternative_hypothesis": 33372,
+      "additional_replenishment": 136934,
+      "second_parts": [
+        21358,
+        2366
+      ],
+      "second_subtotal": 23724,
+      "second_printed_remaining": 9648,
+      "full_reconciliation": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Seek source image for second arrears number."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Separate assignment from payment and public loss allocation."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Compare role of sailor, not individual identity."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "No religious inference from names or cross sign."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Audit compound fractions and scope of replenishment."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Preserve nested TEI numerals, never sum parent/child values."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "No moral judgment from arithmetic discrepancy."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Locate edition commentary and separate authenticated receipt."
+    }
+  ],
+  "limits": [
+    "Historical accounting claims and local integer arithmetic only; no modern payment, religious or spiritual efficacy claim.",
+    "LM027 retrieval hold unchanged. No emendation of original TEI."
+  ]
+}
