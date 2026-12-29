@@ -208,3 +208,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [R84 monastic orders and group receipt scope](LM-HIST-REL-R84.md): four primary documents, conditional monetary vector and edition alternatives.
 
 - [R85 counted coin receipts and fractional readings](LM-HIST-REL-R85.md): five primary records, credit and uncertainty distinctions.
+
+- 2026-12-29 ICT: Research owner Kanutsanan Pongpanna; R19 30 exact artifacts, 11 repos; corrected source pins, recurring accepted supply and storage.

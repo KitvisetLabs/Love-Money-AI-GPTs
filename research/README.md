@@ -204,3 +204,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R84 monastic orders and group receipt scope](LM-HIST-REL-R84.md): four primary documents, conditional monetary vector and edition alternatives.
 
 - [R85 counted coin receipts and fractional readings](LM-HIST-REL-R85.md): five primary records, credit and uncertainty distinctions.
+
+- [Cross-project integration R19](integration/CROSS_PROJECT_INTEGRATION_R19.md) — 30 exact artifacts, corrected LKL pins and recurring supply control.

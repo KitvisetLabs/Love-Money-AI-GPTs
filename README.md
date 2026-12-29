@@ -71,3 +71,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 
 ## Cite original owner-led research
 Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute original third-party corpus, editions, sources and contributors separately under their original terms. Metadata shape follows [CFF1.2.0](https://github.com/citation-file-format/citation-file-format/blob/396f738fb025b1d8acdb02a56ffc923f95dc8999/schema.json); no new release or DOI.
+
+- [Cross-project integration R19](research/integration/CROSS_PROJECT_INTEGRATION_R19.md): recurring supply balance and corrected source scope.
