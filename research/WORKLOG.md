@@ -219,3 +219,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [Integration](integration/CROSS_PROJECT_INTEGRATION_R20.md): exact 27 artifacts; joint-source acceptance threshold and counterexamples, all claims bounded; CI to verify.
 
 - [R88 bank deposits and interest scope](LM-HIST-REL-R88.md): three Ptolemaic documentary comparisons and currency boundary.
+
+- [R89 transfer registration and cancellation scope](LM-HIST-REL-R89.md): three primary source roles and distinct nominal ratios.

@@ -1804,6 +1804,32 @@ def verify_r88():
     assert c["valuation"]==100 and c["tax"][0]==c["tax_interest"][0] and F(*c["tax_interest"][1:])-F(*c["tax"][1:])==F(*c["conditional_obol_difference"])==F(3,4) and c["actual_rate"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R88: dual metal nominal totals, bank letter and restored interest scope.")
+def verify_r89():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R89.json").read_text(encoding="utf-8")); m=p["model"]; a=m["sale"]; b=m["loan"]; c=m["registration"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert F(a["stated_tax"],a["price"])==F(*a["nominal_ratio"])==F(1,20) and a["label"]==10 and a["true_rate"] is None
+    assert b["principal"]==400 and b["interest"] is None and b["actual_repayment"] is None
+    assert c["basis"]==300 and c["repeats"]==3 and c["actual_fee"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R89: sale nominal ratio, loan cancellation and repeated registration basis.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -1892,3 +1918,4 @@ if __name__=="__main__":
     verify_r86()
     verify_r87()
     verify_r88()
+    verify_r89()

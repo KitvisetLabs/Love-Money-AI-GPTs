@@ -214,3 +214,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R20 cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R20.md) — 11 research repositories, 27 pins; inspect original sources and run paired controls.
 
 - [R88 bank deposits and interest scope](LM-HIST-REL-R88.md): three Ptolemaic documentary comparisons and currency boundary.
+
+- [R89 transfer registration and cancellation scope](LM-HIST-REL-R89.md): three primary source roles and distinct nominal ratios.
