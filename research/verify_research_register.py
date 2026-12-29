@@ -2017,6 +2017,34 @@ def verify_r96():
     assert d["year_assessed"]==13 and d["year_receipt"]==14 and F(*d["amount"])==F(73,3)
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R96: loan discharge attestations, exact grain fraction, lacuna and dated rent.")
+def verify_r97():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R97.json").read_text(encoding="utf-8")); m=p["model"]; a=m["lease"]; b=m["repeat"]; c=m["work"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert [sum(v) for v in zip(a["base"],a["extra"]) ]==a["total"]==[1,3625,5.5]
+    assert F(*a["explicit_wheat"])==178+F(2,3)+F(1,24) and F(*a["explicit_barley"])==158+F(2,3)
+    assert F(*a["land"])==11+F(1,2)+F(1,4)+F(1,16)+F(1,32)+F(1,64) and a["rent_per_land"] is None
+    assert b["mentions"]==[2733,2733] and b["same_scope"] is None
+    assert c["day_tokens"]==[8,12] and c["duration"] is None and c["payment"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R97: mixed annual rent vector, multi-property scope and nonmonetary work certificate.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -2113,3 +2141,4 @@ if __name__=="__main__":
     verify_r94()
     verify_r95()
     verify_r96()
+    verify_r97()

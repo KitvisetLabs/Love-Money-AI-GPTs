@@ -249,3 +249,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [Integration](integration/CROSS_PROJECT_INTEGRATION_R24.md): 27 exact artifacts and 4 bounded review slices; update prior peace evidence.
 
 - [R96 release and grain fraction](LM-HIST-REL-R96.md): documentary attestations and exact local grain arithmetic.
+
+- [R97 mixed lease obligations](LM-HIST-REL-R97.md): exact multi-unit subtotal and absent land allocation, labor certificate separate.
