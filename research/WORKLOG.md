@@ -89,3 +89,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - 2026-12-29 [R41 visual locator review](LM-VISUAL-R41.md): five source images manually inspected, portrait metadata hold; six exact text anchors, no OCR/identities/bank claims.
 
 - [R42 Ptolemaic granary fractional charge reconciliation](LM-HIST-REL-R42.md): exact reconstructed intermediate amounts, alternative numeral and fragments, no actual payment claims; eight lanes.
+
+- [R43 LM027 retrieval-quality hold](../datasets/drive-import/RETRIEVAL_QUALITY.md): 1,279/5,280 known defective raw rows blocked; 4,001 remaining unverified, manual original page exceptions empty; all eight lanes apply gate.

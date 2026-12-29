@@ -33,3 +33,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [Love Money research hub: eight concurrent lanes, initial evidence register and next actions](research/README.md).
 
 - [Latest historical-political-religious research: R03](research/LM-HIST-POL-REL-R03-1225-ADMIN.md).
+
+- [Mandatory dataset retrieval quality gate](datasets/drive-import/RETRIEVAL_QUALITY.md): 1,279 defective raw rows held; 4,001 remaining unverified candidates.
