@@ -1,0 +1,310 @@
+{
+  "packet": "LM-HIST-REL-R105",
+  "input": "85aff3b9560527f90c6c1b80a063c9da1e0bc54a",
+  "sources": [
+    {
+      "id": "DRYTON44",
+      "tm": 643,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/0/643.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/0/643.xml",
+      "blob": "cd56c2b9cf28896a433f75d179cfdd6f7f5fbae6",
+      "creator": "DDbDP contributors; exact named editions 2002/1968/1995",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    },
+    {
+      "id": "BGU2099",
+      "tm": 9609,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/9/9609.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/9/9609.xml",
+      "blob": "d62a1967e9f0a9605d61675007d6b355f8f95ee6",
+      "creator": "DDbDP contributors; exact named editions 2002/1968/1995",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    },
+    {
+      "id": "BGU2670",
+      "tm": 23394,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/23/23394.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/23/23394.xml",
+      "blob": "6dd78ad72c3a626a1938d66b8968f13a3729982d",
+      "creator": "DDbDP contributors; exact named editions 2002/1968/1995",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "DRYTON44",
+      "tokens": [
+        "<num value=\"60\">ξ",
+        "<num value=\"25\">κε",
+        "<num value=\"85\">πε",
+        "<num value=\"1/12\"",
+        "<num value=\"1/3\"",
+        "<num value=\"82\"><unclear>π",
+        "<num value=\"1/6\"",
+        "<num value=\"77\">οζ",
+        "παστοφορίωι"
+      ]
+    },
+    {
+      "source": "BGU2099",
+      "tokens": [
+        "ἀντίγρ<ex>αφον",
+        "<num value=\"160\">ρξ",
+        "<num value=\"40\">μ",
+        "<num value=\"200\">σ</num></supplied>",
+        "ἑξ",
+        "<supplied reason=\"lost\" cert=\"low\">ρτου μέρους"
+      ]
+    },
+    {
+      "source": "BGU2670",
+      "tokens": [
+        "<num value=\"109\">ρθ",
+        "νομῆς",
+        "<num value=\"200\">σ",
+        "<num value=\"625\">χκε",
+        "<num value=\"1140\">Αρμ",
+        "<num value=\"35\">λε"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "DRYTON44",
+      "id": "R105-1",
+      "scope": {
+        "initial": [
+          60,
+          25
+        ],
+        "total": 85,
+        "castor": [
+          1,
+          0.5
+        ],
+        "wheat_issues": [
+          [
+            3,
+            4
+          ],
+          [
+            19,
+            12
+          ]
+        ],
+        "printed_issues": [
+          7,
+          3
+        ],
+        "computed_remaining": [
+          248,
+          3
+        ],
+        "printed_remaining": [
+          493,
+          6
+        ],
+        "difference": [
+          1,
+          2
+        ],
+        "bins": [
+          40,
+          37
+        ],
+        "printed_bin_total": 77,
+        "one_named_store": [
+          67,
+          12
+        ],
+        "computed_bins_plus_one": [
+          991,
+          12
+        ],
+        "bin_diff": [
+          5,
+          12
+        ],
+        "reconciliation": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "BGU2099",
+      "id": "R105-2",
+      "scope": {
+        "amounts": [
+          160,
+          40
+        ],
+        "computed_total": 200,
+        "printed_total_supplied": true,
+        "witness_receipt_claimed": true,
+        "independent_receipt": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "BGU2670",
+      "id": "R105-3",
+      "scope": {
+        "visit": [
+          109,
+          2
+        ],
+        "pasturage": 200,
+        "barley_money": [
+          4,
+          4
+        ],
+        "printed_subtotal": 8,
+        "larger_totals": [
+          625,
+          1140
+        ],
+        "full_reconciliation": null
+      },
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "grain": {
+      "initial": [
+        60,
+        25
+      ],
+      "total": 85,
+      "castor": [
+        1,
+        0.5
+      ],
+      "wheat_issues": [
+        [
+          3,
+          4
+        ],
+        [
+          19,
+          12
+        ]
+      ],
+      "printed_issues": [
+        7,
+        3
+      ],
+      "computed_remaining": [
+        248,
+        3
+      ],
+      "printed_remaining": [
+        493,
+        6
+      ],
+      "difference": [
+        1,
+        2
+      ],
+      "bins": [
+        40,
+        37
+      ],
+      "printed_bin_total": 77,
+      "one_named_store": [
+        67,
+        12
+      ],
+      "computed_bins_plus_one": [
+        991,
+        12
+      ],
+      "bin_diff": [
+        5,
+        12
+      ],
+      "reconciliation": null
+    },
+    "bank_copy": {
+      "amounts": [
+        160,
+        40
+      ],
+      "computed_total": 200,
+      "printed_total_supplied": true,
+      "witness_receipt_claimed": true,
+      "independent_receipt": null
+    },
+    "fragment_account": {
+      "visit": [
+        109,
+        2
+      ],
+      "pasturage": 200,
+      "barley_money": [
+        4,
+        4
+      ],
+      "printed_subtotal": 8,
+      "larger_totals": [
+        625,
+        1140
+      ],
+      "full_reconciliation": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Check original account images and other entries."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Distinguish bank-copy receipt and official account stages."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Preserve welfare/consumption categories without profiling."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Temple room storage not inferred spiritual function."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Preserve inconsistent quantities as alternative rather than forcing reconciliation."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Track supplied totals and lost line; LM027 hold."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "No spiritual effect or social ranking."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Seek independent witness receipt and matched balances."
+    }
+  ],
+  "limits": [
+    "Documentary arithmetic counterexample, no correction to source, no contemporary payment or causal claim."
+  ]
+}

@@ -280,3 +280,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 
 ## 2026-12-29 23:50 ICT — R29
 - [Integration](integration/CROSS_PROJECT_INTEGRATION_R29.md): 26 exact pins, four review slices, source denominator conflict and combined weather/quality reversal.
+
+- [R105 grain discrepancy and supplied bank total](LM-HIST-REL-R105.md): exact local arithmetic, alternatives unresolved.

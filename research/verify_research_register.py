@@ -2233,6 +2233,35 @@ def verify_r104():
     assert sum(v[0] for v in b["selected_craft_vectors"])==3 and sum(6*v[1]+v[2] for v in b["selected_craft_vectors"])==6*b["conditional_craft"][1]+b["conditional_craft"][2]
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R104: conditional tax subset and aggregate printed talent component, damaged remainders held.")
+def verify_r105():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R105.json").read_text(encoding="utf-8")); m=p["model"]; a=m["grain"]; b=m["bank_copy"]; c=m["fragment_account"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert sum(a["initial"])==a["total"]==85 and sum(a["castor"])==1.5
+    assert sum(F(*x) for x in a["wheat_issues"])==F(*a["printed_issues"])==F(7,3)
+    assert a["total"]-F(*a["printed_issues"])==F(*a["computed_remaining"]) and F(*a["computed_remaining"])-F(*a["printed_remaining"])==F(*a["difference"])==F(1,2)
+    assert sum(a["bins"])==a["printed_bin_total"]==77 and 77+F(*a["one_named_store"])==F(*a["computed_bins_plus_one"]) and F(*a["computed_bins_plus_one"])-F(*a["printed_remaining"])==F(*a["bin_diff"])==F(5,12) and a["reconciliation"] is None
+    assert sum(b["amounts"])==b["computed_total"]==200 and b["printed_total_supplied"] and b["independent_receipt"] is None
+    assert sum(c["barley_money"])==c["printed_subtotal"]==8 and c["full_reconciliation"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R105: exact grain arithmetic discrepancy, supplied bank total and fragment subtotal.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -2337,3 +2366,4 @@ if __name__=="__main__":
     verify_r102()
     verify_r103()
     verify_r104()
+    verify_r105()
