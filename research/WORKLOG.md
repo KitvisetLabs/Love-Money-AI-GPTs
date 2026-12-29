@@ -132,3 +132,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [R59 priesthood fees and poll-tax protest](LM-HIST-REL-R59.md): three primary hashes and fee/petition scope, all eight lanes and R05.
 
 - [R60 clergy arrears and erased surcharge](LM-HIST-REL-R60.md): exact primary XMLs, restored subtotal and separate units, all lanes/R05.
+
+- 2026-12-29 ICT 20:06: Research owner Kanutsanan Pongpanna; R06 integrates 17 exact source records, four compatible groups and independent gate and accepted-resource calculations.
