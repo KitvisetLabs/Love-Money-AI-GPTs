@@ -258,3 +258,6 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [R98 temple finance and contingent obligations](LM-HIST-REL-R98.md): cession, bank, order and receipt.
 
 - [R99 treasury, nil report and register](LM-HIST-REL-R99.md): label restoration, local arithmetic and unresolved aggregate.
+
+## 2026-12-29 23:20 ICT — R26
+- [Integration](integration/CROSS_PROJECT_INTEGRATION_R26.md): 29 exact pins, 4 bounded review slices, accepted-cost threshold and actual source results.

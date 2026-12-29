@@ -248,3 +248,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R98 temple finance and contingent obligations](LM-HIST-REL-R98.md): cession, bank, order and receipt.
 
 - [R99 treasury, nil report and register](LM-HIST-REL-R99.md): label restoration, local arithmetic and unresolved aggregate.
+
+- [R26 cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R26.md) — competing textual edition and acceptance cost scope.

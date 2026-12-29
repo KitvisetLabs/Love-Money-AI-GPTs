@@ -87,3 +87,5 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 - [R24 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R24.md) — 27 pins, 4 review slices and peace longitudinal revision.
 
 - [R25 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R25.md) — 29 exact pins, four bounded reviews and uncertain cost crossover.
+
+- [R26 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R26.md) — 29 exact pins, four bounded reviews, contested electronic reading and accepted-cost reversal.
