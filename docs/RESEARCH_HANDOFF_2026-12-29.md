@@ -8,7 +8,11 @@
 - Reproduce: `python scripts/open_source_guard.py` and `python -m unittest discover -s scripts -p 'test_open_source_guard.py'`. CI entry: [.github/workflows/open-source-records.yml](../.github/workflows/open-source-records.yml). Check the current GitHub Actions result; do not assume a pass from documentation.
 - Research contributors: read [README](../README.md), [current license](../LICENSE), [historical migration](../LICENSE-MIGRATION-PROPOSAL.md), and [provenance](../PROVENANCE.yml). Preserve source URLs, exact versions, rights, methods, results/negative findings, limitations and a next-action handoff in every substantive commit. Use public material only; do not release private or unlicensed records.
 
-## Next substantive research task — LM-R01 / OPEN
+## Current update — LM-R01 completed; R02 next
+
+The historical LM-R01 checklist below was completed as an **initial research evidence packet** at `469679c790c1f7426d4545473741845b18063a31`. See [research hub](../research/README.md), [evidence packet](../research/LM-R01_EVIDENCE_PACKET.md) and [worklog](../research/WORKLOG.md). This did not establish empirical causation or complete the rights audit. Do not redo LM-R01. First read the [owner scope audit](../research/OWNER_SCOPE_AND_READINESS.md) and original source locators; continue with R02 tasks in LM-R01 §5 while retaining the case-specific methodology, source attribution, rights and uncertainty boundaries.
+
+## Historical research task checklist — LM-R01 / COMPLETED AS INITIAL PACKET
 Owner/workstream: Love Money comparative monetary systems and civilization research. Start from [dataset guide](../datasets/drive-import/README.md) and [29-source manifest](../datasets/drive-import/manifest.json). Corpus baseline at the input commit: 29 sources, 5,280 JSONL rows from 22 text/spreadsheet sources; six images retained without OCR, one empty document, and LM-027 legacy Thai extraction needs repair.
 
 1. Run `cd datasets/drive-import && python verify_dataset.py`; record the source commit, count, and exit code. Consult each original before citing unclear OCR/extraction.

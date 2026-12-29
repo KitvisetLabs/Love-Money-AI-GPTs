@@ -1,6 +1,6 @@
 # Love Money research programme / ระบบการเงินและอารยธรรมมนุษย์
 
-Mission: investigate the links between monetary systems, economic and political institutions, society, religion and the creator's **อาถรรพ์คอนโทรล** concept across historical periods and future scenarios, without presuming contested claims true. Corpus baseline: [6a58b3f](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/commit/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad), LM-R01.
+Mission: investigate the links between monetary systems, economic and political institutions, society, religion and the creator's **อาถรรพ์คอนโทรล** concept across historical periods and future scenarios, without presuming contested claims true. Read the [owner scope audit](OWNER_SCOPE_AND_READINESS.md) before starting new research. Its source-located corrections clarify the historical interaction of money, power, society, culture and religion and the event-specific equation method. Corpus baseline: [6a58b3f](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/commit/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad), LM-R01.
 
 | ID | สายวิจัย | Next bounded output |
 |---|---|---|
