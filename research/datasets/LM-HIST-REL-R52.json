@@ -1,0 +1,165 @@
+{
+  "packet": "LM-HIST-REL-R52",
+  "input": "f1619c0d472d62eef013c482fbb8d47d20284a27",
+  "sources": [
+    {
+      "id": "OXY5061",
+      "url": "https://papyri.info/current/128902?p=38838&rows%3D3%26start%3D38837%26fl%3Did%2Ctitle%26fq%3Dseries_led_path%3A%2A%3B3%282%29.5.513%3B%2A%3B%2A%26sort%3Dseries%2Basc%2Cvolume%2Basc%2Citem%2Basc=&t=56020",
+      "creator": "Olga Pelcer (2010), DDbDP/HGV/TM",
+      "version": "P.Oxy.75 5061, TM128902, current transcription finalized 2011-02-15, accessed 2026-12-29",
+      "rights": "DDbDP/HGV CC BY 3.0; translation/image rights separate; independent paraphrase."
+    },
+    {
+      "id": "BER106",
+      "url": "https://papyri.info/current/70883?p=8193&rows%3D3%26start%3D8192%26fl%3Did%2Ctitle%26fq%3Dlatest_date%3A%5B-2500%2BTO%2B650%5D%26fq%3Dlatest_date%3A%5B-2500%2BTO%2B650%5D%26fq%3Dcollection%3Acurrent%26sort%3Dseries%2Basc%2Cvolume%2Basc%2Citem%2Basc=&t=68576",
+      "creator": "Roger S. Bagnall, Christina Helms and Arthur M. F. W. Verhoogt (2000), DDbDP/HGV/TM and APIS",
+      "version": "O.Berenike I 106, TM70883, current transcription includes BL13.269 corrections, accessed 2026-12-29",
+      "rights": "DDbDP/HGV CC BY 3.0; APIS CC BY-NC 3.0; translation/image rights separate."
+    }
+  ],
+  "rows": [
+    {
+      "id": "R52-1",
+      "source": "OXY5061",
+      "locator": "metadata; lines7–9",
+      "observation": "Oxyrhynchos, 278-10-28 catalog, Probus year2 Hathyr1; previous harvest not same as receipt date",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R52-2",
+      "source": "OXY5061",
+      "locator": "lines1–3 apparatus",
+      "observation": "Named receiver and uncertain landowner name Theo—; alternative Greek name reading, no identity merge",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R52-3",
+      "source": "OXY5061",
+      "locator": "lines4–7",
+      "observation": "Six artabas wheat by tenth measure, repeats total six plus numeral six; one receipt statement not 18; 'tenth measure' not tax rate",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R52-4",
+      "source": "OXY5061",
+      "locator": "lines9–11 and HGV subject",
+      "observation": "Named substitute writer for recipient who lacks writing, possible seed grain catalog classification; no forced role or agricultural yield",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R52-5",
+      "source": "BER106",
+      "locator": "metadata; lines1–4 apparatus",
+      "observation": "Berenike receipt catalog Sep20 61 uncertain Nero year, Gratus vs Tratos and transport/month vs Coptos reading alternatives; no identity merge",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R52-6",
+      "source": "BER106",
+      "locator": "lines5–9",
+      "observation": "Possible wheat20 artabas restored, barley4 artabas repeated total4, chaff 1½ loads repeated; commodity/unit distinct",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R52-7",
+      "source": "BER106",
+      "locator": "lines10–12; commentary",
+      "observation": "Second hand balance fragment unreadable; same hand attribution with other ostracon is editorial, not same transaction; no balance amount",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R52-8",
+      "source": "BER106",
+      "locator": "APIS title and translation lines1–2",
+      "observation": "Translation depicts relation of enslaved persons and Caesar's household; descriptive historical exploitation, no permission, no religious identity or motive assigned",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "oxy": {
+      "receipt_amount": 6,
+      "repeated_terms": [
+        6,
+        6,
+        6
+      ],
+      "naive_duplicate_total": 18,
+      "actual_tax_rate": null,
+      "actual_measure_capacity": null,
+      "actual_total_harvest": null
+    },
+    "ber": {
+      "possible_wheat_artabas": 20,
+      "barley_artabas": 4,
+      "chaff_load_halves": 3,
+      "conditional_artabas_sum_if_same_unit_scope": 24,
+      "conditional_grain_vector": [
+        20,
+        4
+      ],
+      "actual_wheat_confirmation": null,
+      "actual_chaff_conversion": null,
+      "actual_balance": null,
+      "actual_common_capacity": null
+    },
+    "actual_cross_document_transfer": null,
+    "actual_religious_allocation": null,
+    "actual_independent_delivery": null
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_ROMAN_EGYPT_GRAIN_RECEIPT_UNIT_SCOPE",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_ROMAN_EGYPT_GRAIN_RECEIPT_UNIT_SCOPE",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_ROMAN_EGYPT_GRAIN_RECEIPT_UNIT_SCOPE",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_ROMAN_EGYPT_GRAIN_RECEIPT_UNIT_SCOPE",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_ROMAN_EGYPT_GRAIN_RECEIPT_UNIT_SCOPE",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_ROMAN_EGYPT_GRAIN_RECEIPT_UNIT_SCOPE",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_ROMAN_EGYPT_GRAIN_RECEIPT_UNIT_SCOPE",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Independent contemporary records and rights"
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_ROMAN_EGYPT_GRAIN_RECEIPT_UNIT_SCOPE",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Independent contemporary records and rights"
+    }
+  ],
+  "limits": [
+    "No inferred tax rate or yield from measure label",
+    "No total spanning dates, commodities or load dimensions",
+    "No exploitation action or person spiritual classification",
+    "LM027 held; central registry preserved"
+  ]
+}

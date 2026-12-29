@@ -109,3 +109,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - 2026-12-29 ICT: Added cross-project integration R01: 11 repositories, 17 read-back-verified pins, six compatible research groups; explicit boundaries and next tests. Offline registry checks added to CI.
 
 - [R51 Petra repeated shares, capital and role distinctions](LM-HIST-REL-R51.md): actual three fragments, separate manuscript sides and conditional totals never promoted; eight lanes.
+
+- [R52 Roman Egypt grain receipt measure and repeated amounts](LM-HIST-REL-R52.md): two primary sources, scope/commodity distinctions and source alternatives, eight lanes.

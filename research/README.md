@@ -105,3 +105,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [Cross-project integration R01](integration/CROSS_PROJECT_INTEGRATION_R01.md) — 6 compatible groups covering all 11 projects; machine registry and verification script.
 
 - [R51 Petra repeated shares, capital and role distinctions](LM-HIST-REL-R51.md): actual three fragments, separate manuscript sides and conditional totals never promoted; eight lanes.
+
+- [R52 Roman Egypt grain receipt measure and repeated amounts](LM-HIST-REL-R52.md): two primary sources, scope/commodity distinctions and source alternatives, eight lanes.

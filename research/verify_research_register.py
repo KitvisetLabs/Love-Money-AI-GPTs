@@ -895,6 +895,18 @@ def verify_r51():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("R51: repeated share and capital alternatives, separate manuscript sides, actual outcome unknown, eight lanes.")
 
+def verify_r52():
+    p=json.loads((DATA / "LM-HIST-REL-R52.json").read_text(encoding="utf-8"))
+    assert len(p["sources"])==2 and len(p["rows"])==8 and {r["source"] for r in p["rows"]}=={r["id"] for r in p["sources"]}
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"])
+    m=p["model"]; a=m["oxy"]; b=m["ber"]
+    assert a["repeated_terms"]==[a["receipt_amount"]]*3 and sum(a["repeated_terms"])==a["naive_duplicate_total"]==18 and a["receipt_amount"]==6
+    assert b["conditional_grain_vector"]==[b["possible_wheat_artabas"],b["barley_artabas"]]==[20,4]
+    assert sum(b["conditional_grain_vector"])==b["conditional_artabas_sum_if_same_unit_scope"]==24 and b["chaff_load_halves"]==3
+    assert all(x is None for x in (a["actual_tax_rate"],a["actual_measure_capacity"],a["actual_total_harvest"],b["actual_wheat_confirmation"],b["actual_chaff_conversion"],b["actual_balance"],b["actual_common_capacity"],m["actual_cross_document_transfer"],m["actual_religious_allocation"],m["actual_independent_delivery"]))
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("R52: grain receipt repeat and commodity/measure vectors, uncertain source and roles, eight lanes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -946,3 +958,4 @@ if __name__=="__main__":
     verify_r49()
     verify_cross_r50()
     verify_r51()
+    verify_r52()
