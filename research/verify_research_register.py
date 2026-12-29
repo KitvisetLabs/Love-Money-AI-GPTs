@@ -1106,6 +1106,30 @@ def verify_r61():
     assert all(v is None for x in (a,b,c,m) for k,v in x.items() if k.startswith("actual_")) and len({r["id"] for r in p["lane_status"]})==8 and all(r["actual_independent_settlement"] is None for r in p["rows"])
     print("R61: four exact TEI hashes, parallel witness not duplicate payment, labor petition and nomination scope.")
 
+
+def verify_r62():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    p=json.loads((DATA / "LM-HIST-REL-R62.json").read_text(encoding="utf-8")); m=p["model"]; a=m["representative_markers"]; b=m["historical_numbers"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in txt and all(token in txt for token in r["tokens"]),s["id"]
+    assert a["bacch19_named"]+a["bacch22_stated"]+a["bacch21_stated"]==a["naive_add_reps"]==8 and a["roster_bacch21"]==16
+    assert len({r["scope"] for r in m["claims"]})==4 and m["claims"][0]["requested_absence_of_all_labor"] is False and all(r["actual_decision"] is None for r in m["claims"])
+    assert b["bacch19_age_markers"]==[40,35] and b["mich_prior_regnal_year"]==18
+    assert all(v is None for x in (a,b,m) for k,v in x.items() if k.startswith("actual_")) and len({r["id"] for r in p["lane_status"]})==8 and all(r["actual_independent_settlement"] is None for r in p["rows"])
+    print("R62: four exact TEI hashes, local work vs personal exemption, possible parallel dossier and separate age/year values.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -1167,3 +1191,4 @@ if __name__=="__main__":
     verify_r59()
     verify_r60()
     verify_r61()
+    verify_r62()
