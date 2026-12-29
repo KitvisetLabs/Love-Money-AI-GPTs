@@ -43,3 +43,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 2026-12-29 — [R19](LM-HIST-REL-R19.md): rule, two distinct bid/complaint sources, and actual R16 original-direction disagreement; eight observations, two conditional rule fixtures; no final award or compliance proven.
 
 2026-12-29 — [R20](LM-HIST-REL-R20.md): two actual receipt assertions, four source locators/eight claims, two recorded balance checks; date variant and independent bank evidence open.
+
+2026-12-29 — [R21](LM-HIST-REL-R21.md): four Darius-era source records/eight claims, cumulative receipt difference, date/source uncertainty; separate from Milon and no actual appointment-fee rate.

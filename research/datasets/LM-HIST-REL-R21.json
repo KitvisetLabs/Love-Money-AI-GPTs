@@ -1,0 +1,174 @@
+{
+  "packet": "LM-HIST-REL-R21",
+  "input": "75c2aee9415a1726f62b6d1fc66ef80062873230",
+  "sources": [
+    {
+      "id": "SAT",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=100460",
+      "creator": "Jan Moje, ERC ELEPHANTINE",
+      "version": "data 100460 last change 2022-07-29; P.Berlin13540 TM46470; Spiegelberg 1928 no1, Martin 1996 C1",
+      "rights": "CC BY-NC-SA 4.0 dataset; facts/locators only, independently phrased; no images or translations copied."
+    },
+    {
+      "id": "PRIESTS",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=100482",
+      "creator": "Jan Moje, ERC ELEPHANTINE",
+      "version": "data 100482 last change 2022-07-29; P.Berlin13539 TM46469; Spiegelberg 1928 no2, Martin 1996 C3",
+      "rights": "CC BY-NC-SA 4.0 dataset; facts/locators only, independently phrased; no images or translations copied."
+    },
+    {
+      "id": "PAID",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=100280",
+      "creator": "Jan Moje, ERC ELEPHANTINE",
+      "version": "data 100280 last change 2022-07-29; P.Berlin13582 TM45690; Zauzich 1978, Martin 1996 C35",
+      "rights": "CC BY-NC-SA 4.0 dataset; facts/locators only, independently phrased; no images or translations copied."
+    },
+    {
+      "id": "EARLY",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=100342",
+      "creator": "Jan Moje, ERC ELEPHANTINE",
+      "version": "data 100342 last change 2022-07-29; P.Berlin23594 TM45722; Zauzich 1971 no221, DBL 2005 p17",
+      "rights": "CC BY-NC-SA 4.0 dataset; facts/locators only, independently phrased; no images or translations copied."
+    }
+  ],
+  "rows": [
+    {
+      "id": "R21-1",
+      "source": "SAT",
+      "locator": "R 1–3",
+      "claim": "Farandata letter to Khnum priests says one candidate fled, another served another man, and such a person cannot hold lesonis office.",
+      "actual_independent_bank_ledger": null
+    },
+    {
+      "id": "R21-2",
+      "source": "SAT",
+      "locator": "R 4–9",
+      "claim": "Appointment subject to Darius' instruction and suitability; Demotic version of Aramaic letter according to metadata; countersigner role uncertain.",
+      "actual_independent_bank_ledger": null
+    },
+    {
+      "id": "R21-3",
+      "source": "SAT",
+      "locator": "R9, date",
+      "claim": "Regnal 30 Choiak29, catalogue Apr16 492 BCE.",
+      "actual_independent_bank_ledger": null
+    },
+    {
+      "id": "R21-4",
+      "source": "PRIESTS",
+      "locator": "R1–4",
+      "claim": "Priests report replacing Petechnoumis with Eschnompmetis in year29, affirm agreement and intended offerings.",
+      "actual_independent_bank_ledger": null
+    },
+    {
+      "id": "R21-5",
+      "source": "PRIESTS",
+      "locator": "R4–5, date",
+      "claim": "Reported letter year30 Thoth2, catalogue Dec20 492 BCE; metadata characterizes replacement against satrap order.",
+      "actual_independent_bank_ledger": null
+    },
+    {
+      "id": "R21-6",
+      "source": "PAID",
+      "locator": "R1–2",
+      "claim": "Darius year35 Pharmuthi; Teos priest receipt for 1 silver deben brought by father Pibesis.",
+      "actual_independent_bank_ledger": null
+    },
+    {
+      "id": "R21-7",
+      "source": "PAID",
+      "locator": "R3–4",
+      "claim": "Total 2 silver deben to collection box associated with Farnava, prior payment included; exact fifth/refinement wording uncertain.",
+      "actual_independent_bank_ledger": null
+    },
+    {
+      "id": "R21-8",
+      "source": "EARLY",
+      "locator": "catalogue, date, persons",
+      "claim": "Separate year10 receipt, 512 BCE range, Teos with matching patronymic and Ravaka; online transcription/translation unavailable.",
+      "actual_independent_bank_ledger": null
+    }
+  ],
+  "receipt": {
+    "new_reported_deben": 1,
+    "total_reported_deben": 2,
+    "derived_prior_if_same_ledger": 1,
+    "incorrect_double_count": 3,
+    "independent_actual_cash": null,
+    "appointment_fee": "catalogue presumption only",
+    "actual_rate": null
+  },
+  "dates": {
+    "sat_regnal": 30,
+    "sat_month": "Choiak",
+    "sat_gregorian": "492 BCE Apr16",
+    "priests_regnal": 30,
+    "priests_month": "Thoth",
+    "priests_gregorian": "492 BCE Dec20",
+    "resolved_sequence": null,
+    "early_bce": 512,
+    "later_bce": 487,
+    "calendar_year_difference": 25,
+    "person_same": null
+  },
+  "method": {
+    "primary": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb8_root-pli-ms.json",
+    "locators": [
+      "vb8:1.2",
+      "vb8:8.8",
+      "vb8:14.7",
+      "vb8:16.7"
+    ],
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara",
+    "rights": "Pinned LICENSE.md CC0 supported translations, separate rights; locators only.",
+    "analogy": [
+      "Prevent conflation",
+      "Correct assumptions",
+      "Develop comparisons",
+      "Preserve reviewable results"
+    ]
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_PERSIAN_TEMPLE_DOCUMENTS",
+      "next_action": "Review calendar conversion and compare original P13539/P13540; P23594 body."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_PERSIAN_TEMPLE_DOCUMENTS",
+      "next_action": "Compare appointment directives and actual institutional records."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_PERSIAN_TEMPLE_DOCUMENTS",
+      "next_action": "Study eligibility and status claims without imposing moral judgments."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_PERSIAN_TEMPLE_DOCUMENTS",
+      "next_action": "Determine appointment fee context; distinguish rituals and governance."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_PERSIAN_TEMPLE_DOCUMENTS",
+      "next_action": "Do not double count receipt total; no rate before unknown wording resolved."
+    },
+    {
+      "id": "LM-AI",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Classify order/reply/receipt and source metadata disagreement."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Religious authority claims not supernatural mechanisms."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Separate modern institutional comparison."
+    }
+  ],
+  "limits": "Different era and persons from Milon; not one continuous institution or causal proof. Appointment-fee purpose, identity, chronology and actual independent cash unresolved."
+}

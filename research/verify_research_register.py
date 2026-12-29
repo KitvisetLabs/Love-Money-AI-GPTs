@@ -375,6 +375,20 @@ def verify_r20():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("R20: four locators, eight claims, two distinct receipt assertions, two balance checks, date uncertainty; eight lanes.")
 
+def verify_r21():
+    p=json.loads((DATA / "LM-HIST-REL-R21.json").read_text(encoding="utf-8"))
+    assert len({r["id"] for r in p["sources"]})==4 and len({r["id"] for r in p["rows"]})==8
+    assert {r["source"] for r in p["rows"]}=={r["id"] for r in p["sources"]}
+    assert all(r["actual_independent_bank_ledger"] is None for r in p["rows"])
+    a=p["receipt"]; d=p["dates"]
+    assert a["total_reported_deben"]-a["new_reported_deben"]==a["derived_prior_if_same_ledger"]==1
+    assert a["total_reported_deben"]+a["new_reported_deben"]==a["incorrect_double_count"]==3
+    assert a["independent_actual_cash"] is None and a["actual_rate"] is None
+    assert d["early_bce"]-d["later_bce"]==d["calendar_year_difference"]==25
+    assert d["resolved_sequence"] is None and d["person_same"] is None
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("R21: four Persian-era records, eight claims, receipt total and date boundaries; eight lanes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -396,3 +410,4 @@ if __name__=="__main__":
     verify_r18()
     verify_r19()
     verify_r20()
+    verify_r21()

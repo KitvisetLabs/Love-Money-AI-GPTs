@@ -39,3 +39,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 [R19 auction rule and contested bid](LM-HIST-REL-R19.md) · [register](datasets/LM-HIST-REL-R19.json): specific initial-quarter and 10% overbid rule, claimant dispute, actual missing bid, R16 source-direction correction.
 
 [R20 Milon receipt assertions](LM-HIST-REL-R20.md) · [register](datasets/LM-HIST-REL-R20.json): two receipt events and four witnesses, 20/21 drachmas, no duplicate transfer or auction nexus.
+
+[R21 Persian-era temple appointment](LM-HIST-REL-R21.md) · [register](datasets/LM-HIST-REL-R21.json): satrap directive/priests' response, actual 1/2 deben receipt and distinct earlier record; date and fee scope unresolved.
