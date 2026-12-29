@@ -144,3 +144,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [Cross-project integration R08](integration/CROSS_PROJECT_INTEGRATION_R08.md) — 22 exact artifacts, independent/shared coverage controls.
 
 - [R65 rotating leases and tax recipient differences](LM-HIST-REL-R65.md): three exact primary XMLs; conditional crop and seed accounting, payer boundaries; all eight lanes.
+
+- [R66 temple trade concessions and accounts](LM-HIST-REL-R66.md): four exact primary XMLs; matching amounts not a same transaction, all eight lanes.

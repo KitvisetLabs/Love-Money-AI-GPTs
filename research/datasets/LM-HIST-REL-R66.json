@@ -1,0 +1,216 @@
+{
+  "packet": "LM-HIST-REL-R66",
+  "input": "f6ca5d208bbc0f66d6a54254a48a8e1d3b61defc",
+  "sources": [
+    {
+      "id": "LOND335",
+      "tm": 11715,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/11/11715.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/11/11715.xml",
+      "blob": "6496b0d08427c692c3cf1476eed1eb6415a32b8d",
+      "creator": "DDbDP contributors/DC3",
+      "version": "P.Lond.2 335 (1898)/Chrest.Wilck.323 (1912)",
+      "rights": "DDbDP TEI CC BY 3.0 explicit XML header, original analysis; no translation/image copied"
+    },
+    {
+      "id": "LOND286",
+      "tm": 11670,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/11/11670.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/11/11670.xml",
+      "blob": "f8861e07e169c98c2f028bee3cdfee1804adf4af",
+      "creator": "DDbDP contributors/DC3",
+      "version": "P.Lond.2 286 (1898)/Chrest.Wilck.315 (1912)",
+      "rights": "DDbDP TEI CC BY 3.0 explicit XML header, original analysis; no translation/image copied"
+    },
+    {
+      "id": "AMH119",
+      "tm": 10101,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/10/10101.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/10/10101.xml",
+      "blob": "b62dfc1d6f31821c30ae2c0546c802c6650c0672",
+      "creator": "DDbDP contributors/DC3",
+      "version": "P.Amh.2 119 (1901)",
+      "rights": "DDbDP TEI CC BY 3.0 explicit XML header, original analysis; no translation/image copied"
+    },
+    {
+      "id": "LOUVRE4",
+      "tm": 11853,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/11/11853.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/11/11853.xml",
+      "blob": "d8061c90f44a2b8cf962532014617457241b2d47",
+      "creator": "DDbDP contributors/DC3",
+      "version": "P.Louvre1 4 (1998)/C.Clergé2 116 (2018)",
+      "rights": "DDbDP TEI CC BY 3.0 explicit XML header, original analysis; no translation/image copied"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "LOND335",
+      "tokens": [
+        "<num value=\"7\">ζ</num>",
+        "<num value=\"11\">ια</num>",
+        "<num value=\"12\">ιβ</num>",
+        "ἀνήλωκας",
+        "<num value=\"120\">ρκ</num>",
+        "<num value=\"8\">η</num>",
+        "τὰ θάλεια"
+      ]
+    },
+    {
+      "source": "LOND286",
+      "tokens": [
+        "<num value=\"240\"/>",
+        "<num value=\"10\"/>",
+        "<num value=\"4\"/>",
+        "ἐπικεχωρήκαμεν",
+        "γναφικὴν"
+      ]
+    },
+    {
+      "source": "AMH119",
+      "tokens": [
+        "διέγρ<ex>αψαν",
+        "ἐπὶ <expan>λόγ<ex>ου",
+        "<num value=\"300\">τ</num>",
+        "χειρ<supplied reason=\"lost\">ωναξ<ex>ίου"
+      ]
+    },
+    {
+      "source": "LOUVRE4",
+      "tokens": [
+        "<num value=\"240\">σμ</num>",
+        "<num value=\"24\">κδ</num>",
+        "<num value=\"16\">ιϛ</num>",
+        "<num value=\"12\">ιβ</num>",
+        "<num value=\"308\">τη</num>",
+        "<num value=\"328\">τκη</num>",
+        "<num value=\"637\">χλζ</num>",
+        "γναφέων κώμης"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "LOND335",
+      "loc": "4–22",
+      "claim": "Temple mill lease expenditure-offset for 7–11, 120 drachmas annually from 12, stated offerings start 8; distinct intervals and payment objects.",
+      "id": "R66-1",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "LOND286",
+      "loc": "3–22",
+      "claim": "Four fullers request then priest leaders grant trade lease for Domitian year8, 240 drachmas total over ten installments.",
+      "id": "R66-2",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "AMH119",
+      "loc": "1–9",
+      "claim": "Priests paid 300 drachmas on account of hair and trade levy, balance unknown.",
+      "id": "R66-3",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "LOUVRE4",
+      "loc": "column1 lines18–24, column2 lines40–42",
+      "claim": "Institution account reports 240,24,16,12,16 drachmas =>308, surcharge20 drachmas plus obol/chalkoi portions; partly restored; distinct balance directed to imperial account.",
+      "id": "R66-4",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "mill": {
+      "offset_years": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "rent_start": 12,
+      "offerings_start": 8,
+      "rent_annual": 120,
+      "matched_expense_actual": null
+    },
+    "fuller": {
+      "gross": 240,
+      "installments": 10,
+      "equal_share_conditional": 24
+    },
+    "receipt": {
+      "on_account": 300,
+      "reported_total_repeat": 300,
+      "balance": null
+    },
+    "ledger": {
+      "components": [
+        240,
+        24,
+        16,
+        12,
+        16
+      ],
+      "subtotal": 308,
+      "surcharge_drachmas": 20,
+      "subtotal_with_surcharge_drachmas": 328,
+      "extra_obols": 2,
+      "extra_chalkoi": 2
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal."
+    }
+  ],
+  "limits": [
+    "No inference same fulling concession across different editions/periods from matching 240.",
+    "No exact conversion chalkoi; damaged entries retained.",
+    "No alternative spiritual efficacy or present-day economic advice."
+  ]
+}

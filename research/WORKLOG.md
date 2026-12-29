@@ -148,3 +148,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - 2026-12-29 ICT 20:25: Research owner Kanutsanan Pongpanna; R08 integrates 22 artifacts and independently derives common/independent scope and counterfactual sensitivity controls.
 
 - [R65 rotating leases and tax recipient differences](LM-HIST-REL-R65.md): three exact primary XMLs; conditional crop and seed accounting, payer boundaries; all eight lanes.
+
+- [R66 temple trade concessions and accounts](LM-HIST-REL-R66.md): four exact primary XMLs; matching amounts not a same transaction, all eight lanes.

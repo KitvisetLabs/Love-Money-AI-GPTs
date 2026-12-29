@@ -1208,6 +1208,29 @@ def verify_r65():
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R65: three original lease XMLs, conditional seed deductions, different tax recipients.")
 
+def verify_r66():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    p=json.loads((DATA / "LM-HIST-REL-R66.json").read_text(encoding="utf-8")); m=p["model"]; a=m["mill"]; b=m["fuller"]; c=m["receipt"]; d=m["ledger"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in txt and all(token in txt for token in r["tokens"]),s["id"]
+    assert a["offset_years"]==list(range(7,12)) and a["rent_start"]==12 and a["offerings_start"]==8 and a["matched_expense_actual"] is None
+    assert b["installments"]*b["equal_share_conditional"]==b["gross"]==240 and c["on_account"]==c["reported_total_repeat"]==300 and c["balance"] is None
+    assert sum(d["components"])==d["subtotal"]==308 and d["subtotal"]+d["surcharge_drachmas"]==d["subtotal_with_surcharge_drachmas"]==328
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R66: four temple trade primary XMLs, distinct time/receipt/account roles.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -1273,3 +1296,4 @@ if __name__=="__main__":
     verify_r63()
     verify_r64()
     verify_r65()
+    verify_r66()
