@@ -294,3 +294,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R35 integration](integration/CROSS_PROJECT_INTEGRATION_R35.md) — direct positive printed controls, fixed/variable cost and verified host frames.
 
 - [R112 Sacred rent and granary scope](LM-HIST-REL-R112.md): signoff, temporal and amount boundaries.
+
+- [R36 integration](integration/CROSS_PROJECT_INTEGRATION_R36.md) — paired uncertainty and bounded host receipt evidence.

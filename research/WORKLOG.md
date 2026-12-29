@@ -25,3 +25,6 @@ undefined
 - [Cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R35.md): 29 exact artifacts, four review slices, independent rights and model duty sensitivity; research ongoing.
 
 - [R112 Sacred rent and granary scope](LM-HIST-REL-R112.md): signoff, temporal and amount boundaries.
+
+## 2026-12-30 ICT R36
+- [Cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R36.md): 24 exact artifacts, four review slices, conditional uncertainty ranking and independent domains. Ongoing.
