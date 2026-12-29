@@ -146,3 +146,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [R64 temple estate rent, sublease and land-share scope](LM-HIST-REL-R64.md): four pinned XMLs, no same-event pooling or verified payments, all lanes/R07.
 
 - 2026-12-29 ICT 20:25: Research owner Kanutsanan Pongpanna; R08 integrates 22 artifacts and independently derives common/independent scope and counterfactual sensitivity controls.
+
+- [R65 rotating leases and tax recipient differences](LM-HIST-REL-R65.md): three exact primary XMLs; conditional crop and seed accounting, payer boundaries; all eight lanes.

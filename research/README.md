@@ -142,3 +142,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R64 temple estate rent, sublease and land-share scope](LM-HIST-REL-R64.md): four pinned XMLs, no same-event pooling or verified payments, all lanes/R07.
 
 - [Cross-project integration R08](integration/CROSS_PROJECT_INTEGRATION_R08.md) — 22 exact artifacts, independent/shared coverage controls.
+
+- [R65 rotating leases and tax recipient differences](LM-HIST-REL-R65.md): three exact primary XMLs; conditional crop and seed accounting, payer boundaries; all eight lanes.

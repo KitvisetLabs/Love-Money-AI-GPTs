@@ -1,0 +1,193 @@
+{
+  "packet": "LM-HIST-REL-R65",
+  "input": "1832b45a82234d096e6161c99c8a0fd9a4b3bcc6",
+  "sources": [
+    {
+      "id": "YOUTIE27",
+      "tm": 10570,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/10/10570.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/10/10570.xml",
+      "blob": "935e6345bd99145fa54f0bf26b56245992d86a8b",
+      "creator": "Duke Databank of Documentary Papyri contributors/DC3",
+      "version": "P.Coll.Youtie 1 27 (1976)",
+      "rights": "DDbDP TEI CC BY 3.0 explicit XML header; original analysis; no translation or image copied"
+    },
+    {
+      "id": "KRON41",
+      "tm": 11563,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/11/11563.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/11/11563.xml",
+      "blob": "4660cac6d695389b916e85663a6d2ab1e9b3c161",
+      "creator": "Duke Databank of Documentary Papyri contributors/DC3",
+      "version": "P.Kron. 41 (1971)",
+      "rights": "DDbDP TEI CC BY 3.0 explicit XML header; original analysis; no translation or image copied"
+    },
+    {
+      "id": "MICHAEL24",
+      "tm": 12342,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/12/12342.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/12/12342.xml",
+      "blob": "d2766c634d20c7f13ac1f85837c7b8b7ad0436a0",
+      "creator": "Duke Databank of Documentary Papyri contributors/DC3",
+      "version": "P.Michael 24 (1955)",
+      "rights": "DDbDP TEI CC BY 3.0 explicit XML header; original analysis; no translation or image copied"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "YOUTIE27",
+      "tokens": [
+        "ἔτη ἓξ <num value=\"6\"/>",
+        "κλήρου ἀρούρας",
+        "ἀρτάβαις δυσὶ <num value=\"2\"/>",
+        "ἀρταβῶν τριάκοντα <num value=\"30\"/>",
+        "πλὴν",
+        "πυροῦ καὶ κριθῆς καὶ κνήκου",
+        "ἀλέκτορος ἑνὸς",
+        "ἀρχιερατεύσαντος"
+      ]
+    },
+    {
+      "source": "KRON41",
+      "tokens": [
+        "<num value=\"25\"/><num value=\"1/2\"/>",
+        "νομῶν",
+        "ἀρταβίαν",
+        "εἰς τὸ δημόσιον",
+        "τὸ σύμβολον",
+        "βῶν ἑξήκοντα <num value=\"60\"/>",
+        "ἀλεκτόρων δύο <num value=\"2\"/>"
+      ]
+    },
+    {
+      "source": "MICHAEL24",
+      "tokens": [
+        "<num value=\"5\"/>",
+        "μί<unclear>α</unclear>ν <num value=\"1\"/>",
+        "διαιρεθησόμεθα",
+        "δ<unclear>η</unclear>μοσί<unclear>ω</unclear>ν πάντων",
+        "κ</unclear>τήτορα",
+        "μεμίσθωκα"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "R65-1",
+      "source": "YOUTIE27",
+      "loc": "r6–21, 26–32, 37–42; r2 priestly family",
+      "claim": "Six years; three arouras (interlinear), odd years 30 barley artabas inclusive of two seed, even years two vegetable-seed artabas, annual rooster gift stated four drachmas; high priest was addressee's father, not demonstrated temple ownership; duplicate verso summary.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R65-2",
+      "source": "KRON41",
+      "loc": "6–22, 30–32",
+      "claim": "25.5 arouras or actual area, includes 12 pasture; odd years 60 wheat artabas, even years public artabia on full area and promised receipt; annual cumin and two roosters; distinct recipients.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R65-3",
+      "source": "MICHAEL24",
+      "loc": "9–19, 24–35",
+      "claim": "Fragmentary five arouras; one artaba per aroura then division of remaining harvest unclear; tenant supplies seed/oxen, public dues on owner, written assent; exact sharing fraction unknown.",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "y": {
+      "years": 6,
+      "odd": 3,
+      "even": 3,
+      "nominal_area": 3,
+      "odd_barley_gross": 30,
+      "odd_seed_included": 2,
+      "even_vegetable_seed": 2,
+      "annual_rooster": 1,
+      "rooster_stated_value": 4,
+      "odd_barley_total": 90,
+      "odd_barley_excluding_seed": 84,
+      "even_vegetable_total": 6,
+      "roosters_total": 6
+    },
+    "k": {
+      "years": 6,
+      "odd": 3,
+      "even": 3,
+      "nominal_area": [
+        51,
+        2
+      ],
+      "pasture": 12,
+      "odd_wheat": 60,
+      "odd_wheat_total": 180,
+      "public_artabia_numeric_rate": null,
+      "public_receipt_actual": null,
+      "annual_roosters": 2,
+      "roosters_total": 12
+    },
+    "m": {
+      "stated_unclear_area": 5,
+      "one_artaba_per_area": 1,
+      "conditional_initial_deduction": 5,
+      "remaining_share": null,
+      "actual_yield": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity."
+    }
+  ],
+  "limits": [
+    "No actual performance/price or spiritual effect established.",
+    "No conversion between different artaba measure standards or wheat/barley/vegetable seeds.",
+    "The 84 subtotal is conditional arithmetic, not separate rent stated in source.",
+    "Do not use these as current rental terms or financial advice."
+  ]
+}
