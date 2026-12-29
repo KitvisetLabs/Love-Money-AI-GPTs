@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "packet": "LM-HIST-POL-REL-R02-ENG",
+  "input_head": "ab813d163601dbc5bcffa4443b3b404dbee32f95",
+  "date": "2026-12-29",
+  "sources": [
+    {
+      "id": "MC1215",
+      "title": "Magna Carta (1215)",
+      "creator": "King John and charter-making participants; English translation credited to G. R. C. Davis, British Library",
+      "version": "1215 issue, English translation from G. R. C. Davis, Magna Carta, revised edition, British Library, 1989; page notes ©1995 British Library Board",
+      "url": "https://librarycollections.law.umn.edu/magnacarta/mc_english.php/bib.php",
+      "rights": "Historical charter; host reports Creative Commons License without exact variant; English translation/page carries ©1995 British Library Board. Link and original paraphrase only; no reproduction or implied reuse license.",
+      "accessed": "2026-12-29"
+    },
+    {
+      "id": "MC1297",
+      "title": "Magna Carta Translation",
+      "creator": "King Henry III charter (1225), confirmed by Edward I (1297); translation by Professor Nicholas Vincent",
+      "version": "Edward I confirmation of Henry III's 1225 issue, 1297; English translation © Sotheby's Inc. 2007, NARA page reviewed 2015-10-06",
+      "url": "https://www.archives.gov/exhibits/featured-documents/magna-carta/translation.html",
+      "rights": "Historical charter; modern English translation explicitly © Sotheby's Inc. 2007; citation and original paraphrase only. Not blanket public domain or open source.",
+      "accessed": "2026-12-29"
+    }
+  ],
+  "claims": [
+    {
+      "id": "LM-R02-MC-01",
+      "source_id": "MC1215",
+      "locator": "preamble and clause 1",
+      "lane_ids": [
+        "LM-REL",
+        "LM-POL"
+      ],
+      "classification": "historic_legal_text",
+      "claim_th": "คำประกาศและข้อ 1 ระบุศาสนจักรอังกฤษ เสรีภาพของศาสนจักร และบทบาทผู้ทรงอำนาจทางศาสนาในกรอบพระราชกฎบัตร",
+      "limit_th": "หลักฐานคำประกาศ ไม่ใช่ผลบังคับใช้จริงหรือหลักฐานว่าองค์กรศาสนาทุกสมัยมีบทบาทเหมือนกัน",
+      "next_action": "Compare 1225/1297 clause 1 and ecclesiastical records.",
+      "period_region": "England, 1215 charter"
+    },
+    {
+      "id": "LM-R02-MC-02",
+      "source_id": "MC1215",
+      "locator": "clause 9; MC1297 clause 8",
+      "lane_ids": [
+        "LM-HIST",
+        "LM-SOC"
+      ],
+      "classification": "historic_legal_text",
+      "claim_th": "บทบัญญัติกำหนดลำดับการชำระจากทรัพย์เคลื่อนย้ายได้ ก่อนยึดที่ดิน และจำกัดการบังคับผู้ค้ำประกันเมื่อผู้กู้ยังชำระได้",
+      "limit_th": "เป็นข้อความกฎหมาย ไม่ใช่ข้อมูลสัญญาแต่ละฉบับหรือการปฏิบัติจริง",
+      "next_action": "Find dated debt litigation and compare claims, collateral, enforcement.",
+      "period_region": "England, 1215 charter"
+    },
+    {
+      "id": "LM-R02-MC-03",
+      "source_id": "MC1215",
+      "locator": "clause 10",
+      "lane_ids": [
+        "LM-HIST",
+        "LM-SOC",
+        "LM-POL"
+      ],
+      "classification": "historic_legal_text",
+      "claim_th": "ข้อ 10 กำหนดข้อจำกัดดอกเบี้ยของหนี้บางประเภทเมื่อผู้กู้เสียชีวิตและทายาทยังไม่บรรลุนิติภาวะ และการเรียกเก็บเมื่อหนี้ตกแก่ราชบัลลังก์",
+      "limit_th": "ข้อความมีการแบ่งประเภทตามอัตลักษณ์ศาสนาของเจ้าหนี้ตามบริบทประวัติศาสตร์เท่านั้น ห้ามอนุมานพฤติกรรมหรือเจตนาร่วมของชุมชนชาวยิวหรือชุมชนศาสนาใด",
+      "next_action": "Locate actual bonds, estates, and Crown records to check implementation.",
+      "period_region": "England, 1215 charter"
+    },
+    {
+      "id": "LM-R02-MC-04",
+      "source_id": "MC1215",
+      "locator": "clause 11",
+      "lane_ids": [
+        "LM-SOC",
+        "LM-HIST"
+      ],
+      "classification": "historic_legal_text",
+      "claim_th": "ข้อ 11 จัดความคุ้มครองทรัพย์ของหญิงม่ายและความจำเป็นของบุตรผู้เยาว์ก่อนการชำระหนี้จากส่วนที่เหลือ พร้อมรักษาสิทธิของเจ้าที่ดิน และระบุให้ใช้แนวทางเดียวกันกับหนี้ต่อเจ้าหนี้อื่น",
+      "limit_th": "บทบัญญัติไม่ใช่หลักฐานว่าหญิงทุกคนหรือครัวเรือนทุกชนชั้นได้รับสิทธิเท่าเทียม",
+      "next_action": "Compare estates and dower cases, including implementation gaps.",
+      "period_region": "England, 1215 charter"
+    },
+    {
+      "id": "LM-R02-MC-05",
+      "source_id": "MC1215",
+      "locator": "clauses 12 and 14",
+      "lane_ids": [
+        "LM-POL",
+        "LM-REL"
+      ],
+      "classification": "historic_legal_text",
+      "claim_th": "การเรียกเก็บภาระบางประเภทอยู่ภายใต้เงื่อนไขการยินยอมของราชอาณาจักร โดยระบุผู้เข้าร่วมทั้งฝ่ายศาสนจักรและชนชั้นเจ้าที่ดิน",
+      "limit_th": "ขอบเขตเฉพาะภาระที่ระบุและข้อยกเว้น ไม่เทียบเท่าสิทธิเลือกตั้งประชาธิปไตยสมัยใหม่",
+      "next_action": "Trace consultation and levy records, exceptions and changes.",
+      "period_region": "England, 1215 charter"
+    },
+    {
+      "id": "LM-R02-MC-06",
+      "source_id": "MC1297",
+      "locator": "clauses 5 and 36",
+      "lane_ids": [
+        "LM-POL",
+        "LM-REL",
+        "LM-HIST"
+      ],
+      "classification": "historic_legal_text",
+      "claim_th": "ข้อความฉบับยืนยัน ค.ศ. 1297 ครอบคลุมการดูแลตำแหน่งหรือศาสนสถานที่ว่างและจำกัดรูปแบบการโอนที่ดินให้บ้านศาสนาแล้วรับกลับมาถือครอง",
+      "limit_th": "เป็นกฎเฉพาะ ไม่สรุปเจตนาของผู้โอนหรือศาสนสถาน และไม่อ้างผลจริง",
+      "next_action": "Compare land grants and disputes with their original records.",
+      "period_region": "England, 1225 charter as confirmed in 1297"
+    },
+    {
+      "id": "LM-R02-MC-07",
+      "source_id": "MC1297",
+      "locator": "clause 37",
+      "lane_ids": [
+        "LM-HIST",
+        "LM-POL",
+        "LM-REL",
+        "LM-MODEL"
+      ],
+      "classification": "historic_legal_text",
+      "claim_th": "พระราชกฎบัตรแสดงการให้หนึ่งส่วนสิบห้าของทรัพย์เคลื่อนย้ายได้แก่พระราชาในการแลกกับการให้สิทธิและเสรีภาพตามที่กล่าวไว้ โดยมีผู้มีฐานะทั้งทางศาสนาและทางโลกในข้อความ",
+      "limit_th": "แสดงข้อความอัตราส่วน ไม่ทราบฐานประเมิน การเรียกเก็บจริง การยกเว้น หรือผลกระทบรายกลุ่ม",
+      "next_action": "Build verified assessment and collection data before estimating any historical receipts.",
+      "period_region": "England, 1225 charter as confirmed in 1297"
+    },
+    {
+      "id": "LM-R02-MC-08",
+      "source_id": "MC1215",
+      "locator": "introductory editorial note and clauses 10–12,14; MC1297 text",
+      "lane_ids": [
+        "LM-HIST",
+        "LM-POL",
+        "LM-AI"
+      ],
+      "classification": "version_comparison",
+      "claim_th": "ฉบับ ค.ศ. 1215 กับข้อความ ค.ศ. 1225 ที่ยืนยันใน ค.ศ. 1297 ไม่ใช่ฉบับเดียวกัน: หมายเหตุฉบับ 1215 ระบุว่าข้อ 10–12 และ 14 ไม่คงอยู่ใน ค.ศ. 1225",
+      "limit_th": "ไม่อนุมานว่าความคุ้มครองอื่นถูกยกเลิกหมด หรือนโยบายทางกฎหมายถูกปฏิบัติทันที",
+      "next_action": "Maintain version-specific records; compare actual reissues and legal practice.",
+      "period_region": "England, 1215 charter"
+    }
+  ],
+  "model": {
+    "status": "SYNTHETIC_NOT_MEASURED",
+    "equation": "T=A/15",
+    "source_claim": "LM-R02-MC-07",
+    "variables": {
+      "A": "hypothetical eligible assessed movable-goods value in arbitrary monetary units; nonnegative; no historical observation",
+      "T": "implied assessment in same units, not receipts"
+    },
+    "scope": "Illustrates fraction in clause 37 only; no inference of actual exemptions, assessment, collection, distribution or causal consequences.",
+    "fixtures": [
+      {
+        "assessed_movable_goods_units": 0,
+        "stated_fraction_numerator": 1,
+        "stated_fraction_denominator": 15,
+        "hypothetical_assessed_amount_units": 0,
+        "actual_collection": null
+      },
+      {
+        "assessed_movable_goods_units": 15,
+        "stated_fraction_numerator": 1,
+        "stated_fraction_denominator": 15,
+        "hypothetical_assessed_amount_units": 1,
+        "actual_collection": null
+      },
+      {
+        "assessed_movable_goods_units": 150,
+        "stated_fraction_numerator": 1,
+        "stated_fraction_denominator": 15,
+        "hypothetical_assessed_amount_units": 10,
+        "actual_collection": null
+      },
+      {
+        "assessed_movable_goods_units": 1500,
+        "stated_fraction_numerator": 1,
+        "stated_fraction_denominator": 15,
+        "hypothetical_assessed_amount_units": 100,
+        "actual_collection": null
+      }
+    ]
+  },
+  "lanes": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED",
+      "next": "extend versioned legal/contract comparison to archived court and account records"
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED",
+      "next": "compare institutional bargaining and implementation; explicit alternatives"
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_TEXT_ONLY",
+      "next": "obtain estate/dower cases and scope by class/gender"
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_TEXT_ONLY",
+      "next": "source land patronage/clerical records, no group motive attribution"
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_SYNTHETIC",
+      "next": "estimate no historical totals until assessed base and actual receipts verified"
+    },
+    {
+      "id": "LM-ATH",
+      "status": "OPEN",
+      "next": "source-based owner terminology and preregistered neutral behavioral constructs; this round does not test metaphysical or behavioral claims"
+    },
+    {
+      "id": "LM-FUT",
+      "status": "OPEN",
+      "next": "keep modern simulation separate, no medieval-to-current transfer inference"
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_STRUCTURE_ONLY",
+      "next": "verify identifiers, source versions and retrieval locator correctness; no AI model benchmark"
+    }
+  ]
+}

@@ -37,5 +37,28 @@ def main():
     assert l["initial_new_loan"]-l["principal_repaid"]==l["remaining_loan"]
     assert l["initial_new_deposit"]-l["principal_repaid"]==l["remaining_deposit"]
     print("Verified 29 source routes, 16 claims, 8 lanes and 11 arithmetic checks; no empirical/rights audit implied.")
+def verify_r02():
+    """Validate R02 register structure and synthetic arithmetic only."""
+    packet = json.loads((DATA / "LM-HIST-POL-REL-R02-ENG.json").read_text(encoding="utf-8"))
+    sources = {r["id"]: r for r in packet["sources"]}
+    assert len(sources) == len(packet["sources"]) == 2
+    assert len({r["id"] for r in packet["claims"]}) == len(packet["claims"]) == 8
+    for r in packet["claims"]:
+        assert r["source_id"] in sources
+        assert all(r.get(k) for k in ("locator", "classification", "claim_th", "limit_th", "next_action", "period_region", "lane_ids"))
+    for s in sources.values():
+        assert s["url"].startswith("https://") and all(s.get(k) for k in ("creator", "version", "rights", "accessed"))
+    expected = {"LM-HIST", "LM-POL", "LM-SOC", "LM-REL", "LM-ATH", "LM-FUT", "LM-MODEL", "LM-AI"}
+    assert {r["id"] for r in packet["lanes"]} == expected and len(packet["lanes"]) == 8
+    assert all(set(r["lane_ids"]) <= expected for r in packet["claims"])
+    assert packet["model"]["status"] == "SYNTHETIC_NOT_MEASURED"
+    assert len(packet["model"]["fixtures"]) == 4
+    for q in packet["model"]["fixtures"]:
+        assert q["actual_collection"] is None
+        assert q["stated_fraction_numerator"] == 1 and q["stated_fraction_denominator"] == 15
+        assert q["hypothetical_assessed_amount_units"] * 15 == q["assessed_movable_goods_units"]
+    print("R02: verified 2 source versions, 8 scoped claims, 8 lane statuses, 4 synthetic assessment checks; no actual tax collection data.")
+
 if __name__=="__main__":
     main()
+    verify_r02()
