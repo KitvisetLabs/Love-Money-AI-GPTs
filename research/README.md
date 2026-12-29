@@ -9,3 +9,5 @@ Latest R03: [1225 administrative primary records](LM-HIST-POL-REL-R03-1225-ADMIN
 Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHIDHAMMA-R04.json). Creator-directed seven-book Abhidhamma integration: explicit own source LM-016 ¶251/260, 16 exact doctrinal passages, 8 historical coding rows including one new 1225 preamble observation, independent evidence boundaries. All eight lanes mapped.
 
 [R05 1297–1306](LM-HIST-REL-R05.md) · [register](datasets/LM-HIST-REL-R05.json): new royal consent, enforcement and papal revocation primary records, seven scoped claims. Compare implementation records next.
+
+[R06 1295–1297 disputed tax consent](LM-HIST-POL-R06.md) · [register](datasets/LM-HIST-POL-R06.json): three new primary documents, seven coded rows; classify documentary conflict without inferring actual consent.

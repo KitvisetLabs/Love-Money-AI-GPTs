@@ -106,9 +106,25 @@ def verify_r05():
     assert len({r["id"] for r in p["lanes"]}) == 8
     print("R05: three dated primary sources, seven scoped records, nominal design quantities and eight lanes; actual enforcement unknown.")
 
+def verify_r06():
+    p = json.loads((DATA / "LM-HIST-POL-R06.json").read_text(encoding="utf-8"))
+    assert len({r["id"] for r in p["sources"]}) == 3
+    assert len({r["id"] for r in p["rows"]}) == 7
+    assert {r["source"] for r in p["rows"]} == {r["id"] for r in p["sources"]}
+    assert all(r[k] is None for r in p["rows"] for k in ("actual_tax_rate","actual_tax_receipts","verified_representativeness","actor_intention"))
+    def state(a, d):
+        return "CONTESTED_IN_RECORDS" if a and d else "DISPUTED_ONLY" if d else "APPROVAL_REPORTED_ONLY" if a else "UNKNOWN"
+    m = p["event_model"]
+    assert {(r["approval_report"],r["dispute"]) for r in m["fixtures"]} == {(True,True),(True,False),(False,True),(False,False)}
+    assert all(state(r["approval_report"],r["dispute"]) == r["state"] for r in m["fixtures"] + m["events"])
+    assert len(m["events"]) == 2 and all(r["actual_consent"] is None and r["actual_receipts"] is None for r in m["events"])
+    assert len({r["id"] for r in p["lane_status"]}) == 8
+    print("R06: 3 primary source IDs, 7 rows, 4 coding fixtures, 2 distinct dated events, 8 lanes. Actual consent and receipts unknown.")
+
 if __name__=="__main__":
     main()
     verify_r02()
     verify_r03()
     verify_r04()
     verify_r05()
+    verify_r06()

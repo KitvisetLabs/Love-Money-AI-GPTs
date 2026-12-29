@@ -13,3 +13,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 2026-12-29 — [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md), input `33d665c3f3d4e741e44db8256c7ff8aae4823c08`. Read four new canonical source files plus contextual sources, 34 term hits; coded eight historical rows, five primary source IDs. No measured payments or inner intention, no evidence of historical Buddhist influence. Next independently compare clerical/assessment/receipt records, continue all seven canonical books and eight parallel lanes.
 
 2026-12-29 — [LM-HIST-REL-R05](LM-HIST-REL-R05.md): three directly read historical primary document excerpts, seven record rows and prescribed four readings/three panel/two quorum. No actual receipts, implementation or mental states. Next source: actual county records and ecclesiastical publication, not inference from doctrine.
+
+2026-12-29 — [LM-HIST-POL-R06](LM-HIST-POL-R06.md) adds three primary records and two-event four-state consent coding, with unknown actual receipts and consent; source-specific comparison, not historical Buddhist influence. Next original assent writ, parliamentary and county rolls.

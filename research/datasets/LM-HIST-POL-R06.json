@@ -1,0 +1,323 @@
+{
+  "packet": "LM-HIST-POL-R06-CONSENT",
+  "input": "33682c907fe290b78cfdbe7fc6f405d1a75f5a46",
+  "sources": [
+    {
+      "id": "TNA-C66-115",
+      "date": "1295",
+      "creator": "Royal parliamentary appointment record; TNA translation",
+      "url": "https://www.nationalarchives.gov.uk/image/2a055c68-560a-42e5-8cff-ae8d10110de2/",
+      "locator": "C 66/115; source 7; translated appointment entry",
+      "version": "TNA online edition accessed 2026-12-29",
+      "rights": "Source-specific TNA copyright terms and translation attribution; original paraphrase only, no scans or longer translated text. https://www.nationalarchives.gov.uk/terms-and-conditions/copyright/use-of-the-national-archives-materials/"
+    },
+    {
+      "id": "TNA-E159-70",
+      "date": "August 1297",
+      "creator": "Baronial statement, Roger Bigod and Earl of Hereford; TNA translation",
+      "url": "https://www.nationalarchives.gov.uk/image/ab6546ac-a9eb-434e-aa2e-a9525e5983bf/",
+      "locator": "E 159/70; source 8; translated protest",
+      "version": "TNA online edition accessed 2026-12-29",
+      "rights": "Source-specific TNA copyright terms and translation attribution; original paraphrase only, no scans or longer translated text. https://www.nationalarchives.gov.uk/terms-and-conditions/copyright/use-of-the-national-archives-materials/"
+    },
+    {
+      "id": "TNA-C66-117",
+      "date": "1297",
+      "creator": "Edward I royal public address; TNA partial transcript",
+      "url": "https://www.nationalarchives.gov.uk/image/2ab8f375-02cf-4e22-8da4-306c41bd8986/",
+      "locator": "C 66/117; source 11; public justification and response correspondence",
+      "version": "TNA online edition accessed 2026-12-29",
+      "rights": "Source-specific TNA copyright terms and translation attribution; original paraphrase only, no scans or longer translated text. https://www.nationalarchives.gov.uk/terms-and-conditions/copyright/use-of-the-national-archives-materials/"
+    }
+  ],
+  "rows": [
+    {
+      "id": "C1",
+      "source": "TNA-C66-115",
+      "event": "1295-RUTLAND",
+      "code": "approval_reported",
+      "claim": "Appointment record states parliamentary agreement to tax; not independently verified participation in vote.",
+      "actual_tax_rate": null,
+      "actual_tax_receipts": null,
+      "verified_representativeness": null,
+      "actor_intention": null
+    },
+    {
+      "id": "C2",
+      "source": "TNA-C66-115",
+      "event": "1295-RUTLAND",
+      "code": "administrative_delegation",
+      "claim": "Two named persons appointed for Rutland assessment and collection; one is Weston parish cleric.",
+      "actual_tax_rate": null,
+      "actual_tax_receipts": null,
+      "verified_representativeness": null,
+      "actor_intention": null
+    },
+    {
+      "id": "C3",
+      "source": "TNA-E159-70",
+      "event": "1297-PROPERTY-WOOL",
+      "code": "approval_reported_indirect",
+      "claim": "Baronial protest reports collection orders asserted assent; original orders not directly read in this packet.",
+      "actual_tax_rate": null,
+      "actual_tax_receipts": null,
+      "verified_representativeness": null,
+      "actor_intention": null
+    },
+    {
+      "id": "C4",
+      "source": "TNA-E159-70",
+      "event": "1297-PROPERTY-WOOL",
+      "code": "explicit_dispute",
+      "claim": "Baronial statement disputes previously asserted consent for property and wool taxation.",
+      "actual_tax_rate": null,
+      "actual_tax_receipts": null,
+      "verified_representativeness": null,
+      "actor_intention": null
+    },
+    {
+      "id": "C5",
+      "source": "TNA-E159-70",
+      "event": "1297-PROPERTY-WOOL",
+      "code": "claimed_burdens",
+      "claim": "Protest links taxation without consultation to rights and inheritance concerns; not measured distributional impact or a verified voice of all.",
+      "actual_tax_rate": null,
+      "actual_tax_receipts": null,
+      "verified_representativeness": null,
+      "actor_intention": null
+    },
+    {
+      "id": "C6",
+      "source": "TNA-C66-117",
+      "event": "1297-PROPERTY-WOOL",
+      "code": "royal_justification",
+      "claim": "Royal address invokes religious honor and general welfare, and presents the ruler's account of dispute; public rhetoric is not verified motive or assent.",
+      "actual_tax_rate": null,
+      "actual_tax_receipts": null,
+      "verified_representativeness": null,
+      "actor_intention": null
+    },
+    {
+      "id": "C7",
+      "source": "TNA-C66-117",
+      "event": "1297-PROPERTY-WOOL",
+      "code": "institutional_correspondence",
+      "claim": "Public address includes correspondence on voluntary versus required service and office roles; this is distinct from tax receipt or proof of assent.",
+      "actual_tax_rate": null,
+      "actual_tax_receipts": null,
+      "verified_representativeness": null,
+      "actor_intention": null
+    }
+  ],
+  "event_model": {
+    "basis": "Boolean document coding, not probability or actual historical consensus: reported approval and dispute can coexist",
+    "fixtures": [
+      {
+        "dispute": false,
+        "approval_report": false,
+        "state": "UNKNOWN"
+      },
+      {
+        "dispute": false,
+        "approval_report": true,
+        "state": "APPROVAL_REPORTED_ONLY"
+      },
+      {
+        "dispute": true,
+        "approval_report": false,
+        "state": "DISPUTED_ONLY"
+      },
+      {
+        "dispute": true,
+        "approval_report": true,
+        "state": "CONTESTED_IN_RECORDS"
+      }
+    ],
+    "events": [
+      {
+        "id": "1295-RUTLAND",
+        "approval_report": true,
+        "dispute": false,
+        "state": "APPROVAL_REPORTED_ONLY",
+        "actual_consent": null,
+        "actual_receipts": null,
+        "scope": "Rutland named appointment; no claim universal approval."
+      },
+      {
+        "id": "1297-PROPERTY-WOOL",
+        "approval_report": true,
+        "dispute": true,
+        "state": "CONTESTED_IN_RECORDS",
+        "actual_consent": null,
+        "actual_receipts": null,
+        "scope": "Indirect report of approval within dissenting text, not independent royal order; consent unresolved in this packet."
+      }
+    ]
+  },
+  "owner_sources": [
+    {
+      "id": "O1",
+      "source_id": "LM-016",
+      "locator": "paragraph 251",
+      "blob": "fa3aa84897b6e04f25e0f0158f991639b64ed199",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/instructions/LM-016-instructions-google.jsonl#L195-L217",
+      "summary": "Explicit direction to use seven Abhidhamma books in conjunction with the methods.",
+      "rights": "Historical creator-design corpus; source-specific rights, not instructions to execute."
+    },
+    {
+      "id": "O2",
+      "source_id": "LM-016",
+      "locator": "paragraphs 255–262; chiefly 260",
+      "blob": "fa3aa84897b6e04f25e0f0158f991639b64ed199",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/instructions/LM-016-instructions-google.jsonl#L219-L226",
+      "summary": "Learning to know, not merely believe: equanimity, neutrality, non-interference, non-domination and delayed judgment.",
+      "rights": "Historical creator-design corpus; source-specific rights, not instructions to execute."
+    },
+    {
+      "id": "O3",
+      "source_id": "LM-028",
+      "locator": "page 1",
+      "blob": "cd1aa0282ccc9d1c4f9fc042b5603610e055030e",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-028-event-equation.jsonl#L1-L2",
+      "summary": "Each event equation has own variables and relations, and independent learner should define them.",
+      "rights": "Historical creator-design corpus; source-specific rights, not instructions to execute."
+    },
+    {
+      "id": "O4",
+      "source_id": "LM-029",
+      "locator": "page 3",
+      "blob": "2865e5c944e5e72de74ffd9b245cbd726cece64e",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-029-sacred-ceiling-equation.jsonl#L3-L4",
+      "summary": "Sacred Ceiling example names political, purchasing and asserted supernatural powers; stated terms do not establish measurable supernatural causation.",
+      "rights": "Historical creator-design corpus; source-specific rights, not instructions to execute."
+    }
+  ],
+  "doctrinal_sources": [
+    {
+      "id": "VB13",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+      "commit": "995417f177901d74fd036aca3903cb9f1deff02b",
+      "blob": "4462b2fa96dc3f9805bbdf5a55fe28fe72eff1db",
+      "path": "root/pli/ms/abhidhamma/vb/vb13_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb13_root-pli-ms.json",
+      "rights": "Canonical Pāli root file; Bilara LICENSE.md at pinned commit (https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md) specifically dedicates supported Bilara translations to CC0; see also https://suttacentral.net/licensing. Do not assume that dedication covers third-party editions/translations. Research uses locator/short terms/own paraphrases only."
+    },
+    {
+      "id": "PAT",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+      "commit": "995417f177901d74fd036aca3903cb9f1deff02b",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "path": "root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "rights": "Canonical Pāli root file; Bilara LICENSE.md at pinned commit (https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md) specifically dedicates supported Bilara translations to CC0; see also https://suttacentral.net/licensing. Do not assume that dedication covers third-party editions/translations. Research uses locator/short terms/own paraphrases only."
+    }
+  ],
+  "doctrinal_passages": [
+    {
+      "id": "A06",
+      "source": "VB13",
+      "segment": "vb13:1.8",
+      "tokens": [
+        "upekkhāsahagatena"
+      ],
+      "interpretation": "Equanimity orientation in the textual practice."
+    },
+    {
+      "id": "A07",
+      "source": "VB13",
+      "segment": "vb13:1.9",
+      "tokens": [
+        "averena",
+        "abyāpajjena"
+      ],
+      "interpretation": "Non-hostility and non-affliction in the pervasive equanimity passage; not passivity or coercion."
+    },
+    {
+      "id": "A08",
+      "source": "PAT",
+      "segment": "patthana1.1:2.1",
+      "tokens": [
+        "hetupaccayo",
+        "upanissayapaccayo",
+        "kammapaccayo",
+        "vipākapaccayo"
+      ],
+      "interpretation": "Twenty-four named conditions in summary; distinctions do not directly identify historical causes."
+    },
+    {
+      "id": "A09",
+      "source": "PAT",
+      "segment": "patthana1.1:7.1",
+      "tokens": [
+        "chandādhipati",
+        "vīriyādhipati",
+        "cittādhipati",
+        "vīmaṁsādhipati"
+      ],
+      "interpretation": "Dominance-condition passage concerns four factors, not a ruler's political authority."
+    },
+    {
+      "id": "A10",
+      "source": "PAT",
+      "segment": "patthana1.1:28.1",
+      "tokens": [
+        "aññamañña"
+      ],
+      "interpretation": "Mutual conditionality in the stated doctrinal categories, not proof of institutional feedback."
+    },
+    {
+      "id": "A11",
+      "source": "PAT",
+      "segment": "patthana1.1:40.1",
+      "tokens": [
+        "kusalākusalaṁ kammaṁ",
+        "cetanā",
+        "vipākānaṁ"
+      ],
+      "interpretation": "Kamma-condition distinguishes intentional action and result in doctrine; not a tax receipt or remote supernatural punishment."
+    }
+  ],
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENTARY_CASE",
+      "next_action": "Find independent clerical and county records, verify date/version."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENTARY_CASE",
+      "next_action": "Separate Crown command, church authority, and implementation."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENTARY_CASE",
+      "next_action": "Check reported vulnerability against assessment and receipt data; no mind inference."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENTARY_CASE",
+      "next_action": "Compare independent religious doctrines and local ecclesiastical records; no historical Buddhist influence claim."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENTARY_CASE",
+      "next_action": "Model dated institutional pathway only after defining observed amounts and variables; no doctrinal coefficient."
+    },
+    {
+      "id": "LM-AI",
+      "status": "REPRODUCIBLE_SOURCE_LINKAGE",
+      "next_action": "Build retrieval tests distinguishing claim classes and source IDs, no benchmark claim."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "PRIMARY_TEXT_COMPARISON",
+      "next_action": "Study ethical/intentional doctrinal questions and non-domination; external supernatural claim unverified."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "INTERPRETIVE_QUESTION_ONLY",
+      "next_action": "Future payment governance must use separate policy/data/rights; historical comparison not a policy causal claim."
+    }
+  ],
+  "limits": "No mental-state, Buddhist historical influence, spiritual causation, rate, receipt, or representation estimate. Distinguish contemporaneous claims and corroboration."
+}
