@@ -274,3 +274,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R30 cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R30.md) — actual evidence and conditional annual cost.
 
 - [R107 Assignment versus loss accounting](LM-HIST-REL-R107.md): explicit and inferred grain amounts, unresolved encoded numeral.
+
+- [R31 integration](integration/CROSS_PROJECT_INTEGRATION_R31.md) — matched acceptance scope and exact witness divergence.

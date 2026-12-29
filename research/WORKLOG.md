@@ -1,2 +1,5 @@
 undefined
 - [R107 Assignment versus loss accounting](LM-HIST-REL-R107.md): explicit and inferred grain amounts, unresolved encoded numeral.
+
+## 2026-12-30 ICT R31
+- [Cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R31.md): 25 exact pins, four review slices, accepted-cost sensitivity and direct 1893 source collation. Research remains open.

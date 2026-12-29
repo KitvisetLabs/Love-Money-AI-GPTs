@@ -97,3 +97,5 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 - [R29 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R29.md) — 26 exact pins, four review slices and joint weather/acceptance cost reversal.
 
 - [R30 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R30.md) — 23 exact pins, four review slices and source denominator/accepted-cost reversal.
+
+- [R31 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R31.md) — 25 exact pins, four bounded reviews and direct 1893 witness root/tail divergence.
