@@ -1,0 +1,193 @@
+{
+  "packet": "LM-HIST-REL-R27",
+  "input": "cb52e6662a3feaf0d232ad3b0b8b4bbd553665ae",
+  "sources": [
+    {
+      "id": "LIST",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=306605",
+      "creator": "James D. Moore, ERC ELEPHANTINE; Porten & Yardeni / Cowley editions",
+      "version": "Berlin P.13488A+B, TAD C3.15, Cowley 22; dataset 2022-07-29",
+      "rights": "CC BY-NC-SA 4.0 dataset; facts/locators only, no reproduction."
+    },
+    {
+      "id": "FRAG",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=306606",
+      "creator": "James D. Moore, ERC ELEPHANTINE",
+      "version": "Berlin P.23101, dataset 2022-07-29, TAD C3.15 assigned fragment, TM89612",
+      "rights": "CC BY-NC-SA 4.0 dataset; no text/image reproduction; publication permission unknown."
+    },
+    {
+      "id": "PORTEN",
+      "url": "https://www.posenlibrary.com/entry/donors-yhw-and-other-deities-elephantine",
+      "creator": "Bezalel Porten translator, Porten & Yardeni editors; Posen Library",
+      "version": "TAD C3.15, 1999 pp.228,234; Posen volume 1",
+      "rights": "Public access, used by permission of translator, not open-license assertion; amount facts only."
+    },
+    {
+      "id": "MOORE",
+      "url": "https://dlato.osu.edu/sites/default/files/2026-09/9781646024001.pdf#page=180",
+      "creator": "James D. Moore, Penn State University Press/Eisenbrauns",
+      "version": "2026 Aspects of Judean Life DOI 10.1515/9781646024001, p.157 Table 10; p.159 via PDF page182",
+      "rights": "Open access institutional PDF, specific reuse license not verified; distinct derived facts/own paraphrase only."
+    }
+  ],
+  "rows": [
+    {
+      "id": "R27-1",
+      "source": "LIST",
+      "locator": "Intro, date",
+      "claim": "Year5, 3 Phamenoth, king unnamed in text; catalogue 1 June 400 BCE. Head describes Judean army contribution two shekels per person, restored numeral. Not proven exact levy enforcement.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R27-2",
+      "source": "LIST",
+      "locator": "Columns i–vii; V i",
+      "claim": "Several contributors listed as women/daughters and group/proxy entries. Incomplete roll seven preserved sheets and later verso entries; no universal population denominator.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R27-3",
+      "source": "LIST",
+      "locator": "vii 1–6",
+      "claim": "Jedaniah holds 31 karsh 8 shekels; Yaho English rendering 21 karsh+6 shekels; Eshem 7 and Anat 12. Translation mismatch flagged, not overwritten.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R27-4",
+      "source": "PORTEN",
+      "locator": "C3.15 pp.228,234",
+      "claim": "Alternative Yaho 12 karsh 6 shekels; other two and total unchanged. Editorial relation 10 shekels per karsh; normalize only under explicit standard.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R27-5",
+      "source": "FRAG",
+      "locator": "Comment; transcription note",
+      "claim": "P.23101 assigned by TAD but ERC edition excludes on material incongruence. Keep separate, not silently joined; 306605 inventory comments themselves mention absence of direct joint.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R27-6",
+      "source": "MOORE",
+      "locator": "p.157 Table10",
+      "claim": "Research reconstruction 118 before balance, ten afterward =128, implied 236/20/256 nominal shekels. Distinct counts from balance.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R27-7",
+      "source": "MOORE",
+      "locator": "p.159 (PDF p.182)",
+      "claim": "Interpretation of prior unlisted collection and later additions; proposes at least 338 shekels by end of month, potential mandattu tax; not established purpose or verified settlement.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R27-8",
+      "source": "LIST",
+      "locator": "vii 4–6",
+      "claim": "Plural divine-recipient allocations documented, not proof participants' private beliefs, magical effects or ethno-religious unity.",
+      "actual_independent_settlement": null
+    }
+  ],
+  "balance": {
+    "karsh": 31,
+    "shekels": 8,
+    "yaho_erc": [
+      21,
+      6
+    ],
+    "yaho_porten": [
+      12,
+      6
+    ],
+    "eshem": [
+      7,
+      0
+    ],
+    "anat": [
+      12,
+      0
+    ],
+    "document_karsh_shekel_standard": 10,
+    "normalized_total": 318,
+    "erc_allocated": 406,
+    "porten_allocated": 316,
+    "erc_over_total": 88,
+    "porten_unallocated": 2,
+    "actual_unallocated": null,
+    "resolved_yaho": null
+  },
+  "counts": {
+    "before": 118,
+    "after": 10,
+    "total": 128,
+    "nominal_each": 2,
+    "nominal_before": 236,
+    "nominal_total": 256,
+    "scope_difference_before_vs_balance": 82,
+    "scope_difference_all_vs_balance": 62,
+    "conditional_after_balance": 338,
+    "actual_end_balance": null,
+    "actual_payer_population": null
+  },
+  "method": {
+    "primary": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb8_root-pli-ms.json",
+    "locators": [
+      "vb8:1.2",
+      "vb8:8.8",
+      "vb8:14.7",
+      "vb8:16.7"
+    ],
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara",
+    "rights": "Pinned LICENSE.md CC0 supported translations, separate rights; locators only.",
+    "analogy": [
+      "Prevent conflating count/snapshot/final allocation",
+      "Revise translated amount only after witness comparison; keep both",
+      "Calculate two conditional models, preserve remaining discrepancy",
+      "No religion profiling, no monetary efficacy"
+    ]
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_TEMPLE_COLLECTION_BALANCE",
+      "next_action": "Verify papyrus image and date candidate, figure reading."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_TEMPLE_COLLECTION_BALANCE",
+      "next_action": "Compare official-account vs private account and coercion evidence."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_TEMPLE_COLLECTION_BALANCE",
+      "next_action": "Reconstruct proxies and women contributors only with consent for modern links; no private belief inference."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_TEMPLE_COLLECTION_BALANCE",
+      "next_action": "Treat allocation label as documentary, compare ritual evidence independently."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_TEMPLE_COLLECTION_BALANCE",
+      "next_action": "Do not sum list before/after balance as same account without documentary linkage."
+    },
+    {
+      "id": "LM-AI",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Preserve 21 vs12 and fragment material join disqualification."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "No supernatural efficacy or religious identity scoring."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Independent contemporary fiscal data."
+    }
+  ],
+  "limits": "Source-local calculations not actual settlement or embezzlement evidence. One fragment physically excluded; exact date and tax purpose unproven."
+}

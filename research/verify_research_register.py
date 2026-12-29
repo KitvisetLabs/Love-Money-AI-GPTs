@@ -469,6 +469,28 @@ def verify_r26():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("R26: three primary records, eight observations, conditional release, equal grain vectors, restored interest check; eight lanes.")
 
+def verify_r27():
+    p=json.loads((DATA / "LM-HIST-REL-R27.json").read_text(encoding="utf-8"))
+    assert len({r["id"] for r in p["sources"]})==4 and len({r["id"] for r in p["rows"]})==8
+    assert {r["source"] for r in p["rows"]}=={r["id"] for r in p["sources"]}
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"])
+    b=p["balance"]; c=p["counts"]; k=b["document_karsh_shekel_standard"]
+    norm=lambda a:a[0]*k+a[1]
+    assert b["karsh"]*k+b["shekels"]==b["normalized_total"]==318
+    assert sum(map(norm,[b["yaho_erc"],b["eshem"],b["anat"]]))==b["erc_allocated"]==406
+    assert sum(map(norm,[b["yaho_porten"],b["eshem"],b["anat"]]))==b["porten_allocated"]==316
+    assert b["erc_allocated"]-b["normalized_total"]==b["erc_over_total"]==88
+    assert b["normalized_total"]-b["porten_allocated"]==b["porten_unallocated"]==2
+    assert c["before"]+c["after"]==c["total"]==128
+    assert c["before"]*c["nominal_each"]==c["nominal_before"]==236
+    assert c["total"]*c["nominal_each"]==c["nominal_total"]==256
+    assert b["normalized_total"]-c["nominal_before"]==c["scope_difference_before_vs_balance"]==82
+    assert b["normalized_total"]-c["nominal_total"]==c["scope_difference_all_vs_balance"]==62
+    assert b["normalized_total"]+c["after"]*c["nominal_each"]==c["conditional_after_balance"]==338
+    assert all(x is None for x in (b["actual_unallocated"],b["resolved_yaho"],c["actual_end_balance"],c["actual_payer_population"]))
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("R27: four primary/edition/scholarly sources, eight observations, competing allocation totals and staged contributor scope; eight lanes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -496,3 +518,4 @@ if __name__=="__main__":
     verify_r24()
     verify_r25()
     verify_r26()
+    verify_r27()
