@@ -95,3 +95,5 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 - [R28 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R28.md) — 27 exact pins, four review slices, Siamese print siglum and cost closure.
 
 - [R29 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R29.md) — 26 exact pins, four review slices and joint weather/acceptance cost reversal.
+
+- [R30 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R30.md) — 23 exact pins, four review slices and source denominator/accepted-cost reversal.

@@ -270,3 +270,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R105 grain discrepancy and supplied bank total](LM-HIST-REL-R105.md): exact local arithmetic, alternatives unresolved.
 
 - [R106 grain complaint and unresolved balance](LM-HIST-REL-R106.md): distinct documentary claims and arithmetic.
+
+- [R30 cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R30.md) — actual evidence and conditional annual cost.

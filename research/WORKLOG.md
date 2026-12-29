@@ -284,3 +284,6 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [R105 grain discrepancy and supplied bank total](LM-HIST-REL-R105.md): exact local arithmetic, alternatives unresolved.
 
 - [R106 grain complaint and unresolved balance](LM-HIST-REL-R106.md): distinct documentary claims and arithmetic.
+
+## 2026-12-30 00:00 ICT — R30
+- [Integration](integration/CROSS_PROJECT_INTEGRATION_R30.md): 23 exact pins, four bounded review slices, source denominator corrections and conditional accepted-cost test.
