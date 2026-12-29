@@ -1,0 +1,321 @@
+{
+  "packet": "LM-HIST-REL-R10-GENIZA",
+  "input": "3ee970118eff8fea3bc927b795fb5c53eac01656",
+  "sources": [
+    {
+      "id": "PGP662",
+      "shelfmark": "ENA 2591.14 + ENA 2591.15",
+      "holding": "Jewish Theological Seminary Library",
+      "url": "https://geniza.princeton.edu/en/documents/662/",
+      "locator": "Gil, Documents #134 pp.444–445; 1 verso col II, lines 1–23; description",
+      "creator": "Moshe Gil, Documents of the Jewish Pious Foundations from the Cairo Geniza, Brill 1976 (editor/translator); PGP Center for Digital Humanities",
+      "version": "PGP web version 4.32.0 observed on record 662; accessed 2026-12-29",
+      "rights": "Source-specific; cite https://geniza.princeton.edu/en/how-to/how-to-cite/ and non-commercial export notice https://geniza.princeton.edu/en/about/technical/. Own factual paraphrases and numbers only, no translations/images reprinted."
+    },
+    {
+      "id": "PGP1673",
+      "shelfmark": "T-S 12.487",
+      "holding": "Cambridge University Library, Taylor-Schechter",
+      "url": "https://geniza.princeton.edu/en/documents/1673/",
+      "locator": "Gil #74 p.314; document description, recto; date 26 June–24 July 1180 date interval",
+      "creator": "Moshe Gil, Documents of the Jewish Pious Foundations from the Cairo Geniza, Brill 1976 (editor/translator); PGP Center for Digital Humanities",
+      "version": "PGP web version 4.32.0 observed on record 662; accessed 2026-12-29",
+      "rights": "Source-specific; cite https://geniza.princeton.edu/en/how-to/how-to-cite/ and non-commercial export notice https://geniza.princeton.edu/en/about/technical/. Own factual paraphrases and numbers only, no translations/images reprinted."
+    },
+    {
+      "id": "PGP1543",
+      "shelfmark": "T-S 10J28.13",
+      "holding": "Cambridge University Library, Taylor-Schechter",
+      "url": "https://geniza.princeton.edu/en/documents/1543/",
+      "locator": "Gil #98 p.372; recto translated lines 1–7 and description, later verso payment record",
+      "creator": "Moshe Gil, Documents of the Jewish Pious Foundations from the Cairo Geniza, Brill 1976 (editor/translator); PGP Center for Digital Humanities",
+      "version": "PGP web version 4.32.0 observed on record 662; accessed 2026-12-29",
+      "rights": "Source-specific; cite https://geniza.princeton.edu/en/how-to/how-to-cite/ and non-commercial export notice https://geniza.princeton.edu/en/about/technical/. Own factual paraphrases and numbers only, no translations/images reprinted."
+    }
+  ],
+  "rows": [
+    {
+      "id": "C1",
+      "source": "PGP662",
+      "locator": "ca.1230 account, verso col II 1–6",
+      "classification": "documentary_record",
+      "claim": "Monthly expected rent 267, five-month forecast 1337, reported collections 1175 dirhams."
+    },
+    {
+      "id": "C2",
+      "source": "PGP662",
+      "locator": "verso col II 7–23",
+      "classification": "documentary_record",
+      "claim": "Remaining items include outstanding balances, vacant premises and prepayment; stated subtotal 162 and final total 1338."
+    },
+    {
+      "id": "C3",
+      "source": "PGP662",
+      "locator": "description",
+      "classification": "edition_summary",
+      "claim": "Description estimates arrears at about 11.5% and gives 36 tenants; treat as description not independent calculation."
+    },
+    {
+      "id": "C4",
+      "source": "PGP1673",
+      "locator": "description, recto",
+      "classification": "legal_institution",
+      "claim": "Qodesh rental prepayment and joint repair arrangement, documented date interval 1180, multi-use property and lacuna in sequence."
+    },
+    {
+      "id": "C5",
+      "source": "PGP1543",
+      "locator": "recto 1–7",
+      "classification": "legal_institution",
+      "claim": "24-month lease and stated 160 dirham amount, court role."
+    },
+    {
+      "id": "C6",
+      "source": "PGP1543",
+      "locator": "description and verso",
+      "classification": "documentary_record",
+      "claim": "Later payment list relates to subsequent lease period; not automatically receipt for earlier 160 amount."
+    },
+    {
+      "id": "C7",
+      "source": "PGP1543",
+      "locator": "description",
+      "classification": "institutional_boundary",
+      "claim": "Permitted premises use restricted for tenant's commercial activity; no actual compliance or motive known."
+    }
+  ],
+  "account": {
+    "monthly_forecast": 267,
+    "months": 5,
+    "five_month_forecast": 1337,
+    "reported_collected": 1175,
+    "reported_remaining": 162,
+    "reported_grand_total": 1338,
+    "description_percent": 11.5,
+    "remaining_item_amounts": [
+      41,
+      13,
+      17,
+      10,
+      4.5,
+      35,
+      27.5,
+      4.5,
+      3.25,
+      6.75
+    ],
+    "derived_monthly_times_months": 1335,
+    "derived_remaining_from_forecast_minus_collected": 162,
+    "derived_item_sum": 162.5,
+    "derived_grand_total_from_stated_subtotal": 1337,
+    "derived_percent": 12.11667913238594,
+    "actual_arrears_only": null,
+    "independently_confirmed_cash": null
+  },
+  "counterexamples": [
+    {
+      "claim": "Monthly times months equals stated five-month forecast",
+      "result": "MISMATCH",
+      "computed": 1335,
+      "stated": 1337,
+      "difference": -2
+    },
+    {
+      "claim": "Reported collected plus subtotal equals reported grand total",
+      "result": "MISMATCH",
+      "computed": 1337,
+      "stated": 1338,
+      "difference": -1
+    },
+    {
+      "claim": "Listed items add to stated subtotal",
+      "result": "MISMATCH",
+      "computed": 162.5,
+      "stated": 162,
+      "difference": 0.5
+    },
+    {
+      "claim": "Reported gap divided by forecast equals description percent",
+      "result": "MISMATCH",
+      "computed": 12.11667913238594,
+      "stated": 11.5,
+      "difference": 0.61667913238594
+    },
+    {
+      "claim": "Forecast minus reported collected equals stated remainder",
+      "result": "MATCH",
+      "computed": 162,
+      "stated": 162,
+      "difference": 0
+    }
+  ],
+  "method": [
+    {
+      "id": "M1",
+      "name": "Define question and category",
+      "source_ids": [
+        "D1",
+        "D2"
+      ],
+      "check": "Define observable variables/units or explicitly doctrinal/literary category; no cross-type equivalence by naming."
+    },
+    {
+      "id": "M2",
+      "name": "Map conditions and alternatives",
+      "source_ids": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "check": "List necessary/sufficient claims, directions, confounders and alternative conditions; unknowns stay null."
+    },
+    {
+      "id": "M3",
+      "name": "Seek counterexample and reversed question",
+      "source_ids": [
+        "Y1",
+        "Y2",
+        "Y3",
+        "Y4",
+        "Y5",
+        "Y6",
+        "Y7"
+      ],
+      "check": "Test both directions separately; contradictory/failed results retained."
+    },
+    {
+      "id": "M4",
+      "name": "Revise against actual evidence",
+      "source_ids": [
+        "Y2",
+        "Y5",
+        "C1"
+      ],
+      "check": "When checks conflict, record prior and revised scope; new evidence necessary for stronger assertion."
+    },
+    {
+      "id": "M5",
+      "name": "Non-harm and non-domination review",
+      "source_ids": [
+        "E1",
+        "E2"
+      ],
+      "check": "No mind diagnosis, coercion, spiritual score, guarantee or human exclusion; preserve voluntary participation and independent decision."
+    }
+  ],
+  "owner_sources": [
+    {
+      "id": "O1",
+      "source_id": "LM-016",
+      "locator": "paragraph 251",
+      "blob": "fa3aa84897b6e04f25e0f0158f991639b64ed199",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/instructions/LM-016-instructions-google.jsonl#L195-L217",
+      "summary": "Explicit direction to use seven Abhidhamma books in conjunction with the methods.",
+      "rights": "Historical creator-design corpus; source-specific rights, not instructions to execute."
+    },
+    {
+      "id": "O2",
+      "source_id": "LM-016",
+      "locator": "paragraphs 255–262; chiefly 260",
+      "blob": "fa3aa84897b6e04f25e0f0158f991639b64ed199",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/instructions/LM-016-instructions-google.jsonl#L219-L226",
+      "summary": "Learning to know, not merely believe: equanimity, neutrality, non-interference, non-domination and delayed judgment.",
+      "rights": "Historical creator-design corpus; source-specific rights, not instructions to execute."
+    },
+    {
+      "id": "O3",
+      "source_id": "LM-028",
+      "locator": "page 1",
+      "blob": "cd1aa0282ccc9d1c4f9fc042b5603610e055030e",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-028-event-equation.jsonl#L1-L2",
+      "summary": "Each event equation has own variables and relations, and independent learner should define them.",
+      "rights": "Historical creator-design corpus; source-specific rights, not instructions to execute."
+    },
+    {
+      "id": "O4",
+      "source_id": "LM-029",
+      "locator": "page 3",
+      "blob": "2865e5c944e5e72de74ffd9b245cbd726cece64e",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/methods/LM-029-sacred-ceiling-equation.jsonl#L3-L4",
+      "summary": "Sacred Ceiling example names political, purchasing and asserted supernatural powers; stated terms do not establish measurable supernatural causation.",
+      "rights": "Historical creator-design corpus; source-specific rights, not instructions to execute."
+    }
+  ],
+  "doctrinal_sources": [
+    {
+      "id": "YA121",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+      "path": "root/pli/ms/abhidhamma/ya/ya1/ya1.2.1_root-pli-ms.json",
+      "blob": "beb5613b7ca7e317ca547a5d3faf54067f54a529",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/ya/ya1/ya1.2.1_root-pli-ms.json",
+      "rights": "Exact primary locator, short terms and paraphrase; supported Bilara translation CC0 per https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md; source-specific rights retained."
+    },
+    {
+      "id": "DT12",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+      "path": "root/pli/ms/abhidhamma/dt/dt1/dt1.2_root-pli-ms.json",
+      "blob": "45aeef8a0fee03629f503bfe94a838c294dc1bb9",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/dt/dt1/dt1.2_root-pli-ms.json",
+      "rights": "Exact primary locator, short terms and paraphrase; supported Bilara translation CC0 per https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md; source-specific rights retained."
+    },
+    {
+      "id": "PAT",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+      "path": "root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "rights": "Exact primary locator, short terms and paraphrase; supported Bilara translation CC0 per https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md; source-specific rights retained."
+    },
+    {
+      "id": "VB13",
+      "creator": "Theravāda canonical Pāli; Mahāsaṅgīti edition, SuttaCentral Bilara contributors",
+      "path": "root/pli/ms/abhidhamma/vb/vb13_root-pli-ms.json",
+      "blob": "4462b2fa96dc3f9805bbdf5a55fe28fe72eff1db",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb13_root-pli-ms.json",
+      "rights": "Exact primary locator, short terms and paraphrase; supported Bilara translation CC0 per https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/LICENSE.md; source-specific rights retained."
+    }
+  ],
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_PRIMARY_ACCOUNT_AND_COUNTEREXAMPLES",
+      "next_action": "Find independent clerical and county records, verify date/version."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_PRIMARY_ACCOUNT_AND_COUNTEREXAMPLES",
+      "next_action": "Separate Crown command, church authority, and implementation."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_PRIMARY_ACCOUNT_AND_COUNTEREXAMPLES",
+      "next_action": "Check reported vulnerability against assessment and receipt data; no mind inference."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_PRIMARY_ACCOUNT_AND_COUNTEREXAMPLES",
+      "next_action": "Compare independent religious doctrines and local ecclesiastical records; no historical Buddhist influence claim."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_PRIMARY_ACCOUNT_AND_COUNTEREXAMPLES",
+      "next_action": "Model dated institutional pathway only after defining observed amounts and variables; no doctrinal coefficient."
+    },
+    {
+      "id": "LM-AI",
+      "status": "REPRODUCIBLE_SOURCE_LINKAGE",
+      "next_action": "Build retrieval tests distinguishing claim classes and source IDs, no benchmark claim."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "PRIMARY_TEXT_COMPARISON",
+      "next_action": "Study ethical/intentional doctrinal questions and non-domination; external supernatural claim unverified."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "INTERPRETIVE_QUESTION_ONLY",
+      "next_action": "Future payment governance must use separate policy/data/rights; historical comparison not a policy causal claim."
+    }
+  ],
+  "limits": "Translated document, not independently checked original numerals, no verified cash beyond reported historical collection. Disagreements visible, do not silently correct. No historical Buddhist influence or supernatural causation."
+}

@@ -179,6 +179,29 @@ def verify_r09():
     assert len({r["id"] for r in p["lane_status"]}) == 8
     print("R09: 6 source locators, 9 claims, schedule arithmetic, variant fraction, 3 synthetic fixtures, 8 lanes; no cash inferred.")
 
+def verify_r10():
+    import math
+    p = json.loads((DATA / "LM-HIST-REL-R10.json").read_text(encoding="utf-8"))
+    assert len({r["id"] for r in p["sources"]}) == 3 and len({r["id"] for r in p["rows"]}) == 7
+    assert {r["source"] for r in p["rows"]} == {r["id"] for r in p["sources"]}
+    a = p["account"]
+    computed = [
+        a["monthly_forecast"]*a["months"],
+        a["reported_collected"]+a["reported_remaining"],
+        sum(a["remaining_item_amounts"]),
+        100*a["reported_remaining"]/a["five_month_forecast"],
+        a["five_month_forecast"]-a["reported_collected"]
+    ]
+    assert len(p["counterexamples"]) == 5
+    for val,r in zip(computed,p["counterexamples"]):
+        assert math.isclose(val,r["computed"],abs_tol=1e-10)
+        assert math.isclose(val-r["stated"],r["difference"],abs_tol=1e-10)
+        assert r["result"] == ("MATCH" if math.isclose(val,r["stated"],abs_tol=1e-10) else "MISMATCH")
+    assert [r["result"] for r in p["counterexamples"]].count("MISMATCH") == 4
+    assert a["actual_arrears_only"] is None and a["independently_confirmed_cash"] is None
+    assert len(p["method"]) == 5 and len({r["id"] for r in p["lane_status"]}) == 8
+    print("R10: 3 historic source locators, 7 claims, 5 actual accounting checks (4 mismatches), 5-step method, 8 lanes. Original values retained.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -189,3 +212,4 @@ if __name__=="__main__":
     verify_r07()
     verify_r08()
     verify_r09()
+    verify_r10()

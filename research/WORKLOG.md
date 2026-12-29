@@ -21,3 +21,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 2026-12-29 — [LM-HIST-POL-R08](LM-HIST-POL-R08.md), new region/era; nine source-linked claims, translation variation, four synthetic share and two legally conditioned branches, no actual payments. Next direct dated contracts/payment records and original Akkadian check.
 
 2026-12-29 — [LM-HIST-POL-R09](LM-HIST-POL-R09.md), 6 locators, 9 claims, actual nominal schedule and separate quittances, three conditional interest fixtures. Preserve conflicting fractions, no inferred cash receipts; next direct transliteration variant review.
+
+2026-12-29 — [LM-HIST-REL-R10](LM-HIST-REL-R10.md), Egyptian pious endowment source case; three historical records, seven claims and five actual arithmetic checks, four discrepancies not silently corrected. Next original numeral collation, period and classification checks.

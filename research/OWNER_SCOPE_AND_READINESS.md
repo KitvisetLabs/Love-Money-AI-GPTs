@@ -50,3 +50,6 @@ Before starting new research, compare the latest HEAD/CI, read the scope above a
 
 ## Creator clarification — integration throughout research portfolio
 Abhidhamma is to be integrated across all research projects, based on each project’s existing source data and methods. Love Money's original LM-016 ¶251 already directs seven-book integration; ¶260 specifies learning to know with equanimity and non-domination. [R04](LM-ABHIDHAMMA-R04.md) gives the direct passages and actual historical source matrix. No doctrinal category is an empirical variable without independent operational definition and evidence.
+
+## Owner methodological clarification — 2026-12-29
+Abhidhamma is not merely citation: define conditions/category, test forward/reverse claims, seek actual counterexamples, revise and protect non-harm. [R10](LM-HIST-REL-R10.md) demonstrates on historical ledger, retaining original and computed discrepancies; doctrine does not establish cash or historical influence.
