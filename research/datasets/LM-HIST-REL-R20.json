@@ -1,0 +1,191 @@
+{
+  "packet": "LM-HIST-REL-R20",
+  "input": "3cd8a1bf61b2c835b664978795380d4a6886fbbc",
+  "sources": [
+    {
+      "id": "PH_E",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=307150",
+      "version": "P.Berlin 13515, P.Eleph.30, TM5861, dataset 307150 last change 2022-07-29",
+      "creator": "Daniel Werning and Ruth Duttenhöfer, ERC ELEPHANTINE",
+      "rights": "CC BY-NC-SA 4.0 dataset; independently phrased facts and locators only, no text or images copied."
+    },
+    {
+      "id": "PH_B",
+      "url": "https://berlpap.smb.museum/03750/",
+      "version": "P.Berlin 13515, P.Eleph.30, TM5861, Rubensohn 1907; BL I127",
+      "creator": "Berlin Papyrus Database / DDbDP Greek contributors",
+      "rights": "DDbDP text CC BY as stated; independently phrased facts and locators only, no text or images copied."
+    },
+    {
+      "id": "LY_E",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=307160",
+      "version": "P.Berlin 13525, P.Eleph.Fr1, TM5834, dataset 307160 last change 2022-07-29",
+      "creator": "Daniel Werning and Ruth Duttenhöfer, ERC ELEPHANTINE",
+      "rights": "CC BY-NC-SA 4.0 dataset; independently phrased facts and locators only, no text or images copied."
+    },
+    {
+      "id": "LY_B",
+      "url": "https://berlpap.smb.museum/03760/",
+      "version": "P.Berlin 13525, P.Eleph.83 fr1, TM5834, Rubensohn 1907",
+      "creator": "Berlin Papyrus Database / DDbDP Greek contributors",
+      "rights": "DDbDP text CC BY as stated; independently phrased facts and locators only, no text or images copied."
+    }
+  ],
+  "rows": [
+    {
+      "id": "R20-1",
+      "source": "PH_E",
+      "locator": "R 1–5",
+      "claim": "Philemon acknowledges receipt of 20 drachmas from Milon, previously deposited by Zmetis for him.",
+      "independent_bank_ledger": null
+    },
+    {
+      "id": "R20-2",
+      "source": "PH_E",
+      "locator": "R 6, dates",
+      "claim": "Year25 Thoth26, Nov12 223 BCE; catalogue composition Syene.",
+      "independent_bank_ledger": null
+    },
+    {
+      "id": "R20-3",
+      "source": "PH_B",
+      "locator": "R 1–7 and metadata",
+      "claim": "Same receipt amount/date; seal noted, museum lists object missing since 1958.",
+      "independent_bank_ledger": null
+    },
+    {
+      "id": "R20-4",
+      "source": "LY_E",
+      "locator": "R 1–5",
+      "claim": "Lycon acknowledges receipt 21 drachmas through Milon deposited by Python, no claim remaining stated.",
+      "independent_bank_ledger": null
+    },
+    {
+      "id": "R20-5",
+      "source": "LY_E",
+      "locator": "R6, dates",
+      "claim": "Transcription year 20+ incomplete; rendering gives uncertain 22–25; metadata displays 02 and broad 228–222 BCE.",
+      "independent_bank_ledger": null
+    },
+    {
+      "id": "R20-6",
+      "source": "LY_B",
+      "locator": "R1–6 and date",
+      "claim": "Same receipt and no-claim clause, damaged internal year begins 2 in displayed Greek; date range 228–222 BCE.",
+      "independent_bank_ledger": null
+    },
+    {
+      "id": "R20-7",
+      "source": "LY_B",
+      "locator": "metadata",
+      "claim": "Warsaw holding, distinct object from Philemon.",
+      "independent_bank_ledger": null
+    },
+    {
+      "id": "R20-8",
+      "source": "PH_B",
+      "locator": "catalogue",
+      "claim": "Prior deposit and transfer to intended recipient, no tax classification in document.",
+      "independent_bank_ledger": null
+    }
+  ],
+  "receipts": [
+    {
+      "id": "PH",
+      "witnesses": [
+        "PH_E",
+        "PH_B"
+      ],
+      "reported_deposit": 20,
+      "reported_received": 20,
+      "derived_unallocated": 0,
+      "receipt_date": "223 BCE Nov12",
+      "actual_independent_bank_transfer": null
+    },
+    {
+      "id": "LY",
+      "witnesses": [
+        "LY_E",
+        "LY_B"
+      ],
+      "reported_deposit": 21,
+      "reported_received": 21,
+      "derived_unallocated": 0,
+      "receipt_date": null,
+      "internal_year_transcription": "20+ incomplete or β damaged in second edition",
+      "rendering_year_range": [
+        22,
+        25
+      ],
+      "metadata_year": "02",
+      "range_bce": [
+        228,
+        222
+      ],
+      "actual_independent_bank_transfer": null
+    }
+  ],
+  "distinct_events": 2,
+  "aggregate_for_cohort": null,
+  "revision": "Prior packets had offers/orders; new separate archive receipts are participant acknowledgements, not matching auction receipts and not independent bank audit.",
+  "method": {
+    "primary": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb8_root-pli-ms.json",
+    "locators": [
+      "vb8:1.2",
+      "vb8:8.8",
+      "vb8:14.7",
+      "vb8:16.7"
+    ],
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara",
+    "rights": "Pinned LICENSE.md CC0 supported translations, separate rights; locators only.",
+    "analogy": [
+      "Prevent conflation",
+      "Correct assumptions",
+      "Develop comparisons",
+      "Preserve reviewable results"
+    ]
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_RECEIPT_SOURCE_CLASS",
+      "next_action": "Compare receipt variants and date, search auction-specific receipts."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_RECEIPT_SOURCE_CLASS",
+      "next_action": "Check whether intermediary acted privately or administratively."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_RECEIPT_SOURCE_CLASS",
+      "next_action": "Study transfer roles without inferring intent."
+    },
+    {
+      "id": "LM-REL",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "No religious institution identified in these two receipts; seek direct temple receipt."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_RECEIPT_SOURCE_CLASS",
+      "next_action": "Dedup witness rows; no aggregation across periods or unknown metal."
+    },
+    {
+      "id": "LM-AI",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Retrieve receipt vs pledge vs command distinctly."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Neutrality and non-harm, no supernatural inference."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Separate modern payment-system evidence."
+    }
+  ],
+  "limits": "Two ancient receipt assertions, not four transfers. No auction match, no independent bank ledger or metal conversion, unknown Lycon exact date."
+}

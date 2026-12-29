@@ -41,3 +41,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 2026-12-29 — [R18](LM-HIST-REL-R18.md): four source records, eight observations, new administrative instruction and canceled wording, wage order arithmetic, distinct offer and ownership oath. No confirmed settlement/title.
 
 2026-12-29 — [R19](LM-HIST-REL-R19.md): rule, two distinct bid/complaint sources, and actual R16 original-direction disagreement; eight observations, two conditional rule fixtures; no final award or compliance proven.
+
+2026-12-29 — [R20](LM-HIST-REL-R20.md): two actual receipt assertions, four source locators/eight claims, two recorded balance checks; date variant and independent bank evidence open.

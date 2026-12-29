@@ -361,6 +361,20 @@ def verify_r19():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("R19: 4 primary locators, 1 scholarly interpretation, 8 observations, conditional rule fixtures, source-direction revision; 8 lanes.")
 
+def verify_r20():
+    p=json.loads((DATA / "LM-HIST-REL-R20.json").read_text(encoding="utf-8"))
+    assert len({r["id"] for r in p["sources"]})==4 and len({r["id"] for r in p["rows"]})==8
+    assert {r["source"] for r in p["rows"]}=={r["id"] for r in p["sources"]}
+    assert all(r["independent_bank_ledger"] is None for r in p["rows"])
+    assert len(p["receipts"])==p["distinct_events"]==2
+    assert {x for r in p["receipts"] for x in r["witnesses"]}=={r["id"] for r in p["sources"]}
+    for a in p["receipts"]:
+        assert a["reported_deposit"]-a["reported_received"]==a["derived_unallocated"]==0
+        assert a["actual_independent_bank_transfer"] is None
+    assert p["receipts"][1]["receipt_date"] is None and p["aggregate_for_cohort"] is None
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("R20: four locators, eight claims, two distinct receipt assertions, two balance checks, date uncertainty; eight lanes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -381,3 +395,4 @@ if __name__=="__main__":
     verify_r17()
     verify_r18()
     verify_r19()
+    verify_r20()
