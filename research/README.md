@@ -148,3 +148,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R66 temple trade concessions and accounts](LM-HIST-REL-R66.md): four exact primary XMLs; matching amounts not a same transaction, all eight lanes.
 
 - [Cross-project integration R09](integration/CROSS_PROJECT_INTEGRATION_R09.md) — 17 exact artifacts and independent rounding-only scope checks.
+
+- [R67 temple allowance disputes and bank report](LM-HIST-REL-R67.md): four exact primary XMLs; possible duplicate principal and unresolved residual, all eight lanes.

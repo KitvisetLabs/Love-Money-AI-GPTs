@@ -1231,6 +1231,30 @@ def verify_r66():
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R66: four temple trade primary XMLs, distinct time/receipt/account roles.")
 
+def verify_r67():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    p=json.loads((DATA / "LM-HIST-REL-R67.json").read_text(encoding="utf-8")); m=p["model"]; a=m["petition"]; b=m["bank"]; c=m["receipt"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in txt and all(token in txt for token in r["tokens"]),s["id"]
+    assert sum(a["mentioned_principals"])==a["naive_sum"]==650 and set(a["mentioned_principals"])=={a["conditional_one_loan_principal"]}=={325}
+    assert a["interest_rate"] is None and a["allowance_value"] is None and a["adjudication"] is None
+    assert b["report_total"]-b["surviving_uncertain"]-b["surviving_explicit"]==b["unallocated_conditional_aggregate"]==900 and b["priest_due"] is None
+    assert c["visible_installment"]==c["repeated_total"]==8 and c["complete_total"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R67: four source XMLs, possible duplicate debt petitions, aggregate report and damaged receipt.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -1297,3 +1321,4 @@ if __name__=="__main__":
     verify_r64()
     verify_r65()
     verify_r66()
+    verify_r67()

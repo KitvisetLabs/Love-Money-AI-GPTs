@@ -152,3 +152,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [R66 temple trade concessions and accounts](LM-HIST-REL-R66.md): four exact primary XMLs; matching amounts not a same transaction, all eight lanes.
 
 - 2026-12-29 ICT 20:36: Research owner Kanutsanan Pongpanna; R09 integrates 17 exact artifacts, four method groups and common-factor sanity controls.
+
+- [R67 temple allowance disputes and bank report](LM-HIST-REL-R67.md): four exact primary XMLs; possible duplicate principal and unresolved residual, all eight lanes.

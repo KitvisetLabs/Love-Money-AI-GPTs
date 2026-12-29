@@ -1,0 +1,202 @@
+{
+  "packet": "LM-HIST-REL-R67",
+  "input": "beaebb23c55f95fa576a369e49fc9a8a6f84d4a2",
+  "sources": [
+    {
+      "id": "CPR10A",
+      "tm": 11737,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/11/11737.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/11/11737.xml",
+      "blob": "86afeb4d83101d20e18a8ab651f0c7b1154d5285",
+      "creator": "DDbDP contributors/DC3",
+      "version": "P.Lond.2 357 (1898)/CPR15 10a (1990)",
+      "rights": "DDbDP TEI CC BY 3.0 explicit XML header, original analysis; no copied translation/image"
+    },
+    {
+      "id": "CPR8",
+      "tm": 9920,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/9/9920.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/9/9920.xml",
+      "blob": "bc19b697a1a0d3f600beae88f2ef7fe3bf368b65",
+      "creator": "DDbDP contributors/DC3",
+      "version": "SB1 5241 (1915)/CPR15 8 (1990)",
+      "rights": "DDbDP TEI CC BY 3.0 explicit XML header, original analysis; no copied translation/image"
+    },
+    {
+      "id": "BGU652",
+      "tm": 9290,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/9/9290.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/9/9290.xml",
+      "blob": "a417afa4e5f6a5e9caf2a5cafd7d0083f117b1fa",
+      "creator": "DDbDP contributors/DC3",
+      "version": "BGU2 652 (1898)",
+      "rights": "DDbDP TEI CC BY 3.0 explicit XML header, original analysis; no copied translation/image"
+    },
+    {
+      "id": "BGU2103",
+      "tm": 9613,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/9/9613.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/9/9613.xml",
+      "blob": "d75b98e429a3597df4f801db94e80454034a6ab5",
+      "creator": "DDbDP contributors/DC3",
+      "version": "BGU11 2103 (1968)",
+      "rights": "DDbDP TEI CC BY 3.0 explicit XML header, original analysis; no copied translation/image"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "CPR10A",
+      "tokens": [
+        "<num value=\"325\">τκε</num>",
+        "τόκου τοῦ σταθέντος",
+        "Τιβ",
+        "Διονυσοδ",
+        "κοινωνικῶ<unclear>ν</unclear>",
+        "φιλάν"
+      ]
+    },
+    {
+      "source": "CPR8",
+      "tokens": [
+        "<num value=\"41\">μα</num>",
+        "<num value=\"325\">",
+        "κεφ",
+        "Σαταβοῦτος",
+        "πράξει",
+        "Σοκ<supplied reason=\"lost\">νο</supplied>παίου"
+      ]
+    },
+    {
+      "source": "BGU652",
+      "tokens": [
+        "μοσίαν <expan>τράπ<ex>εζαν</ex></expan>",
+        "<num value=\"100\">",
+        "<num value=\"200\">σ</num>",
+        "ἱ</hi>ερέων",
+        "<num value=\"1200\">Ασ</num>"
+      ]
+    },
+    {
+      "source": "BGU2103",
+      "tokens": [
+        "cert=\"low\"> <num value=\"16\"/>",
+        "<num value=\"8\">η</num>",
+        "<num value=\"12\"/>",
+        "Χοιὰ",
+        "Τῦβι"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "CPR10A",
+      "loc": "1–15",
+      "claim": "Petition to strategos alleges 325 principal and stipulated interest, debtor temple distributions assigned until debt and interest repaid; requests priest leaders pay claimant. No adjudication or settlement recorded.",
+      "id": "R67-1",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "CPR8",
+      "loc": "1–29",
+      "claim": "Priest claimant names same debtor and 325 principal year41 Caesar, temple allowances as collateral, asks copy sent to priest leader and preserves execution rights. Same named parties/amount/context as CPR10A, candidate one loan, not proven separate loans.",
+      "id": "R67-2",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "BGU652",
+      "loc": "1–17",
+      "claim": "Collector report to strategos of sums credited public bank, surviving 100 uncertain and 200 explicit for painters, priest amounts missing, total1200; no individual allocation inferred.",
+      "id": "R67-3",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "BGU2103",
+      "loc": "1–11",
+      "claim": "Fragmentary taxpayer installments; 8 repeated total, 16 low certainty, 12 supplied, other sums lost.",
+      "id": "R67-4",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "petition": {
+      "mentioned_principals": [
+        325,
+        325
+      ],
+      "naive_sum": 650,
+      "conditional_one_loan_principal": 325,
+      "interest_rate": null,
+      "allowance_value": null,
+      "adjudication": null
+    },
+    "bank": {
+      "report_total": 1200,
+      "surviving_uncertain": 100,
+      "surviving_explicit": 200,
+      "unallocated_conditional_aggregate": 900,
+      "priest_due": null
+    },
+    "receipt": {
+      "visible_installment": 8,
+      "repeated_total": 8,
+      "supplied_low_certainty": 16,
+      "supplied_restored": 12,
+      "complete_total": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal.; seek debtor decree and actual settlement, damaged bank rows and individual vs aggregate distinction."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal.; seek debtor decree and actual settlement, damaged bank rows and individual vs aggregate distinction."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal.; seek debtor decree and actual settlement, damaged bank rows and individual vs aggregate distinction."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal.; seek debtor decree and actual settlement, damaged bank rows and individual vs aggregate distinction."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal.; seek debtor decree and actual settlement, damaged bank rows and individual vs aggregate distinction."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal.; seek debtor decree and actual settlement, damaged bank rows and individual vs aggregate distinction."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal.; seek debtor decree and actual settlement, damaged bank rows and individual vs aggregate distinction."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Physical source lacunae, original contracts/receipts and land denominators, no generic rates.; compare dated receipts to crop-year schedules, preserve unknown and payer identity.; distinguish concession/offset, receipt on account and account subtotal.; seek debtor decree and actual settlement, damaged bank rows and individual vs aggregate distinction."
+    }
+  ],
+  "limits": [
+    "Same named relationship and principal suggests documentary linkage but no unique event identity established.",
+    "No inference priest allocation from residual 900.",
+    "No debt collection instructions or present-day coercion; historical source and neutral ethical interpretation only."
+  ]
+}
