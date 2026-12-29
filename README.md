@@ -28,3 +28,4 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 
 - [Research handoff — 2026-12-29](docs/RESEARCH_HANDOFF_2026-12-29.md): baseline, reproducible checks, open next task and evidence boundaries for collaborators and AI agents.
 - [Imported 29-source dataset and verification guide](datasets/drive-import/README.md).
+- [Love Money research hub: eight concurrent lanes, initial evidence register and next actions](research/README.md).

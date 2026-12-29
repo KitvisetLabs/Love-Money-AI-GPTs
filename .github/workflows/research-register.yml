@@ -1,0 +1,22 @@
+name: Love Money research register
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+    paths: ['research/**', 'datasets/drive-import/**', '.github/workflows/research-register.yml']
+  pull_request:
+    paths: ['research/**', 'datasets/drive-import/**', '.github/workflows/research-register.yml']
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      # GitHub Actions checkout, https://github.com/actions/checkout/tree/11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      # GitHub Actions setup-python, https://github.com/actions/setup-python/tree/a26af69be951a213d495a4c3e4e4022e16d87065
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: "3.x"
+      - run: python datasets/drive-import/verify_dataset.py
+      - run: python research/verify_research_register.py

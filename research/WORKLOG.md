@@ -1,0 +1,5 @@
+# Worklog and handoff / ส่งต่องานวิจัย
+
+2026-12-29 — LM-R01. Input HEAD: `f5be51beade3d91cb21fe2a74d1b35e14ed30c49`; corpus `6a58b3f03d14ec6a11d19d1a5a5c752a460698ad`. Evidence packet: 16 source-located claims, 29 source routes, eight lanes, nine farm margin examples and two banking arithmetic checks. External source pages and local source locators checked; arithmetic and schema preflight checked. No new measurements, complete rights audit or empirical proof. Verify actual CI result.
+
+Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](LM-R01_EVIDENCE_PACKET.md#5-reproducibility-and-next-milestone), [claim register](datasets/claim-register.v1.jsonl), and the underlying [manifest](../datasets/drive-import/manifest.json). Run both validators; choose one bounded work package per active lane. Every commit must update evidence, task ID, source/creator/version/rights, method, result/limits, dependencies, reproducibility, next task and location in this index or the appropriate dated handoff.
