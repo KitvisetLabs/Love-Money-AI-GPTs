@@ -1,0 +1,246 @@
+{
+  "packet": "LM-HIST-REL-R115",
+  "input": "e4af8a194a3870a9c1302958de9c3e3d90a26089",
+  "sources": [
+    {
+      "id": "BGU2297",
+      "tm": 9697,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/9/9697.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/9/9697.xml",
+      "blob": "3a94c5acc57d81ea0912d70dc326b4972433d3ac",
+      "creator": "DDbDP contributors; BGU13 2297 (1976)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    },
+    {
+      "id": "BGU2520",
+      "tm": 9781,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/9/9781.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/9/9781.xml",
+      "blob": "c97c37a4ea0526f3777a16f3e704fec793fbf11e",
+      "creator": "DDbDP contributors; BGU15 2520 (1983)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    },
+    {
+      "id": "BGU1259",
+      "tm": 212,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/0/212.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/0/212.xml",
+      "blob": "4833446c9f70461e9f71e84f669019665fb467fc",
+      "creator": "DDbDP contributors; BGU6 1259 (1922)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "BGU2297",
+      "tokens": [
+        "<reg>Βακχιάδος</reg>",
+        "<expan>Ἡφαιστ<ex>ιάδος</ex></expan>",
+        "<expan>φορέτ<ex>ρου</ex></expan>",
+        "πέντε",
+        "<num value=\"5\">ε</num>"
+      ]
+    },
+    {
+      "source": "BGU2520",
+      "tokens": [
+        "<num value=\"13\">ιγ</num>",
+        "<num value=\"14\">ιδ<certainty",
+        "<num value=\"15\">ιε</num>",
+        "<expan>ὀβολ<ex>οὺς</ex></expan> δώδεκα",
+        "<foreign xml:lang=\"la\">?,</foreign>",
+        "<handShift new=\"m3\"/>",
+        "<expan>τ<unclear>έ</unclear>λ<ex>ους</ex></expan>"
+      ]
+    },
+    {
+      "source": "BGU1259",
+      "tokens": [
+        "ἄρουραν μίαν <num value=\"1\"/>",
+        "<expan>ταλάν<ex>των</ex></expan> δύο <num value=\"2\"/>",
+        "<ex>δεκάτην</ex>",
+        "<num value=\"1200\">Ασ</num>",
+        "<num value=\"1360\">Ατξ</num>",
+        "<handShift new=\"m2\"/>"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "BGU2297",
+      "id": "R115-1",
+      "scope": {
+        "amount": 5,
+        "total": 5,
+        "collector_role_supplied": true,
+        "actual_settlement": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "BGU2520",
+      "id": "R115-2",
+      "scope": {
+        "year13": [
+          4,
+          12,
+          8,
+          8
+        ],
+        "year14": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "year15": [
+          8,
+          4,
+          4,
+          8,
+          8
+        ],
+        "conditional_nominal_drachma": [
+          32,
+          32,
+          32
+        ],
+        "conditional_nominal_obol": [
+          32,
+          32,
+          32
+        ],
+        "year15_other_levy": 4,
+        "full_reconciliation": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "BGU1259",
+      "id": "R115-3",
+      "scope": {
+        "area": 1,
+        "price_talents": 2,
+        "explicit_tenth": true,
+        "tax_drachmas": 1200,
+        "further_drachmas": 1360,
+        "conditional_difference": 160,
+        "implied_base_drachmas": 12000,
+        "conversion_confirmed": null,
+        "extra_scope": null,
+        "actual_payment": null
+      },
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "transport": {
+      "amount": 5,
+      "total": 5,
+      "collector_role_supplied": true,
+      "actual_settlement": null
+    },
+    "diploma": {
+      "year13": [
+        4,
+        12,
+        8,
+        8
+      ],
+      "year14": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "year15": [
+        8,
+        4,
+        4,
+        8,
+        8
+      ],
+      "conditional_nominal_drachma": [
+        32,
+        32,
+        32
+      ],
+      "conditional_nominal_obol": [
+        32,
+        32,
+        32
+      ],
+      "year15_other_levy": 4,
+      "full_reconciliation": null
+    },
+    "sale": {
+      "area": 1,
+      "price_talents": 2,
+      "explicit_tenth": true,
+      "tax_drachmas": 1200,
+      "further_drachmas": 1360,
+      "conditional_difference": 160,
+      "implied_base_drachmas": 12000,
+      "conversion_confirmed": null,
+      "extra_scope": null,
+      "actual_payment": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Find counterpart transport charge receipts."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Distinguish tax farmer and village collectors."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Keep actor name restoration and role scope."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Temple or priest labels not belief evidence, no extrapolation."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Track uncertain mixed units and distinct category totals."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Preserve supplied fields and LM027 hold."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "No metaphysical finance or coercion claim."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Seek independent tax docket and amount breakdown."
+    }
+  ],
+  "limits": [
+    "Historical documents and conditional nominal calculations only, no current financial or spiritual conclusions.",
+    "No proof of full discharge or actual conversion rate."
+  ]
+}

@@ -2504,6 +2504,32 @@ def verify_r114():
     assert sum(d["visible"])==d["conditional_sum"]==4640 and d["different_categories"] and d["full_reconciliation"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R114: bank-return totals, duplicate-side risk and supplied cumulative amounts.")
+def verify_r115():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R115.json").read_text(encoding="utf-8")); m=p["model"]; a=m["transport"]; b=m["diploma"]; c=m["sale"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert a["amount"]==a["total"]==5 and a["collector_role_supplied"] and a["actual_settlement"] is None
+    assert [sum(b[k]) for k in ("year13","year14","year15")]==b["conditional_nominal_drachma"]==[32,32,32] and b["conditional_nominal_obol"]==[32,32,32] and b["year15"] and sum(b["year15"])-b["year15_other_levy"]==28 and b["full_reconciliation"] is None
+    assert c["explicit_tenth"] and c["tax_drachmas"]*10==c["implied_base_drachmas"]==12000 and c["further_drachmas"]-c["tax_drachmas"]==c["conditional_difference"]==160 and c["conversion_confirmed"] is None and c["extra_scope"] is None and c["actual_payment"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R115: transport restatement, conditional levy sums and land-tax scope.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -2618,3 +2644,4 @@ if __name__=="__main__":
     verify_r112()
     verify_r113()
     verify_r114()
+    verify_r115()

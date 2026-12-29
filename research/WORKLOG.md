@@ -38,3 +38,5 @@ undefined
 
 ## 2026-12-30 ICT — R38
 - 29 exact pins, 11 repos; accepted-output sensitivity, host and peace/text boundaries. [Handoff](integration/CROSS_PROJECT_INTEGRATION_R38.md).
+
+- [R115 Transport and land tax scope](LM-HIST-REL-R115.md): reconstructed installments and distinct docket amounts.

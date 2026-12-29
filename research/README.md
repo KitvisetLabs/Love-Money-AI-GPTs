@@ -304,3 +304,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R114 Bank returns and fiscal receipt scope](LM-HIST-REL-R114.md): duplicates, corrections and conditional sums.
 
 - [R38 cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R38.md) — validated conditional rank reversal and local host evidence.
+
+- [R115 Transport and land tax scope](LM-HIST-REL-R115.md): reconstructed installments and distinct docket amounts.
