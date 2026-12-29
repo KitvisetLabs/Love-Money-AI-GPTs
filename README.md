@@ -64,3 +64,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [Cross-project integration R15](research/integration/CROSS_PROJECT_INTEGRATION_R15.md): consistent area denominators and conditional scope.
 
 - [Cross-project integration R16](research/integration/CROSS_PROJECT_INTEGRATION_R16.md): conditional source capacity and independent evidence.
+
+- [Cross-project integration R17](research/integration/CROSS_PROJECT_INTEGRATION_R17.md): joint acceptance and paid-time thresholds.
