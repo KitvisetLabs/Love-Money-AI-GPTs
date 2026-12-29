@@ -2072,6 +2072,35 @@ def verify_r98():
     assert c["amount"] is None and c["settled"] is None and d["vector"]==[2,.5,1] and d["other_amount"] is None and d["role_connection"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R98: temple cession and contingent penalties, bank/receipt lacunae.")
+def verify_r99():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R99.json").read_text(encoding="utf-8")); m=p["model"]; a=m["baths"]; b=m["nil_report"]; c=m["register"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert a["assessment_years"]==[17,8] and a["amounts"]==[None,None] and a["sacred_title_supplied"]==[False,True]
+    assert b["amount"] is None and not b["universal_zero"]
+    assert F(*c["local_factor"])*F(*c["local_basis"])==F(*c["local_printed"])==F(75,8)
+    norm=lambda vectors:sum(F(str(x))*24+F(str(y)) for x,y in vectors)
+    assert norm(c["listed_gold_vectors"])==norm([c["conditional_components"]])!=norm([c["header"]]) and c["scope_equivalence"] is None
+    assert c["grain"]==6 and c["contingent_double"] and c["actually_penalized"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R99: fiscal labels and nil-report scope, exact local multiplication vs unresolved header.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -2170,3 +2199,4 @@ if __name__=="__main__":
     verify_r96()
     verify_r97()
     verify_r98()
+    verify_r99()

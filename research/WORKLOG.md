@@ -256,3 +256,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [Integration](integration/CROSS_PROJECT_INTEGRATION_R25.md): 29 exact artifacts, 4 review slices, conditional energy/material cost uncertainty and alternate Pāli edition.
 
 - [R98 temple finance and contingent obligations](LM-HIST-REL-R98.md): cession, bank, order and receipt.
+
+- [R99 treasury, nil report and register](LM-HIST-REL-R99.md): label restoration, local arithmetic and unresolved aggregate.
