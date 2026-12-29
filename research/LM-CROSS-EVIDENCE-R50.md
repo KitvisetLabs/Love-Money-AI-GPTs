@@ -1,0 +1,42 @@
+# LM-CROSS-EVIDENCE-R50 — historical document stages, technical fixture stages and peace-first model boundaries
+
+2026-12-29 · input `14116d4abac7dfa1e06be02826e1175279a7652e`. This is a bounded reciprocal method comparison, not a common settlement engine or central project registry. [LM-017 p3 source](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad/datasets/drive-import/records/finance/LM-017-civilization-financial-infrastructure.jsonl) · KitvisetLabs owner corpus, exact original import at 6a58b3f, source-specific rights. Five source markers checked. [KC/LKL prior source crosswalk](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/8d12da66f769cab25e44b738c1bd30f726fd6e37/research/LM-ATHAN-R38.md).
+
+- [AISU-R44](https://github.com/KitvisetLabs/AI-Social-Universe/blob/fadd7a22e9e2ef421b491c6529ba33de5b32abad/research/architecture/README.md) · Independent synthetic proxy audit, not actual welfare. Blob `6097620bafe0e5d6818c480d5aaf746aeff34df8`. KitvisetLabs project-owned materials Apache-2.0 where authorized; source-specific third-party rights retained.
+- [AISU-R54](https://github.com/KitvisetLabs/AI-Social-Universe/blob/8d5da4019a753fc6cf8fc4c934e5f5bfac121347/research/architecture/README.md) · Independent auth-shape negative cases, not verified identity. Blob `630538fe799d8922c0e74de3eb68f4450d13ff53`. KitvisetLabs project-owned materials Apache-2.0 where authorized; source-specific third-party rights retained.
+- [KC-PEACE](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/4a85862139c43ab73ced8ad91e7d593e95fa8cd9/RESEARCH/ATHAN_CONTROL_PEACE_THEORY.md) · Owner peace-first hypothesis, no supernatural proof or actual construction. Blob `2fbb2159e62281bd6972b2ac6054fa5909ddb9e5`. KitvisetLabs project-owned materials Apache-2.0 where authorized; source-specific third-party rights retained.
+- [KC-X01](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/2c935cd4713c7780470d1cfc30b26b8d50f91127/RESEARCH/ATHAN_CONTROL_CROSS_CORPUS_R01.md) · Owner symbolic domain and revision, no individual ranking. Blob `b0b342cc6f08cab0539159574e5f2797fa369262`. KitvisetLabs project-owned materials Apache-2.0 where authorized; source-specific third-party rights retained.
+- [LMH-R12](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/2bdf3875bc82a049c3d6acd96565936cc3149fd7/research/financial-concepts/CORE_R12_WALLET_RECEIPT_DEPENDENCY_2026-12-29.md) · Synthetic receipt classification, no actual custody/payment. Blob `872ff03a74c8c188df5337131a1425b626b7f72d`. KitvisetLabs project-owned materials Apache-2.0 where authorized; source-specific third-party rights retained.
+- [LMH-R43](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/2bdf3875bc82a049c3d6acd96565936cc3149fd7/research/financial-concepts/CORE_R43_INTEGRATED_AGGREGATE_STATUS_2026-12-29.md) · Local synthetic aggregate shape not release. Blob `02c63be706a348f1dee92021648320cfe28cc467`. KitvisetLabs project-owned materials Apache-2.0 where authorized; source-specific third-party rights retained.
+- [LMH-R02](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/2bdf3875bc82a049c3d6acd96565936cc3149fd7/research/payments-custody/ledger-v2/README.md) · Synthetic persistence and reconciliation, no delivery. Blob `8bc6cf117e8134678c55d506b587feeb38b13b9a`. KitvisetLabs project-owned materials Apache-2.0 where authorized; source-specific third-party rights retained.
+- [AISU-MAIN-POLICY](https://github.com/KitvisetLabs/AI-Social-Universe/blob/e7a0dded990f8db14081a803fa4e662a053afdf4/docs/economy/OPEN-ECONOMY.md) · Proposed architecture, not payment service. Blob `d650cbcd9a59a09877960a978724d5b1cec3aa83`. KitvisetLabs project-owned materials Apache-2.0 where authorized; source-specific third-party rights retained.
+- [LKL-R50](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/72a25d5338fb82894e721f16c5402b17416b18f4/RESEARCH_METHOD/LKL_WP05_R50_CONTACT_CONTEXT_LISTS.md) · Textual structural comparison only. Blob `a2da54e2018c3269268534584f7a1fa4458ca6e6`. KitvisetLabs project-owned materials Apache-2.0 where authorized; source-specific third-party rights retained.
+- [LM-R49](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/14116d4abac7dfa1e06be02826e1175279a7652e/research/LM-HIST-REL-R49.md) · Historical source document stages, no actual settlement. Blob `40d913f1ac5b923bc16d5a794e143cf9f672024a`. KitvisetLabs project-owned materials Apache-2.0 where authorized; source-specific third-party rights retained.
+
+## Actual historical stage vs synthetic evidence stage
+
+R49 Petra67 is a request, not approval; Petra68 receipt fragments assert receipt but amount and document boundaries uncertain; Petra69 ambiguous. R45's numerical collection assertion is a scoped textual record, not independent evidence of cash settlement. LMH-R12 tests scoped independent-fixture observation classification and says it cannot authorize credit/retry; R02 pending outbox marker is not external delivery; R43 aggregate shape no live authority. AISU policy anticipates trusted provider settlement, R54 composition only shape, not authentication. The following case classification is original synthetic test of our claim taxonomy, not the same as technical implementations or historical transactions:
+
+- Petra67 request: REQUEST_NOT_APPROVAL; no actual settlement claimed.
+- Petra68 receipt fragment: RECEIPT_ASSERTION_AMOUNT_UNKNOWN; no actual settlement claimed.
+- Petra69 possible receipt: AMBIGUOUS_DOCUMENT; no actual settlement claimed.
+- LM R45 collection statement: RECORDED_COLLECTION_NOT_INDEPENDENT; no actual settlement claimed.
+- LMH-AISU fixture: SYNTHETIC_ONLY; no actual settlement claimed.
+- Synthetic unknown reference: HOLD_SCOPE_OR_AMOUNT; no actual settlement claimed.
+- Synthetic fully stipulated: INDEPENDENT_EVIDENCE_CANDIDATE_ONLY; no actual settlement claimed.
+
+## Owner formula and dimensions
+
+LM-017 p3 E=(H×D)/S, H receiver count, D distributed volume and S intermediary-loss ratio; adjacent passage reuses S for sacredness concept, not the same defined ratio. Distinguish LM-029 symbolic P/X and contextual coefficients, no equivalence. Independent AISU R44 warns zero denominator undefined and doubled factors can have same numerical proxy yet distinct distribution. Our invented comparison (H,D,S)=(2,100,1/2) and (1,200,1/2) each E=400, but average D/H=50 versus200, if D is actual total. S=0 undefined. Same proxy not same recipient outcomes or welfare. Actual H, D, S, effects and spiritual variables all unknown. No real identity or distribution. KC owner peace-first, H1/H2/H5 unverified and actual construction part of vision only; no proof or permission to control/punish people. LKL R50 source contexts: same selected list count ≠ same context. Reciprocal research benefit: separate stage/shape/authority evidence and dimensions before comparing institutions; no forced metaphysical equation.
+
+## All eight lanes
+- LM-HIST: ADVANCED_CROSS_CORPUS_STAGE_AND_PROXY_BOUNDARY; Independent dated request/receipt/settlement chain, source-specific scope.
+- LM-POL: ADVANCED_CROSS_CORPUS_STAGE_AND_PROXY_BOUNDARY; Separate institutional authorization from recorded transaction.
+- LM-SOC: ADVANCED_CROSS_CORPUS_STAGE_AND_PROXY_BOUNDARY; Distribution average/variation and deduplicated participant count require consent and verified data.
+- LM-REL: ADVANCED_CROSS_CORPUS_STAGE_AND_PROXY_BOUNDARY; Doctrinal motivation/peace study separate from historical or technical facts.
+- LM-MODEL: ADVANCED_CROSS_CORPUS_STAGE_AND_PROXY_BOUNDARY; Test dimensional and denominator definitions, not a welfare score.
+- LM-AI: ADVANCED_CROSS_CORPUS_STAGE_AND_PROXY_BOUNDARY; AISU rights/auth review and LMH synthetic receipt fixture are not live settlement.
+- LM-ATH: ADVANCED_CROSS_CORPUS_STAGE_AND_PROXY_BOUNDARY; KC peace first; symbolic hypothesis never used for person scoring or control.
+- LM-FUT: ADVANCED_CROSS_CORPUS_STAGE_AND_PROXY_BOUNDARY; Independent provider, public accountability and voluntary accessibility evidence.
+
+Run `python research/verify_research_register.py` for local source page digest+terms, status fixtures, rational proxy checks; cross-project anchor check independently read from exact refs, pinned machine register. No change to other repos or their source permissions. LM027 source hold retained.

@@ -857,6 +857,31 @@ def verify_r49():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("R49: request/receipt/fragment scope; actual calendrical mismatch fixture and distinct indiction labels, eight lanes.")
 
+def verify_cross_r50():
+    import hashlib
+    from fractions import Fraction
+    p=json.loads((DATA / "LM-CROSS-EVIDENCE-R50.json").read_text(encoding="utf-8")); s=p["source"]
+    raw=(ROOT/s["path"]).read_bytes(); assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==s["blob"]
+    row=next(r for r in jsonl(ROOT/s["path"]) if r["page"]==s["page"])
+    assert all(x in row["text"] for x in s["terms"])
+    assert len({r["id"] for r in p["links"]})==10
+    def classify(c):
+        if c["kind"]=="synthetic": return "SYNTHETIC_ONLY"
+        if c["kind"]=="request": return "REQUEST_NOT_APPROVAL"
+        if c["kind"]=="unknown": return "AMBIGUOUS_DOCUMENT"
+        if not c["amount"]: return "RECEIPT_ASSERTION_AMOUNT_UNKNOWN"
+        if not c["scope"]: return "HOLD_SCOPE_OR_AMOUNT"
+        if not c["independent"]: return "RECORDED_COLLECTION_NOT_INDEPENDENT"
+        return "INDEPENDENT_EVIDENCE_CANDIDATE_ONLY"
+    assert len(p["stage_cases"])==7 and all(classify(r)==r["expected"] and r["actual_settlement"] is None for r in p["stage_cases"])
+    m=p["model"]; a,b,c=m["proxy_cases"]
+    for r in (a,b,c):
+        assert Fraction(r["D"],r["H"])==r["average"]
+        assert (Fraction(r["H"]*r["D"]*r["S_den"],r["S_num"]) if r["S_num"] else None)==r["E"]
+    assert a["E"]==b["E"] and a["average"]!=b["average"] and c["E"] is None
+    assert all(v is None for k,v in m.items() if k.startswith("actual_")) and len({r["id"] for r in p["lane_status"]})==8
+    print("Cross R50: exact LM017 p3 terms, seven stage fixtures, equal proxy/different average and zero-hold, ten links, eight lanes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -906,3 +931,4 @@ if __name__=="__main__":
     verify_r47()
     verify_r48()
     verify_r49()
+    verify_cross_r50()

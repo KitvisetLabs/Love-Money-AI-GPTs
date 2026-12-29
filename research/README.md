@@ -99,3 +99,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R48 Petra tax receipt shares and land measure](LM-HIST-REL-R48.md): actual receipt statement, conditional fractional denominators/area-time, indiction changes and source scope; eight lanes.
 
 - [R49 Petra request, receipts and vineyard fragments](LM-HIST-REL-R49.md): dated-form mismatch fixture, uncertain receipt boundaries and no approval/paid totals; eight lanes.
+
+- [R50 Cross-corpus stage and proxy evidence](LM-CROSS-EVIDENCE-R50.md): LM017 p3, LMH/AISU/KC/LKL actual pins, seven stage fixtures, distinct averages and zero denominator, eight lanes.
