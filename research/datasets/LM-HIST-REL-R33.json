@@ -1,0 +1,230 @@
+{
+  "packet": "LM-HIST-REL-R33",
+  "input": "21205f11c9322d0cd19c06dac0e1af090528f03b",
+  "sources": [
+    {
+      "id": "USUFRUCT",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=309595",
+      "creator": "James D. Moore, Verena Lepper, ERC ELEPHANTINE",
+      "version": "Cairo JdE37106, TAD B2.4, TM89444, 2022-07-29 record",
+      "rights": "CC BY-NC-SA 4.0 catalogue; independently phrased factual observations only."
+    },
+    {
+      "id": "MARRIAGE",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=308130",
+      "creator": "James D. Moore, Verena Lepper, ERC ELEPHANTINE",
+      "version": "Cairo JdE37110, TAD B2.6, TM89446, 2022-07-29 record",
+      "rights": "CC BY-NC-SA 4.0 catalogue; independently phrased factual observations only."
+    },
+    {
+      "id": "TRANSFER",
+      "url": "https://elephantine.smb.museum/objects/object.php?o=308128",
+      "creator": "James D. Moore, ERC ELEPHANTINE",
+      "version": "Cairo JdE37108, TAD B2.7, TM89447, 2022-07-29 record",
+      "rights": "CC BY-NC-SA 4.0 catalogue; independently phrased factual observations only."
+    },
+    {
+      "id": "WEIGHTS",
+      "url": "https://www.posenlibrary.com/entry/donors-yhw-and-other-deities-elephantine",
+      "creator": "Posen Library editors, translation credited Bezalel Porten",
+      "version": "C3.15 editorial weights note, Porten/Yardeni 1999 pp228,234",
+      "rights": "Public access, translation permission specific to publisher; factual unit relation only."
+    },
+    {
+      "id": "ALT",
+      "url": "https://www.attalus.org/egypt/mibtahiah.html",
+      "creator": "André Dollinger; H. L. Ginsberg translation section A citing J. B. Pritchard ANET p222",
+      "version": "Section A/C, site 2020-03-30",
+      "rights": "Open access page, reuse rights unverified; facts only."
+    }
+  ],
+  "rows": [
+    {
+      "id": "R33-1",
+      "source": "USUFRUCT",
+      "locator": "R1–7",
+      "claim": "Explicit prior grant to daughter, son-in-law build/live but no alienation; joint children future rights. Catalogue date 460 BCE, regnal year6; dimensions 13 cubits+handbreadth by 11.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R33-2",
+      "source": "USUFRUCT",
+      "locator": "R8–V4",
+      "claim": "Two separation cases differ; reclaim case half/half subject to improvements and children, conditional grantor suit 10 karsh.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R33-3",
+      "source": "MARRIAGE",
+      "locator": "R4–16 and summary",
+      "claim": "Body 5 shekels mohar vs summary 10; eight priced entries plus unpriced goods; added entries and disturbed fragments. Total 6 karsh 5 shekels 20 hallurs.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R33-4",
+      "source": "MARRIAGE",
+      "locator": "R17–36, date metadata",
+      "claim": "Childless inheritance alternative; divorce terms differ 7 shekels+2 quarters vs loss of mohar; three 20 karsh conditions; body year16 restored vs date table year7 and alternate year20 noted, unresolved.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R33-5",
+      "source": "TRANSFER",
+      "locator": "R1–12",
+      "claim": "Year19; father says consumed daughter's goods, could not repay and transfers house for goods valued 5 karsh; prior Meshullam document delivered; future claim 10 karsh.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R33-6",
+      "source": "TRANSFER",
+      "locator": "R13–20",
+      "claim": "Temple and priest boundary descriptors; the deity spelling/name reading uncertain; author signs witness section; no uniform religious motive.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R33-7",
+      "source": "WEIGHTS",
+      "locator": "C3.15 editorial note",
+      "claim": "10 shekels per karsh, 40 hallurs per shekel; quarter 1/4 shekel model; apply nominal units only, no grams or purity conversion.",
+      "actual_independent_settlement": null
+    },
+    {
+      "id": "R33-8",
+      "source": "ALT",
+      "locator": "Sections A and C",
+      "claim": "Section A alternate reading 8 cubits+handbreadth by 11 versus catalogue 13; section C gives 5 shekel mohar; no independent date calendar verification.",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "units": {
+      "shekels_per_karsh": 10,
+      "hallurs_per_shekel": 40,
+      "quarters_per_shekel": 4
+    },
+    "valued_items": [
+      [
+        "cash",
+        12,
+        0
+      ],
+      [
+        "wool",
+        28,
+        0
+      ],
+      [
+        "shawl",
+        8,
+        0
+      ],
+      [
+        "garment",
+        7,
+        0
+      ],
+      [
+        "mirror",
+        1,
+        2
+      ],
+      [
+        "bowl",
+        1,
+        2
+      ],
+      [
+        "cups",
+        2,
+        0
+      ],
+      [
+        "jug",
+        0,
+        2
+      ]
+    ],
+    "item_sum_hallurs": 2420,
+    "body_mohar_shekel": 5,
+    "summary_mohar_shekel": 10,
+    "stated_total_hallurs": 2620,
+    "body_branch_hallurs": 2620,
+    "summary_branch_hallurs": 2820,
+    "summary_difference_hallurs": 200,
+    "unpriced_items_excluded": true,
+    "actual_receipt_independent": null,
+    "actual_divorce": null,
+    "actual_penalties": null,
+    "transfer_goods_value_karsh": 5,
+    "conditional_transfer_penalty_karsh": 10
+  },
+  "variants": {
+    "usufruct_catalogue_length_cubits": 13,
+    "usufruct_alternate_length_cubits": 8,
+    "common_width_cubits": 11,
+    "usufruct_earlier_bequest_link": true,
+    "marriage_body_restored_regnal_year": 16,
+    "marriage_metadata_regnal_year": 7,
+    "marriage_metadata_alternative_year": 20,
+    "resolved_date": null
+  },
+  "method": {
+    "primary": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/vb/vb8_root-pli-ms.json",
+    "locators": [
+      "vb8:1.2",
+      "vb8:8.8",
+      "vb8:14.7",
+      "vb8:16.7"
+    ],
+    "creator": "Mahāsaṅgīti canonical Pāli, SuttaCentral Bilara",
+    "rights": "Pinned LICENSE.md CC0 supported translations, separate rights; locators only.",
+    "analogy": [
+      "Retain both readings, compute consistent branch under explicit nominal units",
+      "Distinct title, occupancy, improvements and eventual rights",
+      "Textual receipt not independently verified; avoid generalization from individual records"
+    ]
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_HOUSEHOLD_RIGHTS_AND_DOWRY_RECONCILIATION",
+      "next_action": "Collate edition variants and date, temple boundary independently"
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_HOUSEHOLD_RIGHTS_AND_DOWRY_RECONCILIATION",
+      "next_action": "Court implementation of restrictions and branch"
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_HOUSEHOLD_RIGHTS_AND_DOWRY_RECONCILIATION",
+      "next_action": "Gender and property rights in this household only"
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_HOUSEHOLD_RIGHTS_AND_DOWRY_RECONCILIATION",
+      "next_action": "Temple boundary not religious authority or causality"
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_HOUSEHOLD_RIGHTS_AND_DOWRY_RECONCILIATION",
+      "next_action": "Keep item, mohar and contingent penalty categories separate"
+    },
+    {
+      "id": "LM-AI",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Store quantities with alternative source layer, missing dates"
+    },
+    {
+      "id": "LM-ATH",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "No spiritual efficacy or status inference"
+    },
+    {
+      "id": "LM-FUT",
+      "status": "METHOD_HANDOFF_ONLY",
+      "next_action": "Compare modern family law independently, with jurisdiction/time"
+    }
+  ],
+  "limits": "Nominal reconciliation supports body amount under listed assumptions, not proof of receipt, valuation, historical dates, universal property rights, or religious efficacy."
+}

@@ -67,3 +67,5 @@ Next: start with [research charter](RESEARCH_CHARTER.md), [evidence packet §5](
 - [R31 temple petition, memorandum and draft](LM-HIST-REL-R31.md): ritual listing vs restored restriction, rhetorical vs conditional amounts; eight-lane handoff.
 
 - [R32 legal oaths, withdrawal and documentary inheritance](LM-HIST-REL-R32.md): explicit title record link, nominal conditional ratios, date error and boundary discrepancy; eight lanes.
+
+- [R33 household rights and dowry reconciliation](LM-HIST-REL-R33.md): matching body and discrepant summary, conditional property branches, variants and eight lanes.

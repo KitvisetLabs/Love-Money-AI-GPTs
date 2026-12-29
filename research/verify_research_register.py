@@ -568,6 +568,22 @@ def verify_r32():
     assert len({r["id"] for r in p["lane_status"]})==8
     print("R32: four primary records and one date witness, eight observations, explicit legal chain, conditional ratios and date conflict; eight lanes.")
 
+def verify_r33():
+    p=json.loads((DATA / "LM-HIST-REL-R33.json").read_text(encoding="utf-8"))
+    assert len({r["id"] for r in p["sources"]})==5 and len({r["id"] for r in p["rows"]})==8
+    assert {r["source"] for r in p["rows"]}=={r["id"] for r in p["sources"]}
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"])
+    m=p["model"]; u=m["units"]; v=p["variants"]
+    k,s,q=u["shekels_per_karsh"],u["hallurs_per_shekel"],u["quarters_per_shekel"]
+    assert len(m["valued_items"])==8 and sum(i[1]*s+i[2]*(s//q) for i in m["valued_items"])==m["item_sum_hallurs"]==2420
+    assert 6*k*s+5*s+20==m["stated_total_hallurs"]==m["body_branch_hallurs"]==m["item_sum_hallurs"]+m["body_mohar_shekel"]*s==2620
+    assert m["item_sum_hallurs"]+m["summary_mohar_shekel"]*s==m["summary_branch_hallurs"]==2820
+    assert m["summary_branch_hallurs"]-m["stated_total_hallurs"]==m["summary_difference_hallurs"]==200
+    assert v["usufruct_catalogue_length_cubits"]!=v["usufruct_alternate_length_cubits"] and v["usufruct_earlier_bequest_link"]
+    assert m["unpriced_items_excluded"] and all(x is None for x in (v["resolved_date"],m["actual_receipt_independent"],m["actual_divorce"],m["actual_penalties"]))
+    assert len({r["id"] for r in p["lane_status"]})==8
+    print("R33: 3 primary records, 2 supporting notes, 8 observations, alternative dowry total and rights branch; eight lanes.")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -601,3 +617,4 @@ if __name__=="__main__":
     verify_r30()
     verify_r31()
     verify_r32()
+    verify_r33()
