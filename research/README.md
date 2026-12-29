@@ -182,3 +182,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R77 bishop and religious accounts](LM-HIST-REL-R77.md): four exact primary XMLs, erased/active distinction and signed pair subtotals; all lanes.
 
 - [R78 church order and crop advance](LM-HIST-REL-R78.md): three exact original documents, evidence stage and multi-receipt scope; all lanes.
+
+- [Cross-project integration R15](integration/CROSS_PROJECT_INTEGRATION_R15.md) — 26 exact artifacts and area-normalization invariant.

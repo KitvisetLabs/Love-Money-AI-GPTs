@@ -60,3 +60,5 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [Cross-project integration R13](research/integration/CROSS_PROJECT_INTEGRATION_R13.md): denominator intervals and noncompensatory evidence.
 
 - [Cross-project integration R14](research/integration/CROSS_PROJECT_INTEGRATION_R14.md): robust accepted-output thresholds and scope separation.
+
+- [Cross-project integration R15](research/integration/CROSS_PROJECT_INTEGRATION_R15.md): consistent area denominators and conditional scope.
