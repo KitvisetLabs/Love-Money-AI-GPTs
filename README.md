@@ -37,3 +37,4 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [Mandatory dataset retrieval quality gate](datasets/drive-import/RETRIEVAL_QUALITY.md): 1,279 defective raw rows held; 4,001 remaining unverified candidates.
 
 - [Cross-project integration R01](research/integration/CROSS_PROJECT_INTEGRATION_R01.md): 11 research repositories, compatible transfers, exact evidence pins, boundaries and next tests.
+- [Cross-project integration R02](research/integration/CROSS_PROJECT_INTEGRATION_R02.md): latest five compatible extensions, 11 exact source artifacts.

@@ -107,3 +107,4 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R51 Petra repeated shares, capital and role distinctions](LM-HIST-REL-R51.md): actual three fragments, separate manuscript sides and conditional totals never promoted; eight lanes.
 
 - [R52 Roman Egypt grain receipt measure and repeated amounts](LM-HIST-REL-R52.md): two primary sources, scope/commodity distinctions and source alternatives, eight lanes.
+- [Cross-project integration R02](integration/CROSS_PROJECT_INTEGRATION_R02.md) — additive to R01 with eleven verified exact pins.
