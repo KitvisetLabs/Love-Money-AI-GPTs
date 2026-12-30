@@ -175,10 +175,17 @@
   ],
   "independent_readback": {
     "round": "R97",
-    "status": "pending",
-    "root_verified_pins": 40,
-    "ci_success": 43,
-    "ci_total": 47
+    "pins": 40,
+    "repos": 11,
+    "dataset_records": 60,
+    "registry_model_refs": 295,
+    "ci_success": 45,
+    "ci_total": 47,
+    "pending": [
+      52793348270,
+      52793069536
+    ],
+    "scope": "Independent exact read-only verification; SCM missingness/third ordinary source and AW arithmetic verified, actual source CI success, no source identity or actual sensing."
   },
   "instruction": "Start with current canonical project scope, latest integration and exact pins. Do not treat historical counts as current. Preserve owner trailer and evidence class; do not merge review PRs.",
   "root_exact_source_pin_readback": {

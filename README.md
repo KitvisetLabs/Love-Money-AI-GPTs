@@ -284,7 +284,7 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 
 - [R79 exact cross-project source handoff](research/integration/CROSS_PROJECT_INTEGRATION_R79.md)
 
-- [R97 exact cross-project evidence handoff](research/integration/CROSS_PROJECT_INTEGRATION_R97.md) — 40 exact root readback across 11 repos, SCM missingness/third candidate, AW1816, 295 refs, 60 screened. Independent recheck underway.
+- [R97 exact cross-project evidence handoff](research/integration/CROSS_PROJECT_INTEGRATION_R97.md) — 40 independent exact pins across 11 repos, SCM missingness/third candidate, AW1816, 295 refs, 60 screened.
 - [R96 exact cross-project evidence handoff](research/integration/CROSS_PROJECT_INTEGRATION_R96.md) — 40 independent exact pins across 11 repos, SCM unknown labels and optical uncertainty, AW1801 tests, 292 refs, 60 screened.
 - [R95 exact cross-project evidence handoff](research/integration/CROSS_PROJECT_INTEGRATION_R95.md) — 40 independent exact pins across 11 repos, SCM nuisance/optical timing, AW 1786 tests, 292 refs, 60 screened.
 - [R94 exact cross-project evidence handoff](research/integration/CROSS_PROJECT_INTEGRATION_R94.md) — 37 independent exact pins across 11 repos, SCM grouped shift and optical null, AW1771 tests, 292 refs, 60 screened.
