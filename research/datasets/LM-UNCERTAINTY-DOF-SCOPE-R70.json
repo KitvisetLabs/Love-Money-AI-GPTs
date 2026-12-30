@@ -1,0 +1,36 @@
+{
+  "id": "LM-UNCERTAINTY-DOF-SCOPE-R70",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-30",
+  "evidence_class": "PUBLIC_MEASUREMENT_METHOD_AND_SYNTHETIC_SCOPE",
+  "dataset_record": "CTX2-010",
+  "dataset_commit": "9bf6cb1ef61845c4d476bd5fa68e71964a47beb1",
+  "source": {
+    "creator": "Barry N. Taylor and Chris E. Kuyatt, NIST TN1297",
+    "url": "https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-b-coverage-factors",
+    "locator": "Appendix B.3 Eq B-1; independent inputs and documented coverage requirement",
+    "rights": "Official method reference; original synthetic arithmetic, no raw data."
+  },
+  "synthetic": {
+    "uA": 3,
+    "uB": 4,
+    "combined_u": 5,
+    "rows": [
+      {
+        "nuA": 9,
+        "nuB": 16,
+        "nu_eff": "25"
+      },
+      {
+        "nuA": 3,
+        "nuB": 4,
+        "nu_eff": "625/91"
+      }
+    ],
+    "actual_dof": null,
+    "actual_coverage_factor": null,
+    "actual_coverage_probability": null
+  },
+  "boundary": "Independence and unit sensitivities are stipulated in fictional components; same combined uncertainty but different effective degrees of freedom. Do not choose a universal coverage factor, apply to correlated inputs or claim actual confidence.",
+  "next": "Check independence, sampling, effective degrees and applicable coverage rule before comparing real evidence."
+}

@@ -99,3 +99,7 @@ The owner confirmed publication of screened research summaries only. [16 new rec
 ## R69 — screened coverage and measurement uncertainty scope
 - [Coverage audit](coverage-audit-r69.json) — six calls,22 distinct conversations,17 outstanding; unchanged59/14.
 - [Applied CTX2-010](../../research/datasets/LM-UNCERTAINTY-COVARIANCE-SCOPE-R69.json) — NIST [TN1297 covariance and coverage](https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-c-nist-technical-communications-program), synthetic correlated components widen/narrow scope, no actual measurement. [Reproduce](../../research/verify_uncertainty_covariance_scope_r69.py).
+
+## R70 — screened coverage and uncertainty degrees of freedom
+- [Coverage audit](coverage-audit-r70.json) — six calls, three continuations,28 conversations,19 cursors; unchanged59/14.
+- [Applied CTX2-010](../../research/datasets/LM-UNCERTAINTY-DOF-SCOPE-R70.json) — [NIST TN1297 Appendix B](https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-b-coverage-factors), equal synthetic combined uncertainty, different effective degrees of freedom; no actual coverage. [Reproduce](../../research/verify_uncertainty_dof_scope_r70.py).
