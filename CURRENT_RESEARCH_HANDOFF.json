@@ -1,8 +1,8 @@
 {
   "owner": "Kanutsanan Pongpanna",
-  "round": "R51",
+  "round": "R52",
   "date": "2026-12-30",
-  "scope": "Latest independently checked source snapshot, not account export or execution approval",
+  "scope": "Latest exact source snapshot; no account export or execution approval",
   "canonical_direction_snapshot": {
     "path": "research/integration/owner_cross_disciplinary_handoff_2026-12-30.json",
     "blob": "751d69d84d596706c76b22c8bb8a29b6da1c374b",
@@ -99,30 +99,30 @@
     }
   ],
   "latest_integration": {
-    "commit": "6633bf5bbb942f8f07b4eaca773190498936a904",
-    "path": "research/integration/cross_project_integration_r51.json",
-    "blob": "269479257f1075d4da8356e26cfce85ab54c3362",
+    "commit": "07ba65a6048a157b864b926722e91baecd4f6d76",
+    "path": "research/integration/cross_project_integration_r52.json",
+    "blob": "b6af29ccbe46f2c105a13921c05439aab2934e66",
     "source_pins": 24,
     "repos": 11
   },
   "model_registries": [
     {
       "repo": "KitvisetLabs/Kitviset-AI-App",
-      "commit": "4a8c24a1ffaae577c712fb59e0884e3bacd4797c",
+      "commit": "b78acca6b6b295406723ffbe9be0f135adb235db",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
-      "blob": "a7e19d3ad6011e356e33c02eccad88062420394b"
+      "blob": "b1862c9e7e0ef2fd1a1b686bca0d3405d6f68b30"
     },
     {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "b82533e395e056c33cb37c14c027224ac163ed68",
+      "commit": "589daa3f93aa36e9d8ebd5a7a646ee72bf669a4f",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
-      "blob": "a7e19d3ad6011e356e33c02eccad88062420394b"
+      "blob": "b1862c9e7e0ef2fd1a1b686bca0d3405d6f68b30"
     }
   ],
   "model_counts": {
     "models": 75,
-    "full": 65,
-    "abbreviated_held": 10,
+    "full": 75,
+    "abbreviated_held": 0,
     "code": 12,
     "actual_native": false
   },
@@ -139,23 +139,31 @@
   "next": [
     {
       "project": "Love Money",
-      "research": "Test source-specific legitimacy narrative and counterexamples from independently pinned text and historical institution records, not allegations."
+      "research": "Find source-pinned historical receipt to distinguish recorded grant from actual collection; no universal motive or doctrinal ancestry."
     },
     {
-      "project": "Water and Pangola",
-      "research": "Compare matched intended-use accepted liters and cost denominator, no actual site or market assumptions."
+      "project": "Water",
+      "research": "Continue direct source table cross-check and matched intended-use yield/paid cost; correct prior conditions with exact citations."
     },
     {
       "project": "Model registry",
-      "research": "Resolve full revisions for seven new short-held publisher references and verify exact rights; no downloads or runtime claims."
+      "research": "Review exact terms of Qwen Max FP8 and other rights holds, distinguish metadata revisions from artifact content; no actual download or inference."
     }
   ],
   "independent_readback": {
+    "round": "R51",
     "pins": 24,
     "matched": 24,
     "dataset_records": 53,
     "registry_model_refs": 75,
-    "scope": "read-only check; no weight bytes, private access or deployment"
+    "scope": "historical read-only verification; R52 independent follow-up pending at this snapshot"
   },
-  "instruction": "Start with current canonical project scope, latest integration and exact pins. Do not treat historical counts as current. Preserve owner trailer and evidence class; do not merge review PRs."
+  "instruction": "Start with current canonical project scope, latest integration and exact pins. Do not treat historical counts as current. Preserve owner trailer and evidence class; do not merge review PRs.",
+  "root_exact_source_pin_readback": {
+    "round": "R52",
+    "pins": 24,
+    "repos": 11,
+    "actual_model_ci": 52712633470,
+    "actual_aw_ci": 52712656111
+  }
 }

@@ -27,7 +27,7 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 ## Research continuation / การส่งต่องาน
 - [R52 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R52.md) — 24 exact sources and direct corrected evidence.
 - [R52 comparative historical charter scope](research/LM-CHARTER-LEGITIMACY-R52.md) — CTX8-001, normative and receipt distinction.
-- [Current machine-readable handoff](CURRENT_RESEARCH_HANDOFF.json) — exact current R51 integration, model registry and screened dataset references; historical snapshot separately.
+- [Current machine-readable handoff](CURRENT_RESEARCH_HANDOFF.json) — exact current R52 integration, model registry and screened dataset references; historical snapshot separately.
 - [R51 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R51.md) — 24 exact pins and current research scope.
 - [Screened research dataset v8](datasets/chatgpt-context-summary/README.md) — 53 cumulative concepts, no full export.
 - [R51 trust gap uncertainty](research/LM-INSTITUTIONAL-TRUST-ROUNDING-R51.md) — matched countries, conditional display rounding, no causal claims.
