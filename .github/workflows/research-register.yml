@@ -123,3 +123,4 @@ jobs:
       - run: python research/verify_reproducibility_replication_r66.py
       - run: python research/integration/verify_cross_project_integration_r66.py
       - run: python research/verify_fair_metadata_access_scope_r67.py
+      - run: python research/integration/verify_cross_project_integration_r67.py

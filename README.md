@@ -209,3 +209,6 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 ## R67 — screened coverage and FAIR metadata/access distinction
 - [Coverage audit](datasets/chatgpt-context-summary/coverage-audit-r67.json) — six searches, 37 distinct conversations, one partial, 17 outstanding; 59/14 unchanged.
 - [Applied CTX2-013](research/datasets/LM-FAIR-METADATA-ACCESS-SCOPE-R67.json) — Wilkinson et al. [FAIR principles](https://doi.org/10.1038/sdata.2016.18); machine metadata discoverability is distinct from data access, exact rights and permission. [Reproduce](research/verify_fair_metadata_access_scope_r67.py).
+
+## R67 evidence map
+[11 repositories](research/integration/CROSS_PROJECT_INTEGRATION_R67.md) · [ledger](research/integration/cross_project_integration_r67.json) · model164, screened59/14, AW464/1378 actual tests.
