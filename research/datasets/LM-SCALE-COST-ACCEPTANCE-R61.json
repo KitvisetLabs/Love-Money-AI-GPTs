@@ -1,0 +1,79 @@
+{
+  "id": "LM-SCALE-COST-ACCEPTANCE-R61",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-30",
+  "evidence_class": "PRIMARY_METHOD_PLUS_SYNTHETIC_EXACT_ARITHMETIC",
+  "dataset_record": "CTX13-001",
+  "dataset_commit": "84cc65569f6a1825c532890400f73a6d6f821def",
+  "sources": [
+    {
+      "creator": "USDA Economic Research Service",
+      "title": "Commodity Costs and Returns Documentation",
+      "url": "https://www.ers.usda.gov/data-products/commodity-costs-and-returns/documentation",
+      "locator": "Estimation methods, direct, indirect, allocation and capital recovery",
+      "rights": "Official public government method; facts only; no US prices transferred",
+      "finding": "Paid inputs, imputed owned resources, capital recovery and overhead allocation differ. Survey year and updated series have distinct evidence."
+    },
+    {
+      "creator": "Iowa State University Extension and Outreach",
+      "title": "Estimating Farm Machinery Costs",
+      "url": "https://www.extension.iastate.edu/agdm/crops/pdf/a3-29.pdf#page=1",
+      "locator": "Ownership and operating costs",
+      "rights": "Public university extension reference; exact reuse rights unverified, factual paraphrase",
+      "finding": "Annual ownership costs remain with idle machinery; use-dependent operating costs separate. Estimates depend on service life, annual use and input assumptions."
+    }
+  ],
+  "synthetic": {
+    "old": {
+      "capacity": 100,
+      "fixed": 40,
+      "variable_per_raw": "1",
+      "utilization": "1",
+      "accepted_fraction": "9/10",
+      "raw": 100,
+      "accepted": 90,
+      "total_cost": 140,
+      "cost_per_accepted": "14/9"
+    },
+    "expanded": {
+      "capacity": 200,
+      "fixed": 70,
+      "variable_per_raw": "9/10",
+      "cases": [
+        {
+          "id": "half_utilized",
+          "utilization": "1/2",
+          "accepted_fraction": "9/10",
+          "raw": 100,
+          "accepted": 90,
+          "total_cost": 160,
+          "cost_per_accepted": "16/9"
+        },
+        {
+          "id": "fully_utilized",
+          "utilization": "1",
+          "accepted_fraction": "9/10",
+          "raw": 200,
+          "accepted": 180,
+          "total_cost": 250,
+          "cost_per_accepted": "25/18"
+        },
+        {
+          "id": "loss_high",
+          "utilization": "1",
+          "accepted_fraction": "7/10",
+          "raw": 200,
+          "accepted": 140,
+          "total_cost": 250,
+          "cost_per_accepted": "25/14"
+        }
+      ]
+    },
+    "actual_current_cost": null,
+    "actual_accepted_mass": null,
+    "actual_contract": null,
+    "actual_financing": null
+  },
+  "boundary": "Dimensionless invented comparisons only; not real product, buyer, prices, financing, margins, machine sizing, price or investment advice. Assumes fixed cost per common period and linear variable cost per raw production; actual demand, financing, quality and logistics unknown.",
+  "next": "Collect independently measured paid fixed/variable/service costs, matched accepted lots, utilization and actual received payment; no customer or private details in public data."
+}

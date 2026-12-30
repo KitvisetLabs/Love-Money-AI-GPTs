@@ -167,3 +167,5 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 - [R60 integration evidence ledger](research/integration/CROSS_PROJECT_INTEGRATION_R60.md): 24 exact pins across 11 repositories, 123 model references, 57 screened summaries unchanged, 429 water packets; no actual authority or native inference.
 
 - [Screened v13 research direction](datasets/chatgpt-context-summary/research_directions_v13_manifest.json): 58 screened summaries, no raw conversations or training rights.
+
+- [R61 scale cost and accepted-output arithmetic](research/LM-SCALE-COST-ACCEPTANCE-R61.md) — screened CTX13-001 and independent source method, synthetic only.
