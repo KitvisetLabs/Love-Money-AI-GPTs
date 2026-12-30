@@ -147,3 +147,5 @@ The owner confirmed publication of screened research summaries only. [16 new rec
 - [R104 screened coverage audit](coverage-audit-r104.json): 60 records / 15 releases unchanged; five searches, 13 distinct conversations, one current cursor and no current partial; prior exact partial held. Not complete account export.
 
 - [R105 screened coverage audit](coverage-audit-r105.json): 60/15 unchanged; 5 searches, 12 distinct conversations, one cursor, no current partial; prior partial held. Not complete account export.
+
+- [R106 screened coverage audit](coverage-audit-r106.json): 60/15 unchanged; 5 searches,18 distinct conversations,two current cursors,one partial, one targeted context confirms existing owner priority only. Not complete account export.
