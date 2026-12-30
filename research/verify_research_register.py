@@ -3720,6 +3720,38 @@ def verify_r155():
     assert e["quantity"]*(e["rate_drachmas"]+F(e["rate_obols"],e["assumed_obols_per_drachma"]))==e["conditional_total"]==e["stated_total"]==63 and e["actual_independent_payment"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R155: exact sown-area arithmetic, discrepancy and sale conversion scope.")
+def verify_r156():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R156.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["cropSaleLedger"]
+    assert F(a["arakos_gross"])-sum(F(v) for v in a["arakos_deductions"])==F(a["arakos_corrected_net"])==114+F(13,16)
+    assert F(a["arakos_deleted_net"])-F(a["arakos_corrected_net"])==3 and F(a["hay_gross"])-a["hay_deduction"]==F(a["hay_net"])==38+F(7,8)
+    assert sum(F(v)*F(w) for v,w in zip(a["sale_quantities"],a["sale_rates"]))==F(a["sale_total"])==a["source_total_drachmas"]+F(a["source_total_obols"],a["obols_per_drachma_assumed"])==F(45,2)
+    assert F(a["exchange_input"])*a["exchange_rate"]==F(a["exchange_output"])==342+F(3,8) and a["actual_payment"] is None
+    for k in ("jointLoan","plotLoan"):
+        z=m[k]; assert z["nominal_artabas"]*z["repeat_count"]==z["naive_sum"] and z["actual_delivery"] is None
+    z=m["sesameLoan"]; assert sum(z["recipient_amounts"])==z["document_total"]==60 and z["document_total"]*z["repeat_count"]==z["naive_sum"]==120 and z["actual_delivery"] is None
+    assert m["unclearLoan"]["exterior_amount"] is None and m["unclearLoan"]["actual_delivery"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R156: corrected crop fractions, conditional conversion and loan copies.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -3874,3 +3906,4 @@ if __name__=="__main__":
     verify_r153()
     verify_r154()
     verify_r155()
+    verify_r156()
