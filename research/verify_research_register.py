@@ -4028,6 +4028,37 @@ def verify_r165():
     assert c["actual_burial_payment"] is None and b["actual_resolution"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R165: historic registration, estate share and burial benefit boundaries.")
+def verify_r166():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R166.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["maintenanceAgreement"]; b=m["oathMaintenance"]; c=m["partialReturn"]; d=m["propertyClaim"]; e=m["maritalPetition"]
+    assert a["earlier_claim_monthly_drachmas"]*a["conditional_months"]==a["earlier_cash_projection"]==48 and a["earlier_claim_monthly_wheat_artabas"]*a["conditional_months"]==a["earlier_wheat_projection"]==12
+    assert a["later_agreement_monthly_copper_drachmas"]*a["conditional_months"]==a["later_cash_projection"]==24 and a["later_agreement_reported"] and a["petitioner_acceptance_reported"] and a["actual_payments"] is None
+    assert a["recto_day"]!=a["verso_day"] and F(b["reported_alternative_penalty"],b["reported_monthly_drachmas"])==b["conditional_penalty_month_equivalence"]==25 and b["actual_penalty"] is None
+    assert c["repeated_cash_drachmas"]*c["mentions"]==c["naive_sum"]==72 and c["cup_return_reported"] and c["cash_nonreturn_reported"] and c["actual_cash_payment"] is None and c["actual_return"] is None
+    assert e["claimed_copper_drachmas"]*e["mentions"]==e["naive_sum"]==780 and e["actual_payment"] is None
+    assert sum(d["visible_item_drachmas"])+d["visible_cash_drachmas"]+F(d["visible_item_obols"],d["conditional_obols_per_drachma"])==F(d["conditional_visible_sum"])==F(59,2) and d["complete_total"] is None
+    assert m["stormShip"]["actual_loaded_quantity"] is None and m["stormShip"]["actual_delivery"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R166: actual agreement statement, reported return and receipt boundaries.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -4192,3 +4223,4 @@ if __name__=="__main__":
     verify_r163()
     verify_r164()
     verify_r165()
+    verify_r166()

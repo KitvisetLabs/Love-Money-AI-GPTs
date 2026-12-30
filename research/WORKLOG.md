@@ -150,3 +150,5 @@ undefined
 - [R164 quartering, sacred wall and vineyard renewal](LM-HIST-REL-R164.md): typed conditional official response and unknown outcomes.
 
 - [R165 inheritance registration and burial benefit](LM-HIST-REL-R165.md): intermediate record not actual settlement.
+
+- [R166 maintenance agreement and partial return](LM-HIST-REL-R166.md): typed promise, conditional projections and receipt boundaries.
