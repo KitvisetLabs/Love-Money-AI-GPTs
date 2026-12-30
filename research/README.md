@@ -390,3 +390,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R153 fractional grain deductions and account routing](LM-HIST-REL-R153.md): exact two ledger reconciliations, repeated40/2000 not double.
 
 - [R154 transport and land account correction](LM-HIST-REL-R154.md): exact route costs26 conditional, seed/land scope100, two corrected totals+12.
+
+- [R155 sown land and conditional sale](LM-HIST-REL-R155.md): three exact reconciliations, uncertain subtotal7, conditional conversion63.

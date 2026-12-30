@@ -3690,6 +3690,36 @@ def verify_r154():
     assert m["mediationRecord"]["appearance_days"]==10 and m["mediationRecord"]["corrected_day"]==29 and m["mediationRecord"]["deleted_day"]==28 and m["mediationRecord"]["actual_settlement"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R154: transport expense and corrected agricultural accounting scope.")
+def verify_r155():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R155.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["landSownA"]; b=m["landSownB"]; c=m["landSownC"]; d=m["unclearSubtotal"]; e=m["saleAccount"]
+    assert sum(F(v) for v in a["components"])==F(a["stated_total"])==145+F(11,16) and a["actual_harvest"] is None
+    assert F(b["sown"])+F(b["unwatered"])==b["stated_sowable"]==288 and b["actual_harvest"] is None
+    assert sum(F(v) for v in c["components"])==F(c["stated_sown"])==285+F(3,8)
+    assert F(c["stated_sown"])+F(c["unwatered"])==F(c["stated_sowable"])==329+F(11,16) and c["actual_harvest"] is None
+    assert sum(d["components"])==d["conditional_sum"]==159 and d["conditional_sum"]-d["stated_unclear_total"]==d["difference"]==7 and d["same_scope"] is None
+    assert e["quantity"]*(e["rate_drachmas"]+F(e["rate_obols"],e["assumed_obols_per_drachma"]))==e["conditional_total"]==e["stated_total"]==63 and e["actual_independent_payment"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R155: exact sown-area arithmetic, discrepancy and sale conversion scope.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -3843,3 +3873,4 @@ if __name__=="__main__":
     verify_r152()
     verify_r153()
     verify_r154()
+    verify_r155()
