@@ -40,7 +40,7 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [R53 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R53.md) — 24 exact source pins and distinct evidence boundaries.
 - [R52 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R52.md) — 24 exact sources and direct corrected evidence.
 - [R52 comparative historical charter scope](research/LM-CHARTER-LEGITIMACY-R52.md) — CTX8-001, normative and receipt distinction.
-- [Current machine-readable handoff](CURRENT_RESEARCH_HANDOFF.json) — exact current R107 integration, model registry and screened dataset references; historical snapshot separately.
+- [Current machine-readable handoff](CURRENT_RESEARCH_HANDOFF.json) — exact current R108 integration, model registry and screened dataset references; historical snapshot separately.
 - [R51 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R51.md) — 24 exact pins and current research scope.
 - [Screened research dataset v8](datasets/chatgpt-context-summary/README.md) — 53 cumulative concepts, no full export.
 - [R51 trust gap uncertainty](research/LM-INSTITUTIONAL-TRUST-ROUNDING-R51.md) — matched countries, conditional display rounding, no causal claims.
@@ -56,7 +56,7 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 
 - [Public source-linked lexical retrieval benchmark R45](research/model-evaluation/RETRIEVAL_SCOPE_BASELINE_R45.md) — 8 source records, 12 fixed checks; compare actual retrieval models only after rights and runtime gates.
 
-- **[Current cross-project handoff for people and AI agents](CURRENT_RESEARCH_HANDOFF_2026-12-30.md)** — 11 verified directions, current model registry, screened dataset, [R107 cross-project evidence](research/integration/CROSS_PROJECT_INTEGRATION_R107.md) and reproducible next task. Earlier R02/R03 links below are historical.
+- **[Current cross-project handoff for people and AI agents](CURRENT_RESEARCH_HANDOFF_2026-12-30.md)** — 11 verified directions, current model registry, screened dataset, [R108 cross-project evidence](research/integration/CROSS_PROJECT_INTEGRATION_R108.md) and reproducible next task. Earlier R02/R03 links below are historical.
 
 - [Owner scope audit and research readiness](research/OWNER_SCOPE_AND_READINESS.md): read first, with original source locators and historical R02 baseline.
 
@@ -284,7 +284,8 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 
 - [R79 exact cross-project source handoff](research/integration/CROSS_PROJECT_INTEGRATION_R79.md)
 
-- [R107 exact cross-project evidence handoff](research/integration/CROSS_PROJECT_INTEGRATION_R107.md) — 41 pins,11 repos, SCM restriction/error threshold, AW1966,325 refs,60 screened.
+- [R108 exact cross-project evidence handoff](research/integration/CROSS_PROJECT_INTEGRATION_R108.md) — 41 pins,11 repos, SCM declared reliability and joint consistency, AW1981,328 refs,60 screened.
+- Historical [R107 exact cross-project evidence handoff](research/integration/CROSS_PROJECT_INTEGRATION_R107.md) — 41 pins,11 repos, SCM restriction/error threshold, AW1966,325 refs,60 screened.
 - Historical [R106 exact cross-project evidence handoff](research/integration/CROSS_PROJECT_INTEGRATION_R106.md) — 41 pins, 11 repos, receipt year-scope conflict, SCM robust union and optical overlap, AW1951,322 refs,60 screened.
 - Historical [R105 exact cross-project evidence handoff](research/integration/CROSS_PROJECT_INTEGRATION_R105.md) — 41 pins, 11 repos, actual linked historical receipt2 vs order3, SCM coupled costs/anchor alternatives, AW1936, 319 refs,60 screened.
 - Historical [R104 exact cross-project evidence handoff](research/integration/CROSS_PROJECT_INTEGRATION_R104.md) — 41 pins, 11 repos, SCM repair weight intervals and anchor pairs, AW1921, 316 refs, 60 screened.
@@ -337,6 +338,7 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 
 - R92 [screened coverage](datasets/chatgpt-context-summary/coverage-audit-r92.json), [dependent records / SCM](research/datasets/LM-DEPENDENT-RECORDS-SCM-R92.md); 60/15 unchanged.
 
+- R108 [screened coverage](datasets/chatgpt-context-summary/coverage-audit-r108.json), [scope crosswalk](research/datasets/LM-SAME-UNIT-DIFFERENT-SCOPE-R108.json); 60/15 unchanged.
 - R107 [screened coverage](datasets/chatgpt-context-summary/coverage-audit-r107.json), [discrepancy hold](research/datasets/LM-SOURCE-DISCREPANCY-HOLD-R107.json); 60/15 unchanged.
 - Historical R106 [screened coverage](datasets/chatgpt-context-summary/coverage-audit-r106.json), [period conflict](research/datasets/LM-QUANTITY-MATCH-PERIOD-CONFLICT-R106.json); 60/15 unchanged.
 - Historical R105 [screened coverage](datasets/chatgpt-context-summary/coverage-audit-r105.json), [linked receipt evidence upgrade](research/datasets/LM-LINKED-RECEIPT-EVIDENCE-UPGRADE-R105.json); 60/15 unchanged.
