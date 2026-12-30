@@ -1,0 +1,64 @@
+{
+  "dataset": "Screened ChatGPT research directions v5 supplement",
+  "created": "2026-12-30",
+  "owner": "Kanutsanan Pongpanna",
+  "records": 5,
+  "previous": [
+    {
+      "path": "chatgpt_available_context_dataset.jsonl",
+      "records": 12,
+      "commit": "dd2a8c86dd82e286abb2a62fe6082c2d08c6b604"
+    },
+    {
+      "path": "research_directions_v2.jsonl",
+      "records": 16,
+      "commit": "9bf6cb1ef61845c4d476bd5fa68e71964a47beb1"
+    },
+    {
+      "path": "research_directions_v3.jsonl",
+      "records": 8,
+      "commit": "4c19ee2a42d1252f307bdecbee8b92773f7ed5c1"
+    },
+    {
+      "path": "research_directions_v4.jsonl",
+      "records": 6,
+      "commit": "bded56b57df88297b3268151dab7f3b8dc565a35"
+    }
+  ],
+  "combined_records": 47,
+  "coverage": {
+    "current_pass_search_calls": 10,
+    "unique_conversations_returned": 24,
+    "partial_queries": 2,
+    "unconsumed_cursors": 5,
+    "read_windows_attempted": 5,
+    "read_windows_returned": 5,
+    "unique_conversations_read": 3,
+    "truncated_windows": 5,
+    "complete_account_export": false,
+    "description": "Counts current pass only; overlap with earlier versions. Selected visible owner statements only; hold sensitive, unrelated and duplicate ideas; no raw material."
+  },
+  "publication_scope": "Owner explicitly confirmed screened research summaries only on 2026-12-30. No private links/identifiers, verbatim personal transcripts, credentials, third-party private content or financial/health details. No rights assigned to train or redistribute.",
+  "rights": "No license assigned to conversation-derived summaries; existing repository code license unchanged; third-party rights independent.",
+  "fields": [
+    "record_id",
+    "date",
+    "topic",
+    "kind",
+    "language",
+    "summary",
+    "boundary",
+    "next",
+    "repo_tags",
+    "source_scope",
+    "publication",
+    "license",
+    "evidence_status"
+  ],
+  "limitations": [
+    "No raw conversations, private links, exact locations or personal finances.",
+    "Prior four releases unchanged. Related topics deliberately refine directions; duplicative chapter22 held.",
+    "All context windows truncated: no omitted content inferred; not complete account export or empirical findings."
+  ],
+  "verification": "datasets/chatgpt-context-summary/verify_research_directions_v5.py"
+}
