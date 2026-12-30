@@ -1,0 +1,11 @@
+# R142 — Land class, repeated dossier summaries and agricultural obligations
+
+Five new Ptolemaic administrative letters, DDbDP contributors, P.Sorb.1 (1966), TEI CC BY 3.0, exact source revision 39a766f1c269cda5046e4e59bcce16f5a5774abe.
+
+- [DDbDP contributors; P.Sorb.1 41 (1966), TM3156](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3156.xml): r5–6 and v19–20 70/30-aroura class names in loan correspondence; 30 on recto restored; conditional sum100 only if independent additive areas, no real plot total or loan amount; r16 talents without complete numeral.
+- [DDbDP contributors; P.Sorb.1 42 (1966), TM3157](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3157.xml): r7–14 and v15–17 wheat-return instruction to sieve workers and service duties; year26 Epeiph26, not quantity, fulfillment unknown.
+- [DDbDP contributors; P.Sorb.1 43 (1966), TM3158](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3158.xml): r6,8 and v12–14 lease-related dispute and ten arouras (recto unit low-confidence supplied, verso explicit expanded unit), same document scope 10 not 20; no title or land transfer proven.
+- [DDbDP contributors; P.Sorb.1 44 (1966), TM3159](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3159.xml): r8/v17 grain transport; v16 year4 Hathyr30, no grain amount or delivery confirmation.
+- [DDbDP contributors; P.Sorb.1 45 (1966), TM3160](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3160.xml): r2–9/v12–14 grower arrears and administrative intermediary; year4 Epeiph22, amount/recovery unknown.
+
+Land-area classification does not measure loan principal. A verso docket can corroborate nominal subject without independent execution evidence. Numeric date is not amount due. Preserve labor and government roles, no present finance or spiritual ranking. No explicit cult in these records; religious evidence remains separate from R141 royal oath. LM028 event-specific model, LM029 symbolic ceiling. Abhidhamma-inspired conditional review: matched independent land register or receipt could change confirmed area or settlement, date/role alone cannot. [Register](datasets/LM-HIST-REL-R142.json) routes all eight lanes. LM027 hold retained.

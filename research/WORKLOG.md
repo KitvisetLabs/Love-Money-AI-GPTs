@@ -102,3 +102,5 @@ undefined
 - [R140 related order candidates](LM-HIST-REL-R140.md): same amount vs different date, incomplete linkage.
 
 - [R141 oath, price and guarantees](LM-HIST-REL-R141.md): 6 distinct source documents, conditional price/margin units and no realized transaction inference.
+
+- [R142 land and agricultural obligations](LM-HIST-REL-R142.md): 70/30 classes not principal, ten-aroura docket not double-counted.
