@@ -3,9 +3,9 @@ on:
   workflow_dispatch:
   push:
     branches: [main, master]
-    paths: ['research/**', 'datasets/drive-import/**', '.github/workflows/research-register.yml']
+    paths: ['research/**', 'datasets/drive-import/**', 'datasets/chatgpt-context-summary/**', '.github/workflows/research-register.yml']
   pull_request:
-    paths: ['research/**', 'datasets/drive-import/**', '.github/workflows/research-register.yml']
+    paths: ['research/**', 'datasets/drive-import/**', 'datasets/chatgpt-context-summary/**', '.github/workflows/research-register.yml']
 permissions:
   contents: read
 jobs:
@@ -62,3 +62,4 @@ jobs:
       - run: python research/integration/verify_cross_project_integration_r38.py
       - run: python research/integration/verify_cross_project_integration_r39.py
       - run: python research/integration/verify_cross_project_integration_r40.py
+      - run: python datasets/chatgpt-context-summary/verify_research_directions_v2.py
