@@ -414,3 +414,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R165 inheritance registration and burial benefit](LM-HIST-REL-R165.md): intermediate record not actual settlement.
 
 - [R166 maintenance agreement and partial return](LM-HIST-REL-R166.md): typed promise, conditional projections and receipt boundaries.
+
+- [R167 wine inventory and pledge redemption](LM-HIST-REL-R167.md): conditional volume-weighted accounting, no actual settlement.

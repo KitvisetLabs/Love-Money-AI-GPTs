@@ -4059,6 +4059,39 @@ def verify_r166():
     assert m["stormShip"]["actual_loaded_quantity"] is None and m["stormShip"]["actual_delivery"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R166: actual agreement statement, reported return and receipt boundaries.")
+def verify_r167():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R167.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["wineInventory"]; b=m["winePromise"]
+    def volume(q): return sum(v*w for v,w in zip(q,a["jar_sizes"]))
+    assert sum(a["ordered_jars"])==a["stated_jars"]==126 and volume(a["ordered_jars"])==a["conditional_total_volume"]==702
+    assert volume(a["reported_withdrawals"])==a["conditional_withdrawn_volume"]==210 and F(volume(a["reported_withdrawals"])*a["rate_per_six"],6)==a["reported_withdrawal_value"]==490
+    assert a["reported_initial_deposit"]+a["reported_additional"]==a["reported_total_deposit"]==190 and sum(a["shortage_jars"])==a["reported_shortage"]==14
+    assert volume(a["shortage_jars"])==a["conditional_shortage_volume"]==76 and F(volume(a["shortage_jars"])*a["rate_per_six"],6)==F(a["conditional_shortage_value"])==F(532,3)
+    assert a["reported_shortage"]*a["rate_per_six"]==196 and F(a["conditional_shortage_value"])!=196 and a["actual_receipt"] is None
+    assert b["reported_original_wine"]-b["reported_promised_wine"]==b["conditional_difference"]==5 and b["deadline_days"]==30 and b["market_price"] is None and b["actual_delivery"] is None
+    assert sum(m["damagedValuations"]["visible_values"])==m["damagedValuations"]["conditional_partial_sum"]==45 and m["damagedValuations"]["complete_total"] is None
+    assert m["garmentCustody"]["price"] is None and m["burialPawn"]["interest_amount"] is None and m["jewelryPawn"]["adjacent_role"] is None and m["jewelryPawn"]["actual_redemption"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R167: wine jar composition, conditional values and redemption evidence.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -4224,3 +4257,4 @@ if __name__=="__main__":
     verify_r164()
     verify_r165()
     verify_r166()
+    verify_r167()
