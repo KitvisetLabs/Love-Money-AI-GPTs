@@ -314,3 +314,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R40 cross-project integration](integration/CROSS_PROJECT_INTEGRATION_R40.md) — partial coverage, identity and textual grouping scope.
 
 - [R117 Grain types, order, deductions](LM-HIST-REL-R117.md): exact conditional rational reconciliation and marker boundary.
+
+- [Owner research continuity](../RESEARCH_CONTINUITY.md) and [screened research direction records](../datasets/chatgpt-context-summary/research_directions_v2.jsonl) — data sources, boundaries and reproducible next actions.

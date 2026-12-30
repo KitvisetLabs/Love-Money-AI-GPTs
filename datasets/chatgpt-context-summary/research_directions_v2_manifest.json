@@ -1,0 +1,46 @@
+{
+  "dataset": "Screened ChatGPT research directions v2",
+  "created": "2026-12-30",
+  "owner": "Kanutsanan Pongpanna",
+  "records": 16,
+  "previous_dataset": {
+    "path": "chatgpt_available_context_dataset.jsonl",
+    "records": 12,
+    "commit": "dd2a8c86dd82e286abb2a62fe6082c2d08c6b604"
+  },
+  "combined_records": 28,
+  "coverage": {
+    "search_queries": 20,
+    "unique_conversations_returned": 38,
+    "read_windows": 13,
+    "unique_conversations_read": 10,
+    "partial_queries": 3,
+    "truncated_windows": 9,
+    "complete_account_export": false,
+    "description": "Search-based targeted conversation context, selected owner statements and current explicit research requests; not all conversations or transcripts."
+  },
+  "publication_scope": "Owner explicitly confirmed screened research summaries only on 2026-12-30. No private links/identifiers, verbatim personal transcripts, credentials, third-party private content or financial/health details. No rights assigned to train or redistribute.",
+  "limitations": [
+    "Not verbatim transcripts; the original 12 records remain separate.",
+    "Search results and conversation windows can be truncated and omit content; no claim of all history.",
+    "These are an owner's research directions and conceptual hypotheses, not verified scientific findings.",
+    "Need user-authorized account export or further accessible sources to improve coverage; screen each item before public posting."
+  ],
+  "rights": "No license assigned to conversation-derived summaries; existing repository code license unchanged; third-party rights independent.",
+  "fields": [
+    "record_id",
+    "date",
+    "topic",
+    "kind",
+    "language",
+    "summary",
+    "boundary",
+    "next",
+    "repo_tags",
+    "source_scope",
+    "publication",
+    "license",
+    "evidence_status"
+  ],
+  "verification": "datasets/chatgpt-context-summary/verify_research_directions_v2.py"
+}

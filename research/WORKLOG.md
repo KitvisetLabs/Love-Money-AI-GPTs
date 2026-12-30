@@ -50,3 +50,6 @@ undefined
 - 27 exact pins, 11 repos, four bounded reviews; [partial coverage and identity audit](integration/CROSS_PROJECT_INTEGRATION_R40.md).
 
 - [R117 Grain types, order, deductions](LM-HIST-REL-R117.md): exact conditional rational reconciliation and marker boundary.
+
+## 2026-12-30 ICT — owner research directions
+- Reviewed 13 conversation windows across 10 accessible conversations; added 16 screened research directions, 12 previous records preserved. Source coverage incomplete, no raw transcripts. [Handoff](../RESEARCH_CONTINUITY.md).

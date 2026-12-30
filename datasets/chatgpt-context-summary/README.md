@@ -23,3 +23,6 @@ This directory contains a curated set of **12 Thai-language project and research
 The user explicitly authorized publication of this 12-record summarized dataset in this public repository on 2026-12-30. This authorization applies to this prepared summary dataset only; it does not authorize publication of a full account export or other private source material.
 
 **No license is assigned.** Public visibility does not grant permission for further redistribution, commercial reuse, or model training. Obtain separate rights-holder permission before those uses. Do not infer rights to any third-party materials referenced by the summaries.
+
+## Screened research directions v2 (30 Dec 2026)
+The owner confirmed publication of screened research summaries only. [16 new records](research_directions_v2.jsonl) with research question/limits/next action, [manifest](research_directions_v2_manifest.json), [validator](verify_research_directions_v2.py). Prior 12 records unchanged; 28 combined records, incomplete account coverage; no raw chats or private links. Run `python datasets/chatgpt-context-summary/verify_research_directions_v2.py`. Rights as specified above.
