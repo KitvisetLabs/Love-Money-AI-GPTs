@@ -3101,6 +3101,41 @@ def verify_r135():
     assert z["conditional_base"]*(1+F(z["additional_fraction"]))==z["conditional_unit_price"]==3000 and z["actual_default"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R135: restoration-limited receipt linkage, proxy and carry-forward scope.")
+def verify_r136():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R136.json").read_text(encoding="utf-8")); m=p["model"]; a=m["metal"]; b=m["account"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert [x*y for x,y in a["quantity_rate"]]==[u*a["candidate_factor"]+v for u,v in a["stated_pairs"]]==[18000,27000,7000,4500]
+    assert a["actual_conversion"] is None
+    total=sum(F(v) for parts in b["deductions"] for v in parts)
+    assert total==F(b["deduction_total"])==F(211,6)
+    assert F(b["gross"])-total==F(b["remaining"])==F(160,3)
+    assert F(b["remaining"])/2==F(b["half"])==F(80,3)
+    assert F(b["half"])-b["sale"]==F(b["intermediate_expected"])==F(65,3)
+    assert F(b["intermediate_stated"])-F(b["intermediate_expected"])==F(b["intermediate_residual"])==F(1,4)
+    assert F(b["intermediate_stated"])-F(b["priest"])-b["ferryman"]==F(b["final_from_stated_intermediate"])==F(221,12)
+    assert F(b["intermediate_expected"])-F(b["priest"])-b["ferryman"]==F(b["final_from_expected_intermediate"])==F(b["final_stated"])==F(109,6)
+    assert b["explanation"] is None and b["actual_settlement"] is None
+    assert m["fragment"]["unit"] is None and m["fragment"]["context"] is None and m["date_fragment"]["amount"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R136: local metal rate candidate and fraction residual propagation.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -3235,3 +3270,4 @@ if __name__=="__main__":
     verify_r133()
     verify_r134()
     verify_r135()
+    verify_r136()

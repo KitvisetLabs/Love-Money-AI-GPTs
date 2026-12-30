@@ -1,0 +1,337 @@
+{
+  "packet": "LM-HIST-REL-R136",
+  "input": "9ce068b1644914d26dd0efd4ed07286c72ee4729",
+  "sources": [
+    {
+      "id": "metal",
+      "tm": 3117,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3117.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3117.xml",
+      "blob": "9728a4553b6d8424789d863de88d66edd6b350ae",
+      "creator": "DDbDP contributors; P.Dion36 (1982)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3117"
+    },
+    {
+      "id": "account",
+      "tm": 3118,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3118.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3118.xml",
+      "blob": "76c662061063c8e79764ad66469513d33401452d",
+      "creator": "DDbDP contributors; P.Dion37 (1982)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3118"
+    },
+    {
+      "id": "fragment",
+      "tm": 3119,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3119.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3119.xml",
+      "blob": "0e4491417b91e25e58a40e27d498bb96e9760a5f",
+      "creator": "DDbDP contributors; P.Dion38 (1982)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3119"
+    },
+    {
+      "id": "date_fragment",
+      "tm": 3120,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3120.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3120.xml",
+      "blob": "5ce952b6307b865ff17f966235d5c3f4ddc919b6",
+      "creator": "DDbDP contributors; P.Dion39 (1982)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3120"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "metal",
+      "tokens": [
+        "<num value=\"15\">ιε",
+        "<num value=\"1200\">Ασ",
+        "<num value=\"30\">λ",
+        "<num value=\"3000\">Γ",
+        "<num value=\"343\">",
+        "<num value=\"4500\">Δφ"
+      ]
+    },
+    {
+      "source": "account",
+      "tokens": [
+        "<num value=\"88\">πη",
+        "<num value=\"35\">",
+        "<num value=\"1/6\"",
+        "<num value=\"53\">νγ",
+        "<num value=\"26\">κϛ",
+        "<num value=\"2/3\"",
+        "ἱερεῖς Σούχωι",
+        "πορθμεῖ",
+        "<num value=\"18\">ιη"
+      ]
+    },
+    {
+      "source": "fragment",
+      "tokens": [
+        "απεχ",
+        "<num value=\"3\"/>"
+      ]
+    },
+    {
+      "source": "date_fragment",
+      "tokens": [
+        "Μεχεὶρ <num value=\"26\">κϛ"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "metal",
+      "id": "R136-1",
+      "scope": {
+        "quantity_rate": [
+          [
+            15,
+            1200
+          ],
+          [
+            30,
+            900
+          ],
+          [
+            7,
+            1000
+          ],
+          [
+            5,
+            900
+          ]
+        ],
+        "stated_pairs": [
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            3000
+          ],
+          [
+            1,
+            1000
+          ],
+          [
+            0,
+            4500
+          ]
+        ],
+        "candidate_factor": 6000,
+        "actual_conversion": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "account",
+      "id": "R136-2",
+      "scope": {
+        "gross": "177/2",
+        "deductions": [
+          [
+            "3",
+            "1/2",
+            "1/12"
+          ],
+          [
+            "26",
+            "1/4"
+          ],
+          [
+            "2"
+          ],
+          [
+            "3",
+            "1/3"
+          ]
+        ],
+        "deduction_total": "211/6",
+        "remaining": "160/3",
+        "half": "80/3",
+        "sale": 5,
+        "intermediate_expected": "65/3",
+        "intermediate_stated": "263/12",
+        "intermediate_residual": "1/4",
+        "priest": "5/2",
+        "ferryman": 1,
+        "final_stated": "109/6",
+        "final_from_stated_intermediate": "221/12",
+        "final_from_expected_intermediate": "109/6",
+        "explanation": null,
+        "actual_settlement": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "fragment",
+      "id": "R136-3",
+      "scope": {
+        "number": 3,
+        "unit": null,
+        "context": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "date_fragment",
+      "id": "R136-4",
+      "scope": {
+        "day": 26,
+        "amount": null,
+        "actual_date_year": null
+      },
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "metal": {
+      "quantity_rate": [
+        [
+          15,
+          1200
+        ],
+        [
+          30,
+          900
+        ],
+        [
+          7,
+          1000
+        ],
+        [
+          5,
+          900
+        ]
+      ],
+      "stated_pairs": [
+        [
+          3,
+          0
+        ],
+        [
+          4,
+          3000
+        ],
+        [
+          1,
+          1000
+        ],
+        [
+          0,
+          4500
+        ]
+      ],
+      "candidate_factor": 6000,
+      "actual_conversion": null
+    },
+    "account": {
+      "gross": "177/2",
+      "deductions": [
+        [
+          "3",
+          "1/2",
+          "1/12"
+        ],
+        [
+          "26",
+          "1/4"
+        ],
+        [
+          "2"
+        ],
+        [
+          "3",
+          "1/3"
+        ]
+      ],
+      "deduction_total": "211/6",
+      "remaining": "160/3",
+      "half": "80/3",
+      "sale": 5,
+      "intermediate_expected": "65/3",
+      "intermediate_stated": "263/12",
+      "intermediate_residual": "1/4",
+      "priest": "5/2",
+      "ferryman": 1,
+      "final_stated": "109/6",
+      "final_from_stated_intermediate": "221/12",
+      "final_from_expected_intermediate": "109/6",
+      "explanation": null,
+      "actual_settlement": null
+    },
+    "fragment": {
+      "number": 3,
+      "unit": null,
+      "context": null
+    },
+    "date_fragment": {
+      "day": 26,
+      "amount": null,
+      "actual_date_year": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare account exact plate and fraction sequence."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Distinguish account attribution and payment proof."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Priest/ferryman roles not personal score."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Documentary religious expenditure line, no authority inference."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Test local factor and residual propagation, no general rate."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Preserve water sign and damaged metadata; LM027 hold."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "No spiritual causation."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Inspect l10 fraction, editorial alternatives and missing lines."
+    }
+  ],
+  "limits": [
+    "Local documentary arithmetic diagnostics not historical conversion proof or modern financial advice. LM028 event-specific, LM029 symbolic. No spiritual authority."
+  ]
+}
