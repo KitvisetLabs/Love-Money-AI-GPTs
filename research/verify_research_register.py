@@ -3966,6 +3966,37 @@ def verify_r163():
     assert m["rebuildFragment"]["official_permission"] is None and m["rebuildFragment"]["response_text_missing"] and c["actual_current_ruling"] is None and a["actual_resolution"] is None and d["actual_resolution"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R163: historical petition and conditional official response scope.")
+def verify_r164():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R164.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["houseRoyalLand"]; b=m["farmerHousing"]; c=m["quarteringCopy"]; d=m["sacredWall"]; e=m["pledgedHousing"]; g=m["vineyardRenewal"]
+    assert a["royal_land_arouras_claimed"]==50 and a["official_fallback_text_damaged"]
+    assert sum(z.get("mediation_first",False) for z in m.values())==3 and b["court_referral_if_failed"] and d["referral_fallback"]
+    assert b["recto_date"]==b["verso_date"]==[1,28,12] and c["recto_month"]!=c["verso_month"] and c["copy_sent"] and c["conditional_assignment_verification"]
+    assert d["sacred_site_mentioned"] and d["conditional_wall_ownership"] and d["actual_wall_title"] is None and d["actual_completion"] is None
+    assert e["official_clarification"] and e["actual_deposit"] is None and e["actual_resolution"] is None
+    assert g["reported_copper_principal"]==3000 and g["official_renewal_word_corrected"] and g["conditional_legal_acceptance"] and g["recto_date"]==g["verso_date"]==[4,27,29]
+    assert g["actual_interest"] is None and g["actual_renewal"] is None and all(z["actual_resolution"] is None for z in (a,b,c,e))
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R164: conditional historical petition response and loan-renewal scope.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -4128,3 +4159,4 @@ if __name__=="__main__":
     verify_r161()
     verify_r162()
     verify_r163()
+    verify_r164()

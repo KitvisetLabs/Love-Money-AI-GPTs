@@ -408,3 +408,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R162 census and petitions](LM-HIST-REL-R162.md): conditional wool deposit, religious asset and adjudication scope.
 
 - [R163 petitions and conditional responses](LM-HIST-REL-R163.md): religious institution, administrative scope and unknown resolution.
+
+- [R164 quartering, sacred wall and vineyard renewal](LM-HIST-REL-R164.md): typed conditional official response and unknown outcomes.
