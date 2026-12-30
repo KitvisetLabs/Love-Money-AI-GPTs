@@ -233,3 +233,6 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 ## R70 — screened coverage and uncertainty degrees of freedom
 - [Coverage audit](datasets/chatgpt-context-summary/coverage-audit-r70.json) — six calls, three continuations,28 conversations,19 cursors; unchanged59/14.
 - [Applied CTX2-010](research/datasets/LM-UNCERTAINTY-DOF-SCOPE-R70.json) — [NIST TN1297 Appendix B](https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-b-coverage-factors), equal synthetic combined uncertainty, different effective degrees of freedom; no actual coverage. [Reproduce](research/verify_uncertainty_dof_scope_r70.py).
+
+## R70 evidence map
+[11 repositories](research/integration/CROSS_PROJECT_INTEGRATION_R70.md) · [ledger](research/integration/cross_project_integration_r70.json) · model187, screened59/14, AW479/1423 actual tests.
