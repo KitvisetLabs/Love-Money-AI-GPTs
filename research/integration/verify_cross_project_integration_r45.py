@@ -8,7 +8,9 @@ assert len(d['review'])==4 and all(not r['merge'] and any(x['repo']==r['repo'] a
 n=d['navigation']; assert (n['packets'],n['records'],n['paths'],n['actual_ci_tests'],n['pass'],n['fail'])==(354,356,1071,1048,1048,0)
 w=d['water'];s=w['season']; assert s['season_fog_L_m2_d']['winter'] is None and s['actual_calendar_annual'] is None
 a=sum(v for v in s['season_fog_L_m2_d'].values() if v is not None)
-assert math.isclose(a/4,s['derived']['synthetic_equal_season_annual_if_zero']) and math.isclose((a+7)/4,s['derived']['synthetic_equal_season_annual_if_seven'])
+assert math.isclose(a/3,s['derived']['equal_three_season_avg']) and math.isclose(a/4,2.125) and math.isclose((a+7)/4,3.875)
+# Source uses published available-period 2.9 times ideal 3/4 coverage, not the equal-season arithmetic mean.
+assert math.isclose(3*s['published_annual_label']/4,s['derived']['synthetic_equal_season_annual_if_zero']) and math.isclose((3*s['published_annual_label']+7)/4,s['derived']['synthetic_equal_season_annual_if_seven'])
 r=w['recovery'];assert math.isclose(r['recovered_liquid_ml']/r['captured_moisture_g'],r['derived']['conditional_recovery']) and r['captured_moisture_g']-r['recovered_liquid_ml']==15.5
 c=w['cycle']; assert c['elapsed_h']==23 and math.isclose(c['initial_release_g_g']/c['published_accumulated_g_g'],c['derived']['initial_fraction_of_total']) and c['actual_net_drained_liquid'] is None
 q=w['quality']; assert q['fog_samples']+q['rain_samples']==15 and q['installation_period']!=q['quality_sampling_period']
