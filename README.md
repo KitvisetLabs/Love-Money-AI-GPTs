@@ -157,3 +157,5 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 - [R58 ancient edict institution and finance evidence](research/LM-EDICT-INSTITUTION-SCOPE-R58.md) — normative, textual and transaction scopes separate; coverage audit unchanged 57.
 
 - [R58 integration evidence ledger](research/integration/CROSS_PROJECT_INTEGRATION_R58.md): 24 exact source pins, all 11 repositories, 110 model references, 57 screened summaries unchanged, 419 water packets; no actual authority or native inference.
+
+- [R59 regional net demand evidence](research/LM-REGIONAL-NET-DEMAND-R59.md) — exact synthetic distinction; dataset coverage audit unchanged 57.

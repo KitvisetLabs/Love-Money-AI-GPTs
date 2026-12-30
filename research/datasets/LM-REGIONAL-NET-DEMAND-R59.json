@@ -1,0 +1,91 @@
+{
+  "id": "LM-REGIONAL-NET-DEMAND-R59",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-30",
+  "evidence_class": "PRIMARY_METHOD_PLUS_SYNTHETIC_EXACT_ARITHMETIC",
+  "dataset_record": "CTX5-002",
+  "dataset_manifest_commit": "21d7a6dc8db280e85780d7b1d407bf8f6d90a392",
+  "dataset_audit": {
+    "round": "R59",
+    "owner": "Kanutsanan Pongpanna",
+    "date": "2026-12-30",
+    "coverage": {
+      "queries": 22,
+      "continued_cursor_queries": 7,
+      "unique_conversations_returned": 36,
+      "partial_queries": 2,
+      "unconsumed_cursors": 27,
+      "read_windows": 1,
+      "truncated_windows": 1,
+      "complete_account_export": false
+    },
+    "screened_releases": 12,
+    "screened_records": 57,
+    "new_records": 0,
+    "held_reason": "Direct visible local entrepreneurship direction overlaps CTX5-002; other candidate source snippets overlap canonical or unrelated personal/business material. No raw source, personal locations or private links included.",
+    "publication_scope": "screened research summaries only",
+    "raw_publication": false,
+    "training_rights": false
+  },
+  "sources": [
+    {
+      "creator": "U.S. Bureau of Economic Analysis",
+      "title": "Regional Input-Output Modeling System (RIMS II) User Guide",
+      "url": "https://www.bea.gov/sites/default/files/methodologies/RIMSII_User_Guide.pdf#page=17",
+      "locator": "Chapter 2 assumptions",
+      "rights": "Public US agency method, selected factual paraphrases only; no actual multipliers copied",
+      "finding": "Fixed input proportions, no supply constraint and no time dimension are modeling assumptions; regional conditions affect multipliers."
+    },
+    {
+      "creator": "U.S. Bureau of Economic Analysis",
+      "title": "RIMS II User Guide",
+      "url": "https://www.bea.gov/sites/default/files/methodologies/RIMSII_User_Guide.pdf#page=29",
+      "locator": "Chapter 3 final demand",
+      "rights": "Public method reference; no purchased data",
+      "finding": "Demand change should account for displaced sales; intermediate sales and final demand are distinct."
+    },
+    {
+      "creator": "U.S. Bureau of Economic Analysis",
+      "title": "RIMS II User Guide",
+      "url": "https://www.bea.gov/sites/default/files/methodologies/RIMSII_User_Guide.pdf#page=22",
+      "locator": "Chapter 2 income, final use and imports",
+      "rights": "Public method reference",
+      "finding": "Production value added excludes intermediate inputs; imported goods/services used as inputs separate."
+    }
+  ],
+  "synthetic": {
+    "new_final_sales": 100,
+    "displaced_prior_sales": 40,
+    "net_final_demand": 60,
+    "A": [
+      [
+        "0",
+        "1/4"
+      ],
+      [
+        "1/5",
+        "0"
+      ]
+    ],
+    "imports": [
+      "1/10",
+      "3/20"
+    ],
+    "local_value_added": [
+      "7/10",
+      "3/5"
+    ],
+    "output": [
+      "1200/19",
+      "240/19"
+    ],
+    "gross_sum": "1440/19",
+    "local_value_added_total": "984/19",
+    "import_input_total": "156/19",
+    "actual_local_net_demand": null,
+    "actual_multipliers": null,
+    "actual_employment": null
+  },
+  "boundary": "Original dimensionless toy, not calibrated BEA model, Thai regional estimate, real firms, cash transfer, investment, or pricing. Assumes full displacement within the same sector, unchanged fixed proportions, no capacity/time constraints, and no further external input pass-through.",
+  "next": "Obtain region-specific permissioned final-demand, intermediate purchases, displacement, import and outcome data, matched source year/units, then compare against a no-project counterfactual; no gross-turnover double counting."
+}

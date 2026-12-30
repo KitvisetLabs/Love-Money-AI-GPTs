@@ -59,3 +59,6 @@ The owner confirmed publication of screened research summaries only. [16 new rec
 
 ## R58 coverage check (30 Dec 2026)
 [Coverage audit](research_coverage_r58.json): fifteen targeted searches, one direct truncated window, duplicate CTX7-001; no new distinct approved record. 57 summaries remain across twelve releases. No raw chats or automatic training rights.
+
+## R59 coverage check (30 Dec 2026)
+[Coverage audit](research_coverage_r59.json): 22 targeted searches including seven cursor continuations, 36 returned unique conversations, two partial queries, one truncated direct window; duplicate CTX5-002 held. 57 summaries remain across twelve releases. No raw chats or automatic training rights.

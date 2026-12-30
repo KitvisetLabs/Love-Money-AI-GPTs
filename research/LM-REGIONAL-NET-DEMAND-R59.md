@@ -1,0 +1,8 @@
+# LM-R59 — rural enterprise and net regional demand evidence
+Research owner: Kanutsanan Pongpanna; IN_PROGRESS; 2026-12-30 ICT.
+
+Prior screened [CTX5-002](../datasets/chatgpt-context-summary/research_directions_v5.jsonl) concerns local entrepreneurship and external demand. Direct research re-read duplicates this direction; [R59 coverage audit](../datasets/chatgpt-context-summary/research_coverage_r59.json) records 22 searches including seven continuation pages, 36 returned unique conversations, two partial queries, one truncated window, 57 unchanged screened summaries, not full export.
+
+US BEA [RIMS II User Guide ch2](https://www.bea.gov/sites/default/files/methodologies/RIMSII_User_Guide.pdf#page=17) describes fixed input coefficients and restrictive assumptions; [ch3](https://www.bea.gov/sites/default/files/methodologies/RIMSII_User_Guide.pdf#page=29) separates net final demand from displaced activity; [income/final-use discussion](https://www.bea.gov/sites/default/files/methodologies/RIMSII_User_Guide.pdf#page=22) distinguishes output, intermediate inputs, imports and value added. Public method only; no actual multiplier or local business records copied.
+
+Original two-sector synthetic example: sales100 minus displaced40 = net demand60; exact gross output1440/19, local VA984/19, imports156/19, latter sum60. No claim of actual circulation, job creation, returns or Thai local multiplier. [Machine packet](datasets/LM-REGIONAL-NET-DEMAND-R59.json); run `python research/verify_regional_net_demand_r59.py`. Conditional mathematical and economic reasoning; Abhidhamma condition distinction methodological only. Next: independent matched regional evidence and counterfactual, not finance advice or site approval.
