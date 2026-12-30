@@ -281,6 +281,7 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 
 - [R79 exact cross-project source handoff](research/integration/CROSS_PROJECT_INTEGRATION_R79.md)
 
+- [R81 exact cross-project evidence handoff](research/integration/CROSS_PROJECT_INTEGRATION_R81.md)
 - [R80 exact cross-project evidence handoff](research/integration/CROSS_PROJECT_INTEGRATION_R80.md)
 
 - R81 [screened coverage audit](datasets/chatgpt-context-summary/coverage-audit-r81.json) and [revised rule/weighting scope](research/LM-REVISED-RULE-AND-WEIGHTING-R81.md): 60/15 unchanged; no raw histories, one current cursor.
