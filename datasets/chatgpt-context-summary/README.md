@@ -44,3 +44,6 @@ The owner confirmed publication of screened research summaries only. [16 new rec
 
 ## Screened v8 supplement (30 Dec 2026)
 [1 additional screened research direction](research_directions_v8.jsonl), [manifest](research_directions_v8_manifest.json), [validator](verify_research_directions_v8.py). 53 cumulative, eight separate releases; four continuation searches, seven distinct conversations, three remaining cursors this pass, one truncated context. No raw or private data, allegations, operational content or automatic training rights.
+
+## Screened v9 supplement (30 Dec 2026)
+[One new owner research concept](research_directions_v9.jsonl), [manifest](research_directions_v9_manifest.json), [validator](verify_research_directions_v9.py). 54 screened summaries in nine releases. One direct visible source window, truncated; no full account export or automatic training permission. Four-layer communication taxonomy is a philosophical question, not tested AI limitation.
