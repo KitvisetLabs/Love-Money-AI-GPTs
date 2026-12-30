@@ -1,6 +1,6 @@
 {
   "owner": "Kanutsanan Pongpanna",
-  "round": "R56",
+  "round": "R57",
   "date": "2026-12-30",
   "scope": "Latest exact source snapshot; no account export or execution approval",
   "canonical_direction_snapshot": {
@@ -99,39 +99,39 @@
     }
   ],
   "latest_integration": {
-    "commit": "66c219961534015d5008bd21c6bdb75db4399424",
-    "path": "research/integration/cross_project_integration_r56.json",
-    "blob": "c483a40812fa1ff2dd47e43568d459490f067df3",
+    "commit": "bf6772ce543b9c4e1d968958445de0f97340f57f",
+    "path": "research/integration/cross_project_integration_r57.json",
+    "blob": "ce038ad1d3214f422cd14039363ad036c06439e0",
     "source_pins": 24,
     "repos": 11
   },
   "model_registries": [
     {
       "repo": "KitvisetLabs/Kitviset-AI-App",
-      "commit": "12b7fec0adde6b393d1bf975ba70e82b9e79e84d",
+      "commit": "4bc8dc1cd9dac35d9be6ef314af0bebe7bf7a274",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
-      "blob": "1630d9447dc3f6cf11b64e35d4c53f463f10ee5b"
+      "blob": "ab69bc50df850398d42fab5c99ef185106e02b01"
     },
     {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "67b637aaaff5905d7ecc76a1052398eadf164091",
+      "commit": "3dff03485be98be100716df9c2c0bf82a327302a",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
-      "blob": "1630d9447dc3f6cf11b64e35d4c53f463f10ee5b"
+      "blob": "ab69bc50df850398d42fab5c99ef185106e02b01"
     }
   ],
   "model_counts": {
-    "models": 98,
-    "full": 98,
+    "models": 104,
+    "full": 104,
     "abbreviated_held": 0,
     "code": 12,
     "actual_native": false
   },
   "screened_dataset": {
-    "commit": "00f9bfc498b7daf8440d4304a98344e0611ad355",
-    "path": "datasets/chatgpt-context-summary/research_directions_v11_manifest.json",
-    "blob": "82d02d8f20fe7528ecd878d1df47bf12fc22f4f3",
-    "combined": 56,
-    "releases": 11,
+    "commit": "21d7a6dc8db280e85780d7b1d407bf8f6d90a392",
+    "path": "datasets/chatgpt-context-summary/research_directions_v12_manifest.json",
+    "blob": "2b045cafda13b4c0b0648f7d7045614f4d557ed6",
+    "combined": 57,
+    "releases": 12,
     "complete_account_export": false,
     "raw_publication": false,
     "training_rights": false
@@ -139,35 +139,35 @@
   "next": [
     {
       "project": "Love Money",
-      "research": "Compare actual historical monetary claims and roles; public welfare study access, missing denominator and appeals with no actual identity/payments; screened context only."
+      "research": "Compare historical contractual and actual institutional roles; fiscal approval vs actual expenditure and services, separate perceptions; screened context only."
     },
     {
       "project": "Water",
-      "research": "Further source-specific rain attribution, full measured usable water and paid lifecycle; Park supplement unavailable, no implied assay proof."
+      "research": "Retrieve Bai EMM-8 exact primary figures and sorbent/system mass, Park paired prehumidity supplement and paid testing; no actual accepted water or site claim."
     },
     {
       "project": "Model registry",
-      "research": "Review additional Alibaba NLP and DAMO source metadata, source code vs model rights and locale retrieval controls; no weights/native inference."
+      "research": "Continue official NVIDIA/Qwen/DeepSeek/Wan/Alibaba exact model metadata, rights/artifact gate; no weights or native inference."
     },
     {
       "project": "UQ and Kit",
-      "research": "Independent replay and explicit request scope; Dory task-specific success and latency not implied by aggregate synthetic proxy."
+      "research": "Separate concurrent synthetic receipt and live device evidence, explicit cache identity and exact runtime source; no operation authorization."
     }
   ],
   "independent_readback": {
-    "round": "R56",
+    "round": "R57",
     "pins": 24,
     "matched": 24,
-    "dataset_records": 56,
-    "registry_model_refs": 98,
-    "scope": "Independent read-only exact blob and structure; eleven releases, new welfare and all water gates inspected, not CI rerun or private reads, weights, native execution."
+    "dataset_records": 57,
+    "registry_model_refs": 104,
+    "scope": "Independent read-only source pins, all twelve releases 57 IDs, 11 previous blobs unchanged, five water gates and current institutional schema; not CI rerun or private reads, weights, native execution."
   },
   "instruction": "Start with current canonical project scope, latest integration and exact pins. Do not treat historical counts as current. Preserve owner trailer and evidence class; do not merge review PRs.",
   "root_exact_source_pin_readback": {
-    "round": "R56",
+    "round": "R57",
     "pins": 24,
     "repos": 11,
-    "actual_model_ci": 52718556495,
-    "actual_aw_ci": 52718931004
+    "actual_model_ci": 52720206751,
+    "actual_aw_ci": 52720619030
   }
 }
