@@ -1,0 +1,16 @@
+# LM-HIST-REL-R124: Family remittance, tax fees and marginal account scope
+Research owner Kanutsanan Pongpanna. New documentary source cases; religious affiliation absent, no speculation.
+
+- DDbDP contributors; El-Maghrabi ZPE213 (2020), 186–190: [TM 832443, pinned TEI](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/832/832443.xml), blob `09bc0bd0ceb6d95d9a1b8ab291cefd364be4e12b`; DDbDP TEI CC BY 3.0; original analysis. [Metadata](https://papyri.info/current/832443).
+- DDbDP contributors; BGU3 704 (1903): [TM 9303, pinned TEI](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/9/9303.xml), blob `cc9f0b6324b3caa36c3bbbca5f8ff68213feaa5f`; DDbDP TEI CC BY 3.0; original analysis. [Metadata](https://papyri.info/current/9303).
+- DDbDP contributors; Aly ZPE212 (2019), 218–219 no.4: [TM 832350, pinned TEI](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/832/832350.xml), blob `3c6ca272931eacaf4b5720de39aa2a849d976fd0`; DDbDP TEI CC BY 3.0; original analysis. [Metadata](https://papyri.info/current/832350).
+- DDbDP contributors; BGU3 770 (1903); P.Bas.1 (1917): [TM 9340, pinned TEI](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/9/9340.xml), blob `85637921bdbcd3fe62381d0cf67ba36f0287cc5d`; DDbDP TEI CC BY 3.0; original analysis. [Metadata](https://papyri.info/current/9340).
+- DDbDP contributors; BGU3 772 (1903): [TM 28085, pinned TEI](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/28/28085.xml), blob `7f911b7ee71afbede42386402069ed2438dc0362`; DDbDP TEI CC BY 3.0; original analysis. [Metadata](https://papyri.info/current/28085).
+
+- TM832443, recto ll8–14: family letter reports receipt300 drachmas and allocations200 and12 for public donkey-drivers on behalf of recipient to two associations. Conditional remainder88 if same receipt and no other expenses; not actual balance. No per-association amount inferred; lentil purchase instruction damaged.
+- BGU3 704, ll7–9: dike tax first amount six drachmas four obols; restatement current apparatus includes half-obol, prior variant lacks it. Difference1/2 obol, not an additional tax automatically. Extra/receipt fees named but amounts absent; no full reconciliation.
+- TM832350, ll4–6: each of two payers four debased drachmas, eight total editorially supplied. 2×4=8 supports arithmetic consistency but not restoration certainty or exchange rate.
+- BGU3 770, l5: camel tax20 drachmas restated, extra charge1 drachma1½ obols, second receipt fee1½ obols from editorial lemma. Conditional sum21 drachmas3 obols, not source-certified total or currency conversion.
+- BGU3 772, ll1–3: two entries20 and40 drachmas; perpendicular second-hand note87+1/6 without explicit unit. Partial60 only if same scope; no addition/subtraction of margin or full balance.
+
+LM-028 event-specific equations only after evidence/role and units checked; LM-029 conceptual, no spiritual efficacy. Political/social fiscal institutions documented, religious lane not evidenced in these records. Eight lane next actions, LM027 held. Run `python3 research/verify_research_register.py`.

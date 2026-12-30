@@ -66,3 +66,5 @@ undefined
 - [R122 Priestly office and revenue shares](LM-HIST-REL-R122.md): conditional mixed-unit revenue and editorial alternatives.
 
 - [R123 Temple repair, survey and inventory](LM-HIST-REL-R123.md): rational area and incomplete accounting scopes.
+
+- [R124 Family remittance and tax fee scope](LM-HIST-REL-R124.md): conditional remainder, editorial variants and unknown margin unit.

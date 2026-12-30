@@ -2722,6 +2722,34 @@ def verify_r123():
     assert e["installments"]==3 and e["amount"] is None and e["full_settlement"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R123: partial typed repair account, survey fraction and scope gaps.")
+def verify_r124():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R124.json").read_text(encoding="utf-8")); m=p["model"]; a=m["letter"]; b=m["dike"]; c=m["shared"]; d=m["camel"]; e=m["margin"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert a["reported_receipt"]-sum(a["reported_allocations"])==a["conditional_remainder"]==88 and a["per_association_amount"] is None and a["actual_balance"] is None
+    assert F(b["current_restated_obols"])-F(b["prior_restated_obols"])==F(b["difference"])==F(1,2) and b["actual_reconciliation"] is None
+    assert c["per_party"]*c["parties"]==c["restored_total"]==8 and c["total_restored"] and c["exchange_rate"] is None
+    assert d["base_drachmas"]+d["extra_drachmas"]==d["conditional_drachmas"]==21 and sum(map(F,d["obol_parts"]))==d["conditional_obols"]==3 and d["second_fee_editorial"] and d["actual_total"] is None
+    assert sum(e["entries"])==e["conditional_partial"]==60 and F(e["margin_value"])==F(523,6) and e["margin_unit"] is None and e["whole_balance"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R124: letter allocation, receipt editorial variants, shared payment and marginal scope.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -2844,3 +2872,4 @@ if __name__=="__main__":
     verify_r121()
     verify_r122()
     verify_r123()
+    verify_r124()

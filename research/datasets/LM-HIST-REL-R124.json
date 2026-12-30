@@ -1,0 +1,298 @@
+{
+  "packet": "LM-HIST-REL-R124",
+  "input": "9e6bcda2db923bf1c822f8f551c80ca108ad2a84",
+  "sources": [
+    {
+      "id": "letter",
+      "tm": 832443,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/832/832443.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/832/832443.xml",
+      "blob": "09bc0bd0ceb6d95d9a1b8ab291cefd364be4e12b",
+      "creator": "DDbDP contributors; El-Maghrabi ZPE213 (2020), 186–190",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/832443"
+    },
+    {
+      "id": "dike",
+      "tm": 9303,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/9/9303.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/9/9303.xml",
+      "blob": "cc9f0b6324b3caa36c3bbbca5f8ff68213feaa5f",
+      "creator": "DDbDP contributors; BGU3 704 (1903)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/9303"
+    },
+    {
+      "id": "shared",
+      "tm": 832350,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/832/832350.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/832/832350.xml",
+      "blob": "3c6ca272931eacaf4b5720de39aa2a849d976fd0",
+      "creator": "DDbDP contributors; Aly ZPE212 (2019), 218–219 no.4",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/832350"
+    },
+    {
+      "id": "camel",
+      "tm": 9340,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/9/9340.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/9/9340.xml",
+      "blob": "85637921bdbcd3fe62381d0cf67ba36f0287cc5d",
+      "creator": "DDbDP contributors; BGU3 770 (1903); P.Bas.1 (1917)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/9340"
+    },
+    {
+      "id": "margin",
+      "tm": 28085,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/28/28085.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/28/28085.xml",
+      "blob": "7f911b7ee71afbede42386402069ed2438dc0362",
+      "creator": "DDbDP contributors; BGU3 772 (1903)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/28085"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "letter",
+      "tokens": [
+        "<num value=\"300\">τ",
+        "<num value=\"200\">σ",
+        "<num value=\"12\">ιβ",
+        "<num value=\"2\">δύο",
+        "δημοσίοις ὀνηλάταις",
+        "<handShift new=\"m2\"/>"
+      ]
+    },
+    {
+      "source": "dike",
+      "tokens": [
+        "χωμάτ<ex>ων",
+        "<num value=\"6\">ϛ",
+        "<lem resp=\"BL 1.60\">",
+        "<num value=\"1/2\"><expan><ex>ἡμιωβέλιον",
+        "συμβολ<ex>ικὰ"
+      ]
+    },
+    {
+      "source": "shared",
+      "tokens": [
+        "<expan>ἕκ<ex>αστος",
+        "<num value=\"4\">δ",
+        "<supplied reason=\"lost\"><expan>ῥυπ<ex>αραὶ",
+        "<num value=\"8\">η",
+        "<num value=\"12\">ιβ"
+      ]
+    },
+    {
+      "source": "camel",
+      "tokens": [
+        "καμήλ<ex>ων",
+        "<num value=\"20\">κ",
+        "<lem resp=\"bgu 3 p.5\">",
+        "<lem resp=\"BL cf. 2.20, 1.440\">"
+      ],
+      "counts": {
+        "<num value=\"1/2\"><expan><ex>ἡμιωβέλιον</ex></expan></num>": 2
+      }
+    },
+    {
+      "source": "margin",
+      "tokens": [
+        "<num value=\"20\">κ",
+        "<num value=\"40\">μ",
+        "<handShift new=\"m2\"/>",
+        "<num value=\"87\">πζ",
+        "<num value=\"1/6\" rend=\"tick\">ϛ"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "letter",
+      "id": "R124-1",
+      "scope": {
+        "reported_receipt": 300,
+        "reported_allocations": [
+          200,
+          12
+        ],
+        "conditional_remainder": 88,
+        "association_count": 2,
+        "per_association_amount": null,
+        "actual_balance": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "dike",
+      "id": "R124-2",
+      "scope": {
+        "drachmas": 6,
+        "first_obols": "4",
+        "current_restated_obols": "9/2",
+        "prior_restated_obols": "4",
+        "difference": "1/2",
+        "extra_amount": null,
+        "actual_reconciliation": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "shared",
+      "id": "R124-3",
+      "scope": {
+        "per_party": 4,
+        "parties": 2,
+        "restored_total": 8,
+        "total_restored": true,
+        "debased_unit": true,
+        "exchange_rate": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "camel",
+      "id": "R124-4",
+      "scope": {
+        "base_drachmas": 20,
+        "extra_drachmas": 1,
+        "obol_parts": [
+          "3/2",
+          "3/2"
+        ],
+        "conditional_drachmas": 21,
+        "conditional_obols": 3,
+        "second_fee_editorial": true,
+        "actual_total": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "margin",
+      "id": "R124-5",
+      "scope": {
+        "entries": [
+          20,
+          40
+        ],
+        "conditional_partial": 60,
+        "margin_value": "523/6",
+        "margin_unit": null,
+        "whole_balance": null
+      },
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "letter": {
+      "reported_receipt": 300,
+      "reported_allocations": [
+        200,
+        12
+      ],
+      "conditional_remainder": 88,
+      "association_count": 2,
+      "per_association_amount": null,
+      "actual_balance": null
+    },
+    "dike": {
+      "drachmas": 6,
+      "first_obols": "4",
+      "current_restated_obols": "9/2",
+      "prior_restated_obols": "4",
+      "difference": "1/2",
+      "extra_amount": null,
+      "actual_reconciliation": null
+    },
+    "shared": {
+      "per_party": 4,
+      "parties": 2,
+      "restored_total": 8,
+      "total_restored": true,
+      "debased_unit": true,
+      "exchange_rate": null
+    },
+    "camel": {
+      "base_drachmas": 20,
+      "extra_drachmas": 1,
+      "obol_parts": [
+        "3/2",
+        "3/2"
+      ],
+      "conditional_drachmas": 21,
+      "conditional_obols": 3,
+      "second_fee_editorial": true,
+      "actual_total": null
+    },
+    "margin": {
+      "entries": [
+        20,
+        40
+      ],
+      "conditional_partial": 60,
+      "margin_value": "523/6",
+      "margin_unit": null,
+      "whole_balance": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare original receipts and corresponding family letter."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Separate collector, registration year and actual charge."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Document intermediaries and joint allocations."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Religion affiliation not documented in these cases."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Retain editorial alternatives and marginal unit unknown."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Exact source pin, LM027 held."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "No metaphysical inference."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Seek dated independent account and plate."
+    }
+  ],
+  "limits": [
+    "No modern balances, no spiritual efficacy or financial advice. LM028 event-specific; LM029 symbolic."
+  ]
+}
