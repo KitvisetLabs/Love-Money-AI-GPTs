@@ -1,0 +1,48 @@
+{
+  "id": "LM-R113-DATE-UNIT-REPEATED-REPORT-SCOPE",
+  "owner": "Kanutsanan Pongpanna",
+  "historical": {
+    "creator": "DDbDP contributors",
+    "primary": "https://papyri.info/ddbdp/upz;1;105",
+    "rights": "DDbDP TEI CC BY3.0",
+    "reference": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/8233bb4e4f58ae7879a90d00ae0969e124299818/research/LM-HIST-REL-R190.md",
+    "grain_account": [
+      1000,
+      800,
+      200
+    ],
+    "water_jars": 63,
+    "water_account": [
+      315,
+      200,
+      50,
+      65
+    ],
+    "conditional_local_rate": 5,
+    "actual_matched_settlement": null
+  },
+  "kc": {
+    "creator": "Royal Irrigation Department",
+    "primary1": "https://www.hydro-1.net/Data/Admin/book/file/E200-2564.pdf#page=20",
+    "primary2": "https://www.hydro-1.net/Data/Admin/book/file/E266-2564.pdf#page=20",
+    "reference": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/3cb5f8e153a4ecf798ab8b2fe2f2ea69e2e37801/02-Design-and-Architecture/pre_feasibility/kc_ban_du_rid_cross_date_completion_scope_fixture.json",
+    "reported_snapshots": 2,
+    "days_apart": 13,
+    "candidate_group_count": 1,
+    "reported_nominal_capacity_each_m3": 100000,
+    "naive_sum_not_admitted": 200000,
+    "actual_distinct_asset_count": null,
+    "actual_site_supply": null
+  },
+  "water": {
+    "creator": "Savchenko et al.",
+    "primary": "https://doi.org/10.3390/biomimetics11110771",
+    "rights": "CC BY4.0",
+    "per_surface_specimens": 3,
+    "repeated_cycles": 5,
+    "independent_units": 3,
+    "actual_field_yield": null
+  },
+  "decision": "Typed grain and water accounts, duplicate-looking date snapshots and repeated measures cannot be aggregated as independently verified units. Retain dates, denominators and linkage requirements.",
+  "accepted_real_outcome": null
+}
