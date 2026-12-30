@@ -334,3 +334,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R125 Monastic order and tax event scope](LM-HIST-REL-R125.md): typed goods and distinct dated taxes, missing source hold.
 
 - [R126 Gold-tax fraction controls](LM-HIST-REL-R126.md): local conditional factor 960 and counterexample, role uncertainty.
+
+- [R127 fiscal subtotal and debt scope](LM-HIST-REL-R127.md): mixed units, line-specific arithmetic and damaged deduction.

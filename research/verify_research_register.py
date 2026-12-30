@@ -2806,6 +2806,44 @@ def verify_r126():
     assert d["allocated_share_acknowledged"] and d["amount"] is None and d["actual_settlement"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R126: local fraction-rate candidate and contrary row, debt scope.")
+def verify_r127():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R127.json").read_text(encoding="utf-8")); m=p["model"]; a=m["tax"]; c=m["debt"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    import xml.etree.ElementTree as ET
+    ns={"t":"http://www.tei-c.org/ns/1.0"}
+    root=ET.fromstring(documents["tax"])
+    # Values from individual line segments, not a global token count.
+    for i,parts,res in zip(a["lines"],a["addends"],a["results"]):
+        line=re.search(r'<lb n="'+str(i)+r'"[^>]*>[^\n]*',documents["tax"])[0]
+        nums=list(map(int,re.findall(r'<num value="(\d+)"',line)))
+        assert nums==[parts[0],parts[1],parts[2],res[0],res[1]]
+        assert [parts[0]+parts[1],parts[2]]==res
+    for i in a["repeated_amount_lines"]:
+        line=re.search(r'<lb n="'+str(i)+r'"[^>]*>[^\n]*',documents["tax"])[0]
+        assert re.findall(r'<num value="([^"]+)"',line)==["27","5","1/2"]
+    assert a["independent_event_count"] is None and a["actual_payment"] is None
+    assert sum(map(F,c["other_deduction_parts"]))==F(c["other_deduction"])==F(13,8)
+    assert c["deduction"] is None and c["net_debt"] is None and c["actual_settlement"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R127: scoped mixed-unit fiscal subtotals and incomplete debt deductions.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -2931,3 +2969,4 @@ if __name__=="__main__":
     verify_r124()
     verify_r125()
     verify_r126()
+    verify_r127()
