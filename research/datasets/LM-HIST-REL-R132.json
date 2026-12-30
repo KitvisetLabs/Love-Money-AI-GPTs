@@ -1,0 +1,207 @@
+{
+  "packet": "LM-HIST-REL-R132",
+  "input": "92b12051fcda240d4e86b62908d3ac4c4fe43fc2",
+  "sources": [
+    {
+      "id": "bank",
+      "tm": 20757,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/20/20757.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/20/20757.xml",
+      "blob": "c646726bac4f138d2c1cf88cc8e21e81c214d850",
+      "creator": "DDbDP contributors; P.Oxy.1 98 (1898)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/20757"
+    },
+    {
+      "id": "pledge",
+      "tm": 19734,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/19/19734.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/19/19734.xml",
+      "blob": "4ce34fdaf217738abca5d983fd15e9c965d7ba8e",
+      "creator": "DDbDP contributors; P.Lond.5 1719 (1917)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/19734"
+    },
+    {
+      "id": "advance",
+      "tm": 40820,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/40/40820.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/40/40820.xml",
+      "blob": "a89c0af8283833292dadc6739fe8c334c66fbfb6",
+      "creator": "DDbDP contributors; P.Mich.Michael 17 (1966)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/40820"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "bank",
+      "tokens": [
+        "Σαραπείου",
+        "<num value=\"168\"/>",
+        "<num value=\"700\"/>",
+        "<num value=\"50\"/>",
+        "<num value=\"15\"/>",
+        "<num value=\"532\"/>"
+      ]
+    },
+    {
+      "source": "pledge",
+      "tokens": [
+        "πέντε <num value=\"5\"/>",
+        "<num value=\"4\"/>",
+        "νόμισμα ἓν <num value=\"2\"/>",
+        "<num value=\"2400\"/>",
+        "χειροψέλλι",
+        "σὺν τόκοις",
+        "πρ<ex>εσβύτερος"
+      ]
+    },
+    {
+      "source": "advance",
+      "tokens": [
+        "προχρείας",
+        "<num value=\"300\"/>",
+        "δέν σοι ἐνκαλῶ",
+        "μαγεί<lb"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "bank",
+      "id": "R132-1",
+      "scope": {
+        "principal": 700,
+        "earlier_receipt": 532,
+        "remaining": 168,
+        "months": 50,
+        "monthly": 15,
+        "nominal_schedule": 750,
+        "schedule_minus_principal": 50,
+        "interest_attributed": null,
+        "actual_settlement": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "pledge",
+      "id": "R132-2",
+      "scope": {
+        "stated_total": 5,
+        "first_share": 4,
+        "second_word_reading": 1,
+        "second_annotation": 2,
+        "word_sum": 5,
+        "annotation_sum": 6,
+        "annotation_residual": 1,
+        "additional_mention_talents": 2400,
+        "conversion": null,
+        "pledged_jewelry": true,
+        "actual_repayment": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "advance",
+      "id": "R132-3",
+      "scope": {
+        "amount": 300,
+        "no_claim_statement": true,
+        "issuer_former_market_official": true,
+        "recipient_cook": true,
+        "actual_settlement": null
+      },
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "bank": {
+      "principal": 700,
+      "earlier_receipt": 532,
+      "remaining": 168,
+      "months": 50,
+      "monthly": 15,
+      "nominal_schedule": 750,
+      "schedule_minus_principal": 50,
+      "interest_attributed": null,
+      "actual_settlement": null
+    },
+    "pledge": {
+      "stated_total": 5,
+      "first_share": 4,
+      "second_word_reading": 1,
+      "second_annotation": 2,
+      "word_sum": 5,
+      "annotation_sum": 6,
+      "annotation_residual": 1,
+      "additional_mention_talents": 2400,
+      "conversion": null,
+      "pledged_jewelry": true,
+      "actual_repayment": null
+    },
+    "advance": {
+      "amount": 300,
+      "no_claim_statement": true,
+      "issuer_former_market_official": true,
+      "recipient_cook": true,
+      "actual_settlement": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare Sarapeum bank receipt and original contract if available."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Distinguish pledge from transfer and execution."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Do not infer legal status beyond stated occupations."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Priest and temple location are documentary roles, not sacred causation."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Keep literal/annotation numeric disagreement and 50 unallocated."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Check edition apparatus and images; LM027 hold."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "No coercive or spiritual-control inference."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Seek independent earlier receipt and actual edition of pledge."
+    }
+  ],
+  "limits": [
+    "Source-local arithmetic only; no general rate, financial advice, live balance, or spiritual efficacy. LM028 conditional and LM029 symbolic."
+  ]
+}

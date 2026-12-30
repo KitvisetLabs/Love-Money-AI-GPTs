@@ -2981,6 +2981,36 @@ def verify_r131():
     assert m["cancel"]["monastic_witness"] and m["cancel"]["earlier_vouchers_invalidated_text"] and m["cancel"]["actual_invalidation"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R131: distinguish loan acknowledgment, principal/interest and cancellation/copy.")
+def verify_r132():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R132.json").read_text(encoding="utf-8")); m=p["model"]; a=m["bank"]; b=m["pledge"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert a["principal"]-a["earlier_receipt"]==a["remaining"]==168
+    assert a["months"]*a["monthly"]==a["nominal_schedule"]==750
+    assert a["nominal_schedule"]-a["principal"]==a["schedule_minus_principal"]==50 and a["interest_attributed"] is None and a["actual_settlement"] is None
+    assert b["first_share"]+b["second_word_reading"]==b["word_sum"]==b["stated_total"]==5
+    assert b["first_share"]+b["second_annotation"]==b["annotation_sum"]==6 and b["annotation_sum"]-b["stated_total"]==b["annotation_residual"]==1
+    assert b["pledged_jewelry"] and b["additional_mention_talents"]==2400 and b["conversion"] is None and b["actual_repayment"] is None
+    assert m["advance"]["amount"]==300 and m["advance"]["no_claim_statement"] and m["advance"]["actual_settlement"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R132: principal identity, installment schedule difference and literal/annotation mismatch.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -3111,3 +3141,4 @@ if __name__=="__main__":
     verify_r129()
     verify_r130()
     verify_r131()
+    verify_r132()

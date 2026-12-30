@@ -344,3 +344,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R130 lease/receipt role scope](LM-HIST-REL-R130.md): obligation, full/partial claims and contrasting tax responsibility.
 
 - [R131 loan acknowledgment and payment scope](LM-HIST-REL-R131.md): principal/interest, cancellation and copied receipt boundaries.
+
+- [R132 bank schedule/pledge scope](LM-HIST-REL-R132.md): principal vs schedule and numeral annotation mismatch.
