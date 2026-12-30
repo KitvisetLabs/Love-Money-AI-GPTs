@@ -1,0 +1,31 @@
+{
+  "id": "LM-PETITION-AND-DELIVERY-STATUS-R85",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-30",
+  "evidence_class": "PRIMARY_HISTORICAL_AND_SYNTHETIC_EVENT_STATE",
+  "sources": [
+    {
+      "creator": "DDbDP contributors TM3280",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3280.xml",
+      "scope": "Petition claims deposit and delivery dispute, not judicial decision or actual receipt",
+      "license": "CC BY 3.0"
+    },
+    {
+      "creator": "Saney Kunna, Sukhum Sukasame, Sukanya Kamphayae, DLD 2006 historical 2004 survey",
+      "url": "https://nutrition.dld.go.th/images/research/research2549/R4919.pdf#page=5",
+      "scope": "Distinct harvest/collection/transport roles and cost scope, no actual paid lot, rights unconfirmed"
+    }
+  ],
+  "synthetic": {
+    "contract_quantity": 40,
+    "claimed_advance": 10,
+    "requested_remainder": 30,
+    "actual_delivery": null,
+    "actual_repayment": null,
+    "actual_adjudicated_remainder": null
+  },
+  "actual_payment": null,
+  "actual_authority": null,
+  "actual_safety": null,
+  "scope": "Invented quantities; requested balance does not establish settlement or receipt."
+}

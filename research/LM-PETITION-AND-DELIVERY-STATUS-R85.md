@@ -1,0 +1,2 @@
+# R85 petition and delivery status
+Research-owner: Kanutsanan Pongpanna. [DDbDP contributors TM3280](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3280.xml) CC BY3.0, historical petition alleges deposit/delivery dispute. [Kunna et al DLD 2006 historical2004 survey](https://nutrition.dld.go.th/images/research/research2549/R4919.pdf#page=5) logistics role distinction, no actual commercial acceptance. Synthetic40−10=30 requested, delivery, repayment and award unknown. [Record](datasets/LM-PETITION-AND-DELIVERY-STATUS-R85.json).
