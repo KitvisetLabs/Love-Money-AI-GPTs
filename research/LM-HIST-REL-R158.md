@@ -1,0 +1,12 @@
+# R158 — Freight policy revision, expense denomination and brewery tax register
+
+Six primary DDbDP P.Lille records (1923–1928), TEI CC BY 3.0, exact 39a766f1c269cda5046e4e59bcce16f5a5774abe.
+
+- [DDbDP contributors; P.Lille 1 50 (1923–1928), TM3251](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3251.xml): FrA/B seed memorandum repeated, numeral3 followed by gap, not complete quantity; related wood loan candidate not identity.
+- [DDbDP contributors; P.Lille 1 51 (1923–1928), TM3252](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3252.xml): rint/v barley372 repeated, not744, year36 return, no fulfillment.
+- [DDbDP contributors; P.Lille 1 52 (1923–1928), TM3253](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3253.xml): ll3–7 instruction to measure barley75 artabas and make receipt, actual receipt absent.
+- [DDbDP contributors; P.Lille 1 53 (1923–1928), TM3254](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3254.xml): ll12–13 and21–28 same transport offset3 copper drachmas2 obols per100 artabas, conditional1/30 drachma per artaba (6 obols/drachma). Later instruction changes payer/offset from Mesore23, no carrier credit after date; not two tariffs or observed payment.
+- [DDbDP contributors; P.Lille 1 58 (1923–1928), TM3255](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3255.xml): r2 ll9–16 explicit obol fractions sum5 plus2 chalkous, assuming8 chalkous/obol=5¼ as stated. ll1/16–17 gross39 drachmas2 obols minus15 drachmas1¼ obols=24 drachmas¾ obol, matches remaining. Conditional conversions and restored bread line retained; no balance/execution independently confirmed.
+- [DDbDP contributors; P.Lille 1 59 Vo (1923–1928), TM3256](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3256.xml): Fr1 ll1–17 regnal cult formula and beer-tax office entries;160+100+125+300+500+320=1505, ll23–28 600+100+300+215=1215. Local subtotals match reported receipts, no full register amount or independent payment.
+
+Fiscal administration, economic roles, religious regnal formula, time-specific rule revision. Abhidhamma-inspired conditional revision: subsequent rule supersedes prior instruction locally; receipt evidence needed to confirm payment. LM028 event-specific, LM029 symbolic, LM027 hold. [Register](datasets/LM-HIST-REL-R158.json) all eight lanes, no modern financial or spiritual claim.

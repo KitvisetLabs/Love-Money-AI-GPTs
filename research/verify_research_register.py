@@ -3781,6 +3781,37 @@ def verify_r157():
     assert m["woodLoan"]["other_number_scope"] is None and m["woodLoan"]["actual_delivery"] is None and m["woodLoan"]["commodity_alternative"]
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R157: corrected village loan allocation, duplicate copies and alternative goods.")
+def verify_r158():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R158.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["freightPolicy"]; b=m["expenseAccount"]; c=m["brewTaxRegister"]
+    assert (a["rate_copper_drachmas"]+F(a["rate_obols"],a["obols_per_drachma_assumed"]))/a["quantity_basis_artabas"]==F(a["conditional_rate_per_artaba"])==F(1,30)
+    assert a["revision_day"]==23 and not a["carrier_offset_after_revision"] and a["actual_payment"] is None
+    assert sum(F(v) for v in b["obol_line_components"])+F(b["chalkous_count"],b["chalkous_per_obol_assumed"])==F(b["conditional_subtotal_obols"])==F(b["stated_subtotal_obols"])==F(21,4)
+    assert F(b["gross_drachmas"])==39+F(2,6) and F(b["expense_drachmas"])==15+F(5,24)
+    assert F(b["gross_drachmas"])-F(b["expense_drachmas"])==F(b["remaining_drachmas"])==24+F(3,24) and b["actual_balance"] is None
+    assert sum(c["group1"])==c["stated1"]==1505 and sum(c["group2"])==c["stated2"]==1215 and c["regnal_cult_formula"] and c["actual_independent_payment"] is None
+    assert m["seedMemorandum"]["complete_amount"] is None and m["barleyOrder"]["amount"]*m["barleyOrder"]["copies"]==m["barleyOrder"]["naive_sum"]==744 and m["receiptInstruction"]["actual_receipt"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R158: freight policy date, conditional expense conversions and tax subtotals.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -3937,3 +3968,4 @@ if __name__=="__main__":
     verify_r155()
     verify_r156()
     verify_r157()
+    verify_r158()

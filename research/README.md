@@ -396,3 +396,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R156 corrected crop and loan-copy scope](LM-HIST-REL-R156.md): exact crop corrections, nominal 20/110/60 and incomplete200.
 
 - [R157 village allocation and loan copies](LM-HIST-REL-R157.md): 1309½ nominal, date discrepancy, repeated loans and alternative commodities.
+
+- [R158 freight revision, expense and tax register](LM-HIST-REL-R158.md): conditional rate1/30, cutoff23, exact expense and tax subtotal arithmetic.
