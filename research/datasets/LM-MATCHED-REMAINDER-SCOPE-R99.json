@@ -1,0 +1,48 @@
+{
+  "id": "LM-R99-MATCHED-REMAINDER-SCOPE",
+  "owner": "Kanutsanan Pongpanna",
+  "sources": [
+    {
+      "creator": "DDbDP contributors P.Enteux.101 TM3371",
+      "primary": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3371.xml",
+      "license": "CC BY 3.0",
+      "research_commit": "f34ab0c39a318ccb8914162244429b5152dfa11d"
+    },
+    {
+      "creator": "Abdelwadood et al.",
+      "primary": "https://doi.org/10.1016/j.desal.2026.120949",
+      "research_commit": "e4b707c6505c47e99ec72aac093adca5f191fca0",
+      "scope": "Publisher excerpt, exact license variant unknown; estimated counts vs timestamps"
+    },
+    {
+      "creator": "KitvisetLabs QGR R99",
+      "primary": "https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/204018648a633d2bfb55c119c50fc4f329b7206d/research_tracks/QGR-008_G_PHASE9_SCM2_HELDOUT_TIMESTAMP_PHASE_NUISANCE_2026-12-30.md",
+      "underlying": [
+        "https://docs.baslerweb.com/electronic-shutter-types",
+        "https://www.emva.org/wp-content/uploads/EMVA1288Linear_4.0Release.pdf"
+      ],
+      "scope": "Synthetic held-out candidate phase ambiguity"
+    }
+  ],
+  "historical": {
+    "reported_price": 100,
+    "requested_remainder": 85.5,
+    "conditional_difference": 14.5,
+    "unlinked_verso": 30,
+    "naive_price_minus_verso": 70,
+    "actual_payment": null
+  },
+  "aw": {
+    "approx_entries": 26000,
+    "estimated_counts_sum": 25500,
+    "conditional_residual": 500,
+    "actual_measured_fraction": null
+  },
+  "scm": {
+    "fixed_phase_pair_failure": true,
+    "alternate_phase_candidate_pass": true,
+    "actual_source": null
+  },
+  "scope": "Ordinal scope compatibility before subtraction/assignment. Actual receipt, measured fraction, source unknown.",
+  "accepted_real_outcome": null
+}

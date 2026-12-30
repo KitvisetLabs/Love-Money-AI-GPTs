@@ -1,0 +1,4 @@
+# R99 — matched remainder and unknown scope
+Research-owner: Kanutsanan Pongpanna
+
+[DDbDP TM3371](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3371.xml), CC BY3: price100 and requested remainder85½ gives conditional14½ only, unlinked verso30 not a payment. [Abdelwadood et al.](https://doi.org/10.1016/j.desal.2026.120949) approximate 26k timestamps vs25.5k estimates, residual not observed. [QGR SCM R99](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/204018648a633d2bfb55c119c50fc4f329b7206d/research_tracks/QGR-008_G_PHASE9_SCM2_HELDOUT_TIMESTAMP_PHASE_NUISANCE_2026-12-30.md) held-out fixed phase rejection may be compatible with independently stipulated phase. [Machine record](LM-MATCHED-REMAINDER-SCOPE-R99.json), original conditional host calculations; no present money, actual measurement or source identity.
