@@ -27,6 +27,7 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 ## Research continuation / การส่งต่องาน
 - [R54 communication-layer evaluation](research/model-evaluation/LM-COMMUNICATION-LAYERS-R54.md) — original synthetic tradeoff and missing-evidence controls; CTX9-001.
 - [R55 institutional feedback comparison](research/LM-INSTITUTIONAL-FEEDBACK-R55.md) — two public audit endpoints and original exact recurrence; CTX10-001.
+- [R56 digital welfare scope](research/LM-DIGITAL-WELFARE-SCOPE-R56.md) — comparative actual evidence and synthetic inclusion denominator; CTX11-001.
 - [R55 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R55.md) — 24 exact source pins and distinct evidence scopes.
 - [R54 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R54.md) — 24 exact source pins and distinct evidence scopes.
 - [R53 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R53.md) — 24 exact source pins and distinct evidence boundaries.

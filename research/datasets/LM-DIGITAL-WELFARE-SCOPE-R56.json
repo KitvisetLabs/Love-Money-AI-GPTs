@@ -1,0 +1,59 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-30",
+  "record": "CTX11-001",
+  "evidence_class": "SOURCE_COMPARISON_AND_ORIGINAL_SYNTHETIC_DENOMINATOR",
+  "sources": [
+    {
+      "creator": "Olli Kangas, Signe Jauhiainen, Miska Simanainen & Minna Ylikännö (eds., 2020)",
+      "title": "Evaluation of the Finnish Basic Income Experiment",
+      "url": "https://julkaisut.valtioneuvosto.fi/server/api/core/bitstreams/9eb5d7db-0aa5-410c-8004-d1e979edb4ae/content#page=7",
+      "scope": "2017–18 2,000 unemployment-benefit recipients age25–58, unconditional automatic payment; register one-year employed-days difference +6, surveyed well-being distinct. Not all population, no identity technology proof.",
+      "rights": "Government report citation, selected factual observations, terms unverified."
+    },
+    {
+      "creator": "Abhijit Banerjee, Michael Faye, Alan Krueger, Paul Niehaus & Tavneet Suri (2023 author paper)",
+      "title": "Universal Basic Income: Short-Term Results from a Long-Term Experiment in Kenya",
+      "url": "https://econweb.ucsd.edu/~pniehaus/papers/UBI_main_paper.pdf",
+      "scope": "44 long,80 short,71 lump-sum villages; two-year amount received by early survey approx87%,92%,92% respectively. Long commitment12 years vs short2, no realized 12-year outcome. Overall labor supply no significant change, occupational shift and unequal economic/wellbeing endpoints.",
+      "rights": "Author paper citation only, code/data not copied."
+    }
+  ],
+  "kenya_reported_shares": {
+    "long": 0.87,
+    "short": 0.92,
+    "lump": 0.92
+  },
+  "rows": [
+    {
+      "id": "known_eligibility",
+      "eligible": 100,
+      "enrolled": 80,
+      "delivered": 76,
+      "conditional_delivery": "19/20",
+      "eligible_delivery": "19/25"
+    },
+    {
+      "id": "unknown_eligibility",
+      "eligible": null,
+      "enrolled": 80,
+      "delivered": 76,
+      "conditional_delivery": "19/20",
+      "eligible_delivery": null
+    },
+    {
+      "id": "all_enrolled",
+      "eligible": 100,
+      "enrolled": 100,
+      "delivered": 76,
+      "conditional_delivery": "19/25",
+      "eligible_delivery": "19/25"
+    }
+  ],
+  "actual_eligibility": null,
+  "actual_identity_records": 0,
+  "actual_payments": 0,
+  "actual_program_cost": null,
+  "actual_exclusion_rate": null,
+  "operational_authority": false
+}
