@@ -4,7 +4,7 @@ from pathlib import Path
 root=Path(__file__).resolve().parents[2]
 m=json.loads((root/'CURRENT_RESEARCH_HANDOFF.json').read_text())
 p=m['latest_integration']; path=root/p['path']; raw=path.read_bytes()
-assert hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\\0'+raw).hexdigest()==p['blob']
+assert hashlib.sha1(b'blob '+str(len(raw)).encode()+bytes([0])+raw).hexdigest()==p['blob']
 d=json.loads(raw)
 assert m['round']==d['round'] and m['owner']==d['research_owner']
 assert len(d['pins'])==p['source_pins'] and len({x['repo'] for x in d['pins']})==p['repos']==11
