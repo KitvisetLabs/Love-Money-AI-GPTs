@@ -1,6 +1,6 @@
 {
   "owner": "Kanutsanan Pongpanna",
-  "round": "R79",
+  "round": "R80",
   "date": "2026-12-30",
   "scope": "Latest exact source snapshot; no account export or execution approval",
   "canonical_direction_snapshot": {
@@ -99,29 +99,29 @@
     }
   ],
   "latest_integration": {
-    "commit": "f209e9ea0a06e4db3a2921788144d219c2c33c92",
-    "path": "research/integration/cross_project_integration_r79.json",
-    "blob": "80c1a74f2843a75791e1de852e3317931a32e896",
+    "commit": "72283eb92ee15f41fb687041665c46c9d04c195e",
+    "path": "research/integration/cross_project_integration_r80.json",
+    "blob": "111d21547f49063d9f2990f27c4e506bcc96391d",
     "source_pins": 28,
     "repos": 11
   },
   "model_registries": [
     {
       "repo": "KitvisetLabs/Kitviset-AI-App",
-      "commit": "afcf686e098046cdc591e4ef0b8344c7dfdae594",
+      "commit": "2a8c4ca0da03d3088aa9b47b99df0af48c87259a",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
-      "blob": "ed87b5a761f27d98ddb3b91d6ef8bc15f066d0af"
+      "blob": "26b1ad887f999b51ead7e08bad7d2b4022165b15"
     },
     {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "85ed5341fcaf538461a1f357c600f5cbf70bb61e",
+      "commit": "f478becff85941eebe8f72cdb863f16880988a8e",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
-      "blob": "ed87b5a761f27d98ddb3b91d6ef8bc15f066d0af"
+      "blob": "26b1ad887f999b51ead7e08bad7d2b4022165b15"
     }
   ],
   "model_counts": {
-    "models": 253,
-    "full": 253,
+    "models": 260,
+    "full": 260,
     "abbreviated_held": 0,
     "code": 12,
     "actual_native": false
@@ -137,11 +137,11 @@
     "training_rights": false,
     "coverage_audit": {
       "repo": "KitvisetLabs/Love-Money-AI-GPTs",
-      "commit": "b69c694bd883586868a787a6689bdc145fc39cf7",
-      "path": "datasets/chatgpt-context-summary/coverage-audit-r79.json",
-      "blob": "7d6b83020d54ad4ea4c7579cdcc35ced5f23ba1d",
+      "commit": "78fd726f8573a651398b489e0cd57b359344d4cc",
+      "path": "datasets/chatgpt-context-summary/coverage-audit-r80.json",
+      "blob": "bc21fdfce47f593d20f7faaca87f3c3d684735f9",
       "new_records": 0,
-      "unconsumed_cursors": 1,
+      "unconsumed_cursors": 2,
       "legacy_unreconciled_cursor_tally": 14,
       "partial_queries": 1
     }
@@ -149,19 +149,19 @@
   "next": [
     {
       "project": "KC and Love Money",
-      "research": "Public POI exact; DSM30/90 m not surveyed terrain; site elevation/hazard/rights/consent unknown. Continue current one cursor, partial query, legacy14 unresolved."
+      "research": "Public owner POI exact; JRC product version and coverage masks, no actual site pixel/rights/approval; two current continuations and legacy14 unresolved, partial1."
     },
     {
       "project": "AW and Pangola",
-      "research": "AW PP uptake/release/kit censored not accepted water; PG official historical grade and lot sampling evidence separate from paid acceptance."
+      "research": "AW elapsed vs nominal calendar, conditional pooled fractions, source-specific diffusion and cost/quality; PG official standard not payment evidence; fresh primary."
     },
     {
       "project": "UQ/Kit",
-      "research": "UQ streamed supplied residual, width/workspace unbounded; Kit setup-inclusive timing host only dense faster six controls."
+      "research": "UQ candidate/RHS/operator strict forward and residual gates, width unbounded; Kit verified query cache full digest and host timing"
     },
     {
       "project": "LMH/AISU",
-      "research": "LMH expected digest and ordinal sequence not trusted time or simultaneous; AISU pair consistency not frozen pin match."
+      "research": "LMH stale replay is not anti-replay proof; AISU manifest purpose/scope independent constraints."
     },
     {
       "project": "LKL/QGR",
@@ -173,23 +173,23 @@
     }
   ],
   "independent_readback": {
-    "round": "R79",
+    "round": "R80",
     "pins": 28,
     "dataset_records": 60,
-    "registry_model_refs": 253,
-    "scope": "Root exact source readback; independent check requested and pending at drafting."
+    "registry_model_refs": 260,
+    "scope": "Root exact source readback; independent check pending at draft. Model archive and dataset CI pending snapshot."
   },
   "instruction": "Start with current canonical project scope, latest integration and exact pins. Do not treat historical counts as current. Preserve owner trailer and evidence class; do not merge review PRs.",
   "root_exact_source_pin_readback": {
-    "round": "R79",
+    "round": "R80",
     "pins": 28,
     "repos": 11,
-    "actual_model_ci": 52755861726,
-    "actual_aw_ci": 52756157041,
-    "actual_aw_tests": 1546,
+    "actual_model_ci": 52757093761,
+    "actual_aw_ci": 52757517880,
+    "actual_aw_tests": 1561,
     "prior_handoff_ci": [
-      52754717482,
-      52754717388
+      52756733834,
+      52756733950
     ]
   },
   "repository_inventory": {
@@ -225,9 +225,9 @@
       },
       {
         "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
-        "commit": "783b20eb61d7dde2fd4ffc3d46fafcbbb9cb1c29",
-        "path": "02-Design-and-Architecture/pre_feasibility/kc_ban_du_terrain_resolution_scope_fixture.json",
-        "blob": "4d21351c5321c5bf4617134af9e70d531f26e3c3"
+        "commit": "4a5e844cad2c6d7a6e57cca441295bc199ffee60",
+        "path": "02-Design-and-Architecture/pre_feasibility/kc_ban_du_surface_water_denominator_fixture.json",
+        "blob": "5a11fffbc1d625715d6e58e3194bb144d0028aae"
       }
     ],
     "map_label_verified": true,
@@ -244,10 +244,10 @@
   },
   "model_intake_audit": {
     "repo": "KitvisetLabs/Kitviset-AI-App",
-    "commit": "afcf686e098046cdc591e4ef0b8344c7dfdae594",
-    "path": "docs/model-registry/r79-publisher-intake-audit.json",
-    "blob": "5aafacc9c4ecc07efed850170148446c49b8113d",
-    "held_this_pass": 1,
+    "commit": "2a8c4ca0da03d3088aa9b47b99df0af48c87259a",
+    "path": "docs/model-registry/r80-publisher-intake-audit.json",
+    "blob": "54e03bbf32d25ec251cdad9aceb73f4d461239b0",
+    "held_this_pass": 6,
     "admitted": 7
   }
 }
