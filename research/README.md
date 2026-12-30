@@ -394,3 +394,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R155 sown land and conditional sale](LM-HIST-REL-R155.md): three exact reconciliations, uncertain subtotal7, conditional conversion63.
 
 - [R156 corrected crop and loan-copy scope](LM-HIST-REL-R156.md): exact crop corrections, nominal 20/110/60 and incomplete200.
+
+- [R157 village allocation and loan copies](LM-HIST-REL-R157.md): 1309½ nominal, date discrepancy, repeated loans and alternative commodities.

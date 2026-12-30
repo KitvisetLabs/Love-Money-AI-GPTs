@@ -3752,6 +3752,35 @@ def verify_r156():
     assert m["unclearLoan"]["exterior_amount"] is None and m["unclearLoan"]["actual_delivery"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R156: corrected crop fractions, conditional conversion and loan copies.")
+def verify_r157():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R157.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    for k in ("loan30","loan120","loan40"):
+        a=m[k]; assert a["amount"]*a["copies"]==a["naive_sum"] and a["actual_delivery"] is None
+    a=m["twoLoans"]; assert sum(a["amounts"])==a["document_total"]==100 and a["document_total"]*a["copies"]==a["naive_sum"]==200 and a["actual_delivery"] is None
+    b=m["villageLoan"]; assert sum(F(v) for v in b["amounts"])==F(b["document_total"])==1309+F(1,2)
+    assert F(b["document_total"])*2==F(b["naive_duplicate"])==2619 and b["corrected_amount_outer_confirmed"] and b["inner_day"]==1 and b["outer_day"]==11 and b["actual_delivery"] is None
+    assert m["woodLoan"]["other_number_scope"] is None and m["woodLoan"]["actual_delivery"] is None and m["woodLoan"]["commodity_alternative"]
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R157: corrected village loan allocation, duplicate copies and alternative goods.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -3907,3 +3936,4 @@ if __name__=="__main__":
     verify_r154()
     verify_r155()
     verify_r156()
+    verify_r157()
