@@ -2,6 +2,8 @@
 Research owner: Kanutsanan Pongpanna. New contributors and AI agents start here. **Read the exact canonical project direction before working, not just the repo title.** Ten pure disciplines, evidence boundaries and current model intake are applied per project. All eleven have a published README-linked direction at a verified exact commit; four remain on open review branches, not merged.
 
 ## Current substantive progress
+[R45 research integration](research/integration/CROSS_PROJECT_INTEGRATION_R45.md) — 19 exact pins across all eleven repositories with source CI verified, 354 AW packets and 1048 checks. Eight-record public-source retrieval baseline: 12 fixed cases, 8 scope-only, 4 held, no authority; 47 screened dataset records unchanged, not complete export. Four review branches remain unmerged.
+
 [R44 research integration](research/integration/CROSS_PROJECT_INTEGRATION_R44.md) — 18 exact pins across all 11 repositories, source CI verified; four unmerged review branches. [Dataset v5](datasets/chatgpt-context-summary/research_directions_v5.jsonl) adds 5 screened records, 47 combined. Prior R43/R42 snapshots below.
 
 [R43 research integration](research/integration/CROSS_PROJECT_INTEGRATION_R43.md) — 18 exact source/host pins across all 11 repositories, source CI verified; four unmerged review branches. [Dataset v4](datasets/chatgpt-context-summary/research_directions_v4.jsonl) adds 6 screened summaries, 42 combined. R42 below is a prior snapshot.
