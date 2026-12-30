@@ -181,3 +181,6 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 ## R63 — screened coverage and charitable-reserve distinction
 - [Coverage audit](datasets/chatgpt-context-summary/coverage-audit-r63.json) — six searches, five distinct conversations, 26 remaining cursors; no new record, dataset still 59/14, no account-wide export.
 - [Applied CTX5-003: restricted vs free reserves](research/datasets/LM-CHARITABLE-RESERVES-SCOPE-R63.json) — Charity Commission (England/Wales), [CC19 §3.1](https://www.gov.uk/government/publications/charity-reserves-building-resilience-cc19/charities-and-reserves), synthetic total100/free20; no actual funds or legal advice. [Reproduce](research/verify_charitable_reserves_scope_r63.py).
+
+## R63 independently verifiable cross-project research
+[11-repo evidence map](research/integration/CROSS_PROJECT_INTEGRATION_R63.md) · [machine ledger](research/integration/cross_project_integration_r63.json) · 139 model refs, screened dataset59/14, 444 AW packets/1318 actual tests.
