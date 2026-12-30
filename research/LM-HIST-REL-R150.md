@@ -1,0 +1,11 @@
+# R150 — Account fraction alternatives, temple garden declaration and cargo scope
+
+Five primary DDbDP sources TEI CC BY 3.0, exact 39a766f1c269cda5046e4e59bcce16f5a5774abe.
+
+- [DDbDP contributors; P.Köln 6 273 (1987), TM3203](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3203.xml): r1 1950 untyped vs v1 1900 with low-confidence expanded wheat/artabas; difference50 only if same scope, unknown.
+- [DDbDP contributors; P.Köln 6 275 (1987), TM3205](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3205.xml): ll8–13 lease shortfall clause 3000 copper drachmas per missing artaba or current highest price; quantities missing, no actual penalty/settlement.
+- [DDbDP contributors; SB 22 15802 (2001); ZPE 107 (1995) p113, TM3206](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3206.xml): ll1–11 account 120, outflows40+3 obols and42+quarter, monthly wage15+15, final plus5 (unit low confidence); if6 obols/drachma and quarter means¼ obol, outflow82+13/24, remainder37+11/24, after wages7+11/24, final12+11/24 consistent. If quarter means¼ drachma, computed37¼ vs printed-model37⅔ (difference5/12). Erasures excluded; no current money or original reading proof.
+- [DDbDP contributors; P.Köln 7 314 (1991), TM3207](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3207.xml): ll9–16 sacred land garden3¼⅛=27/8 arouras, tenth to Herakleion and produce valued200 drachmas. Conditional 20 only if valuation is tax basis, not stated payment or universal tax rule.
+- [DDbDP contributors; P.Lille 1 21 (1908); ZPE 89 (1991) pp55–57, TM3208](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3208.xml): rFr1,Fr2,v 448 repeated, vessel3500 capacity not cargo; nominal acknowledgment448 (not1344), conditional capacity share448/3500=16/125, actual arrival unknown.
+
+Fiscal, political and religious institutions directly interlinked in garden declaration, but no spiritual causality. Fraction arithmetic under alternative unit assumptions; independent receipt or original edition may resolve. Source-specific LM028 equation, LM029 symbolic, LM027 hold, Abhidhamma-inspired condition/revision and non-harm. [Register](datasets/LM-HIST-REL-R150.json) all eight lanes. No modern advice.

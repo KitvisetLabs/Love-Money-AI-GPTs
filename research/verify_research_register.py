@@ -3534,6 +3534,40 @@ def verify_r149():
     assert m["claimReferral"]["actual_adjudication"] is None and m["cropRiskComplaint"]["actual_loss"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R149: conditional area and visible assent line scope, no completed authorization.")
+def verify_r150():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R150.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["accountFragments"]; b=m["cargoReceipt"]; q=F(1,a["obols_per_drachma_assumed"])/4
+    assert q==F(a["quarter_obol"])==F(1,24)
+    assert F(a["outflow1"])==40+F(3,6) and F(a["outflow2_q_obol"])==42+q
+    assert F(a["outflow1"])+F(a["outflow2_q_obol"])==F(a["total_out_q_obol"])
+    assert F(a["starting"])-F(a["total_out_q_obol"])==F(a["computed_remaining_q_obol"])==F(a["stated_remaining_q_obol"])==37+F(5,12)+q
+    assert F(a["starting"])-F(a["outflow1"])-F(a["outflow2_q_drachma"])==F(a["computed_remaining_q_drachma"])
+    assert F(a["stated_remaining_q_drachma"])-F(a["computed_remaining_q_drachma"])==F(a["quarter_drachma_difference"])==F(5,12)
+    assert F(a["computed_remaining_q_obol"])-sum(a["wages"])==F(a["remaining_after_wages"]) and F(a["remaining_after_wages"])+a["plus_held_low_confidence"]==F(a["final_q_obol"]) and a["actual_balance"] is None
+    assert F(b["acknowledged_loading_artabas"],b["vessel_capacity_artabas"])==F(b["conditional_capacity_fraction"])==F(16,125) and b["naive_repeated_sum"]==3*b["acknowledged_loading_artabas"] and b["actual_arrival"] is None
+    assert F(m["templeGarden"]["arouras"])==3+F(1,4)+F(1,8) and m["templeGarden"]["declared_produce_valuation_drachmas"]/10==m["templeGarden"]["conditional_tenth_of_valuation"] and m["templeGarden"]["valuation_tax_basis"] is None
+    assert m["cargoConflict"]["recto_untyped"]-m["cargoConflict"]["verso_wheat_artabas_low_confidence"]==50 and m["cargoConflict"]["same_scope"] is None and m["leasePenalty"]["actual_penalty"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R150: alternative fraction units, temple tithe and repeated cargo scope.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -3682,3 +3716,4 @@ if __name__=="__main__":
     verify_r147()
     verify_r148()
     verify_r149()
+    verify_r150()

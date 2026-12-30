@@ -380,3 +380,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R148 new-vine tax and fiscal scope](LM-HIST-REL-R148.md): exact one-sixth conditional, fractional residual and damaged components retained.
 
 - [R149 property and assent scope](LM-HIST-REL-R149.md): conditional area400 and 16 visible assent lines, no actual authorization.
+
+- [R150 account fraction alternatives and temple/cargo scope](LM-HIST-REL-R150.md): quarter-obol internally consistent, alternative residual, temple valuation and capacity conditional.
