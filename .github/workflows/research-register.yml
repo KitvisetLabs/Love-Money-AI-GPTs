@@ -3,9 +3,9 @@ on:
   workflow_dispatch:
   push:
     branches: [main, master]
-    paths: ['research/**', 'datasets/drive-import/**', 'datasets/chatgpt-context-summary/**', '.github/workflows/research-register.yml']
+    paths: ['research/**', 'datasets/drive-import/**', 'datasets/chatgpt-context-summary/**', 'CURRENT_RESEARCH_HANDOFF.json', '.github/workflows/research-register.yml']
   pull_request:
-    paths: ['research/**', 'datasets/drive-import/**', 'datasets/chatgpt-context-summary/**', '.github/workflows/research-register.yml']
+    paths: ['research/**', 'datasets/drive-import/**', 'datasets/chatgpt-context-summary/**', 'CURRENT_RESEARCH_HANDOFF.json', '.github/workflows/research-register.yml']
 permissions:
   contents: read
 jobs:
