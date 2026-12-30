@@ -3166,6 +3166,38 @@ def verify_r137():
     assert m["complaint"]["housing_loss_claim"] and m["complaint"]["remedy_granted"] is None and m["complaint"]["independent_confirmation"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R137: measurement claim vs administrative and petition act boundaries.")
+def verify_r138():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R138.json").read_text(encoding="utf-8")); m=p["model"]; a=m["balance"]; b=m["seed"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert a["opening"][0]-a["spent"][0]==a["remaining"][0]==2
+    assert F(a["opening"][1])-F(a["spent"][1])==F(a["remaining"][1])==F(1,2)
+    assert a["component_total"] is None and a["actual_settlement"] is None
+    assert documents["seed"].count('<num value="40"/>')==2 and documents["seed"].count('<num value="4"/>')==2
+    assert b["external_quantity"]+b["internal_quantity"]==b["duplicate_sum"]==80 and b["document_grain_amount"]==40
+    assert b["royal_seed_context"] and b["guarantor_text"] and b["religious_preamble"] and b["actual_repayment"] is None
+    assert m["rent"]["amount_artabas"]==184 and m["rent"]["actual_settlement"] is None
+    assert m["lease"]["amount_drachmas"]==1000 and m["lease"]["same_contract_as_rent"] is None and m["lease"]["actual_claim"] is None
+    assert m["supply"]["quantity"]==2 and m["supply"]["actual_delivery"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R138: mixed-unit balance and double-document seed loan scope.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -3302,3 +3334,4 @@ if __name__=="__main__":
     verify_r135()
     verify_r136()
     verify_r137()
+    verify_r138()

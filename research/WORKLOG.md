@@ -94,3 +94,5 @@ undefined
 - [R136 P.Dion fraction residual](LM-HIST-REL-R136.md): local metal factor and account fraction propagation.
 
 - [R137 administrative act scope](LM-HIST-REL-R137.md): co-measurement, arrears and petition outcome boundaries.
+
+- [R138 seed and balance document scope](LM-HIST-REL-R138.md): mixed-unit reconciliation, duplicate sides and distinct rent roles.
