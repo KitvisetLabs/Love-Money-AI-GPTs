@@ -37,7 +37,7 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [R53 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R53.md) — 24 exact source pins and distinct evidence boundaries.
 - [R52 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R52.md) — 24 exact sources and direct corrected evidence.
 - [R52 comparative historical charter scope](research/LM-CHARTER-LEGITIMACY-R52.md) — CTX8-001, normative and receipt distinction.
-- [Current machine-readable handoff](CURRENT_RESEARCH_HANDOFF.json) — exact current R89 integration, model registry and screened dataset references; historical snapshot separately.
+- [Current machine-readable handoff](CURRENT_RESEARCH_HANDOFF.json) — exact current R90 integration, model registry and screened dataset references; historical snapshot separately.
 - [R51 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R51.md) — 24 exact pins and current research scope.
 - [Screened research dataset v8](datasets/chatgpt-context-summary/README.md) — 53 cumulative concepts, no full export.
 - [R51 trust gap uncertainty](research/LM-INSTITUTIONAL-TRUST-ROUNDING-R51.md) — matched countries, conditional display rounding, no causal claims.
@@ -53,7 +53,7 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 
 - [Public source-linked lexical retrieval benchmark R45](research/model-evaluation/RETRIEVAL_SCOPE_BASELINE_R45.md) — 8 source records, 12 fixed checks; compare actual retrieval models only after rights and runtime gates.
 
-- **[Current cross-project handoff for people and AI agents](CURRENT_RESEARCH_HANDOFF_2026-12-30.md)** — 11 verified directions, current model registry, screened dataset, [R89 cross-project evidence](research/integration/CROSS_PROJECT_INTEGRATION_R89.md) and reproducible next task. Earlier R02/R03 links below are historical.
+- **[Current cross-project handoff for people and AI agents](CURRENT_RESEARCH_HANDOFF_2026-12-30.md)** — 11 verified directions, current model registry, screened dataset, [R90 cross-project evidence](research/integration/CROSS_PROJECT_INTEGRATION_R90.md) and reproducible next task. Earlier R02/R03 links below are historical.
 
 - [Owner scope audit and research readiness](research/OWNER_SCOPE_AND_READINESS.md): read first, with original source locators and historical R02 baseline.
 
@@ -281,6 +281,7 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 
 - [R79 exact cross-project source handoff](research/integration/CROSS_PROJECT_INTEGRATION_R79.md)
 
+- [R90 exact cross-project evidence handoff](research/integration/CROSS_PROJECT_INTEGRATION_R90.md) — 29/29 independent pins, 33/33 source CI, 11 repos; 60 screened/15, 292 references.
 - [R89 exact cross-project evidence handoff](research/integration/CROSS_PROJECT_INTEGRATION_R89.md) — 29/29 independent pins, 33/33 source CI, 11 repos; 60 screened/15, 291 references.
 - [R88 exact cross-project evidence handoff](research/integration/CROSS_PROJECT_INTEGRATION_R88.md)
 - [R87 exact cross-project evidence handoff](research/integration/CROSS_PROJECT_INTEGRATION_R87.md)
@@ -309,3 +310,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - R88 [screened coverage](datasets/chatgpt-context-summary/coverage-audit-r88.json) and [intermediate registration/measurement](research/LM-INTERMEDIATE-REGISTRATION-AND-MEASUREMENT-R88.md);60/15 unchanged.
 
 - R89 [screened coverage](datasets/chatgpt-context-summary/coverage-audit-r89.json) and [intermediate agreement/outcome](research/datasets/LM-INTERMEDIATE-AGREEMENT-OUTCOME-R89.md); 60/15 unchanged, two cursors.
+
+- R90 [screened coverage](datasets/chatgpt-context-summary/coverage-audit-r90.json) and [record granularity](research/datasets/LM-RECORD-GRANULARITY-AND-QUANTITY-R90.md); 60/15 unchanged, two cursors.

@@ -1,6 +1,6 @@
 {
   "owner": "Kanutsanan Pongpanna",
-  "round": "R89",
+  "round": "R90",
   "date": "2026-12-30",
   "scope": "Latest exact source snapshot; no account export or execution approval",
   "canonical_direction_snapshot": {
@@ -99,29 +99,29 @@
     }
   ],
   "latest_integration": {
-    "commit": "22356f5784b7fd15537ff5c905a1b760ad34cc8d",
-    "path": "research/integration/cross_project_integration_r89.json",
-    "blob": "07bc33ac72299ed8106378e46910b94a2415c2f2",
+    "commit": "a988c4a3dbd6b406b9858944fb811a5768061591",
+    "path": "research/integration/cross_project_integration_r90.json",
+    "blob": "5085e801376d8c096109b4ea9aea7468709eb814",
     "source_pins": 29,
     "repos": 11
   },
   "model_registries": [
     {
       "repo": "KitvisetLabs/Kitviset-AI-App",
-      "commit": "8f7e552c4c38d088c1e7ed9a44d9710e817df400",
+      "commit": "3c3c26c9af966c02a748fc4f3f1ff5a50ae501a5",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
-      "blob": "baea5d2f935005032398796efccd898ef6cd80f4"
+      "blob": "b8a4d44a8d86a1e9e49c8ba98afba302cfd27e8a"
     },
     {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "36c01408a77244a298deef4190261ba1097b2e9b",
+      "commit": "53b6c8c226f7520c1c0e198139ea2840f58f9448",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
-      "blob": "baea5d2f935005032398796efccd898ef6cd80f4"
+      "blob": "b8a4d44a8d86a1e9e49c8ba98afba302cfd27e8a"
     }
   ],
   "model_counts": {
-    "models": 291,
-    "full": 291,
+    "models": 292,
+    "full": 292,
     "abbreviated_held": 0,
     "code": 12,
     "actual_native": false
@@ -137,9 +137,9 @@
     "training_rights": false,
     "coverage_audit": {
       "repo": "KitvisetLabs/Love-Money-AI-GPTs",
-      "commit": "28ef84fb80c7c8321fd47a9c63a899c11a8152ab",
-      "path": "datasets/chatgpt-context-summary/coverage-audit-r89.json",
-      "blob": "37bd75da0c2b0e9a0272389fd6e8b92d9f6f1b14",
+      "commit": "5b90ab934b4e9faa046603011cf7b053ed9239b2",
+      "path": "datasets/chatgpt-context-summary/coverage-audit-r90.json",
+      "blob": "c64327ff0b9e37adb73b58f862af6b88db500881",
       "new_records": 0,
       "unconsumed_cursors": 2,
       "legacy_unreconciled_cursor_tally": 14,
@@ -149,56 +149,57 @@
   "next": [
     {
       "project": "KC and Love Money",
-      "research": "M108 historical rating curve metadata not current flow; M112 quarantine; POI 15.6882795,102.9898702; reported payment promise not actual delivery."
+      "research": "M108 historical sample frequency not full peak, M112 quarantine, POI 15.6882795,102.9898702. Typed inventory quantities not actual award."
     },
     {
       "project": "AW and Pangola",
-      "research": "Field versus lab brush extension, fresh distinct fog study; DLD historical 52/53 and zone totals, new primary."
+      "research": "Digitized fog records, grouped labels, cross-study error and qualified volume; historical grading overlap; [Loei 2026](https://ph02.tci-thaijo.org/index.php/JSET/article/view/260381) check against prior coverage first."
     },
     {
       "project": "UQ/Kit",
-      "research": "Exact sum scheduling without operator permutation, bounded prefix controls; CoSR APS final vs withdrawn preprint bibliographic hold; expected-head authority independently defined."
+      "research": "Exact index permutation schedule without reordering operator, historical fixture blob vs current authority. CoSR method hold."
     },
     {
       "project": "LMH/AISU",
-      "research": "Selected column metadata vs constraint/trigger; review receipt co-stale boundary."
+      "research": "Attached index/autotrigger scope; independent predecessor observer can co-stale."
     },
     {
       "project": "LKL/QGR",
-      "research": "T7 nutriment508, faculty adjacent textual source and pure math separate."
+      "research": "T7 association543 and adjacent faculty/jhana doctrinal rows, pure math independent."
     },
     {
       "project": "Registry and dataset",
-      "research": "Five official listings refresh unavailable; nine historical trees held; retry exact revisions; continue 2 current cursors, screened only."
+      "research": "292 exact refs, 1 historical Qwen addition, 11 held, five lists visible but API unavailable; two active cursors. No raw data."
     }
   ],
   "independent_readback": {
-    "round": "R89",
+    "round": "R90",
     "pins": 29,
     "dataset_records": 60,
-    "registry_model_refs": 291,
+    "registry_model_refs": 292,
     "ci_success": 33,
     "ci_total": 33,
-    "scope": "Independent read-only cold-start passed; all ledger pending runs later succeeded. No native or empirical site validation."
+    "scope": "Independent read-only cold-start passed; all 33 source CI success. No native or empirical site validation."
   },
   "instruction": "Start with current canonical project scope, latest integration and exact pins. Do not treat historical counts as current. Preserve owner trailer and evidence class; do not merge review PRs.",
   "root_exact_source_pin_readback": {
-    "round": "R89",
+    "round": "R90",
     "pins": 29,
     "repos": 11,
-    "actual_model_ci": 52772934323,
-    "actual_aw_ci": 52773281661,
-    "actual_aw_tests": 1696,
+    "actual_model_ci": 52774483599,
+    "actual_aw_ci": 52774647516,
+    "actual_aw_tests": 1711,
     "prior_handoff_ci": [
-      52772243308,
-      52772243245
+      52773821460,
+      52773821549
     ]
   },
   "repository_inventory": {
-    "checked": "2026-12-30 ICT",
+    "checked": "2026-12-30 ICT R90 owner affiliation inventory",
     "public_research_repositories": 11,
     "archived": 0,
-    "read_push_available": 11
+    "read_push_available": 11,
+    "owner_visible": 11
   },
   "owner_site_designation": {
     "site_name_th": "สวนสาระธรรมวาสนาบารมี",
@@ -246,11 +247,12 @@
   },
   "model_intake_audit": {
     "repo": "KitvisetLabs/Kitviset-AI-App",
-    "commit": "8f7e552c4c38d088c1e7ed9a44d9710e817df400",
-    "path": "docs/model-registry/r89-publisher-intake-audit.json",
-    "blob": "88d118c2407f3d4026a4b53330db24d8db23b396",
-    "held_this_pass": 9,
-    "admitted": 0,
-    "api_refresh_unavailable": 5
+    "commit": "3c3c26c9af966c02a748fc4f3f1ff5a50ae501a5",
+    "path": "docs/model-registry/r90-publisher-intake-audit.json",
+    "blob": "3a6528975b0fcf5dd4cc51397c7566a21fc5982d",
+    "held_this_pass": 11,
+    "admitted": 1,
+    "api_refresh_unavailable": 5,
+    "visible_publisher_lists": 5
   }
 }
