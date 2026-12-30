@@ -1,0 +1,161 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "round": "R50",
+  "source": {
+    "authors": "OECD",
+    "publication": "OECD Survey on Drivers of Trust in Public Institutions 2026 Results",
+    "doi": "https://doi.org/10.1787/9eb63fec-en",
+    "chapter": "https://www.oecd.org/en/publications/oecd-survey-on-drivers-of-trust-in-public-institutions-2026-results_9eb63fec-en/full-report/socioeconomic-conditions-political-agency-and-trust_bb385ad9.html",
+    "table": "2.1",
+    "access": "2026-12-30",
+    "rights": "Aggregate published facts and original arithmetic only; license for microdata not assessed."
+  },
+  "concept": "CTX7-002; screened hypothesis, not evidence of cause",
+  "measure": "Rounded percent reporting 6–10 national government trust; unweighted OECD averages of weighted national averages",
+  "balanced_18": {
+    "years": [
+      2021,
+      2023,
+      2025
+    ],
+    "voice": {
+      "high": [
+        70,
+        71,
+        72
+      ],
+      "low": [
+        26,
+        23,
+        24
+      ],
+      "gap": [
+        44,
+        48,
+        48
+      ]
+    },
+    "participation_confidence": {
+      "high": [
+        55,
+        55,
+        58
+      ],
+      "low": [
+        33,
+        30,
+        31
+      ],
+      "gap": [
+        22,
+        25,
+        27
+      ]
+    },
+    "financial_concern": {
+      "less": [
+        53,
+        53,
+        54
+      ],
+      "more": [
+        35,
+        35,
+        36
+      ],
+      "gap": [
+        18,
+        18,
+        18
+      ]
+    },
+    "education": {
+      "high": [
+        49,
+        47,
+        51
+      ],
+      "low": [
+        39,
+        34,
+        35
+      ],
+      "gap": [
+        10,
+        13,
+        16
+      ]
+    },
+    "age": {
+      "young": [
+        37,
+        39,
+        42
+      ],
+      "older": [
+        47,
+        43,
+        44
+      ],
+      "gap_older_minus_young": [
+        10,
+        4,
+        2
+      ]
+    }
+  },
+  "overlapping_29_voice": {
+    "years": [
+      2023,
+      2025
+    ],
+    "high": [
+      70,
+      70
+    ],
+    "low": [
+      22,
+      22
+    ],
+    "gap": [
+      48,
+      48
+    ]
+  },
+  "all_wave_voice": {
+    "years": [
+      2021,
+      2023,
+      2025
+    ],
+    "high": [
+      68,
+      70,
+      69
+    ],
+    "low": [
+      25,
+      22,
+      22
+    ],
+    "gap": [
+      43,
+      48,
+      47
+    ]
+  },
+  "derived": {
+    "balanced_change_voice_pp": 4,
+    "balanced_change_financial_pp": 0,
+    "balanced_change_education_pp": 6,
+    "balanced_change_age_pp": -8,
+    "all_vs_overlap_2023_25_change_pp": [
+      -1,
+      0
+    ]
+  },
+  "actual_causal_effect": null,
+  "actual_KC_outcome": null,
+  "actual_Thailand_population": null,
+  "individual_transition": null
+}
