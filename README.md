@@ -175,3 +175,5 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 - [Screened v14 research direction](datasets/chatgpt-context-summary/research_directions_v14_manifest.json): 59 screened summaries, no raw conversation or training rights.
 
 - [R62 emissions and ambient quality evidence](research/LM-AIR-QUALITY-EMISSIONS-SCOPE-R62.md) — hypothetical mass and independent exposure scopes, screened CTX14-001.
+
+- [R62 integration evidence ledger](research/integration/CROSS_PROJECT_INTEGRATION_R62.md): 24 exact source pins across11 repositories,134 model refs,59 screened records,439 water packets; no actual authority or native inference.
