@@ -1,0 +1,47 @@
+{
+  "id": "LM-CLASSIFICATION-AND-EVIDENCE-R93",
+  "owner": "Kanutsanan Pongpanna",
+  "classification": "historical primary source and synthetic statistical method only",
+  "sources": [
+    {
+      "creator": "DDbDP contributors P.Enteux source TM3324",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3324.xml",
+      "license": "CC BY 3.0"
+    },
+    {
+      "creator": "KitvisetLabs QGR crosswalk R93",
+      "url": "https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/466d1ce89a2322103ea1bc15110074a01795a735/research_tracks/QGR-008_G_PHASE3_CRITERION_SENSITIVITY_SYNTHETIC_CONTROL_2026-12-30.md",
+      "scope": "review branch, synthetic ordinary artifact and null"
+    }
+  ],
+  "historical": {
+    "reported_document_face_amount": 1000,
+    "actual_funding": null,
+    "counterclaim": "disputed funding"
+  },
+  "synthetic": {
+    "criterion_thresholds": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "false_positive_rates": [
+      0.55,
+      0.2,
+      0.05,
+      0
+    ],
+    "sensitivity": [
+      0.95,
+      0.8,
+      0.45,
+      0
+    ],
+    "actual_entity": null
+  },
+  "rule": "A reported document or classification signal is not validated endpoint; threshold controls change decisions not source identity.",
+  "actual_funding": null,
+  "actual_spirit_detection": null,
+  "next": "independent documentary outcome and held-out calibration."
+}
