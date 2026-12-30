@@ -444,3 +444,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R180 parallel property claims and temple allowance](LM-HIST-REL-R180.md): repeated20 not60; jointly requested one oil metretes annually, receipt unknown.
 
 - [R181 linked administrative oil ration](LM-HIST-REL-R181.md): prior report6+6 choes, 2+2 metretes substitute sesame3, actual recipient receipt absent.
+
+- [R182 actual linked oil acknowledgements](LM-HIST-REL-R182.md): documented 2 of authorized3, linked onward2 not4, reported missing1, corrected value43 vs42+4 obols.
