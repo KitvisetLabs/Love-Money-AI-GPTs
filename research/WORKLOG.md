@@ -88,3 +88,5 @@ undefined
 - [R133 P.Dion contract/receipt scope](LM-HIST-REL-R133.md): conditional clauses vs actual payments and cult dating.
 
 - [R134 P.Dion contract/receipt candidate](LM-HIST-REL-R134.md): principal/interest linkage and carryforward scope.
+
+- [R135 receipt candidate restoration scope](LM-HIST-REL-R135.md): second archival linkage, proxy and carry-forward.

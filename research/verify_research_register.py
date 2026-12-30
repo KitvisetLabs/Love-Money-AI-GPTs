@@ -3071,6 +3071,36 @@ def verify_r134():
     z=m["carry150"]; assert z["prior_loan_reference"] and z["interest_free_text"] and z["new_disbursement"] is None and z["actual_payment"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R134: grain principal/interest and strongly matching documentary contract/receipt candidate.")
+def verify_r135():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R135.json").read_text(encoding="utf-8")); m=p["model"]; a=m["contract"]; b=m["receipt"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert a["principal"]+a["interest"]==a["due"]==b["stated_amount"]==81
+    assert a["date_tokens"]==b["original_date_tokens"]==[14,11,6]
+    assert b["role_match_restored"] and b["amount_recto_restored"] and b["amount_verso_unclear"] and b["possible_editorial_dependence"] and b["independent_payment"] is None
+    assert m["carry"]["prior_transactions"] and m["carry"]["stated_grain"]==142 and m["carry"]["new_disbursement"] is None
+    assert m["proxy"]["stated_amount"]==45 and m["proxy"]["recto_verso_repeat"] and m["proxy"]["spouse_acts_on_behalf"] and m["proxy"]["other_scribe"] and m["proxy"]["actual_payment"] is None
+    z=m["fraction"]; assert sum(map(F,z["quantity_parts"]))==F(z["quantity"])==F(100,3)
+    assert z["conditional_base"]*(1+F(z["additional_fraction"]))==z["conditional_unit_price"]==3000 and z["actual_default"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R135: restoration-limited receipt linkage, proxy and carry-forward scope.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -3204,3 +3234,4 @@ if __name__=="__main__":
     verify_r132()
     verify_r133()
     verify_r134()
+    verify_r135()
