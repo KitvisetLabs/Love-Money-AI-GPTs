@@ -4916,6 +4916,34 @@ def verify_r195():
     assert len(p["lane_status"])==8 and all(r["actual_independent_settlement"] is None for r in p["rows"])
     print("R195: petition claims versus actual documented loan principal receipt, repayment unknown")
 
+def verify_r196():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R196.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    groups=m["groups"]; assert len(groups)==m["normalizedDateOfficerGroups"]==4 and sum(len(r["ids"]) for r in groups)==m["recordCount"]==7 and len({i for r in groups for i in r["ids"]})==7
+    assert groups[2]["day"]-groups[1]["day"]==m["conditionalDayGap"]==3 and groups[2]["year"]==groups[1]["year"]==9 and groups[2]["month"]==groups[1]["month"]=="Tybi"
+    for a,b in m["exactEditionBodyMatchPairs"]:
+        get=lambda s: " ".join(re.search(r'<ab>([\s\S]*?)</ab>',documents[s]).group(1).split()); assert get(a)==get(b)
+    assert m["actualUniqueTransactions"] is None and m["actualRepayment"] is None and all(r["registered"] and r["actualMonetaryAmount"] is None and r["actual_independent_settlement"] is None for r in p["rows"]) and len(p["lane_status"])==8
+    print("R196: seven registration endorsements, four date/officer groups, actual transaction count unknown")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -5110,3 +5138,4 @@ if __name__=="__main__":
     verify_r193()
     verify_r194()
     verify_r195()
+    verify_r196()
