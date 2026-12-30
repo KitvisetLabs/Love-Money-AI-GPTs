@@ -1,0 +1,42 @@
+{
+  "id": "LM-RECORD-GRANULARITY-AND-QUANTITY-R90",
+  "owner": "Kanutsanan Pongpanna",
+  "classification": "original historical source scope and synthetic comparator; no private conversation",
+  "sources": [
+    {
+      "creator": "DDbDP contributors, P.Enteux.34 (1931)",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3309.xml",
+      "license": "CC BY 3.0",
+      "blob": "458b5b326023826977ba41b00079fe3c0637363d"
+    },
+    {
+      "creator": "Dingchen Li et al. (2026)",
+      "url": "https://doi.org/10.1038/s41545-026-00680-6",
+      "license": "accepted manuscript; exact reuse terms not verified; selected facts only"
+    }
+  ],
+  "historical": {
+    "units_6": 6,
+    "units_5": 8,
+    "conditional_volume": 76,
+    "naive_jar_value": 196,
+    "conditional_proportional_value": "532/3",
+    "actual_award": null
+  },
+  "fog": {
+    "rows": 194,
+    "curve_labels": 11,
+    "scope": "curve-level; repeated records not independent evidence",
+    "actual_model_run": null
+  },
+  "synthetic": {
+    "group_A": 3,
+    "group_B": 1,
+    "record_count": 4,
+    "group_count": 2,
+    "naive_independent_count": 4,
+    "actual_independent_count": null
+  },
+  "rule": "Unit/granularity must be explicit before aggregation or model confidence; no actual payment or harvested water.",
+  "next": "Independent endpoint and grouped held-out evidence."
+}

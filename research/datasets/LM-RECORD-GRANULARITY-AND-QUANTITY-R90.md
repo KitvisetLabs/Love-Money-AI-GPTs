@@ -1,0 +1,3 @@
+# R90 granularity and aggregation
+
+Research-owner: Kanutsanan Pongpanna. [DDbDP TM3309](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3309.xml), CC BY 3.0, distinct jar capacities: six six-chous and eight five-chous =76 chous; conditional value 532/3 vs naïve196, no award. [Li et al. 2026](https://doi.org/10.1038/s41545-026-00680-6), accepted version; 194 records over 11 curve-level labels, not independent observations. Scope comparison only; no underlying model, empirical endpoint, or private text. [Fixture](LM-RECORD-GRANULARITY-AND-QUANTITY-R90.json), [coverage](../../datasets/chatgpt-context-summary/coverage-audit-r90.json). Next compare independently documented endpoints and grouped held-out evidence.
