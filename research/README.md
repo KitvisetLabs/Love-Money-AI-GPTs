@@ -462,3 +462,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R189 water and temple account acknowledgment](LM-HIST-REL-R189.md): UPZ98/99/101 separate documentary endpoints, partial debt400 leaves960, water residual150, temple debt2195 and interest50 distinct.
 
 - [R190 grain/water acknowledgments and royal petition](LM-HIST-REL-R190.md): UPZ104/105/106 distinct monetary and royal authority scopes; outcomes unknown.
+
+- [R191 order, damaged parallel, and reported compliance/breach](LM-HIST-REL-R191.md): UPZ106–108 seven stages and actual transmission; petitioner reports bilingual posting and later breach, independent outcomes unknown.
