@@ -1,0 +1,56 @@
+{
+  "id": "LM-EVENT-CONFOUNDING-STRATA-SCOPE-R65",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-30",
+  "evidence_class": "PUBLIC_METHOD_REFERENCE_AND_SYNTHETIC_COUNTEREXAMPLE",
+  "dataset_record": "CTX2-009",
+  "dataset_commit": "9bf6cb1ef61845c4d476bd5fa68e71964a47beb1",
+  "source": {
+    "creator": "Miguel A. Hernán and James M. Robins (book 2020; April 2024 version)",
+    "title": "Causal Inference: What If",
+    "url": "https://www.hsph.harvard.edu/miguel-hernan/wp-content/uploads/sites/1268/2024/04/hernanrobins_WhatIf_26apr24.pdf#page=94",
+    "locator": "Chapter 7 confounding; public author page https://miguelhernan.org/whatifbook",
+    "rights": "Public author book available for reading; original counterexample, not copying book dataset, exact reuse rights unverified."
+  },
+  "synthetic": {
+    "strata": [
+      {
+        "label": "high_baseline",
+        "A": [
+          90,
+          100
+        ],
+        "B": [
+          19,
+          20
+        ]
+      },
+      {
+        "label": "low_baseline",
+        "A": [
+          1,
+          10
+        ],
+        "B": [
+          20,
+          100
+        ]
+      }
+    ],
+    "raw_A": [
+      91,
+      110
+    ],
+    "raw_B": [
+      39,
+      120
+    ],
+    "equal_stratum_mean_A": "1/2",
+    "equal_stratum_mean_B": "23/40",
+    "actual_assignment_mechanism": null,
+    "actual_causal_effect": null,
+    "actual_real_policy": null
+  },
+  "boundary": "Fictional counts; observed aggregate A exceeds B, both within-stratum A below B. Equal-stratum standardization is a chosen synthetic weighting, not a causal estimate without consistency, exchangeability and positivity. No real financial, political, social, spiritual or health intervention is established.",
+  "next": "Compare explicit event hypothesis against alternative conditioning, source/event types and independently collected outcomes; assess assumptions and falsification."
+}

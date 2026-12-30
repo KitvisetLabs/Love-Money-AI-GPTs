@@ -191,3 +191,7 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 
 ## R64 independently verifiable cross-project research
 [11-repo evidence map](research/integration/CROSS_PROJECT_INTEGRATION_R64.md) · [machine ledger](research/integration/cross_project_integration_r64.json) · 145 model refs, screened dataset59/14, 449 AW packets/1333 actual tests.
+
+## R65 — screened coverage and event-equation falsification
+- [Coverage audit](datasets/chatgpt-context-summary/coverage-audit-r65.json) — ten exact continuations, fourteen distinct conversations; fifteen outstanding cursors; no new distinct publishable record, 59/14 unchanged.
+- [Applied CTX2-009](research/datasets/LM-EVENT-CONFOUNDING-STRATA-SCOPE-R65.json) — Hernán and Robins [Causal Inference: What If](https://www.hsph.harvard.edu/miguel-hernan/wp-content/uploads/sites/1268/2024/04/hernanrobins_WhatIf_26apr24.pdf#page=94); original synthetic stratified reversal, not observed outcome or causal effect. [Reproduce](research/verify_event_confounding_strata_r65.py).
