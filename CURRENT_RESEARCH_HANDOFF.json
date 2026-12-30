@@ -1,6 +1,6 @@
 {
   "owner": "Kanutsanan Pongpanna",
-  "round": "R60",
+  "round": "R61",
   "date": "2026-12-30",
   "scope": "Latest exact source snapshot; no account export or execution approval",
   "canonical_direction_snapshot": {
@@ -99,39 +99,39 @@
     }
   ],
   "latest_integration": {
-    "commit": "8e1f8432ce620355d00ca452386ae8450238aed8",
-    "path": "research/integration/cross_project_integration_r60.json",
-    "blob": "c7000277a2942b11921849429811783f19ab7a22",
+    "commit": "6685d342f01ee80d41dcfefa84b638e88d9b9ba0",
+    "path": "research/integration/cross_project_integration_r61.json",
+    "blob": "d3a1b526a042313e857e1727494f919e65259583",
     "source_pins": 24,
     "repos": 11
   },
   "model_registries": [
     {
       "repo": "KitvisetLabs/Kitviset-AI-App",
-      "commit": "c4677e0d55d3c04edbefc56dc68eb85a79fa2c30",
+      "commit": "87a3e3b673e8764db37a88986c5ffa82e60ddfa3",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
-      "blob": "084e193f6db2c67da28b4592399bdbc0218a6b1c"
+      "blob": "9e574bada77e155d216be14178f213957abbf110"
     },
     {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "7d82f9b00a772b34aec1d9906bc45c06a8a6c597",
+      "commit": "660f09713308b6fc2e34ad63770e3bc12eabf08d",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
-      "blob": "084e193f6db2c67da28b4592399bdbc0218a6b1c"
+      "blob": "9e574bada77e155d216be14178f213957abbf110"
     }
   ],
   "model_counts": {
-    "models": 123,
-    "full": 123,
+    "models": 128,
+    "full": 128,
     "abbreviated_held": 0,
     "code": 12,
     "actual_native": false
   },
   "screened_dataset": {
-    "commit": "21d7a6dc8db280e85780d7b1d407bf8f6d90a392",
-    "path": "datasets/chatgpt-context-summary/research_directions_v12_manifest.json",
-    "blob": "2b045cafda13b4c0b0648f7d7045614f4d557ed6",
-    "combined": 57,
-    "releases": 12,
+    "commit": "84cc65569f6a1825c532890400f73a6d6f821def",
+    "path": "datasets/chatgpt-context-summary/research_directions_v13_manifest.json",
+    "blob": "e3fe147766634748aeafdcf1bd394d086e70cd12",
+    "combined": 58,
+    "releases": 13,
     "complete_account_export": false,
     "raw_publication": false,
     "training_rights": false
@@ -139,45 +139,43 @@
   "next": [
     {
       "project": "Love Money",
-      "research": "Continue screened direct searches and pagination; CTX3-004 duplicate held. Compare natural/synthetic material market and independently qualified civilian functions without overclaim."
+      "research": "New CTX13-001 generalized production scale; compare actual matched utilization, fixed cost, quality and received cash without buyer/financial disclosure. Continue source coverage."
     },
     {
-      "project": "Pangola and Water",
-      "research": "Historical sales vs cash, source grade and measured acceptance; direct full quality/energy evidence, actual lifecycle paid costs separate."
+      "project": "Water and Pangola",
+      "research": "Separate source uptake/quality/accepted service and paid lifecycle costs; historical CP mean vs individual acceptance and stock timing, field measurements still held."
+    },
+    {
+      "project": "Kit and LMH",
+      "research": "GTE row-ID metric and exact pointer source joined; independent exact rights and raw artifact bytes remain held, no real inference or authorization."
+    },
+    {
+      "project": "UQ",
+      "research": "Streamed full residual can be bounded computationally but conservative global forward bound not strict; seek localized mathematical certificate without relaxing gate."
     },
     {
       "project": "Model registry",
-      "research": "Monitor official NVIDIA/Qwen/DeepSeek/Wan/Alibaba exact metadata. No weights or execution."
-    },
-    {
-      "project": "UQ and Kit",
-      "research": "Selected receipt not full vector; maintain strict gate. GTE source shape controls passed, continue independent ID/metric comparator and exact upstream README; Thai BM25 external only."
-    },
-    {
-      "project": "Lokathibodi",
-      "research": "Verify current R145 source textual CI 52725406836 pending at ledger/hand-off observation; keep current readback and no metaphysical claim."
+      "research": "Continue official all-family metadata watch, exact source/terms. No model weights or deployment."
     }
   ],
   "independent_readback": {
-    "round": "R60",
+    "round": "R61",
     "pins": 24,
     "matched": 24,
-    "dataset_records": 57,
-    "registry_model_refs": 123,
-    "scope": "Independent exact file pins, unchanged 12 releases, material arithmetic, GTE shape and UQ subset limit, water gates; source LKL CI running at snapshot; no private access, runtime, weights or authority."
+    "dataset_records": 58,
+    "registry_model_refs": 128,
+    "scope": "Independent exact pins, all 13 screened releases (12 prior unchanged), new CTX13-001 privacy/schema, GTE metric and full-vector scope; water gates; no private data, weights or actual authority."
   },
   "instruction": "Start with current canonical project scope, latest integration and exact pins. Do not treat historical counts as current. Preserve owner trailer and evidence class; do not merge review PRs.",
   "root_exact_source_pin_readback": {
-    "round": "R60",
+    "round": "R61",
     "pins": 24,
     "repos": 11,
-    "actual_model_ci": 52724907383,
-    "actual_aw_ci": 52725363095,
-    "source_ci_pending": [
-      {
-        "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
-        "run": 52725406836
-      }
-    ]
+    "actual_model_ci": 52726464730,
+    "actual_aw_ci": 52727074825,
+    "prior_R60_ci_resolution": {
+      "run": 52725406836,
+      "conclusion": "success"
+    }
   }
 }
