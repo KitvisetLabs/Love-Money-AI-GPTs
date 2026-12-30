@@ -40,7 +40,7 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [R53 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R53.md) — 24 exact source pins and distinct evidence boundaries.
 - [R52 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R52.md) — 24 exact sources and direct corrected evidence.
 - [R52 comparative historical charter scope](research/LM-CHARTER-LEGITIMACY-R52.md) — CTX8-001, normative and receipt distinction.
-- [Current machine-readable handoff](CURRENT_RESEARCH_HANDOFF.json) — exact current R95 integration, model registry and screened dataset references; historical snapshot separately.
+- [Current machine-readable handoff](CURRENT_RESEARCH_HANDOFF.json) — exact current R96 integration, model registry and screened dataset references; historical snapshot separately.
 - [R51 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R51.md) — 24 exact pins and current research scope.
 - [Screened research dataset v8](datasets/chatgpt-context-summary/README.md) — 53 cumulative concepts, no full export.
 - [R51 trust gap uncertainty](research/LM-INSTITUTIONAL-TRUST-ROUNDING-R51.md) — matched countries, conditional display rounding, no causal claims.
@@ -56,7 +56,7 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 
 - [Public source-linked lexical retrieval benchmark R45](research/model-evaluation/RETRIEVAL_SCOPE_BASELINE_R45.md) — 8 source records, 12 fixed checks; compare actual retrieval models only after rights and runtime gates.
 
-- **[Current cross-project handoff for people and AI agents](CURRENT_RESEARCH_HANDOFF_2026-12-30.md)** — 11 verified directions, current model registry, screened dataset, [R95 cross-project evidence](research/integration/CROSS_PROJECT_INTEGRATION_R95.md) and reproducible next task. Earlier R02/R03 links below are historical.
+- **[Current cross-project handoff for people and AI agents](CURRENT_RESEARCH_HANDOFF_2026-12-30.md)** — 11 verified directions, current model registry, screened dataset, [R96 cross-project evidence](research/integration/CROSS_PROJECT_INTEGRATION_R96.md) and reproducible next task. Earlier R02/R03 links below are historical.
 
 - [Owner scope audit and research readiness](research/OWNER_SCOPE_AND_READINESS.md): read first, with original source locators and historical R02 baseline.
 
@@ -284,6 +284,7 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 
 - [R79 exact cross-project source handoff](research/integration/CROSS_PROJECT_INTEGRATION_R79.md)
 
+- [R96 exact cross-project evidence handoff](research/integration/CROSS_PROJECT_INTEGRATION_R96.md) — 40 independent exact pins across 11 repos, SCM unknown labels and optical uncertainty, AW1801 tests, 292 refs, 60 screened.
 - [R95 exact cross-project evidence handoff](research/integration/CROSS_PROJECT_INTEGRATION_R95.md) — 40 independent exact pins across 11 repos, SCM nuisance/optical timing, AW 1786 tests, 292 refs, 60 screened.
 - [R94 exact cross-project evidence handoff](research/integration/CROSS_PROJECT_INTEGRATION_R94.md) — 37 independent exact pins across 11 repos, SCM grouped shift and optical null, AW1771 tests, 292 refs, 60 screened.
 - [R93 exact cross-project evidence handoff](research/integration/CROSS_PROJECT_INTEGRATION_R93.md) — 35 exact independent pins, SCM criterion and sensitivity, AW1756 tests, 292 refs, 60 screened.
@@ -325,6 +326,7 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 
 - R92 [screened coverage](datasets/chatgpt-context-summary/coverage-audit-r92.json), [dependent records / SCM](research/datasets/LM-DEPENDENT-RECORDS-SCM-R92.md); 60/15 unchanged.
 
+- R96 [screened coverage](datasets/chatgpt-context-summary/coverage-audit-r96.json), [typed endpoint identity](research/datasets/LM-TYPED-ENDPOINT-IDENTITY-R96.json); 60/15 unchanged.
 - R95 [screened coverage](datasets/chatgpt-context-summary/coverage-audit-r95.json), [matched measurement](research/datasets/LM-MEASUREMENT-COMPARABILITY-R95.json); 60/15 unchanged.
 - R94 [screened coverage](datasets/chatgpt-context-summary/coverage-audit-r94.json), [eligible denominator](research/datasets/LM-ELIGIBLE-DENOMINATOR-R94.json); 60/15 unchanged.
 - R93 [screened coverage](datasets/chatgpt-context-summary/coverage-audit-r93.json), [classification / evidence](research/datasets/LM-CLASSIFICATION-AND-EVIDENCE-R93.md); 60/15 unchanged.
