@@ -3657,6 +3657,39 @@ def verify_r153():
     assert m["competingRequests"]["combined_obligation"] is None and m["competingRequests"]["actual_delivery"] is None and m["grainOrder"]["actual_delivery"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R153: fractional ledger deductions and alternative account scope.")
+def verify_r154():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R154.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["travelAccount"]; b=m["seedAndLandAccount"]
+    for k in ("route1","route2"):
+        r=a[k]; assert r["days"]*r["rate_drachmas_per_day"]==r["stated"]
+    assert a["route1"]["stated"]+a["route2"]["stated"]==a["conditional_combined"]==26 and a["actual_independent_payment"] is None
+    assert F(b["wheat"])==55+F(1,2)+F(1,8)+F(1,16)
+    assert F(b["wheat"])+b["barley"]+b["arakos"]==F(b["stated_sown"])==97+F(1,2)+F(1,8)+F(1,16)
+    assert F(b["stated_sown"])+F(b["restored_unsown"])==b["total"]==100
+    assert [F(v)-F(w) for v,w in zip(b["corrected_totals"],b["deleted_totals"])]==b["correction_differences"]==[12,12] and b["actual_independent_delivery"] is None
+    assert m["droughtLetter"]["actual_weather_measurement"] is None and m["droughtLetter"]["actual_allocation"] is None
+    assert m["mediationRecord"]["appearance_days"]==10 and m["mediationRecord"]["corrected_day"]==29 and m["mediationRecord"]["deleted_day"]==28 and m["mediationRecord"]["actual_settlement"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R154: transport expense and corrected agricultural accounting scope.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -3809,3 +3842,4 @@ if __name__=="__main__":
     verify_r151()
     verify_r152()
     verify_r153()
+    verify_r154()

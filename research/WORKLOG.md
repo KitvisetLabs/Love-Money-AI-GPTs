@@ -126,3 +126,5 @@ undefined
 - [R152 temple grain account correction](LM-HIST-REL-R152.md): 365⅛ corrected vs346⅛ deleted, oil/sesame units and resource roles.
 
 - [R153 fractional grain deductions and account routing](LM-HIST-REL-R153.md): exact two ledger reconciliations, repeated40/2000 not double.
+
+- [R154 transport and land account correction](LM-HIST-REL-R154.md): exact route costs26 conditional, seed/land scope100, two corrected totals+12.

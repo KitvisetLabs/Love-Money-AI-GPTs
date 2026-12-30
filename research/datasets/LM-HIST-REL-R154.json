@@ -1,0 +1,268 @@
+{
+  "packet": "LM-HIST-REL-R154",
+  "input": "462371e665569bfbe88e8208416e9accea387d17",
+  "sources": [
+    {
+      "id": "travelAccount",
+      "tm": 3227,
+      "creator": "DDbDP contributors; P.Lille 1 25 (1908); CdÉ94 (2019) pp355–379",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3227.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3227.xml",
+      "blob": "594fbcbd76e431e6824321e0fec2d9ef82395aea",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3227"
+    },
+    {
+      "id": "droughtLetter",
+      "tm": 3228,
+      "creator": "DDbDP contributors; P.Lille 1 26 (1908)",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3228.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3228.xml",
+      "blob": "0d39c0d628cb1f41291617f1aae64a1fbf2234bc",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3228"
+    },
+    {
+      "id": "mediationRecord",
+      "tm": 3230,
+      "creator": "DDbDP contributors; P.Lille 1 28 (1908); P.Jördens (2023) pp3–10",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3230.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3230.xml",
+      "blob": "09a90e162eb6b399598458fdccec249c0b91179c",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3230"
+    },
+    {
+      "id": "seedAndLandAccount",
+      "tm": 3232,
+      "creator": "DDbDP contributors; P.Lille 1 30 (1908)",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3232.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3232.xml",
+      "blob": "c0d628284a9e3f2e379f7e8ed7c5524a02c26a9b",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3232"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "travelAccount",
+      "tokens": [
+        "<num value=\"4\"><hi rend=\"supraline\">δ",
+        "ἡμερῶν <num value=\"5\"><hi rend=\"supraline\">ε",
+        "<num value=\"20\">κ",
+        "ἡμερῶν <num value=\"3\"><hi rend=\"supraline\">γ",
+        "<num value=\"6\">ϛ"
+      ]
+    },
+    {
+      "source": "droughtLetter",
+      "tokens": [
+        "μὴ βεβρέχθαι",
+        "ἡ κώμη ἔρημος",
+        "<num value=\"15\">ιε",
+        "χορηγίαν"
+      ]
+    },
+    {
+      "source": "mediationRecord",
+      "tokens": [
+        "ἐν ἡμέραις <num value=\"10\">ι",
+        "μεσίτην",
+        "<add place=\"inline\"><num value=\"29\">κθ</num></add>",
+        "<del rend=\"corrected\"><num value=\"28\">κη"
+      ]
+    },
+    {
+      "source": "seedAndLandAccount",
+      "tokens": [
+        "<num value=\"55\">νε",
+        "<num value=\"97\">ϙζ",
+        "<num value=\"1/16\"",
+        "<num value=\"100\">ρ",
+        "<num value=\"66\">ξϛ",
+        "<num value=\"254\">σ",
+        "<num value=\"98\">ϙη",
+        "<num value=\"286\">σ"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "travelAccount",
+      "id": "R154-1",
+      "scope": {
+        "route1": {
+          "days": 5,
+          "rate_drachmas_per_day": 4,
+          "stated": 20
+        },
+        "route2": {
+          "days": 3,
+          "rate_drachmas_per_day": 2,
+          "stated": 6
+        },
+        "conditional_combined": 26,
+        "actual_independent_payment": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "droughtLetter",
+      "id": "R154-2",
+      "scope": {
+        "reported_dry_land": true,
+        "reported_village_deserted": true,
+        "seed_year": 15,
+        "actual_weather_measurement": null,
+        "actual_allocation": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "mediationRecord",
+      "id": "R154-3",
+      "scope": {
+        "appearance_days": 10,
+        "corrected_day": 29,
+        "deleted_day": 28,
+        "actual_settlement": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "seedAndLandAccount",
+      "id": "R154-4",
+      "scope": {
+        "wheat": "891/16",
+        "barley": 4,
+        "arakos": 38,
+        "stated_sown": "1563/16",
+        "restored_unsown": "37/16",
+        "total": 100,
+        "corrected_totals": [
+          "533/2",
+          "597/2"
+        ],
+        "deleted_totals": [
+          "509/2",
+          "573/2"
+        ],
+        "correction_differences": [
+          12,
+          12
+        ],
+        "actual_independent_delivery": null
+      },
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "travelAccount": {
+      "route1": {
+        "days": 5,
+        "rate_drachmas_per_day": 4,
+        "stated": 20
+      },
+      "route2": {
+        "days": 3,
+        "rate_drachmas_per_day": 2,
+        "stated": 6
+      },
+      "conditional_combined": 26,
+      "actual_independent_payment": null
+    },
+    "droughtLetter": {
+      "reported_dry_land": true,
+      "reported_village_deserted": true,
+      "seed_year": 15,
+      "actual_weather_measurement": null,
+      "actual_allocation": null
+    },
+    "mediationRecord": {
+      "appearance_days": 10,
+      "corrected_day": 29,
+      "deleted_day": 28,
+      "actual_settlement": null
+    },
+    "seedAndLandAccount": {
+      "wheat": "891/16",
+      "barley": 4,
+      "arakos": 38,
+      "stated_sown": "1563/16",
+      "restored_unsown": "37/16",
+      "total": 100,
+      "corrected_totals": [
+        "533/2",
+        "597/2"
+      ],
+      "deleted_totals": [
+        "509/2",
+        "573/2"
+      ],
+      "correction_differences": [
+        12,
+        12
+      ],
+      "actual_independent_delivery": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare actual transport account payment, drought evidence, mediator settlement and corrected agricultural ledger physical plate."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Compare actual transport account payment, drought evidence, mediator settlement and corrected agricultural ledger physical plate."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Compare actual transport account payment, drought evidence, mediator settlement and corrected agricultural ledger physical plate."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Compare actual transport account payment, drought evidence, mediator settlement and corrected agricultural ledger physical plate."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Compare actual transport account payment, drought evidence, mediator settlement and corrected agricultural ledger physical plate."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Compare actual transport account payment, drought evidence, mediator settlement and corrected agricultural ledger physical plate."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Compare actual transport account payment, drought evidence, mediator settlement and corrected agricultural ledger physical plate."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Compare actual transport account payment, drought evidence, mediator settlement and corrected agricultural ledger physical plate."
+    }
+  ],
+  "limits": [
+    "Sown land composition internally reconciles, fraction and unsown restored; source unit not restated locally, no independent harvest or delivery.",
+    "Separate route costs not complete account. Drought is historical letter claim, not measured weather. Mediator/date not completed settlement.",
+    "LM028 event-specific; LM029 symbolic; LM027 held."
+  ]
+}

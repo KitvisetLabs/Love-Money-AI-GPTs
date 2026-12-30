@@ -1,0 +1,10 @@
+# R154 — Transport expense, drought letter and corrected land/seed account
+
+Four DDbDP primary records TEI CC BY 3.0, exact 39a766f1c269cda5046e4e59bcce16f5a5774abe; individual edition and locators.
+
+- [DDbDP contributors; P.Lille 1 25 (1908); CdÉ94 (2019) pp355–379, TM3227](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3227.xml): r23–24 five days (4 through8) ×4 drachmas/day=20; r31–32 three days (9 through11) ×2=6; conditional local combined26 distinct routes, not complete account or actual independent payment.
+- [DDbDP contributors; P.Lille 1 26 (1908), TM3228](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3228.xml): r2–8 reported uncultivated dry land and deserted village, seed year15 and royal allocation request; historical source claim, not measured rainfall or actual allocation.
+- [DDbDP contributors; P.Lille 1 28 (1908); P.Jördens (2023) pp3–10, TM3230](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3230.xml): ll8–16 mutual complaints, ten-day appearance and mediator; day29 corrects deleted28. No completed settlement or amount.
+- [DDbDP contributors; P.Lille 1 30 (1908), TM3232](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3232.xml): ll1–3 reported sown wheat55½+⅛+1/16, barley4, arakos38 =97½+⅛+1/16; restored unsown2¼+1/16 brings total100. Local source unit not restated; internally reconciled scope only. ll11 corrected totals266½ and298½ replace deleted254½ and286½ (each +12), no duplicate transfer or actual harvest.
+
+Historical environment, political economy, transportation and dispute governance: distinguish recorded accounting and reported scarcity from independent measurements/settlement. No religious evidence in these entries, retain prior separate temple and oath sources. Abhidhamma-inspired conditional alternatives/revision, LM028 event model, LM029 symbolic, LM027 hold. [Register](datasets/LM-HIST-REL-R154.json) all eight lanes; no current financial/ecological advice.
