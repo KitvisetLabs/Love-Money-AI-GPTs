@@ -25,6 +25,7 @@ Original project materials that the relevant rights holder is authorized to lice
 Third-party code, datasets, model weights, images, fonts, quotations, dependencies and other materials are not automatically relicensed; their original licenses and notices remain applicable. See [LICENSE](LICENSE) and [NOTICE](NOTICE). The repository's third-party inventory and provenance records must be checked before redistribution. Apache-2.0 does not grant rights to project trademarks.
 
 ## Research continuation / การส่งต่องาน
+- [Cross-project R49 integration](research/integration/CROSS_PROJECT_INTEGRATION_R49.md) — exact pinned evidence, cross-project scope controls, 61 model references and screened-only dataset.
 - [Thai BOT monetary scope R49](research/LM-BOT-MONETARY-SCOPE-R49.md) — exact period/vintage, broad versus base and scope-specific credit ratios.
 
 - [Monetary scope R48](research/LM-MONETARY-SCOPE-R48.md) — typed double-entry and settlement fixture; distributional channels separately sourced.
