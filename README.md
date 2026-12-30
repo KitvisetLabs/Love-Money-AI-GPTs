@@ -125,4 +125,4 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 
 ## Owner research continuity (30 Dec 2026)
 - [Cross-disciplinary directions and model intake](RESEARCH_CONTINUITY.md)
-- [Screened ChatGPT research dataset](datasets/chatgpt-context-summary/README.md) — 12 prior + 16 v2 + 8 v3 + 6 v4 + 5 v5 = 47 screened summaries, not full export.
+- [Screened ChatGPT research dataset](datasets/chatgpt-context-summary/README.md) — 12 prior + 16 v2 + 8 v3 + 6 v4 + 5 v5 + 3 v6 = 50 screened summaries, not full export.

@@ -35,3 +35,6 @@ The owner confirmed publication of screened research summaries only. [16 new rec
 
 ## Screened v5 supplement (30 Dec 2026)
 [5 more research summaries](research_directions_v5.jsonl), [manifest](research_directions_v5_manifest.json), [validator](verify_research_directions_v5.py). Total 47 records across five separate releases; prior four unchanged. This pass 10 search calls, 24 distinct conversation matches, 5 unconsumed cursors, 2 partial searches; 5 selected windows from 3 conversations all truncated. Counts overlap earlier passes. Screened direct visible owner statements only, omitted details not inferred. No private links, raw chats or automatic training rights.
+
+## Screened v6 supplement (30 Dec 2026)
+[3 additional screened research concepts](research_directions_v6.jsonl), [manifest](research_directions_v6_manifest.json), [validator](verify_research_directions_v6.py). Total 50 across six releases. Current pass 7 search calls, 8 unique returned conversations, 1 partial, 4 unconsumed cursors, 3 context windows in one conversation all truncated. Counts overlap prior passes. Research abstractions only; allegations and operational details held, no private links, raw chats or training rights.
