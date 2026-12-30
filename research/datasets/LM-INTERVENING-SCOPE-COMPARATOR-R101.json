@@ -1,0 +1,54 @@
+{
+  "id": "LM-R101-INTERVENING-SCOPE-COMPARATOR",
+  "owner": "Kanutsanan Pongpanna",
+  "sources": [
+    {
+      "creator": "DDbDP contributors P.Enteux.A (1931), TM3388",
+      "primary": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3388.xml",
+      "blob": "877915a4d0bf12555a89d39311a6e5fd79619666",
+      "license": "CC BY 3.0",
+      "reference": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/369138c9ce4ad99c4361659ed9a768b9fc2def43/research/LM-HIST-REL-R178.md"
+    },
+    {
+      "creator": "Li et al.",
+      "primary": "https://doi.org/10.3390/buildings16173477",
+      "license": "CC BY",
+      "reference": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/99e28dcb0f6fbcda4f2818f8e044e9c3aafd4224/docs/aw_m03eh_li_mof_cycle_denominator.json"
+    },
+    {
+      "creator": "KitvisetLabs QGR",
+      "primary": "https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/994720192fb0f052e43a632aead64a443490c2eb/research_tracks/QGR-008_G_PHASE11_SCM2_CALIBRATED_TIME_VS_ARBITRARY_RESCALE_2026-12-30.md",
+      "scope": "synthetic timestamp condition"
+    }
+  ],
+  "historical": {
+    "promised": 88,
+    "reported_measured": 35,
+    "intervening_order": 65,
+    "conditional_requested": 53,
+    "conditional_other_order_remainder": 30,
+    "verified_delivery": null
+  },
+  "aw": {
+    "modeled_module_cycles_48h": [
+      8,
+      9
+    ],
+    "conditional_per_module_per_day": [
+      4,
+      4.5
+    ],
+    "reported_table_cycles_day": [
+      8,
+      9
+    ],
+    "verified_field_cycles": null
+  },
+  "scm": {
+    "arbitrary_rescale76_s": 0.23750526315789466,
+    "independently_stipulated_time_s": 0.00001,
+    "actual_source": null
+  },
+  "method": "Alternative denominator/quantity/time base is valid only in matching event/system observational scope. A plausible numeric reconciliation does not establish independent delivery, field cycle or identity.",
+  "accepted_real_outcome": null
+}
