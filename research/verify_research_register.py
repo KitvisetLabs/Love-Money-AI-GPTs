@@ -3011,6 +3011,37 @@ def verify_r132():
     assert m["advance"]["amount"]==300 and m["advance"]["no_claim_statement"] and m["advance"]["actual_settlement"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R132: principal identity, installment schedule difference and literal/annotation mismatch.")
+def verify_r133():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R133.json").read_text(encoding="utf-8")); m=p["model"]; a=m["loan20"]; b=m["loan24"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert a["interest_free_text"] and b["interest_free_text"] and a["royal_cult_preamble"] and b["royal_cult_preamble"]
+    assert a["grain_artabas"]*a["default_price_drachmas"]==a["all_quantity_scenario"]==60000
+    assert F(b["default_base"])*(1+F(b["additional_fraction"]))==b["conditional_price"]==4500
+    assert b["grain_artabas"]*b["conditional_price"]==b["all_quantity_scenario"]==108000
+    assert a["actual_default"] is None and b["actual_default"] is None
+    for k,n,v in [("receipt250",250,125),("receipt40",40,10),("receipt60",60,20)]:
+        r=m[k]; assert r["grain_artabas"]==n and r["conditional_penalty_bronze_talents"]==v and r["actual_penalty"] is None and r["same_loan_as_contracts"] is None
+    assert m["receipt40"]["royal_treasury_drachmas"]==100 and m["receipt60"]["royal_treasury_amount"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R133: grain contracts and receipt conditional clauses, no historical enforcement inference.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -3142,3 +3173,4 @@ if __name__=="__main__":
     verify_r130()
     verify_r131()
     verify_r132()
+    verify_r133()

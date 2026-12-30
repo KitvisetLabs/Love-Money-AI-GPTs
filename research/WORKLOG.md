@@ -84,3 +84,5 @@ undefined
 - [R131 loan acknowledgment and payment scope](LM-HIST-REL-R131.md): principal/interest, cancellation and copied receipt boundaries.
 
 - [R132 bank schedule/pledge scope](LM-HIST-REL-R132.md): principal vs schedule and numeral annotation mismatch.
+
+- [R133 P.Dion contract/receipt scope](LM-HIST-REL-R133.md): conditional clauses vs actual payments and cult dating.

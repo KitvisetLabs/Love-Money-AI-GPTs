@@ -1,0 +1,277 @@
+{
+  "packet": "LM-HIST-REL-R133",
+  "input": "8dcd035ce124e844d7444a55e2eec89086661330",
+  "sources": [
+    {
+      "id": "loan20",
+      "tm": 3105,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3105.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3105.xml",
+      "blob": "ca5fa7f4d07fdc27f3ceb53823661a6fbb7bc3b0",
+      "creator": "DDbDP contributors; P.Dion21 (1982); P.Rein.1 34 (1905)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3105"
+    },
+    {
+      "id": "loan24",
+      "tm": 3106,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3106.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3106.xml",
+      "blob": "9745d8361d37a487d3ffbdfaab4e9b3bc12412d8",
+      "creator": "DDbDP contributors; P.Dion22 (1982); P.Rein.1 10 (1905)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3106"
+    },
+    {
+      "id": "receipt250",
+      "tm": 3102,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3102.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3102.xml",
+      "blob": "e10630ad46c094fdee40fcfeb8a7a094ff5e1adb",
+      "creator": "DDbDP contributors; P.Dion28 (1982); P.Rein.1 12 (1905)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3102"
+    },
+    {
+      "id": "receipt40",
+      "tm": 3103,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3103.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3103.xml",
+      "blob": "a56436f2f4b8659c4a364ec20ebb94e6ff8ca5f5",
+      "creator": "DDbDP contributors; P.Dion29 (1982); P.Rein.1 13 (1905)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3103"
+    },
+    {
+      "id": "receipt60",
+      "tm": 3104,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3104.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3104.xml",
+      "blob": "6f535d90b934c195fb72bd82ac32bf6e596c4715",
+      "creator": "DDbDP contributors; P.Dion30 (1982); P.Rein.1 25 (1905)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3104"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "loan20",
+      "tokens": [
+        "ἱεροῦ πώλου Ἴσιδος",
+        "πυρὸν ἄτοκον",
+        "<num value=\"20\"/>",
+        "<num value=\"3000\"/>",
+        "ἐὰν δὲ μὴ ἀποδῷ"
+      ]
+    },
+    {
+      "source": "loan24",
+      "tokens": [
+        "ἄτοκον",
+        "<num value=\"24\"/>",
+        "<num value=\"3000\"/><num value=\"1/2\"/>",
+        "Ἴσιδος"
+      ]
+    },
+    {
+      "source": "receipt250",
+      "tokens": [
+        "<num value=\"250\">",
+        "<num value=\"125\">",
+        "ἐπίτιμον",
+        "ἀποχ<ex>ῆς"
+      ]
+    },
+    {
+      "source": "receipt40",
+      "tokens": [
+        "<num value=\"40\"/>",
+        "<num value=\"10\"/>",
+        "<num value=\"100\"/>",
+        "βασιλικὸν ἱερὰς"
+      ]
+    },
+    {
+      "source": "receipt60",
+      "tokens": [
+        "<num value=\"60\">ξ",
+        "<num value=\"20\">κ",
+        "βασιλικὸν ",
+        "<gap reason=\"lost\" quantity=\"8\""
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "loan20",
+      "id": "R133-1",
+      "scope": {
+        "scope": "loan_contract",
+        "grain_artabas": 20,
+        "interest_free_text": true,
+        "default_price_drachmas": 3000,
+        "all_quantity_scenario": 60000,
+        "actual_default": null,
+        "royal_cult_preamble": true
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "loan24",
+      "id": "R133-2",
+      "scope": {
+        "scope": "loan_contract",
+        "grain_artabas": 24,
+        "interest_free_text": true,
+        "default_base": 3000,
+        "additional_fraction": "1/2",
+        "conditional_price": 4500,
+        "all_quantity_scenario": 108000,
+        "actual_default": null,
+        "royal_cult_preamble": true
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "receipt250",
+      "id": "R133-3",
+      "scope": {
+        "scope": "receipt_claim",
+        "grain_artabas": 250,
+        "conditional_penalty_bronze_talents": 125,
+        "actual_penalty": null,
+        "same_loan_as_contracts": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "receipt40",
+      "id": "R133-4",
+      "scope": {
+        "scope": "receipt_claim",
+        "grain_artabas": 40,
+        "conditional_penalty_bronze_talents": 10,
+        "royal_treasury_drachmas": 100,
+        "actual_penalty": null,
+        "same_loan_as_contracts": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "receipt60",
+      "id": "R133-5",
+      "scope": {
+        "scope": "receipt_claim",
+        "grain_artabas": 60,
+        "conditional_penalty_bronze_talents": 20,
+        "royal_treasury_amount": null,
+        "actual_penalty": null,
+        "same_loan_as_contracts": null
+      },
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "loan20": {
+      "scope": "loan_contract",
+      "grain_artabas": 20,
+      "interest_free_text": true,
+      "default_price_drachmas": 3000,
+      "all_quantity_scenario": 60000,
+      "actual_default": null,
+      "royal_cult_preamble": true
+    },
+    "loan24": {
+      "scope": "loan_contract",
+      "grain_artabas": 24,
+      "interest_free_text": true,
+      "default_base": 3000,
+      "additional_fraction": "1/2",
+      "conditional_price": 4500,
+      "all_quantity_scenario": 108000,
+      "actual_default": null,
+      "royal_cult_preamble": true
+    },
+    "receipt250": {
+      "scope": "receipt_claim",
+      "grain_artabas": 250,
+      "conditional_penalty_bronze_talents": 125,
+      "actual_penalty": null,
+      "same_loan_as_contracts": null
+    },
+    "receipt40": {
+      "scope": "receipt_claim",
+      "grain_artabas": 40,
+      "conditional_penalty_bronze_talents": 10,
+      "royal_treasury_drachmas": 100,
+      "actual_penalty": null,
+      "same_loan_as_contracts": null
+    },
+    "receipt60": {
+      "scope": "receipt_claim",
+      "grain_artabas": 60,
+      "conditional_penalty_bronze_talents": 20,
+      "royal_treasury_amount": null,
+      "actual_penalty": null,
+      "same_loan_as_contracts": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare actual archive chronology, do not link on common name."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Royal cult dating formula and treasury clauses separate from enforcement."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Documentary family and guardian roles separate from lived identity."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Royal cult preamble is historical institution, no spiritual efficacy."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Keep grain vs money units and conditional defaults separate from transactions."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Retain damaged clauses and low-certainty expansions; LM027 hold."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "No prescription of penalty or spiritual control."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Locate linked original bond by exact date/amount and issuer."
+    }
+  ],
+  "limits": [
+    "Historical description only, not contemporary enforcement or financial advice. No common conversion between wheat, bronze and silver; LM028 event-specific, LM029 symbolic."
+  ]
+}
