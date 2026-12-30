@@ -1,6 +1,6 @@
 {
   "owner": "Kanutsanan Pongpanna",
-  "round": "R65",
+  "round": "R66",
   "date": "2026-12-30",
   "scope": "Latest exact source snapshot; no account export or execution approval",
   "canonical_direction_snapshot": {
@@ -99,29 +99,29 @@
     }
   ],
   "latest_integration": {
-    "commit": "b6769a15324171323fb6694a6b5b19edbf663234",
-    "path": "research/integration/cross_project_integration_r65.json",
-    "blob": "387db2d446fdabb42a11f14adcb82fdbc318e130",
+    "commit": "89127e1db148adb2ebccb2bd0e5c594abcd79e6a",
+    "path": "research/integration/cross_project_integration_r66.json",
+    "blob": "22706cf3df0c2ad3f183e720939c85c936945841",
     "source_pins": 24,
     "repos": 11
   },
   "model_registries": [
     {
       "repo": "KitvisetLabs/Kitviset-AI-App",
-      "commit": "e42268b5eacca6b4561ac41e2f4605ec852946b4",
+      "commit": "19ad831de72420ae2b239eb11b2e9ed833a84971",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
-      "blob": "34130f55a97ec78a52a604c5b1aeff5a2af31255"
+      "blob": "fc9d2c89b4e8b914098fe61b5157731ac12982d1"
     },
     {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "9fd5e9c7a00d99977facb66204dbfe16a29c2870",
+      "commit": "b3e6442440e9d037f1b35859e1685ac524431315",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
-      "blob": "34130f55a97ec78a52a604c5b1aeff5a2af31255"
+      "blob": "fc9d2c89b4e8b914098fe61b5157731ac12982d1"
     }
   ],
   "model_counts": {
-    "models": 150,
-    "full": 150,
+    "models": 156,
+    "full": 156,
     "abbreviated_held": 0,
     "code": 12,
     "actual_native": false
@@ -136,9 +136,9 @@
     "raw_publication": false,
     "training_rights": false,
     "coverage_audit": {
-      "commit": "1e10f70979010078f3612695bfe82d51438a7605",
-      "path": "datasets/chatgpt-context-summary/coverage-audit-r65.json",
-      "blob": "f3829a18d192fc7fa676af3b53796e87706840b3",
+      "commit": "db03faad0b3dc45c1c73e62c706e68a87dca4a3d",
+      "path": "datasets/chatgpt-context-summary/coverage-audit-r66.json",
+      "blob": "7e585d39500abdf23be0689f152ffcc554d1452d",
       "new_records": 0,
       "unconsumed_cursors": 15
     }
@@ -146,51 +146,52 @@
   "next": [
     {
       "project": "Love Money",
-      "research": "Continue fifteen outstanding screened cursors; CTX2-009 distinguish causal hypothesis from observed aggregation and conditioning, source/event types and held-out evidence."
+      "research": "Continue outstanding screened cursors and partial query; CTX2-010 same-data computation vs independent evidence, data provenance."
     },
     {
       "project": "Water and Pangola",
-      "research": "Machine dispatch operating-window joint-hours/control under public coarse regional inputs, no weather-station project; independent water quality/cost, Guan area and Abadam paired data. Pangola DLD direct historical Table6 cost components and grade labels, not current rates, feeding or safety."
+      "research": "AW pre-register six public representative day samples, threshold/time convention sensitivity, no weather station or accepted operation; PG historical cost and grade denominator, estimated formula vs observed, no feed/current price."
     },
     {
       "project": "UQ",
-      "research": "Predecode/residual width guards, next comparison/gcd workspace bounds independently, no physical cap or hardware."
+      "research": "Euclidean width/iteration separate; next integrate exact guard without loosening certificate, no internal workspace/hardware."
     },
     {
       "project": "Kit and LMH",
-      "research": "Signed exact cosine intervals and accumulation scope; local two-connection snapshot/generation tests, no model, global authority or funds."
+      "research": "FP16 emulated accumulation order error; separate rounding/normalization and model evaluation. Local generation co-rollback vs external monotonic expectation, no global/auth."
     },
     {
       "project": "Lokathibodi",
-      "research": "T6 42 onward after object/predominance signatures, distinct relation frames and no omissions inferred zero."
+      "research": "T6 66 onward kamma/resultant, explicit relation signature, no missing inferred."
     },
     {
       "project": "Model registry",
-      "research": "Continue official model heads exact metadata, NVIDIA Parakeet/Canary ASR candidate variants, exact rights and locale; no weights or inference."
+      "research": "Continue exact publisher variants, source-specific rights and locale. No weights, voice data or inference."
     }
   ],
   "independent_readback": {
-    "round": "R65",
+    "round": "R66",
     "pins": 24,
     "matched": 24,
     "dataset_records": 59,
-    "registry_model_refs": 150,
-    "scope": "14 JSONLs/v14 manifest unchanged; exact 24/24; water accepted null, numerical gates and confounding counterexample synthetic; no private access or native proof."
+    "registry_model_refs": 156,
+    "scope": "14 JSONLs/v14 manifest unchanged; AW public one-day label arrays independently recomputed,7/24 and0/24 neither actual operation; no private access or native proof."
   },
   "instruction": "Start with current canonical project scope, latest integration and exact pins. Do not treat historical counts as current. Preserve owner trailer and evidence class; do not merge review PRs.",
   "root_exact_source_pin_readback": {
-    "round": "R65",
+    "round": "R66",
     "pins": 24,
     "repos": 11,
-    "actual_model_ci": 52732948168,
-    "actual_aw_ci": 52733180015,
-    "actual_aw_tests": 1348,
+    "actual_model_ci": 52734490031,
+    "actual_aw_ci": 52734769364,
+    "actual_aw_tests": 1363,
     "prior_handoff_runs": [
-      52732317571,
-      52732317577
+      52733838469,
+      52733838401
     ],
-    "prior_lkl_ci": 52731903486,
-    "current_lkl_ci": 52733311208
+    "archive_day": "2025-04-15 UTC",
+    "archive_era5_joint": 7,
+    "archive_power_joint": 0
   },
   "repository_inventory": {
     "checked": "2026-12-30 ICT",
