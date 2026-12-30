@@ -107,3 +107,4 @@ jobs:
       - run: python research/verify_regional_net_demand_r59.py
       - run: python research/integration/verify_cross_project_integration_r59.py
       - run: python research/verify_material_capacity_r60.py
+      - run: python research/integration/verify_cross_project_integration_r60.py
