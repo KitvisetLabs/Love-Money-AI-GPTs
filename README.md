@@ -149,3 +149,5 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 - [Screened ChatGPT research dataset](datasets/chatgpt-context-summary/README.md) — 12 prior + 16 v2 + 8 v3 + 6 v4 + 5 v5 + 3 v6 + 2 v7 + 1 v8 + 1 v9 + 1 v10 + 1 v11 = 56 screened summaries, not full export.
 
 - [Screened v12 research direction](datasets/chatgpt-context-summary/research_directions_v12_manifest.json): 57 cumulative; incomplete account coverage, no raw chats or automatic training rights.
+
+- [R57 institutional capacity evidence scope](research/LM-INSTITUTIONAL-CAPACITY-R57.md): formal, spending, perception and service separated; synthetic control only.

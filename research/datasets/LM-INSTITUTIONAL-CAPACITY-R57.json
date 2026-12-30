@@ -1,0 +1,65 @@
+{
+  "id": "LM-INSTITUTIONAL-CAPACITY-R57",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-30",
+  "evidence_class": "SOURCE_METHOD_PLUS_SYNTHETIC_CONTROL",
+  "dataset_record": "CTX12-001",
+  "dataset_commit": "21d7a6dc8db280e85780d7b1d407bf8f6d90a392",
+  "sources": [
+    {
+      "creator": "PEFA Secretariat",
+      "title": "PEFA 2016 Framework for the assessment of public financial management",
+      "url": "https://www.pefa.org/sites/default/files/news/files/PEFA-Framework_English.pdf#page=21",
+      "locator": "PI-1 and PI-2, pp14–16",
+      "rights": "Public primary methodology; reuse terms not established; independent facts and arithmetic only",
+      "finding": "PI-1 compares approved aggregate budget with completed fiscal year expenditure for budgetary central government over three years; PI-2 distinguishes category composition."
+    },
+    {
+      "creator": "World Bank WGI research team",
+      "title": "Government Effectiveness, 2025 methodology source table",
+      "url": "https://www.worldbank.org/content/dam/sites/govindicators/doc/GE-2025.pdf",
+      "locator": "page 1",
+      "rights": "Method reference only; third-party underlying data subject to separate terms",
+      "finding": "Perception signals combined at source-dimension level after rescaling, not observed fiscal transactions."
+    },
+    {
+      "creator": "World Bank WGI research team",
+      "title": "Usage Advisory",
+      "url": "https://www.worldbank.org/en/publication/worldwide-governance-indicators/usage-advisory",
+      "rights": "Public source, no data copied",
+      "finding": "Perceptions may lag implementation; 35 sources, not definitive hierarchy or credit decision metric."
+    }
+  ],
+  "synthetic": {
+    "approved_by_category": [
+      50,
+      50
+    ],
+    "outturn_A": [
+      50,
+      50
+    ],
+    "outturn_B": [
+      80,
+      20
+    ],
+    "aggregate_ratio_A": 1,
+    "aggregate_ratio_B": 1,
+    "composition_absolute_deviation_A": 0,
+    "composition_absolute_deviation_B": 0.6,
+    "three_year_aggregate_A": [
+      100,
+      100,
+      100
+    ],
+    "three_year_aggregate_B": [
+      100,
+      100,
+      100
+    ],
+    "actual_service_outcomes": null,
+    "actual_perception_index": null
+  },
+  "boundary": "Not a PEFA assessment: simplified two-category illustration, not full scope, classification or exceptions. Formal budget does not prove service delivery; perception is independent. No country or person ranking, political targeting, supernatural efficacy, causal claims or actual financial decision.",
+  "next": "For historical institutional studies, require comparable original approved and audited financial statements plus independent service outcomes; separate perception and lag, leave unknown when unavailable."
+}
