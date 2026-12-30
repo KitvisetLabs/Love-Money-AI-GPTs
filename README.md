@@ -25,6 +25,7 @@ Original project materials that the relevant rights holder is authorized to lice
 Third-party code, datasets, model weights, images, fonts, quotations, dependencies and other materials are not automatically relicensed; their original licenses and notices remain applicable. See [LICENSE](LICENSE) and [NOTICE](NOTICE). The repository's third-party inventory and provenance records must be checked before redistribution. Apache-2.0 does not grant rights to project trademarks.
 
 ## Research continuation / การส่งต่องาน
+- [R54 communication-layer evaluation](research/model-evaluation/LM-COMMUNICATION-LAYERS-R54.md) — original synthetic tradeoff and missing-evidence controls; CTX9-001.
 - [R53 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R53.md) — 24 exact source pins and distinct evidence boundaries.
 - [R52 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R52.md) — 24 exact sources and direct corrected evidence.
 - [R52 comparative historical charter scope](research/LM-CHARTER-LEGITIMACY-R52.md) — CTX8-001, normative and receipt distinction.
