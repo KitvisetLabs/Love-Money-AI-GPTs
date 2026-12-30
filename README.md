@@ -34,7 +34,7 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [R53 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R53.md) — 24 exact source pins and distinct evidence boundaries.
 - [R52 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R52.md) — 24 exact sources and direct corrected evidence.
 - [R52 comparative historical charter scope](research/LM-CHARTER-LEGITIMACY-R52.md) — CTX8-001, normative and receipt distinction.
-- [Current machine-readable handoff](CURRENT_RESEARCH_HANDOFF.json) — exact current R70 integration, model registry and screened dataset references; historical snapshot separately.
+- [Current machine-readable handoff](CURRENT_RESEARCH_HANDOFF.json) — exact current R71 integration, model registry and screened dataset references; historical snapshot separately.
 - [R51 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R51.md) — 24 exact pins and current research scope.
 - [Screened research dataset v8](datasets/chatgpt-context-summary/README.md) — 53 cumulative concepts, no full export.
 - [R51 trust gap uncertainty](research/LM-INSTITUTIONAL-TRUST-ROUNDING-R51.md) — matched countries, conditional display rounding, no causal claims.
@@ -50,7 +50,7 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 
 - [Public source-linked lexical retrieval benchmark R45](research/model-evaluation/RETRIEVAL_SCOPE_BASELINE_R45.md) — 8 source records, 12 fixed checks; compare actual retrieval models only after rights and runtime gates.
 
-- **[Current cross-project handoff for people and AI agents](CURRENT_RESEARCH_HANDOFF_2026-12-30.md)** — 11 verified directions, current model registry, screened dataset, [R70 cross-project evidence](research/integration/CROSS_PROJECT_INTEGRATION_R70.md) and reproducible next task. Earlier R02/R03 links below are historical.
+- **[Current cross-project handoff for people and AI agents](CURRENT_RESEARCH_HANDOFF_2026-12-30.md)** — 11 verified directions, current model registry, screened dataset, [R71 cross-project evidence](research/integration/CROSS_PROJECT_INTEGRATION_R71.md) and reproducible next task. Earlier R02/R03 links below are historical.
 
 - [Owner scope audit and research readiness](research/OWNER_SCOPE_AND_READINESS.md): read first, with original source locators and historical R02 baseline.
 
@@ -243,4 +243,5 @@ Independent verification 24/24; all source CI green after corrected model count 
 - [Applied CTX2-010](research/datasets/LM-UNCERTAINTY-SERIAL-DEPENDENCE-SCOPE-R71.json) — Zhang (2006) [primary](https://doi.org/10.1088/0026-1394/43/4/S15), same synthetic sample count/marginal variance but different mean variance; no actual uncertainty. [Reproduce](research/verify_uncertainty_serial_dependence_r71.py).
 
 ## R71 evidence map
+Independent verification 24/24; all source CI green after pending resolution.
 [11 repositories](research/integration/CROSS_PROJECT_INTEGRATION_R71.md) · [ledger](research/integration/cross_project_integration_r71.json) · model197, screened59/14, AW484/1438 actual tests.
