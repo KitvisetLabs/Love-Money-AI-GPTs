@@ -1,0 +1,39 @@
+{
+  "id": "LM-REPEATED-QUANTITY-AND-ACCEPTANCE-R80",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-30",
+  "evidence_class": "HISTORICAL_PRIMARY_SOURCE_AND_SYNTHETIC_EVENT_DEDUP",
+  "sources": [
+    {
+      "creator": "Historical primary loan record catalog, see R157",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/23fa925a4e6112c0e738bea4d1a59b778165650f/research/LM-HIST-REL-R157.md",
+      "scope": "Historical corrected amount confirmed exterior, not separate disbursement."
+    },
+    {
+      "creator": "TAS 8801-2012, label scope; PG synthetic payment event control",
+      "url": "https://nutrition.dld.go.th/images/Legal/standard/standard-hay56.pdf#page=8",
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "commit": "20a964f9aa0293807ecec1093c95c13dbbe4c721",
+      "path": "research/operations/PG_TAS8801_2012_PANGOLA_PAYMENT_EVENT_DEDUP_SCOPE_2026-12-30.md"
+    }
+  ],
+  "synthetic": {
+    "accepted_quantity": 90,
+    "events": [
+      {
+        "id": "a",
+        "quantity": 40
+      },
+      {
+        "id": "a",
+        "quantity": 40
+      }
+    ],
+    "conditional_unique_quantity": 40,
+    "naive_total": 80
+  },
+  "actual_payment": null,
+  "actual_authority": null,
+  "actual_safety": null,
+  "scope": "Event identity must distinguish repetition or corroboration from a distinct payment; official label is not settlement approval. Synthetic only, unrelated to ancient records' actual disbursement."
+}
