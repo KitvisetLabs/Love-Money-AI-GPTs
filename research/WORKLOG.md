@@ -60,3 +60,5 @@ undefined
 - [R119 Loan promise, release scope, missing source](LM-HIST-REL-R119.md): documentary amount and authorization scope.
 
 - [R120 Religious title, weighted loan and tax scope](LM-HIST-REL-R120.md): explicit documentary roles and same-unit arithmetic.
+
+- [R121 Council, inheritance and petition scope](LM-HIST-REL-R121.md): public/religious office, conditional amount and absent outcome.

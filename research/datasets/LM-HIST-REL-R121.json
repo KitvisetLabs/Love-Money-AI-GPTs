@@ -1,0 +1,200 @@
+{
+  "packet": "LM-HIST-REL-R121",
+  "input": "eb229b3026e5c04892bd43c0d4ebdcffcf56ad6e",
+  "sources": [
+    {
+      "id": "council",
+      "tm": 21823,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/21/21823.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/21/21823.xml",
+      "blob": "4534671ba8e9608582021dd68560ca321b722748",
+      "creator": "DDbDP contributors; Grenfell/Hunt P.Oxy. 12 1413 (1916)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/21823"
+    },
+    {
+      "id": "inheritance",
+      "tm": 22196,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/22/22196.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/22/22196.xml",
+      "blob": "78ffb7abd98d5be31b76e0c9ddec4ab35373db54",
+      "creator": "DDbDP contributors; Daniel P.Mich. 18 789 (1996)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/22196"
+    },
+    {
+      "id": "draft",
+      "tm": 14862,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/14/14862.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/14/14862.xml",
+      "blob": "faee46bdc8cea1dfa2333914b9cf794639a1ddd6",
+      "creator": "DDbDP contributors; BASP 29 (1992), SB 20 14313 (1997)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/14862"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "council",
+      "tokens": [
+        "στεπτικὸν ἔτι ὀφείλει",
+        "ἀρχιερεὺς",
+        "ὅταν γνωσθῇ ἡ ποσότης",
+        "ἄλλα δώδεκα <num value=\"12\"/> τάλαντα δοθήτω",
+        "χρυσοῦ στεφάνου",
+        "<choice><reg>πίστει</reg>"
+      ]
+    },
+    {
+      "source": "inheritance",
+      "tokens": [
+        "καὶ ἀτελῶν",
+        "ἀρχ<supplied reason=\"lost\">ιερα",
+        "Σαράπιδος",
+        "ἐπὶ σφραγίδων διαθήκης",
+        "τὰς προσόδους",
+        "ἄχρις οὗ γαμηθῶμεν",
+        "<num value=\"27\">κζ</num>",
+        "<lb n=\"30\"/><gap reason=\"lost\" extent=\"unknown\" unit=\"line\"/>"
+      ]
+    },
+    {
+      "source": "draft",
+      "tokens": [
+        "<choice><reg>ἱερέως</reg>",
+        "ἀπ<unclear>ολυσίμ</unclear>ου",
+        "δημοσίου γεωργοῦ",
+        "<num value=\"4\">δ</num>",
+        "<num value=\"7\">ζ</num>",
+        "ήν <space extent=\"unknown\" unit=\"character\"/>"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "council",
+      "id": "R121-1",
+      "scope": {
+        "date_range": "272-09-01 to 272-09-25",
+        "additional_talents": 12,
+        "previous_amount": null,
+        "total": null,
+        "decision_or_proposal": true,
+        "quantity_to_be_reported": null,
+        "transfer_confirmed": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "inheritance",
+      "id": "R121-2",
+      "scope": {
+        "date_scope": "after 190 CE per HGV",
+        "will_regnal_year": 27,
+        "marriage_condition": true,
+        "postmarriage_years": null,
+        "income_amount": null,
+        "actual_distribution": null,
+        "kin_and_priest_office_distinct": true
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "draft",
+      "id": "R121-3",
+      "scope": {
+        "date_scope": "after 47-05-29 per APIS",
+        "priest_and_public_farmer_roles": true,
+        "scope_exemption": null,
+        "allegation_complete": false,
+        "financial_amount": null,
+        "outcome": null
+      },
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "council": {
+      "date_range": "272-09-01 to 272-09-25",
+      "additional_talents": 12,
+      "previous_amount": null,
+      "total": null,
+      "decision_or_proposal": true,
+      "quantity_to_be_reported": null,
+      "transfer_confirmed": null
+    },
+    "inheritance": {
+      "date_scope": "after 190 CE per HGV",
+      "will_regnal_year": 27,
+      "marriage_condition": true,
+      "postmarriage_years": null,
+      "income_amount": null,
+      "actual_distribution": null,
+      "kin_and_priest_office_distinct": true
+    },
+    "draft": {
+      "date_scope": "after 47-05-29 per APIS",
+      "priest_and_public_farmer_roles": true,
+      "scope_exemption": null,
+      "allegation_complete": false,
+      "financial_amount": null,
+      "outcome": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Obtain exact linked council accounts or inheritance plate."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Separate appointment, oversight, spending and actual enforcement."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Trace kin/guardian roles without modern analogy assumption."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Religious public office and private capacity are distinct."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Additional amount does not establish total; term and scope absent."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Keep exact editions and source-relative date, LM027 held."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "No religious rank or supernatural efficacy inference."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Find independently linked transfer and complete petition."
+    }
+  ],
+  "limits": [
+    "Political office/temple affiliation descriptive only; no inference of faith, rank or efficacy. LM-028 event-specific; LM-029 symbolic. No current financial conclusions."
+  ]
+}

@@ -2641,6 +2641,32 @@ def verify_r120():
     assert e["amount"] is None and e["price_per_quantity"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R120: weight deduction, party role, on-demand loan and joint vs split tax.")
+def verify_r121():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R121.json").read_text(encoding="utf-8")); m=p["model"]; a=m["council"]; b=m["inheritance"]; c=m["draft"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert a["additional_talents"]==12 and a["decision_or_proposal"] and all(a[k] is None for k in ("previous_amount","total","quantity_to_be_reported","transfer_confirmed"))
+    assert b["will_regnal_year"]==27 and b["marriage_condition"] and b["kin_and_priest_office_distinct"] and all(b[k] is None for k in ("postmarriage_years","income_amount","actual_distribution"))
+    assert c["priest_and_public_farmer_roles"] and not c["allegation_complete"] and all(c[k] is None for k in ("scope_exemption","financial_amount","outcome"))
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R121: council additional appropriation, conditional inheritance and incomplete petition.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -2760,3 +2786,4 @@ if __name__=="__main__":
     verify_r117()
     verify_r119()
     verify_r120()
+    verify_r121()
