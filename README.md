@@ -288,3 +288,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - R81 [screened coverage audit](datasets/chatgpt-context-summary/coverage-audit-r81.json) and [revised rule/weighting scope](research/LM-REVISED-RULE-AND-WEIGHTING-R81.md): 60/15 unchanged; no raw histories, one current cursor.
 
 - R82 [screened coverage](datasets/chatgpt-context-summary/coverage-audit-r82.json) and [alternative instruction and replication](research/LM-ALTERNATIVE-INSTRUCTION-AND-REPLICATION-R82.md):60/15 unchanged, no raw history.
+
+- R83 [screened coverage](datasets/chatgpt-context-summary/coverage-audit-r83.json) and [receipt copies vs observation](research/LM-RECEIPT-COPY-AND-OBSERVED-SCOPE-R83.md), 60/15 unchanged.

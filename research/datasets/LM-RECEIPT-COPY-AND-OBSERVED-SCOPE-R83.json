@@ -1,0 +1,31 @@
+{
+  "id": "LM-RECEIPT-COPY-AND-OBSERVED-SCOPE-R83",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-30",
+  "evidence_class": "PRIMARY_HISTORICAL_AND_SYNTHETIC_EVENT_SCOPE",
+  "sources": [
+    {
+      "creator": "DDbDP contributors TM3263",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3263.xml",
+      "scope": "Copied receipt quantity cannot be treated as repeated independent settlement",
+      "license": "CC BY 3.0"
+    },
+    {
+      "creator": "Thai State Audit Office historical forage program analysis",
+      "url": "https://github.com/KitvisetLabs/Pangola-Grass/blob/8aa761004ae2d382b513de89e1b3e041b52bbd38/research/operations/PG_SAO2018_FORAGE_PROGRAM_REPORTED_OBSERVED_SCOPE_2026-12-30.md",
+      "scope": "Official report/observed scope and sampling denominator; historical all-forage, not Pangola market"
+    }
+  ],
+  "synthetic": {
+    "reported_quantity": 40,
+    "copy_count": 4,
+    "naive_sum": 160,
+    "unique_reported_quantity": 40,
+    "observed_endpoint": null,
+    "actual_payment": null
+  },
+  "actual_payment": null,
+  "actual_authority": null,
+  "actual_safety": null,
+  "scope": "Invented quantity; repeated source reports and observed independent fulfillment are distinct. No actual financial or agricultural outcome."
+}
