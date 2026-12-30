@@ -454,3 +454,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R185 same-sheet accounts and separate cash acknowledgment](LM-HIST-REL-R185.md): UPZ55 same manuscript, date15/30, margin68¼ vs80 role unknown, letter1320 separate.
 
 - [R186 loan collection and contingent refund](LM-HIST-REL-R186.md): valuation3½ twice not7; separate1000 cow and goose, no matched receipt.
+
+- [R187 documentary cash and scoped subtotals](LM-HIST-REL-R187.md): 3000−1400=1600 vs3100, 2800 matched conditional, 1485/1400 and3680/3480 discrepancies.
