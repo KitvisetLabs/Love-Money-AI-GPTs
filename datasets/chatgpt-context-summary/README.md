@@ -38,3 +38,6 @@ The owner confirmed publication of screened research summaries only. [16 new rec
 
 ## Screened v6 supplement (30 Dec 2026)
 [3 additional screened research concepts](research_directions_v6.jsonl), [manifest](research_directions_v6_manifest.json), [validator](verify_research_directions_v6.py). Total 50 across six releases. Current pass 7 search calls, 8 unique returned conversations, 1 partial, 4 unconsumed cursors, 3 context windows in one conversation all truncated. Counts overlap prior passes. Research abstractions only; allegations and operational details held, no private links, raw chats or training rights.
+
+## Screened v7 supplement (30 Dec 2026)
+[2 additional screened research concepts](research_directions_v7.jsonl), [manifest](research_directions_v7_manifest.json), [validator](verify_research_directions_v7.py). Total 52 across seven separate releases. Current pass 13 searches, 18 unique conversation matches, one partial, ten unconsumed cursors, two truncated windows in one conversation. Screened abstract research ideas only, no private or violent/operational details, allegations or raw chats, no automatic training rights.
