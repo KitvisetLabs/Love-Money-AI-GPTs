@@ -1,6 +1,6 @@
 {
   "owner": "Kanutsanan Pongpanna",
-  "round": "R52",
+  "round": "R53",
   "date": "2026-12-30",
   "scope": "Latest exact source snapshot; no account export or execution approval",
   "canonical_direction_snapshot": {
@@ -99,29 +99,29 @@
     }
   ],
   "latest_integration": {
-    "commit": "07ba65a6048a157b864b926722e91baecd4f6d76",
-    "path": "research/integration/cross_project_integration_r52.json",
-    "blob": "b6af29ccbe46f2c105a13921c05439aab2934e66",
+    "commit": "3fd3bdcdaed3d66e84fa7d4707c3c6190b5f2fc7",
+    "path": "research/integration/cross_project_integration_r53.json",
+    "blob": "4a5993d8bddbeec438a75cf60b03650290787421",
     "source_pins": 24,
     "repos": 11
   },
   "model_registries": [
     {
       "repo": "KitvisetLabs/Kitviset-AI-App",
-      "commit": "b78acca6b6b295406723ffbe9be0f135adb235db",
+      "commit": "261b516d178c213fbebef47cb5e5fa51b563a601",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
-      "blob": "b1862c9e7e0ef2fd1a1b686bca0d3405d6f68b30"
+      "blob": "1d5c574020db300697a9902b54d4b780ca8ce34c"
     },
     {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "589daa3f93aa36e9d8ebd5a7a646ee72bf669a4f",
+      "commit": "24aae32e2e6bb68812c0e83b1d732e9cdeaeab8e",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
-      "blob": "b1862c9e7e0ef2fd1a1b686bca0d3405d6f68b30"
+      "blob": "1d5c574020db300697a9902b54d4b780ca8ce34c"
     }
   ],
   "model_counts": {
-    "models": 75,
-    "full": 75,
+    "models": 79,
+    "full": 79,
     "abbreviated_held": 0,
     "code": 12,
     "actual_native": false
@@ -139,31 +139,35 @@
   "next": [
     {
       "project": "Love Money",
-      "research": "Find source-pinned historical receipt to distinguish recorded grant from actual collection; no universal motive or doctrinal ancestry."
+      "research": "Compare dated independent receipts and obligations while controlling document role, institution and actual settlement; further screened history only."
     },
     {
       "project": "Water",
-      "research": "Continue direct source table cross-check and matched intended-use yield/paid cost; correct prior conditions with exact citations."
+      "research": "Resolve heat/cooling cost numerator, real usable yield and sorbent saturation leakage under matched samples; no source cost extrapolation."
     },
     {
       "project": "Model registry",
-      "research": "Review exact terms of Qwen Max FP8 and other rights holds, distinguish metadata revisions from artifact content; no actual download or inference."
+      "research": "Review exact source licenses, artifact identity and speech/safety baselines; no weights or runtime without permission."
+    },
+    {
+      "project": "UQ and Kit",
+      "research": "Independently replicate paired exact output hashes and quote fulfillment controls; no actual native or business claims."
     }
   ],
   "independent_readback": {
-    "round": "R52",
+    "round": "R53",
     "pins": 24,
     "matched": 24,
     "dataset_records": 53,
-    "registry_model_refs": 75,
-    "scope": "read-only independent exact blob and structure check; no private history access, weights, native or execution; corrected TEC row inspected from pinned repo JSON, not source paper re-opened"
+    "registry_model_refs": 79,
+    "scope": "Independent read-only exact blob and structure check, all five water source JSON gates inspected, not source papers or CI rerun; no private access, weights, devices or execution."
   },
   "instruction": "Start with current canonical project scope, latest integration and exact pins. Do not treat historical counts as current. Preserve owner trailer and evidence class; do not merge review PRs.",
   "root_exact_source_pin_readback": {
-    "round": "R52",
+    "round": "R53",
     "pins": 24,
     "repos": 11,
-    "actual_model_ci": 52712633470,
-    "actual_aw_ci": 52712656111
+    "actual_model_ci": 52714052918,
+    "actual_aw_ci": 52714341846
   }
 }
