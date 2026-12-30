@@ -362,3 +362,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R139 duplicate order scope](LM-HIST-REL-R139.md): repeated amount and distinct administrative orders.
 
 - [R140 related order candidates](LM-HIST-REL-R140.md): same amount vs different date, incomplete linkage.
+
+- [R141 oath, price and guarantees](LM-HIST-REL-R141.md): 6 distinct source documents, conditional price/margin units and no realized transaction inference.

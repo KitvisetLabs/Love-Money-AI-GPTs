@@ -3258,6 +3258,36 @@ def verify_r140():
     assert m["order31"]["amount"]==60 and m["order31"]["authority_chain_text"] and m["order31"]["delivery"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R140: repeated order candidate gates and missing quantities.")
+def verify_r141():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R141.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["wheatLetter"]; b=m["cedarLetter"]
+    assert a["quantity_artabas"]*a["margin_obols_per_artaba"]==a["conditional_margin_obols"]==150
+    assert a["quantity_artabas"]*a["reported_price_drachmas_per_artaba"]==a["conditional_price_drachmas"]==150 and a["actual_cash"] is None and a["agreed_price"] is None
+    assert b["quantity_metretes_unclear"]*b["price_drachmas_per_metretes"]==b["conditional_product"]==16800 and b["linked_price_quantity"] is None and b["actual_cash"] is None
+    assert m["oath"]["royal_oath"] and m["oath"]["actual_collection"] is None and m["oath"]["quantity"] is None
+    assert m["saltGuarantee"]["nominal_drachmas"]==455 and m["guarantee"]["nominal_drachmas"]==200 and m["saltGuarantee"]["month"]!=m["guarantee"]["month"]
+    assert all(m[k]["independent_payment"] is None for k in ("saltGuarantee","guarantee")) and m["barleyLoan"]["actual_loan"] is None and m["barleyLoan"]["quantity"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R141: oath and fiscal guarantees, conditional price vs margin units.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -3397,3 +3427,4 @@ if __name__=="__main__":
     verify_r138()
     verify_r139()
     verify_r140()
+    verify_r141()
