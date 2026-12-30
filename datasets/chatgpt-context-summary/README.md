@@ -1,0 +1,25 @@
+# ChatGPT Available Context Research Dataset
+
+## Scope
+
+This directory contains a curated set of **12 Thai-language project and research summaries** derived from context available to the assistant. These are summaries, not verbatim transcripts, and are **not** a complete export of the user's ChatGPT account.
+
+## Files
+
+- `chatgpt_available_context_dataset.jsonl` — 12 JSON Lines records.
+- `chatgpt_available_context_dataset_manifest.json` — provenance, limitations, and publication scope.
+
+## Provenance and limitations
+
+- Created: 2026-12-30.
+- The assistant does not have direct access to every conversation in the user's ChatGPT account.
+- Dates are included only where available; many records are undated summaries.
+- Raw conversations, direct identifiers, credentials, and exact location details are excluded.
+- This dataset is distinct from the existing `datasets/drive-import/` corpus and must not be silently merged with it.
+- Treat the records as user-context summaries, not verified scientific findings or source documents.
+
+## Privacy and permissions
+
+The user explicitly authorized publication of this 12-record summarized dataset in this public repository on 2026-12-30. This authorization applies to this prepared summary dataset only; it does not authorize publication of a full account export or other private source material.
+
+**No license is assigned.** Public visibility does not grant permission for further redistribution, commercial reuse, or model training. Obtain separate rights-holder permission before those uses. Do not infer rights to any third-party materials referenced by the summaries.
