@@ -1,0 +1,51 @@
+{
+  "id": "LM-R97-REPEAT-AND-DENOMINATOR-SCOPE",
+  "owner": "Kanutsanan Pongpanna",
+  "sources": [
+    {
+      "creator": "DDbDP contributors P.Enteux.72 TM3347",
+      "primary": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3347.xml",
+      "license": "CC BY 3.0",
+      "research_commit": "733129c8ff407fae4660cacd8a4cebefdef3acb9"
+    },
+    {
+      "creator": "Cattani, Cattani & Magrini 2023",
+      "primary": "https://doi.org/10.3390/app13053094",
+      "research_commit": "3cefa89b146bc9896a6de8e60a37109a969c3b9a",
+      "scope": "Measured ten-day pooled ratio not same as unweighted daily mean"
+    },
+    {
+      "creator": "KitvisetLabs QGR R97",
+      "primary": "https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/151cfbbffe7669908815b7451a1cab1bf01f13da/research_tracks/QGR-008_G_PHASE7_SCM2_THIRD_ORDINARY_CANDIDATE_AMBIGUITY_2026-12-30.md",
+      "source_scope": "Stipulated pair separation does not identify source",
+      "underlying": [
+        "https://docs.baslerweb.com/electronic-shutter-types",
+        "https://www.emva.org/wp-content/uploads/EMVA1288Linear_4.0Release.pdf"
+      ]
+    }
+  ],
+  "historic_repeated_request": {
+    "naive": 400,
+    "typed_unique": 200,
+    "actual_paid": null
+  },
+  "water": {
+    "pooled_sec": 0.5894020766201218,
+    "actual_year_l": null
+  },
+  "scm": {
+    "pair_separated": true,
+    "third_overlap": true,
+    "actual_source": null
+  },
+  "synthetic_counterexample": {
+    "independent_request_ids": [
+      "request1",
+      "request2"
+    ],
+    "each_amount": 200,
+    "sum": 400
+  },
+  "accepted_real_outcome": null,
+  "scope": "Original arithmetic and typed endpoint rules, not actual transaction, field water delivery or sensing."
+}

@@ -1,0 +1,4 @@
+# R97 — repeated event and denominator scope
+Research-owner: Kanutsanan Pongpanna
+
+[DDbDP TM3347](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3347.xml), CC BY3: same request200 repeated not400; independent stipulated requests could sum400; actual payment unknown. [Cattani et al. 2023](https://doi.org/10.3390/app13053094) observed pooled SEC 8231/13965, mean daily SEC different. [QGR R97 third ordinary candidate](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/151cfbbffe7669908815b7451a1cab1bf01f13da/research_tracks/QGR-008_G_PHASE7_SCM2_THIRD_ORDINARY_CANDIDATE_AMBIGUITY_2026-12-30.md) pair separation insufficient. [Record](LM-REPEAT-AND-DENOMINATOR-SCOPE-R97.json), actual host JS arithmetic, evidence endpoints null. Next independently validate event identity and matched service denominator, no present authority.
