@@ -25,6 +25,7 @@ Original project materials that the relevant rights holder is authorized to lice
 Third-party code, datasets, model weights, images, fonts, quotations, dependencies and other materials are not automatically relicensed; their original licenses and notices remain applicable. See [LICENSE](LICENSE) and [NOTICE](NOTICE). The repository's third-party inventory and provenance records must be checked before redistribution. Apache-2.0 does not grant rights to project trademarks.
 
 ## Research continuation / การส่งต่องาน
+- [R51 trust gap uncertainty](research/LM-INSTITUTIONAL-TRUST-ROUNDING-R51.md) — matched countries, conditional display rounding, no causal claims.
 - [R50 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R50.md) — 24 immutable pins, research scope and counterexamples; current handoff.
 - [R50 institutional trust matched-country scope](research/LM-INSTITUTIONAL-TRUST-R50.md) — CTX7-002 linked, OECD table, counterexamples, no causal attribution.
 - [Screened research dataset v7](datasets/chatgpt-context-summary/README.md) — 52 cumulative records; scope incomplete, no raw chats or training rights.

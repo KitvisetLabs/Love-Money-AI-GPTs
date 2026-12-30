@@ -1,0 +1,120 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "round": "R51",
+  "source": {
+    "authors": "OECD",
+    "publication": "OECD Survey on Drivers of Trust in Public Institutions 2026 Results",
+    "doi": "https://doi.org/10.1787/9eb63fec-en",
+    "chapter": "https://www.oecd.org/en/publications/oecd-survey-on-drivers-of-trust-in-public-institutions-2026-results_9eb63fec-en/full-report/socioeconomic-conditions-political-agency-and-trust_bb385ad9.html",
+    "table": "2.1",
+    "access": "2026-12-30",
+    "rights": "Aggregate published facts and original arithmetic only; license for microdata not assessed."
+  },
+  "input_pin": {
+    "commit": "181f50a5818050be5284878132c6d2e799f22984",
+    "path": "research/datasets/LM-INSTITUTIONAL-TRUST-R50.json",
+    "blob": "be89ec72f457484fa2b652fa44b256df94b32dd0"
+  },
+  "assumption": "Each displayed subgroup percentage nearest integer independently within ±0.5pp, conservative closed endpoints; not confirmed exact OECD rounding or sampling CI.",
+  "rows": [
+    {
+      "measure": "voice",
+      "scope": "balanced18 2021-2025",
+      "first": 44,
+      "last": 48,
+      "display_change": 4,
+      "conditional_rounding_change_interval": [
+        2,
+        6
+      ],
+      "sign": "positive"
+    },
+    {
+      "measure": "participation_confidence",
+      "scope": "balanced18 2021-2025",
+      "first": 22,
+      "last": 27,
+      "display_change": 5,
+      "conditional_rounding_change_interval": [
+        3,
+        7
+      ],
+      "sign": "positive"
+    },
+    {
+      "measure": "financial_concern",
+      "scope": "balanced18 2021-2025",
+      "first": 18,
+      "last": 18,
+      "display_change": 0,
+      "conditional_rounding_change_interval": [
+        -2,
+        2
+      ],
+      "sign": "indeterminate"
+    },
+    {
+      "measure": "education",
+      "scope": "balanced18 2021-2025",
+      "first": 10,
+      "last": 16,
+      "display_change": 6,
+      "conditional_rounding_change_interval": [
+        4,
+        8
+      ],
+      "sign": "positive"
+    },
+    {
+      "measure": "age",
+      "scope": "balanced18 2021-2025",
+      "first": 10,
+      "last": 2,
+      "display_change": -8,
+      "conditional_rounding_change_interval": [
+        -10,
+        -6
+      ],
+      "sign": "negative"
+    },
+    {
+      "measure": "voice",
+      "scope": "all wave 2023-2025",
+      "first": 48,
+      "last": 47,
+      "display_change": -1,
+      "conditional_rounding_change_interval": [
+        -3,
+        1
+      ],
+      "sign": "indeterminate"
+    },
+    {
+      "measure": "voice",
+      "scope": "overlap29 2023-2025",
+      "first": 48,
+      "last": 48,
+      "display_change": 0,
+      "conditional_rounding_change_interval": [
+        -2,
+        2
+      ],
+      "sign": "indeterminate"
+    }
+  ],
+  "quota_caveat": "Source note 1 lower education quotas unmet in some countries/waves even weighted; subgroup interactions not fully representative note 4.",
+  "composition_hypothesis": {
+    "all2025_country_count": 33,
+    "common": 29,
+    "assume_same_subgroup_valid_countries": true,
+    "conditional_extra_group_voice_gap": 39.75,
+    "conditional_extra_group_gap_interval": [
+      24.25,
+      55.25
+    ],
+    "actual_extra_country_estimate": null
+  },
+  "actual_sampling_interval": null,
+  "actual_causal_effect": null,
+  "actual_individual_transition": null
+}
