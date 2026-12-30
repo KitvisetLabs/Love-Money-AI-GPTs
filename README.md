@@ -26,6 +26,7 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 
 ## Research continuation / การส่งต่องาน
 - [R54 communication-layer evaluation](research/model-evaluation/LM-COMMUNICATION-LAYERS-R54.md) — original synthetic tradeoff and missing-evidence controls; CTX9-001.
+- [R54 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R54.md) — 24 exact source pins and distinct evidence scopes.
 - [R53 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R53.md) — 24 exact source pins and distinct evidence boundaries.
 - [R52 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R52.md) — 24 exact sources and direct corrected evidence.
 - [R52 comparative historical charter scope](research/LM-CHARTER-LEGITIMACY-R52.md) — CTX8-001, normative and receipt distinction.
