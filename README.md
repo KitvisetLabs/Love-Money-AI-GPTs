@@ -260,3 +260,6 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 ## R73 — screened v15 staged site-network research
 - [v15](datasets/chatgpt-context-summary/research_directions_v15_manifest.json) — one additional screened owner concept; 60 unique/15 releases. Six searches, four continuations,29 conversations,17 cursors, one truncated read with confirmed owner concept; no raw export or private links.
 - [Applied CTX15-001](research/datasets/LM-PEACE-PLACE-SCOPE-R73.json) — [LDD historical irrigation appendix](https://e-library.ldd.go.th/library/Ebook/bib10580.pdf#page=66) and [KC source](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/8f9084fab339891ad7bb8c94043a4fc9dc801608/02-Design-and-Architecture/pre_feasibility/kc_ban_du_irrigation_administrative_scope_fixture.json), synthetic site transfer gate, no permission or efficacy. [Reproduce](research/verify_peace_place_scope_r73.py).
+
+## R73 evidence map
+[11 repos](research/integration/CROSS_PROJECT_INTEGRATION_R73.md) · [ledger](research/integration/cross_project_integration_r73.json) · model217, screened60/15, AW494/1468 actual tests; site26 pins.
