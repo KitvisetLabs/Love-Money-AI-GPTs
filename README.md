@@ -297,3 +297,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - R84 [screened coverage](datasets/chatgpt-context-summary/coverage-audit-r84.json) and [corrected assessment/aggregation](research/LM-CORRECTED-ASSESSMENT-AND-AGGREGATION-R84.md);60/15 unchanged.
 
 - R85 [screened coverage](datasets/chatgpt-context-summary/coverage-audit-r85.json) and [petition/delivery](research/LM-PETITION-AND-DELIVERY-STATUS-R85.md);60/15 unchanged.
+
+- R86 [screened coverage](datasets/chatgpt-context-summary/coverage-audit-r86.json) and [conditional inspection/supply](research/LM-CONDITIONAL-INSPECTION-AND-SUPPLY-R86.md);60/15 unchanged.

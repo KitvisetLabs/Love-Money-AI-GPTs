@@ -129,3 +129,5 @@ The owner confirmed publication of screened research summaries only. [16 new rec
 - [R84 coverage audit](coverage-audit-r84.json): 6 searches,1 continued,12 distinct,1 current cursor;60/15 unchanged.
 
 - [R85 coverage audit](coverage-audit-r85.json):6 searches,1 continued,19 distinct,0 current cursor;60/15 unchanged, account coverage incomplete.
+
+- [R86 coverage audit](coverage-audit-r86.json):6 new searches,13 distinct,1 current cursor;60/15 unchanged, account coverage incomplete.
