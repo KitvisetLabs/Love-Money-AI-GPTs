@@ -1,0 +1,91 @@
+{
+  "id": "SCM-R94-OPTICS-PRECHECK",
+  "owner": "Kanutsanan Pongpanna",
+  "evidence_class": "ACTUAL_SYNTHETIC_JAVASCRIPT_ARITHMETIC",
+  "sources": [
+    {
+      "creator": "Basler electronic shutter documentation",
+      "url": "https://docs.baslerweb.com/electronic-shutter-types",
+      "scope": "staggered exposure concept, no specific sensor used"
+    },
+    {
+      "creator": "European Machine Vision Association",
+      "url": "https://www.emva.org/wp-content/uploads/EMVA1288Linear_4.0Release.pdf",
+      "version": "Release 4.0 Linear 16 June 2021",
+      "license": "CC BY-ND 4.0, factual citation only",
+      "scope": "spatial nonuniformity distinct from temporal noise"
+    }
+  ],
+  "scope": "Ideal uniform timestamps and rectangular exposure; stipulated frequencies only, amplitude1, phase0, no measured lamp, camera, recordings, people, or actual external event. Frequency identification not source identity.",
+  "rows": [
+    {
+      "fs": 24,
+      "f": 100,
+      "exposure": 0.001,
+      "freq": 4,
+      "peak": 0.4918158215417386,
+      "mean": 2.9467169445259364e-15
+    },
+    {
+      "fs": 24,
+      "f": 4,
+      "exposure": 0.001,
+      "freq": 4,
+      "peak": 0.49998684063136817,
+      "mean": 4.394632805807911e-17
+    },
+    {
+      "fs": 25,
+      "f": 100,
+      "exposure": 0.001,
+      "freq": null,
+      "peak": 1.5050183321818622e-14,
+      "mean": 0.30395889391772857
+    },
+    {
+      "fs": 25,
+      "f": 4,
+      "exposure": 0.001,
+      "freq": 4,
+      "peak": 0.49998684063136783,
+      "mean": 4.440892098500626e-18
+    },
+    {
+      "fs": 30,
+      "f": 100,
+      "exposure": 0.001,
+      "freq": 10,
+      "peak": 0.4918158215417328,
+      "mean": 6.642834430673853e-16
+    },
+    {
+      "fs": 30,
+      "f": 4,
+      "exposure": 0.001,
+      "freq": 4,
+      "peak": 0.4999868406313679,
+      "mean": -1.1472304587793285e-16
+    },
+    {
+      "fs": 24,
+      "f": 100,
+      "exposure": 0.01,
+      "freq": null,
+      "peak": 1.949085916259712e-17,
+      "mean": 1.8347692603529066e-31
+    },
+    {
+      "fs": 25,
+      "f": 100,
+      "exposure": 0.001,
+      "row": 0.0025,
+      "freq": null,
+      "peak": 4.584748057829576e-15,
+      "mean": 0.9354892837886511
+    }
+  ],
+  "actual_sensing": false,
+  "entity_identified": false,
+  "actual_communication": false,
+  "next": "R95 independent QGR camera-method appendix; missing timestamp and dark/offset controls, source-group boundaries and independent light reference as hypothetical future method only. No actual sensing or privacy-sensitive capture."
+}
