@@ -2,6 +2,9 @@
 Research owner: Kanutsanan Pongpanna. New contributors and AI agents start here. **Read the exact canonical project direction before working, not just the repo title.** Ten pure disciplines, evidence boundaries and current model intake are applied per project. All eleven have a published README-linked direction at a verified exact commit; four remain on open review branches, not merged.
 
 ## Current substantive progress
+[R50 integration](research/integration/CROSS_PROJECT_INTEGRATION_R50.md) — 24 exact pins across 11 repos; 379 AW packets/1123 actual tests; 64 models (61 full, 3 short), 52 screened records; OECD matched-country trust scope; four review branches unmerged. CI status as observed per pin.
+
+[R49 integration](research/integration/CROSS_PROJECT_INTEGRATION_R49.md) — 22 pins, 374 AW packets/1108 tests, 61 models, 50 screened records. LKL failed original source CI, independently corrected in R50 with source distinction and green CI; prior record retained.
 [R48 integration](research/integration/CROSS_PROJECT_INTEGRATION_R48.md) — 22 exact pins, 11 substantive source CI verified; 369 AW packets/1093 tests; applied screened CTX6 monetary concepts with exact toy ledger and source controls. 55 models with 53 full revisions and 2 short held, 50 screened data records not full export. Four review branches unmerged.
 
 [R47 integration](research/integration/CROSS_PROJECT_INTEGRATION_R47.md) — 22 exact pins, source CI verified, 364 AW packets/1078 checks; 7 typed event controls, 50 screened research records across six releases (not export); 55 model reference entries, 43 full/12 short; four unmerged review branches.
