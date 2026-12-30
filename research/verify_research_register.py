@@ -4211,6 +4211,36 @@ def verify_r171():
     assert m["leaseFragment"]["rate"] is None and m["doubleRentFragment"]["base_rent"] is None and m["sesameLease"]["actual_seed_amount"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R171: seed and rent conditional arithmetic, risk-adjusted scope.")
+def verify_r172():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R172.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["floodClaim"]; b=m["purchaseRedemption"]; c=m["rentCollector"]; d=m["leaseDispute"]; e=m["palmProceeds"]; g=m["vineyardDispute"]
+    assert a["visible_area_two"]==2 and a["preceding_lost_area_text"] and a["actual_complete_area"] is None and a["actual_compensation"] is None
+    assert b["visible_purchase_price"]==200 and b["redemption_window_days"]==60 and b["purchase_object_uncertain"] and b["actual_redemption"] is None
+    assert c["reported_rent_payment"] and c["recipient_disputed"] and c["rent_amount"] is None and c["actual_verified_payment"] is None
+    assert d["historical_land_status_labels"]==[100,30,70] and d["actual_eligible_area"] is None and d["seed_amount"] is None
+    assert e["reported_requested_drachmas"]==100 and e["crop_quantity"] is None and e["actual_payment"] is None
+    assert g["reported_delay_days"]==20 and g["damage_quantity"] is None and g["actual_compensation"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R172: historic flood allegation, rent recipient and endpoint scope.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -4381,3 +4411,4 @@ if __name__=="__main__":
     verify_r169()
     verify_r170()
     verify_r171()
+    verify_r172()

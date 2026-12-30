@@ -162,3 +162,5 @@ undefined
 - [R170 contract face, funding and custody](LM-HIST-REL-R170.md): no inferred execution or receipt.
 
 - [R171 seed lease and rent risk](LM-HIST-REL-R171.md): conditional fractions and separate actual settlement.
+
+- [R172 flood claims, lease risk and recipient distinction](LM-HIST-REL-R172.md): no transfer of R171 rate, no independent settlement.
