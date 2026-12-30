@@ -1,0 +1,18 @@
+# R162 — Exchange fragment, census subtotals and petitions on ownership/wool
+
+Research owner: Kanutsanan Pongpanna. Original source-scoped analysis.
+
+- [TM 3275 DDbDP contributors; P.Lille 1 38 m (1923–1928)](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3275.xml), [metadata](https://papyri.info/current/3275), exact blob `42ade61f3a681e3ab887bb5e287a2fa06588f536`, DDbDP TEI CC BY 3.0; original analysis.
+- [TM 3276 DDbDP contributors; P.Lille 1 38 n (1923–1928)](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3276.xml), [metadata](https://papyri.info/current/3276), exact blob `fb653b3639a84d2466658adc8cd2170d383f2b92`, DDbDP TEI CC BY 3.0; original analysis.
+- [TM 3277 DDbDP contributors; P.Count 1 (2006); P.Lille 1 10 (1908)](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3277.xml), [metadata](https://papyri.info/current/3277), exact blob `07de3ee3a502a01a0885667113f195515d2cf03e`, DDbDP TEI CC BY 3.0; original analysis.
+- [TM 3278 DDbDP contributors; P.Enteux. 19 (1931); C.Pap.Jud. 1 127 b (1957)](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3278.xml), [metadata](https://papyri.info/current/3278), exact blob `b5cfde61012a9e92e39874a2f1e961e6bf98e23c`, DDbDP TEI CC BY 3.0; original analysis.
+- [TM 3279 DDbDP contributors; P.Enteux. 1 (1931)](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3279.xml), [metadata](https://papyri.info/current/3279), exact blob `062863e4fc41733f75242c049c42428949f0a0d5`, DDbDP TEI CC BY 3.0; original analysis.
+- [TM 3280 DDbDP contributors; P.Enteux. 2 (1931); C.Pap.Jud. 1 38 (1957)](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3280.xml), [metadata](https://papyri.info/current/3280), exact blob `4455113d322eedf0989c6a87840b3fcc562c6861`, DDbDP TEI CC BY 3.0; original analysis.
+
+TM3275 FrM ll.3–4 regnal4 Phamenoth copper6 drachmas3 obols, partly restored exchange term and separate total14 drachmas3¼ obols; damaged link cannot establish exchange ratio. TM3276 FrN l.2 509+½+⅓+1/16=509+43/48; barley prefixes606,432,8,24,8 across distinct rows, missing tails and units prevent grand total.
+
+TM3277 recto fragment1 ll.3–5: source categories23614+25970=49584 exactly, nonpayer row880+776=1656. Conditional ratio 1656/49584=69/2066 (~3.34%) is only ratio of displayed rows, not total nonpayer share or population statistic; further categories and missing text. TEI nested numeral children must not be added to their parent, and historical register categories not current identity judgements.
+
+TM3278 recto ll.2–7 petition alleges inheritance under law, mentions Demeter Thesmophorion and another; explicit historical religious asset/institution within legal dispute, not adjudicated ownership or faith/efficacy. TM3279 ll.10–15 petition alleges collection of price a second time; requests strategos, alternative oikonomos deleted. This is claim/request, not legal finding. TM3280 ll.3–9 reported 118 wool fleeces at4 drachmas5 obols2 chalkous, deposit76, alleged failed delivery and petition to compel return if established. Conditional 6 obols/drachma and8 chalkous/obol: unit39/8 drachmas, gross575¼, remainder499¼; not confirmed delivery, repayment or award. No inference about religious identity from named party's descriptor. 
+
+Abhidhamma method: conditions, evidentiary distinctions, alternatives, revision, non-harm; no spiritual authority. Eight lanes in JSON; LM028 event-specific, LM029 symbolic, LM027 held. Next independent adjudication records and matched receipts; reproduce exact source/arithmetics with research register verifier.

@@ -404,3 +404,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R160 shipping receipts and damaged agricultural fragments](LM-HIST-REL-R160.md): conditional levy and independent endpoint scope.
 
 - [R161 crop totals and dike assessments](LM-HIST-REL-R161.md): corrected area and conditional denomination scope.
+
+- [R162 census and petitions](LM-HIST-REL-R162.md): conditional wool deposit, religious asset and adjudication scope.

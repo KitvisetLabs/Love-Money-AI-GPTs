@@ -3904,6 +3904,37 @@ def verify_r161():
     assert m["erasedAssessment"]["independent_event"] is None and m["brokenAssessment"]["gross"] is None and m["copperRange"]["copper_range"]==[30,39] and m["damagedDikeExpense"]["same_event_proven"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R161: crop totals, corrected area and conditional metal denomination scope.")
+def verify_r162():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R162.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["census"]; b=m["woolDeposit"]
+    assert sum(a["classified_counts"])==a["document_total"]==49584 and sum(a["nonpaying_row"])==a["nonpaying_total"]==1656
+    assert F(a["nonpaying_total"],a["document_total"])==F(a["conditional_share"])==F(69,2066) and a["complete_rate_proven"] is None
+    assert F(m["cropFragment"]["first_value"])==509+F(1,2)+F(1,3)+F(1,16) and m["cropFragment"]["barley_complete_total"] is None
+    n=b["conditional_obols_per_drachma"]; k=b["conditional_chalkous_per_obol"]
+    assert b["fleeces"]*(b["unit_drachmas"]+F(b["unit_obols"],n)+F(b["unit_chalkous"],n*k))==F(b["conditional_gross"])==F(2301,4)
+    assert F(b["conditional_gross"])-b["alleged_deposit"]==F(b["conditional_remainder"])==F(1997,4)
+    assert b["actual_delivery"] is None and b["actual_adjudication"] is None and m["inheritance"]["ownership_proven"] is None and m["woolDispute"]["actual_finding"] is None and m["exchangeFragment"]["actual_exchange_rate"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R162: census row scope, exchange gap and conditional wool deposit.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -4064,3 +4095,4 @@ if __name__=="__main__":
     verify_r159()
     verify_r160()
     verify_r161()
+    verify_r162()
