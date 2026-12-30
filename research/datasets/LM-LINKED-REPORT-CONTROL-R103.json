@@ -1,0 +1,61 @@
+{
+  "id": "LM-R103-LINKED-REPORT-NOT-INDEPENDENT-CONTROL",
+  "owner": "Kanutsanan Pongpanna",
+  "sources": [
+    {
+      "creator": "DDbDP contributors UPZ1.10/1.11",
+      "primary": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3401.xml",
+      "blob": "19e80cb803ba1a4a61e155334a526e9a7a0cf448",
+      "parallel": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3402.xml",
+      "license": "CC BY3.0",
+      "reference": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/4cc04b447cc58b85c7dcec3083a2c09ba1f20fc5/research/LM-HIST-REL-R180.md"
+    },
+    {
+      "creator": "Thai Meteorological Department",
+      "primary": "https://www.tmd.go.th/climate/summaryweekly/281020241100",
+      "parallel": "https://tmd.go.th/media/agro/7dayforecast2566/7day2567/agronews_131_67.pdf#page=3",
+      "reference": "https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/e08adef0d1db08d4873e305ae1b00b652b240ea7/02-Design-and-Architecture/pre_feasibility/kc_ban_du_na_pho_reported_rain_event_scope_fixture.json",
+      "rights": "factual citation only"
+    },
+    {
+      "creator": "Rafat et al.",
+      "primary": "https://doi.org/10.3390/environments12040110",
+      "reference": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/078fd8330cd3e1c877d8125442a7e3076bcead1d/docs/aw_m01ed_rafat_coating_uptake_scope.json",
+      "rights": "public article factual citation"
+    },
+    {
+      "creator": "KitvisetLabs QGR",
+      "primary": "https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/fa796605e7c0e7153b1433a50d72b268ea6bbfb8/research_tracks/QGR-008_G_PHASE13_SCM2_REDUNDANT_AFFINE_ANCHOR_OUTLIER_2026-12-30.md",
+      "scope": "toy one-outlier model"
+    }
+  ],
+  "historical": {
+    "reported_value_talent": 20,
+    "linked_value_roles": 3,
+    "actual_title_or_award": null
+  },
+  "kc": {
+    "reported_na_pho_rain_mm": 186,
+    "report_instances": 2,
+    "independent_events": null,
+    "actual_parcel_rain": null
+  },
+  "aw": {
+    "abstract_uptake_gg": [
+      1.12,
+      0.56
+    ],
+    "body_coated_gg": [
+      0.04,
+      0.18
+    ],
+    "matched_cycle_denominator": null
+  },
+  "scm": {
+    "all_anchors_fit": false,
+    "one_omission_fit": "D under stipulated model only",
+    "actual_source": null
+  },
+  "method": "Same event/source/measurement references are not additive and do not establish independent confirmation; differing definitions require separate validation. A fitted exclusion is model-conditional, not attribution.",
+  "accepted_real_outcome": null
+}
