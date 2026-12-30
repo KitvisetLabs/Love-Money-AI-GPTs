@@ -1,6 +1,6 @@
 {
   "owner": "Kanutsanan Pongpanna",
-  "round": "R76",
+  "round": "R77",
   "date": "2026-12-30",
   "scope": "Latest exact source snapshot; no account export or execution approval",
   "canonical_direction_snapshot": {
@@ -99,29 +99,29 @@
     }
   ],
   "latest_integration": {
-    "commit": "449cc444799d23e48179521dbbf0d0a6f30b9158",
-    "path": "research/integration/cross_project_integration_r76.json",
-    "blob": "bc76fa490687cb1b798a588d2e47dc6bead5fff8",
-    "source_pins": 27,
+    "commit": "a86dcceafeb5e33546494fe91b67b4ad1717a7a3",
+    "path": "research/integration/cross_project_integration_r77.json",
+    "blob": "9042d5c123d15f92634526b25fee42e636ccfa98",
+    "source_pins": 28,
     "repos": 11
   },
   "model_registries": [
     {
       "repo": "KitvisetLabs/Kitviset-AI-App",
-      "commit": "cefc3649d14288846861aa1474d882833da97d33",
+      "commit": "276fd551d240fa78e9c7ca17410b3d41569101da",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
-      "blob": "30a2f3fb77fd6248e202dd0f72732d5d5359c883"
+      "blob": "c9d716881ae152462af7d337c3c9c4666e574a16"
     },
     {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "9fea49d0ede9932e0d198d2e41cdde314d6bc362",
+      "commit": "3ea43003f9ec6969a71fed80bae36c07d2cd3730",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
-      "blob": "30a2f3fb77fd6248e202dd0f72732d5d5359c883"
+      "blob": "c9d716881ae152462af7d337c3c9c4666e574a16"
     }
   ],
   "model_counts": {
-    "models": 238,
-    "full": 238,
+    "models": 244,
+    "full": 244,
     "abbreviated_held": 0,
     "code": 12,
     "actual_native": false
@@ -137,29 +137,29 @@
     "training_rights": false,
     "coverage_audit": {
       "repo": "KitvisetLabs/Love-Money-AI-GPTs",
-      "commit": "96d2731d76d6c4b67c3897b16b7141f8fa6e8f03",
-      "path": "datasets/chatgpt-context-summary/coverage-audit-r76.json",
-      "blob": "9a7942548d8053efd893474d9bd685884d9e0f05",
+      "commit": "91db41c8c53ec085fdb7bf31982b947ef4846edb",
+      "path": "datasets/chatgpt-context-summary/coverage-audit-r77.json",
+      "blob": "bd3642d8fc0a82a6268a0f165d5be179bb50452d",
       "new_records": 0,
-      "unconsumed_cursors": 15
+      "unconsumed_cursors": 14
     }
   },
   "next": [
     {
       "project": "KC and Love Money",
-      "research": "Owner POI exact; basin consultation participation not consent, title award not completion; 15 cursor backlog, screened only"
+      "research": "Public owner POI exact; next point/access/parcel distinct coverage, hold GISTDA inconsistent year base and absent metadata, no site observation; 14 cursors screened only."
     },
     {
       "project": "AW and Pangola",
-      "research": "AW source caveats, measured paired uptake/condensate/energy and lifecycle, historical public POI input not experiment; PG distinct Mombasa historic basis"
+      "research": "AW building model not field, auxiliary not whole energy, chromium quality and actual life/cost held; PG historic Chainat nominal bales cash denominator."
     },
     {
       "project": "UQ/Kit",
-      "research": "UQ restricted affine operator and Kit sparse-stream strict full digest, no native"
+      "research": "UQ SPD adverse nonuniform maximum-principle boundary and Kit paired preencoded host timings no hardware; retain full strict controls."
     },
     {
       "project": "LMH/AISU",
-      "research": "LMH co-restore limit with four durable scoped stores; AISU strict duplicate/nonobject controls"
+      "research": "LMH sequential manifest adverse must be labeled non-simultaneous; AISU bounded encoding vs semantic mismatch."
     },
     {
       "project": "LKL/QGR",
@@ -171,23 +171,27 @@
     }
   ],
   "independent_readback": {
-    "round": "R76",
-    "pins": 27,
+    "round": "R77",
+    "pins": 28,
     "dataset_records": 60,
-    "registry_model_refs": 238,
-    "scope": "Root exact source readback; independent check pending. Source model archive CI pending at snapshot."
+    "registry_model_refs": 244,
+    "scope": "Root exact source readback; all source CI green after AW correction, independent review pending at drafting."
   },
   "instruction": "Start with current canonical project scope, latest integration and exact pins. Do not treat historical counts as current. Preserve owner trailer and evidence class; do not merge review PRs.",
   "root_exact_source_pin_readback": {
-    "round": "R76",
-    "pins": 27,
+    "round": "R77",
+    "pins": 28,
     "repos": 11,
-    "actual_model_ci": 52750836550,
-    "actual_aw_ci": 52751166251,
-    "actual_aw_tests": 1501,
+    "actual_model_ci": 52752175377,
+    "actual_aw_ci": 52752979175,
+    "actual_aw_tests": 1516,
+    "initial_aw_ci": [
+      52752641558,
+      52752919122
+    ],
     "prior_handoff_ci": [
-      52750324162,
-      52750324179
+      52751683548,
+      52751683662
     ]
   },
   "repository_inventory": {

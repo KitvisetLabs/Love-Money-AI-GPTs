@@ -274,3 +274,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - [R75 integration: verified source progress](research/integration/CROSS_PROJECT_INTEGRATION_R75.md)
 
 - [R76 cross-project evidence and handoff](research/integration/CROSS_PROJECT_INTEGRATION_R76.md)
+
+- [R77 exact cross-project evidence/handoff](research/integration/CROSS_PROJECT_INTEGRATION_R77.md)
