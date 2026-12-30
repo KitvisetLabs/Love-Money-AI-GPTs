@@ -188,3 +188,6 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 ## R64 — screened coverage and cooperative governance scope
 - [Coverage audit](datasets/chatgpt-context-summary/coverage-audit-r64.json) — seven searches, 21 distinct conversations, 24 remaining cursors; 59/14 unchanged, not complete export.
 - [Applied CTX4-002](research/datasets/LM-COOPERATIVE-VOTE-TRANSACTION-SCOPE-R64.json) — ILO [R193](https://www.ilo.org/resource/other/r193-promotion-cooperatives-recommendation-2002) and ICA [1995 principles](https://www.ica.coop/sites/default/files/2021-11/ICA%20Guidance%20Notes%20EN.pdf#page=2) distinguish member votes, capital and patronage; hypothetical allocations differ, no actual fund or legal/financial advice. [Reproduce](research/verify_cooperative_vote_transaction_r64.py).
+
+## R64 independently verifiable cross-project research
+[11-repo evidence map](research/integration/CROSS_PROJECT_INTEGRATION_R64.md) · [machine ledger](research/integration/cross_project_integration_r64.json) · 145 model refs, screened dataset59/14, 449 AW packets/1333 actual tests.
