@@ -153,3 +153,5 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 - [R57 institutional capacity evidence scope](research/LM-INSTITUTIONAL-CAPACITY-R57.md): formal, spending, perception and service separated; synthetic control only.
 
 - [R57 integration evidence ledger](research/integration/CROSS_PROJECT_INTEGRATION_R57.md): 24 exact source pins, all 11 repositories, 104 model references, 57 screened summaries, 414 water packets; no actual authority or native inference.
+
+- [R58 ancient edict institution and finance evidence](research/LM-EDICT-INSTITUTION-SCOPE-R58.md) — normative, textual and transaction scopes separate; coverage audit unchanged 57.

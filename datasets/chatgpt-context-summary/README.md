@@ -56,3 +56,6 @@ The owner confirmed publication of screened research summaries only. [16 new rec
 
 ## Screened v12 supplement (30 Dec 2026)
 [One new owner research concept](research_directions_v12.jsonl), [manifest](research_directions_v12_manifest.json), [validator](verify_research_directions_v12.py). 57 across twelve releases; formal institutional role versus effective capacity, a literary research question. No raw transcript, full export or automatic training rights.
+
+## R58 coverage check (30 Dec 2026)
+[Coverage audit](research_coverage_r58.json): fifteen targeted searches, one direct truncated window, duplicate CTX7-001; no new distinct approved record. 57 summaries remain across twelve releases. No raw chats or automatic training rights.

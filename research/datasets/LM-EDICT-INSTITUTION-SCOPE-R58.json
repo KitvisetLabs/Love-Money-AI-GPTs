@@ -1,0 +1,96 @@
+{
+  "id": "LM-EDICT-INSTITUTION-SCOPE-R58",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-30",
+  "evidence_class": "PRIMARY_TEXT_COMPARISON_PLUS_SYNTHETIC_CONTROL",
+  "dataset_record": "CTX7-001",
+  "dataset_manifest_commit": "21d7a6dc8db280e85780d7b1d407bf8f6d90a392",
+  "dataset_audit": {
+    "round": "R58",
+    "owner": "Kanutsanan Pongpanna",
+    "date": "2026-12-30",
+    "coverage": {
+      "queries": 15,
+      "unique_conversations_returned": 9,
+      "partial_queries": 0,
+      "unconsumed_cursors": 27,
+      "read_windows": 1,
+      "truncated_windows": 1,
+      "complete_account_export": false
+    },
+    "screened_releases": 12,
+    "screened_records": 57,
+    "new_records": 0,
+    "held_reason": "One directly visible owner concept exactly duplicates existing CTX7-001; other candidate snippets overlap established canon or lack distinct verified source. No inferred missing records or material beyond research scope.",
+    "publication_scope": "screened research summaries only",
+    "raw_publication": false,
+    "training_rights": false
+  },
+  "sources": [
+    {
+      "creator": "Aśoka; Eugen Hultzsch (1925 translation); Pramāṇa/Bibliotheca Polyglotta digital input",
+      "title": "Major Rock Edict V — Girnār",
+      "url": "https://indike.org/pramana/inp.epigraphy.asoka.re.re05%2Agirnar~en-hultzsch",
+      "locator": "h–l",
+      "rights": "1925 text public domain; digital transcription separate rights, paraphrase only",
+      "finding": "Royal text asserts office creation at consecration year13 and duties among groups. Passage l has gaps and editorial gloss about money; no paid amount, date of transfer or outcome."
+    },
+    {
+      "creator": "Aśoka; Eugen Hultzsch (1925 translation); Pramāṇa/Bibliotheca Polyglotta digital input",
+      "title": "Major Rock Edict V — Jaugaḍa",
+      "url": "https://indike.org/pramana/inp.epigraphy.asoka.re.re05%2Ajaugada~en-hultzsch",
+      "locator": "j–o",
+      "rights": "1925 text public domain; digital transcription separate rights, paraphrase only",
+      "finding": "Translation contains detailed duties, including assistance and release; corresponding visible Prakrit fragments include lacunae, so fuller translation not automatically independent confirmation."
+    },
+    {
+      "creator": "Aśoka; Eugen Hultzsch (1925 translation); Pramāṇa/Bibliotheca Polyglotta digital input",
+      "title": "Major Rock Edict XII — Girnār",
+      "url": "https://indike.org/pramana/inp.epigraphy.asoka.re.re12%2Agirnar~en-hultzsch",
+      "locator": "a–b,d–i,m–n",
+      "rights": "1925 text public domain; digital transcription separate rights, paraphrase only",
+      "finding": "Royal prescription prioritizes mutual respect and learning over gifts/honors; identifies office roles. Stated aim not evidence of measured concord or financial distribution."
+    }
+  ],
+  "synthetic": {
+    "cases": [
+      {
+        "id": "office_asserted",
+        "documentary_role": "royal_statement",
+        "has_amount": false,
+        "independent_receipt": false,
+        "measured_outcome": false,
+        "expected": "claim-only"
+      },
+      {
+        "id": "restored_duty",
+        "documentary_role": "translation_with_lacuna",
+        "has_amount": false,
+        "independent_receipt": false,
+        "measured_outcome": false,
+        "expected": "textual-hold"
+      },
+      {
+        "id": "norm",
+        "documentary_role": "normative_prescription",
+        "has_amount": false,
+        "independent_receipt": false,
+        "measured_outcome": false,
+        "expected": "norm-only"
+      },
+      {
+        "id": "toy_receipt",
+        "documentary_role": "synthetic_ledger",
+        "has_amount": true,
+        "independent_receipt": true,
+        "measured_outcome": false,
+        "expected": "synthetic-transfer-only"
+      }
+    ],
+    "actual_paid_amount": null,
+    "actual_office_delivery": null,
+    "actual_concord": null
+  },
+  "boundary": "Ancient Mauryan royal inscriptions in separate regional witnesses and 1925 translation, not modern institutions or proof of origin of any religion, supernatural efficacy, motives, oppression or causal peace. No actual transaction or transfer verified.",
+  "next": "Compare other dated inscriptions, preservation, editorial dependence, independent accounts and local receipts; do not treat overlapping editions as independent transaction records."
+}
