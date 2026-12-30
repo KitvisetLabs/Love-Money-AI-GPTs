@@ -1,3 +1,7 @@
+## Current research R116 (2026-12-31 ICT)
+
+[Machine-readable handoff](CURRENT_RESEARCH_HANDOFF.json) · [R116 integration](research/integration/CROSS_PROJECT_INTEGRATION_R116.md) · [exact ledger](research/integration/cross_project_integration_r116.json). Actual scoped UPZ114 historical receipt, corrected 2015 Taiwan valuation edition, AW cycle/quality denominator holds, mandatory SCM quantifier controls, three historic Ban Du water rows, 348 model references and 60 screened records. 42 exact source pins across 11 repos; 4 PRs open. AW 2101 host source gates passed. No empirical spirit/entity, site, payment authority, native inference or full account export. Research-owner: Kanutsanan Pongpanna.
+
 ## Current R115 — 31 Dec 2026 ICT
 [Ledger](research/integration/cross_project_integration_r115.json) · [Human summary](research/integration/CROSS_PROJECT_INTEGRATION_R115.md) · [coverage](datasets/chatgpt-context-summary/coverage-audit-r115.json). 42/42 independently verified exact pins across11 projects; CI50/51 from first independent check, UQ52824537394 pending, four open PRs. AW700 packets/2086 source tests; recent Xu AIP hydrogel field1.162L/day and reported6.43kWh/L, no qualified water/LCOW, ND license and patent scope. 347 full refs,13 holds,60 screened/15 unchanged. SCM mandatory coupling permutations and arbitrary toy objective no actual source/entity/communication. LM sealed-receipt rules not actual collection. KC historical acreage and planned budget scopes distinct. Owner POI15.6882795°N102.9898702°E map only.
 
