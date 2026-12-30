@@ -2880,6 +2880,46 @@ def verify_r128():
     assert m["plain"]["surcharge_status"] is None and m["excluded"]["hundredths_excluded"] and m["excluded"]["annual_allocation"] is None and a["explanation"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R128: four grain source scopes and 1/6 account residual.")
+def verify_r129():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R129.json").read_text(encoding="utf-8")); m=p["model"]; a=m["estate"]; b=m["installments"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    def line(source,i):
+        return re.search(r'<lb n="'+str(i)+r'"[^>]*>[^\n]*',documents[source])[0]
+    residuals=[]
+    for r in a["rows"]:
+        nums=list(map(int,re.findall(r'<num value="(\d+)"',line("estate",r["line"]))))
+        nums=[x for x in nums if x not in r["ignore"]]
+        expected=[r["qty"],r["rate"],r["drachmas"]]+([r["obols"]] if r["obols"] else [])
+        assert nums==expected
+        residuals.append(a["candidate_obols_per_drachma"]*r["drachmas"]+r["obols"]-r["qty"]*r["rate"])
+    assert residuals==a["residuals"]==[0,-1,0,0,0,0]
+    assert '<del rend="erasure">' in line("estate",26) and a["deleted_rate_excluded"]
+    assert a["priest_role_documented"] and a["grain_verso_conversion"] is None and a["actual_payment"] is None
+    for i in (3,6):
+        assert re.findall(r'<num value="([^"]+)"',line("installments",i))==["5","6"]
+    assert [int(re.findall(r'<num value="(\d+)"',line("installments",i))[0]) for i in (10,11,14)]==[28,18,36]
+    assert sum(b["stated_amounts"])==b["subtotal"]==194 and sum(b["explicit_same_beneficiary"])==b["beneficiary_subtotal"]==148
+    assert b["beneficiary_subtotal"]+b["other_beneficiary"]+b["remaining_payer_only"]==194 and b["damaged_tail_total"] is None and b["actual_settlement"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R129: local estate multiplications and installment role scope.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -3007,3 +3047,4 @@ if __name__=="__main__":
     verify_r126()
     verify_r127()
     verify_r128()
+    verify_r129()

@@ -1,0 +1,302 @@
+{
+  "packet": "LM-HIST-REL-R129",
+  "input": "dd7e612fdfb7951ec338f00b154a63070a5b7b72",
+  "sources": [
+    {
+      "id": "estate",
+      "tm": 1413,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/1/1413.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/1/1413.xml",
+      "blob": "9edbbba71547c1e03e7f3b1db4b408165f03e20b",
+      "creator": "DDbDP contributors; P.Cair.Zen.4 59788 (1931)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/1413"
+    },
+    {
+      "id": "installments",
+      "tm": 42492,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/42/42492.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/42/42492.xml",
+      "blob": "27a9a1f0a39232b171cd454f5fdc499ccbd8621d",
+      "creator": "DDbDP contributors; O.Mich.1 8 (1935)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/42492"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "estate",
+      "tokens": [
+        "ἱερ<supplied reason=\"lost\">εῖ</supplied> Ἑρμοῦ",
+        "<lb n=\"23\"/>",
+        "<del rend=\"erasure\"><expan>ἀν<ex>ὰ</ex></expan>",
+        "σπέρμα",
+        "<lb n=\"56\"/>",
+        "<num value=\"1000\">Α"
+      ]
+    },
+    {
+      "source": "installments",
+      "tokens": [
+        "<num value=\"5\">",
+        "<num value=\"6\">",
+        "<num value=\"28\">κη",
+        "<num value=\"18\">",
+        "<num value=\"36\">λϛ",
+        "σεσημείωμαι",
+        "<lb n=\"18\"/>"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "estate",
+      "id": "R129-1",
+      "scope": {
+        "rows": [
+          {
+            "line": 3,
+            "qty": 10,
+            "rate": 3,
+            "drachmas": 5,
+            "obols": 0,
+            "ignore": []
+          },
+          {
+            "line": 17,
+            "qty": 16,
+            "rate": 1,
+            "drachmas": 2,
+            "obols": 3,
+            "ignore": [
+              1000
+            ]
+          },
+          {
+            "line": 21,
+            "qty": 10,
+            "rate": 1,
+            "drachmas": 1,
+            "obols": 4,
+            "ignore": []
+          },
+          {
+            "line": 22,
+            "qty": 22,
+            "rate": 1,
+            "drachmas": 3,
+            "obols": 4,
+            "ignore": []
+          },
+          {
+            "line": 23,
+            "qty": 20,
+            "rate": 1,
+            "drachmas": 3,
+            "obols": 2,
+            "ignore": [
+              1000
+            ]
+          },
+          {
+            "line": 25,
+            "qty": 10,
+            "rate": 1,
+            "drachmas": 1,
+            "obols": 4,
+            "ignore": [
+              1000
+            ]
+          }
+        ],
+        "candidate_obols_per_drachma": 6,
+        "residuals": [
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "deleted_rate_excluded": true,
+        "priest_role_documented": true,
+        "grain_verso_conversion": null,
+        "actual_payment": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "installments",
+      "id": "R129-2",
+      "scope": {
+        "stated_amounts": [
+          56,
+          56,
+          28,
+          18,
+          36
+        ],
+        "subtotal": 194,
+        "explicit_same_beneficiary": [
+          56,
+          56,
+          36
+        ],
+        "beneficiary_subtotal": 148,
+        "other_beneficiary": 18,
+        "remaining_payer_only": 28,
+        "damaged_tail_total": null,
+        "actual_settlement": null
+      },
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "estate": {
+      "rows": [
+        {
+          "line": 3,
+          "qty": 10,
+          "rate": 3,
+          "drachmas": 5,
+          "obols": 0,
+          "ignore": []
+        },
+        {
+          "line": 17,
+          "qty": 16,
+          "rate": 1,
+          "drachmas": 2,
+          "obols": 3,
+          "ignore": [
+            1000
+          ]
+        },
+        {
+          "line": 21,
+          "qty": 10,
+          "rate": 1,
+          "drachmas": 1,
+          "obols": 4,
+          "ignore": []
+        },
+        {
+          "line": 22,
+          "qty": 22,
+          "rate": 1,
+          "drachmas": 3,
+          "obols": 4,
+          "ignore": []
+        },
+        {
+          "line": 23,
+          "qty": 20,
+          "rate": 1,
+          "drachmas": 3,
+          "obols": 2,
+          "ignore": [
+            1000
+          ]
+        },
+        {
+          "line": 25,
+          "qty": 10,
+          "rate": 1,
+          "drachmas": 1,
+          "obols": 4,
+          "ignore": [
+            1000
+          ]
+        }
+      ],
+      "candidate_obols_per_drachma": 6,
+      "residuals": [
+        0,
+        -1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deleted_rate_excluded": true,
+      "priest_role_documented": true,
+      "grain_verso_conversion": null,
+      "actual_payment": null
+    },
+    "installments": {
+      "stated_amounts": [
+        56,
+        56,
+        28,
+        18,
+        36
+      ],
+      "subtotal": 194,
+      "explicit_same_beneficiary": [
+        56,
+        56,
+        36
+      ],
+      "beneficiary_subtotal": 148,
+      "other_beneficiary": 18,
+      "remaining_payer_only": 28,
+      "damaged_tail_total": null,
+      "actual_settlement": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare estate rates and grain side."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Distinguish levy record and paid proof."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Preserve payer/beneficiary and priest as documentary roles."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Compare explicit Hermes priest labour allocation with other estates, not belief."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Test local conversion candidate and discrepancy."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Preserve superscript, erasure, split numerals; LM027 hold."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "No spiritual causal power, historical role only."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Consult actual plates and restore uncertainty."
+    }
+  ],
+  "limits": [
+    "Conditional local denomination factor, not new universal rate. LM028 event-specific and LM029 symbolic, no actual settlement or financial advice; religious office is documentary only."
+  ]
+}

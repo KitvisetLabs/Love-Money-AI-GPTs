@@ -338,3 +338,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R127 fiscal subtotal and debt scope](LM-HIST-REL-R127.md): mixed units, line-specific arithmetic and damaged deduction.
 
 - [R128 grain-tax subtotal scope](LM-HIST-REL-R128.md): distinct inclusion/exclusion and 1/6 residual.
+
+- [R129 estate labour and payment role scope](LM-HIST-REL-R129.md): local multiplications, contrary row and incomplete installment subtotal.
