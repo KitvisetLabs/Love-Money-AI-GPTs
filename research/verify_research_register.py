@@ -3411,6 +3411,37 @@ def verify_r145():
     assert m["historicalSlaveryRecord"]["legal_enslavement_record"] and m["historicalSlaveryRecord"]["regnal_cult_formula"] and m["historicalSlaveryRecord"]["price_amount"] is None and m["historicalSlaveryRecord"]["actual_payment"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R145: repeated fractional receipt, conditional price difference, historical rights scope.")
+def verify_r146():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R146.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["wineTax"]; b=m["loanContract"]
+    assert a["metretes"]*a["rate_drachmas"]==a["computed_total"]==31500
+    assert a["stated_talents"]*a["assumed_drachmas_per_talent"]+a["stated_extra_drachmas"]==31500
+    assert a["computed_total"]+a["separate_fig_drachmas"]==a["conditional_combined_if_same_scope"]==31530 and a["actual_bank_payment"] is None
+    assert b["rate_restored"] and b["principal"] is None and b["actual_interest"] is None and b["actual_repayment"] is None
+    assert m["registrationNotice"]["editorial_alternative"] and m["registrationNotice"]["actual_registration"] is None
+    assert m["familyPetition"]["related_memorandum_candidate"] and m["familyPetition"]["same_legal_event"] is None and m["familyPetition"]["actual_adjudication"] is None
+    assert m["landMemorandum"]["seed_amount"] is None and m["landMemorandum"]["actual_adjudication"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R146: wine tax obligation arithmetic and no independent royal bank payment.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -3555,3 +3586,4 @@ if __name__=="__main__":
     verify_r143()
     verify_r144()
     verify_r145()
+    verify_r146()

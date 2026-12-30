@@ -372,3 +372,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R144 fractional grain register and joint receipt](LM-HIST-REL-R144.md): separate categories, conditional numeric subtotals and distinct year2 unknown.
 
 - [R145 primary receipt, dispute and comparative price](LM-HIST-REL-R145.md): 2¼ repeated, 52×170 vs 52×180 conditional, historical rights scope.
+
+- [R146 wine tax and royal bank obligation](LM-HIST-REL-R146.md): 45×700=31500, stated five talents1500, separate fig duty, no payment.
