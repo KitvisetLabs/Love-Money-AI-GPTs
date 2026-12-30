@@ -374,3 +374,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R145 primary receipt, dispute and comparative price](LM-HIST-REL-R145.md): 2¼ repeated, 52×170 vs 52×180 conditional, historical rights scope.
 
 - [R146 wine tax and royal bank obligation](LM-HIST-REL-R146.md): 45×700=31500, stated five talents1500, separate fig duty, no payment.
+
+- [R147 fractional monthly wine accounting](LM-HIST-REL-R147.md): exact fractional subtotal, restored monetary consistency, residual +1½ not emended.

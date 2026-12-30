@@ -3442,6 +3442,38 @@ def verify_r146():
     assert m["landMemorandum"]["seed_amount"] is None and m["landMemorandum"]["actual_adjudication"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R146: wine tax obligation arithmetic and no independent royal bank payment.")
+def verify_r147():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R147.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["wineMonthly"]; b=m["taxOath"]
+    assert F(a["month1"])==2871+F(1,4) and F(a["month2"])==6327+F(1,2)+F(1,12)
+    assert F(a["month1"])+F(a["month2"])==F(a["stated_total"])==9198+F(1,2)+F(1,3)
+    assert F(a["month1"])*a["rate_month1"]==a["conditional_value"]==1148500==a["restored_talents"]*a["assumed_drachmas_per_talent"]+a["restored_drachmas"]
+    assert a["month2_rate"] is None and a["actual_cash"] is None
+    assert F(b["quantity_wine"])*b["rate"]==b["conditional_value"]==346200==b["restored_talents"]*a["assumed_drachmas_per_talent"]+b["restored_drachmas"]
+    assert b["initial_quantity"]-b["deduct_quantity"]==F(b["computed_residual"])==18184
+    assert F(b["reported_residual"])-F(b["computed_residual"])==F(b["difference"])==F(3,2) and b["scope_identity"] is None and b["actual_cash"] is None
+    assert m["familyAdministration"]["actual_grant_return"] is None and m["grainCollection"]["actual_delivery"] is None and m["honeyRequest"]["actual_purchase"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R147: fractional wine accounting, restored amounts and unresolved residual.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -3587,3 +3619,4 @@ if __name__=="__main__":
     verify_r144()
     verify_r145()
     verify_r146()
+    verify_r147()
