@@ -154,3 +154,5 @@ undefined
 - [R166 maintenance agreement and partial return](LM-HIST-REL-R166.md): typed promise, conditional projections and receipt boundaries.
 
 - [R167 wine inventory and pledge redemption](LM-HIST-REL-R167.md): conditional volume-weighted accounting, no actual settlement.
+
+- [R168 bank transport and property petitions](LM-HIST-REL-R168.md): typed logistics input and missing endpoint.

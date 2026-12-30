@@ -4092,6 +4092,35 @@ def verify_r167():
     assert m["garmentCustody"]["price"] is None and m["burialPawn"]["interest_amount"] is None and m["jewelryPawn"]["adjacent_role"] is None and m["jewelryPawn"]["actual_redemption"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R167: wine jar composition, conditional values and redemption evidence.")
+def verify_r168():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R168.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["hayPrice"]; b=m["bankTransport"]; c=m["animalLoan"]
+    assert a["reported_price_copper_drachmas"]*a["mentions"]==a["naive_total"]==10 and a["area"] is None and a["actual_payment"] is None
+    assert b["reported_hired_animals"]==73 and b["bank_official_reported_role"] and b["royal_funds_transport_purpose"] and b["actual_funds_amount"] is None and b["actual_transport_endpoint"] is None
+    assert c["visible_drachmas"]==40 and c["amount_role"] is None and c["reported_loan_year"]==26 and c["petition_year"]==1 and c["regnal_sequence_matched"] is None and c["corrected_legal_referral"] and c["actual_return"] is None
+    assert sum(z.get("mediation_first",False) for z in m.values())==3
+    assert m["woodAuction"]["wood_quantity"] is None and m["ringFragment"]["approx_illegible_lines"]==13 and m["ringFragment"]["claimed_amount"] is None and m["garmentForward"]["actual_return"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R168: bank transport purpose, petition price and missing endpoint.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -4258,3 +4287,4 @@ if __name__=="__main__":
     verify_r165()
     verify_r166()
     verify_r167()
+    verify_r168()
