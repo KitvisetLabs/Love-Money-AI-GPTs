@@ -440,3 +440,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R178 grain cleaning and requested remainder](LM-HIST-REL-R178.md): 88−35=53 versus 65−35=30, neither independent delivery; 12/100 conditional.
 
 - [R179 temple deposits and parallel custody accounts](LM-HIST-REL-R179.md): principal1300, conditional penalty2400, parallel lead objects two vs unspecified not independent receipt.
+
+- [R180 parallel property claims and temple allowance](LM-HIST-REL-R180.md): repeated20 not60; jointly requested one oil metretes annually, receipt unknown.

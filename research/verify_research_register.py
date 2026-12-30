@@ -4449,6 +4449,35 @@ def verify_r179():
     assert c["reported_custodian"] and d["reported_custodian"] and c["actual_independent_custody"] is None and d["actual_independent_custody"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R179: temple deposit principal, conditional penalty, parallel custody accounts not independent settlement.")
+def verify_r180():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R180.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["parallel"]; b=m["oilAllowance"]; c=m["propertyA"]; d=m["propertyB"]
+    assert a["property_claim_value_a"]+a["property_claim_value_b"]+a["requested_payment_b"]==a["naive_cross_document_sum"]==60
+    assert c["claimed_goods_value_talents"]==d["claimed_goods_value_talents"]==d["requested_goods_value_talents"]==20 and c["explicit_copper"] and a["independent_witness_proven"] is None and a["actual_payment"] is None
+    assert c["actual_title"] is None and d["actual_title"] is None and d["requested_representative_payment"] and d["actual_payment"] is None
+    assert b["requested_annual_oil_metretes"]==1 and b["prior_receipt_reported"] and b["prior_year"]==6 and b["reported_nonreceipt_from_year"]==7 and b["prior_end_day"]==30 and b["actual_oil_receipt"] is None and b["actual_allocated_amount"] is None
+    assert m["householdBread"]["actual_support_quantity"] is None and m["purchaseChoice"]["actual_price"] is None and m["purchaseChoice"]["actual_receipt"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R180: parallel property claims and jointly requested annual oil, no independent receipt.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -4627,3 +4656,4 @@ if __name__=="__main__":
     verify_r177()
     verify_r178()
     verify_r179()
+    verify_r180()
