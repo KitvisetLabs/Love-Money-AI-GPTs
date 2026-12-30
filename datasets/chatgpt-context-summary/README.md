@@ -68,3 +68,6 @@ The owner confirmed publication of screened research summaries only. [16 new rec
 
 ## Screened v13 supplement (30 Dec 2026)
 [One new screened production economics concept](research_directions_v13.jsonl), [manifest](research_directions_v13_manifest.json), [validator](verify_research_directions_v13.py). 58 across thirteen separate releases, one direct nontruncated source; commercial details and financing excluded. Not full account export or training rights.
+
+## Screened v14 supplement (30 Dec 2026)
+[New screened energy/air quality research concept](research_directions_v14.jsonl), [manifest](research_directions_v14_manifest.json), [validator](verify_research_directions_v14.py). 59 across fourteen releases; no process instructions, commercial/private details, full export or training rights.
