@@ -1,0 +1,57 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-30",
+  "record": "CTX10-001",
+  "evidence_class": "SOURCE_COMPARISON_AND_ORIGINAL_SYNTHETIC_DYNAMICS",
+  "sources": [
+    {
+      "creator": "Benjamin A. Olken (2007)",
+      "title": "Monitoring Corruption: Evidence from a Field Experiment in Indonesia",
+      "url": "https://doi.org/10.1086/517935",
+      "author_version": "https://www.nber.org/papers/w11753",
+      "endpoint": "project missing expenditure percentage-point difference",
+      "scope": "Randomized audit probability 4% to 100%; >600 village-road projects; about 8 percentage-point reduction in cost discrepancy; grassroots monitoring little average impact. Not an individual or global model.",
+      "rights": "Publication facts, no source data or code copied."
+    },
+    {
+      "creator": "Eric Avis, Claudio Ferraz & Frederico Finan (2018)",
+      "title": "Do Government Audits Reduce Corruption? Estimating the Impacts of Exposing Corrupt Politicians",
+      "url": "https://doi.org/10.1086/699209",
+      "author_version": "https://www.nber.org/papers/w22443",
+      "endpoint": "future audited misconduct relative change and subsequent legal-action likelihood",
+      "scope": "Random Brazilian municipal audit program; past audit associated with 8% lower future corruption and 20% greater subsequent legal-action likelihood in authors' estimates. Different endpoint from expenditure percentage points; mechanisms model-dependent.",
+      "rights": "Publication facts, no source data or code copied."
+    }
+  ],
+  "rows": [
+    {
+      "id": "contracting",
+      "a": "1/2",
+      "b": "1",
+      "x0": "0",
+      "expected_x4": "15/8",
+      "fixed_point": "2"
+    },
+    {
+      "id": "unit",
+      "a": "1",
+      "b": "1",
+      "x0": "0",
+      "expected_x4": "4",
+      "fixed_point": null
+    },
+    {
+      "id": "expanding",
+      "a": "3/2",
+      "b": "1",
+      "x0": "0",
+      "expected_x4": "65/8",
+      "fixed_point": "-2"
+    }
+  ],
+  "actual_parameter_estimate": null,
+  "actual_institution_prediction": null,
+  "individual_claims": false,
+  "proven_supernatural_mechanism": false,
+  "operational_authority": false
+}
