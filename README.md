@@ -151,3 +151,5 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 - [Screened v12 research direction](datasets/chatgpt-context-summary/research_directions_v12_manifest.json): 57 cumulative; incomplete account coverage, no raw chats or automatic training rights.
 
 - [R57 institutional capacity evidence scope](research/LM-INSTITUTIONAL-CAPACITY-R57.md): formal, spending, perception and service separated; synthetic control only.
+
+- [R57 integration evidence ledger](research/integration/CROSS_PROJECT_INTEGRATION_R57.md): 24 exact source pins, all 11 repositories, 104 model references, 57 screened summaries, 414 water packets; no actual authority or native inference.
