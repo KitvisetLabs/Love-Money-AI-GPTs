@@ -474,3 +474,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R195 petition claims versus principal receipt](LM-HIST-REL-R195.md): UPZ123/124 claims and UPZ125 explicit loan12 silver received, no repayment/default inferred.
 
 - [R196 temple registration endorsement scope](LM-HIST-REL-R196.md): seven Greek endorsements/four group keys; no actual transaction count or receipt.
+
+- [R197 filing procedure and deposited contract](LM-HIST-REL-R197.md): UPZ150 conditional interest; pp596/603 actual registry procedure and deposit of contract not cash.
