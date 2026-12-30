@@ -1,0 +1,46 @@
+{
+  "id": "LM-ELIGIBLE-DENOMINATOR-R94",
+  "owner": "Kanutsanan Pongpanna",
+  "classification": "historical primary and original hypothetical denominator comparisons; no private data",
+  "sources": [
+    {
+      "creator": "DDbDP contributors P.Enteux.59 (1931)",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3334.xml",
+      "license": "CC BY 3.0"
+    },
+    {
+      "creator": "Wei He et al. (2020)",
+      "url": "https://doi.org/10.3390/en13010073"
+    },
+    {
+      "creator": "KitvisetLabs QGR SCM R94",
+      "url": "https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/082856c6e42d3061208c22bf2b1dc3277e8afcd3/research_tracks/QGR-008_G_PHASE4_SYNTHETIC_CALIBRATION_SHIFT_CONTROL_2026-12-30.md",
+      "scope": "review branch; synthetic only"
+    }
+  ],
+  "historical": {
+    "annual_rates": [
+      3,
+      3.5
+    ],
+    "same_eligible_area_conditional_rate": 6.5,
+    "actual_eligible_area": null,
+    "actual_rent": null
+  },
+  "water": {
+    "gross_volume_a": 85.5,
+    "gross_volume_b": 51.3,
+    "synthetic_a_qualified_fraction": 0.5,
+    "synthetic_b_qualified_fraction": 1,
+    "conditional_volume_ratio": 0.8333333333333334,
+    "actual_qualified_volume": null
+  },
+  "scm": {
+    "fixed_threshold": 3,
+    "synthetic_fpr_before": 0.05,
+    "synthetic_fpr_shifted": 0.15,
+    "actual_entity": null
+  },
+  "rule": "Eligibility, acceptance, and calibration are separately typed: reported base quantity does not identify accepted endpoint or legitimize classifier attribution.",
+  "next": "Independently verify real denominator and independent calibration; no actual financial or entity outcome."
+}
