@@ -106,3 +106,5 @@ undefined
 - [R142 land and agricultural obligations](LM-HIST-REL-R142.md): 70/30 classes not principal, ten-aroura docket not double-counted.
 
 - [R143 grain-or-price, labor release and land complaint](LM-HIST-REL-R143.md): 18+6=24, alternative remedy and independent outcome hold.
+
+- [R144 fractional grain register and joint receipt](LM-HIST-REL-R144.md): separate categories, conditional numeric subtotals and distinct year2 unknown.

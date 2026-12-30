@@ -1,0 +1,11 @@
+# R144 — Fractional grain register and joint receipt scope
+
+Five new source records, DDbDP contributors, P.Sorb.1 (1966), TEI CC BY 3.0, exact 39a766f1c269cda5046e4e59bcce16f5a5774abe.
+
+- [DDbDP contributors; P.Sorb.1 52 (1966), TM3167](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3167.xml): r2/v6 dispatch wording and grain docket, amount or delivery unknown.
+- [DDbDP contributors; P.Sorb.1 53 (1966), TM3168](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3168.xml): r5–10/v12 grain request and favorable treatment vocabulary, damaged amount and delivery unknown.
+- [DDbDP contributors; P.Sorb.1 55 (1966), TM3170](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3170.xml): ll.4–7 seed/administrative wording damaged, no quantity or completion.
+- [DDbDP contributors; P.Sorb.1 56 (1966), TM3171](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3171.xml): r1–9 year7 Epeiph8 report of grain received Pauni21–30; Arsinoe lines8–9 seed wheat219⅓, barley72⅙, olyra114½⅓, rent wheat262⅓+1/12, barley384+1/12. Conditional within-commodity sums wheat481¾, barley456¼, same unit assumed (not locally restated), retain seed/rent categories; no full register sum.
+- [DDbDP contributors; P.Sorb.1 57 (1966), TM3172](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3172.xml): ll.1–10 receipt wording for common wheat, year1 six artabas; separate year2 receipt entry same account context, wheat label low confidence restored and missing amount. Six not twice six or complete balance.
+
+Exact fraction arithmetic only, no pooling different commodities or fiscal categories as settled payment. Register is authored receipt/account assertion, not independent cargo delivery; a separate dated receipt matched by party, commodity, amount and accounting period could corroborate. Institutional shared resources and agricultural collection, no current financial authority; religion not explicit, retain R141 separate. LM028 event model, LM029 symbolic, LM027 hold. Abhidhamma-inspired distinction of conditions and revision; all eight lanes in [register](datasets/LM-HIST-REL-R144.json).

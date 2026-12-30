@@ -3348,6 +3348,37 @@ def verify_r143():
     assert all(m[k]["financial_amount"] is None for k in ("letterDelivery","agriculturalLetter"))
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R143: alternate grain-or-price remedy, completion and complaint scope.")
+def verify_r144():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R144.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["grainRegister"]; b=m["jointReceipt"]
+    assert F(a["seed"]["wheat"])==219+F(1,3) and F(a["seed"]["barley"])==72+F(1,6) and F(a["seed"]["olyra"])==114+F(1,2)+F(1,3)
+    assert F(a["rent"]["wheat"])==262+F(1,3)+F(1,12) and F(a["rent"]["barley"])==384+F(1,12)
+    assert F(a["seed"]["wheat"])+F(a["rent"]["wheat"])==F(a["within_wheat_numeric"])==F(1927,4)
+    assert F(a["seed"]["barley"])+F(a["rent"]["barley"])==F(a["within_barley_numeric"])==F(1825,4)
+    assert a["same_unit_assumed"] and a["full_register_total"] is None and a["actual_independent_delivery"] is None
+    assert b["year1_wheat_artabas"]==6 and b["year2_wheat_artabas"] is None and b["year2_label_restored_low"] and b["actual_independent_settlement"] is None
+    assert all(m[k]["quantity"] is None and m[k]["delivery"] is None for k in ("grainFragment","grainRequest","seedFragment"))
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R144: exact fractional source register, separate fiscal categories and receipt scope.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -3490,3 +3521,4 @@ if __name__=="__main__":
     verify_r141()
     verify_r142()
     verify_r143()
+    verify_r144()
