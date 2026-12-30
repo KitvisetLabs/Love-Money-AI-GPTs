@@ -1,0 +1,237 @@
+{
+  "packet": "LM-HIST-REL-R125",
+  "input": "492c87763224daddd46304af20f978d31e3f16b7",
+  "sources": [
+    {
+      "id": "monastic_order",
+      "tm": 989424,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/989/989424.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/989/989424.xml",
+      "blob": "0dc682445d6cdd435d87a12b608847ce96379c35",
+      "creator": "DDbDP contributors; APF69 (2023), 410–419",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/989424"
+    },
+    {
+      "id": "tax4",
+      "tm": 38285,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/38/38285.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/38/38285.xml",
+      "blob": "225ac2e0d2fe0a3ac7d94432e8b1d9e6bc459af6",
+      "creator": "DDbDP contributors; P.Lond.3 1071a descr. (1907); APF68 (2022), 147–150",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/38285"
+    },
+    {
+      "id": "tax1",
+      "tm": 38308,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/38/38308.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/38/38308.xml",
+      "blob": "406c30141b111f5bbe44d8cab056cabe8a7586e9",
+      "creator": "DDbDP contributors; P.Lond.3 1155a descr. (1907); APF68 (2022), 152–154",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/38308"
+    },
+    {
+      "id": "loan_stub",
+      "tm": 144329,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/144/144329.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/144/144329.xml",
+      "blob": "ac67b3c29411c58b46e0caa24a5a514c80022ae7",
+      "creator": "DDbDP contributors; BASP52 (2015), 79–85; SB Kopt.5 2218 (2020)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/144329"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "monastic_order",
+      "tokens": [
+        "<foreign xml:lang=\"cop\">",
+        "οἴν<ex>ου",
+        "κνίδ<ex>ια",
+        "<num value=\"3\">γ",
+        "ὀρν<ex>ί</ex>θ",
+        "<num value=\"2\">β",
+        "καθαρὰ <num value=\"6\">ϛ",
+        "δρέπα<ex>νον",
+        "<handShift new=\"m2\"/>"
+      ]
+    },
+    {
+      "source": "tax4",
+      "tokens": [
+        "Δανιηλίου",
+        "<num value=\"4\">τετάρτης",
+        "<num value=\"11\">ἕνδεκ",
+        "<num value=\"1/2\">𐅵",
+        "ἄκυρον",
+        "ἀνίσχυρ",
+        "<num value=\"6\">ϛ"
+      ]
+    },
+    {
+      "source": "tax1",
+      "tokens": [
+        "Δανιηλίου",
+        "<num value=\"1\">π",
+        "<num value=\"11\">ἕνδ",
+        "<num value=\"11\">ια",
+        "ἀπαι<ex>τητοῦ"
+      ]
+    },
+    {
+      "source": "loan_stub",
+      "tokens": [
+        "This text has not been added to papyri.info yet.",
+        "<ab/>"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "monastic_order",
+      "id": "R125-1",
+      "scope": {
+        "wine_containers": 3,
+        "birds": 2,
+        "other_number": 6,
+        "other_unit": null,
+        "single_item_rows": 4,
+        "homogeneous_quantity": null,
+        "money_value": null,
+        "actual_delivery": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "tax4",
+      "id": "R125-2",
+      "scope": {
+        "indiction": 4,
+        "keratia": "23/2",
+        "restated": "23/2",
+        "other_number": 6,
+        "other_context_damaged": true,
+        "actual_total": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "tax1",
+      "id": "R125-3",
+      "scope": {
+        "indiction": 1,
+        "keratia": 11,
+        "restated": 11,
+        "restatement_supplied": true,
+        "actual_total": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "loan_stub",
+      "id": "R125-4",
+      "scope": {
+        "text_available": false,
+        "amount": null
+      },
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "monastic_order": {
+      "wine_containers": 3,
+      "birds": 2,
+      "other_number": 6,
+      "other_unit": null,
+      "single_item_rows": 4,
+      "homogeneous_quantity": null,
+      "money_value": null,
+      "actual_delivery": null
+    },
+    "tax4": {
+      "indiction": 4,
+      "keratia": "23/2",
+      "restated": "23/2",
+      "other_number": 6,
+      "other_context_damaged": true,
+      "actual_total": null
+    },
+    "tax1": {
+      "indiction": 1,
+      "keratia": 11,
+      "restated": 11,
+      "restatement_supplied": true,
+      "actual_total": null
+    },
+    "loan_stub": {
+      "text_available": false,
+      "amount": null
+    },
+    "cross": {
+      "shared_name": true,
+      "indictions_distinct": true,
+      "conditional_difference": "1/2",
+      "same_event": null,
+      "aggregate": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Seek complete monastic and taxation counterparts."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Separate public tax, inheritance and institutional ordering."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Document payer/collector roles and distinct events."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Marker/monastic title not personal faith or efficacy."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Typed commodities, date keys and independent tax scopes."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Retain absent text flag; LM027 held."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "No spiritual authority claims."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Seek print edition for Coptic loan stub."
+    }
+  ],
+  "limits": [
+    "No historical complete balance or actual payment beyond documentary statements, no spiritual efficacy. LM028 event-specific; LM029 symbolic."
+  ]
+}

@@ -1,0 +1,14 @@
+# LM-HIST-REL-R125: Monastic order and distinct public tax contexts
+Research owner Kanutsanan Pongpanna. New late antique and early medieval source cases with documentary and theological evidence distinguished.
+
+- DDbDP contributors; APF69 (2023), 410–419: [TM 989424, pinned TEI](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/989/989424.xml), blob `0dc682445d6cdd435d87a12b608847ce96379c35`; DDbDP TEI CC BY 3.0; original analysis. [Metadata](https://papyri.info/current/989424).
+- DDbDP contributors; P.Lond.3 1071a descr. (1907); APF68 (2022), 147–150: [TM 38285, pinned TEI](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/38/38285.xml), blob `225ac2e0d2fe0a3ac7d94432e8b1d9e6bc459af6`; DDbDP TEI CC BY 3.0; original analysis. [Metadata](https://papyri.info/current/38285).
+- DDbDP contributors; P.Lond.3 1155a descr. (1907); APF68 (2022), 152–154: [TM 38308, pinned TEI](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/38/38308.xml), blob `406c30141b111f5bbe44d8cab056cabe8a7586e9`; DDbDP TEI CC BY 3.0; original analysis. [Metadata](https://papyri.info/current/38308).
+- DDbDP contributors; BASP52 (2015), 79–85; SB Kopt.5 2218 (2020): [TM 144329, pinned TEI](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/144/144329.xml), blob `ac67b3c29411c58b46e0caa24a5a514c80022ae7`; DDbDP TEI CC BY 3.0; original analysis. [Metadata](https://papyri.info/current/144329).
+
+- TM989424 (eighth-century monastery of Apa Apollo per metadata), ll1–11. Cross markers, Coptic heading, Greek listed goods: three wine containers, two birds, another six (unit not resolved here), four single-item rows incl sickle; second-hand assent. Object categories not homogeneous quantity or money. No total market value, independent delivery, personal faith or supernatural efficacy.
+- TM38285, ll2–5: public annona/canonica fourth indiction, gold11½ keratia restated11½ (not23). Mentions invalidation and damaged further six, whose scope remains unknown. No addition or final balance.
+- TM38308, ll1–4: public tax first indiction, gold11 keratia, restatement supplied; also references heir of Daniel. Different indiction and recording actors from TM38285. Arithmetic difference½ only same unit comparison, not a linked adjustment or outstanding debt. Shared name alone not event identity.
+- TM144329, Coptic monastic loan catalogue candidate: exact pinned TEI empty stub. No transaction amount, reading or outcome inferred. Seek actual edition externally and reevaluate rights.
+
+LM-028 event-specific condition and typed quantity; LM-029 conceptual only. Joins require explicit document/event/date/role linkage, not common name or numerical proximity. All eight lane handoffs, LM027 held. Run `python3 research/verify_research_register.py`.

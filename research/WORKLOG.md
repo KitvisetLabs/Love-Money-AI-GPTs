@@ -68,3 +68,5 @@ undefined
 - [R123 Temple repair, survey and inventory](LM-HIST-REL-R123.md): rational area and incomplete accounting scopes.
 
 - [R124 Family remittance and tax fee scope](LM-HIST-REL-R124.md): conditional remainder, editorial variants and unknown margin unit.
+
+- [R125 Monastic order and tax event scope](LM-HIST-REL-R125.md): typed goods and distinct dated taxes, missing source hold.

@@ -2750,6 +2750,34 @@ def verify_r124():
     assert sum(e["entries"])==e["conditional_partial"]==60 and F(e["margin_value"])==F(523,6) and e["margin_unit"] is None and e["whole_balance"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R124: letter allocation, receipt editorial variants, shared payment and marginal scope.")
+def verify_r125():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R125.json").read_text(encoding="utf-8")); m=p["model"]; a=m["monastic_order"]; b=m["tax4"]; c=m["tax1"]; d=m["loan_stub"]; e=m["cross"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert a["wine_containers"]==3 and a["birds"]==2 and a["other_unit"] is None and a["homogeneous_quantity"] is None and a["money_value"] is None and a["actual_delivery"] is None
+    assert F(b["keratia"])==F(b["restated"])==F(23,2) and b["other_context_damaged"] and b["actual_total"] is None
+    assert c["keratia"]==c["restated"]==11 and c["restatement_supplied"] and c["actual_total"] is None
+    assert not d["text_available"] and d["amount"] is None
+    assert b["indiction"]!=c["indiction"] and e["shared_name"] and F(b["keratia"])-c["keratia"]==F(e["conditional_difference"])==F(1,2) and e["same_event"] is None and e["aggregate"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R125: monastic typed order and distinct tax event scope.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -2873,3 +2901,4 @@ if __name__=="__main__":
     verify_r122()
     verify_r123()
     verify_r124()
+    verify_r125()
