@@ -241,3 +241,6 @@ Independent verification 24/24; all source CI green after corrected model count 
 ## R71 — screened coverage and serial dependence
 - [Coverage audit](datasets/chatgpt-context-summary/coverage-audit-r71.json) — six calls, five continuations,28 distinct conversations,18 cursors; unchanged59/14.
 - [Applied CTX2-010](research/datasets/LM-UNCERTAINTY-SERIAL-DEPENDENCE-SCOPE-R71.json) — Zhang (2006) [primary](https://doi.org/10.1088/0026-1394/43/4/S15), same synthetic sample count/marginal variance but different mean variance; no actual uncertainty. [Reproduce](research/verify_uncertainty_serial_dependence_r71.py).
+
+## R71 evidence map
+[11 repositories](research/integration/CROSS_PROJECT_INTEGRATION_R71.md) · [ledger](research/integration/cross_project_integration_r71.json) · model197, screened59/14, AW484/1438 actual tests.
