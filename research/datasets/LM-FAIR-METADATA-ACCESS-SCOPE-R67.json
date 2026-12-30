@@ -1,0 +1,60 @@
+{
+  "id": "LM-FAIR-METADATA-ACCESS-SCOPE-R67",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-30",
+  "evidence_class": "PUBLIC_METHOD_REFERENCE_AND_SYNTHETIC_SCOPE",
+  "dataset_record": "CTX2-013",
+  "dataset_commit": "9bf6cb1ef61845c4d476bd5fa68e71964a47beb1",
+  "source": {
+    "creator": "Mark D. Wilkinson et al. (2016)",
+    "title": "The FAIR Guiding Principles for scientific data management and stewardship",
+    "url": "https://doi.org/10.1038/sdata.2016.18",
+    "locator": "Accessibility principles A1.2, A2 and reusability provenance/license, machine-actionability",
+    "rights": "Open access article; paraphrased principles and original toy fixture; exact publication rights independently verify before copying source text."
+  },
+  "synthetic": {
+    "cases": [
+      {
+        "case": "metadata_only",
+        "metadata": true,
+        "bytes": false,
+        "rights": "unknown",
+        "scope": false,
+        "expected": false
+      },
+      {
+        "case": "visible_data_no_rights",
+        "metadata": true,
+        "bytes": true,
+        "rights": "unknown",
+        "scope": false,
+        "expected": false
+      },
+      {
+        "case": "restricted_wrong_scope",
+        "metadata": true,
+        "bytes": true,
+        "rights": "declared",
+        "scope": false,
+        "expected": false
+      },
+      {
+        "case": "exact_purpose_scoped",
+        "metadata": true,
+        "bytes": true,
+        "rights": "declared",
+        "scope": true,
+        "expected": true
+      }
+    ],
+    "actual_user_data_access": null,
+    "actual_training_rights": null,
+    "actual_redistribution_rights": null
+  },
+  "cross_project": {
+    "source": "https://github.com/KitvisetLabs/Kitviset-AI-App/blob/6a36183082bc547fdd133c97c7c43c3f9a8de5b6/docs/model-registry/open-model-registry-2026-12-30.json",
+    "scope": "Exact official revision metadata permits discovery, not use. Unknown DeepSeek license held, NVIDIA custom terms, no model weights or execution."
+  },
+  "boundary": "Synthetic structural flags only; even toy pass not authorization or permission for actual training/redistribution. FAIR accessibility may include authentication and retained metadata where data inaccessible. No private text.",
+  "next": "Separate catalog availability, exact underlying consent/rights, purpose, and independently observed access for every data/model object."
+}

@@ -87,3 +87,7 @@ The owner confirmed publication of screened research summaries only. [16 new rec
 ## R66 — screened coverage and reproducibility/replication distinction
 - [Coverage audit](coverage-audit-r66.json) — six searches, 24 distinct conversations, one partial query, fifteen outstanding; 59/14 unchanged.
 - [Applied CTX2-010](../../research/datasets/LM-REPRODUCIBILITY-REPLICATION-SCOPE-R66.json) — National Academies [2019 methods](https://www.nationalacademies.org/read/25303/chapter/2), original synthetic replay vs new sample; AW actual public data comparison separately scoped. [Reproduce](../../research/verify_reproducibility_replication_r66.py).
+
+## R67 — screened coverage and FAIR metadata/access distinction
+- [Coverage audit](coverage-audit-r67.json) — six searches, 37 distinct conversations, one partial, 17 outstanding; 59/14 unchanged.
+- [Applied CTX2-013](../../research/datasets/LM-FAIR-METADATA-ACCESS-SCOPE-R67.json) — Wilkinson et al. [FAIR principles](https://doi.org/10.1038/sdata.2016.18); machine metadata discoverability is distinct from data access, exact rights and permission. [Reproduce](../../research/verify_fair_metadata_access_scope_r67.py).
