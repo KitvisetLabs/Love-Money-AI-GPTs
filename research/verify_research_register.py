@@ -3935,6 +3935,37 @@ def verify_r162():
     assert b["actual_delivery"] is None and b["actual_adjudication"] is None and m["inheritance"]["ownership_proven"] is None and m["woolDispute"]["actual_finding"] is None and m["exchangeFragment"]["actual_exchange_rate"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R162: census row scope, exchange gap and conditional wool deposit.")
+def verify_r163():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R163.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["woolPetition"]; b=m["isisRebuild"]; c=m["gymnasiumPetition"]; d=m["houseRentPetition"]
+    assert a["reported_return_fleeces"]==40 and a["original_total"] is None and a["remaining"] is None and a["conditional_investigation"]
+    assert all(z["mediation_first"] and z["referral_fallback"] for z in (a,c,d))
+    assert b["official_inspection"] and b["conditional_demolition"] and b["rebuild_not_worse"] and b["actual_inspection"] is None and b["actual_completion"] is None
+    assert b["recto_date"]==b["verso_date"]==[25,26,13] and c["recto_date"]==c["verso_date"]==[1,30,13]
+    assert c["prior_adjudication_referenced_year"]-c["prior_demolition_referenced_year"]==c["conditional_elapsed_years"]==4
+    assert d["rent_rate_drachmas"]==5 and d["period_unit"] is None and d["period_count"] is None and d["actual_claim_total"] is None
+    assert m["rebuildFragment"]["official_permission"] is None and m["rebuildFragment"]["response_text_missing"] and c["actual_current_ruling"] is None and a["actual_resolution"] is None and d["actual_resolution"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R163: historical petition and conditional official response scope.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -4096,3 +4127,4 @@ if __name__=="__main__":
     verify_r160()
     verify_r161()
     verify_r162()
+    verify_r163()
