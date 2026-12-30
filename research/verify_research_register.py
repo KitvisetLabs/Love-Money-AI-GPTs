@@ -4121,6 +4121,36 @@ def verify_r168():
     assert m["woodAuction"]["wood_quantity"] is None and m["ringFragment"]["approx_illegible_lines"]==13 and m["ringFragment"]["claimed_amount"] is None and m["garmentForward"]["actual_return"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R168: bank transport purpose, petition price and missing endpoint.")
+def verify_r169():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R169.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["jointLoan"]; b=m["jointUseLoan"]; c=m["barleyPromise"]
+    assert sum(a["reported_lender_amounts"])==a["document_total"]==24 and a["document_total"]*a["total_mentions"]==a["naive_double_total"]==48 and a["actual_payment"] is None
+    assert b["reported_joint_copper_amount"]*b["mentions"]==b["naive_sum"]==600 and b["individual_allocation"] is None and b["actual_payment"] is None
+    assert a["conditional_acknowledgment"] and b["conditional_acknowledgment"]
+    assert c["reported_barley_artabas"]*c["mentions"]==c["naive_sum"]==30 and c["denial_oath_alternative_requested"] and c["actual_delivery"] is None
+    assert m["toolsCashLoan"]["tool_quantity"] is None and m["witnessedClaim"]["actual_witness_statement"] is None and m["serviceOath"]["actual_wage_amount"] is None
+    assert sum(z.get("mediation_first",False) for z in m.values())==4
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R169: historical joint loan attribution and conditional evidentiary procedure.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -4288,3 +4318,4 @@ if __name__=="__main__":
     verify_r166()
     verify_r167()
     verify_r168()
+    verify_r169()

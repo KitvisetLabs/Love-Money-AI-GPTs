@@ -156,3 +156,5 @@ undefined
 - [R167 wine inventory and pledge redemption](LM-HIST-REL-R167.md): conditional volume-weighted accounting, no actual settlement.
 
 - [R168 bank transport and property petitions](LM-HIST-REL-R168.md): typed logistics input and missing endpoint.
+
+- [R169 joint loan and witness/oath procedure](LM-HIST-REL-R169.md): allocation and conditional evidence, no settlement.
