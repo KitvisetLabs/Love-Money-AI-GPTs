@@ -384,3 +384,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R150 account fraction alternatives and temple/cargo scope](LM-HIST-REL-R150.md): quarter-obol internally consistent, alternative residual, temple valuation and capacity conditional.
 
 - [R151 cargo seed and complaint scope](LM-HIST-REL-R151.md): 300 not600, seeds100 conditional, complaint27 not33.
+
+- [R152 temple grain account correction](LM-HIST-REL-R152.md): 365⅛ corrected vs346⅛ deleted, oil/sesame units and resource roles.

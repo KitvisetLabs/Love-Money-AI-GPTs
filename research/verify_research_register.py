@@ -3597,6 +3597,36 @@ def verify_r151():
     assert m["transportBudget"]["actual_spending"] is None and m["detentionPetition"]["actual_release"] is None and m["detentionPetition"]["adjudication"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R151: duplicated cargo and complaint, conditional seed scope.")
+def verify_r152():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R152.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["templeGrainRegister"]; b=m["livestockComplaint"]
+    assert sum(F(v) for v in a["listed_values"])==F(a["sum"])==F(a["corrected_total"])==365+F(1,8)
+    assert F(a["corrected_total"])-F(a["deleted_total"])==a["correction_difference"]==19 and a["actual_independent_receipt"] is None
+    assert b["ox_pairs"]*2+b["female_donkeys"]+b["foals"]==b["conditional_animal_count"]==8 and b["actual_return"] is None and b["actual_debt"] is None
+    assert m["oilSesameObligation"]["oil_metretes"]==3 and m["oilSesameObligation"]["sesame_artabas_edition_reading"]==60 and m["oilSesameObligation"]["quantity_conversion"] is None and m["oilSesameObligation"]["actual_payment"] is None
+    assert m["transportObstacle"]["pack_animals"]==50 and m["transportObstacle"]["grain_quantity"] is None and m["transportObstacle"]["actual_delivery"] is None
+    assert m["royalRecoveryOrder"]["year_lemma"]==9 and m["royalRecoveryOrder"]["year_variant"]==5 and m["royalRecoveryOrder"]["actual_recovery"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R152: temple grain corrected arithmetic, distinct commodity and resource roles.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -3747,3 +3777,4 @@ if __name__=="__main__":
     verify_r149()
     verify_r150()
     verify_r151()
+    verify_r152()
