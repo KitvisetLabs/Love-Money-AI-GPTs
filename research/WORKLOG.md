@@ -62,3 +62,5 @@ undefined
 - [R120 Religious title, weighted loan and tax scope](LM-HIST-REL-R120.md): explicit documentary roles and same-unit arithmetic.
 
 - [R121 Council, inheritance and petition scope](LM-HIST-REL-R121.md): public/religious office, conditional amount and absent outcome.
+
+- [R122 Priestly office and revenue shares](LM-HIST-REL-R122.md): conditional mixed-unit revenue and editorial alternatives.

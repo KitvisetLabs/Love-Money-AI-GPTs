@@ -2667,6 +2667,33 @@ def verify_r121():
     assert c["priest_and_public_farmer_roles"] and not c["allegation_complete"] and all(c[k] is None for k in ("scope_exemption","financial_amount","outcome"))
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R121: council additional appropriation, conditional inheritance and incomplete petition.")
+def verify_r122():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R122.json").read_text(encoding="utf-8")); m=p["model"]; a=m["application"]; b=m["office_account"]; c=m["variant"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert a["total_offer"]-a["previous_offer"]==a["conditional_delta"]==1560
+    assert [F(v)/F(a["share"]) for v in a["net_share"]]==list(map(F,a["implied_net_total"])) and a["approved"] is None and a["paid"] is None
+    assert sum(b["components"])==b["stated_total_drachmas"]==447 and b["stated_total_obols"]==3 and b["full_price_reconciled"] is None
+    assert c["alternate_reading"]-c["current_reading"]==c["difference"]==1000 and sum(c["later_two_mentions"])==c["stated_residual"]==3000 and c["same_event_identity"] is None and c["talent_conversion"] is None and c["actual_transfer"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R122: office purchase, typed revenue share and editorial alternative.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -2787,3 +2814,4 @@ if __name__=="__main__":
     verify_r119()
     verify_r120()
     verify_r121()
+    verify_r122()
