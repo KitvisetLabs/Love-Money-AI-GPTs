@@ -4478,6 +4478,35 @@ def verify_r180():
     assert m["householdBread"]["actual_support_quantity"] is None and m["purchaseChoice"]["actual_price"] is None and m["purchaseChoice"]["actual_receipt"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R180: parallel property claims and jointly requested annual oil, no independent receipt.")
+def verify_r181():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R181.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["authorization"]; b=m["accountReport"]; c=m["oilRegister"]; d=m["measureOrder"]; e=m["review"]
+    assert a["year18_sesame"]+a["year19_sesame"]==a["base_sesame"]==2 and a["year18_castor"]+a["year19_castor"]==a["base_castor"]==2
+    assert a["base_sesame"]+a["replacement_sesame"]==a["authorized_sesame_total"]==3 and a["receipt_creation_instruction"] and a["actual_receipt"] is None
+    assert b["prior_sesame_choes"]==b["prior_castor_choes"]==6 and b["prior_delivery_administratively_reported"] and b["year19_instruction_missing"] and b["actual_new_delivery"] is None
+    assert c["register_rate_normalized_drachmas"]==21 and c["register_rate_original_drachmas"]==24 and c["rate_obols"]==2 and c["actual_new_delivery"] is None
+    assert d["measure_instruction_present"] and d["year18_editorial_original19"] and d["substitution_sesame_total"]==e["parallel_order_sesame_total"]==3 and d["actual_receipt"] is None and e["actual_receipt"] is None and e["reviewer_year_scope_question"]
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R181: administrative ration report, substitution order, recipient receipt still absent.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -4657,3 +4686,4 @@ if __name__=="__main__":
     verify_r178()
     verify_r179()
     verify_r180()
+    verify_r181()

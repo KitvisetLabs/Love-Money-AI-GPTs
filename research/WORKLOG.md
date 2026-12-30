@@ -180,3 +180,5 @@ undefined
 - [R179 temple deposits and parallel custody accounts](LM-HIST-REL-R179.md): principal1300, conditional penalty2400, parallel lead objects two vs unspecified not independent receipt.
 
 - [R180 parallel property claims and temple allowance](LM-HIST-REL-R180.md): repeated20 not60; jointly requested one oil metretes annually, receipt unknown.
+
+- [R181 linked administrative oil ration](LM-HIST-REL-R181.md): prior report6+6 choes, 2+2 metretes substitute sesame3, actual recipient receipt absent.
