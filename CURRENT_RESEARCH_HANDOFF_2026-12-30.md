@@ -1,3 +1,7 @@
+## R117 independent cold-start verification
+
+42/42 exact source blobs across 11 repositories, 27 distinct repo+commit; 47/49 source workflows green, two pending at independent observation. [AW host actual](https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/actions/runs/52827780404) 2116 pass; [SCM actual CPU](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/52827503644) synthetic missing marginal only; [registry actual](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52827380758) 351 exact refs. Direct UPZ118 judgment and execution order, not settlement. PG 2023 historic row arithmetic; Tao author abstract and conditional arithmetic, no qualified water. 60 screened; no raw private history or training authorization.
+
 ## Current research R117 (2026-12-31 ICT)
 
 [Machine-readable handoff](CURRENT_RESEARCH_HANDOFF.json) · [R117 integration](research/integration/CROSS_PROJECT_INTEGRATION_R117.md) · [exact ledger](research/integration/cross_project_integration_r117.json). Historical UPZ118 adjudication vs execution, complete 2015–24 Pangola nominal series, Tao reported outdoor normalized yield/SEC, mandatory SCM missing marginal, KC transfer monitoring no acceptance, 351 model references and 60 screened records. 42 exact source pins across 11 projects; AW 2116 host tests, four open PRs. No native inference, actual sensing/entities, construction or financial authority. Research-owner: Kanutsanan Pongpanna.
