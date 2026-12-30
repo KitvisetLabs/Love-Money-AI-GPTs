@@ -1,0 +1,81 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "round": "R52",
+  "concept": "CTX8-001 owner literary/political-economy research hypothesis; no empirical claim of motive",
+  "sources": [
+    {
+      "edition": "1215",
+      "display_source": "House of Lords Library Note LLN-2015-001, translated medieval text Appendix",
+      "url": "https://researchbriefings.files.parliament.uk/documents/LLN-2015-001/LLN-2015-001.pdf#page=26",
+      "rights": "selected paraphrased source facts only, translation rights not checked"
+    },
+    {
+      "edition": "1297 confirmation of Henry III charter",
+      "display_source": "US National Archives Magna Carta translation, clauses1,2,8,21,36,37",
+      "url": "https://www.archives.gov/exhibits/featured-documents/magna-carta/translation.html",
+      "rights": "selected paraphrased source facts only; rights not inferred"
+    }
+  ],
+  "rows": [
+    {
+      "id": "1215-12",
+      "kind": "normative_levy_condition",
+      "scope": "aid/scutage only",
+      "default": "common counsel",
+      "exception_count": 3,
+      "actual_execution": null
+    },
+    {
+      "id": "1215-14",
+      "kind": "normative_council_scope",
+      "scope": "specified prelates and great barons, direct tenure from Crown",
+      "notice_days_floor": 40,
+      "universal_population_vote": false,
+      "actual_execution": null
+    },
+    {
+      "id": "1297-1",
+      "kind": "normative_church_freemen_liberties",
+      "scope": "English Church, freemen",
+      "actual_execution": null
+    },
+    {
+      "id": "1297-8",
+      "kind": "normative_debt_enforcement_conditions",
+      "scope": "debtor movable goods and willingness sufficient; guarantor conditional",
+      "actual_execution": null
+    },
+    {
+      "id": "1297-21",
+      "kind": "normative_payment_rate",
+      "scope": "cart size",
+      "pence_per_day_2horse": 10,
+      "pence_per_day_3horse": 14,
+      "actual_execution": null
+    },
+    {
+      "id": "1297-36",
+      "kind": "normative_property_transfer_constraint",
+      "scope": "religious-house land transfer and leaseback prohibited; reversion conditional",
+      "actual_execution": null
+    },
+    {
+      "id": "1297-37",
+      "kind": "charter_recital_of_grant",
+      "scope": "one fifteenth movable goods, not audited cash collection",
+      "ratio": [
+        1,
+        15
+      ],
+      "actual_execution": null
+    }
+  ],
+  "derived": {
+    "conditional_three_vs_two_cart_rate_ratio": 1.4,
+    "synthetic_movable_units": 150,
+    "synthetic_one_fifteenth": 10,
+    "actual_received_revenue": null,
+    "actual_equivalent_modern_rate": null
+  },
+  "scope": "Historical comparative textual rules, not actual tax rate, state enforcement or individual motive; no direct lineage to other scriptures."
+}

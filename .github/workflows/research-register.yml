@@ -86,3 +86,4 @@ jobs:
       - run: python research/verify_institutional_trust_rounding_r51.py
       - run: python datasets/chatgpt-context-summary/verify_research_directions_v8.py
       - run: python research/integration/verify_cross_project_integration_r51.py
+      - run: python research/verify_charter_legitimacy_r52.py
