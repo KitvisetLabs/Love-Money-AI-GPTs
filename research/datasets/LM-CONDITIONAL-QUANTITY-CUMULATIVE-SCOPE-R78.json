@@ -1,0 +1,40 @@
+{
+  "id": "LM-CONDITIONAL-QUANTITY-CUMULATIVE-SCOPE-R78",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-30",
+  "evidence_class": "CROSS_DOMAIN_HISTORICAL_SOURCE_AND_SYNTHETIC_AGGREGATION",
+  "sources": [
+    {
+      "creator": "Kutlu, Erdinc, Tapia-Brito 2026",
+      "url": "https://doi.org/10.65582/aifsc.2026.015",
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "commit": "13a9a6beabab39524415db143a53d5eef61cd70b",
+      "path": "docs/aw_m03dk_kutlu_cumulative_validation_scope.json",
+      "scope": "Cumulative output discrepancy -6%, not individual errors or confidence interval."
+    },
+    {
+      "creator": "P.Lille historical documents, source-scoped R155",
+      "url": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/acac894c3f0d0313f0d5131c35b1416b5e84f00b/research/LM-HIST-REL-R155.md",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "commit": "acac894c3f0d0313f0d5131c35b1416b5e84f00b",
+      "path": "research/LM-HIST-REL-R155.md",
+      "scope": "Historically displayed quantity and local discrepancy, no payment proof."
+    }
+  ],
+  "synthetic": {
+    "observed": [
+      1,
+      1
+    ],
+    "comparison": [
+      0.2,
+      1.68
+    ],
+    "aggregate_ratio": 0.94,
+    "actual_event_accuracy": null
+  },
+  "actual_payment": null,
+  "actual_water_acceptance": null,
+  "authority": null,
+  "scope": "Independent examples only; matching aggregate does not prove individual event accuracy. No transfer between modern resource measurement and historical records, no raw data or authority."
+}
