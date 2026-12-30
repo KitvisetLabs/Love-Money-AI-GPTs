@@ -470,3 +470,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R193 actual royal-bank deposit versus valuation](LM-HIST-REL-R193.md): UPZ114 I exact receipt, 2 talents4426dr4ob, no full settlement; separate UPZ115/116.
 
 - [R194 survey and adjudication](LM-HIST-REL-R194.md): UPZ117 conditional area3½, UPZ118 claim1268 silver plus distinct copper damages, judgment/execute direction not actual receipt.
+
+- [R195 petition claims versus principal receipt](LM-HIST-REL-R195.md): UPZ123/124 claims and UPZ125 explicit loan12 silver received, no repayment/default inferred.

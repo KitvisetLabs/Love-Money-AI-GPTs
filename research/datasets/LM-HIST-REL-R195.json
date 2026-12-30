@@ -1,0 +1,185 @@
+{
+  "packet": "LM-HIST-REL-R195",
+  "input": "4cbf38fb4784e6c936a5335dac5513eb24017a2c",
+  "sources": [
+    {
+      "id": "dowryPetition",
+      "tm": 3515,
+      "creator": "DDbDP contributors; UPZ 1 123 (1927), earlier editions as listed",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3515.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3515.xml",
+      "blob": "63b711066d91467e9f345e4854131c7bc7141858",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3515"
+    },
+    {
+      "id": "grainClaim",
+      "tm": 3516,
+      "creator": "DDbDP contributors; UPZ 1 124 (1927), earlier editions as listed",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3516.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3516.xml",
+      "blob": "da9684c691ebd135c8d96d0973d0f36970eabc06",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3516"
+    },
+    {
+      "id": "loanAcknowledgment",
+      "tm": 3517,
+      "creator": "DDbDP contributors; UPZ 1 125 (1927), earlier editions as listed",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3517.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3517.xml",
+      "blob": "94692ca376fda9a2dcdb11fff73c7b5db6cb1710",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3517"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "dowryPetition",
+      "tokens": [
+        "<num value=\"2\">β</num>",
+        "σὺν τῆι ἡμιολίαι",
+        "<num value=\"2450\">Βυν</num> καὶ τόκον <num value=\"903\">ϡγ</num>",
+        "οὐκ ἀναπέμψαντες τὴν φερνήν"
+      ]
+    },
+    {
+      "source": "grainClaim",
+      "tokens": [
+        "ἑξαμάρτυρον πυροῦ",
+        "<num value=\"6\">ϛ</num>",
+        "ἡμι<supplied reason=\"lost\">ο</supplied>λίαν",
+        "<num value=\"8\">η</num> τοῦ αὐτοῦ"
+      ]
+    },
+    {
+      "source": "loanAcknowledgment",
+      "tokens": [
+        "δέκα δύο <num value=\"12\"/>",
+        "ἀ<supplied reason=\"lost\">τ</supplied>όκου<supplied reason=\"lost\">ς</supplied> εἰς μῆνας δέκα <num value=\"10\"/>",
+        "ὃ εἴληφεν",
+        "διὰ <choice><reg>χειρὸς</reg>",
+        "ἡμιόλιον παρα",
+        "ἑξήκοντα <num value=\"60\"/>",
+        "<num value=\"4\"/> καὶ ἡ πρᾶξις",
+        "ἔχω τὸ προ",
+        "οἱ ἕξ <num value=\"6\"/>"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "dowryPetition",
+      "id": "UPZ 1 123",
+      "scope": "reported dowry/debt",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "grainClaim",
+      "id": "UPZ 1 124",
+      "scope": "reported grain claim and official narrative",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "loanAcknowledgment",
+      "id": "UPZ 1 125",
+      "scope": "signed borrower acknowledgment of principal",
+      "documented_loan_received": true,
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "dowry": {
+      "reportedCopperTalents": 2,
+      "conditionalMultiplier": "3/2",
+      "conditionalDueTalents": 3,
+      "reportedLoanCopper": 2450,
+      "reportedInterestCopper": 903,
+      "conditionalSumCopper": 3353,
+      "interestAmountRatio": "903/2450",
+      "actualRepayment": null,
+      "period": null
+    },
+    "grain": {
+      "year": 6,
+      "petitionDay": 7,
+      "summonsReportedDay": 8,
+      "principalArtabas": 6,
+      "conditionalMultiplier": "3/2",
+      "conditionalDueArtabas": 9,
+      "actualDelivered": null
+    },
+    "loan": {
+      "year": 26,
+      "principalSilverDrachmas": 12,
+      "termMonths": 10,
+      "interestFreeTerm": true,
+      "documentedReceipt": true,
+      "defaultMultiplier": "3/2",
+      "conditionalDefaultSilver": 18,
+      "lateCopperDrachmasPerStaterMonth": 60,
+      "royalFineSilver": 4,
+      "witnessCount": 6,
+      "actualDefault": null,
+      "actualRepayment": null,
+      "actualLateInterest": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Seek actual dated repayment against UPZ125 or adjacent independent instrument; preserve principal receipt versus future obligations and default."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Seek actual dated repayment against UPZ125 or adjacent independent instrument; preserve principal receipt versus future obligations and default."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Seek actual dated repayment against UPZ125 or adjacent independent instrument; preserve principal receipt versus future obligations and default."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Seek actual dated repayment against UPZ125 or adjacent independent instrument; preserve principal receipt versus future obligations and default."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Seek actual dated repayment against UPZ125 or adjacent independent instrument; preserve principal receipt versus future obligations and default."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Seek actual dated repayment against UPZ125 or adjacent independent instrument; preserve principal receipt versus future obligations and default."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Seek actual dated repayment against UPZ125 or adjacent independent instrument; preserve principal receipt versus future obligations and default."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Seek actual dated repayment against UPZ125 or adjacent independent instrument; preserve principal receipt versus future obligations and default."
+    }
+  ],
+  "limits": [
+    "Reported petitions differ from contemporary contract and borrower acknowledgment; no evidence of actual repayment/default.",
+    "No conversion of copper/silver or loan advice, no current coercion/authority claim."
+  ]
+}

@@ -4887,6 +4887,35 @@ def verify_r194():
     assert len(p["lane_status"])==8 and all(r["actual_independent_settlement"] is None for r in p["rows"])
     print("R194: source-local survey area and judicial claim arithmetic, no actual execution/receipt")
 
+def verify_r195():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R195.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a,b,c=(m[k] for k in ("dowry","grain","loan"))
+    assert a["reportedCopperTalents"]*F(a["conditionalMultiplier"])==a["conditionalDueTalents"]==3 and a["reportedLoanCopper"]+a["reportedInterestCopper"]==a["conditionalSumCopper"]==3353 and F(a["reportedInterestCopper"],a["reportedLoanCopper"])==F(a["interestAmountRatio"]) and a["period"] is None and a["actualRepayment"] is None
+    assert b["principalArtabas"]*F(b["conditionalMultiplier"])==b["conditionalDueArtabas"]==9 and b["summonsReportedDay"]-b["petitionDay"]==1 and b["actualDelivered"] is None
+    assert c["principalSilverDrachmas"]==12 and c["termMonths"]==10 and c["interestFreeTerm"] and c["documentedReceipt"] and c["principalSilverDrachmas"]*F(c["defaultMultiplier"])==c["conditionalDefaultSilver"]==18
+    assert c["lateCopperDrachmasPerStaterMonth"]==60 and c["royalFineSilver"]==4 and c["witnessCount"]==6 and all(c[k] is None for k in ("actualDefault","actualRepayment","actualLateInterest"))
+    assert len(p["lane_status"])==8 and all(r["actual_independent_settlement"] is None for r in p["rows"])
+    print("R195: petition claims versus actual documented loan principal receipt, repayment unknown")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -5080,3 +5109,4 @@ if __name__=="__main__":
     verify_r192()
     verify_r193()
     verify_r194()
+    verify_r195()
