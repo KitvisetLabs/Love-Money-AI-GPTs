@@ -1,0 +1,264 @@
+{
+  "packet": "LM-HIST-REL-R126",
+  "input": "fe06a9e9ec9523438a744194cb6660e38b4d420f",
+  "sources": [
+    {
+      "id": "gold_tax",
+      "tm": 32596,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/32/32596.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/32/32596.xml",
+      "blob": "b25776663f19cb1804ea0fe785cc0e647488d772",
+      "creator": "DDbDP contributors; SB3 7034 (1927); BASP50 (2013),261–264",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/32596"
+    },
+    {
+      "id": "debt",
+      "tm": 20995,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/20/20995.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/20/20995.xml",
+      "blob": "e7c17c26877a55b3253dc07e3b99b76c349d799c",
+      "creator": "DDbDP contributors; P.Fouad1 54 (1939)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/20995"
+    },
+    {
+      "id": "expense",
+      "tm": 20998,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/20/20998.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/20/20998.xml",
+      "blob": "922cccf2975b0b66d6b54ed83f27a96d806e533f",
+      "creator": "DDbDP contributors; P.Fouad1 64 (1939)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/20998"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "gold_tax",
+      "tokens": [
+        "<num value=\"1/48\"",
+        "<num value=\"1/192\"",
+        "<num value=\"1/384\"",
+        "<num value=\"100\">ρ",
+        "<num value=\"25\">κε",
+        "<num value=\"17\">ιζ",
+        "<num value=\"210\">σ",
+        "<num value=\"205\">σ",
+        "<rdg>om.</rdg>"
+      ]
+    },
+    {
+      "source": "debt",
+      "tokens": [
+        "<num value=\"48\">μη",
+        "ἱ</hi>ερεῖ",
+        "φιλάνθρωπον καθʼ ἕτος",
+        "<num value=\"56\">νϛ",
+        "τὸ κεφάλαιον"
+      ]
+    },
+    {
+      "source": "expense",
+      "tokens": [
+        "ἀπέχομεν",
+        "δα",
+        "τήρ",
+        "<supplied reason=\"lost\">σοι μ</supplied>έρος",
+        "ἐνκαλοῦμεν",
+        "<num value=\"11\">ια"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "gold_tax",
+      "id": "R126-1",
+      "scope": {
+        "pairs": [
+          {
+            "parts": [
+              "1/12",
+              "1/48"
+            ],
+            "talents": 100
+          },
+          {
+            "parts": [
+              "1/48",
+              "1/192"
+            ],
+            "talents": 25
+          },
+          {
+            "parts": [
+              "1/48",
+              "1/192"
+            ],
+            "talents": 25
+          },
+          {
+            "parts": [
+              "1/96",
+              "1/192",
+              "1/384"
+            ],
+            "talents": 17
+          },
+          {
+            "parts": [
+              "1/6",
+              "1/24",
+              "1/96"
+            ],
+            "talents": 210
+          }
+        ],
+        "candidate_factor": 960,
+        "expected_exception": "35/2",
+        "exception_difference": "-1/2",
+        "alternative_talents": 205,
+        "conversion_proven": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "debt",
+      "id": "R126-2",
+      "scope": {
+        "principal_stated": 48,
+        "additional_number": 56,
+        "annual_rate": null,
+        "priest_witness_context": true,
+        "actual_repayment": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "expense",
+      "id": "R126-3",
+      "scope": {
+        "allocated_share_acknowledged": true,
+        "amount": null,
+        "actual_settlement": null
+      },
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "gold_tax": {
+      "pairs": [
+        {
+          "parts": [
+            "1/12",
+            "1/48"
+          ],
+          "talents": 100
+        },
+        {
+          "parts": [
+            "1/48",
+            "1/192"
+          ],
+          "talents": 25
+        },
+        {
+          "parts": [
+            "1/48",
+            "1/192"
+          ],
+          "talents": 25
+        },
+        {
+          "parts": [
+            "1/96",
+            "1/192",
+            "1/384"
+          ],
+          "talents": 17
+        },
+        {
+          "parts": [
+            "1/6",
+            "1/24",
+            "1/96"
+          ],
+          "talents": 210
+        }
+      ],
+      "candidate_factor": 960,
+      "expected_exception": "35/2",
+      "exception_difference": "-1/2",
+      "alternative_talents": 205,
+      "conversion_proven": null
+    },
+    "debt": {
+      "principal_stated": 48,
+      "additional_number": 56,
+      "annual_rate": null,
+      "priest_witness_context": true,
+      "actual_repayment": null
+    },
+    "expense": {
+      "allocated_share_acknowledged": true,
+      "amount": null,
+      "actual_settlement": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Verify plate and exact weight/talent context."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Separate tax assessment and actual receipt."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Trace witness and allocated share without identity speculation."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Priest witness not faith or personal merit classification."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Test candidate conversion against contrary row and alternatives."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Retain damaged values; LM027 held."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "No spiritual authority or monetary causality claim."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Seek independently dated rate/receipt or apparatus."
+    }
+  ],
+  "limits": [
+    "Conditional local factor is diagnostic, not historical established conversion or actual payment. LM028 event-specific; LM029 symbolic; no spiritual proof or financial advice."
+  ]
+}

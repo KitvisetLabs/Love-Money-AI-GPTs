@@ -332,3 +332,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R124 Family remittance and tax fee scope](LM-HIST-REL-R124.md): conditional remainder, editorial variants and unknown margin unit.
 
 - [R125 Monastic order and tax event scope](LM-HIST-REL-R125.md): typed goods and distinct dated taxes, missing source hold.
+
+- [R126 Gold-tax fraction controls](LM-HIST-REL-R126.md): local conditional factor 960 and counterexample, role uncertainty.

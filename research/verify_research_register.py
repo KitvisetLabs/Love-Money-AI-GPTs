@@ -2778,6 +2778,34 @@ def verify_r125():
     assert b["indiction"]!=c["indiction"] and e["shared_name"] and F(b["keratia"])-c["keratia"]==F(e["conditional_difference"])==F(1,2) and e["same_event"] is None and e["aggregate"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R125: monastic typed order and distinct tax event scope.")
+def verify_r126():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R126.json").read_text(encoding="utf-8")); m=p["model"]; a=m["gold_tax"]; c=m["debt"]; d=m["expense"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    predicted=[sum(map(F,r["parts"]))*a["candidate_factor"] for r in a["pairs"]]
+    observed=[r["talents"] for r in a["pairs"]]
+    assert predicted==[100,25,25,F(35,2),210] and observed==[100,25,25,17,210] and observed[3]-predicted[3]==F(a["exception_difference"]) and a["conversion_proven"] is None
+    assert c["principal_stated"]==48 and c["additional_number"]==56 and c["annual_rate"] is None and c["actual_repayment"] is None
+    assert d["allocated_share_acknowledged"] and d["amount"] is None and d["actual_settlement"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R126: local fraction-rate candidate and contrary row, debt scope.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -2902,3 +2930,4 @@ if __name__=="__main__":
     verify_r123()
     verify_r124()
     verify_r125()
+    verify_r126()
