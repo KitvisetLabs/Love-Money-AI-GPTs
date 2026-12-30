@@ -115,3 +115,7 @@ The owner confirmed publication of screened research summaries only. [16 new rec
 ## R73 — screened v15 staged site-network research
 - [v15](research_directions_v15_manifest.json) — one additional screened owner concept; 60 unique/15 releases. Six searches, four continuations,29 conversations,17 cursors, one truncated read with confirmed owner concept; no raw export or private links.
 - [Applied CTX15-001](../../research/datasets/LM-PEACE-PLACE-SCOPE-R73.json) — [LDD historical irrigation appendix](https://e-library.ldd.go.th/library/Ebook/bib10580.pdf#page=66) and [KC source](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/8f9084fab339891ad7bb8c94043a4fc9dc801608/02-Design-and-Architecture/pre_feasibility/kc_ban_du_irrigation_administrative_scope_fixture.json), synthetic site transfer gate, no permission or efficacy. [Reproduce](../../research/verify_peace_place_scope_r73.py).
+
+## R74 — screened coverage and public-works event scope
+- [Coverage audit](coverage-audit-r74.json) — six calls, three continuations,29 conversations,16 cursors,1 partial; unchanged60/15.
+- [Applied CTX15-001](../../research/datasets/LM-PEACE-PROCUREMENT-STAGE-SCOPE-R74.json) — public-source [KC exact record](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/0f19f84d16a18354313ba834b00cf9264b8d7819/02-Design-and-Architecture/pre_feasibility/kc_ban_du_public_works_stage_scope_fixture.json) and synthetic lifecycle event-identity checks; no actual access or permission. [Reproduce](../../research/verify_peace_procurement_stage_r74.py).

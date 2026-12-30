@@ -1,0 +1,60 @@
+{
+  "id": "LM-PEACE-PROCUREMENT-STAGE-SCOPE-R74",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-30",
+  "evidence_class": "PUBLIC_SOURCE_PIN_AND_SYNTHETIC_EVENT_SCOPE",
+  "dataset_record": "CTX15-001",
+  "source": {
+    "creator": "Ban Du SAO public works notices; DWR transfer index",
+    "url": "https://bandoo.go.th/index.php?_mod=eDNrS1hjVzRwWG89&no=Z0QxSQ",
+    "transfer_index": "https://division.dwr.go.th/wad/index.php/th/menu-wsss/transfer_document-2/northeast/buriram-tdoc",
+    "cross_repo": {
+      "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+      "commit": "0f19f84d16a18354313ba834b00cf9264b8d7819",
+      "path": "02-Design-and-Architecture/pre_feasibility/kc_ban_du_public_works_stage_scope_fixture.json"
+    },
+    "scope": "KC verified public notice identity; root public source reopening not available, exact KC readback, underlying DWR record unavailable. No procurement or rights assertion."
+  },
+  "synthetic": {
+    "cases": [
+      {
+        "id": "different_project",
+        "tender_id": "A",
+        "award_id": "B",
+        "completion_id": null,
+        "access_confirmed": false,
+        "expected": "hold"
+      },
+      {
+        "id": "same_project_award_only",
+        "tender_id": "A",
+        "award_id": "A",
+        "completion_id": null,
+        "access_confirmed": false,
+        "expected": "hold"
+      },
+      {
+        "id": "same_completed_access_unknown",
+        "tender_id": "A",
+        "award_id": "A",
+        "completion_id": "A",
+        "access_confirmed": false,
+        "expected": "hold"
+      },
+      {
+        "id": "all_same_comparative",
+        "tender_id": "A",
+        "award_id": "A",
+        "completion_id": "A",
+        "access_confirmed": true,
+        "expected": "comparative_only"
+      }
+    ],
+    "actual_completion": null,
+    "actual_site_access": null,
+    "actual_site_water_right": null,
+    "actual_permission": null
+  },
+  "boundary": "Fictional identifiers and stage gates; even completed evidence and access are not construction approval or land/water entitlement. Historic public project notices not a site contract; no outreach.",
+  "next": "Keep tender, award, verified completion, access and site-specific rights separate in staged site research."
+}
