@@ -184,3 +184,5 @@ undefined
 - [R181 linked administrative oil ration](LM-HIST-REL-R181.md): prior report6+6 choes, 2+2 metretes substitute sesame3, actual recipient receipt absent.
 
 - [R182 actual linked oil acknowledgements](LM-HIST-REL-R182.md): documented 2 of authorized3, linked onward2 not4, reported missing1, corrected value43 vs42+4 obols.
+
+- [R183 administrative corroboration and beneficiary scope](LM-HIST-REL-R183.md): reported two year19 versus linked receipt18/19, not six; supplemental receipt unknown.

@@ -4536,6 +4536,35 @@ def verify_r182():
     assert b["receipt_day_normalized"]==27 and b["receipt_day_original"]==7 and b["ultimate_beneficiary_individual_receipt"] is None and e["actual_later_delivery"] is None and m["futureYear"]["actual_year20_delivery"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R182: documented receipt two linked stages, authorized three, one disputed remainder; full settlement unknown.")
+def verify_r183():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R183.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["adminConfirmation"]; b=m["reviewYear"]; c=m["beneficiaryReceiptReport"]; d=m["scope"]
+    assert a["admin_report_sesame_metretes"]==b["admin_report_sesame_metretes"]==d["prior_receipt_R182"]==d["admin_confirmed_same_two"]==2 and a["year20_hathyr_delivery_for_years"]==b["allocation_years"]==[18,19] and d["matched_admin_same_event"]
+    assert b["normalized_year"]==18 and b["original_year"]==b["administrative_review_issue_year"]==20 and b["additional_delivery"] is None
+    assert c["beneficiaries_report_received_metretes"]==d["beneficiary_report_two"]==2 and c["reported_allocation_year"]==19 and c["new_request_years"]==[20,21] and c["same_transfer_as_R182_proven"] is None and not d["beneficiary_report_matches_year_scope"]
+    assert d["prior_receipt_R182"]+d["admin_confirmed_same_two"]+d["beneficiary_report_two"]==d["naive_total"]==6 and d["supplemental_one_receipt"] is None and d["whole_settlement"] is None and c["actual_new_year_delivery"] is None
+    assert a["year20_current_issue_reported_none"] and m["partialBeneficiary"]["actual_remainder_quantity"] is None and m["broaderAllowance"]["actual_total_arrears"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R183: linked admin corroboration and beneficiary-reported two with different year scope, no additional receipt.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -4717,3 +4746,4 @@ if __name__=="__main__":
     verify_r180()
     verify_r181()
     verify_r182()
+    verify_r183()
