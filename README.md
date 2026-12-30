@@ -37,15 +37,15 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 
 - [Public source-linked lexical retrieval benchmark R45](research/model-evaluation/RETRIEVAL_SCOPE_BASELINE_R45.md) — 8 source records, 12 fixed checks; compare actual retrieval models only after rights and runtime gates.
 
-- **[Current cross-project handoff for people and AI agents](CURRENT_RESEARCH_HANDOFF_2026-12-30.md)** — 11 verified directions, current model registry, screened dataset, [R48 cross-project evidence](research/integration/CROSS_PROJECT_INTEGRATION_R48.md) and reproducible next task. Earlier R02/R03 links below are historical.
+- **[Current cross-project handoff for people and AI agents](CURRENT_RESEARCH_HANDOFF_2026-12-30.md)** — 11 verified directions, current model registry, screened dataset, [R50 cross-project evidence](research/integration/CROSS_PROJECT_INTEGRATION_R50.md) and reproducible next task. Earlier R02/R03 links below are historical.
 
-- [Owner scope audit and research readiness](research/OWNER_SCOPE_AND_READINESS.md): read first, with original source locators and active R02 handoff.
+- [Owner scope audit and research readiness](research/OWNER_SCOPE_AND_READINESS.md): read first, with original source locators and historical R02 baseline.
 
 - [Research handoff — 2026-12-29](docs/RESEARCH_HANDOFF_2026-12-29.md): baseline, reproducible checks, open next task and evidence boundaries for collaborators and AI agents.
 - [Imported 29-source dataset and verification guide](datasets/drive-import/README.md).
 - [Love Money research hub: eight concurrent lanes, initial evidence register and next actions](research/README.md).
 
-- [Latest historical-political-religious research: R03](research/LM-HIST-POL-REL-R03-1225-ADMIN.md).
+- [Historical-political-religious baseline R03](research/LM-HIST-POL-REL-R03-1225-ADMIN.md).
 
 - [Mandatory dataset retrieval quality gate](datasets/drive-import/RETRIEVAL_QUALITY.md): 1,279 defective raw rows held; 4,001 remaining unverified candidates.
 
@@ -133,4 +133,4 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 
 ## Owner research continuity (30 Dec 2026)
 - [Cross-disciplinary directions and model intake](RESEARCH_CONTINUITY.md)
-- [Screened ChatGPT research dataset](datasets/chatgpt-context-summary/README.md) — 12 prior + 16 v2 + 8 v3 + 6 v4 + 5 v5 + 3 v6 = 50 screened summaries, not full export.
+- [Screened ChatGPT research dataset](datasets/chatgpt-context-summary/README.md) — 12 prior + 16 v2 + 8 v3 + 6 v4 + 5 v5 + 3 v6 + 2 v7 = 52 screened summaries, not full export.
