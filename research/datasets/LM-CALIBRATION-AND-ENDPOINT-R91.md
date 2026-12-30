@@ -1,0 +1,3 @@
+# R91 calibration and endpoint scope
+
+Research-owner: Kanutsanan Pongpanna. [SCM original blinded control](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/blob/fb09bdafd0252a0fcbeb783e54f672b889d29736/docs/SCM_GATE_002_BLINDED_DECODER_PAREIDOLIA_BENCHMARK_2026-09-28.md) treats noise/threshold events as distinct from identifying a source. [Ghiasi et al. 2025](https://doi.org/10.1038/s41598-025-03919-3) model output is distinct from harvested water. Original synthetic comparators, no actual detection/communication/financial endpoints. [Fixture](LM-CALIBRATION-AND-ENDPOINT-R91.json); [coverage](../../datasets/chatgpt-context-summary/coverage-audit-r91.json).
