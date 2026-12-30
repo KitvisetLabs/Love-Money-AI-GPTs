@@ -1,14 +1,15 @@
 # สวนสาระธรรมวาสนาบารมี — สถานที่แห่งแรกในภพมนุษย์ที่เจ้าของโครงการวิกัปไว้สำหรับเกศแก้วจุฬามณี
-Research-owner: Kanutsanan Pongpanna · 30 ธันวาคม 2569 เวลา 18:54 น. ICT
+Research-owner: Kanutsanan Pongpanna · 30 ธันวาคม 2569; designation 18:54 ICT, numeric map pin requested 19:14 ICT.
 
-**สถานที่ตั้งต้นที่เจ้าของกำหนด: สวนสาระธรรมวาสนาบารมี** (ตำบลบ้านดู่ อำเภอนาโพธิ์ จังหวัดบุรีรัมย์ 31230) — [Google Maps ที่เจ้าของระบุ](https://maps.app.goo.gl/uof8z2L8Yu5VcW9c8)
+**สวนสาระธรรมวาสนาบารมี — พิกัด WGS84 ละติจูด 15.6882795°N, ลองจิจูด 102.9898702°E** · ตำบลบ้านดู่ อำเภอนาโพธิ์ จังหวัดบุรีรัมย์ 31230 · Plus Code MXQQ+8W
 
-ผู้กำกับการวิจัยกำหนดสถานที่นี้เป็นสถานที่แห่งแรกสำหรับโครงการก่อสร้างเกศแก้วจุฬามณีบนโลกมนุษย์ ตามเจตนารมณ์และการวิกัปของเจ้าของโครงการ เป็นหลักตั้งต้นที่ทุกสายงานที่เกี่ยวข้องต้องอ่านก่อนศึกษาความเป็นไปได้ด้านก่อสร้าง สันติภาพ เศรษฐกิจ การเงิน และคัมภีร์โลกาธิบดี. **Owner-designated first terrestrial project site**, not a claim of established universal historical firstness or supernatural causation.
+[แผนที่เจ้าของกำหนด](https://maps.app.goo.gl/uof8z2L8Yu5VcW9c8) · [เปิดพิกัดตัวเลข](https://www.google.com/maps?q=15.6882795,102.9898702). Live selected Google Maps place showed same place identifier `0x31185d23288c4989:0x5949b38bf2cf9f66` and URL fragment `!3d15.6882795!4d102.9898702`; public POI point verified, not surveyed precision or parcel. Prior null coordinate state remains historical in R72 exact commit.
 
-Google Maps short link resolved on 2026-12-30 ICT (HTTP 200) to the named place: สวนสาระธรรมวาสนาบารมี ศรัทธาสตาร์ทอัพ (เทวสถานพระศรีอริยเมตไตรย), ตำบลบ้านดู่ อำเภอนาโพธิ์ จังหวัดบุรีรัมย์ 31230. Place listing only; no verified numeric coordinates, land parcel, land title, site survey, permission or approved construction. Previous Na Phu regional research remains historical and is not the first designated place. No peace efficacy, physical build, finance, or public outreach authorized by this designation.
+ผู้กำกับการวิจัยกำหนดเป็นสถานที่แห่งแรกของโครงการก่อสร้างเกศแก้วจุฬามณีบนโลกมนุษย์ตามเจตนารมณ์และการวิกัปของเจ้าของ ทั้งการวิจัยสันติภาพและก่อสร้างใช้จุดนี้เป็นหลักตั้งต้น. Not independent proof of universal firstness, supernatural causality or efficacy. No surveyed coordinate, land title, parcel boundary, land/water right, site survey, construction approval or actual peace outcome. No actual survey, outreach or build authorized.
 
-- [KC canonical site register](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/752409301e968a8a37036604aa8022522427ba7b/datasets/m2-site-baseline/OWNER_DESIGNATED_FIRST_SITE_2026-12-30.md) — peace-first P007, physical M2 site research; PR #2 remains under review, not merged.
-- [Lokathibodi site crosswalk](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/6b8b68adf3f485a126da95c953915ef9bc9bdfe5/KETSKAEW_CHULAMANI/SITE_DESIGNATION_2026-12-30.md) — canon 5 books/94 chapters and lanes unchanged; interpretive owner premise only.
-- [Machine integration ledger](cross_project_integration_r72.json) — exact owner site and crosswalk pins.
+- [KC canonical current site register](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/57d176913b382a9fa50d06de4a116fc28c793e18/datasets/m2-site-baseline/OWNER_DESIGNATED_FIRST_SITE_2026-12-30.md) (PR #2 review, CI 52748053630 success).
+- [Lokathibodi current crosswalk](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/9c4ee61e516c6df88773c3222c763f23f3e68668/KETSKAEW_CHULAMANI/SITE_DESIGNATION_2026-12-30.md), canon 5/94 unchanged.
+- [AW machine context](https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/da96194688ba4fd2e4c67622a2de4facb718bf62/docs/KC_MAP_PIN_CONTEXT_2026-12-30.md): verified site pin is not AWG test-site identity or prior gridded climate proxy.
+- [R74 machine ledger](cross_project_integration_r74.json) — exact scope pins.
 
-Next: use the supplied map location as the reference for public-data desk pre-feasibility; separately verify parcel, jurisdiction, rights, local context, access, flood/geotechnical/water/environmental conditions and licensed professional review before any actual design, survey or construction claim.
+Next: exact public-data desk review of parcel/jurisdiction, access, flood/geotechnical/water and environmental conditions under proper distinctions; matched site and machine-specific inputs only, no actual approval.

@@ -1,7 +1,7 @@
 # Love-Money-AI-GPTs
 
 ## สถานที่แห่งแรกในภพมนุษย์ที่เจ้าของโครงการวิกัปไว้สำหรับเกศแก้วจุฬามณี
-**สวนสาระธรรมวาสนาบารมี** (ตำบลบ้านดู่ อำเภอนาโพธิ์ จังหวัดบุรีรัมย์ 31230) · [แผนที่](https://maps.app.goo.gl/uof8z2L8Yu5VcW9c8) · [ข้อกำหนดตั้งต้นและการบูรณาการ](research/integration/KC_OWNER_DESIGNATED_FIRST_SITE_2026-12-30.md). ระบุเป็นสถานที่กำหนดโดยเจ้าของโครงการ; ยังไม่ใช่หลักฐานสิทธิในที่ดิน อนุมัติก่อสร้าง หรือผลสันติภาพ.
+**สวนสาระธรรมวาสนาบารมี — 15.6882795°N, 102.9898702°E** (ต.บ้านดู่ อ.นาโพธิ์ จ.บุรีรัมย์ 31230) · [แผนที่พิกัด](https://www.google.com/maps?q=15.6882795,102.9898702) · [ข้อกำหนดตั้งต้น](research/integration/KC_OWNER_DESIGNATED_FIRST_SITE_2026-12-30.md). หมุด Google Maps ยืนยันแล้ว ไม่ใช่พิกัดรังวัด/ใบอนุญาต/สิทธิที่ดินหรือผลสันติภาพ.
 
 Love Money AI (GPTs)
 
@@ -267,3 +267,6 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 ## R74 — screened coverage and public-works event scope
 - [Coverage audit](datasets/chatgpt-context-summary/coverage-audit-r74.json) — six calls, three continuations,29 conversations,16 cursors,1 partial; unchanged60/15.
 - [Applied CTX15-001](research/datasets/LM-PEACE-PROCUREMENT-STAGE-SCOPE-R74.json) — public-source [KC exact record](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/0f19f84d16a18354313ba834b00cf9264b8d7819/02-Design-and-Architecture/pre_feasibility/kc_ban_du_public_works_stage_scope_fixture.json) and synthetic lifecycle event-identity checks; no actual access or permission. [Reproduce](research/verify_peace_procurement_stage_r74.py).
+
+## R74 evidence map
+[11 repos](research/integration/CROSS_PROJECT_INTEGRATION_R74.md) · [ledger](research/integration/cross_project_integration_r74.json) · model225, screened60/15, AW499/1483 actual tests, 27 pins including map coordinates.
