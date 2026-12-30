@@ -1,0 +1,49 @@
+{
+  "id": "LM-R107-SOURCE-DISCREPANCY-HOLD",
+  "owner": "Kanutsanan Pongpanna",
+  "sources": [
+    {
+      "creator": "DDbDP contributors UPZ1.54",
+      "primary": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3445.xml",
+      "blob": "aaab415a4f28e77e260f932de86d81b150e43a44",
+      "license": "CC BY3.0",
+      "reference": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/b741b78b1856d6dfc29eedd351855529aab55671/research/LM-HIST-REL-R184.md"
+    },
+    {
+      "creator": "Malik et al.",
+      "primary": "https://doi.org/10.3390/atmos14121736",
+      "license": "CC BY4.0",
+      "reference": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/e38b77a13420fe93ff4e1321af06dfc991b0c52d/docs/aw_m03en_malik_dew_control_ratio_conflict.json"
+    },
+    {
+      "creator": "KitvisetLabs QGR SCM",
+      "primary": "https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/404198590cb36e9be0a2eb7c52d3003135d4a038/research_tracks/QGR-008_G_PHASE17_SCM2_INDEPENDENT_ANCHOR_ERROR_REFINEMENT_2026-12-30.md",
+      "scope": "stipulated independent error refinement toy"
+    }
+  ],
+  "historical": {
+    "year18_artabas": 56,
+    "year19_subtotal_artabas": 35.25,
+    "conditional_sum_artabas": 91.25,
+    "printed_sum_artabas": 92,
+    "conditional_residual_artabas": 0.75,
+    "extra_choenices": 2,
+    "actual_complete_provision": null
+  },
+  "aw": {
+    "abstract_stem_ratio": 1.02,
+    "body_stem_ratio": 1.054,
+    "body_flat_ratio": 1.016,
+    "actual_paired_raw": null
+  },
+  "scm": {
+    "conditional_critical_error_us": 2.5,
+    "overlap_at_ten_us": [
+      70,
+      85
+    ],
+    "actual_source": null
+  },
+  "method": "Preserve discrepancy in source labels/units rather than emend, and distinguish a conditional incompatibility threshold from proven source attribution.",
+  "accepted_real_outcome": null
+}
