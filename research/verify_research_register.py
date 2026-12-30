@@ -2586,6 +2586,33 @@ def verify_r117():
     assert d["amount"]==d["restatement"]==12 and d["chi_rho"] and d["institution_identity"] is None and d["actual_transfer"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R117: grain type, order acknowledgment, supplied deductions, store issue.")
+def verify_r119():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R119.json").read_text(encoding="utf-8")); m=p["model"]; a=m["loan"]; b=m["release"]; c=m["share"]; d=m["stub"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert a["acknowledged_principal"]==160 and a["promised_repayment_month"]=="Pauni" and a["notary_registration"] and a["actual_repayment"] is None and a["interest"] is None
+    assert b["all_owed_textual"] and b["amount"] is None and b["ages"]==[45,35] and b["cannot_sum_ages"] and b["actual_payment"] is None
+    assert c["assigned_share_acknowledged"] and c["total"] is None and c["share_fraction"] is None and c["actual_payment"] is None
+    assert not d["transcription_available"] and d["amount"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R119: loan promise, all-obligation release, partial share and unavailable transcription.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -2703,3 +2730,4 @@ if __name__=="__main__":
     verify_r115()
     verify_r116()
     verify_r117()
+    verify_r119()
