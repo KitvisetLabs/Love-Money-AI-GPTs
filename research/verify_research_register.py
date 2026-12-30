@@ -3842,6 +3842,36 @@ def verify_r159():
     assert m["foodReceipt"]["unit_first_number"] is None and m["loanObols"]["actual_repayment"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R159: conditional release, land arithmetic discrepancy and typed monetary fragments.")
+def verify_r160():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R160.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["shipping"]; b=m["boundedFragment"]; c=m["correction"]
+    assert a["a_quantity"]==8500 and a["a_mentions"]==2 and a["b_quantity"]*a["b_mentions"]==a["b_naive_sum"]==50000
+    assert F(a["b_quantity"],a["b_rate_basis"])*a["b_rate_denary"]==a["b_conditional_tax"]==125 and a["b_freight_talents"]==4 and a["b_freight_mentions"]==2
+    assert a["b_future_delivery"] and a["actual_endpoint_delivery"] is None and a["actual_independent_payment"] is None
+    assert [F(v)+sum(F(w) for w in b["fraction_components"]) for v in b["integer_range"]]==[F(v) for v in b["conditional_range"]] and b["actual_total"] is None
+    assert F(c["deleted"])-F(c["corrected"])==F(c["difference"])==F(1,6) and c["actual_balance"] is None
+    assert m["brokenLink"]["actual_amount"] is None and m["areaFragment"]["relationship"] is None and m["datedCleaning"]["dated_commodity_amounts"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R160: public shipping receipt scope, conditional rate and damaged fragments.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -4000,3 +4030,4 @@ if __name__=="__main__":
     verify_r157()
     verify_r158()
     verify_r159()
+    verify_r160()
