@@ -4241,6 +4241,36 @@ def verify_r172():
     assert g["reported_delay_days"]==20 and g["damage_quantity"] is None and g["actual_compensation"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R172: historic flood allegation, rent recipient and endpoint scope.")
+def verify_r173():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R173.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["accessPartition"]; b=m["sharedBuilding"]; c=m["boundarySurvey"]; d=m["constructionHold"]; e=m["religiousOfficerClaim"]; g=m["animalValue"]
+    assert a["reported_joint_lease_years"]==99 and a["reported_encroachment_area_cubits_worded"]==70 and a["plot_dimensions"] is None and a["actual_access_grant"] is None and a["actual_partition"] is None
+    assert b["contract_requested"] and b["response_illegible"] and b["actual_partition"] is None
+    assert c["surveyor_request"] and c["actual_survey"] is None and c["actual_boundary"] is None
+    assert d["interim_no_build_requested"] and d["actual_stop_order"] is None and d["actual_land_title"] is None
+    assert e["religious_officer_label"] and e["claimed_value_amount"] is None and e["actual_compensation"] is None
+    assert g["reported_young_animal_count"]==8 and g["individual_value_missing"] and g["actual_total"] is None and g["actual_compensation"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R173: historic access, survey and compensation evidence boundaries.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -4412,3 +4442,4 @@ if __name__=="__main__":
     verify_r170()
     verify_r171()
     verify_r172()
+    verify_r173()
