@@ -202,3 +202,5 @@ undefined
 - [R190 grain/water acknowledgments and royal petition](LM-HIST-REL-R190.md): UPZ104/105/106 distinct monetary and royal authority scopes; outcomes unknown.
 
 - [R191 order, damaged parallel, and reported compliance/breach](LM-HIST-REL-R191.md): UPZ106–108 seven stages and actual transmission; petitioner reports bilingual posting and later breach, independent outcomes unknown.
+
+- [R192 fiscal receipt rule and administrative scope](LM-HIST-REL-R192.md): UPZ110–112, conditional fiscal day360 and sanctions; documented receipt requirement not actual receipt.
