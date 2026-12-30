@@ -3379,6 +3379,38 @@ def verify_r144():
     assert all(m[k]["quantity"] is None and m[k]["delivery"] is None for k in ("grainFragment","grainRequest","seedFragment"))
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R144: exact fractional source register, separate fiscal categories and receipt scope.")
+def verify_r145():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R145.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["fractionReceipt"]; b=m["grainPriceReport"]
+    assert F(a["quantity_artabas"])==F(a["subtotal"])==F(a["endorsement"])==F(a["document_scope"])==F(9,4)
+    assert sum(F(a[k]) for k in ("quantity_artabas","subtotal","endorsement"))==F(a["naive_sum"])==F(27,4) and a["independent_payment"] is None
+    assert b["known_day8_quantity"]*b["reported_unit_price"]==b["conditional_reported_value"]==8840
+    assert b["known_day8_quantity"]*b["comparable_market_rate"]==b["conditional_market_value"]==9360
+    assert b["conditional_market_value"]-b["conditional_reported_value"]==b["conditional_difference"]==520 and b["actual_cash"] is None and b["complete_total"] is None
+    assert m["cropComplaint"]["claimed_cattle"]==3 and m["cropComplaint"]["actual_damage"] is None and m["cropComplaint"]["actual_compensation"] is None
+    assert m["rentFragment"]["birds"]==4 and m["rentFragment"]["eggs"]==20 and m["rentFragment"]["actual_delivery"] is None
+    assert m["historicalSlaveryRecord"]["legal_enslavement_record"] and m["historicalSlaveryRecord"]["regnal_cult_formula"] and m["historicalSlaveryRecord"]["price_amount"] is None and m["historicalSlaveryRecord"]["actual_payment"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R145: repeated fractional receipt, conditional price difference, historical rights scope.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -3522,3 +3554,4 @@ if __name__=="__main__":
     verify_r142()
     verify_r143()
     verify_r144()
+    verify_r145()
