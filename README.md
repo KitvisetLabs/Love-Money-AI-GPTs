@@ -37,7 +37,7 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [R53 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R53.md) — 24 exact source pins and distinct evidence boundaries.
 - [R52 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R52.md) — 24 exact sources and direct corrected evidence.
 - [R52 comparative historical charter scope](research/LM-CHARTER-LEGITIMACY-R52.md) — CTX8-001, normative and receipt distinction.
-- [Current machine-readable handoff](CURRENT_RESEARCH_HANDOFF.json) — exact current R72 integration, model registry and screened dataset references; historical snapshot separately.
+- [Current machine-readable handoff](CURRENT_RESEARCH_HANDOFF.json) — exact current R73 integration, model registry and screened dataset references; historical snapshot separately.
 - [R51 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R51.md) — 24 exact pins and current research scope.
 - [Screened research dataset v8](datasets/chatgpt-context-summary/README.md) — 53 cumulative concepts, no full export.
 - [R51 trust gap uncertainty](research/LM-INSTITUTIONAL-TRUST-ROUNDING-R51.md) — matched countries, conditional display rounding, no causal claims.
@@ -53,7 +53,7 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 
 - [Public source-linked lexical retrieval benchmark R45](research/model-evaluation/RETRIEVAL_SCOPE_BASELINE_R45.md) — 8 source records, 12 fixed checks; compare actual retrieval models only after rights and runtime gates.
 
-- **[Current cross-project handoff for people and AI agents](CURRENT_RESEARCH_HANDOFF_2026-12-30.md)** — 11 verified directions, current model registry, screened dataset, [R72 cross-project evidence](research/integration/CROSS_PROJECT_INTEGRATION_R72.md) and reproducible next task. Earlier R02/R03 links below are historical.
+- **[Current cross-project handoff for people and AI agents](CURRENT_RESEARCH_HANDOFF_2026-12-30.md)** — 11 verified directions, current model registry, screened dataset, [R73 cross-project evidence](research/integration/CROSS_PROJECT_INTEGRATION_R73.md) and reproducible next task. Earlier R02/R03 links below are historical.
 
 - [Owner scope audit and research readiness](research/OWNER_SCOPE_AND_READINESS.md): read first, with original source locators and historical R02 baseline.
 
@@ -175,7 +175,7 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 
 - [R61 integration evidence ledger](research/integration/CROSS_PROJECT_INTEGRATION_R61.md): 24 exact source pins across 11 repositories, 128 model refs, 58 screened summaries, 434 water packets; no actual authority or native inference.
 
-- [Screened v14 research direction](datasets/chatgpt-context-summary/research_directions_v14_manifest.json): 59 screened summaries, no raw conversation or training rights.
+- [Screened v15 research direction](datasets/chatgpt-context-summary/research_directions_v15_manifest.json): 60 screened summaries, no raw conversation or training rights.
 
 - [R62 emissions and ambient quality evidence](research/LM-AIR-QUALITY-EMISSIONS-SCOPE-R62.md) — hypothetical mass and independent exposure scopes, screened CTX14-001.
 
