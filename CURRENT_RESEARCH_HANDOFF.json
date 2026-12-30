@@ -1,6 +1,6 @@
 {
   "owner": "Kanutsanan Pongpanna",
-  "round": "R93",
+  "round": "R94",
   "date": "2026-12-30",
   "scope": "Latest exact source snapshot; no account export or execution approval",
   "canonical_direction_snapshot": {
@@ -99,22 +99,22 @@
     }
   ],
   "latest_integration": {
-    "commit": "99560f2d4cee90a96471cded565d279b8009a90c",
-    "path": "research/integration/cross_project_integration_r93.json",
-    "blob": "9d46e2e2e6081c2cc561d85cf630618948ba7f08",
-    "source_pins": 35,
+    "commit": "389b1de90db81d36f7890103beb2b058c476449e",
+    "path": "research/integration/cross_project_integration_r94.json",
+    "blob": "39aaaa5f9e3af01c0f070b79a4df8c0c7536e54a",
+    "source_pins": 37,
     "repos": 11
   },
   "model_registries": [
     {
       "repo": "KitvisetLabs/Kitviset-AI-App",
-      "commit": "5ff1f70aebc734ad5654d97512d9da1b4f3a86b5",
+      "commit": "332c2f9aeed3e0108a5648c2c9bf342839a8303a",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
       "blob": "b8a4d44a8d86a1e9e49c8ba98afba302cfd27e8a"
     },
     {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "5b65d350cb1b18eab0ee94ebbb4b9422ca4fab18",
+      "commit": "25ffbf2aa3bd22819d55ac17221fcb25d0c51f87",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
       "blob": "b8a4d44a8d86a1e9e49c8ba98afba302cfd27e8a"
     }
@@ -137,11 +137,11 @@
     "training_rights": false,
     "coverage_audit": {
       "repo": "KitvisetLabs/Love-Money-AI-GPTs",
-      "commit": "c38bd9d60123acee40cdabf5eba6687a3d3ed574",
-      "path": "datasets/chatgpt-context-summary/coverage-audit-r93.json",
-      "blob": "64873fd560882c0cddc8e9902c2981f4ca841308",
+      "commit": "8aae0f36de55985ad15ee899e787e73af7b0104a",
+      "path": "datasets/chatgpt-context-summary/coverage-audit-r94.json",
+      "blob": "f943ad31243d98160be5c25ef13b4799560f8986",
       "new_records": 0,
-      "unconsumed_cursors": 0,
+      "unconsumed_cursors": 1,
       "legacy_unreconciled_cursor_tally": 14,
       "partial_queries": 0
     }
@@ -149,52 +149,57 @@
   "next": [
     {
       "project": "SCM mandatory",
-      "research": "Independent shifted calibration and locked criterion, source-derived controls; no actual entity/sensing/communication claims."
+      "research": "Mandatory R95: QGR optical ordinary-null extension based on pinned optics precheck and source, missing timestamps, dark offset/no signal, frame/row contrast vs source identity and grouped source controls; UQ complementary synthetic control. Keep textual evidence independent of physical proof."
     },
     {
       "project": "KC/LM",
-      "research": "Corrected randomized174/429 pool, immediate posttest; no real KC effect. Document face amount disputed funding."
+      "research": "Shared cohort not independent 348; source-scoped primary outcome, no site efficacy; eligible lease area and actual receipt unknown."
     },
     {
       "project": "AW/PG",
-      "research": "Two-day solar glazing and annuity denominator ambiguity; next full observed cost and output. Downstream sources Pangola lab-derived ethanol vs theoretical, species methane nontransfer."
+      "research": "Humidified gross not net ambient; full cost, quality unknown. Seek distinct primary measured cost/useful output; Pangola downstream actual cost/quantity source independently."
     },
     {
       "project": "UQ/Kit/LMH/AISU",
-      "research": "Transient mutation expected read digest, exact wire, attached index/observer dependencies."
+      "research": "Index-value binding vs coverage, key expectation trust, endpoint state vs audit, independent fork source expectations."
     },
     {
       "project": "LKL/QGR",
-      "research": "T7 closure verified, next T8; pure math root sensitivity independent of doctrine."
+      "research": "Continue Pītittika T8 Pañhā39; mathematical roots and optics independent of doctrine."
     },
     {
       "project": "Registry/dataset",
-      "research": "292 unchanged, eight held; no current cursor, refine query, no raw."
+      "research": "292 unchanged, eight held; follow one current cursor, reconcile legacy scope; no raw."
     }
   ],
   "independent_readback": {
-    "round": "R93",
-    "pins": 35,
+    "round": "R94",
+    "pins": 37,
+    "repos": 11,
     "dataset_records": 60,
     "registry_model_refs": 292,
-    "ci_success": 40,
-    "ci_total": 41,
+    "ci_success": 47,
+    "ci_total": 48,
     "pending": [
-      52782365319
+      52785217156
     ],
-    "scope": "Independent read-only verified, SCM actual CPU green; UQ prototype pending. Source correction and synthetic arithmetic checked, no actual paranormal or site outcome."
+    "scope": "Independent read-only; actual SCM and optics CI success, grouped arithmetic and optical alias independently verified; AW 1771 tests success, no actual sensing or water quality."
   },
   "instruction": "Start with current canonical project scope, latest integration and exact pins. Do not treat historical counts as current. Preserve owner trailer and evidence class; do not merge review PRs.",
   "root_exact_source_pin_readback": {
-    "round": "R93",
-    "pins": 35,
+    "round": "R94",
+    "pins": 37,
     "repos": 11,
-    "actual_model_ci": 52782200617,
-    "actual_aw_ci": 52782366037,
-    "actual_aw_tests": 1756,
+    "actual_model_ci": 52785033718,
+    "actual_aw_ci": 52785446295,
+    "actual_aw_tests": 1771,
+    "prior_central_ci": [
+      52783079852,
+      52783079902
+    ],
     "prior_handoff_ci": [
-      52780801736,
-      52780801787
+      52783274084,
+      52783274323
     ]
   },
   "repository_inventory": {
@@ -250,13 +255,13 @@
   },
   "model_intake_audit": {
     "repo": "KitvisetLabs/Kitviset-AI-App",
-    "commit": "5ff1f70aebc734ad5654d97512d9da1b4f3a86b5",
-    "path": "docs/model-registry/r93-publisher-intake-audit.json",
-    "blob": "38ac5749b6d74574f6b144ff0fc47f24253be699",
+    "commit": "332c2f9aeed3e0108a5648c2c9bf342839a8303a",
+    "path": "docs/model-registry/r94-publisher-intake-audit.json",
+    "blob": "7bac0afbcb8685274661fe2afc2a47d8cd89ee77",
     "held_this_pass": 8,
     "admitted": 0,
     "publisher_list_pages_visible": 5,
-    "existing_reopened": 2
+    "existing_reopened": 4
   },
   "scm": {
     "priority": "substantive research each cycle and morning report",
@@ -269,21 +274,21 @@
     "canonical_host": "KitvisetLabs/UQPU-GPU-Replacement-Research",
     "actual_synthetic_result": {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "5d8909e4e9d5759973a0a5bee9c9df152d7ea442",
-      "path": "benchmarks/results/scm-gate002-criterion-sensitivity-synthetic-2026-12-30.json",
-      "blob": "b348d91da6662611ad500b0d818915ce7a419e64"
+      "commit": "064fb9e7b57b99ae2c9127a6f19e68463fb14782",
+      "path": "benchmarks/results/scm-gate002-grouped-calibration-shift-2026-12-30.json",
+      "blob": "a9aec6e51dbafaca4579e653ba6cd1d57a58160a"
     },
     "research_note": {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "0a5c33b455c44489ee1edb8f80a112ee1ed425ab",
-      "path": "docs/SCM_GATE002_CRITERION_SENSITIVITY_SYNTHETIC_2026-12-30.md",
-      "blob": "77011e84a34874d32b6ec34d2e3a220ff9a957d0"
+      "commit": "cbf60b2741714577e04b02af52b1171a555fa527",
+      "path": "docs/SCM_GATE002_GROUPED_CALIBRATION_SHIFT_2026-12-30.md",
+      "blob": "f591a0901245fc03d1862676ec15327d5f426417"
     },
     "qgr_crosswalk": {
       "repo": "KitvisetLabs/Quantum-Gravity-Research",
-      "commit": "466d1ce89a2322103ea1bc15110074a01795a735",
-      "path": "research_tracks/QGR-008_G_PHASE3_CRITERION_SENSITIVITY_SYNTHETIC_CONTROL_2026-12-30.md",
-      "blob": "cf807d16347470197f498e127f8e341361ebbd35"
+      "commit": "082856c6e42d3061208c22bf2b1dc3277e8afcd3",
+      "path": "research_tracks/QGR-008_G_PHASE4_SYNTHETIC_CALIBRATION_SHIFT_CONTROL_2026-12-30.md",
+      "blob": "158d52693e5f5e3077eee3ed01ef484ee9f98522"
     },
     "lkl_crosswalk": {
       "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
@@ -291,14 +296,34 @@
       "path": "RESEARCH_METHOD/GHOST_CAMERA_COMMUNICATION_RESEARCH_CROSSWALK_2026-12-30.md",
       "blob": "21fdedc64cb0717542088fd7e0ff19e6d6767acf"
     },
-    "evidence": "Synthetic paired-score criterion not improved discrimination; ordinary control E0/E1. Correct authors Williams & Blagrove, partial replication. Actual entity or channel unestablished.",
+    "evidence": "E0/E1 grouped ordinary nuisance and ideal optical aliasing; fixed criterion hit/FPR both change, d-prime nearly unchanged with common shift; 100 Hz sampled 24/25/30fps aliases to 4/DC/10 Hz; synthetic only, no entity, source identity, actual camera or communication established.",
     "method": "Abhidhamma and Lokathibodi philosophical/textual basis, mathematical definitions, scientific/physical testing",
-    "next": "Mandatory independent calibration shift and locked criterion, grouped nuisance; source-specific uncertainty. Preserve philosophical textual foundation and empirical boundary.",
+    "next": "Mandatory R95: QGR optical ordinary-null extension based on pinned optics precheck and source, missing timestamps, dark offset/no signal, frame/row contrast vs source identity and grouped source controls; UQ complementary synthetic control. Keep textual evidence independent of physical proof.",
     "literature_matrix": {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
       "commit": "0a5c33b455c44489ee1edb8f80a112ee1ed425ab",
       "path": "docs/SCM_EVIDENCE_AND_LITERATURE_MATRIX_2026-09-28.md",
       "blob": "b3907a1246739b06503d944b61da41e8076a0578"
+    },
+    "optics_precheck": {
+      "result": {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "commit": "2eb3dea3db8b85cc98d1a684973e997c71f388d7",
+        "path": "research/integration/SCM_R94_OPTICS_PRECHECK.json",
+        "blob": "fd6c30683f4eb4986ce81b2def8614cff7ca97cc"
+      },
+      "script": {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "commit": "2eb3dea3db8b85cc98d1a684973e997c71f388d7",
+        "path": "research/integration/SCM_R94_OPTICS_PRECHECK.mjs",
+        "blob": "7bcb299e3cc6a3da5c07682fd57a2f9bacd0bf0b"
+      }
     }
+  },
+  "model_host_validation": {
+    "repo": "KitvisetLabs/Kitviset-AI-App",
+    "commit": "402a5f3dedfa3e457e427fd5182dc8a58e614d46",
+    "path": "docs/model-registry/structural-validation-result-292-r94.json",
+    "blob": "2ca513e6dbe5ade97882be3c066321d471771bce"
   }
 }
