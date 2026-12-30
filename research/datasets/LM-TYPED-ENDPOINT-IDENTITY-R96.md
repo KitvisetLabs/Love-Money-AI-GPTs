@@ -1,0 +1,4 @@
+# R96 typed endpoint identity
+Research-owner: Kanutsanan Pongpanna
+
+[DDbDP contributors TM3341](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3341.xml) historical duration vs area and requested access vs grant; [Mendoza-Escamilla et al. 2019](https://doi.org/10.3390/app9163278) model yield/cost distinct from paid actual; [QGR SCM R96](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/a4a32141569b502c54ef373cef571aac1a5dad71/research_tracks/QGR-008_G_PHASE6_SCM2_FINITE_TIMESTAMP_NOISE_OFFSET_AMBIGUITY_2026-12-30.md), pair discrimination does not identify source. [Machine record](LM-TYPED-ENDPOINT-IDENTITY-R96.json) 5 stipulated host JS equality cases, 4 reject, 1 pass; no actual rights/finance/water or identity. Next independent expected label provenance.

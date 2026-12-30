@@ -1,0 +1,69 @@
+{
+  "id": "LM-R96-TYPED-ENDPOINT-IDENTITY",
+  "owner": "Kanutsanan Pongpanna",
+  "sources": [
+    {
+      "creator": "DDbDP contributors P.Enteux.66 TM3341",
+      "primary": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3341.xml",
+      "license": "CC BY 3.0",
+      "research_note": "research/LM-HIST-REL-R173.md",
+      "research_commit": "a28f9f7eee79efd10818d2eb7e3017f88729898a"
+    },
+    {
+      "creator": "Mendoza-Escamilla et al. 2019",
+      "primary": "https://doi.org/10.3390/app9163278",
+      "research_commit": "e8bb68a4d00af850cd9513f365cb58c4be9adeb2",
+      "scope": "Modeled water quantity/cost only"
+    },
+    {
+      "creator": "KitvisetLabs QGR R96",
+      "primary": "https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/a4a32141569b502c54ef373cef571aac1a5dad71/research_tracks/QGR-008_G_PHASE6_SCM2_FINITE_TIMESTAMP_NOISE_OFFSET_AMBIGUITY_2026-12-30.md",
+      "underlying_sources": [
+        "https://docs.baslerweb.com/electronic-shutter-types",
+        "https://www.emva.org/wp-content/uploads/EMVA1288Linear_4.0Release.pdf"
+      ],
+      "scope": "Synthetic optical pair ambiguity only"
+    }
+  ],
+  "cases": [
+    {
+      "id": "lease_duration",
+      "value_type": "duration",
+      "expected": "area",
+      "pass": false
+    },
+    {
+      "id": "requested_access",
+      "value_type": "request",
+      "expected": "granted_access",
+      "pass": false
+    },
+    {
+      "id": "modeled_cost",
+      "value_type": "modeled_cost",
+      "expected": "actual_paid_cost",
+      "pass": false
+    },
+    {
+      "id": "frequency_pair_separated",
+      "value_type": "pair_discrimination",
+      "expected": "source_identity",
+      "pass": false
+    },
+    {
+      "id": "historical_reported_duration",
+      "value_type": "duration",
+      "expected": "duration",
+      "pass": true
+    }
+  ],
+  "actual_js_result": [
+    false,
+    false,
+    false,
+    false,
+    true
+  ],
+  "accepted_real_outcome": null,
+  "scope": "Original deterministic abstract label match, not evidence of authority, property title, actual water cost or identified source."
+}
