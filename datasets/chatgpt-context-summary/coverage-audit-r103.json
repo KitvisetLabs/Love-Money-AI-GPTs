@@ -1,0 +1,22 @@
+{
+  "id": "R103_SCREENED_COVERAGE_AUDIT",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-31",
+  "combined_records": 60,
+  "releases": 15,
+  "previous_dataset_commit": "7fe0152bd970b76c473cb4331e45caff28aff06a",
+  "search_calls": 5,
+  "continued_cursor_queries": 2,
+  "retried_partial_queries": 1,
+  "unique_conversations_returned": 14,
+  "unconsumed_cursors": 0,
+  "legacy_unreconciled_cursor_tally": 14,
+  "partial_queries": 1,
+  "complete_account_export": false,
+  "new_records": 0,
+  "read_windows_attempted": 0,
+  "prior_truncated_context_held": true,
+  "decision": "Two current cursors exhausted, one partial retry and two fresh queries. 14 distinct conversations; no current cursor this pass, not account completeness. Relevant results overlap existing project direction; no new screened abstraction admitted. Prior incomplete/private context held; no raw publication.",
+  "publication": "screened research only",
+  "next": "Retry partial with refined equivalent query, pursue genuinely distinct complete research windows, reconcile legacy cursors where accessible."
+}
