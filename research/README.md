@@ -436,3 +436,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R176 fragmentary lease/grain/remainder](LM-HIST-REL-R176.md): 100−85½ conditional14½, verso30 not linked, actual payment unknown.
 
 - [R177 bank deposit claim and grain endpoints](LM-HIST-REL-R177.md): 20−10 conditional10, four mentions not40, no bank receipt.
+
+- [R178 grain cleaning and requested remainder](LM-HIST-REL-R178.md): 88−35=53 versus 65−35=30, neither independent delivery; 12/100 conditional.

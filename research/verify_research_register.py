@@ -4390,6 +4390,37 @@ def verify_r177():
     assert m["mediation"]["actual_award"] is None and m["contractInquiry"]["actual_judgment"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R177: reported bank deposit and retained remainder, royal wheat not delivered per claim.")
+def verify_r178():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R178.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["grainRemainder"]; b=m["grainCleaning"]; c=m["noDebtClaim"]; d=m["witnessLetter"]
+    assert a["additional_wheat_promised_artabas"]-a["reported_measured_artabas"]==a["conditional_remainder"]==a["requested_remainder_artabas"]==53
+    assert a["intermediate_order_artabas"]-a["reported_measured_artabas"]==a["conditional_order_difference"]==30 and 30!=53
+    assert a["additional_wheat_promised_artabas"]/a["seed_area_arouras"]==a["conditional_promised_per_area"]==2 and a["actual_delivery"] is None and a["actual_award"] is None
+    assert b["cleaning_wheat_artabas"]/b["grain_base_artabas"]==b["conditional_rate"]==0.12 and b["actual_net_delivery"] is None and b["actual_contract"] is None
+    assert c["petitioner_claimed_debt_zero"] and c["actual_debt"] is None and c["actual_release"] is None
+    assert d["letter_receipt_claimed"] and d["actual_title"] is None and d["actual_hearing"] is None
+    assert m["memorandum"]["actual_remedy"] is None and m["forwarding"]["actual_adjudication"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R178: grain cleaning ratio, claimed measured quantity, promised remainder versus intermediate order.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -4566,3 +4597,4 @@ if __name__=="__main__":
     verify_r175()
     verify_r176()
     verify_r177()
+    verify_r178()
