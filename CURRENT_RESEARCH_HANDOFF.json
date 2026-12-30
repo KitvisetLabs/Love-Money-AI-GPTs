@@ -1,6 +1,6 @@
 {
   "owner": "Kanutsanan Pongpanna",
-  "round": "R106",
+  "round": "R107",
   "date": "2026-12-31 ICT",
   "scope": "Latest exact source snapshot; no account export or execution approval",
   "canonical_direction_snapshot": {
@@ -99,29 +99,29 @@
     }
   ],
   "latest_integration": {
-    "commit": "caadcf6f696a0be73c5ee4530b9b5d0ad69d8d86",
-    "path": "research/integration/cross_project_integration_r106.json",
-    "blob": "7eb768c9aaf45806e180e8faa3cf0eda57d12048",
+    "commit": "ba8afe0e5bec67e659972c8f422a5867724daddf",
+    "path": "research/integration/cross_project_integration_r107.json",
+    "blob": "c08ea1d0007d1567fdd6f60d6749ba5f3ecdf28a",
     "source_pins": 41,
     "repos": 11
   },
   "model_registries": [
     {
       "repo": "KitvisetLabs/Kitviset-AI-App",
-      "commit": "ccec0c2200d0f5d7ed40fe22d743bb5398967297",
+      "commit": "f76cce431ce547ba29901f45e975596fc1ca4bce",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
-      "blob": "3794f3b03964266178ce560befe452ef3d182ac1"
+      "blob": "a5fd1054e1d930fef9190000177e9475289b70e4"
     },
     {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "baf12299d4ca53f6928c40fa01d1b3bb94bf239b",
+      "commit": "cbe30b54ebe9bb369b55b9593e9d74df5455466c",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
-      "blob": "3794f3b03964266178ce560befe452ef3d182ac1"
+      "blob": "a5fd1054e1d930fef9190000177e9475289b70e4"
     }
   ],
   "model_counts": {
-    "models": 322,
-    "full": 322,
+    "models": 325,
+    "full": 325,
     "abbreviated_held": 0,
     "code": 12,
     "actual_native": false
@@ -137,11 +137,11 @@
     "training_rights": false,
     "coverage_audit": {
       "repo": "KitvisetLabs/Love-Money-AI-GPTs",
-      "commit": "9630fafb8a02fa8080d9f87d9e71e5dfb26826cd",
-      "path": "datasets/chatgpt-context-summary/coverage-audit-r106.json",
-      "blob": "4120168dbd840c6b79e94d8bcba5e1fad00945b3",
+      "commit": "f7f4d312109691cc332503ab6747012cf894fbc9",
+      "path": "datasets/chatgpt-context-summary/coverage-audit-r107.json",
+      "blob": "069f1e9422aa540214aae0135c7ff2c3d0c175a0",
       "new_records": 0,
-      "unconsumed_cursors": 2,
+      "unconsumed_cursors": 3,
       "legacy_unreconciled_cursor_tally": 14,
       "partial_queries": 1,
       "prior_exact_partial_query_held": true,
@@ -151,59 +151,60 @@
   "next": [
     {
       "project": "SCM mandatory",
-      "research": "R107 mandatory: conditional union with additional independent restriction vs erroneous intersection; optical overlap interval shrink under stipulated independent error bounds, no actual sensing or source identity"
+      "research": "R108 mandatory: independently stipulated partial restriction reliability/adverse contradictory constraints, optical two independent observations joint consistency vs separate, no actual sensing/identity"
     },
     {
       "project": "KC/LM",
-      "research": "Independent parcel/source scope vs neighboring local inventory; actual supplemental oil receipt or year attribution."
+      "research": "Independent commissioning/acceptance docs; UPZ55 beyond discrepancy, oil supplemental receipt still separate."
     },
     {
       "project": "AW/PG",
-      "research": "Full Singh article and sample/energy/quality; actual field low-cost machine evidence; Chainat service/outcome denominator and historical constraints."
+      "research": "Matched field runoff/energy and cost, historical buyer qualitative sample and product boundary, no prices inferred."
     },
     {
       "project": "UQ/Kit/LMH/AISU",
-      "research": "Dual cumulative counters, replay migration independent pin, neutral locale renderer, producer transition pin."
+      "research": "Independent checkpoint provenance and replay overlay, strict public serialization, independent clock provenance."
     },
     {
       "project": "LKL/QGR",
-      "research": "T9 Pañhā further canonical rows, exact cognition crosswalk without empirical efficacy, pure math."
+      "research": "T9 continued Pañhā canonical conditional counts, pure mathematical certification."
     },
     {
       "project": "Registry/dataset",
-      "research": "322 refs,11 holds; 2 cursors,1 partial, earlier unresolved. Screened only, no raw."
+      "research": "325 refs,12 holds;3 current cursors1 partial. Continue screened research only."
     }
   ],
   "independent_readback": {
-    "round": "R106",
+    "round": "R107",
     "pins": 41,
     "repos": 11,
     "dataset_records": 60,
-    "registry_model_refs": 322,
-    "ci_success": 50,
+    "registry_model_refs": 325,
+    "ci_success": 49,
     "ci_total": 51,
     "pending": [
-      52808482110
+      52810729214,
+      52810288182
     ],
-    "scope": "Independent exact 41/41 across 28 repo+commit; AW1951 abstract-only ion conversion; SCM union/extrema and added anchor overlap; direct TM3428/3432 year conflict; KC Ban Ku inventory not site supply."
+    "scope": "Independent exact 41/41 across 28 repo+commit; AW1966 Malik outdoor/chamber and ratio discrepancy, SCM restriction/2.5µs threshold; direct TM3445 discrepancy, KC procurement stage; all holds."
   },
   "instruction": "Start with current canonical project scope, latest integration and exact pins. Do not treat historical counts as current. Preserve owner trailer and evidence class; do not merge review PRs.",
   "root_exact_source_pin_readback": {
-    "round": "R106",
+    "round": "R107",
     "pins": 41,
     "repos": 11,
-    "actual_model_ci": 52808295353,
-    "actual_aw_ci": 52808530135,
-    "actual_aw_tests": 1951,
+    "actual_model_ci": 52810118369,
+    "actual_aw_ci": 52810399144,
+    "actual_aw_tests": 1966,
     "prior_central_ci": [
-      52807310657,
-      52807310713
+      52809220894,
+      52809220868
     ],
     "prior_handoff_ci": [
-      52807470911,
-      52807470744
+      52809383459,
+      52809383571
     ],
-    "prior_UQ_resolved": 52806773221
+    "prior_UQ_resolved": 52808482110
   },
   "repository_inventory": {
     "checked": "2026-12-30 ICT R90 owner affiliation inventory",
@@ -258,10 +259,10 @@
   },
   "model_intake_audit": {
     "repo": "KitvisetLabs/Kitviset-AI-App",
-    "commit": "ccec0c2200d0f5d7ed40fe22d743bb5398967297",
-    "path": "docs/model-registry/r106-publisher-intake-audit.json",
-    "blob": "61d2e5511009b4dbe1cdcb26f2a408d4eea18619",
-    "held_this_pass": 11,
+    "commit": "f76cce431ce547ba29901f45e975596fc1ca4bce",
+    "path": "docs/model-registry/r107-publisher-intake-audit.json",
+    "blob": "ad02642a1925fecdcd4c2c7782d086f7a4e69ddf",
+    "held_this_pass": 12,
     "admitted": 3,
     "publisher_list_pages_visible": 5,
     "existing_reopened": 0,
@@ -278,21 +279,21 @@
     "canonical_host": "KitvisetLabs/UQPU-GPU-Replacement-Research",
     "actual_synthetic_result": {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "38b07ead19924ea4c2993aca81defcc0d7131307",
-      "path": "benchmarks/results/scm-gate002-uncertain-coupling-union-2026-12-31.json",
-      "blob": "5f054c6042e08e20b41d11ac58b7a37f0e9eb212"
+      "commit": "821757cfad6255cb0032d0e26378b38135d60320",
+      "path": "benchmarks/results/scm-gate002-coupling-stipulated-restriction-2026-12-31.json",
+      "blob": "9f3f849a1a93984cc09cff523c5ca046defaacca"
     },
     "research_note": {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "6a8f1b7a19c7503abbadfe70faa2d937241467a6",
-      "path": "docs/SCM_GATE002_UNCERTAIN_COUPLING_UNION_2026-12-31.md",
-      "blob": "799e463a14f92b3492c14837fabbb9ca0b564a9b"
+      "commit": "9ec3e34f8c710a42c835e24c86db1edd9b02e65b",
+      "path": "docs/SCM_GATE002_COUPLING_STIPULATED_RESTRICTION_2026-12-31.md",
+      "blob": "11f527f504d800c321b5bd11aa66d8601771cd41"
     },
     "qgr_crosswalk": {
       "repo": "KitvisetLabs/Quantum-Gravity-Research",
-      "commit": "3b30befe29b79e2f9bd0cbe96ced22c8a79bb3b0",
-      "path": "research_tracks/QGR-008_G_PHASE16_SCM2_EXTRA_ANCHOR_FEASIBLE_INTERVAL_OVERLAP_2026-12-30.md",
-      "blob": "1331de5776ad7f8df3072a6bfce8979ecfe66c7b"
+      "commit": "404198590cb36e9be0a2eb7c52d3003135d4a038",
+      "path": "research_tracks/QGR-008_G_PHASE17_SCM2_INDEPENDENT_ANCHOR_ERROR_REFINEMENT_2026-12-30.md",
+      "blob": "f7191de66228e0878252492d15ce5b8cfee0d51f"
     },
     "lkl_crosswalk": {
       "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
@@ -300,9 +301,9 @@
       "path": "RESEARCH_METHOD/GHOST_CAMERA_COMMUNICATION_RESEARCH_CROSSWALK_2026-12-30.md",
       "blob": "21fdedc64cb0717542088fd7e0ff19e6d6767acf"
     },
-    "evidence": "E0/E1 unresolved two couplings conditional union vs unsafe intersection, independently stipulated extra anchor overlap ambiguity. Canonical cognition references doctrinal only, no actual sensing/entity/source/communication.",
+    "evidence": "E0/E1 additional hypothetical independent restrictions narrow or empty scenarios; independent anchor-error r2.5 critical overlap toy, no actual sensing/source/entity/communication.",
     "method": "Abhidhamma and Lokathibodi philosophical/textual basis, mathematical definitions, scientific/physical testing",
-    "next": "R107 mandatory: conditional union with additional independent restriction vs erroneous intersection; optical overlap interval shrink under stipulated independent error bounds, no actual sensing or source identity",
+    "next": "R108 mandatory: independently stipulated partial restriction reliability/adverse contradictory constraints, optical two independent observations joint consistency vs separate, no actual sensing/identity",
     "literature_matrix": {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
       "commit": "0a5c33b455c44489ee1edb8f80a112ee1ed425ab",
@@ -326,6 +327,20 @@
     "optics_extension": {
       "result": {
         "repo": "KitvisetLabs/Quantum-Gravity-Research",
+        "commit": "404198590cb36e9be0a2eb7c52d3003135d4a038",
+        "path": "research_tracks/QGR-008_G_PHASE17_SCM2_INDEPENDENT_ANCHOR_ERROR_REFINEMENT_2026-12-30.json",
+        "blob": "130154981dfbd3f8076e6652701fa1c25d57b3fb"
+      },
+      "script": {
+        "repo": "KitvisetLabs/Quantum-Gravity-Research",
+        "commit": "404198590cb36e9be0a2eb7c52d3003135d4a038",
+        "path": "scripts/qgr008g_phase17_anchor_error_refinement.mjs",
+        "blob": "ade01c4e3f73f253c64522c390adeb3bfdeb85d0"
+      }
+    },
+    "prior_optics_extension": {
+      "result": {
+        "repo": "KitvisetLabs/Quantum-Gravity-Research",
         "commit": "3b30befe29b79e2f9bd0cbe96ced22c8a79bb3b0",
         "path": "research_tracks/QGR-008_G_PHASE16_SCM2_EXTRA_ANCHOR_FEASIBLE_INTERVAL_OVERLAP_2026-12-30.json",
         "blob": "a89c594c48b89150ec711692a7c8fb4a3c7fba5d"
@@ -336,27 +351,13 @@
         "path": "scripts/qgr008g_phase16_anchor_interval_overlap.mjs",
         "blob": "aad032a3d14d98372fcb1ae8a6ac2c2d37d29072"
       }
-    },
-    "prior_optics_extension": {
-      "result": {
-        "repo": "KitvisetLabs/Quantum-Gravity-Research",
-        "commit": "7649a4c51555290bf12f3c29e01acaaf37d90633",
-        "path": "research_tracks/QGR-008_G_PHASE15_SCM2_ADDITIONAL_INDEPENDENT_ANCHOR_ALTERNATIVES_2026-12-30.json",
-        "blob": "1af7824885bdd373d0d7f6440f148e88374d1472"
-      },
-      "script": {
-        "repo": "KitvisetLabs/Quantum-Gravity-Research",
-        "commit": "7649a4c51555290bf12f3c29e01acaaf37d90633",
-        "path": "scripts/qgr008g_phase15_extra_anchor.mjs",
-        "blob": "b31977079e5fe72b174710c2d9486bcea4002ab8"
-      }
     }
   },
   "model_host_validation": {
     "repo": "KitvisetLabs/Kitviset-AI-App",
-    "commit": "fc0076e895e9db7ae6a49bacff7e2d0622433c64",
-    "path": "docs/model-registry/structural-validation-result-322-r106.json",
-    "blob": "383d01a07a8e5e5385e294ae30b5a031520d6b42"
+    "commit": "77f32e4ca3c64207693d38c93b04cc69b82c89e0",
+    "path": "docs/model-registry/structural-validation-result-325-r107.json",
+    "blob": "0890f79e12b12d2608bdb481ce0a36fbf7b97074"
   },
   "lkl_count_correction": {
     "failed_run": 52793348270,
