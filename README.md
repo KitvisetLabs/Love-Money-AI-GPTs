@@ -165,3 +165,5 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 - [R60 capacity and material qualification evidence](research/LM-MATERIAL-QUALIFICATION-CAPACITY-R60.md) — natural/synthetic market categories, installed vs realized output; screened count unchanged 57.
 
 - [R60 integration evidence ledger](research/integration/CROSS_PROJECT_INTEGRATION_R60.md): 24 exact pins across 11 repositories, 123 model references, 57 screened summaries unchanged, 429 water packets; no actual authority or native inference.
+
+- [Screened v13 research direction](datasets/chatgpt-context-summary/research_directions_v13_manifest.json): 58 screened summaries, no raw conversations or training rights.

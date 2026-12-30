@@ -65,3 +65,6 @@ The owner confirmed publication of screened research summaries only. [16 new rec
 
 ## R60 coverage check (30 Dec 2026)
 [Coverage audit](research_coverage_r60.json): 12 targeted searches, seven cursor continuations, 17 distinct conversations, one direct nontruncated source; duplicate CTX3-004 held. 57 summaries across twelve releases. No raw chats or automatic training rights.
+
+## Screened v13 supplement (30 Dec 2026)
+[One new screened production economics concept](research_directions_v13.jsonl), [manifest](research_directions_v13_manifest.json), [validator](verify_research_directions_v13.py). 58 across thirteen separate releases, one direct nontruncated source; commercial details and financing excluded. Not full account export or training rights.
