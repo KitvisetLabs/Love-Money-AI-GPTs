@@ -1,0 +1,57 @@
+{
+  "id": "LM-PEACE-PARTICIPATION-DENOMINATOR-SCOPE-R72",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-30",
+  "evidence_class": "PUBLIC_PILOT_PARTICIPATION_SCOPE_AND_SYNTHETIC_COUNTEREXAMPLE",
+  "dataset_record": "CTX2-007",
+  "dataset_commit": "9bf6cb1ef61845c4d476bd5fa68e71964a47beb1",
+  "source": {
+    "creator": "Sieverding, Addam & Al Farran (2026)",
+    "title": "The impact of a women-led community center on social cohesion in Tripoli, North Lebanon: A pilot randomized controlled trial",
+    "url": "https://doi.org/10.1371/journal.pone.0336198",
+    "flowchart": "https://doi.org/10.1371/journal.pone.0336198.g001",
+    "rights": "PLOS open access; factual counts and original arithmetic, no person-level data."
+  },
+  "public_source": {
+    "registrations": 522,
+    "eligible": 362,
+    "confirmed": 206,
+    "baseline": 202,
+    "endline": 177,
+    "complete_intervention": 92,
+    "any_intervention_session": 70,
+    "conditional_eligible_confirmed_ratio": "103/181",
+    "conditional_baseline_attrition": "25/202",
+    "conditional_complete_intervention_attendance": "35/46"
+  },
+  "cross_repo": {
+    "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+    "commit": "904e5b40aa9a02750acf05ce9b646060249ea8ad",
+    "path": "02-Design-and-Architecture/pre_feasibility/kc_community_center_final_denominator_fixture.json"
+  },
+  "synthetic": {
+    "rows": [
+      {
+        "id": "central",
+        "eligible": 20,
+        "confirmed": 10,
+        "attended": 8,
+        "attended_over_confirmed": "4/5",
+        "attended_over_eligible": "2/5"
+      },
+      {
+        "id": "rotating",
+        "eligible": 20,
+        "confirmed": 18,
+        "attended": 12,
+        "attended_over_confirmed": "2/3",
+        "attended_over_eligible": "3/5"
+      }
+    ],
+    "actual_KC_reach": null,
+    "actual_KC_capacity": null,
+    "actual_peace_effect": null
+  },
+  "boundary": "Fictional venue comparison illustrates selection/denominator reversal. Actual study attendance uses complete intervention subset, not entire assignment; not architecture-only or universal outcome. No real participants, venue capacity, transport action or efficacy claim.",
+  "next": "If ever approved, voluntary access/return and refusal/missingness protocol separate participation reach from attendance, and social outcome from physical capacity."
+}

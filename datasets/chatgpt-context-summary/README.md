@@ -107,3 +107,7 @@ The owner confirmed publication of screened research summaries only. [16 new rec
 ## R71 — screened coverage and serial dependence
 - [Coverage audit](coverage-audit-r71.json) — six calls, five continuations,28 distinct conversations,18 cursors; unchanged59/14.
 - [Applied CTX2-010](../../research/datasets/LM-UNCERTAINTY-SERIAL-DEPENDENCE-SCOPE-R71.json) — Zhang (2006) [primary](https://doi.org/10.1088/0026-1394/43/4/S15), same synthetic sample count/marginal variance but different mean variance; no actual uncertainty. [Reproduce](../../research/verify_uncertainty_serial_dependence_r71.py).
+
+## R72 — screened coverage and peace-first participation scope
+- [Coverage audit](coverage-audit-r72.json) — six calls, four continuations,32 distinct,18 cursors,2 partial; unchanged59/14.
+- [Applied CTX2-007](../../research/datasets/LM-PEACE-PARTICIPATION-DENOMINATOR-SCOPE-R72.json) — [Sieverding, Addam & Al Farran](https://doi.org/10.1371/journal.pone.0336198), [KC exact companion](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/904e5b40aa9a02750acf05ce9b646060249ea8ad/02-Design-and-Architecture/pre_feasibility/kc_community_center_final_denominator_fixture.json); public source distinct denominators and synthetic venue comparison, no actual efficacy. [Reproduce](../../research/verify_peace_participation_denominator_r72.py).

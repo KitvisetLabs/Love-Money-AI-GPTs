@@ -245,3 +245,7 @@ Independent verification 24/24; all source CI green after corrected model count 
 ## R71 evidence map
 Independent verification 24/24; all source CI green after pending resolution.
 [11 repositories](research/integration/CROSS_PROJECT_INTEGRATION_R71.md) · [ledger](research/integration/cross_project_integration_r71.json) · model197, screened59/14, AW484/1438 actual tests.
+
+## R72 — screened coverage and peace-first participation scope
+- [Coverage audit](datasets/chatgpt-context-summary/coverage-audit-r72.json) — six calls, four continuations,32 distinct,18 cursors,2 partial; unchanged59/14.
+- [Applied CTX2-007](research/datasets/LM-PEACE-PARTICIPATION-DENOMINATOR-SCOPE-R72.json) — [Sieverding, Addam & Al Farran](https://doi.org/10.1371/journal.pone.0336198), [KC exact companion](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/904e5b40aa9a02750acf05ce9b646060249ea8ad/02-Design-and-Architecture/pre_feasibility/kc_community_center_final_denominator_fixture.json); public source distinct denominators and synthetic venue comparison, no actual efficacy. [Reproduce](research/verify_peace_participation_denominator_r72.py).
