@@ -428,3 +428,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R172 flood claims, lease risk and recipient distinction](LM-HIST-REL-R172.md): no transfer of R171 rate, no independent settlement.
 
 - [R173 access, survey and compensation](LM-HIST-REL-R173.md): typed historical claims not actual grants.
+
+- [R174 valuation, receipt claim and partial return](LM-HIST-REL-R174.md): historical claimed endpoints, no independent settlement.

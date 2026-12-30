@@ -4271,6 +4271,35 @@ def verify_r173():
     assert g["reported_young_animal_count"]==8 and g["individual_value_missing"] and g["actual_total"] is None and g["actual_compensation"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R173: historic access, survey and compensation evidence boundaries.")
+def verify_r174():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R174.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["compensation200"]; b=m["rentReceiptClaim"]; c=m["itemReturnClaim"]; d=m["damagedChronology"]
+    assert a["requested_drachmas"]*a["mentions"]==a["naive_sum"]==400 and a["actual_award"] is None
+    assert b["receipt_possession_reported"] and b["receipt_amount"] is None and b["verso_dispute_drachmas"]==1000 and b["verso_amount_not_rent"] and b["actual_receipt"] is None
+    assert c["reported_grazed_plot_count"]==1 and c["reported_item_return"] and c["prior_petition_forwarded_reported"] and c["actual_independent_item_return"] is None and c["actual_other_award"] is None
+    assert d["reported_event_year"]==2 and d["annotation_year"]==1 and d["matched_regnal_sequence"] is None and d["actual_adjudication"] is None
+    assert m["witnessRequest"]["requested_valuation_missing"] and m["witnessRequest"]["actual_award"] is None and m["damagedReferral"]["response_damaged"] and m["damagedReferral"]["actual_award"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R174: historic petition valuation, claimed receipt and partial return scope.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -4443,3 +4472,4 @@ if __name__=="__main__":
     verify_r171()
     verify_r172()
     verify_r173()
+    verify_r174()
