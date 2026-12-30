@@ -1,0 +1,21 @@
+{
+  "dataset_name": "ChatGPT Available Context Research Dataset",
+  "created_at": "2026-12-30",
+  "format": "JSONL",
+  "records": 12,
+  "coverage": "Curated summaries available in the assistant's available context and current request; NOT a complete account export or verbatim transcript archive.",
+  "limitations": [
+    "The assistant cannot access all conversations in the user's ChatGPT account from this chat.",
+    "Dates are included only where available; many records are undated summaries.",
+    "Records are summaries, not original message-by-message transcripts.",
+    "This publication contains only the 12 curated context-summary records; it does not contain a complete ChatGPT account export."
+  ],
+  "privacy": "Sanitized project and research summaries. Raw conversations, direct identifiers, credentials and exact location details are excluded.",
+  "publication": {
+    "repository": "KitvisetLabs/Love-Money-AI-GPTs",
+    "path": "datasets/chatgpt-context-summary/",
+    "visibility": "public",
+    "authorization": "Explicitly authorized by the user on 2026-12-30."
+  },
+  "license": "No license assigned. Public availability is not a grant of license for redistribution, commercial reuse, or model training. Obtain separate permission before such use."
+}
