@@ -1,0 +1,161 @@
+{
+  "packet": "LM-HIST-REL-R194",
+  "input": "da070bb718c9152c228757036b93d46a659f43f0",
+  "sources": [
+    {
+      "id": "landSurvey",
+      "tm": 3509,
+      "creator": "DDbDP contributors; UPZ 1 117 (1927), earlier editions as listed",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3509.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3509.xml",
+      "blob": "efa9e74c2f63a667b93e7d738f68d9e9bec64084",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3509"
+    },
+    {
+      "id": "adjudication",
+      "tm": 3510,
+      "creator": "DDbDP contributors; UPZ 1 118 (1927), earlier editions as listed",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3510.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3510.xml",
+      "blob": "fe81015864fa7989e2b48e029ebb7f9c6d988d5d",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3510"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "landSurvey",
+      "tokens": [
+        "<num value=\"3\">γ</num> <num value=\"1/2\">𐅵</num>",
+        "<num value=\"1\"><unclear>α</unclear></num> <num value=\"2/3\"><unclear>𐅷</unclear></num>",
+        "<supplied reason=\"lost\"><num value=\"2/3\">𐅷</num></supplied>",
+        "χέρσου <num value=\"1/2\">𐅵</num>",
+        "<num value=\"2/3\"><unclear>𐅷</unclear></num>",
+        "γε<supplied reason=\"lost\">ω</supplied>μετρίᾳ"
+      ]
+    },
+    {
+      "source": "adjudication",
+      "tokens": [
+        "<num value=\"34\">λδ</num> Τῦβι <num value=\"15\">ιε</num>",
+        "<num value=\"34\">λδ</num> Τῦβι <num value=\"5\">ε</num>",
+        "<num value=\"500\">φ</num>",
+        "<num value=\"60\">ξ</num>",
+        "<num value=\"72\">οβ</num>",
+        "<num value=\"240\">σμ</num>",
+        "<num value=\"1268\">Ασξη</num>",
+        "<num value=\"5\">ε</num>",
+        "σ<supplied reason=\"lost\">υ</supplied>νεκρίναμ<supplied reason=\"lost\">ε</supplied>ν",
+        "συντελεῖν αὐτῶι τὴν πρᾶξιν",
+        "ἐπιτε<supplied reason=\"lost\">λε</supplied>σθήτω"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "landSurvey",
+      "id": "UPZ 1 117",
+      "scope": "landSurvey",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "adjudication",
+      "id": "UPZ 1 118",
+      "scope": "adjudication",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "survey": {
+      "reportedArea": "7/2",
+      "components": [
+        "5/3",
+        "2/3",
+        "1/2",
+        "2/3"
+      ],
+      "conditionalTotal": "7/2",
+      "uncertain": true,
+      "duplicateBoundaryNotSecondParcel": true,
+      "actualTitle": null,
+      "actualPrice": null
+    },
+    "case": {
+      "year": 34,
+      "judgmentDay": 5,
+      "executionInstructionDay": 15,
+      "conditionalElapsedDays": 10,
+      "reportedLoanSilver": 500,
+      "annualGrainArtabas": 60,
+      "annualSilver": 72,
+      "claimedYears": 4,
+      "claimedGrain": 240,
+      "claimedGrainValuePerArtaba": 2,
+      "conditionalGrainSilver": 480,
+      "conditionalAnnualSilver": 288,
+      "claimedTotalSilver": 1268,
+      "claimedDamagesCopperTalents": 5,
+      "approvedRequest": true,
+      "executionDirection": true,
+      "actualExecution": null,
+      "actualReceipt": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Seek actual adjudication-linked receipt/collection or subsequent distinct documents; preserve annual quantities, claimed value, collateral and unknown fulfillment."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Seek actual adjudication-linked receipt/collection or subsequent distinct documents; preserve annual quantities, claimed value, collateral and unknown fulfillment."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Seek actual adjudication-linked receipt/collection or subsequent distinct documents; preserve annual quantities, claimed value, collateral and unknown fulfillment."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Seek actual adjudication-linked receipt/collection or subsequent distinct documents; preserve annual quantities, claimed value, collateral and unknown fulfillment."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Seek actual adjudication-linked receipt/collection or subsequent distinct documents; preserve annual quantities, claimed value, collateral and unknown fulfillment."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Seek actual adjudication-linked receipt/collection or subsequent distinct documents; preserve annual quantities, claimed value, collateral and unknown fulfillment."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Seek actual adjudication-linked receipt/collection or subsequent distinct documents; preserve annual quantities, claimed value, collateral and unknown fulfillment."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Seek actual adjudication-linked receipt/collection or subsequent distinct documents; preserve annual quantities, claimed value, collateral and unknown fulfillment."
+    }
+  ],
+  "limits": [
+    "Judgment and execution directive are actual textual stages, not proof of actual collection; no modern legal or monetary claims.",
+    "Survey conditional arithmetic includes supplied/unclear numerals; no actual title, price or geographic matching."
+  ]
+}

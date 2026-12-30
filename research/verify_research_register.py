@@ -4859,6 +4859,34 @@ def verify_r193():
     assert len(p["lane_status"])==8 and all(r["actual_independent_settlement"] is None for r in p["rows"])
     print("R193: exact actual royal-bank deposit, repeated instrument not duplicate, full settlement unknown")
 
+def verify_r194():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R194.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a,b=(m[k] for k in ("survey","case"))
+    assert sum(map(F,a["components"]))==F(a["conditionalTotal"])==F(a["reportedArea"])==F(7,2) and a["uncertain"] and a["duplicateBoundaryNotSecondParcel"] and a["actualTitle"] is None and a["actualPrice"] is None
+    assert b["claimedYears"]*b["annualGrainArtabas"]==b["claimedGrain"]==240 and b["claimedGrain"]*b["claimedGrainValuePerArtaba"]==b["conditionalGrainSilver"]==480 and b["claimedYears"]*b["annualSilver"]==b["conditionalAnnualSilver"]==288 and b["reportedLoanSilver"]+b["conditionalGrainSilver"]+b["conditionalAnnualSilver"]==b["claimedTotalSilver"]==1268 and b["claimedDamagesCopperTalents"]==5
+    assert b["executionInstructionDay"]-b["judgmentDay"]==b["conditionalElapsedDays"]==10 and b["year"]==34 and b["approvedRequest"] and b["executionDirection"] and b["actualExecution"] is None and b["actualReceipt"] is None
+    assert len(p["lane_status"])==8 and all(r["actual_independent_settlement"] is None for r in p["rows"])
+    print("R194: source-local survey area and judicial claim arithmetic, no actual execution/receipt")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -5051,3 +5079,4 @@ if __name__=="__main__":
     verify_r191()
     verify_r192()
     verify_r193()
+    verify_r194()

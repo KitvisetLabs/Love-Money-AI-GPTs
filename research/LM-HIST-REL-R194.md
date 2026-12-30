@@ -1,0 +1,12 @@
+# R194 — land survey and adjudicated maintenance loan/arrears
+
+Research owner: Kanutsanan Pongpanna. Two primary documentary sources, historical scope only.
+
+- [DDbDP contributors; UPZ 1 117 (1927), earlier editions as listed](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3509.xml) — exact blob `efa9e74c2f63a667b93e7d738f68d9e9bec64084`, [metadata](https://papyri.info/current/3509); DDbDP TEI CC BY 3.0; original analysis.
+- [DDbDP contributors; UPZ 1 118 (1927), earlier editions as listed](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3510.xml) — exact blob `fe81015864fa7989e2b48e029ebb7f9c6d988d5d`, [metadata](https://papyri.info/current/3510); DDbDP TEI CC BY 3.0; original analysis.
+
+UPZ117 col1 ll3–13 reports3½ arouras (unit expansion low certainty) and component1⅔ wells, ⅔ structure/site term (supplied), ½ uncultivated and⅔ garden: conditional5/3+2/3+1/2+2/3=7/2 as stated. Source has unclear/supplied numerals and boundary descriptions; col2 repeats boundary and survey-writer wording, not an independent second parcel or sale. No price or title verified.
+
+UPZ118 recto ll4–16 year34 Tybi5: court record claimant states silver loan500 under registered maintenance agreement, annual60 artabas grain and72 silver drachmas; family consent and property security reported. Four-year claim:4×60=240 artabas, valued in claim at2 silver dr each, 480; 4×72=288; 500+480+288=1268 silver drachmas matches printed total. Separately five copper talents damages/expenses requested; do not convert/add using UPZ114 or UPZ112 rates. This is claim-specific valuation, not verified market price or observed arrears. Ll17–25 records notice and nonappearance and court decision granting request and directing official collection. Ll1–3 dated Tybi15 direction to execute as adjudged; conditional10-day gap within same month/year. Thus actual documentary judgment and execution **instruction**, stronger than claim alone but no actual execution, payment, funds seizure, independent recipient receipt or settlement shown. Damaged portions remain editorial uncertainty.
+
+Method and handoff: LM028 event-local equations distinguish reported principal, recurring obligation, claim valuation, judicial decision, execution direction and independently documented receipt. LM029 symbolic owner model not authority. Abhidhamma conditional non-harm analogy only. Next actual case-linked receipt or distinct transactional source; eight lane JSON. No inferred actual arrears or current advice.
