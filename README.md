@@ -169,3 +169,5 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 - [Screened v13 research direction](datasets/chatgpt-context-summary/research_directions_v13_manifest.json): 58 screened summaries, no raw conversations or training rights.
 
 - [R61 scale cost and accepted-output arithmetic](research/LM-SCALE-COST-ACCEPTANCE-R61.md) — screened CTX13-001 and independent source method, synthetic only.
+
+- [R61 integration evidence ledger](research/integration/CROSS_PROJECT_INTEGRATION_R61.md): 24 exact source pins across 11 repositories, 128 model refs, 58 screened summaries, 434 water packets; no actual authority or native inference.
