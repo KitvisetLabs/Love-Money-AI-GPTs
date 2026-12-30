@@ -1,0 +1,35 @@
+{
+  "id": "LM-ALTERNATIVE-INSTRUCTION-AND-REPLICATION-R82",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-30",
+  "evidence_class": "HISTORICAL_PRIMARY_AND_SYNTHETIC_SCOPE",
+  "sources": [
+    {
+      "creator": "DDbDP contributors TM3257",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3257.xml",
+      "scope": "Alternative quantity instruction not additive; delivery unverified",
+      "license": "CC BY 3.0"
+    },
+    {
+      "creator": "Auraiwan Isuwan and Jeerasak Chobtang 2016",
+      "url": "https://li01.tci-thaijo.org/index.php/joacmu/article/download/245733/167983#page=4",
+      "scope": "Repeated plot cuts not independent plots; rights unconfirmed, citation and fact only"
+    }
+  ],
+  "synthetic": {
+    "event_A_alternatives": [
+      10,
+      20
+    ],
+    "event_B": 5,
+    "conditional_total_if_A10": 15,
+    "conditional_total_if_A20": 25,
+    "naive_sum_all": 35,
+    "actual_selected_alternative": null,
+    "actual_payment": null
+  },
+  "actual_payment": null,
+  "actual_authority": null,
+  "actual_safety": null,
+  "scope": "Invented amounts; alternative branches and repeated observations must not inflate independent event count."
+}

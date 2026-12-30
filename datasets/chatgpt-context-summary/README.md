@@ -121,3 +121,5 @@ The owner confirmed publication of screened research summaries only. [16 new rec
 - [Applied CTX15-001](../../research/datasets/LM-PEACE-PROCUREMENT-STAGE-SCOPE-R74.json) — public-source [KC exact record](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/0f19f84d16a18354313ba834b00cf9264b8d7819/02-Design-and-Architecture/pre_feasibility/kc_ban_du_public_works_stage_scope_fixture.json) and synthetic lifecycle event-identity checks; no actual access or permission. [Reproduce](../../research/verify_peace_procurement_stage_r74.py).
 
 - [R81 coverage audit](coverage-audit-r81.json): 6 searches, 2 continuation cursors exhausted, 21 distinct conversations, 1 current cursor; 60/15 unchanged, account coverage incomplete.
+
+- [R82 coverage audit](coverage-audit-r82.json): 6 searches, 1 continued, 29 distinct, 2 current cursors; 60 screened/15 unchanged.
