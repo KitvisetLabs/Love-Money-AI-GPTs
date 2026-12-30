@@ -1,0 +1,205 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "id": "LM-MONETARY-SCOPE-R48",
+  "owner_direction": "CTX6-002, CTX6-003",
+  "sources": [
+    {
+      "creator": "Michael McLeay, Amar Radia, Ryland Thomas, Bank of England (2014)",
+      "title": "Money creation in the modern economy",
+      "url": "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy",
+      "rights": "public official article; copyright/license not established, paraphrase only"
+    },
+    {
+      "creator": "Deutsche Bundesbank (2017)",
+      "title": "The role of banks, non-banks and the central bank in the money creation process",
+      "url": "https://www.bundesbank.de/en/tasks/topics/how-money-is-created-667392",
+      "rights": "public official article, rights not verified; paraphrase only"
+    },
+    {
+      "creator": "Maarten Dossche, Jiří Slačálek, Guido Wolswijk, ECB (2021)",
+      "title": "Monetary policy and inequality",
+      "url": "https://www.ecb.europa.eu/press/economic-bulletin/articles/2021/html/ecb.ebart202102_01~1773181511.en.html",
+      "rights": "public institutional article, rights unverified; original analysis only"
+    }
+  ],
+  "access": "2026-12-30",
+  "initial": {
+    "A": {
+      "reserves": 150,
+      "loans": 0,
+      "deposits": 100,
+      "equity": 50
+    },
+    "B": {
+      "reserves": 100,
+      "loans": 0,
+      "deposits": 80,
+      "equity": 20
+    }
+  },
+  "steps": [
+    {
+      "name": "loan",
+      "delta": {
+        "A": {
+          "loans": 100,
+          "deposits": 100
+        }
+      }
+    },
+    {
+      "name": "interbank_payment",
+      "delta": {
+        "A": {
+          "reserves": -60,
+          "deposits": -60
+        },
+        "B": {
+          "reserves": 60,
+          "deposits": 60
+        }
+      }
+    },
+    {
+      "name": "principal_repayment",
+      "delta": {
+        "A": {
+          "loans": -40,
+          "deposits": -40
+        }
+      }
+    }
+  ],
+  "actual_v8": [
+    {
+      "name": "initial",
+      "state": {
+        "A": {
+          "reserves": 150,
+          "loans": 0,
+          "deposits": 100,
+          "equity": 50
+        },
+        "B": {
+          "reserves": 100,
+          "loans": 0,
+          "deposits": 80,
+          "equity": 20
+        }
+      },
+      "total": {
+        "reserves": 250,
+        "loans": 0,
+        "deposits": 180,
+        "equity": 70
+      }
+    },
+    {
+      "name": "loan",
+      "state": {
+        "A": {
+          "reserves": 150,
+          "loans": 100,
+          "deposits": 200,
+          "equity": 50
+        },
+        "B": {
+          "reserves": 100,
+          "loans": 0,
+          "deposits": 80,
+          "equity": 20
+        }
+      },
+      "total": {
+        "reserves": 250,
+        "loans": 100,
+        "deposits": 280,
+        "equity": 70
+      }
+    },
+    {
+      "name": "interbank_payment",
+      "state": {
+        "A": {
+          "reserves": 90,
+          "loans": 100,
+          "deposits": 140,
+          "equity": 50
+        },
+        "B": {
+          "reserves": 160,
+          "loans": 0,
+          "deposits": 140,
+          "equity": 20
+        }
+      },
+      "total": {
+        "reserves": 250,
+        "loans": 100,
+        "deposits": 280,
+        "equity": 70
+      }
+    },
+    {
+      "name": "principal_repayment",
+      "state": {
+        "A": {
+          "reserves": 90,
+          "loans": 60,
+          "deposits": 100,
+          "equity": 50
+        },
+        "B": {
+          "reserves": 160,
+          "loans": 0,
+          "deposits": 140,
+          "equity": 20
+        }
+      },
+      "total": {
+        "reserves": 250,
+        "loans": 60,
+        "deposits": 240,
+        "equity": 70
+      }
+    }
+  ],
+  "negative_v8": [
+    {
+      "name": "unbalanced",
+      "delta": {
+        "A": {
+          "loans": 10
+        }
+      },
+      "rejected": true
+    },
+    {
+      "name": "excess_reserves_transfer",
+      "delta": {
+        "A": {
+          "reserves": -1000,
+          "deposits": -1000
+        },
+        "B": {
+          "reserves": 1000,
+          "deposits": 1000
+        }
+      },
+      "rejected": true
+    }
+  ],
+  "synthetic_interest": {
+    "asset_side": 1000,
+    "liability_side": 1000,
+    "rate_shift_bp": 100,
+    "net_saver_interest_delta": 10,
+    "net_borrower_interest_delta": -10
+  },
+  "boundaries": {
+    "real_transactions": 0,
+    "actual_monetary_regime": null,
+    "actual_inequality_change": null,
+    "model_inference": 0
+  }
+}
