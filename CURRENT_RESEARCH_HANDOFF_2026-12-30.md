@@ -1,3 +1,7 @@
+## R116 independent cold-start verification
+
+42/42 exact blobs across 11 repositories, 27 unique repo+commit; 48/49 source workflows passed, UQ 52826145422 pending at independent read. [AW actual host CI](https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/actions/runs/52826119046) 2101 pass, [SCM actual CPU](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/52826145430) synthetic counts only, [Registry actual CI](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52825994982) 348 references, 60 screened unchanged. Direct UPZ114 documentary deposit confirmed, not full settlement. PG historical edition correction retained. No native execution, actual detection or site clearance.
+
 ## Current research R116 (2026-12-31 ICT)
 
 [Machine-readable handoff](CURRENT_RESEARCH_HANDOFF.json) · [R116 integration](research/integration/CROSS_PROJECT_INTEGRATION_R116.md) · [exact ledger](research/integration/cross_project_integration_r116.json). Actual scoped UPZ114 historical receipt, corrected 2015 Taiwan valuation edition, AW cycle/quality denominator holds, mandatory SCM quantifier controls, three historic Ban Du water rows, 348 model references and 60 screened records. 42 exact source pins across 11 repos; 4 PRs open. AW 2101 host source gates passed. No empirical spirit/entity, site, payment authority, native inference or full account export. Research-owner: Kanutsanan Pongpanna.
