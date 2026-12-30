@@ -1,4 +1,8 @@
-## Current research R116 (2026-12-31 ICT)
+## Current research R117 (2026-12-31 ICT)
+
+[Machine-readable handoff](CURRENT_RESEARCH_HANDOFF.json) · [R117 integration](research/integration/CROSS_PROJECT_INTEGRATION_R117.md) · [exact ledger](research/integration/cross_project_integration_r117.json). Historical UPZ118 adjudication vs execution, complete 2015–24 Pangola nominal series, Tao reported outdoor normalized yield/SEC, mandatory SCM missing marginal, KC transfer monitoring no acceptance, 351 model references and 60 screened records. 42 exact source pins across 11 projects; AW 2116 host tests, four open PRs. No native inference, actual sensing/entities, construction or financial authority. Research-owner: Kanutsanan Pongpanna.
+
+## Historical research R116 (2026-12-31 ICT)
 
 [Machine-readable handoff](CURRENT_RESEARCH_HANDOFF.json) · [R116 integration](research/integration/CROSS_PROJECT_INTEGRATION_R116.md) · [exact ledger](research/integration/cross_project_integration_r116.json). Actual scoped UPZ114 historical receipt, corrected 2015 Taiwan valuation edition, AW cycle/quality denominator holds, mandatory SCM quantifier controls, three historic Ban Du water rows, 348 model references and 60 screened records. 42 exact source pins across 11 repos; 4 PRs open. AW 2101 host source gates passed. No empirical spirit/entity, site, payment authority, native inference or full account export. Research-owner: Kanutsanan Pongpanna.
 
