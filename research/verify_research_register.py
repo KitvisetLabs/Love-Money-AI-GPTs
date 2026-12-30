@@ -4565,6 +4565,36 @@ def verify_r183():
     assert a["year20_current_issue_reported_none"] and m["partialBeneficiary"]["actual_remainder_quantity"] is None and m["broaderAllowance"]["actual_total_arrears"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R183: linked admin corroboration and beneficiary-reported two with different year scope, no additional receipt.")
+def verify_r184():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R184.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["rationAccount"]; b=m["grainClaim"]; c=m["breadA"]; d=m["breadB"]
+    assert 2*b["two_year_claim_each_artabas"]==b["conditional_claim_total"]==d["claimed_grain_artabas"]==160 and b["year20_separate"] and b["actual_delivery"] is None
+    assert c["reported_daily_bread"]==4 and d["reported_daily_bread"]==3 and c["actual_delivery"] is None and d["actual_delivery"] is None
+    assert a["year19_component1"]+a["year19_component2"]+a["year19_component3"]+a["year19_epagomenal_artabas"]==a["year19_total_artabas"]==35.25
+    assert a["year18_reported_arrears_artabas"]+a["year19_total_artabas"]==a["combined_component_artabas"]==91.25 and a["printed_combined_artabas"]-a["combined_component_artabas"]==a["difference_artabas"]==0.75
+    assert a["year19_epagomenal_choenices_original"]==2 and a["year19_epagomenal_choenices_normalized"]==3 and a["year19_total_choenices"]==a["combined_component_choenices"]==a["printed_combined_choenices"]==2
+    assert a["year20_bread_received_daily_reported"]+a["year20_bread_shortfall_daily_reported"]==a["year20_conditional_full_bread"]==8 and a["actual_complete_settlement"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R184: grain/bread ration scope, account discrepancy 3/4 artaba, no settlement.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -4747,3 +4777,4 @@ if __name__=="__main__":
     verify_r181()
     verify_r182()
     verify_r183()
+    verify_r184()

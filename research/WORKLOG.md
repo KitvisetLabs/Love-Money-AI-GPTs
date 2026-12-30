@@ -186,3 +186,5 @@ undefined
 - [R182 actual linked oil acknowledgements](LM-HIST-REL-R182.md): documented 2 of authorized3, linked onward2 not4, reported missing1, corrected value43 vs42+4 obols.
 
 - [R183 administrative corroboration and beneficiary scope](LM-HIST-REL-R183.md): reported two year19 versus linked receipt18/19, not six; supplemental receipt unknown.
+
+- [R184 grain ration accounting discrepancy](LM-HIST-REL-R184.md): 91¼ vs printed92 artabas plus2 choenices; separate claim160, no settlement.
