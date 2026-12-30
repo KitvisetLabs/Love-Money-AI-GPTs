@@ -3872,6 +3872,38 @@ def verify_r160():
     assert m["brokenLink"]["actual_amount"] is None and m["areaFragment"]["relationship"] is None and m["datedCleaning"]["dated_commodity_amounts"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R160: public shipping receipt scope, conditional rate and damaged fragments.")
+def verify_r161():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R161.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["cropTotals"]; b=m["correctedAssessment"]
+    assert sum(F(v) for v in a["first_components"])==F(a["first_calculated"])==1207+F(11,12) and int(F(a["first_calculated"]))==a["visible_total_prefix"] and a["first_tail_unknown"]
+    assert sum(F(v) for v in a["second_components"])==F(a["second_total"])==F(2419,2) and a["actual_balance"] is None
+    assert b["gross"]-F(b["dry"])==F(b["corrected_net"])==F(505,2) and F(b["corrected_net"])-F(b["deleted_net"])==30
+    n=b["conditional_rate_obols_per_drachma"]
+    assert b["silver_drachmas"]+b["copper_drachmas"]+(F(b["silver_obols"])+F(b["copper_obols"]))/n==F(b["conditional_split_total"])
+    assert b["assessment_drachmas"]+F(b["assessment_obols"])/n==F(b["conditional_assessment"])
+    assert F(b["conditional_split_total"])-F(b["conditional_assessment"])==b["conditional_residual"]==3 and b["actual_balance"] is None
+    assert m["erasedAssessment"]["independent_event"] is None and m["brokenAssessment"]["gross"] is None and m["copperRange"]["copper_range"]==[30,39] and m["damagedDikeExpense"]["same_event_proven"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R161: crop totals, corrected area and conditional metal denomination scope.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -4031,3 +4063,4 @@ if __name__=="__main__":
     verify_r158()
     verify_r159()
     verify_r160()
+    verify_r161()

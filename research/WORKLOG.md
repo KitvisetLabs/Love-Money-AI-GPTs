@@ -140,3 +140,5 @@ undefined
 - [R159 conditional release and land survey](LM-HIST-REL-R159.md): alternate notice quantity, local arithmetic and monetary role boundaries.
 
 - [R160 shipping receipts and damaged agricultural fragments](LM-HIST-REL-R160.md): conditional levy and independent endpoint scope.
+
+- [R161 crop totals and dike assessments](LM-HIST-REL-R161.md): corrected area and conditional denomination scope.
