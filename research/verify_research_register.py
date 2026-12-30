@@ -4741,6 +4741,36 @@ def verify_r189():
     assert len(p["lane_status"])==8 and all(r["actual_independent_settlement"] is None for r in p["rows"])
     print("R189: separate explicit acknowledgments 1300, 400, 1000/50 and 4500; scoped residuals")
 
+def verify_r190():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R190.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a,b,c=(m[k] for k in ("twins","waterGrain","petition"))
+    assert sum(a["listed"])==a["conditional_sum"]==970 and sum(a["oil_parts"])==a["oil_printed"]==18 and a["actual_receipt"] is None
+    assert b["grain_reported"]-b["grain_onward_ack"]==b["grain_remaining"]==200 and all(v==q*b["conditional_rate"] for q,v in zip(b["water_jars"],b["water_values"]))
+    assert b["water_values"][-1]-b["water_ack"][0]==b["water_remaining"][0]==115 and b["water_remaining"][0]-b["water_ack"][1]==b["water_remaining"][1]==65
+    assert [q*b["conditional_rate"]-v for q,v in zip(b["earlier_boxed_jars"],b["earlier_boxed_values"])]==b["earlier_conditional_residuals"]==[20,20] and b["independent_end"] is None
+    assert c["royal_response"] and c["implementation_evidence"] is None and c["monetary_award"] is None and c["year"]==16 and c["day"]==29
+    assert len(p["lane_status"])==8 and all(r["actual_independent_settlement"] is None for r in p["rows"])
+    print("R190: distinguish grain and water acknowledgments, royal response versus implementation")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -4929,3 +4959,4 @@ if __name__=="__main__":
     verify_r187()
     verify_r188()
     verify_r189()
+    verify_r190()

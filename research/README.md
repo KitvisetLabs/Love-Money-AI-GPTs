@@ -460,3 +460,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R188 corrected accounts and seven acknowledgments](LM-HIST-REL-R188.md): UPZ92/93/98 exact evidence; residuals100/150 retained, acknowledged 1900 within one register, independent endpoint unknown.
 
 - [R189 water and temple account acknowledgment](LM-HIST-REL-R189.md): UPZ98/99/101 separate documentary endpoints, partial debt400 leaves960, water residual150, temple debt2195 and interest50 distinct.
+
+- [R190 grain/water acknowledgments and royal petition](LM-HIST-REL-R190.md): UPZ104/105/106 distinct monetary and royal authority scopes; outcomes unknown.
