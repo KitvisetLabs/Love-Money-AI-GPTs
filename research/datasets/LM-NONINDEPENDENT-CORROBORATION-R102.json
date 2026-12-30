@@ -1,0 +1,56 @@
+{
+  "id": "LM-R102-NONINDEPENDENT-CORROBORATION",
+  "owner": "Kanutsanan Pongpanna",
+  "sources": [
+    {
+      "creator": "DDbDP contributors UPZ 1.2/1.5/1.6",
+      "primary": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3393.xml",
+      "blob": "6f159ae6a24e599abfa6b46f255bd4e873765355",
+      "parallel": [
+        "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3396.xml",
+        "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3397.xml"
+      ],
+      "license": "CC BY 3.0",
+      "reference": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/70b4b0540abf2877b989236b52f12f997df526fd/research/LM-HIST-REL-R179.md"
+    },
+    {
+      "creator": "Lin, Teng, Chang, Chen",
+      "primary": "https://doi.org/10.3390/biomimetics10030143",
+      "license": "CC BY 4.0",
+      "reference": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/4f1e38e1903c55109e4d897b19168348f726ea1b/docs/aw_m03ei_lin_fog_ranking_area_scope.json"
+    },
+    {
+      "creator": "KitvisetLabs QGR",
+      "primary": "https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/4b797f58c8f9971d3b95b22d600c6d4ddbc61109/research_tracks/QGR-008_G_PHASE12_SCM2_INDEPENDENT_AFFINE_TIME_REFERENCE_2026-12-30.md",
+      "scope": "synthetic independent reference anchors"
+    }
+  ],
+  "historical": {
+    "deposit": 1300,
+    "mentions": 4,
+    "conditional_penalty": 2400,
+    "arithmetic_difference": 1100,
+    "actual_payment": null,
+    "parallel_lead_count": [
+      2,
+      null
+    ]
+  },
+  "aw": {
+    "reported_bumpy_rate": 364.5,
+    "reported_five_point_rate": 366.2,
+    "conditional_ratio": 1.0046639231824417,
+    "conclusion_scope": "contradictory highest wording",
+    "actual_field_ranking": null
+  },
+  "scm": {
+    "stipulated_scale_bounds": [
+      0.99998,
+      1.00002
+    ],
+    "alternate_arbitrary_76": 1.3157894736842106,
+    "actual_source": null
+  },
+  "method": "Source agreement, repeated report or close numerical match must not be treated as independent corroboration. Distinct reference needed for outcome and constraints.",
+  "accepted_real_outcome": null
+}
