@@ -1,0 +1,38 @@
+{
+  "id": "LM-UNCERTAINTY-SERIAL-DEPENDENCE-SCOPE-R71",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-30",
+  "evidence_class": "PUBLIC_MEASUREMENT_METHOD_AND_SYNTHETIC_SCOPE",
+  "dataset_record": "CTX2-010",
+  "dataset_commit": "9bf6cb1ef61845c4d476bd5fa68e71964a47beb1",
+  "source": {
+    "creator": "Nien-Fan Zhang (2006)",
+    "title": "Calculation of the uncertainty of the mean of autocorrelated measurements",
+    "url": "https://doi.org/10.1088/0026-1394/43/4/S15",
+    "official": "https://www.nist.gov/publications/calculation-uncertainty-mean-autocorrelated-measurements?pub_id=151800",
+    "rights": "Public source abstract and original covariance calculation."
+  },
+  "synthetic": {
+    "n": 4,
+    "marginal_variance": 4,
+    "rows": [
+      {
+        "rho": "-1/2",
+        "variance_mean": "7/16"
+      },
+      {
+        "rho": "0",
+        "variance_mean": "1"
+      },
+      {
+        "rho": "1/2",
+        "variance_mean": "33/16"
+      }
+    ],
+    "actual_serial_dependence": null,
+    "actual_measured_uncertainty": null,
+    "actual_coverage_probability": null
+  },
+  "boundary": "Stationary toy AR(1) covariance between observations sigma² rho^|i-j| stipulated; independent count alone does not determine uncertainty of mean. No estimation or real coverage claim.",
+  "next": "For repeat measurements in AW/PG/KC distinguish actual observation and cluster/time dependence, estimate covariance under validated assumptions and record effective sampling design."
+}

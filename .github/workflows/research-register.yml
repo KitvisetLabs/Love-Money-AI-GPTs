@@ -130,3 +130,4 @@ jobs:
       - run: python research/integration/verify_cross_project_integration_r69.py
       - run: python research/verify_uncertainty_dof_scope_r70.py
       - run: python research/integration/verify_cross_project_integration_r70.py
+      - run: python research/verify_uncertainty_serial_dependence_r71.py

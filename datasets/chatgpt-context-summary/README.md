@@ -103,3 +103,7 @@ The owner confirmed publication of screened research summaries only. [16 new rec
 ## R70 — screened coverage and uncertainty degrees of freedom
 - [Coverage audit](coverage-audit-r70.json) — six calls, three continuations,28 conversations,19 cursors; unchanged59/14.
 - [Applied CTX2-010](../../research/datasets/LM-UNCERTAINTY-DOF-SCOPE-R70.json) — [NIST TN1297 Appendix B](https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-b-coverage-factors), equal synthetic combined uncertainty, different effective degrees of freedom; no actual coverage. [Reproduce](../../research/verify_uncertainty_dof_scope_r70.py).
+
+## R71 — screened coverage and serial dependence
+- [Coverage audit](coverage-audit-r71.json) — six calls, five continuations,28 distinct conversations,18 cursors; unchanged59/14.
+- [Applied CTX2-010](../../research/datasets/LM-UNCERTAINTY-SERIAL-DEPENDENCE-SCOPE-R71.json) — Zhang (2006) [primary](https://doi.org/10.1088/0026-1394/43/4/S15), same synthetic sample count/marginal variance but different mean variance; no actual uncertainty. [Reproduce](../../research/verify_uncertainty_serial_dependence_r71.py).
