@@ -2844,6 +2844,42 @@ def verify_r127():
     assert c["deduction"] is None and c["net_debt"] is None and c["actual_settlement"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R127: scoped mixed-unit fiscal subtotals and incomplete debt deductions.")
+def verify_r128():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R128.json").read_text(encoding="utf-8")); m=p["model"]; a=m["account"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    def values(source,line):
+        txt=re.search(r'<lb n="'+str(line)+r'"[^>]*>[^\n]*',documents[source])[0]
+        return re.findall(r'<num value="([^"]+)"',txt)
+    for line,parts in zip(a["lines"],a["parts"]):
+        assert values("account",line)==parts
+    assert values("account",10)==[str(a["stated_total"])]
+    total=sum(F(v) for parts in a["parts"] for v in parts)
+    assert total==F(a["computed_total"])==F(623,6) and a["stated_total"]-total==F(a["stated_minus_computed"])==F(1,6)
+    for k,line in [("included",4),("plain",3),("excluded",3)]:
+        assert values(k,line)==m[k]["parts"]
+        assert sum(map(F,m[k]["parts"]))==F(m[k]["total"])
+    assert m["included"]["twentieth_included"] and m["included"]["freight_excluded"] and m["included"]["base"] is None
+    assert m["plain"]["surcharge_status"] is None and m["excluded"]["hundredths_excluded"] and m["excluded"]["annual_allocation"] is None and a["explanation"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R128: four grain source scopes and 1/6 account residual.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -2970,3 +3006,4 @@ if __name__=="__main__":
     verify_r125()
     verify_r126()
     verify_r127()
+    verify_r128()

@@ -1,0 +1,295 @@
+{
+  "packet": "LM-HIST-REL-R128",
+  "input": "aff24bacaad70c0984e33352b34c0d6c5802d1c1",
+  "sources": [
+    {
+      "id": "included",
+      "tm": 12209,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/12/12209.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/12/12209.xml",
+      "blob": "e3a59f1652dbb795c50471fa4af94c957383f76b",
+      "creator": "DDbDP contributors; P.Mich.6 400 (1944)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/12209"
+    },
+    {
+      "id": "plain",
+      "tm": 12245,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/12/12245.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/12/12245.xml",
+      "blob": "3cffbb8a59a7497ee25ef2b517b6282164070667",
+      "creator": "DDbDP contributors; P.Mich.6 412 (1944)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/12245"
+    },
+    {
+      "id": "account",
+      "tm": 33526,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/33/33526.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/33/33526.xml",
+      "blob": "c44ab35203bf11442a6c684b75b01c074191e174",
+      "creator": "DDbDP contributors; P.Mich.6 377 (1944)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/33526"
+    },
+    {
+      "id": "excluded",
+      "tm": 24828,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/24/24828.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/24/24828.xml",
+      "blob": "8f7e628e388a1f1d07a4d0240a35e5e868cc65b8",
+      "creator": "DDbDP contributors; O.Leid.337 (1980)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/24828"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "included",
+      "tokens": [
+        "σὺν <expan>εἰκ<ex>οστῇ",
+        "<num value=\"1/12\"",
+        "να</unclear>υλ",
+        "χωρ<ex>ὶς</ex>"
+      ]
+    },
+    {
+      "source": "plain",
+      "tokens": [
+        "τεσσαρεσκαιδεκάτης",
+        "<num value=\"1/3\"",
+        "<num value=\"1/2\">𐅵"
+      ]
+    },
+    {
+      "source": "account",
+      "tokens": [
+        "οἱ ἀδελφοί",
+        "<num value=\"65\">ξε",
+        "<num value=\"104\">ρδ",
+        "<num value=\"1/3\""
+      ]
+    },
+    {
+      "source": "excluded",
+      "tokens": [
+        "<num value=\"17\">ιζ",
+        "<num value=\"16\">ιϛ",
+        "ἐνάτου",
+        "ρὶς ἑκα",
+        "δεκάπ<ex>ρωτος"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "included",
+      "id": "R128-1",
+      "scope": {
+        "parts": [
+          "3",
+          "1/12"
+        ],
+        "total": "37/12",
+        "twentieth_included": true,
+        "freight_excluded": true,
+        "base": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "plain",
+      "id": "R128-2",
+      "scope": {
+        "parts": [
+          "4",
+          "1/2",
+          "1/3"
+        ],
+        "total": "29/6",
+        "surcharge_status": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "account",
+      "id": "R128-3",
+      "scope": {
+        "lines": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "parts": [
+          [
+            "15"
+          ],
+          [
+            "2"
+          ],
+          [
+            "1",
+            "1/3"
+          ],
+          [
+            "65"
+          ],
+          [
+            "5",
+            "1/2"
+          ],
+          [
+            "15"
+          ]
+        ],
+        "stated_total": 104,
+        "computed_total": "623/6",
+        "stated_minus_computed": "1/6",
+        "explanation": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "excluded",
+      "id": "R128-4",
+      "scope": {
+        "parts": [
+          "4",
+          "1/2",
+          "1/12"
+        ],
+        "total": "55/12",
+        "hundredths_excluded": true,
+        "annual_allocation": null
+      },
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "included": {
+      "parts": [
+        "3",
+        "1/12"
+      ],
+      "total": "37/12",
+      "twentieth_included": true,
+      "freight_excluded": true,
+      "base": null
+    },
+    "plain": {
+      "parts": [
+        "4",
+        "1/2",
+        "1/3"
+      ],
+      "total": "29/6",
+      "surcharge_status": null
+    },
+    "account": {
+      "lines": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "parts": [
+        [
+          "15"
+        ],
+        [
+          "2"
+        ],
+        [
+          "1",
+          "1/3"
+        ],
+        [
+          "65"
+        ],
+        [
+          "5",
+          "1/2"
+        ],
+        [
+          "15"
+        ]
+      ],
+      "stated_total": 104,
+      "computed_total": "623/6",
+      "stated_minus_computed": "1/6",
+      "explanation": null
+    },
+    "excluded": {
+      "parts": [
+        "4",
+        "1/2",
+        "1/12"
+      ],
+      "total": "55/12",
+      "hundredths_excluded": true,
+      "annual_allocation": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare dated grain assessment and receipt descriptions."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Distinguish surtax inclusion from exclusion."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Preserve payer and attributed family/account roles separately."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "No sacred role asserted; seek independently linked temple grain receipt."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Keep fractions and contradictory totals, source-specific denominator."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Retain supplied/unclear values; LM027 hold."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "No spiritual ranking or causal attribution."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Consult original plate and edition for 1/6 discrepancy."
+    }
+  ],
+  "limits": [
+    "Artaba is a documentary in-kind unit, not generalized monetary conversion. LM028 event-specific, LM029 symbolic; no actual payment verification, religious rank or financial advice."
+  ]
+}
