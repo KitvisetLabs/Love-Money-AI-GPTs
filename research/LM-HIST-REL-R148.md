@@ -1,0 +1,11 @@
+# R148 — New-vine tax fractions, damaged fiscal totals and administrative letters
+
+Five primary DDbDP documents TEI CC BY 3.0, exact 39a766f1c269cda5046e4e59bcce16f5a5774abe. Individual edition and source below.
+
+- [DDbDP contributors; P.Köln 5 221g (1985), TM3191](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3191.xml): ll1–4 apomoira, prefix37 followed by lacuna, no complete figure.
+- [DDbDP contributors; P.Köln 5 221 (1985), TM3192](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3192.xml): ll14–15 new-vine measure231½, tax38½+1/12 exactly one-sixth conditional, 400×38 7/12=15433⅓, printed two talents3433 at6000/talent=15433, fractional residual⅓. ll7–10 two visible components2528t4362 and64t3626 whole numeric sum15,559,988 vs reported2593t393=15,558,393 difference1595; obols and intervening damaged crop scope differ, no reconciliation or emendation.
+- [DDbDP contributors; P.Köln 6 263 (1987), TM3193](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3193.xml): r2–12 brewery workers crossing to Memphis and administrative obstacle/obligation language; year10 Tybi9 request remedy, amount and outcome unknown.
+- [DDbDP contributors; P.Köln 6 265 (1987), TM3195](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3195.xml): ll2–8 workshop instruction year10, disagreement to be referred, no completed access or cost.
+- [DDbDP contributors; P.Köln 6 266 (1987), TM3196](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3196.xml): r5,22 complaint and oath language in damaged correspondence, no adjudicated fact or spiritual efficacy.
+
+R147 wine tax historical accounting follow-up, matched archive reference not identical event. Do not generalize one-sixth rate to all taxes, or turn nominal money into actual cash. Abhidhamma-inspired conditional comparison and revision: actual component/receipt evidence could disambiguate; missing figures and obols kept. LM028 event-specific, LM029 symbolic, LM027 hold. [Register](datasets/LM-HIST-REL-R148.json) all eight lanes, historical religious/legal vocabulary separate from empirical claim.

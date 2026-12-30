@@ -114,3 +114,5 @@ undefined
 - [R146 wine tax and royal bank obligation](LM-HIST-REL-R146.md): 45×700=31500, stated five talents1500, separate fig duty, no payment.
 
 - [R147 fractional monthly wine accounting](LM-HIST-REL-R147.md): exact fractional subtotal, restored monetary consistency, residual +1½ not emended.
+
+- [R148 new-vine tax and fiscal scope](LM-HIST-REL-R148.md): exact one-sixth conditional, fractional residual and damaged components retained.

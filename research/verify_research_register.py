@@ -3474,6 +3474,38 @@ def verify_r147():
     assert m["familyAdministration"]["actual_grant_return"] is None and m["grainCollection"]["actual_delivery"] is None and m["honeyRequest"]["actual_purchase"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R147: fractional wine accounting, restored amounts and unresolved residual.")
+def verify_r148():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R148.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["aggregateTax"]
+    assert F(a["new_vines_quantity"])*F(a["conditional_rate_fraction"])==F(a["tax_quantity"])==F(463,12)
+    assert F(a["tax_quantity"])*a["rate"]==F(a["conditional_price"])==F(46300,3)
+    assert F(a["conditional_price"])-(a["stated_talents"]*a["assumed_drachmas_per_talent"]+a["stated_drachmas"])==F(a["conditional_fraction_residual"])==F(1,3)
+    assert sum(a["component_talents"])*a["assumed_drachmas_per_talent"]+sum(a["component_drachmas"])==a["conditional_whole_component_sum"]==15559988
+    assert a["stated_total_talents"]*a["assumed_drachmas_per_talent"]+a["stated_total_drachmas"]==a["conditional_whole_stated"]==15558393
+    assert a["conditional_whole_component_sum"]-a["conditional_whole_stated"]==a["conditional_whole_difference"]==1595 and a["component_obols_visible"]==[4,None] and a["stated_total_obols"]==2
+    assert a["scope_identity"] is None and a["actual_cash"] is None and m["taxFragment"]["complete_tax_amount"] is None
+    assert m["breweryNotice"]["actual_remedy"] is None and m["workshopInstruction"]["actual_access"] is None and m["oathLetter"]["actual_adjudication"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R148: conditional new vine tax fraction and damaged fiscal total scope.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -3620,3 +3652,4 @@ if __name__=="__main__":
     verify_r145()
     verify_r146()
     verify_r147()
+    verify_r148()
