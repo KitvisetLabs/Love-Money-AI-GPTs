@@ -64,3 +64,5 @@ undefined
 - [R121 Council, inheritance and petition scope](LM-HIST-REL-R121.md): public/religious office, conditional amount and absent outcome.
 
 - [R122 Priestly office and revenue shares](LM-HIST-REL-R122.md): conditional mixed-unit revenue and editorial alternatives.
+
+- [R123 Temple repair, survey and inventory](LM-HIST-REL-R123.md): rational area and incomplete accounting scopes.

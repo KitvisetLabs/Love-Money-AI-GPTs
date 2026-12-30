@@ -2694,6 +2694,34 @@ def verify_r122():
     assert c["alternate_reading"]-c["current_reading"]==c["difference"]==1000 and sum(c["later_two_mentions"])==c["stated_residual"]==3000 and c["same_event_identity"] is None and c["talent_conversion"] is None and c["actual_transfer"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R122: office purchase, typed revenue share and editorial alternative.")
+def verify_r123():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R123.json").read_text(encoding="utf-8")); m=p["model"]; a=m["repair"]; b=m["survey"]; c=m["inventory"]; d=m["temple_list"]; e=m["rent"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert sum(a["components_drachmas"])==a["visible_partial_drachmas"]==103 and a["stated_subtotal_drachmas"]==210 and a["full_reconciliation"] is None and a["unit_price"] is None
+    assert sum(map(F,b["part_values"]))==F(b["survey_total"])==F(63,4) and F(b["survey_total"])-b["initial_record"]==F(b["difference"])==F(3,4) and b["actual_area_confirmed"] is None
+    assert c["price"] is None and c["portfolio_total"] is None
+    assert sum(d["adult_priest_counts"])==d["conditional_partial"]==15 and d["whole_population"] is None and d["minor_count"] is None
+    assert e["installments"]==3 and e["amount"] is None and e["full_settlement"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R123: partial typed repair account, survey fraction and scope gaps.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -2815,3 +2843,4 @@ if __name__=="__main__":
     verify_r120()
     verify_r121()
     verify_r122()
+    verify_r123()
