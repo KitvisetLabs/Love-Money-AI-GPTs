@@ -1,0 +1,268 @@
+{
+  "packet": "LM-HIST-REL-R131",
+  "input": "3a94aed539c9c047499ab11b825938cfb47a4359",
+  "sources": [
+    {
+      "id": "cancel",
+      "tm": 35842,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/35/35842.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/35/35842.xml",
+      "blob": "691c96f45d6d24052995a2a3d1be794db91ca626",
+      "creator": "DDbDP contributors; P.Hamb.3 232 (1984)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/35842"
+    },
+    {
+      "id": "grain",
+      "tm": 22224,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/22/22224.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/22/22224.xml",
+      "blob": "c4ae2fe8aa99ae6f0fc274566ab94f4971308cfd",
+      "creator": "DDbDP contributors; P.Oxy.38 2834 (1971)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/22224"
+    },
+    {
+      "id": "advance",
+      "tm": 16771,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/16/16771.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/16/16771.xml",
+      "blob": "84768155fdd4e389062f2348b5f4bd6d5b2725ec",
+      "creator": "DDbDP contributors; P.NYU.2 27 (2010)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/16771"
+    },
+    {
+      "id": "partial",
+      "tm": 21992,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/21/21992.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/21/21992.xml",
+      "blob": "dd4be59a23a25ae2a119ae06f19be242fdbe9de9",
+      "creator": "DDbDP contributors; P.Oxy.14 1715 (1920)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/21992"
+    },
+    {
+      "id": "copy",
+      "tm": 21060,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/21/21060.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/21/21060.xml",
+      "blob": "2c81ba27956fa4d206d4c77bfa17f746f59d25d1",
+      "creator": "DDbDP contributors; P.Harr.1 66 (1936)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/21060"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "cancel",
+      "tokens": [
+        "πληρωτικὴν",
+        "ἀνισχύρων τῶν ἐνταγίων",
+        "μοναστηρίου Μετανοίας",
+        "μαρτυρῶ"
+      ]
+    },
+    {
+      "source": "grain",
+      "tokens": [
+        "<num value=\"125\"/>",
+        "διάφορα",
+        "ἐγκαλῶ"
+      ]
+    },
+    {
+      "source": "advance",
+      "tokens": [
+        "ἔντοκον τόκων",
+        "λείων τῇ μνᾷ κατὰ μῆνα",
+        "<num value=\"30\"/>",
+        "<num value=\"6\">ϛ"
+      ]
+    },
+    {
+      "source": "partial",
+      "tokens": [
+        "<num value=\"6\"/>",
+        "τόκους τῶν ὅλων",
+        "<num value=\"2\"/>",
+        "<num value=\"4\"/>",
+        "γυναικ"
+      ]
+    },
+    {
+      "source": "copy",
+      "tokens": [
+        "ἀποχῆς ἀντίγραφον",
+        "<num value=\"3000\">Γ",
+        "<num value=\"67\"><unclear>ξζ",
+        "δημοσίου χρηματισμοῦ"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "cancel",
+      "id": "R131-1",
+      "scope": {
+        "scope": "full_receipt_claim",
+        "earlier_vouchers_invalidated_text": true,
+        "monastic_witness": true,
+        "amount": null,
+        "actual_invalidation": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "grain",
+      "id": "R131-2",
+      "scope": {
+        "scope": "receipt_claim",
+        "principal_artabas": 125,
+        "interest_mentioned": true,
+        "interest_amount": null,
+        "total_paid": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "advance",
+      "id": "R131-3",
+      "scope": {
+        "scope": "loan_acknowledgment",
+        "restored_monthly_rate_words": true,
+        "principal": null,
+        "repayment_due_day": 30,
+        "actual_repayment": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "partial",
+      "id": "R131-4",
+      "scope": {
+        "scope": "partial_principal_receipt",
+        "principal_talents": 6,
+        "principal_paid": 2,
+        "principal_remaining": 4,
+        "interest_paid_in_full_to_cutoff": true,
+        "interest_amount": null,
+        "paid_fraction": "1/3",
+        "actual_repayment": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "copy",
+      "id": "R131-5",
+      "scope": {
+        "scope": "copy_of_private_receipt",
+        "principal_drachmas": 3000,
+        "remaining_reading": 67,
+        "conditional_paid_difference": 2933,
+        "actual_paid_amount": null,
+        "registration_completed": null
+      },
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "cancel": {
+      "scope": "full_receipt_claim",
+      "earlier_vouchers_invalidated_text": true,
+      "monastic_witness": true,
+      "amount": null,
+      "actual_invalidation": null
+    },
+    "grain": {
+      "scope": "receipt_claim",
+      "principal_artabas": 125,
+      "interest_mentioned": true,
+      "interest_amount": null,
+      "total_paid": null
+    },
+    "advance": {
+      "scope": "loan_acknowledgment",
+      "restored_monthly_rate_words": true,
+      "principal": null,
+      "repayment_due_day": 30,
+      "actual_repayment": null
+    },
+    "partial": {
+      "scope": "partial_principal_receipt",
+      "principal_talents": 6,
+      "principal_paid": 2,
+      "principal_remaining": 4,
+      "interest_paid_in_full_to_cutoff": true,
+      "interest_amount": null,
+      "paid_fraction": "1/3",
+      "actual_repayment": null
+    },
+    "copy": {
+      "scope": "copy_of_private_receipt",
+      "principal_drachmas": 3000,
+      "remaining_reading": 67,
+      "conditional_paid_difference": 2933,
+      "actual_paid_amount": null,
+      "registration_completed": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare original contract and receipt only with verified same-event chain."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Distinguish copied receipt and registration completion."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Distinguish proxy, witness, borrower, creditor."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Monastic witness is office, not liability or faith."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Keep principal/interest/remaining dimensions separate."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Preserve lacuna and restored monthly rate; LM027 hold."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "No spiritual or coercive authority."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Seek original bond and registration record."
+    }
+  ],
+  "limits": [
+    "Documentary claims, not independently verified settlement; no financial advice. LM028 local event-specific, LM029 symbolic. No metaphysical efficacy."
+  ]
+}
