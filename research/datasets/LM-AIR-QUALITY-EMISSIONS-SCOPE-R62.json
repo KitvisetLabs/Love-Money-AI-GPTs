@@ -1,0 +1,71 @@
+{
+  "id": "LM-AIR-QUALITY-EMISSIONS-SCOPE-R62",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-30",
+  "evidence_class": "PRIMARY_PUBLIC_INVENTORY_AND_SYNTHETIC_SCOPE",
+  "dataset_record": "CTX14-001",
+  "dataset_commit": "3de226c35d7fccbe6ca668eb4f4195a3e877e8dd",
+  "sources": [
+    {
+      "creator": "Agapol Junpen, Savitri Garivait, Pham Thi Bich Thao, Penwadee Cheewaphongphan, Orachorn Kamnoet, Athipthep Boonman & Jirataya Roemmontri (2026)",
+      "title": "A National Emission Inventory of Major Air Pollutants and Greenhouse Gases in Thailand",
+      "url": "https://doi.org/10.3390/environments13050244",
+      "locator": "2019 inventory sectoral PM2.5 shares, Figure 3",
+      "rights": "Publisher open-access study; exact reuse terms not verified; facts only",
+      "finding": "Estimated national 2019 PM2.5 emission shares agriculture29%, residential/commercial23%, forest fires16%; modeled activity and factors, not measured local ambient concentration."
+    },
+    {
+      "creator": "Sate Sampattagul, Phakphum Paluang, Hisam Samae, Keng-Tung Wu, Shabbir H. Gheewala & Ratchayuda Kongboon (2026)",
+      "title": "Zero-Burning Strategies for PM2.5 and GHG Mitigation: A Spatial-Temporal Assessment of Crop Residue Burning in Northern Thailand",
+      "url": "https://doi.org/10.3390/land15050813",
+      "locator": "2019–24 six-province scope and hotspot/ambient correlation",
+      "rights": "Publisher open-access, rights not independently verified",
+      "finding": "Reported daily hotspot/ambient PM2.5 correlation range0.30–0.84, not causal or identical emission share; different geography/time."
+    },
+    {
+      "creator": "Thailand Department of Climate Change and Environment",
+      "title": "First Biennial Transparency Report, 2024",
+      "url": "https://www.dcce.go.th/wp-content/uploads/2024/12/Submitted-1st-BTR_compressed-1.pdf#page=199",
+      "locator": "Cropland biomass burning activity data",
+      "rights": "Official public report, facts only",
+      "finding": "Report identifies lack of complete national direct agricultural burned-area data; estimates residue activity. GHG inventory different from PM concentration."
+    }
+  ],
+  "reported": {
+    "inventory_year": 2019,
+    "estimated_share_pct": [
+      29,
+      23,
+      16
+    ],
+    "share_labels": [
+      "agriculture",
+      "residential_commercial",
+      "forest_fires"
+    ],
+    "other_conditional_share_pct": 32,
+    "hotspot_correlation_scope": [
+      0.3,
+      0.84
+    ],
+    "hotspot_years": [
+      2019,
+      2024
+    ]
+  },
+  "synthetic": {
+    "normalized_inventory_mass": 100,
+    "agriculture_share": 29,
+    "other_combined": 71,
+    "assumed_agriculture_reduction_fraction": 0.5,
+    "conditional_new_agriculture_mass": 14.5,
+    "conditional_new_inventory_total": 85.5,
+    "conditional_mass_reduction_pct": 14.5,
+    "actual_local_concentration": null,
+    "actual_health_effect": null,
+    "actual_farm_net_receipts": null,
+    "actual_lifecycle_energy": null
+  },
+  "boundary": "Normalized arithmetic only, not an intervention, combustion design, process specification, actual emission reduction or health advice. National historical estimated source share cannot be transferred to local concentration, individual exposure, future output or business revenue. No real site or financial approval.",
+  "next": "Compare independently observed local ambient measurements and source/receptor studies, matched useful energy and full lifecycle/cash costs, non-harm and uncertainty; no unsafe experimentation."
+}

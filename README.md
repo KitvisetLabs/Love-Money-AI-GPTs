@@ -173,3 +173,5 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 - [R61 integration evidence ledger](research/integration/CROSS_PROJECT_INTEGRATION_R61.md): 24 exact source pins across 11 repositories, 128 model refs, 58 screened summaries, 434 water packets; no actual authority or native inference.
 
 - [Screened v14 research direction](datasets/chatgpt-context-summary/research_directions_v14_manifest.json): 59 screened summaries, no raw conversation or training rights.
+
+- [R62 emissions and ambient quality evidence](research/LM-AIR-QUALITY-EMISSIONS-SCOPE-R62.md) — hypothetical mass and independent exposure scopes, screened CTX14-001.
