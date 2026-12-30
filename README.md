@@ -202,3 +202,6 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 ## R66 — screened coverage and reproducibility/replication distinction
 - [Coverage audit](datasets/chatgpt-context-summary/coverage-audit-r66.json) — six searches, 24 distinct conversations, one partial query, fifteen outstanding; 59/14 unchanged.
 - [Applied CTX2-010](research/datasets/LM-REPRODUCIBILITY-REPLICATION-SCOPE-R66.json) — National Academies [2019 methods](https://www.nationalacademies.org/read/25303/chapter/2), original synthetic replay vs new sample; AW actual public data comparison separately scoped. [Reproduce](research/verify_reproducibility_replication_r66.py).
+
+## R66 independently verifiable cross-project research
+[11-repo evidence map](research/integration/CROSS_PROJECT_INTEGRATION_R66.md) · [machine ledger](research/integration/cross_project_integration_r66.json) · 156 model refs, screened dataset59/14, 459 AW packets/1363 actual tests, actual public one-day machine input comparison.
