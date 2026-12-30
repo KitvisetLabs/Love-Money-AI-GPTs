@@ -1,0 +1,64 @@
+{
+  "id": "LM-R106-QUANTITY-MATCH-PERIOD-CONFLICT",
+  "owner": "Kanutsanan Pongpanna",
+  "sources": [
+    {
+      "creator": "DDbDP contributors UPZ1.37/1.38/1.41",
+      "primary": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3428.xml",
+      "blob": "ec75ae8fb38a0ce4cf9515b0da30930b539aad61",
+      "parallel": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3429.xml",
+      "beneficiary": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3432.xml",
+      "beneficiary_blob": "7792926527c197fa71edca999e9083569be4bf0b",
+      "license": "CC BY3.0",
+      "reference": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/5a7b19c2cdee643c7cfa2dc8d2592a3dd14572e1/research/LM-HIST-REL-R183.md"
+    },
+    {
+      "creator": "Singh et al.",
+      "primary": "https://doi.org/10.1080/09593330.2024.2422552",
+      "reference": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/7d4db31a75743e55d6100664d0096e3b38a5a891/docs/aw_m01eg_singh_dhanbad_dew_sample_scope.json",
+      "scope": "author abstract, sample count not exposure/event count"
+    },
+    {
+      "creator": "KitvisetLabs QGR",
+      "primary": "https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/3b30befe29b79e2f9bd0cbe96ced22c8a79bb3b0/research_tracks/QGR-008_G_PHASE16_SCM2_EXTRA_ANCHOR_FEASIBLE_INTERVAL_OVERLAP_2026-12-30.md",
+      "scope": "toy overlapping added anchor intervals"
+    }
+  ],
+  "historical": {
+    "earlier_documented_quantity": 2,
+    "administrative_corroborated_quantity": 2,
+    "administrative_years": [
+      18,
+      19
+    ],
+    "beneficiary_reported_quantity": 2,
+    "beneficiary_reported_years": [
+      19
+    ],
+    "same_event_link_verified": null,
+    "additional_delivery": null,
+    "supplemental_one_receipt": null
+  },
+  "aw": {
+    "samples": 30,
+    "average_l_m2": 0.13,
+    "verified_event_count": null
+  },
+  "scm": {
+    "AB_interval": [
+      -60,
+      85
+    ],
+    "CD_interval": [
+      70,
+      145
+    ],
+    "overlap": [
+      70,
+      85
+    ],
+    "actual_source": null
+  },
+  "method": "Quantity agreement alone is insufficient to match temporal/event identity. Preserve period conflicts rather than combining records; compatibility overlap is conditional, not physical identity.",
+  "accepted_real_outcome": null
+}
