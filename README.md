@@ -25,6 +25,7 @@ Original project materials that the relevant rights holder is authorized to lice
 Third-party code, datasets, model weights, images, fonts, quotations, dependencies and other materials are not automatically relicensed; their original licenses and notices remain applicable. See [LICENSE](LICENSE) and [NOTICE](NOTICE). The repository's third-party inventory and provenance records must be checked before redistribution. Apache-2.0 does not grant rights to project trademarks.
 
 ## Research continuation / การส่งต่องาน
+- [Screened research dataset v8](datasets/chatgpt-context-summary/README.md) — 53 cumulative concepts, no full export.
 - [R51 trust gap uncertainty](research/LM-INSTITUTIONAL-TRUST-ROUNDING-R51.md) — matched countries, conditional display rounding, no causal claims.
 - [R50 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R50.md) — 24 immutable pins, research scope and counterexamples; current handoff.
 - [R50 institutional trust matched-country scope](research/LM-INSTITUTIONAL-TRUST-R50.md) — CTX7-002 linked, OECD table, counterexamples, no causal attribution.
@@ -134,4 +135,4 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 
 ## Owner research continuity (30 Dec 2026)
 - [Cross-disciplinary directions and model intake](RESEARCH_CONTINUITY.md)
-- [Screened ChatGPT research dataset](datasets/chatgpt-context-summary/README.md) — 12 prior + 16 v2 + 8 v3 + 6 v4 + 5 v5 + 3 v6 + 2 v7 = 52 screened summaries, not full export.
+- [Screened ChatGPT research dataset](datasets/chatgpt-context-summary/README.md) — 12 prior + 16 v2 + 8 v3 + 6 v4 + 5 v5 + 3 v6 + 2 v7 + 1 v8 = 53 screened summaries, not full export.
