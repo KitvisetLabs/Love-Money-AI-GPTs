@@ -1,0 +1,215 @@
+{
+  "packet": "LM-HIST-REL-R189",
+  "input": "d43a1d5056aacb17df7d9df62f474ff87f8294fe",
+  "sources": [
+    {
+      "id": "waterAccount",
+      "tm": 3489,
+      "creator": "DDbDP contributors; UPZ 1 98 (1927), earlier Paris or Leiden edition as listed",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3489.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3489.xml",
+      "blob": "d903104482309d22adb0a6d85b6ab390a3f0e6fc",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3489"
+    },
+    {
+      "id": "debtAccount",
+      "tm": 3490,
+      "creator": "DDbDP contributors; UPZ 1 99 (1927), earlier Paris or Leiden edition as listed",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3490.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3490.xml",
+      "blob": "99212ac182ff12fcd6baa41773ab5ea1f22f7127",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3490"
+    },
+    {
+      "id": "templeDebt",
+      "tm": 3492,
+      "creator": "DDbDP contributors; UPZ 1 101 (1927), earlier Paris or Leiden edition as listed",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3492.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3492.xml",
+      "blob": "f43c6368866ddcbe582a731056956bf2fa8ff380",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3492"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "waterAccount",
+      "tokens": [
+        "Παμενὼθ <num value=\"7\">ζ</num> ἀπέχει <abbr>Πετοσορ</abbr>",
+        "<num value=\"1300\">Ατ</num>",
+        "<num value=\"280\">σπ</num>",
+        "<num value=\"2100\">Βρ</num>",
+        "<num value=\"316\">τιϛ</num>",
+        "<num value=\"2370\">Βτο</num>",
+        "<num value=\"336\">τλϛ</num>",
+        "<num value=\"212\">σιβ</num>"
+      ]
+    },
+    {
+      "source": "debtAccount",
+      "tokens": [
+        "<num value=\"1360\">Ατξ</num>",
+        "των ἀπέχω",
+        "<num value=\"300\">τ</num>",
+        "<num value=\"400\">υ</num>",
+        "<num value=\"960\">ϡξ</num>",
+        "<num value=\"537\">φλζ</num>",
+        "<num value=\"547\">φμζ</num>",
+        "<num value=\"837\">ωλζ</num>"
+      ]
+    },
+    {
+      "source": "templeDebt",
+      "tokens": [
+        "<reg>παστοφόρου</reg>",
+        "<reg>ὀφείλει</reg>",
+        "<reg>ἱεροῦ</reg>",
+        "<num value=\"2195\">Βρϙε</num>",
+        "ἀπέχει παρʼ ἐμοῦ",
+        "<num value=\"1000\">Α</num>, τόκον",
+        "<num value=\"50\">ν</num>",
+        "ἀπέχω παρὰ Τεεβήσιος",
+        "<num value=\"4500\">Δφ</num>",
+        "ἀπέχει ἐνέχυρα"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "waterAccount",
+      "id": "UPZ 1 98",
+      "scope": "waterAccount",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "debtAccount",
+      "id": "UPZ 1 99",
+      "scope": "debtAccount",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "templeDebt",
+      "id": "UPZ 1 101",
+      "scope": "templeDebt",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "water": {
+      "receipt": 1300,
+      "date": "Pamenoth7",
+      "name_abbreviated": "Πετοσορ",
+      "initial_jars": 280,
+      "initial_value": 2100,
+      "subsequent_jars": 316,
+      "subsequent_value": 2370,
+      "boxed_jars": 336,
+      "boxed_value": 2370,
+      "conditional_rate": "15/2",
+      "boxed_residual": 150,
+      "partial_jars": 29,
+      "partial_printed_value": 212,
+      "partial_residual": "11/2",
+      "actual_receipt_scope": null
+    },
+    "debt": {
+      "corrected_subtotal": "1075/2",
+      "deleted_subtotal": "1095/2",
+      "next_components": [
+        140,
+        60,
+        100
+      ],
+      "next_total": "1675/2",
+      "grand_account": 1360,
+      "ack_components": [
+        300,
+        100
+      ],
+      "ack_total": 400,
+      "printed_remaining": 960,
+      "independent_endpoint": null
+    },
+    "temple": {
+      "debt_components": [
+        600,
+        560,
+        60,
+        400,
+        200,
+        225,
+        150
+      ],
+      "printed_debt": 2195,
+      "reported_principal": 1000,
+      "reported_interest": 50,
+      "another_acknowledgment": 4500,
+      "pledge_objects": [
+        2,
+        1,
+        1
+      ],
+      "pledge_silver": 2,
+      "settlement_relation": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Inspect next UPZ102+ source and compare exact dated recipients, roles, interest/pledge and independent closure; do not combine unmatched accounts."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Inspect next UPZ102+ source and compare exact dated recipients, roles, interest/pledge and independent closure; do not combine unmatched accounts."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Inspect next UPZ102+ source and compare exact dated recipients, roles, interest/pledge and independent closure; do not combine unmatched accounts."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Inspect next UPZ102+ source and compare exact dated recipients, roles, interest/pledge and independent closure; do not combine unmatched accounts."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Inspect next UPZ102+ source and compare exact dated recipients, roles, interest/pledge and independent closure; do not combine unmatched accounts."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Inspect next UPZ102+ source and compare exact dated recipients, roles, interest/pledge and independent closure; do not combine unmatched accounts."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Inspect next UPZ102+ source and compare exact dated recipients, roles, interest/pledge and independent closure; do not combine unmatched accounts."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Inspect next UPZ102+ source and compare exact dated recipients, roles, interest/pledge and independent closure; do not combine unmatched accounts."
+    }
+  ],
+  "limits": [
+    "Documentary acknowledgment within the account is not external independent corroboration.",
+    "Conditional local rates and arithmetic are historical only; no present financial authority or supernatural causality."
+  ]
+}

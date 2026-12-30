@@ -1,0 +1,16 @@
+# R189 — water-account acknowledgment, debt partial receipt, temple account interest
+
+Research owner: Kanutsanan Pongpanna. Three exact historical source documents; not modern payment advice or current claims.
+
+- [DDbDP contributors; UPZ 1 98 (1927), earlier Paris or Leiden edition as listed](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3489.xml) — exact blob `d903104482309d22adb0a6d85b6ab390a3f0e6fc`, [metadata](https://papyri.info/current/3489); DDbDP TEI CC BY 3.0; original analysis.
+- [DDbDP contributors; UPZ 1 99 (1927), earlier Paris or Leiden edition as listed](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3490.xml) — exact blob `99212ac182ff12fcd6baa41773ab5ea1f22f7127`, [metadata](https://papyri.info/current/3490); DDbDP TEI CC BY 3.0; original analysis.
+- [DDbDP contributors; UPZ 1 101 (1927), earlier Paris or Leiden edition as listed](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3492.xml) — exact blob `f43c6368866ddcbe582a731056956bf2fa8ff380`, [metadata](https://papyri.info/current/3492); DDbDP TEI CC BY 3.0; original analysis.
+
+UPZ98 recto col4 ll78–83: Pamenoth7 boxed line82 explicitly says ἀπέχει, abbreviated name Πετοσορ and 1300 drachmas. This is a separate dated documentary acknowledgment from col2 seven Mecheir entries (R188). The abbreviated name is not expanded. Nearby water price note (83) has336 jars/2370 drachmas, whereas preceding cumulative316/2370, and280/2100 each give conditional 7½ drachmas/jar. Applying this local rate to336 gives2520, difference150; 29 jars at same hypothetical rate217½ vs printed212 (difference5½). 7 jars/52½ agrees, but scope or correction uncertain. No automatic subtraction of1300 or adjustment of source totals; unknown whether the acknowledgment settles water-account amount.
+
+UPZ99 col1.1 ll15–29 year23: corrected537½ replaces547½; plus140+60+100=837½ as printed. Grand account1360; explicit first-person acknowledgment ἀπέχω of two vessels' value300 and another100 =400, printed remaining960. This documents a partial acknowledgment, not full settlement or proof that all lines account for the grand total. Separate document from UPZ98, no exact matching event identity established.
+
+UPZ101 col2 ll1–16 year25: named pastophoros and claimed debt from temple, seven values600+560+60+400+200+225+150=2195 printed; Pauni1 explicitly 1000 copper drachmas received from writer and interest50, separately labeled. Do not net against2195 without matching role/time and unit. Col3 ll18–21 year25 Pachon20: writer explicitly acknowledges4500 copper from another named person; pledge objects two linens, one cloth, one *parthenēn* (lexical interpretation not resolved) and two silver drachmas, not combined with copper. This is different scope, not repayment of earlier UPZ98/99 or proof of continuous institution policy.
+
+## Handoff
+Historical religious institutions and accounts illustrate LM028 event-specific equations: preserve date, role, commodity, status, corrections and explicit unknown. LM029 owner symbolic model is not causal proof. Eight lanes in JSON; next inspect UPZ102+ and seek actual independent receipt for matching event, not merely repeated number. Verify with `python3 research/verify_research_register.py`.
