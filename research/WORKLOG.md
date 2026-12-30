@@ -120,3 +120,5 @@ undefined
 - [R149 property and assent scope](LM-HIST-REL-R149.md): conditional area400 and 16 visible assent lines, no actual authorization.
 
 - [R150 account fraction alternatives and temple/cargo scope](LM-HIST-REL-R150.md): quarter-obol internally consistent, alternative residual, temple valuation and capacity conditional.
+
+- [R151 cargo seed and complaint scope](LM-HIST-REL-R151.md): 300 not600, seeds100 conditional, complaint27 not33.

@@ -3568,6 +3568,35 @@ def verify_r150():
     assert m["cargoConflict"]["recto_untyped"]-m["cargoConflict"]["verso_wheat_artabas_low_confidence"]==50 and m["cargoConflict"]["same_scope"] is None and m["leasePenalty"]["actual_penalty"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R150: alternative fraction units, temple tithe and repeated cargo scope.")
+def verify_r151():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R151.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["cargoLoading"]; b=m["seedOrder"]; d=m["lossComplaint"]
+    assert a["document_quantity"]==a["duplicate_header_amount"]==a["duplicate_body_amount"]==300 and a["naive_sum"]==600 and a["harvest_year_corrected"]==25 and a["deleted_year"]==26 and a["actual_arrival"] is None
+    assert b["reported_existing_seed"]+b["new_order"]==b["conditional_available_total"]==100 and b["conditional_available_total"]+b["other_mixed_grain_order"]==b["naive_mixed_total"]==120
+    assert b["actual_seed_available"] is None and b["actual_delivery"] is None
+    assert sum(d["claimed_values"])==d["stated_total"]==27 and d["stated_total"]+d["repeated_first_item_value"]==d["naive_duplicate_total"]==33 and d["actual_loss"] is None and d["actual_compensation"] is None
+    assert m["transportBudget"]["actual_spending"] is None and m["detentionPetition"]["actual_release"] is None and m["detentionPetition"]["adjudication"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R151: duplicated cargo and complaint, conditional seed scope.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -3717,3 +3746,4 @@ if __name__=="__main__":
     verify_r148()
     verify_r149()
     verify_r150()
+    verify_r151()

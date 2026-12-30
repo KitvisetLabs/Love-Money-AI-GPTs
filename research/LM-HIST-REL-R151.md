@@ -1,0 +1,11 @@
+# R151 — Duplicated loading, seed allocation and loss complaint evidence
+
+Five primary DDbDP texts TEI CC BY 3.0, exact 39a766f1c269cda5046e4e59bcce16f5a5774abe; edition source:
+
+- [DDbDP contributors; P.Lille 1 22 (1908); ZPE 89 (1991) pp58–59, TM3209](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3209.xml): r1–21 year26 Phamenoth4 cargo loading acknowledgment300 artabas twice, queen's vessel and royal route, harvest year corrected to25 (deleted26). Nominal amount300 not600; no actual arrival.
+- [DDbDP contributors; P.Lille 1 3 (1907); Chrest.Wilck.301 (1912), TM3210](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3210.xml): ll10 and17–22 reported27-day vessel anchorage and remaining50 drachmas administrative allocation, distinct units and scope, no actual delay independently verified or spending.
+- [DDbDP contributors; P.Lille 1 5 (1907); C.Pap.Jud.1 35 (1957), TM3212](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3212.xml): rdupl7–8 seed reportedly held83 plus additional order17 conditional available100, another mixed-grain order20 for different purpose not seed120. No actual delivery or availability.
+- [DDbDP contributors; P.Lille 1 6 (1907), TM3213](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3213.xml): ll8–16 complaint lists values6+6+8+7=27 as stated, second hand repeats first clothing item6 ll17–25, not an additional claim making33; no independently adjudicated loss/compensation.
+- [DDbDP contributors; P.Lille 1 7 (1907); P.Enteux.84 Ro (1931), TM3214](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3214.xml): ll2–24 detention complaint and petition for release over missing documents, no adjudicated fault or actual release.
+
+Historical political economy, resource allocation, archive and remedy. Distinguish corrected date, duplicate record, declaration and fulfillment; no religion claim in these passages, retain independent prior oath and temple sources. LM028 event-specific model, LM029 symbolic, LM027 hold; Abhidhamma-inspired alternative/revision and non-harm. [Register](datasets/LM-HIST-REL-R151.json) all eight lanes. No present legal or financial advice.
