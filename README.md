@@ -1,4 +1,8 @@
-## Current research R117 (2026-12-31 ICT)
+## Current research R118 (2026-12-31 ICT)
+
+[Machine-readable handoff](CURRENT_RESEARCH_HANDOFF.json) · [R118 integration](research/integration/CROSS_PROJECT_INTEGRATION_R118.md) · [exact ledger](research/integration/cross_project_integration_r118.json). UPZ125 acknowledged principal not repayment, Pangola historical field/dryer energy boundaries, Indonesian TEC PDF evidence checks, mandatory SCM partial multiplicity, KC inventory manual not actual site stock, 354 model references and 60 screened records. 42 exact source pins across 11 projects; 2131 AW host tests; four open PRs. No entity/communication, actual site clearance, native device or funds authority. Research-owner: Kanutsanan Pongpanna.
+
+## Historical research R117 (2026-12-31 ICT)
 
 [Machine-readable handoff](CURRENT_RESEARCH_HANDOFF.json) · [R117 integration](research/integration/CROSS_PROJECT_INTEGRATION_R117.md) · [exact ledger](research/integration/cross_project_integration_r117.json). Historical UPZ118 adjudication vs execution, complete 2015–24 Pangola nominal series, Tao reported outdoor normalized yield/SEC, mandatory SCM missing marginal, KC transfer monitoring no acceptance, 351 model references and 60 screened records. 42 exact source pins across 11 projects; AW 2116 host tests, four open PRs. No native inference, actual sensing/entities, construction or financial authority. Research-owner: Kanutsanan Pongpanna.
 
