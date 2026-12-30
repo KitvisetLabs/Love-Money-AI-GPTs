@@ -1,0 +1,278 @@
+{
+  "packet": "LM-HIST-REL-R130",
+  "input": "2fd614b1f56c91f1034df156bcabf7063d0217c3",
+  "sources": [
+    {
+      "id": "lease",
+      "tm": 18926,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/18/18926.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/18/18926.xml",
+      "blob": "7b0ac5e32f08252c3a82bd7bfe84696131cc7e78",
+      "creator": "DDbDP contributors; P.Cair.Masp.2 67170 (1913)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/18926"
+    },
+    {
+      "id": "monastic_receipt",
+      "tm": 36926,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/36/36926.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/36/36926.xml",
+      "blob": "04b99fab95b79980b255cf9553390e6af70b3d15",
+      "creator": "DDbDP contributors; P.Lond.5 1704 (1917)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/36926"
+    },
+    {
+      "id": "landlord_tax",
+      "tm": 23546,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/23/23546.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/23/23546.xml",
+      "blob": "c5941d3f0bdd5274d053080253aa3e2b0830310b",
+      "creator": "DDbDP contributors; P.Flor.1 23 (1906)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/23546"
+    },
+    {
+      "id": "tenant_tax",
+      "tm": 11548,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/11/11548.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/11/11548.xml",
+      "blob": "121717fb326512e4b4df32c807344d8120a2d47f",
+      "creator": "DDbDP contributors; P.Kron.27 (1971)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/11548"
+    },
+    {
+      "id": "partial",
+      "tm": 18471,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/18/18471.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/18/18471.xml",
+      "blob": "f66b9422c0aa3ea6ef7ecd394cb1905ec426dc56",
+      "creator": "DDbDP contributors; P.Leid.Inst.1 37 (1991)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/18471"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "lease",
+      "tokens": [
+        "ὁμολογοῦμεν",
+        "βούλεσθε χρόνο",
+        "κτήνεσι καὶ ἀνα",
+        "λ</unclear>άχανα",
+        "<lb n=\"32\"/>"
+      ]
+    },
+    {
+      "source": "monastic_receipt",
+      "tokens": [
+        "διοικητ<ex>οῦ",
+        "ἐπληρώθην παρʼ ὑμῶν",
+        "πέμπτης",
+        "ἀποχὴν"
+      ]
+    },
+    {
+      "source": "landlord_tax",
+      "tokens": [
+        "<num value=\"1\"/><num value=\"1/2\"/>",
+        "<num value=\"62\">ξβ",
+        "τῶν δημοσίων τῆς",
+        "πρὸς ἐμὲ τὸν γε"
+      ]
+    },
+    {
+      "source": "tenant_tax",
+      "tokens": [
+        "<num value=\"12\"/><num value=\"1/2\"/>",
+        "ἀρταβί",
+        "ναύ",
+        "σύμ</supplied>βολον"
+      ]
+    },
+    {
+      "source": "partial",
+      "tokens": [
+        "<num value=\"84\">πδ",
+        "οιπῶν",
+        "ὀφείλε"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "lease",
+      "id": "R130-1",
+      "scope": {
+        "scope": "obligation",
+        "joint_guarantee": true,
+        "at_lessee_expense": true,
+        "vegetables_due": true,
+        "term_exact": null,
+        "quantified_due": null,
+        "actual_delivery": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "monastic_receipt",
+      "id": "R130-2",
+      "scope": {
+        "scope": "full_receipt_claim",
+        "indiction": 5,
+        "amount": null,
+        "actual_payment": null,
+        "same_event_as_lease": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "landlord_tax",
+      "id": "R130-3",
+      "scope": {
+        "scope": "receipt_and_tax_allocation",
+        "area_parts": [
+          "1",
+          "1/2"
+        ],
+        "amount": 62,
+        "nominal_ratio": "124/3",
+        "tax_role": "landowner",
+        "actual_tax_payment": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "tenant_tax",
+      "id": "R130-4",
+      "scope": {
+        "scope": "receipt_and_tax_allocation",
+        "area_parts": [
+          "12",
+          "1/2"
+        ],
+        "amount": null,
+        "tax_role": "tenant",
+        "tax_receipt_future": true,
+        "actual_tax_payment": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "partial",
+      "id": "R130-5",
+      "scope": {
+        "scope": "partial_receipt",
+        "amount_artabas": 84,
+        "residual_claim_retained": true,
+        "balance": null
+      },
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "lease": {
+      "scope": "obligation",
+      "joint_guarantee": true,
+      "at_lessee_expense": true,
+      "vegetables_due": true,
+      "term_exact": null,
+      "quantified_due": null,
+      "actual_delivery": null
+    },
+    "monastic_receipt": {
+      "scope": "full_receipt_claim",
+      "indiction": 5,
+      "amount": null,
+      "actual_payment": null,
+      "same_event_as_lease": null
+    },
+    "landlord_tax": {
+      "scope": "receipt_and_tax_allocation",
+      "area_parts": [
+        "1",
+        "1/2"
+      ],
+      "amount": 62,
+      "nominal_ratio": "124/3",
+      "tax_role": "landowner",
+      "actual_tax_payment": null
+    },
+    "tenant_tax": {
+      "scope": "receipt_and_tax_allocation",
+      "area_parts": [
+        "12",
+        "1/2"
+      ],
+      "amount": null,
+      "tax_role": "tenant",
+      "tax_receipt_future": true,
+      "actual_tax_payment": null
+    },
+    "partial": {
+      "scope": "partial_receipt",
+      "amount_artabas": 84,
+      "residual_claim_retained": true,
+      "balance": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare specific lease against corresponding receipt if identifiable."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Distinguish tax responsibility and actual remittance."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Separate lessor, tenant, joint guarantor, intermediary."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Monastery land tenure is institutional, not spiritual merit."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Use local nominal ratio, no forced missing amounts."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Respect source act type and damaged readings; LM027 hold."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "No practice for control or spiritual efficacy."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Seek independently linked contracts/receipts."
+    }
+  ],
+  "limits": [
+    "Contract obligations, receipt claims and actual proof distinct. LM028 event-specific, LM029 symbolic, no financial advice or spiritual authority."
+  ]
+}

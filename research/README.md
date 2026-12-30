@@ -340,3 +340,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R128 grain-tax subtotal scope](LM-HIST-REL-R128.md): distinct inclusion/exclusion and 1/6 residual.
 
 - [R129 estate labour and payment role scope](LM-HIST-REL-R129.md): local multiplications, contrary row and incomplete installment subtotal.
+
+- [R130 lease/receipt role scope](LM-HIST-REL-R130.md): obligation, full/partial claims and contrasting tax responsibility.

@@ -2920,6 +2920,37 @@ def verify_r129():
     assert b["beneficiary_subtotal"]+b["other_beneficiary"]+b["remaining_payer_only"]==194 and b["damaged_tail_total"] is None and b["actual_settlement"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R129: local estate multiplications and installment role scope.")
+def verify_r130():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R130.json").read_text(encoding="utf-8")); m=p["model"]; a=m["landlord_tax"]; b=m["tenant_tax"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert F(a["amount"])/sum(map(F,a["area_parts"]))==F(a["nominal_ratio"])==F(124,3)
+    assert sum(map(F,b["area_parts"]))==F(25,2) and b["amount"] is None
+    assert a["tax_role"]=="landowner" and b["tax_role"]=="tenant" and b["tax_receipt_future"]
+    assert a["actual_tax_payment"] is None and b["actual_tax_payment"] is None
+    z=m["lease"]; r=m["monastic_receipt"]; c=m["partial"]
+    assert z["scope"]=="obligation" and z["joint_guarantee"] and z["at_lessee_expense"] and z["vegetables_due"] and all(z[k] is None for k in ("term_exact","quantified_due","actual_delivery"))
+    assert r["scope"]=="full_receipt_claim" and r["indiction"]==5 and all(r[k] is None for k in ("amount","actual_payment","same_event_as_lease"))
+    assert c["scope"]=="partial_receipt" and c["amount_artabas"]==84 and c["residual_claim_retained"] and c["balance"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R130: obligation vs full/partial receipt and contrasting tax roles.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -3048,3 +3079,4 @@ if __name__=="__main__":
     verify_r127()
     verify_r128()
     verify_r129()
+    verify_r130()
