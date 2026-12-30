@@ -4624,6 +4624,35 @@ def verify_r185():
     assert e["prior_adjudication_reported"] and e["daily_bread_claim"]==3 and e["actual_new_award"] is None and e["actual_new_receipt"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R185: same-sheet account variant, date difference, margin scope, separate cash acknowledgement.")
+def verify_r186():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R186.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["cowDeposit"]; b=m["loanCollection"]; c=m["penaltyClaim"]
+    assert a["cow_valuation_talents"]*a["valuation_mentions"]==a["naive_sum_talents"]==7 and a["reported_received_drachmas"]==1000 and a["conditional_return_deposit"] and a["deposit_receipt_link"] is None and a["actual_sale"] is None and a["actual_refund"] is None
+    assert b["loan_collection_reported"] and b["loan_collection_amount"] is None and b["prior_goose_purchase_funds_drachmas"]==1000 and b["actual_goose_purchase"] is None and b["actual_independent_loan_receipt"] is None
+    assert c["reported_penalty_copper_talents"]==15 and c["actual_penalty_record"] is None and c["actual_payment"] is None
+    assert m["balanceInquiry"]["actual_balance"] is None and m["oilRequest"]["requested_oil_choes"]==0.5 and m["oilRequest"]["actual_delivery"] is None
+    assert m["parallelLetter"]["reported_dream"] and m["parallelLetter"]["actual_financial_event"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R186: separate purchase funds and collection report, valuation repeated, conditional refund, no actual closure.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -4808,3 +4837,4 @@ if __name__=="__main__":
     verify_r183()
     verify_r184()
     verify_r185()
+    verify_r186()

@@ -1,0 +1,16 @@
+# R186 — letter-based loan collection, purchase funds, and contingent refund
+
+Six fresh UPZ primary texts, documentary scope only. Exact citations:
+
+- [TM 3456, DDbDP contributors; UPZ 1 65 (1927), P.Paris (1866) as listed](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3456.xml) — blob `9393b426810bee8f07b74bfb467e3e15456be640`; DDbDP TEI CC BY 3.0; original analysis; [catalogue](https://papyri.info/current/3456).
+- [TM 3457, DDbDP contributors; UPZ 1 66 (1927), P.Paris (1866) as listed](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3457.xml) — blob `6c8aeb0826952ad301cc5b2b6db68485a4d42d28`; DDbDP TEI CC BY 3.0; original analysis; [catalogue](https://papyri.info/current/3457).
+- [TM 3458, DDbDP contributors; UPZ 1 67 (1927), P.Paris (1866) as listed](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3458.xml) — blob `848829711cd7bd459aae60e1277c579934162ce4`; DDbDP TEI CC BY 3.0; original analysis; [catalogue](https://papyri.info/current/3458).
+- [TM 3459, DDbDP contributors; UPZ 1 68 (1927), P.Paris (1866) as listed](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3459.xml) — blob `559deea622a754090481be63317614830fdc5b56`; DDbDP TEI CC BY 3.0; original analysis; [catalogue](https://papyri.info/current/3459).
+- [TM 3460, DDbDP contributors; UPZ 1 69 (1927), P.Paris (1866) as listed](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3460.xml) — blob `3c241fa0ed39b8230a32df5f067ae52209cb4752`; DDbDP TEI CC BY 3.0; original analysis; [catalogue](https://papyri.info/current/3460).
+- [TM 3461, DDbDP contributors; UPZ 1 70 (1927), P.Paris (1866) as listed](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3461.xml) — blob `6f63e198b42d8354b1fd53860647a624c2a0aa4a`; DDbDP TEI CC BY 3.0; original analysis; [catalogue](https://papyri.info/current/3461).
+
+UPZ65 requests amounts and durations for three subjects, no reported actual balance. UPZ66 requests half chous oil, no delivery. UPZ67 values cow3½ talents twice, not7; 1000 drachmas received reported, conditional earnest refund if transaction unacceptable. Don't assume 1000 is independently confirmed earnest, no actual refund or sale receipt. Do not subtract drachmas from talents without currency scope. UPZ68 reports copper loan recovery from three subjects without amount; separate1000 drachmas previously provided for goose purchase, further instructions asked. Cow1000, goose1000 and prior R185 cash1320 have no proven matching event. No goose purchase receipt or independent loan receipt.
+
+UPZ68/69 share year29 Epeiph8 and reported dreams, not independent evidence of future events, actual spirits, or supernatural efficacy. UPZ70 reports monetary penalty15 copper talents and expression of religious/dream belief; no judgment receipt or causal link. Historical religion and economic uncertainties are source narratives; not person classification or modern advice. No operational control or supernatural claim.
+
+LM028 event roles, LM029 symbolic, LM027 held. Eight-lane handoff, seek actual receipts/loan ledger and source-linked transaction resolution. `python research/verify_research_register.py`.

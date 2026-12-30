@@ -190,3 +190,5 @@ undefined
 - [R184 grain ration accounting discrepancy](LM-HIST-REL-R184.md): 91¼ vs printed92 artabas plus2 choenices; separate claim160, no settlement.
 
 - [R185 same-sheet accounts and separate cash acknowledgment](LM-HIST-REL-R185.md): UPZ55 same manuscript, date15/30, margin68¼ vs80 role unknown, letter1320 separate.
+
+- [R186 loan collection and contingent refund](LM-HIST-REL-R186.md): valuation3½ twice not7; separate1000 cow and goose, no matched receipt.
