@@ -1,0 +1,4 @@
+# R98 alternatives and validity scope
+Research-owner: Kanutsanan Pongpanna
+
+[DDbDP TM3358](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3358.xml), CC BY3: remedy garment or 30 rather than 60; award not verified. [Hamidi et al. 2025](https://doi.org/10.30574/wjarr.2025.25.1.0154) timing convention alternatives produce conditional rates not a measured daily yield. [QGR SCM R98](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/8d2ab37c7ca072085777097930dc4041c201a4a2/research_tracks/QGR-008_G_PHASE8_SCM2_MULTI_CANDIDATE_NUISANCE_VALIDITY_2026-12-30.md), offset and candidate alternatives do not identify source. [Original machine record](LM-ALTERNATIVES-VALIDITY-SCOPE-R98.json), explicit alternative roles and original host arithmetic; actual award/usable water/source null. No real financial or supernatural claim.
