@@ -136,3 +136,5 @@ undefined
 - [R157 village allocation and loan copies](LM-HIST-REL-R157.md): 1309½ nominal, date discrepancy, repeated loans and alternative commodities.
 
 - [R158 freight revision, expense and tax register](LM-HIST-REL-R158.md): conditional rate1/30, cutoff23, exact expense and tax subtotal arithmetic.
+
+- [R159 conditional release and land survey](LM-HIST-REL-R159.md): alternate notice quantity, local arithmetic and monetary role boundaries.

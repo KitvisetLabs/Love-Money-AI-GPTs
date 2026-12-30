@@ -1,0 +1,18 @@
+# R159 — Conditional release, land survey and typed monetary fragments
+
+Research owner: Kanutsanan Pongpanna. Continue R158, not financial advice.
+
+- [TM 3257 DDbDP contributors; P.Lille 1 60 (1923–1928)](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3257.xml), [metadata](https://papyri.info/current/3257), exact Git blob `d19d4ea66d2dc97538a409db242f1e5b01f3955f`, DDbDP TEI CC BY 3.0; original analysis.
+- [TM 3258 DDbDP contributors; P.Lille 1 2 (1907)](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3258.xml), [metadata](https://papyri.info/current/3258), exact Git blob `b7da5cd92dd4ad13ee9641ff630dcb70d5b81970`, DDbDP TEI CC BY 3.0; original analysis.
+- [TM 3259 DDbDP contributors; P.Lille 1 54 (1923–1928)](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3259.xml), [metadata](https://papyri.info/current/3259), exact Git blob `cd1fef2593d53155244d241a58ca372b4deedcb0`, DDbDP TEI CC BY 3.0; original analysis.
+- [TM 3260 DDbDP contributors; P.Lille 1 55 (1923–1928)](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3260.xml), [metadata](https://papyri.info/current/3260), exact Git blob `b889df59993858db2818a753f604eba6ec9f436d`, DDbDP TEI CC BY 3.0; original analysis.
+- [TM 3261 DDbDP contributors; P.Lille 1 56 (1923–1928)](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3261.xml), [metadata](https://papyri.info/current/3261), exact Git blob `d1437abaade7b23daae9da9686de7c3038a30798`, DDbDP TEI CC BY 3.0; original analysis.
+- [TM 3262 DDbDP contributors; P.Lille 1 57 (1923–1928)](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3262.xml), [metadata](https://papyri.info/current/3262), exact Git blob `ed880573bcee8ae85429319d1d7baaec6156458c`, DDbDP TEI CC BY 3.0; original analysis.
+
+## Findings and tests
+
+- TM3257 ll.5–12: release against letter/token, 94½ **or** quantity in first notice; separate 64 wheat artabas to add to account. Conditional 158½ only if matched measurement and independent addition; alternative notice quantity unknown. Regnal 21 uncertain, Thoth 7. No completion evidence.
+- TM3258 ll.5–11: visible components 245+18+411+82+50=806 vs editorial total 810; lost line 7 and uncertain unit/readings leave gap 4, not a rounding correction. Separate l.16 gross 1800−300=1500 exactly. Not a claim of title, present land value or measured area.
+- TM3259 ll.1–5 corrected food-receipt heading, final 1 and two obols; prior 1 unit not explicit. TM3260 recto ll.1–5 uncertain 2 drachmas and four obols; conditional 8/3 drachmas assuming six obols/drachma and same amount, not actual received sum. Verso Pauni10; no link to prior receipt established. TM3261 Epeiph10 year8 explicitly loan two obols; no repayment. TM3262 recto l.1 token measure 10×10=100 drachmas; l.4 alternative editorial 1½ obols not silently added. All independent settlement fields remain null.
+
+LM028 event-specific conditions, LM029 symbolic construct and LM027 quality hold preserved. Abhidhamma methodological lens: identify conditions, distinguish evidence, test alternate readings and revise; not a causal spiritual claim. The institution/politics and social lanes concern historical account roles, religion lane remains evidence gap; no religious inference from these fragments. Next: seek dated document matching actual release/settlement and explicit institution, preserving local edition and units. Reproduce via python3 research/verify_research_register.py (source hashes and exact fraction checks). All eight lanes in machine-readable companion.

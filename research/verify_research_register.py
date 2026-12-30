@@ -3812,6 +3812,36 @@ def verify_r158():
     assert m["seedMemorandum"]["complete_amount"] is None and m["barleyOrder"]["amount"]*m["barleyOrder"]["copies"]==m["barleyOrder"]["naive_sum"]==744 and m["receiptInstruction"]["actual_receipt"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R158: freight policy date, conditional expense conversions and tax subtotals.")
+def verify_r159():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R159.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["releaseConditional"]; b=m["landSurvey"]; c=m["foodFragment"]; d=m["measureToken"]
+    assert F(a["release_nominal"])+a["additional_wheat_artabas"]==F(a["conditional_sum"])==F(317,2) and a["alternate_first_notice"] and a["actual_release"] is None
+    assert sum(b["visible_components"])==b["conditional_sum"]==806 and b["edited_total"]-b["conditional_sum"]==b["residual"]==4
+    assert b["area_gross"]-b["deduction"]==b["net"]==1500 and b["actual_land_right"] is None
+    assert c["drachmas_uncertain"]+F(c["obols"],6)==F(c["conditional_same_amount"])==F(8,3) and c["same_event_proven"] is None
+    assert d["quantity"]*d["rate"]==d["total"]==100 and F(d["alternative_editorial_obols"])==F(3,2)
+    assert m["foodReceipt"]["unit_first_number"] is None and m["loanObols"]["actual_repayment"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R159: conditional release, land arithmetic discrepancy and typed monetary fragments.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -3969,3 +3999,4 @@ if __name__=="__main__":
     verify_r156()
     verify_r157()
     verify_r158()
+    verify_r159()
