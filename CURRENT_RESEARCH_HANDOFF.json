@@ -1,6 +1,6 @@
 {
   "owner": "Kanutsanan Pongpanna",
-  "round": "R94",
+  "round": "R95",
   "date": "2026-12-30",
   "scope": "Latest exact source snapshot; no account export or execution approval",
   "canonical_direction_snapshot": {
@@ -99,22 +99,22 @@
     }
   ],
   "latest_integration": {
-    "commit": "389b1de90db81d36f7890103beb2b058c476449e",
-    "path": "research/integration/cross_project_integration_r94.json",
-    "blob": "39aaaa5f9e3af01c0f070b79a4df8c0c7536e54a",
-    "source_pins": 37,
+    "commit": "98c42968ddb912f7bbda0460ef034c1100a6f0f8",
+    "path": "research/integration/cross_project_integration_r95.json",
+    "blob": "95efb8153f0d8614a7a3fc5728de7287ba90d7ca",
+    "source_pins": 40,
     "repos": 11
   },
   "model_registries": [
     {
       "repo": "KitvisetLabs/Kitviset-AI-App",
-      "commit": "332c2f9aeed3e0108a5648c2c9bf342839a8303a",
+      "commit": "24f087397c12f591c0831cbd3bb1dfbc41927595",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
       "blob": "b8a4d44a8d86a1e9e49c8ba98afba302cfd27e8a"
     },
     {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "25ffbf2aa3bd22819d55ac17221fcb25d0c51f87",
+      "commit": "ef3686f236d452880d729a1dd8a6fe5635377596",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
       "blob": "b8a4d44a8d86a1e9e49c8ba98afba302cfd27e8a"
     }
@@ -137,11 +137,11 @@
     "training_rights": false,
     "coverage_audit": {
       "repo": "KitvisetLabs/Love-Money-AI-GPTs",
-      "commit": "8aae0f36de55985ad15ee899e787e73af7b0104a",
-      "path": "datasets/chatgpt-context-summary/coverage-audit-r94.json",
-      "blob": "f943ad31243d98160be5c25ef13b4799560f8986",
+      "commit": "baa535dc8f21b4d7b601bbd3e042d7b32541db60",
+      "path": "datasets/chatgpt-context-summary/coverage-audit-r95.json",
+      "blob": "e7c4adeee702b67949d0b0ee422a812f63e0a6a4",
       "new_records": 0,
-      "unconsumed_cursors": 1,
+      "unconsumed_cursors": 2,
       "legacy_unreconciled_cursor_tally": 14,
       "partial_queries": 0
     }
@@ -149,57 +149,59 @@
   "next": [
     {
       "project": "SCM mandatory",
-      "research": "Mandatory R95: QGR optical ordinary-null extension based on pinned optics precheck and source, missing timestamps, dark offset/no signal, frame/row contrast vs source identity and grouped source controls; UQ complementary synthetic control. Keep textual evidence independent of physical proof."
+      "research": "R96 mandatory: independently declared nuisance ID errors/missing/uncertainty, source ambiguity and conditional calibration; QGR finite time/noise/offset ordinary-null control. Keep Abhidhamma/Lokathibodi textual lens separate from experimental proof."
     },
     {
       "project": "KC/LM",
-      "research": "Shared cohort not independent 348; source-scoped primary outcome, no site efficacy; eligible lease area and actual receipt unknown."
+      "research": "TMD station identity and incomplete period; find matched station complete time series and distinct peace primary; actual grant/rent not established."
     },
     {
       "project": "AW/PG",
-      "research": "Humidified gross not net ambient; full cost, quality unknown. Seek distinct primary measured cost/useful output; Pangola downstream actual cost/quantity source independently."
+      "research": "Matched water and energy separately in time; seek primary full-period useful output and actual cost. PG downstream mushroom mass or measured cost, no food/field transfer."
     },
     {
       "project": "UQ/Kit/LMH/AISU",
-      "research": "Index-value binding vs coverage, key expectation trust, endpoint state vs audit, independent fork source expectations."
+      "research": "Task-scoped digest, generation key trust, phase receipt and frozen manifest; independent provenance vs co-declaration."
     },
     {
       "project": "LKL/QGR",
-      "research": "Continue Pītittika T8 Pañhā39; mathematical roots and optics independent of doctrine."
+      "research": "Pītittika T8 next70 succession; QGR pure mathematical controls independent of doctrine."
     },
     {
       "project": "Registry/dataset",
-      "research": "292 unchanged, eight held; follow one current cursor, reconcile legacy scope; no raw."
+      "research": "292 unchanged, 9 held; Cosmos exact main/license check; two current cursors, no raw."
     }
   ],
   "independent_readback": {
-    "round": "R94",
-    "pins": 37,
+    "round": "R95",
+    "pins": 40,
     "repos": 11,
     "dataset_records": 60,
     "registry_model_refs": 292,
-    "ci_success": 47,
-    "ci_total": 48,
+    "ci_success": 45,
+    "ci_total": 47,
     "pending": [
-      52785217156
+      52789584989,
+      52789025129
     ],
-    "scope": "Independent read-only; actual SCM and optics CI success, grouped arithmetic and optical alias independently verified; AW 1771 tests success, no actual sensing or water quality."
+    "scope": "Independent read-only exact pin, arithmetic and index verification passed. AW 1786 success; optical and nuisance ordinary synthetic controls agree, no actual sensing, site outcome or authority."
   },
   "instruction": "Start with current canonical project scope, latest integration and exact pins. Do not treat historical counts as current. Preserve owner trailer and evidence class; do not merge review PRs.",
   "root_exact_source_pin_readback": {
-    "round": "R94",
-    "pins": 37,
+    "round": "R95",
+    "pins": 40,
     "repos": 11,
-    "actual_model_ci": 52785033718,
-    "actual_aw_ci": 52785446295,
-    "actual_aw_tests": 1771,
+    "actual_model_ci": 52788860298,
+    "actual_aw_ci": 52789264156,
+    "actual_aw_tests": 1786,
+    "initial_aw_failure": 52789048441,
     "prior_central_ci": [
-      52783079852,
-      52783079902
+      52786048081,
+      52786048053
     ],
     "prior_handoff_ci": [
-      52783274084,
-      52783274323
+      52786540562,
+      52786540579
     ]
   },
   "repository_inventory": {
@@ -255,10 +257,10 @@
   },
   "model_intake_audit": {
     "repo": "KitvisetLabs/Kitviset-AI-App",
-    "commit": "332c2f9aeed3e0108a5648c2c9bf342839a8303a",
-    "path": "docs/model-registry/r94-publisher-intake-audit.json",
-    "blob": "7bac0afbcb8685274661fe2afc2a47d8cd89ee77",
-    "held_this_pass": 8,
+    "commit": "24f087397c12f591c0831cbd3bb1dfbc41927595",
+    "path": "docs/model-registry/r95-publisher-intake-audit.json",
+    "blob": "a582aa4102d3417c52453b8047bd795d2e77307f",
+    "held_this_pass": 9,
     "admitted": 0,
     "publisher_list_pages_visible": 5,
     "existing_reopened": 4
@@ -274,21 +276,21 @@
     "canonical_host": "KitvisetLabs/UQPU-GPU-Replacement-Research",
     "actual_synthetic_result": {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "064fb9e7b57b99ae2c9127a6f19e68463fb14782",
-      "path": "benchmarks/results/scm-gate002-grouped-calibration-shift-2026-12-30.json",
-      "blob": "a9aec6e51dbafaca4579e653ba6cd1d57a58160a"
+      "commit": "1616a03ee3a15d1d5a689259cf1cc7eac79e8822",
+      "path": "benchmarks/results/scm-gate002-nuisance-calibration-transfer-2026-12-30.json",
+      "blob": "3ad993ea1997e09e2adca06f4a7cbde3988f1d3a"
     },
     "research_note": {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "cbf60b2741714577e04b02af52b1171a555fa527",
-      "path": "docs/SCM_GATE002_GROUPED_CALIBRATION_SHIFT_2026-12-30.md",
-      "blob": "f591a0901245fc03d1862676ec15327d5f426417"
+      "commit": "ce3c3bcd79125750c7271189b9c970fb6baf64ac",
+      "path": "docs/SCM_GATE002_NUISANCE_CALIBRATION_TRANSFER_2026-12-30.md",
+      "blob": "7efb104151b66ea6b6e1897a4b95908865f7de20"
     },
     "qgr_crosswalk": {
       "repo": "KitvisetLabs/Quantum-Gravity-Research",
-      "commit": "082856c6e42d3061208c22bf2b1dc3277e8afcd3",
-      "path": "research_tracks/QGR-008_G_PHASE4_SYNTHETIC_CALIBRATION_SHIFT_CONTROL_2026-12-30.md",
-      "blob": "158d52693e5f5e3077eee3ed01ef484ee9f98522"
+      "commit": "d64751569d4a679b94fb7ddecaaedd993fd9bdbc",
+      "path": "research_tracks/QGR-008_G_PHASE5_SCM2_OPTICAL_ALIAS_TIMESTAMP_NULLS_2026-12-30.md",
+      "blob": "527682eb0b560bdc1e8f879519430e39df8bdf91"
     },
     "lkl_crosswalk": {
       "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
@@ -296,9 +298,9 @@
       "path": "RESEARCH_METHOD/GHOST_CAMERA_COMMUNICATION_RESEARCH_CROSSWALK_2026-12-30.md",
       "blob": "21fdedc64cb0717542088fd7e0ff19e6d6767acf"
     },
-    "evidence": "E0/E1 grouped ordinary nuisance and ideal optical aliasing; fixed criterion hit/FPR both change, d-prime nearly unchanged with common shift; 100 Hz sampled 24/25/30fps aliases to 4/DC/10 Hz; synthetic only, no entity, source identity, actual camera or communication established.",
+    "evidence": "E0/E1 calibration nuisance mixture drift and independent synthetic optical timestamps, row contrast, dark offset. No actual sensing, source identity, entity or communication.",
     "method": "Abhidhamma and Lokathibodi philosophical/textual basis, mathematical definitions, scientific/physical testing",
-    "next": "Mandatory R95: QGR optical ordinary-null extension based on pinned optics precheck and source, missing timestamps, dark offset/no signal, frame/row contrast vs source identity and grouped source controls; UQ complementary synthetic control. Keep textual evidence independent of physical proof.",
+    "next": "R96 mandatory: independently declared nuisance ID errors/missing/uncertainty, source ambiguity and conditional calibration; QGR finite time/noise/offset ordinary-null control. Keep Abhidhamma/Lokathibodi textual lens separate from experimental proof.",
     "literature_matrix": {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
       "commit": "0a5c33b455c44489ee1edb8f80a112ee1ed425ab",
@@ -318,12 +320,26 @@
         "path": "research/integration/SCM_R94_OPTICS_PRECHECK.mjs",
         "blob": "7bcb299e3cc6a3da5c07682fd57a2f9bacd0bf0b"
       }
+    },
+    "optics_extension": {
+      "result": {
+        "repo": "KitvisetLabs/Quantum-Gravity-Research",
+        "commit": "d64751569d4a679b94fb7ddecaaedd993fd9bdbc",
+        "path": "research_tracks/QGR-008_G_PHASE5_SCM2_OPTICAL_ALIAS_TIMESTAMP_NULLS_2026-12-30.json",
+        "blob": "fcf45d616ea9563080d47ffa64436e81774ef370"
+      },
+      "script": {
+        "repo": "KitvisetLabs/Quantum-Gravity-Research",
+        "commit": "d64751569d4a679b94fb7ddecaaedd993fd9bdbc",
+        "path": "scripts/qgr008g_phase5_optical_alias.mjs",
+        "blob": "40d6b96ddd0c20b55d706a8fb29d11b93561ddcb"
+      }
     }
   },
   "model_host_validation": {
     "repo": "KitvisetLabs/Kitviset-AI-App",
-    "commit": "402a5f3dedfa3e457e427fd5182dc8a58e614d46",
-    "path": "docs/model-registry/structural-validation-result-292-r94.json",
-    "blob": "2ca513e6dbe5ade97882be3c066321d471771bce"
+    "commit": "581b4ac89b191db7c7fa275fc8404299b40ed9d5",
+    "path": "docs/model-registry/structural-validation-result-292-r95.json",
+    "blob": "e3fe8422a48c6744dbc765eb363d8f30b2bcfbdd"
   }
 }
