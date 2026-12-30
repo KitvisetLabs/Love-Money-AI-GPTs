@@ -1,6 +1,6 @@
 {
   "owner": "Kanutsanan Pongpanna",
-  "round": "R78",
+  "round": "R79",
   "date": "2026-12-30",
   "scope": "Latest exact source snapshot; no account export or execution approval",
   "canonical_direction_snapshot": {
@@ -99,29 +99,29 @@
     }
   ],
   "latest_integration": {
-    "commit": "5fca586b18f850001e447a640243febbdab7b48b",
-    "path": "research/integration/cross_project_integration_r78.json",
-    "blob": "a30249cd1294055cc0d2e1ecbd1f2f158a571be3",
+    "commit": "f209e9ea0a06e4db3a2921788144d219c2c33c92",
+    "path": "research/integration/cross_project_integration_r79.json",
+    "blob": "80c1a74f2843a75791e1de852e3317931a32e896",
     "source_pins": 28,
     "repos": 11
   },
   "model_registries": [
     {
       "repo": "KitvisetLabs/Kitviset-AI-App",
-      "commit": "691bfa8f90f48ccec8fa79e1f6987061d90d7165",
+      "commit": "afcf686e098046cdc591e4ef0b8344c7dfdae594",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
-      "blob": "a2186306abe7b2e32eec3a67577b9feda60619fc"
+      "blob": "ed87b5a761f27d98ddb3b91d6ef8bc15f066d0af"
     },
     {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "c2f34da672993ed0ed51f81d521dad2b3c9bb219",
+      "commit": "85ed5341fcaf538461a1f357c600f5cbf70bb61e",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
-      "blob": "a2186306abe7b2e32eec3a67577b9feda60619fc"
+      "blob": "ed87b5a761f27d98ddb3b91d6ef8bc15f066d0af"
     }
   ],
   "model_counts": {
-    "models": 246,
-    "full": 246,
+    "models": 253,
+    "full": 253,
     "abbreviated_held": 0,
     "code": 12,
     "actual_native": false
@@ -137,30 +137,31 @@
     "training_rights": false,
     "coverage_audit": {
       "repo": "KitvisetLabs/Love-Money-AI-GPTs",
-      "commit": "08620041c05b51413ceb32db8e114cee0c5a1bb1",
-      "path": "datasets/chatgpt-context-summary/coverage-audit-r78.json",
-      "blob": "dc02625f218dcc5fd41a3aa842c57416fc19ece0",
+      "commit": "b69c694bd883586868a787a6689bdc145fc39cf7",
+      "path": "datasets/chatgpt-context-summary/coverage-audit-r79.json",
+      "blob": "7d6b83020d54ad4ea4c7579cdcc35ced5f23ba1d",
       "new_records": 0,
-      "unconsumed_cursors": 2,
-      "legacy_unreconciled_cursor_tally": 14
+      "unconsumed_cursors": 1,
+      "legacy_unreconciled_cursor_tally": 14,
+      "partial_queries": 1
     }
   },
   "next": [
     {
       "project": "KC and Love Money",
-      "research": "Public POI exact; GISTDA metadata ambiguity and no site/approach/parcel valid coverage; no hazard, access or rights conclusion. Two current cursor tokens, legacy tally14 unreconciled. Screened only."
+      "research": "Public POI exact; DSM30/90 m not surveyed terrain; site elevation/hazard/rights/consent unknown. Continue current one cursor, partial query, legacy14 unresolved."
     },
     {
       "project": "AW and Pangola",
-      "research": "AW one-hour conditions, matched surface temperature, whole energy, specific quality and cumulative model validation; PG 2026 review historic only, new primary sought."
+      "research": "AW PP uptake/release/kit censored not accepted water; PG official historical grade and lot sampling evidence separate from paid acceptance."
     },
     {
       "project": "UQ/Kit",
-      "research": "UQ limited resistance coordinate certificate, full guarded route still not integrated; Kit byte tie vs time not monotonic."
+      "research": "UQ streamed supplied residual, width/workspace unbounded; Kit setup-inclusive timing host only dense faster six controls."
     },
     {
       "project": "LMH/AISU",
-      "research": "LMH sequential local neutral Thai/English, not proof of simultaneous state; AISU frozen bytes versus semantic equality."
+      "research": "LMH expected digest and ordinal sequence not trusted time or simultaneous; AISU pair consistency not frozen pin match."
     },
     {
       "project": "LKL/QGR",
@@ -172,23 +173,23 @@
     }
   ],
   "independent_readback": {
-    "round": "R78",
+    "round": "R79",
     "pins": 28,
     "dataset_records": 60,
-    "registry_model_refs": 246,
-    "scope": "Root exact source readback; independent check requested; dataset CI pending at snapshot."
+    "registry_model_refs": 253,
+    "scope": "Root exact source readback; independent check requested and pending at drafting."
   },
   "instruction": "Start with current canonical project scope, latest integration and exact pins. Do not treat historical counts as current. Preserve owner trailer and evidence class; do not merge review PRs.",
   "root_exact_source_pin_readback": {
-    "round": "R78",
+    "round": "R79",
     "pins": 28,
     "repos": 11,
-    "actual_model_ci": 52753790260,
-    "actual_aw_ci": 52754095615,
-    "actual_aw_tests": 1531,
+    "actual_model_ci": 52755861726,
+    "actual_aw_ci": 52756157041,
+    "actual_aw_tests": 1546,
     "prior_handoff_ci": [
-      52753344348,
-      52753344406
+      52754717482,
+      52754717388
     ]
   },
   "repository_inventory": {
@@ -224,9 +225,9 @@
       },
       {
         "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
-        "commit": "b77de5692ffd48ecc4915cb1466b0acd301fe8b3",
-        "path": "02-Design-and-Architecture/pre_feasibility/kc_ban_du_flood_coverage_scope_fixture.json",
-        "blob": "121ebe5fe103a5212c01dfd367d422bffab5bb67"
+        "commit": "783b20eb61d7dde2fd4ffc3d46fafcbbb9cb1c29",
+        "path": "02-Design-and-Architecture/pre_feasibility/kc_ban_du_terrain_resolution_scope_fixture.json",
+        "blob": "4d21351c5321c5bf4617134af9e70d531f26e3c3"
       }
     ],
     "map_label_verified": true,
@@ -243,10 +244,10 @@
   },
   "model_intake_audit": {
     "repo": "KitvisetLabs/Kitviset-AI-App",
-    "commit": "691bfa8f90f48ccec8fa79e1f6987061d90d7165",
-    "path": "docs/model-registry/r78-publisher-intake-audit.json",
-    "blob": "a48116e8e32881e983f29301ae7e92a4927e47ca",
-    "held": 14,
-    "admitted": 2
+    "commit": "afcf686e098046cdc591e4ef0b8344c7dfdae594",
+    "path": "docs/model-registry/r79-publisher-intake-audit.json",
+    "blob": "5aafacc9c4ecc07efed850170148446c49b8113d",
+    "held_this_pass": 1,
+    "admitted": 7
   }
 }
