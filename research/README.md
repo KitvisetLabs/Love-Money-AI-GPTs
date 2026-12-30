@@ -358,3 +358,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R137 administrative act scope](LM-HIST-REL-R137.md): co-measurement, arrears and petition outcome boundaries.
 
 - [R138 seed and balance document scope](LM-HIST-REL-R138.md): mixed-unit reconciliation, duplicate sides and distinct rent roles.
+
+- [R139 duplicate order scope](LM-HIST-REL-R139.md): repeated amount and distinct administrative orders.

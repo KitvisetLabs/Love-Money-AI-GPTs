@@ -3198,6 +3198,37 @@ def verify_r138():
     assert m["supply"]["quantity"]==2 and m["supply"]["actual_delivery"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R138: mixed-unit balance and double-document seed loan scope.")
+def verify_r139():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R139.json").read_text(encoding="utf-8")); m=p["model"]; a=m["wool"]; b=m["loan70"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert documents["wool"].count('<num value="580"')==a["mentions"]==2
+    assert a["stated_amount"]*a["mentions"]==a["naive_sum"]==1160 and a["document_amount"]==580 and a["actual_transfer"] is None
+    assert documents["loan70"].count('<num value="70"')==b["mentions"]==3
+    assert b["quantity"]*b["mentions"]==b["naive_sum"]==210 and b["document_quantity"]==70 and b["actual_delivery"] is None
+    assert b["issue_year"]==m["loan50"]["issue_year"]==35 and b["return_year"]==m["loan50"]["return_year"]==36
+    assert m["loan50"]["quantity"]==50 and m["loan50"]["actual_delivery"] is None
+    assert m["loanUnknown"]["quantity"] is None and m["loanUnknown"]["amount_missing"] and m["loanUnknown"]["return_year"]==35
+    z=m["animals"]; assert sum(z["known_counts"])==z["known_subtotal"]==15 and z["complete_count"] is None and z["actual_delivery"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R139: duplicate textile and agricultural order claims, incomplete quantity scope.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -3335,3 +3366,4 @@ if __name__=="__main__":
     verify_r136()
     verify_r137()
     verify_r138()
+    verify_r139()
