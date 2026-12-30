@@ -83,3 +83,7 @@ The owner confirmed publication of screened research summaries only. [16 new rec
 ## R65 — screened coverage and event-equation falsification
 - [Coverage audit](coverage-audit-r65.json) — ten exact continuations, fourteen distinct conversations; fifteen outstanding cursors; no new distinct publishable record, 59/14 unchanged.
 - [Applied CTX2-009](../../research/datasets/LM-EVENT-CONFOUNDING-STRATA-SCOPE-R65.json) — Hernán and Robins [Causal Inference: What If](https://www.hsph.harvard.edu/miguel-hernan/wp-content/uploads/sites/1268/2024/04/hernanrobins_WhatIf_26apr24.pdf#page=94); original synthetic stratified reversal, not observed outcome or causal effect. [Reproduce](../../research/verify_event_confounding_strata_r65.py).
+
+## R66 — screened coverage and reproducibility/replication distinction
+- [Coverage audit](coverage-audit-r66.json) — six searches, 24 distinct conversations, one partial query, fifteen outstanding; 59/14 unchanged.
+- [Applied CTX2-010](../../research/datasets/LM-REPRODUCIBILITY-REPLICATION-SCOPE-R66.json) — National Academies [2019 methods](https://www.nationalacademies.org/read/25303/chapter/2), original synthetic replay vs new sample; AW actual public data comparison separately scoped. [Reproduce](../../research/verify_reproducibility_replication_r66.py).

@@ -1,0 +1,51 @@
+{
+  "id": "LM-REPRODUCIBILITY-REPLICATION-SCOPE-R66",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-30",
+  "evidence_class": "PUBLIC_METHOD_REFERENCE_AND_SYNTHETIC_COUNTEREXAMPLE",
+  "dataset_record": "CTX2-010",
+  "dataset_commit": "9bf6cb1ef61845c4d476bd5fa68e71964a47beb1",
+  "source": {
+    "creator": "National Academies of Sciences, Engineering, and Medicine (2019)",
+    "title": "Reproducibility and Replicability in Science",
+    "url": "https://www.nationalacademies.org/read/25303/chapter/2",
+    "locator": "Summary, definitions; DOI https://doi.org/10.17226/25303",
+    "rights": "Public reference, paraphrased definitions and original synthetic fixture only."
+  },
+  "synthetic": {
+    "original": {
+      "id": "synthetic-A",
+      "values": [
+        2,
+        4,
+        6
+      ],
+      "mean": 4
+    },
+    "computational_replay": {
+      "same_data": true,
+      "mean": 4,
+      "consistent": true
+    },
+    "new_synthetic_sample": {
+      "id": "synthetic-B",
+      "values": [
+        2,
+        4,
+        9
+      ],
+      "mean": 5
+    },
+    "declared_mean_tolerance": "1/2",
+    "conditional_replay_pass": true,
+    "conditional_new_sample_pass": false,
+    "actual_replication": null,
+    "actual_real_effect": null
+  },
+  "cross_project": {
+    "source": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/c893b501ed16f135a72321b7c80e7c993e1f8d1a/docs/aw_m02cu_public_grid_joint_machine_window_scope.json",
+    "scope": "Two gridded products for same UTC date are a sensitivity comparison; distinct source grids/timestamp intervals, not independent site replication or operation."
+  },
+  "boundary": "Toy exact arithmetic; matching computation not independent scientific replication, distinct sample mismatch illustrates tolerance, not actual study failure. No causal, technological, medical, monetary or spiritual effect asserted.",
+  "next": "For each research lane predeclare comparison endpoint, exact inputs and independent observation protocol; preserve unresolved data and license."
+}
