@@ -1,0 +1,34 @@
+{
+  "id": "LM-DEPENDENT-RECORDS-SCM-R92",
+  "owner": "Kanutsanan Pongpanna",
+  "classification": "historical source and synthetic statistical scope only",
+  "sources": [
+    {
+      "creator": "DDbDP contributors P.Enteux.45",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3320.xml",
+      "license": "CC BY 3.0"
+    },
+    {
+      "creator": "KitvisetLabs QGR SCM methodological crosswalk R92",
+      "url": "https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/b6a9e933da5f2b2ef2551f01552ba118ce59c432/research_tracks/QGR-008_G_PHASE2_NULL_DEPENDENCE_COUNTEREXAMPLES_2026-12-30.md",
+      "scope": "review branch, synthetic null"
+    }
+  ],
+  "historical": {
+    "reported_joint_amount": 150,
+    "mentions": 4,
+    "naive_sum": 600,
+    "actual_repayment": null
+  },
+  "synthetic": {
+    "marginal_false_positive": 0.05,
+    "tests": 20,
+    "perfect_shared_family": 0.05,
+    "independent_family": 0.6415140775914581,
+    "exclusive_family": 1,
+    "actual_dependence": null,
+    "actual_entity": null
+  },
+  "rule": "Repeating correlated records or selecting an outcome does not create independent evidence. Historical repeated amounts not additive, toy null probabilities not entity probabilities.",
+  "next": "Independent corroboration of settlement and grouped null controls; no empirical cross-realm claim."
+}
