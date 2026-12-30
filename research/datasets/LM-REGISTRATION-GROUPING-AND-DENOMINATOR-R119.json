@@ -1,0 +1,37 @@
+{
+  "id": "LM-R119-REGISTRATION-GROUPING-AND-DENOMINATOR",
+  "owner": "Kanutsanan Pongpanna",
+  "historical": {
+    "creator": "DDbDP contributors",
+    "primary": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3522.xml",
+    "reference": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/f09408cf9281932b2cc09c92a297a2d2c6a22759/research/LM-HIST-REL-R196.md",
+    "rights": "DDbDP TEI CC BY3.0",
+    "document_ids": 7,
+    "normalized_date_role_keys": 4,
+    "actual_underlying_transactions": null,
+    "actual_amount": null
+  },
+  "agriculture": {
+    "creator": "Chia-Sheng Chen et al. (2024)",
+    "primary": "https://doi.org/10.6991/JTLR.202409_57(3).0008",
+    "reference": "https://github.com/KitvisetLabs/Pangola-Grass/blob/37d051b50738ac188131118bbd9403a8b1bbd1bb/research/operations/PG_CHEN2024_PANGOLA_DRYER_WEIGHTED_FUEL_SCOPE_2026-12-30.md",
+    "rights": "Official indexed primary, rights unconfirmed; selected facts and arithmetic",
+    "reported_batch_count": 14,
+    "reported_fuel_l": 1046,
+    "rounded_as_is_kg": 23776.2,
+    "conditional_fuel_l_t": 43.99357340533811,
+    "actual_accepted_mass": null,
+    "actual_paid_cost": null
+  },
+  "water": {
+    "creator": "Yilin Huo, Eric Hu, Jay Wang",
+    "primary": "https://doi.org/10.3390/en19020468",
+    "rights": "CC BY4.0 original arithmetic; modeled not experimental",
+    "modeled_total_kg_h": 54.6,
+    "modeled_saline_evaporation_kg_h": 25.62,
+    "conditional_net_air_balance_kg_h": 28.98,
+    "actual_atmospheric_yield": null
+  },
+  "decision": "Document IDs and normalized registration keys cannot resolve real transaction identity. Batch ratios must preserve numerator/denominator and acceptance. Hybrid simulated gross product cannot be identified as entirely atmospheric. Preserve scopes and nulls instead of collapsing categories.",
+  "actual_general_outcome": null
+}
