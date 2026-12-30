@@ -3627,6 +3627,36 @@ def verify_r152():
     assert m["royalRecoveryOrder"]["year_lemma"]==9 and m["royalRecoveryOrder"]["year_variant"]==5 and m["royalRecoveryOrder"]["actual_recovery"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R152: temple grain corrected arithmetic, distinct commodity and resource roles.")
+def verify_r153():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R153.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["grainDeductions"]; b=m["accountRouting"]; z=m["lentilCargo"]
+    for k in ("row1","row2"):
+        r=a[k]; assert sum(F(v) for v in r["deductions"])==F(r["stated_deduction"]) and F(r["gross"])-F(r["stated_deduction"])==F(r["stated_net"])
+    assert F(a["row1"]["stated_net"])==26+F(1,3) and F(a["row2"]["stated_net"])==500+F(1,4) and a["actual_independent_delivery"] is None
+    assert b["first_drachmas"]==b["restated_drachmas"]==b["document_scope"]==40 and b["naive_sum"]==80 and b["actual_payment"] is None
+    assert z["nominal_artabas"]==z["repeated_quantity"]==2000 and z["naive_sum"]==4000 and z["actual_arrival"] is None
+    assert m["competingRequests"]["combined_obligation"] is None and m["competingRequests"]["actual_delivery"] is None and m["grainOrder"]["actual_delivery"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R153: fractional ledger deductions and alternative account scope.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -3778,3 +3808,4 @@ if __name__=="__main__":
     verify_r150()
     verify_r151()
     verify_r152()
+    verify_r153()

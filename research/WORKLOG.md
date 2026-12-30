@@ -124,3 +124,5 @@ undefined
 - [R151 cargo seed and complaint scope](LM-HIST-REL-R151.md): 300 not600, seeds100 conditional, complaint27 not33.
 
 - [R152 temple grain account correction](LM-HIST-REL-R152.md): 365⅛ corrected vs346⅛ deleted, oil/sesame units and resource roles.
+
+- [R153 fractional grain deductions and account routing](LM-HIST-REL-R153.md): exact two ledger reconciliations, repeated40/2000 not double.
