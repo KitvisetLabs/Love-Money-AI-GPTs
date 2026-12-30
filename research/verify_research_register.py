@@ -4330,6 +4330,36 @@ def verify_r175():
     assert m["templeRefuge"]["investigation_conditional"] and m["templeRefuge"]["actual_award"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R175: temple/house documentary scope, alternative 30 not 60, referral not adjudication.")
+def verify_r176():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R176.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["remainder"]; b=m["purchasedSix"]; c=m["loanFragment"]; d=m["contractPlot"]
+    assert a["recto_price_drachmas"]-a["recto_remainder_drachmas"]==a["conditional_difference"]==14.5
+    assert a["recto_price_drachmas"]-a["verso_drachmas"]==a["conditional_verso_subtraction"]==70 and 70!=85.5 and a["verso_link"] is None and a["actual_paid"] is None and a["actual_award"] is None
+    assert b["reported_purchased_area_arouras"]==6 and b["per_artaba_rate_missing"] and b["actual_grain_quantity"] is None and b["actual_title"] is None
+    assert c["petition_receipt_reported"] and c["actual_loan_amount"] is None and c["actual_repayment"] is None
+    assert d["contract_mentioned"] and d["verso_plot_arouras"]==12 and d["actual_contract_amount"] is None and d["actual_delivery"] is None
+    assert m["leaseSurety"]["role_seventy_aroura_label"] and m["leaseSurety"]["actual_leased_area"] is None and m["cowPrice"]["actual_price"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R176: fragmentary remainder, area versus commodity, receipt of petition not money.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -4504,3 +4534,4 @@ if __name__=="__main__":
     verify_r173()
     verify_r174()
     verify_r175()
+    verify_r176()

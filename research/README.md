@@ -432,3 +432,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R174 valuation, receipt claim and partial return](LM-HIST-REL-R174.md): historical claimed endpoints, no independent settlement.
 
 - [R175 temple documentary roles and alternative remedy](LM-HIST-REL-R175.md): 30 drachma valuation/alternative return, not 60 or payment; annotated referral not adjudication.
+
+- [R176 fragmentary lease/grain/remainder](LM-HIST-REL-R176.md): 100−85½ conditional14½, verso30 not linked, actual payment unknown.
