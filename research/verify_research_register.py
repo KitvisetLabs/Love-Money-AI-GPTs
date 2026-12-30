@@ -3997,6 +3997,37 @@ def verify_r164():
     assert g["actual_interest"] is None and g["actual_renewal"] is None and all(z["actual_resolution"] is None for z in (a,b,c,e))
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R164: conditional historical petition response and loan-renewal scope.")
+def verify_r165():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R165.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["inheritanceRegistration"]; b=m["estateShares"]; c=m["burialAssociation"]; d=m["guardianPetition"]; e=m["maritalContract"]
+    assert a["registration_statement"] and a["dated_register_note"]==[4,27,29] and a["actual_delivery"] is None and a["actual_final_title"] is None
+    assert b["claimed_parts"]==2 and b["total_parts"] is None and b["share_fraction"] is None
+    assert c["priesthood_years_reported"]==4 and c["burial_claim_amount"] is None and c["referral_day"]==10 and c["recto_date"]==c["verso_date"]==[4,27,29]
+    assert b["mediation_first"] and b["referral_fallback"] and c["mediation_first"] and c["referral_fallback"]
+    assert d["first_death_year"]==23 and d["second_death_year"]==4 and d["regnal_sequence_matched"] is None and d["guardian_appointment"] is None and d["actual_estate_control"] is None
+    assert e["visible_drachmas"]==100 and e["amount_legal_role"] is None and e["official_response_illegible"] and e["actual_resolution"] is None
+    assert c["actual_burial_payment"] is None and b["actual_resolution"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R165: historic registration, estate share and burial benefit boundaries.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -4160,3 +4191,4 @@ if __name__=="__main__":
     verify_r162()
     verify_r163()
     verify_r164()
+    verify_r165()

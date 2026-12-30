@@ -148,3 +148,5 @@ undefined
 - [R163 petitions and conditional responses](LM-HIST-REL-R163.md): religious institution, administrative scope and unknown resolution.
 
 - [R164 quartering, sacred wall and vineyard renewal](LM-HIST-REL-R164.md): typed conditional official response and unknown outcomes.
+
+- [R165 inheritance registration and burial benefit](LM-HIST-REL-R165.md): intermediate record not actual settlement.
