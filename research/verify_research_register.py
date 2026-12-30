@@ -4181,6 +4181,36 @@ def verify_r170():
     assert g["lease_document_requested"] and g["actual_contract_executed"] is None and g["actual_payment"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R170: historical contract face, disputed funding and document custody.")
+def verify_r171():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R171.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["seedLease"]; b=m["rentClaim"]; c=m["riskLease"]
+    assert a["reported_wheat_seed"]*F(a["conditional_repayment_multiplier"])==F(a["conditional_seed_return"])==F(33,2) and a["rent_amount"] is None and a["actual_seed_receipt"] is None and a["actual_repayment"] is None
+    assert F(b["reported_area"])*F(b["reported_rent_rate"])==F(b["whole_year_volume"])==F(1485,4) and F(b["whole_year_volume"])/2==F(b["half_year_volume"])==F(1485,8)
+    assert F(b["whole_year_volume"])+F(b["half_year_volume"])==F(b["conditional_total"])==F(4455,8)
+    assert F(b["reported_area"])*F(3,2)*b["requested_silver_rate"]==b["conditional_silver_total"]==495 and b["actual_collection"] is None
+    assert c["first_rate"]+F(c["second_rate"])==F(c["conditional_per_aroura_total"])==F(13,2) and c["dry_flood_exception"] and c["sowing_cutoff_day"]==10 and c["actual_eligible_area"] is None
+    assert m["leaseFragment"]["rate"] is None and m["doubleRentFragment"]["base_rent"] is None and m["sesameLease"]["actual_seed_amount"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R171: seed and rent conditional arithmetic, risk-adjusted scope.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -4350,3 +4380,4 @@ if __name__=="__main__":
     verify_r168()
     verify_r169()
     verify_r170()
+    verify_r171()
