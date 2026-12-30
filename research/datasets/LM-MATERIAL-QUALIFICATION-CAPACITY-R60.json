@@ -1,0 +1,88 @@
+{
+  "id": "LM-MATERIAL-QUALIFICATION-CAPACITY-R60",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-30",
+  "evidence_class": "PRIMARY_PUBLIC_MARKET_SCOPE_PLUS_SYNTHETIC_EXACT_CONTROL",
+  "dataset_record": "CTX3-004",
+  "dataset_manifest_commit": "21d7a6dc8db280e85780d7b1d407bf8f6d90a392",
+  "dataset_audit": {
+    "round": "R60",
+    "owner": "Kanutsanan Pongpanna",
+    "date": "2026-12-30",
+    "coverage": {
+      "queries": 12,
+      "continued_cursor_queries": 7,
+      "unique_conversations_returned": 17,
+      "partial_queries": 0,
+      "unconsumed_cursors": 29,
+      "read_windows": 1,
+      "truncated_windows": 0,
+      "complete_account_export": false
+    },
+    "screened_releases": 12,
+    "screened_records": 57,
+    "new_records": 0,
+    "held_reason": "One directly visible biomass carbon substitution direction duplicates CTX3-004. Other candidate matches overlap canonical or contain unrelated private material; no raw source, business or personal information or private links.",
+    "publication_scope": "screened research summaries only",
+    "raw_publication": false,
+    "training_rights": false
+  },
+  "sources": [
+    {
+      "creator": "U.S. Geological Survey",
+      "title": "World Minerals Outlook, SIR2026-5081",
+      "url": "https://pubs.usgs.gov/sir/2026/5081/sir20265081.pdf#page=12",
+      "locator": "Graphite section and figures 5–6",
+      "rights": "Public US government study; selected facts and original arithmetic only",
+      "finding": "Natural graphite only: projected global mine capacity about20% higher 2025–30, utilization about45% in 2025. Capacity is not realized output."
+    },
+    {
+      "creator": "U.S. Geological Survey",
+      "title": "Mineral Commodity Summaries 2026 — graphite",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-graphite.pdf#page=2",
+      "locator": "2025 consumption/import and substitutes",
+      "rights": "Public official market summary; no redistribution of third-party observations",
+      "finding": "Uses and alternate materials depend on application. Estimated U.S. natural graphite consumption71000 tonnes in 2025; different natural+synthetic anode import series 43400 vs28100 for first eight months2025/2024."
+    },
+    {
+      "creator": "International Energy Agency",
+      "title": "Global Critical Minerals Outlook 2025",
+      "url": "https://www.iea.org/files/ef5e9b70-3374-4caa-ba9d-19c72253bfc4/GlobalCriticalMineralsOutlook2025.pdf#page=158",
+      "locator": "Graphite scenario, natural versus synthetic",
+      "rights": "Public institutional source; exact redistribution terms not established, selected facts only",
+      "finding": "Natural and synthetic forms have different material conversion and modeled demand; not evidence of biomass feedstock qualification or generic metal substitution."
+    }
+  ],
+  "reported": {
+    "natural_mine_projected_capacity_growth_approx": 0.2,
+    "estimated_2025_utilization_approx": 0.45,
+    "us_natural_2025_consumption_tonnes_est": 71000,
+    "us_anode_imports_first8months_tonnes": [
+      28100,
+      43400
+    ],
+    "conditional_same_series_relative_growth": 0.5444839857651246
+  },
+  "synthetic": {
+    "capacity_base": 100,
+    "capacity_future": 120,
+    "utilization_base": "9/20",
+    "output_base": 45,
+    "future_utilization_cases": [
+      "3/8",
+      "9/20",
+      "3/5"
+    ],
+    "conditional_outputs": [
+      45,
+      54,
+      72
+    ],
+    "actual_future_output": null,
+    "actual_material_qualification": null,
+    "actual_biomass_cost": null,
+    "actual_farmer_net_receipts": null
+  },
+  "boundary": "Illustrative dimensionless capacity control only. No technology or chemical manufacturing instructions, material replacement or energy performance claim, current price or investment advice. USGS natural mine capacity excludes synthetic and biomass products; import periods/types not world production.",
+  "next": "Qualify individual civilian material function with independent measured performance and source rights, matched accepted product and paid lifecycle costs; separate earned farmer income and capacity from observed sales."
+}

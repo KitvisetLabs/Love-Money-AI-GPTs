@@ -161,3 +161,5 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 - [R59 regional net demand evidence](research/LM-REGIONAL-NET-DEMAND-R59.md) — exact synthetic distinction; dataset coverage audit unchanged 57.
 
 - [R59 integration evidence ledger](research/integration/CROSS_PROJECT_INTEGRATION_R59.md): 24 exact source pins, all 11 repositories, 117 model references, 57 screened summaries unchanged, 424 water packets; no actual authority or native inference.
+
+- [R60 capacity and material qualification evidence](research/LM-MATERIAL-QUALIFICATION-CAPACITY-R60.md) — natural/synthetic market categories, installed vs realized output; screened count unchanged 57.
