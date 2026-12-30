@@ -91,3 +91,7 @@ The owner confirmed publication of screened research summaries only. [16 new rec
 ## R67 — screened coverage and FAIR metadata/access distinction
 - [Coverage audit](coverage-audit-r67.json) — six searches, 37 distinct conversations, one partial, 17 outstanding; 59/14 unchanged.
 - [Applied CTX2-013](../../research/datasets/LM-FAIR-METADATA-ACCESS-SCOPE-R67.json) — Wilkinson et al. [FAIR principles](https://doi.org/10.1038/sdata.2016.18); machine metadata discoverability is distinct from data access, exact rights and permission. [Reproduce](../../research/verify_fair_metadata_access_scope_r67.py).
+
+## R68 — screened coverage and typed provenance handoff
+- [Coverage audit](coverage-audit-r68.json) — six calls, three continuations,25 distinct conversations,15 cursor backlog; 59/14 unchanged.
+- [Applied CTX2-013](../../research/datasets/LM-PROVENANCE-ENTITY-ACTIVITY-SCOPE-R68.json) — W3C [PROV-DM §2.1](https://www.w3.org/TR/prov-dm/); toy distinct source/output entity, activity and agent attribution; no actual authority. [Reproduce](../../research/verify_provenance_entity_activity_r68.py).

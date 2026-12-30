@@ -1,0 +1,60 @@
+{
+  "id": "LM-PROVENANCE-ENTITY-ACTIVITY-SCOPE-R68",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-30",
+  "evidence_class": "PUBLIC_STANDARD_AND_SYNTHETIC_SCOPE",
+  "dataset_record": "CTX2-013",
+  "dataset_commit": "9bf6cb1ef61845c4d476bd5fa68e71964a47beb1",
+  "source": {
+    "creator": "W3C PROV Working Group; Luc Moreau and Paolo Missier (eds., 2013)",
+    "title": "PROV-DM: The PROV Data Model",
+    "url": "https://www.w3.org/TR/prov-dm/",
+    "locator": "§2.1 entity, activity, generation, usage, derivation and attribution",
+    "rights": "Official W3C standard, paraphrase and original toy data only; no standard text copied."
+  },
+  "synthetic": {
+    "input_entity": "abstract-source-v1",
+    "output_entity": "abstract-screened-v2",
+    "activity": "abstract-screening",
+    "agent": "abstract-reviewer",
+    "cases": [
+      {
+        "case": "typed_distinct",
+        "input": "abstract-source-v1",
+        "output": "abstract-screened-v2",
+        "activity": "abstract-screening",
+        "attributed_agent": "abstract-reviewer",
+        "expected": true
+      },
+      {
+        "case": "same_unversioned_entity",
+        "input": "abstract-source-v1",
+        "output": "abstract-source-v1",
+        "activity": "abstract-screening",
+        "attributed_agent": "abstract-reviewer",
+        "expected": false
+      },
+      {
+        "case": "missing_activity",
+        "input": "abstract-source-v1",
+        "output": "abstract-screened-v2",
+        "activity": null,
+        "attributed_agent": "abstract-reviewer",
+        "expected": false
+      },
+      {
+        "case": "wrong_source",
+        "input": "other",
+        "output": "abstract-screened-v2",
+        "activity": "abstract-screening",
+        "attributed_agent": "abstract-reviewer",
+        "expected": false
+      }
+    ],
+    "actual_provenance_authority": null,
+    "actual_training_rights": null,
+    "actual_external_agent_access": null
+  },
+  "boundary": "Original toy validation of exact entity/version, activity and agent roles, not complete PROV conformance. Source identity and producer attribution do not establish content accuracy, consent, signature or authorization. No private data.",
+  "next": "Record exact version, activity and source/agent distinctions in a typed handoff; provenance and permission checks remain independent."
+}
