@@ -1,0 +1,8 @@
+# R105 linked receipt evidence upgrade
+Research-owner: Kanutsanan Pongpanna
+
+- [UPZ1.29](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3420.xml), [UPZ1.31](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3422.xml) and [UPZ1.32](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3423.xml), DDbDP CC BY3.0; [R182](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/c6c2fe934a310aca18e9221010da17e52c892558/research/LM-HIST-REL-R182.md): historical documented two sesame metretes representative receipt and same two onward, not four. Order3 and separate complaint missing1 support conditional shortfall. Ultimate receipt and full settlement unknown.
+- LaRocco et al. [DOI](https://doi.org/10.3390/technologies12100178), [AW R105](https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/3570b3c3d869e94fe6c363f29e5693b7613e28ff/docs/aw_m01ef_larocco_volume_efficiency_scope.json): absolute water9 vs15.67mL, energy-normalized .18 vs .1567; distinct endpoints, no qualified water.
+- [SCM QGR R105](https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/7649a4c51555290bf12f3c29e01acaaf37d90633/research_tracks/QGR-008_G_PHASE15_SCM2_ADDITIONAL_INDEPENDENT_ANCHOR_ALTERNATIVES_2026-12-30.md): adding independently stipulated fifth anchor selects different feasible toy triples; no actual source.
+
+Shared source-typed evidence discipline, not causal equivalence or contemporary authority. [Record](datasets/LM-LINKED-RECEIPT-EVIDENCE-UPGRADE-R105.json). Next seek additional receipt for missing one, matched measured water and independent calibration.

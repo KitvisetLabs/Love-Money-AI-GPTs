@@ -1,0 +1,58 @@
+{
+  "id": "LM-R105-LINKED-RECEIPT-EVIDENCE-UPGRADE",
+  "owner": "Kanutsanan Pongpanna",
+  "sources": [
+    {
+      "creator": "DDbDP contributors UPZ1.29",
+      "primary": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3420.xml",
+      "blob": "7fca48b7cf8edf744e5cbfb391d04e2b530ad51d",
+      "onward": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3422.xml",
+      "complaint": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3423.xml",
+      "license": "CC BY3.0",
+      "reference": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/c6c2fe934a310aca18e9221010da17e52c892558/research/LM-HIST-REL-R182.md"
+    },
+    {
+      "creator": "LaRocco et al.",
+      "primary": "https://doi.org/10.3390/technologies12100178",
+      "reference": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/3570b3c3d869e94fe6c363f29e5693b7613e28ff/docs/aw_m01ef_larocco_volume_efficiency_scope.json",
+      "scope": "measured short trial volumes not energy-normalized ratio or usable output"
+    },
+    {
+      "creator": "KitvisetLabs QGR SCM",
+      "primary": "https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/7649a4c51555290bf12f3c29e01acaaf37d90633/research_tracks/QGR-008_G_PHASE15_SCM2_ADDITIONAL_INDEPENDENT_ANCHOR_ALTERNATIVES_2026-12-30.md",
+      "scope": "toy additional independent anchor, model conditional"
+    }
+  ],
+  "historical": {
+    "authorized_sesame_metretes": 3,
+    "documented_representative_receipt": 2,
+    "documented_onward_receipt_same_quantity": 2,
+    "conditional_shortfall": 1,
+    "nonreceipt_complaint": true,
+    "ultimate_personal_receipt": null,
+    "full_settlement": null,
+    "accounting_residual_drachma": 1
+  },
+  "aw": {
+    "wheel_ml": 15.67,
+    "niti_ml": 9,
+    "wheel_ml_wh": 0.1567,
+    "niti_ml_wh": 0.18,
+    "actual_qualified_water": null
+  },
+  "scm": {
+    "synthetic_anchor_alternatives": [
+      0,
+      100,
+      50
+    ],
+    "conditional_feasible_triples": [
+      "ABE",
+      "CDE",
+      "ABE"
+    ],
+    "actual_source": null
+  },
+  "method": "Upgrade evidence only at scope of actual acknowledgement. Repeated custody stages do not multiply delivery, rate superiority does not imply absolute yield, and stipulated extra anchor changes conditional toy alternatives not source identity.",
+  "accepted_real_outcome": null
+}
