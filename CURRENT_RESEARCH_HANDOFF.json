@@ -1,6 +1,6 @@
 {
   "owner": "Kanutsanan Pongpanna",
-  "round": "R62",
+  "round": "R63",
   "date": "2026-12-30",
   "scope": "Latest exact source snapshot; no account export or execution approval",
   "canonical_direction_snapshot": {
@@ -99,29 +99,29 @@
     }
   ],
   "latest_integration": {
-    "commit": "0cca800b442a1fafe148333c3da0231ecaa128a6",
-    "path": "research/integration/cross_project_integration_r62.json",
-    "blob": "7e8d7664252ef755310ddd7cfbf81a13c169d32e",
+    "commit": "d5e1510c1fc9bfff02bee9322c9bc5b0fecedcaf",
+    "path": "research/integration/cross_project_integration_r63.json",
+    "blob": "1d5e442aa0b665edf122ebb3ddeb729bcd01512a",
     "source_pins": 24,
     "repos": 11
   },
   "model_registries": [
     {
       "repo": "KitvisetLabs/Kitviset-AI-App",
-      "commit": "60df564b0c0d419355dd4447345d3ec2cc52fac6",
+      "commit": "e13fff276149ee264ac53f951c26753a773e53c1",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
-      "blob": "0e039eb8f9c2521e2ab54aca8d6a51c63f68c4cb"
+      "blob": "c562cc5c9fb2914e071402c20cdfb2a7834c50ba"
     },
     {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "3a3fa58399cb2efd4eba244f0633e1cf629bf6f0",
+      "commit": "db9ea46d8e87bdf20f1c1e519c9c16f6c032581c",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
-      "blob": "0e039eb8f9c2521e2ab54aca8d6a51c63f68c4cb"
+      "blob": "c562cc5c9fb2914e071402c20cdfb2a7834c50ba"
     }
   ],
   "model_counts": {
-    "models": 134,
-    "full": 134,
+    "models": 139,
+    "full": 139,
     "abbreviated_held": 0,
     "code": 12,
     "actual_native": false
@@ -134,50 +134,62 @@
     "releases": 14,
     "complete_account_export": false,
     "raw_publication": false,
-    "training_rights": false
+    "training_rights": false,
+    "coverage_audit": {
+      "commit": "0a294363f327e3a0015b1c8d11fb6fe9e1962c02",
+      "path": "datasets/chatgpt-context-summary/coverage-audit-r63.json",
+      "blob": "77af2cdfd575c6d70ac3d1160a4a48901365bc36",
+      "new_records": 0,
+      "unconsumed_cursors": 26
+    }
   },
   "next": [
     {
       "project": "Love Money",
-      "research": "Continue screened research source coverage; CTX14-001 environmental economics, independent source share vs ambient and lifecycle/paid outcomes; no process/private detail."
+      "research": "Continue screened coverage, 26 unconsumed cursors; CTX5-003 compare permissioned actual report restrictions with typed synthetic examples; no operational advice."
     },
     {
       "project": "Water and Pangola",
-      "research": "Resolve Heydari annualization discrepancy and actual usable water; assess historical paid stock/transport denominators and independently measured quality/cost. No current price or construction advice."
+      "research": "Park raw paired day and ion/microbial panel, Liu time-aligned water and energy; Heydari salvage basis; Pangola historic direct/cooperative/intermediary channels and actual accepted output separate."
     },
     {
       "project": "UQ",
-      "research": "Exact signed forward certificate passes good and rejects corrupt with strict gate; next source and rational accumulator complexity, no hardware claims."
+      "research": "Rational width vs fixed accumulator count; next exact complexity and independent strict forward certificate under resource caps, no hardware claim."
     },
     {
       "project": "Kit and LMH",
-      "research": "FP16 near-tie ranking adverse and exact row IDs, GTE metadata license artifact held; compare independent metric and actual licensed source only, no inference."
+      "research": "FP16 interval overlap and exact ranking scope; independent metadata recipient and purpose envelope, source and checksum not authorization."
     },
     {
       "project": "Lokathibodi",
-      "research": "CST electronic alternate source matches four ambiguous clauses; seek independent textual apparatus and preserve variant before amendment."
+      "research": "Upadinnattika closure numeric/spelling variants and next exact canonical passage; no absent-to-zero."
     },
     {
       "project": "Model registry",
-      "research": "Continue official all-family exact metadata and rights, no weights or deployment."
+      "research": "Check latest official NVIDIA/Alibaba/Qwen/DeepSeek/Wan heads, candidate C-RADIO general vision metadata, exact Dory updates and rights; no weights or inference."
     }
   ],
   "independent_readback": {
-    "round": "R62",
+    "round": "R63",
     "pins": 24,
     "matched": 24,
     "dataset_records": 59,
-    "registry_model_refs": 134,
-    "scope": "Independent exact file pins,14 screened releases/13 prior unchanged, environmental concept, strict certificate, FP16 ranking, five water gates; no private access or actual authority."
+    "registry_model_refs": 139,
+    "scope": "All14 JSONLs and v14 manifest unchanged; actual structural archive nine controls; five water gates accepted null; actual host cap/ranking scope; no private reading or native proof."
   },
   "instruction": "Start with current canonical project scope, latest integration and exact pins. Do not treat historical counts as current. Preserve owner trailer and evidence class; do not merge review PRs.",
   "root_exact_source_pin_readback": {
-    "round": "R62",
+    "round": "R63",
     "pins": 24,
     "repos": 11,
-    "actual_model_ci": 52728151796,
-    "actual_aw_ci": 52728714745,
-    "kit_initial_workflow_failure": 52728264203,
-    "kit_corrected_host_ci": 52728338598
+    "actual_model_ci": 52729890523,
+    "actual_aw_ci": 52730547376,
+    "aw_prior_source_ci": 52730230889,
+    "aw_prior_tests": 1303,
+    "aw_new_tests": 1318,
+    "prior_handoff_runs": [
+      52729240337,
+      52729240526
+    ]
   }
 }

@@ -16,5 +16,13 @@ assert len({x['blob'] for x in m['model_registries']})==1 and len(m['model_regis
 c=m['model_counts']; obs=d['model']['observed']; assert (c['models'],c['full'],c['abbreviated_held'],c['code'])==(obs['models'],obs['full'],obs['abbreviated'],obs['code'])
 assert not c['actual_native'] and not d['model']['authorization']
 s=m['screened_dataset'];assert s['combined']==d['dataset']['screened'] and not any(s[k] for k in ('complete_account_export','raw_publication','training_rights'))
-assert any(y['sha']==s['commit'] and y['path']==s['path'] and y['blob']==s['blob'] for y in d['pins'])
+if 'coverage_audit' in s:
+ a=s['coverage_audit']; assert any(y['sha']==a['commit'] and y['path']==a['path'] and y['blob']==a['blob'] for y in d['pins'])
+ ar=(root/a['path']).read_bytes(); assert hashlib.sha1(b'blob '+str(len(ar)).encode()+bytes([0])+ar).hexdigest()==a['blob']
+ ac=json.loads(ar); assert ac['combined_records']==s['combined'] and ac['releases']==s['releases'] and ac['new_records']==a['new_records']==0 and not ac['complete_account_export']
+ mr=(root/s['path']).read_bytes(); assert hashlib.sha1(b'blob '+str(len(mr)).encode()+bytes([0])+mr).hexdigest()==s['blob']
+ assert json.loads(mr)['combined_records']==s['combined'] and not json.loads(mr)['coverage']['complete_account_export']
+ assert ac['previous_dataset_commit']==s['commit']
+else:
+ assert any(y['sha']==s['commit'] and y['path']==s['path'] and y['blob']==s['blob'] for y in d['pins'])
 print('Current machine handoff exact local ledger, model and screened dataset pointers passed; no runtime claim')
