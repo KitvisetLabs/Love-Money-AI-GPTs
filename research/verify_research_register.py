@@ -4360,6 +4360,36 @@ def verify_r176():
     assert m["leaseSurety"]["role_seventy_aroura_label"] and m["leaseSurety"]["actual_leased_area"] is None and m["cowPrice"]["actual_price"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R176: fragmentary remainder, area versus commodity, receipt of petition not money.")
+def verify_r177():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R177.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["orchardBank"]; b=m["wheat20"]; c=m["perUnit36"]; d=m["rentOffice"]
+    assert a["reported_rent_drachmas"]-a["reported_deposit_drachmas"]==a["conditional_difference"]==a["claimed_retained_drachmas"]==a["requested_principal_drachmas"]==10
+    assert a["number_mentions10"]*10==a["naive_sum10"]==40 and a["additional_interest_penalty_unquantified"] and a["actual_bank_receipt"] is None and a["actual_award"] is None
+    assert b["requested_wheat_artabas"]*b["mentions"]==b["naive_sum"]==40 and b["non_delivery_reported"] and b["actual_delivery"] is None
+    assert c["uncertain_per_unit_drachmas"]==36 and c["unit_count"] is None and c["actual_total"] is None and c["actual_receipt"] is None
+    assert d["reported_sown_area_arouras"]==5 and d["accounting_office_check_requested"] and d["actual_rent_balance"] is None and d["actual_return"] is None
+    assert m["mediation"]["actual_award"] is None and m["contractInquiry"]["actual_judgment"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R177: reported bank deposit and retained remainder, royal wheat not delivered per claim.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -4535,3 +4565,4 @@ if __name__=="__main__":
     verify_r174()
     verify_r175()
     verify_r176()
+    verify_r177()
