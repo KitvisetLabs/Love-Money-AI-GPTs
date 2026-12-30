@@ -1,0 +1,48 @@
+{
+  "id": "LM-REVISED-RULE-AND-WEIGHTING-R81",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-30",
+  "evidence_class": "HISTORICAL_PRIMARY_SOURCE_AND_SYNTHETIC_DENOMINATOR",
+  "sources": [
+    {
+      "creator": "DDbDP contributors, P.Lille 1 53 TM3254",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3254.xml",
+      "license": "CC BY 3.0; citation and fact only",
+      "scope": "Offset rate revised from Mesore 23, no payment established."
+    },
+    {
+      "creator": "Auraiwan Isuwan and Jeerasak Chobtang (2016)",
+      "url": "https://li01.tci-thaijo.org/index.php/joacmu/article/download/245733/167983#page=4",
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "commit": "cb606d3e5e8f6c244e3b4e32b368edb6a27bb122",
+      "scope": "Conditional DM-weighted CP versus equal-cut mean, no grade or commercial claim; rights unconfirmed, factual citation only."
+    }
+  ],
+  "synthetic": {
+    "scope": "Invented event IDs and value units, no actual transaction",
+    "events": [
+      {
+        "id": "a",
+        "quantity": 30,
+        "rule": "old",
+        "rate": 2
+      },
+      {
+        "id": "b",
+        "quantity": 70,
+        "rule": "new",
+        "rate": 1
+      }
+    ],
+    "rule_bound_total": 130,
+    "naive_old_rate_total": 200,
+    "naive_new_rate_total": 100,
+    "weighted_rate": 1.3,
+    "unweighted_rate": 1.5,
+    "actual_paid": null
+  },
+  "actual_authority": null,
+  "actual_payment": null,
+  "actual_safety": null,
+  "scope": "A date/scope rule must attach to each event before aggregation; weighted denominators differ. No transfer of the historic rate or feed estimate into modern money."
+}
