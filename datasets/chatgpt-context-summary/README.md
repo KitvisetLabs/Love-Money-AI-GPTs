@@ -139,3 +139,5 @@ The owner confirmed publication of screened research summaries only. [16 new rec
 - [R100 screened coverage audit](coverage-audit-r100.json): 60 records / 15 immutable releases unchanged; 6 searches, 21 distinct conversations visible, one current cursor and one partial held. Not complete account export.
 
 - [R101 screened coverage audit](coverage-audit-r101.json): 60 records / 15 releases unchanged; five searches, 14 distinct conversations, one current cursor and one partial. Not complete account export.
+
+- [R102 screened coverage audit](coverage-audit-r102.json): 60 records / 15 releases unchanged; five searches, 17 distinct conversations, two current cursors and one partial. Not complete account export.
