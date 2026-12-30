@@ -53,3 +53,6 @@ The owner confirmed publication of screened research summaries only. [16 new rec
 
 ## Screened v11 supplement (30 Dec 2026)
 [One new owner research concept](research_directions_v11.jsonl), [manifest](research_directions_v11_manifest.json), [validator](verify_research_directions_v11.py). 56 screened summaries across eleven releases. Literary digital welfare inclusion, not real identity collection/payment or claim of technology readiness. No raw transcript, full export or automatic training rights.
+
+## Screened v12 supplement (30 Dec 2026)
+[One new owner research concept](research_directions_v12.jsonl), [manifest](research_directions_v12_manifest.json), [validator](verify_research_directions_v12.py). 57 across twelve releases; formal institutional role versus effective capacity, a literary research question. No raw transcript, full export or automatic training rights.
