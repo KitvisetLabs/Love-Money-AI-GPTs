@@ -25,6 +25,8 @@ Original project materials that the relevant rights holder is authorized to lice
 Third-party code, datasets, model weights, images, fonts, quotations, dependencies and other materials are not automatically relicensed; their original licenses and notices remain applicable. See [LICENSE](LICENSE) and [NOTICE](NOTICE). The repository's third-party inventory and provenance records must be checked before redistribution. Apache-2.0 does not grant rights to project trademarks.
 
 ## Research continuation / การส่งต่องาน
+- [Typed event role successor R47](research/LM-TYPED-EVENT-R47.md) — preserve units, transaction stages and unaffected linked legs; no physical settlement inference.
+
 - [Public source-linked lexical retrieval benchmark R45](research/model-evaluation/RETRIEVAL_SCOPE_BASELINE_R45.md) — 8 source records, 12 fixed checks; compare actual retrieval models only after rights and runtime gates.
 
 - **[Current cross-project handoff for people and AI agents](CURRENT_RESEARCH_HANDOFF_2026-12-30.md)** — 11 verified directions, current model registry, screened dataset, [R46 cross-project evidence](research/integration/CROSS_PROJECT_INTEGRATION_R46.md) and reproducible next task. Earlier R02/R03 links below are historical.

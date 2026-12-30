@@ -1,0 +1,461 @@
+{
+  "id": "LM-TYPED-EVENT-R47",
+  "research_owner": "Kanutsanan Pongpanna",
+  "source_rights": "CC BY 3.0 source TEI, own abstract annotations; no private chat",
+  "prior": "LM-COLDSTART-R118 historical six-case fixture unchanged",
+  "cases": [
+    {
+      "id": "S1-mixed",
+      "kind": "synthetic",
+      "rows": [
+        {
+          "event": "E1",
+          "commodity": "wheat",
+          "unit": "artaba",
+          "stage": "order",
+          "amount": "4",
+          "loc": "synthetic"
+        },
+        {
+          "event": "E2",
+          "commodity": "chaff",
+          "unit": "load",
+          "stage": "order",
+          "amount": "2",
+          "loc": "synthetic"
+        },
+        {
+          "event": "E1",
+          "commodity": "wheat",
+          "unit": "artaba",
+          "stage": "linked_receipt_statement",
+          "amount": "4",
+          "loc": "synthetic"
+        }
+      ],
+      "actual_v8": [
+        {
+          "event": "E1",
+          "commodity": "wheat",
+          "unit": "artaba",
+          "stage_values": {
+            "order": [
+              "4"
+            ],
+            "linked_receipt_statement": [
+              "4"
+            ]
+          },
+          "mentions": 2,
+          "status": "linked_receipt_same_amount",
+          "physical_settlement": null
+        },
+        {
+          "event": "E2",
+          "commodity": "chaff",
+          "unit": "load",
+          "stage_values": {
+            "order": [
+              "2"
+            ]
+          },
+          "mentions": 1,
+          "status": "order_unconfirmed",
+          "physical_settlement": null
+        }
+      ]
+    },
+    {
+      "id": "S2-receipt-only",
+      "kind": "synthetic",
+      "rows": [
+        {
+          "event": "E3",
+          "commodity": "wheat",
+          "unit": "artaba",
+          "stage": "receipt_stated",
+          "amount": "3",
+          "loc": "synthetic"
+        }
+      ],
+      "actual_v8": [
+        {
+          "event": "E3",
+          "commodity": "wheat",
+          "unit": "artaba",
+          "stage_values": {
+            "receipt_stated": [
+              "3"
+            ]
+          },
+          "mentions": 1,
+          "status": "receipt_statement_only",
+          "physical_settlement": null
+        }
+      ]
+    },
+    {
+      "id": "S3-conflict-isolation",
+      "kind": "synthetic",
+      "rows": [
+        {
+          "event": "E4",
+          "commodity": "barley",
+          "unit": "artaba",
+          "stage": "order",
+          "amount": "2",
+          "loc": "synthetic"
+        },
+        {
+          "event": "E4",
+          "commodity": "barley",
+          "unit": "artaba",
+          "stage": "order",
+          "amount": "3",
+          "loc": "synthetic"
+        },
+        {
+          "event": "E5",
+          "commodity": "wheat",
+          "unit": "artaba",
+          "stage": "order",
+          "amount": "1",
+          "loc": "synthetic"
+        },
+        {
+          "event": "E5",
+          "commodity": "wheat",
+          "unit": "artaba",
+          "stage": "linked_receipt_statement",
+          "amount": "1",
+          "loc": "synthetic"
+        }
+      ],
+      "actual_v8": [
+        {
+          "event": "E4",
+          "commodity": "barley",
+          "unit": "artaba",
+          "stage_values": {
+            "order": [
+              "2",
+              "3"
+            ]
+          },
+          "mentions": 2,
+          "status": "held_stage_conflict",
+          "physical_settlement": null
+        },
+        {
+          "event": "E5",
+          "commodity": "wheat",
+          "unit": "artaba",
+          "stage_values": {
+            "order": [
+              "1"
+            ],
+            "linked_receipt_statement": [
+              "1"
+            ]
+          },
+          "mentions": 2,
+          "status": "linked_receipt_same_amount",
+          "physical_settlement": null
+        }
+      ]
+    },
+    {
+      "id": "S4-mismatch",
+      "kind": "synthetic",
+      "rows": [
+        {
+          "event": "E6",
+          "commodity": "wheat",
+          "unit": "artaba",
+          "stage": "order",
+          "amount": "3",
+          "loc": "synthetic"
+        },
+        {
+          "event": "E6",
+          "commodity": "wheat",
+          "unit": "artaba",
+          "stage": "linked_receipt_statement",
+          "amount": "2",
+          "loc": "synthetic"
+        }
+      ],
+      "actual_v8": [
+        {
+          "event": "E6",
+          "commodity": "wheat",
+          "unit": "artaba",
+          "stage_values": {
+            "order": [
+              "3"
+            ],
+            "linked_receipt_statement": [
+              "2"
+            ]
+          },
+          "mentions": 2,
+          "status": "held_amount_mismatch",
+          "physical_settlement": null
+        }
+      ]
+    },
+    {
+      "id": "P517",
+      "kind": "source_annotated_provisional",
+      "source": {
+        "path": "DDbDP/20/20648.xml",
+        "blob": "6467c420987bf07c03555bed8f6177ef0f4547c5",
+        "verified": true,
+        "commit": "9a67344ce1a229ae35cd16bd204d4e82514f63de",
+        "creator": "Duke Databank of Documentary Papyri / DDbDP contributors",
+        "license": "CC-BY-3.0",
+        "url": "https://github.com/papyri/idp.data/blob/9a67344ce1a229ae35cd16bd204d4e82514f63de/DDbDP/20/20648.xml"
+      },
+      "rows": [
+        {
+          "event": "517-header",
+          "commodity": "unspecified",
+          "unit": "artaba",
+          "stage": "header",
+          "amount": "30",
+          "loc": "1–2"
+        },
+        {
+          "event": "517-body",
+          "commodity": "wheat",
+          "unit": "artaba",
+          "stage": "receipt_stated",
+          "amount": "35",
+          "loc": "3–13"
+        },
+        {
+          "event": "517-body",
+          "commodity": "wheat",
+          "unit": "artaba",
+          "stage": "acknowledgment",
+          "amount": "35",
+          "loc": "14–16"
+        },
+        {
+          "event": "517-body",
+          "commodity": "wheat",
+          "unit": "artaba",
+          "stage": "acknowledgment",
+          "amount": "35",
+          "loc": "17–20"
+        }
+      ],
+      "actual_v8": [
+        {
+          "event": "517-body",
+          "commodity": "wheat",
+          "unit": "artaba",
+          "stage_values": {
+            "receipt_stated": [
+              "35"
+            ],
+            "acknowledgment": [
+              "35"
+            ]
+          },
+          "mentions": 3,
+          "status": "receipt_statement_only",
+          "physical_settlement": null
+        },
+        {
+          "event": "517-header",
+          "commodity": "unspecified",
+          "unit": "artaba",
+          "stage_values": {
+            "header": [
+              "30"
+            ]
+          },
+          "mentions": 1,
+          "status": "context_only",
+          "physical_settlement": null
+        }
+      ]
+    },
+    {
+      "id": "P516",
+      "kind": "source_annotated_provisional",
+      "source": {
+        "path": "DDbDP/20/20647.xml",
+        "blob": "40dd1dbf9073f6cc5e4c439a2b9e8cd4eadee233",
+        "verified": true,
+        "commit": "9a67344ce1a229ae35cd16bd204d4e82514f63de",
+        "creator": "Duke Databank of Documentary Papyri / DDbDP contributors",
+        "license": "CC-BY-3.0",
+        "url": "https://github.com/papyri/idp.data/blob/9a67344ce1a229ae35cd16bd204d4e82514f63de/DDbDP/20/20647.xml"
+      },
+      "rows": [
+        {
+          "event": "516-order",
+          "commodity": "wheat",
+          "unit": "artaba",
+          "stage": "order",
+          "amount": "51/2",
+          "loc": "6–11"
+        },
+        {
+          "event": "516-order",
+          "commodity": "wheat",
+          "unit": "choinix",
+          "stage": "order",
+          "amount": "9",
+          "loc": "6–11"
+        },
+        {
+          "event": "516-order",
+          "commodity": "wheat",
+          "unit": "artaba",
+          "stage": "restatement",
+          "amount": "51/2",
+          "loc": "12"
+        },
+        {
+          "event": "516-order",
+          "commodity": "wheat",
+          "unit": "choinix",
+          "stage": "restatement",
+          "amount": "9",
+          "loc": "12"
+        }
+      ],
+      "actual_v8": [
+        {
+          "event": "516-order",
+          "commodity": "wheat",
+          "unit": "artaba",
+          "stage_values": {
+            "order": [
+              "51/2"
+            ],
+            "restatement": [
+              "51/2"
+            ]
+          },
+          "mentions": 2,
+          "status": "order_unconfirmed",
+          "physical_settlement": null
+        },
+        {
+          "event": "516-order",
+          "commodity": "wheat",
+          "unit": "choinix",
+          "stage_values": {
+            "order": [
+              "9"
+            ],
+            "restatement": [
+              "9"
+            ]
+          },
+          "mentions": 2,
+          "status": "order_unconfirmed",
+          "physical_settlement": null
+        }
+      ]
+    },
+    {
+      "id": "P4887",
+      "kind": "source_annotated_provisional",
+      "source": {
+        "path": "DDbDP/114/114268.xml",
+        "blob": "3bfe48943d3cd033e7064a9fe0955d15397da626",
+        "verified": true,
+        "commit": "9a67344ce1a229ae35cd16bd204d4e82514f63de",
+        "creator": "Duke Databank of Documentary Papyri / DDbDP contributors",
+        "license": "CC-BY-3.0",
+        "url": "https://github.com/papyri/idp.data/blob/9a67344ce1a229ae35cd16bd204d4e82514f63de/DDbDP/114/114268.xml"
+      },
+      "rows": [
+        {
+          "event": "4887-prior",
+          "commodity": "wheat",
+          "unit": "artaba",
+          "stage": "credit_transfer_stated",
+          "amount": "60",
+          "loc": "1–6"
+        },
+        {
+          "event": "4887-prior",
+          "commodity": "wheat",
+          "unit": "artaba",
+          "stage": "acknowledgment",
+          "amount": "60",
+          "loc": "6"
+        },
+        {
+          "event": "4887-onward",
+          "commodity": "wheat",
+          "unit": "artaba",
+          "stage": "order",
+          "amount": "60",
+          "loc": "7–8"
+        },
+        {
+          "event": "4887-onward",
+          "commodity": "wheat",
+          "unit": "artaba",
+          "stage": "restatement",
+          "amount": "60",
+          "loc": "9"
+        }
+      ],
+      "relation": {
+        "prior": "4887-prior",
+        "onward": "4887-onward",
+        "type": "textual_reference_same_quantity",
+        "settlement": null
+      },
+      "actual_v8": [
+        {
+          "event": "4887-onward",
+          "commodity": "wheat",
+          "unit": "artaba",
+          "stage_values": {
+            "order": [
+              "60"
+            ],
+            "restatement": [
+              "60"
+            ]
+          },
+          "mentions": 2,
+          "status": "order_unconfirmed",
+          "physical_settlement": null
+        },
+        {
+          "event": "4887-prior",
+          "commodity": "wheat",
+          "unit": "artaba",
+          "stage_values": {
+            "credit_transfer_stated": [
+              "60"
+            ],
+            "acknowledgment": [
+              "60"
+            ]
+          },
+          "mentions": 2,
+          "status": "context_only",
+          "physical_settlement": null
+        }
+      ]
+    }
+  ],
+  "boundaries": {
+    "cross_unit_total": null,
+    "external_physical_settlement": null,
+    "model_inference": 0,
+    "held_out_claim": false,
+    "translation_review": "not available; provisional line annotations"
+  }
+}

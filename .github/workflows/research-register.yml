@@ -73,3 +73,4 @@ jobs:
       - run: python research/model-evaluation/verify_retrieval_scope_r45.py
       - run: python research/integration/verify_cross_project_integration_r45.py
       - run: python research/integration/verify_cross_project_integration_r46.py
+      - run: python research/verify_typed_event_r47.py
