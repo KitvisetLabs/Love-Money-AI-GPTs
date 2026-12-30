@@ -4421,6 +4421,34 @@ def verify_r178():
     assert m["memorandum"]["actual_remedy"] is None and m["forwarding"]["actual_adjudication"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R178: grain cleaning ratio, claimed measured quantity, promised remainder versus intermediate order.")
+def verify_r179():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R179.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["deposit1300"]; b=m["parallel_case"]; c=m["parallelTempleA"]; d=m["parallelTempleB"]
+    assert a["reported_custodial_deposit"]==a["reported_return_of_principal"]==1300 and a["principal_mentions"]*1300==a["naive_sum_principal"]==5200
+    assert a["conditional_penalty"]-a["reported_custodial_deposit"]==a["conditional_penalty_minus_principal"]==1100 and a["actual_independent_receipt"] is None and a["actual_award"] is None
+    assert c["lead_objects_reported"]==b["objects_documentA"]==2 and d["lead_objects_unspecified"] and b["objects_documentB"] is None and b["actual_count"] is None and b["independent_witness_proven"] is None
+    assert c["reported_custodian"] and d["reported_custodian"] and c["actual_independent_custody"] is None and d["actual_independent_custody"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R179: temple deposit principal, conditional penalty, parallel custody accounts not independent settlement.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -4598,3 +4626,4 @@ if __name__=="__main__":
     verify_r176()
     verify_r177()
     verify_r178()
+    verify_r179()

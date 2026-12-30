@@ -1,0 +1,201 @@
+{
+  "packet": "LM-HIST-REL-R179",
+  "input": "6d5db4bff9e9e2e2ed021271a10a6fbbf0f68147",
+  "sources": [
+    {
+      "id": "deposit1300",
+      "tm": 3393,
+      "creator": "DDbDP contributors; UPZ 1 2 (1927), P.Lond. 1 (1893) or P.Paris (1866) as listed",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3393.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3393.xml",
+      "blob": "6f159ae6a24e599abfa6b46f255bd4e873765355",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3393"
+    },
+    {
+      "id": "parallelTempleA",
+      "tm": 3396,
+      "creator": "DDbDP contributors; UPZ 1 5 (1927), P.Lond. 1 (1893) or P.Paris (1866) as listed",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3396.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3396.xml",
+      "blob": "bd9a373b45e7a204623e64fdba421f217154289e",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3396"
+    },
+    {
+      "id": "parallelTempleB",
+      "tm": 3397,
+      "creator": "DDbDP contributors; UPZ 1 6 (1927), P.Lond. 1 (1893) or P.Paris (1866) as listed",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3397.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3397.xml",
+      "blob": "59dbeb7156efb168e5d65052886dd173a40e8aaa",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3397"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "deposit1300",
+      "tokens": [
+        "<num value=\"1300\">Ατ",
+        "παραθήκην",
+        "<num value=\"2400\">Βυ",
+        "οὐδὲν τῶν διωμολογημένων"
+      ],
+      "counts": {
+        "<num value=\"1300\">Ατ": 4,
+        "<num value=\"2400\">Βυ": 1
+      }
+    },
+    {
+      "source": "parallelTempleA",
+      "tokens": [
+        "τὰς τῶν πτωχῶν παραθήκας",
+        "κατεσφραγίσατο καὶ παρέθετο",
+        "τὰ δύο μολύβδινα",
+        "παρέθεντο Κεφαλᾶτι"
+      ]
+    },
+    {
+      "source": "parallelTempleB",
+      "tokens": [
+        "παρα<supplied reason=\"lost\">θ</supplied>ήκ",
+        "κατασφραγισάμενος παρέθετο",
+        "μολύβδινά τινα",
+        "τὰ ποτήρια Κεφαλᾶτι"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "deposit1300",
+      "id": "R179-1",
+      "scope": {
+        "reported_custodial_deposit": 1300,
+        "reported_return_of_principal": 1300,
+        "conditional_penalty": 2400,
+        "principal_mentions": 4,
+        "naive_sum_principal": 5200,
+        "conditional_penalty_minus_principal": 1100,
+        "actual_independent_receipt": null,
+        "actual_award": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "parallelTempleA",
+      "id": "R179-2",
+      "scope": {
+        "temple_deposits_claimed": true,
+        "coin_container_sealed_claimed": true,
+        "lead_objects_reported": 2,
+        "reported_custodian": true,
+        "actual_independent_custody": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "parallelTempleB",
+      "id": "R179-3",
+      "scope": {
+        "temple_deposits_claimed": true,
+        "coin_container_sealed_claimed": true,
+        "lead_objects_unspecified": true,
+        "reported_custodian": true,
+        "actual_independent_custody": null
+      },
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "deposit1300": {
+      "reported_custodial_deposit": 1300,
+      "reported_return_of_principal": 1300,
+      "conditional_penalty": 2400,
+      "principal_mentions": 4,
+      "naive_sum_principal": 5200,
+      "conditional_penalty_minus_principal": 1100,
+      "actual_independent_receipt": null,
+      "actual_award": null
+    },
+    "parallelTempleA": {
+      "temple_deposits_claimed": true,
+      "coin_container_sealed_claimed": true,
+      "lead_objects_reported": 2,
+      "reported_custodian": true,
+      "actual_independent_custody": null
+    },
+    "parallelTempleB": {
+      "temple_deposits_claimed": true,
+      "coin_container_sealed_claimed": true,
+      "lead_objects_unspecified": true,
+      "reported_custodian": true,
+      "actual_independent_custody": null
+    },
+    "parallel_case": {
+      "shared_petitioner_context": true,
+      "shared_custodians": true,
+      "similar_reported_event": true,
+      "independent_witness_proven": null,
+      "objects_documentA": 2,
+      "objects_documentB": null,
+      "actual_count": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Seek independent temple inventory or deposit receipt, identify archival relationship between UPZ5 and6, distinguish penalty from settlement."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Seek independent temple inventory or deposit receipt, identify archival relationship between UPZ5 and6, distinguish penalty from settlement."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Seek independent temple inventory or deposit receipt, identify archival relationship between UPZ5 and6, distinguish penalty from settlement."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Seek independent temple inventory or deposit receipt, identify archival relationship between UPZ5 and6, distinguish penalty from settlement."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Seek independent temple inventory or deposit receipt, identify archival relationship between UPZ5 and6, distinguish penalty from settlement."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Seek independent temple inventory or deposit receipt, identify archival relationship between UPZ5 and6, distinguish penalty from settlement."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Seek independent temple inventory or deposit receipt, identify archival relationship between UPZ5 and6, distinguish penalty from settlement."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Seek independent temple inventory or deposit receipt, identify archival relationship between UPZ5 and6, distinguish penalty from settlement."
+    }
+  ],
+  "limits": [
+    "1300 principal four role mentions not 5200; conditional penalty2400 separate, difference1100 arithmetic not paid or owed outcome. UPZ5/6 parallel custody claims not independent evidence; no modern claims. LM028 event-specific, LM029 symbolic, LM027 held."
+  ]
+}

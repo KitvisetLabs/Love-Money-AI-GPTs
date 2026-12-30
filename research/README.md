@@ -438,3 +438,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R177 bank deposit claim and grain endpoints](LM-HIST-REL-R177.md): 20−10 conditional10, four mentions not40, no bank receipt.
 
 - [R178 grain cleaning and requested remainder](LM-HIST-REL-R178.md): 88−35=53 versus 65−35=30, neither independent delivery; 12/100 conditional.
+
+- [R179 temple deposits and parallel custody accounts](LM-HIST-REL-R179.md): principal1300, conditional penalty2400, parallel lead objects two vs unspecified not independent receipt.
