@@ -1,0 +1,249 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "source_record": {
+    "type": "source_annotated",
+    "document": "P.Oxy. 12 1514",
+    "edition": "1916; DDbDP TEI",
+    "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/21/21888.xml",
+    "blob": "48ccba5bc7627c751037606aa78c7571cb610de6",
+    "rights": "CC BY 3.0, Duke Databank of Documentary Papyri",
+    "locator": "recto lines 2–5"
+  },
+  "input_concept": "CTX2-009 (owner concept, not verified law)",
+  "evidence_class": "source annotation and 5 synthetic controls",
+  "cases": [
+    {
+      "id": "SOURCE_P_OXY_1514",
+      "source_class": "source_annotated",
+      "rows": [
+        {
+          "event": "A",
+          "stage": "order",
+          "commodity": "barley",
+          "unit": "artaba",
+          "amount": 2
+        },
+        {
+          "event": "A",
+          "stage": "restatement",
+          "commodity": "barley",
+          "unit": "artaba",
+          "amount": 2
+        },
+        {
+          "event": "A",
+          "stage": "acknowledgment",
+          "commodity": "barley",
+          "unit": "artaba",
+          "amount": 2
+        }
+      ],
+      "expected": {
+        "orders": 2,
+        "documented_delivery": null,
+        "naive": 6,
+        "status": "unconfirmed"
+      }
+    },
+    {
+      "id": "SYN_DISTINCT_ORDERS",
+      "source_class": "synthetic",
+      "rows": [
+        {
+          "event": "A",
+          "stage": "order",
+          "commodity": "barley",
+          "unit": "artaba",
+          "amount": 2
+        },
+        {
+          "event": "B",
+          "stage": "order",
+          "commodity": "barley",
+          "unit": "artaba",
+          "amount": 2
+        },
+        {
+          "event": "C",
+          "stage": "order",
+          "commodity": "barley",
+          "unit": "artaba",
+          "amount": 2
+        }
+      ],
+      "expected": {
+        "orders": 6,
+        "documented_delivery": null,
+        "naive": 6,
+        "status": "unconfirmed"
+      }
+    },
+    {
+      "id": "SYN_LINKED_DELIVERY",
+      "source_class": "synthetic",
+      "rows": [
+        {
+          "event": "A",
+          "stage": "order",
+          "commodity": "barley",
+          "unit": "artaba",
+          "amount": 2
+        },
+        {
+          "event": "A",
+          "stage": "independent_delivery_receipt",
+          "commodity": "barley",
+          "unit": "artaba",
+          "amount": 2
+        }
+      ],
+      "expected": {
+        "orders": 2,
+        "documented_delivery": 2,
+        "naive": 4,
+        "status": "documented"
+      }
+    },
+    {
+      "id": "SYN_UNMATCHED_DELIVERY",
+      "source_class": "synthetic",
+      "rows": [
+        {
+          "event": "A",
+          "stage": "order",
+          "commodity": "barley",
+          "unit": "artaba",
+          "amount": 2
+        },
+        {
+          "event": "B",
+          "stage": "independent_delivery_receipt",
+          "commodity": "barley",
+          "unit": "artaba",
+          "amount": 2
+        }
+      ],
+      "expected": {
+        "orders": 2,
+        "documented_delivery": null,
+        "naive": 4,
+        "status": "unconfirmed"
+      }
+    },
+    {
+      "id": "SYN_COMMODITY_MISMATCH",
+      "source_class": "synthetic",
+      "rows": [
+        {
+          "event": "A",
+          "stage": "order",
+          "commodity": "barley",
+          "unit": "artaba",
+          "amount": 2
+        },
+        {
+          "event": "A",
+          "stage": "independent_delivery_receipt",
+          "commodity": "wheat",
+          "unit": "artaba",
+          "amount": 2
+        }
+      ],
+      "expected": {
+        "orders": 2,
+        "documented_delivery": null,
+        "naive": 4,
+        "status": "unconfirmed"
+      }
+    },
+    {
+      "id": "SYN_CONFLICTING_ORDER",
+      "source_class": "synthetic",
+      "rows": [
+        {
+          "event": "A",
+          "stage": "order",
+          "commodity": "barley",
+          "unit": "artaba",
+          "amount": 2
+        },
+        {
+          "event": "A",
+          "stage": "order",
+          "commodity": "barley",
+          "unit": "artaba",
+          "amount": 3
+        }
+      ],
+      "expected": {
+        "orders": null,
+        "documented_delivery": null,
+        "naive": 5,
+        "status": "hold"
+      }
+    }
+  ],
+  "v8_actual": [
+    {
+      "id": "SOURCE_P_OXY_1514",
+      "observed": {
+        "orders": 2,
+        "documented_delivery": null,
+        "naive": 6,
+        "status": "unconfirmed"
+      },
+      "pass": true
+    },
+    {
+      "id": "SYN_DISTINCT_ORDERS",
+      "observed": {
+        "orders": 6,
+        "documented_delivery": null,
+        "naive": 6,
+        "status": "unconfirmed"
+      },
+      "pass": true
+    },
+    {
+      "id": "SYN_LINKED_DELIVERY",
+      "observed": {
+        "orders": 2,
+        "documented_delivery": 2,
+        "naive": 4,
+        "status": "documented"
+      },
+      "pass": true
+    },
+    {
+      "id": "SYN_UNMATCHED_DELIVERY",
+      "observed": {
+        "orders": 2,
+        "documented_delivery": null,
+        "naive": 4,
+        "status": "unconfirmed"
+      },
+      "pass": true
+    },
+    {
+      "id": "SYN_COMMODITY_MISMATCH",
+      "observed": {
+        "orders": 2,
+        "documented_delivery": null,
+        "naive": 4,
+        "status": "unconfirmed"
+      },
+      "pass": true
+    },
+    {
+      "id": "SYN_CONFLICTING_ORDER",
+      "observed": {
+        "orders": null,
+        "documented_delivery": null,
+        "naive": 5,
+        "status": "hold"
+      },
+      "pass": true
+    }
+  ],
+  "limitations": "Event key is supplied by human annotation, not automatically inferred. Same order commodity/unit only, unmatched receipts not proof; no independent historical transaction evidence or model benchmark."
+}

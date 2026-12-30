@@ -53,3 +53,6 @@ undefined
 
 ## 2026-12-30 ICT — owner research directions
 - Reviewed 13 conversation windows across 10 accessible conversations; added 16 screened research directions, 12 previous records preserved. Source coverage incomplete, no raw transcripts. [Handoff](../RESEARCH_CONTINUITY.md).
+
+## 2026-12-30 ICT — cold-start research R118 and owner directions
+- Verified 11 exact direction docs and 32 official model reference rows; 28 screened conversation records. Independent reader found next source-typed experiment, actual six V8 cases passed; [current handoff](../CURRENT_RESEARCH_HANDOFF_2026-12-30.md).
