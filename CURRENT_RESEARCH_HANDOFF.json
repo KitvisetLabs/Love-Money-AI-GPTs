@@ -1,6 +1,6 @@
 {
   "owner": "Kanutsanan Pongpanna",
-  "round": "R68",
+  "round": "R69",
   "date": "2026-12-30",
   "scope": "Latest exact source snapshot; no account export or execution approval",
   "canonical_direction_snapshot": {
@@ -99,29 +99,29 @@
     }
   ],
   "latest_integration": {
-    "commit": "4abdb66d5db1bde0787c77805ed51330e0445d61",
-    "path": "research/integration/cross_project_integration_r68.json",
-    "blob": "2a05590c3d1893c6792a82b153cdcd669021f873",
+    "commit": "9feeba462a5f6aaf0acf9ef650a3a6ede3ea8aba",
+    "path": "research/integration/cross_project_integration_r69.json",
+    "blob": "f65604e7c6f68010786050744277906c98af184f",
     "source_pins": 24,
     "repos": 11
   },
   "model_registries": [
     {
       "repo": "KitvisetLabs/Kitviset-AI-App",
-      "commit": "d86f8453e0a6d199d588904e063d28686793d503",
+      "commit": "7fa485c7ac4fa970bbdee06905743cb199150303",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
-      "blob": "98deb8ca8efd7efd75492fb7ca458afe97525491"
+      "blob": "f10502de1a4eb657720a9af9db55feef04548ea6"
     },
     {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "6d25f0db0ba818222f50ad3b02b93fa1cd0383a8",
+      "commit": "2ec735f1e610826e29bc8c4d6d9a681d8ee1a168",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
-      "blob": "98deb8ca8efd7efd75492fb7ca458afe97525491"
+      "blob": "f10502de1a4eb657720a9af9db55feef04548ea6"
     }
   ],
   "model_counts": {
-    "models": 173,
-    "full": 173,
+    "models": 179,
+    "full": 179,
     "abbreviated_held": 0,
     "code": 12,
     "actual_native": false
@@ -136,58 +136,58 @@
     "raw_publication": false,
     "training_rights": false,
     "coverage_audit": {
-      "commit": "6eaed8c864271ab81bc547c8b9f6d0baeb7e9994",
-      "path": "datasets/chatgpt-context-summary/coverage-audit-r68.json",
-      "blob": "883c29515d231aede744110a06a5997bff16ce63",
+      "commit": "dda98ee08f35a38e2c9b2a396d8db20da47163f6",
+      "path": "datasets/chatgpt-context-summary/coverage-audit-r69.json",
+      "blob": "c409e1bcd5e876601209b083726e01fa4ca39229",
       "new_records": 0,
-      "unconsumed_cursors": 15
+      "unconsumed_cursors": 17
     }
   },
   "next": [
     {
       "project": "Love Money",
-      "research": "Continue screened coverage 15 cursor results; typed entity/activity/source and rights, not permission."
+      "research": "Continue 17 exact cursor results; screened-only, uncertainty covariance evidence; no raw account export."
     },
     {
       "project": "Water and Pangola",
-      "research": "AW machine-specific actual measured recovery and costs; public-input window timestamp/contiguity only, no station forecasting. PG historical FCM formula vs displayed and source outcome, no current prices or feed advice."
+      "research": "AW machine-specific storage model discrepancy, measured recovery and lifecycle cost; PG historical DLD Chainat tables and missingness."
     },
     {
       "project": "UQ",
-      "research": "Full guarded pair divisions exact budget and strict gate, internal workspace and final conversion excluded; next exact bounded proof."
+      "research": "Strict rational exact bound and host trace scope; no native device claim."
     },
     {
       "project": "Kit and LMH",
-      "research": "Dot/norm interval small norm holds, final rounding and native not certified. Neutral localized status and scope no auth."
+      "research": "Final cosine rounding-cell admission and localized SQLite scope controls; no financial authority."
     },
     {
       "project": "Lokathibodi",
-      "research": "T6 alternate exact edition collation of explicit and abbreviated presence labels."
+      "research": "T6 independent editions lexical/markup collation; QGR separate mathematical and textual lanes."
     },
     {
       "project": "Model registry",
-      "research": "Continue official publisher revisions including rights-held DSpark and general ASR/media variants; no weights."
+      "research": "Official general ASR and NLP exact revision metadata, rights-held adapters; no weights."
     }
   ],
   "independent_readback": {
-    "round": "R68",
+    "round": "R69",
     "pins": 24,
     "matched": 24,
     "dataset_records": 59,
-    "registry_model_refs": 173,
-    "scope": "All 14 JSONLs unchanged; exact source pins and all source CI green; AW timestamp shift and startup conditional, no actual machine, private or native."
+    "registry_model_refs": 179,
+    "scope": "All 14 JSONLs unchanged, exact source pins 24/24 and all source CI green; AW all five accepted null; no actual machine, native device or private export."
   },
   "instruction": "Start with current canonical project scope, latest integration and exact pins. Do not treat historical counts as current. Preserve owner trailer and evidence class; do not merge review PRs.",
   "root_exact_source_pin_readback": {
-    "round": "R68",
+    "round": "R69",
     "pins": 24,
     "repos": 11,
-    "actual_model_ci": 52738044182,
-    "actual_aw_ci": 52738300445,
-    "actual_aw_tests": 1393,
+    "actual_model_ci": 52739418950,
+    "actual_aw_ci": 52739755161,
+    "actual_aw_tests": 1408,
     "prior_handoff_runs": [
-      52737861642,
-      52737861704
+      52739039695,
+      52739039653
     ]
   },
   "repository_inventory": {
