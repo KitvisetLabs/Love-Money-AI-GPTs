@@ -4595,6 +4595,35 @@ def verify_r184():
     assert a["year20_bread_received_daily_reported"]+a["year20_bread_shortfall_daily_reported"]==a["year20_conditional_full_bread"]==8 and a["actual_complete_settlement"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R184: grain/bread ration scope, account discrepancy 3/4 artaba, no settlement.")
+def verify_r185():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R185.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["versoAccount"]; b=m["dateAccount"]; c=m["marginAccount"]; d=m["letterMoney"]; e=m["breadDecision"]
+    assert a["same_papyrus_R184_recto"] and a["year18_artabas"]==56 and a["year19_integer_artabas"]==35 and a["year19_adjacent_raw_numeral"]==4 and a["year19_fraction_confirmed"] is None and a["combined_artabas"]==92 and a["combined_choenices"]==2
+    assert b["prior_recto_year19_end_day"]-b["year19_receipt_end_day"]==b["conditional_day_difference"]==15 and b["year21_wheat_fraction_artaba"]==0.25 and b["actual_total"] is None
+    assert c["margin_year18_remainder"]+c["margin_year19_remainder"]==c["conditional_combined"]==68.25 and c["adjacent_80"]-c["conditional_combined"]==c["conditional_difference_if_total"]==11.75 and c["role_80_unknown"] and c["actual_total_balance"] is None
+    assert d["documentary_sender_acknowledges_drachmas"]==1320 and d["actual_independent_onward_cash"] is None and d["linked_to_ration_proven"] is None
+    assert e["prior_adjudication_reported"] and e["daily_bread_claim"]==3 and e["actual_new_award"] is None and e["actual_new_receipt"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R185: same-sheet account variant, date difference, margin scope, separate cash acknowledgement.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -4778,3 +4807,4 @@ if __name__=="__main__":
     verify_r182()
     verify_r183()
     verify_r184()
+    verify_r185()

@@ -450,3 +450,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R183 administrative corroboration and beneficiary scope](LM-HIST-REL-R183.md): reported two year19 versus linked receipt18/19, not six; supplemental receipt unknown.
 
 - [R184 grain ration accounting discrepancy](LM-HIST-REL-R184.md): 91¼ vs printed92 artabas plus2 choenices; separate claim160, no settlement.
+
+- [R185 same-sheet accounts and separate cash acknowledgment](LM-HIST-REL-R185.md): UPZ55 same manuscript, date15/30, margin68¼ vs80 role unknown, letter1320 separate.
