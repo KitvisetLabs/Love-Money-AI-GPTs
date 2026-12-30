@@ -47,3 +47,6 @@ The owner confirmed publication of screened research summaries only. [16 new rec
 
 ## Screened v9 supplement (30 Dec 2026)
 [One new owner research concept](research_directions_v9.jsonl), [manifest](research_directions_v9_manifest.json), [validator](verify_research_directions_v9.py). 54 screened summaries in nine releases. One direct visible source window, truncated; no full account export or automatic training permission. Four-layer communication taxonomy is a philosophical question, not tested AI limitation.
+
+## Screened v10 supplement (30 Dec 2026)
+[One new owner research concept](research_directions_v10.jsonl), [manifest](research_directions_v10_manifest.json), [validator](verify_research_directions_v10.py). 55 screened summaries across ten releases. Fictional institutional feedback as a comparative research question; no allegations or full account export. No training rights.
