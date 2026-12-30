@@ -1,0 +1,47 @@
+{
+  "id": "LM-COST-DENOMINATOR-SCOPE-R77",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-30",
+  "evidence_class": "SOURCE_PIN_AND_SYNTHETIC_RESOURCE_COST_SCOPE",
+  "sources": [
+    {
+      "creator": "Wenluo Li et al. (2026)",
+      "url": "https://doi.org/10.3390/buildings16173477",
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "commit": "2e7f2b10f1133e14b234c179aa38052cb2e00659",
+      "path": "docs/aw_g03cg_li_building_preliminary_lcow_scope.json",
+      "scope": "Modeled USD/m³ not paid or site cost"
+    },
+    {
+      "creator": "DLD compiler ฆะฤทัย จันทร์ธิบดี, historical Chainat source",
+      "url": "https://nutrition.dld.go.th/images/work_manual/manualplant/1.pangola_adjust.pdf#page=11",
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "commit": "3a0d5e62653e593edc2ebdbd068fbe6b59eaac35",
+      "path": "research/operations/PG_DLD_CHAINAT2010_PANGOLA_BALE_MASS_SCOPE_2026-12-30.md",
+      "scope": "Historical nominal bale mass and cost categories, not current sales"
+    }
+  ],
+  "synthetic": [
+    {
+      "id": "nominal",
+      "cost": 100,
+      "quantity": 20,
+      "qualifying_quantity": null,
+      "conditional": 5,
+      "actual": null
+    },
+    {
+      "id": "qualified_subset",
+      "cost": 100,
+      "quantity": 20,
+      "qualifying_quantity": 10,
+      "conditional": 10,
+      "actual": null
+    }
+  ],
+  "actual_paid_cost": null,
+  "actual_qualified_output": null,
+  "actual_site_feasibility": null,
+  "scope": "Distinct units, dates, resources and evidence. Synthetic same-cost examples only; cannot combine USD water model with historical Thai agricultural nominal mass or infer prices.",
+  "next": "Measure actual qualified output and paid cost under common scope before any comparison."
+}
