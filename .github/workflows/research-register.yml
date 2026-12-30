@@ -66,3 +66,4 @@ jobs:
       - run: python research/verify_coldstart_r118.py
       - run: python datasets/chatgpt-context-summary/verify_research_directions_v3.py
       - run: python research/integration/verify_cross_project_integration_r42.py
+      - run: python datasets/chatgpt-context-summary/verify_research_directions_v4.py
