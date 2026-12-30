@@ -1,0 +1,43 @@
+{
+  "id": "LM-PEACE-PLACE-INPUT-SCOPE-R75",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-30",
+  "evidence_class": "PUBLIC_POI_ARCHIVE_SOURCE_SCOPE_PLUS_SYNTHETIC_STAGE_CONTROL",
+  "dataset_record": "CTX15-001",
+  "source": {
+    "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+    "commit": "a78c0f1a5b64b77a68d91041dfdad65187afa4cb",
+    "path": "docs/aw_m02dd_chulamani_poi_machine_input_scope.json",
+    "creator": "ECMWF/Copernicus via Open-Meteo; NASA POWER/MERRA-2",
+    "url": "https://open-meteo.com/en/docs/historical-weather-api",
+    "second": "https://power.larc.nasa.gov/docs/services/api/temporal/daily/"
+  },
+  "synthetic": [
+    {
+      "public_poi": true,
+      "grid_archive": true,
+      "site_measured": false,
+      "independent_permissions": false,
+      "expected": "desk_input_only"
+    },
+    {
+      "public_poi": true,
+      "grid_archive": true,
+      "site_measured": true,
+      "independent_permissions": false,
+      "expected": "hold_site_action"
+    },
+    {
+      "public_poi": true,
+      "grid_archive": true,
+      "site_measured": true,
+      "independent_permissions": true,
+      "expected": "review_only"
+    }
+  ],
+  "actual_site_authority": null,
+  "actual_build_approval": null,
+  "actual_peace_outcome": null,
+  "scope": "Public map and historical input context cannot promote project feasibility or any spiritual/causal outcome.",
+  "next": "Match independent site data and scoped permissions before site action; no raw/private data."
+}

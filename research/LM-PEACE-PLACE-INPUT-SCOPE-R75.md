@@ -1,0 +1,4 @@
+# CTX15-001 staged place research — R75
+Research-owner: Kanutsanan Pongpanna
+[Screened coverage](../datasets/chatgpt-context-summary/coverage-audit-r75.json): 60/15 unchanged; six searches, 24 distinct results, 17 cursors outstanding, not complete account. No raw history or rights.
+[AW machine input source](https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/a78c0f1a5b64b77a68d91041dfdad65187afa4cb/docs/aw_m02dd_chulamani_poi_machine_input_scope.json) — ECMWF/Copernicus via [Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api), [NASA POWER](https://power.larc.nasa.gov/docs/services/api/temporal/daily/); same owner-approved public map point, distinct historical grid input. The stage fixture is synthetic: map and historical reanalysis do not authorize an actual site action or establish feasibility, nor peace efficacy. See [record](datasets/LM-PEACE-PLACE-INPUT-SCOPE-R75.json). Preserve independent measurement and permission gates.
