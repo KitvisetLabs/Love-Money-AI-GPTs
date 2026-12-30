@@ -1,6 +1,6 @@
 {
   "owner": "Kanutsanan Pongpanna",
-  "round": "R82",
+  "round": "R83",
   "date": "2026-12-30",
   "scope": "Latest exact source snapshot; no account export or execution approval",
   "canonical_direction_snapshot": {
@@ -99,29 +99,29 @@
     }
   ],
   "latest_integration": {
-    "commit": "353a6f9ea3ab88b203cc7c4de3ebf09781a88faf",
-    "path": "research/integration/cross_project_integration_r82.json",
-    "blob": "10a36eb87e23d8d959882cb2793f0979b3af1faa",
+    "commit": "b6b4a23b8231fdf9574991ec19da936e546b903e",
+    "path": "research/integration/cross_project_integration_r83.json",
+    "blob": "802f13c633a525e6249ee7f0a5081d2663fa2890",
     "source_pins": 28,
     "repos": 11
   },
   "model_registries": [
     {
       "repo": "KitvisetLabs/Kitviset-AI-App",
-      "commit": "03f8618031495a4e822092854f1cbe46c3358d0a",
+      "commit": "17546c3a2fcc2ddb1f9c63e4a54055fb0fe86eb9",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
-      "blob": "4ccf9e598b9e9a88b0aedeb26096b61b652a261f"
+      "blob": "8981461da27c6b407cf625ea5bb4dc92ebde6a8c"
     },
     {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "44aaa43aa1ab66f94237e4ed2cd4cda009e10615",
+      "commit": "883a95af130f84f1f512dc8df8ae0666be7c99b7",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
-      "blob": "4ccf9e598b9e9a88b0aedeb26096b61b652a261f"
+      "blob": "8981461da27c6b407cf625ea5bb4dc92ebde6a8c"
     }
   ],
   "model_counts": {
-    "models": 275,
-    "full": 275,
+    "models": 282,
+    "full": 282,
     "abbreviated_held": 0,
     "code": 12,
     "actual_native": false
@@ -137,11 +137,11 @@
     "training_rights": false,
     "coverage_audit": {
       "repo": "KitvisetLabs/Love-Money-AI-GPTs",
-      "commit": "a6f61e6adbf79ec4a95f224118d43ed71fb3fc99",
-      "path": "datasets/chatgpt-context-summary/coverage-audit-r82.json",
-      "blob": "602adb64048f0d79b1530ee3d26d92f3a05a3b2b",
+      "commit": "41366d335b5e82b5b69cc00a1ec2a3c33b501ae3",
+      "path": "datasets/chatgpt-context-summary/coverage-audit-r83.json",
+      "blob": "76fb20cfa50856cb58868f61e868f75e9c6dcb25",
       "new_records": 0,
-      "unconsumed_cursors": 2,
+      "unconsumed_cursors": 1,
       "legacy_unreconciled_cursor_tally": 14,
       "partial_queries": 0
     }
@@ -149,47 +149,47 @@
   "next": [
     {
       "project": "KC and Love Money",
-      "research": "Historical Na Pho district rice class not vacant site; exact POI 15.6882795,102.9898702, no parcel or permit; alternative vs separate release; two live search cursors."
+      "research": "Historical crop overlap unknown, no land availability; exact owner POI 15.6882795,102.9898702; source receipt copies and endpoint vs actual fulfillment, one live cursor."
     },
     {
       "project": "AW and Pangola",
-      "research": "PV evaporative water vs usable collected, matched cost/energy/quality; PG independent repeated units and fresh primary."
+      "research": "Source unit/label/time contradictions, matched captured qualified water and energy; official historical forage program not Pangola market, seek new primary."
     },
     {
       "project": "UQ/Kit",
-      "research": "Cache capsule independent provenance and read scope, no hardware speed; logical quota vs real allocation."
+      "research": "Derived operator totals revalidated, cache provenance distinct; Linux filesystem block reports vs actual native memory."
     },
     {
       "project": "LMH/AISU",
-      "research": "Current re-read/independent state vs authenticated freshness, retain restored adverse."
+      "research": "Mixed reread/local snapshot and stale state boundaries; next constraints and restore adverse."
     },
     {
       "project": "LKL/QGR",
-      "research": "T7 next326, exact counts, mathematical scope independent, canon unchanged."
+      "research": "T7 next352; source displayed vs expanded and exact mathematical scope separate."
     },
     {
       "project": "Registry",
-      "research": "275 refs metadata-only; recheck one held exact tree and new publisher models."
+      "research": "282 refs metadata-only; three held trees; fresh safe publisher watch."
     }
   ],
   "independent_readback": {
-    "round": "R82",
+    "round": "R83",
     "pins": 28,
     "dataset_records": 60,
-    "registry_model_refs": 275,
+    "registry_model_refs": 282,
     "scope": "Root exact readback; independent cold-start requested; source CI snapshot includes archive/publish pending."
   },
   "instruction": "Start with current canonical project scope, latest integration and exact pins. Do not treat historical counts as current. Preserve owner trailer and evidence class; do not merge review PRs.",
   "root_exact_source_pin_readback": {
-    "round": "R82",
+    "round": "R83",
     "pins": 28,
     "repos": 11,
-    "actual_model_ci": 52760928666,
-    "actual_aw_ci": 52761065137,
-    "actual_aw_tests": 1591,
+    "actual_model_ci": 52761925530,
+    "actual_aw_ci": 52762092928,
+    "actual_aw_tests": 1606,
     "prior_handoff_ci": [
-      52759775213,
-      52759775176
+      52761691698,
+      52761691603
     ]
   },
   "repository_inventory": {
@@ -244,10 +244,10 @@
   },
   "model_intake_audit": {
     "repo": "KitvisetLabs/Kitviset-AI-App",
-    "commit": "03f8618031495a4e822092854f1cbe46c3358d0a",
-    "path": "docs/model-registry/r82-publisher-intake-audit.json",
-    "blob": "93015d39f91b0a520950443002a0cb78b12103b5",
-    "held_this_pass": 1,
-    "admitted": 9
+    "commit": "17546c3a2fcc2ddb1f9c63e4a54055fb0fe86eb9",
+    "path": "docs/model-registry/r83-publisher-intake-audit.json",
+    "blob": "3fc0ef0ca679421cea047fd3f7309ca3c09815f1",
+    "held_this_pass": 3,
+    "admitted": 7
   }
 }
