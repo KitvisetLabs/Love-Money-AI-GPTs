@@ -26,7 +26,7 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 
 ## Research continuation / การส่งต่องาน
 
-- **[Current cross-project handoff for people and AI agents](CURRENT_RESEARCH_HANDOFF_2026-12-30.md)** — 11 verified directions, 32 model records, screened dataset and reproducible next task. Earlier R02/R03 links below are historical.
+- **[Current cross-project handoff for people and AI agents](CURRENT_RESEARCH_HANDOFF_2026-12-30.md)** — 11 verified directions, current model registry, screened dataset, [R42 cross-project evidence](research/integration/CROSS_PROJECT_INTEGRATION_R42.md) and reproducible next task. Earlier R02/R03 links below are historical.
 
 - [Owner scope audit and research readiness](research/OWNER_SCOPE_AND_READINESS.md): read first, with original source locators and active R02 handoff.
 

@@ -1,6 +1,9 @@
 # Current research handoff — 30 Dec 2026 ICT
 Research owner: Kanutsanan Pongpanna. New contributors and AI agents start here. **Read the exact canonical project direction before working, not just the repo title.** Ten pure disciplines, evidence boundaries and current model intake are applied per project. All eleven have a published README-linked direction at a verified exact commit; four remain on open review branches, not merged.
 
+## Current substantive progress
+[R42 research integration](research/integration/CROSS_PROJECT_INTEGRATION_R42.md) — source/host evidence across all 11 repositories, 16 exact pins, CI verified, four open review branches. [Dataset v3 supplement](datasets/chatgpt-context-summary/research_directions_v3.jsonl) adds 8 screened records; 36 combined. Canon and evidence gates below remain authoritative.
+
 ## All project directions — exact pins
 - [Agro-Atmospheric-Water-Research](https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/47e2c883a3fc9147335ea629b1653ed3ece62e78/RESEARCH_CONTINUITY.md) (main); blob `39879afc776974e4e9f7a39814384805f4e533c4`.
 - [AI-Social-Universe](https://github.com/KitvisetLabs/AI-Social-Universe/blob/f748c63d0a8b1d880891d67ac215800e9020178e/docs/CROSS_DISCIPLINARY_DIRECTIONS_2026-12-30.md) (review PR #3); blob `d3850347116aeb89b7c6d165a83698162bc849e2`.
