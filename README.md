@@ -270,3 +270,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 
 ## R74 evidence map
 [11 repos](research/integration/CROSS_PROJECT_INTEGRATION_R74.md) · [ledger](research/integration/cross_project_integration_r74.json) · model225, screened60/15, AW499/1483 actual tests, 27 pins including map coordinates.
+
+- [R75 integration: verified source progress](research/integration/CROSS_PROJECT_INTEGRATION_R75.md)

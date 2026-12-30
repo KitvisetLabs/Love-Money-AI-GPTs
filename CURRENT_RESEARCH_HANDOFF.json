@@ -1,6 +1,6 @@
 {
   "owner": "Kanutsanan Pongpanna",
-  "round": "R74",
+  "round": "R75",
   "date": "2026-12-30",
   "scope": "Latest exact source snapshot; no account export or execution approval",
   "canonical_direction_snapshot": {
@@ -99,29 +99,29 @@
     }
   ],
   "latest_integration": {
-    "commit": "a74d0d448fa04fe78ea99ef1cffce717aebb455b",
-    "path": "research/integration/cross_project_integration_r74.json",
-    "blob": "73fa8df92c9252c4492d6a0bf162f71e0bc5beaa",
-    "source_pins": 27,
+    "commit": "73653f5ac509b8fa99f120d03bfdc2f616fd2844",
+    "path": "research/integration/cross_project_integration_r75.json",
+    "blob": "65fa53b9e8b1a3f38f0ea6b27e333f3e939ba05e",
+    "source_pins": 23,
     "repos": 11
   },
   "model_registries": [
     {
       "repo": "KitvisetLabs/Kitviset-AI-App",
-      "commit": "942ddd6d3ceb48baef5351a42f8a963f08af7923",
+      "commit": "cc70143f211ac9763921e9f5b21bfbddfa402e1e",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
-      "blob": "e36d11be178ffcf32a6c66db6444c16d20012bc7"
+      "blob": "6b9d484103585e5b33c0dab39db785c4892fad8f"
     },
     {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "0c6f40940d2260b567e12512c6e8194dba6a3d7a",
+      "commit": "ad2fe228c8785f30315d736f262db57087dea782",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
-      "blob": "e36d11be178ffcf32a6c66db6444c16d20012bc7"
+      "blob": "6b9d484103585e5b33c0dab39db785c4892fad8f"
     }
   ],
   "model_counts": {
-    "models": 225,
-    "full": 225,
+    "models": 233,
+    "full": 233,
     "abbreviated_held": 0,
     "code": 12,
     "actual_native": false
@@ -137,21 +137,21 @@
     "training_rights": false,
     "coverage_audit": {
       "repo": "KitvisetLabs/Love-Money-AI-GPTs",
-      "commit": "2fbae5a99dd7292398748531404d0dc0c748b79a",
-      "path": "datasets/chatgpt-context-summary/coverage-audit-r74.json",
-      "blob": "278ba3f9b5fb6f8d723c22e8b0871d5032c4bf02",
+      "commit": "2e22e94bc4c8f055a1ebb3c30a116fad367e7f80",
+      "path": "datasets/chatgpt-context-summary/coverage-audit-r75.json",
+      "blob": "86962fa81eec59bf469abfa7494bda4cbb4bcb7a",
       "new_records": 0,
-      "unconsumed_cursors": 16
+      "unconsumed_cursors": 17
     }
   },
   "next": [
     {
       "project": "KC and Love Money",
-      "research": "Owner first POI WGS84 verified; public desk feasibility, no rights; 16 cursors, screened only; CTX15-001 typed procurement stages"
+      "research": "Public POI WGS84 retained; historical basin vs district not same scope; 17 cursors, screened only."
     },
     {
       "project": "AW and Pangola",
-      "research": "Use actual map pin as historical gridded climate input only, AW machine paired volume/energy and quality; PG separate historical source limits"
+      "research": "Same public POI historical grids: threshold counts 2/1/1, not site; retrieve paired hourly inputs, machine-specific useful water/power, never station forecasting; PG different species held."
     },
     {
       "project": "UQ/Kit",
@@ -171,23 +171,23 @@
     }
   ],
   "independent_readback": {
-    "round": "R74",
-    "pins": 27,
+    "round": "R75",
+    "pins": 23,
     "dataset_records": 60,
-    "registry_model_refs": 225,
-    "scope": "Independent read-only PASS 27/27 pins in 11 repositories, all source CI success; 225 full identical registry refs, 60/15 unchanged, AW 499/501/1506/1483 tests; exact public POI consistent KC/LKL/AW, rights/survey/build unknown. No private reads/writes."
+    "registry_model_refs": 233,
+    "scope": "Root exact source readback; independent verification requested and pending. Source model archive CI green after snapshot. No private or runtime claim."
   },
   "instruction": "Start with current canonical project scope, latest integration and exact pins. Do not treat historical counts as current. Preserve owner trailer and evidence class; do not merge review PRs.",
   "root_exact_source_pin_readback": {
-    "round": "R74",
-    "pins": 27,
+    "round": "R75",
+    "pins": 23,
     "repos": 11,
-    "actual_model_ci": 52747468152,
-    "actual_aw_ci": 52748089956,
-    "actual_aw_tests": 1483,
+    "actual_model_ci": 52749251064,
+    "actual_aw_ci": 52749486404,
+    "actual_aw_tests": 1486,
     "prior_handoff_ci": [
-      52747033850,
-      52747033883
+      52749059288,
+      52749059231
     ]
   },
   "repository_inventory": {
@@ -220,6 +220,12 @@
         "commit": "da96194688ba4fd2e4c67622a2de4facb718bf62",
         "path": "docs/KC_MAP_PIN_CONTEXT_2026-12-30.md",
         "blob": "3f5ab64b86a3f2e966f9a1dd212cee49dfa85ab7"
+      },
+      {
+        "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+        "commit": "5eee93b0d01cf16d1bacf15eccdce9599841aae6",
+        "path": "docs/aw_m02dd_chulamani_poi_machine_input_scope.json",
+        "blob": "fb57d38586831b2c7fd91058cf9592451e4347b1"
       }
     ],
     "map_label_verified": true,
