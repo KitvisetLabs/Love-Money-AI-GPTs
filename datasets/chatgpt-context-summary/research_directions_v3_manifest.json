@@ -1,0 +1,54 @@
+{
+  "dataset": "Screened ChatGPT research directions v3 supplemental release",
+  "created": "2026-12-30",
+  "owner": "Kanutsanan Pongpanna",
+  "records": 8,
+  "previous": [
+    {
+      "path": "chatgpt_available_context_dataset.jsonl",
+      "records": 12,
+      "commit": "dd2a8c86dd82e286abb2a62fe6082c2d08c6b604"
+    },
+    {
+      "path": "research_directions_v2.jsonl",
+      "records": 16,
+      "commit": "9bf6cb1ef61845c4d476bd5fa68e71964a47beb1"
+    }
+  ],
+  "combined_records": 36,
+  "coverage": {
+    "current_pass_search_queries": 19,
+    "unique_conversations_returned": 38,
+    "partial_queries": 1,
+    "unconsumed_search_cursors": 11,
+    "read_windows_attempted": 16,
+    "read_windows_returned": 15,
+    "unique_conversations_read": 7,
+    "truncated_windows": 7,
+    "complete_account_export": false,
+    "description": "Counts for this pass only; may overlap v2 coverage, do not sum across versions. Selected direct owner statements from accessible windows; no exhaustive search or export."
+  },
+  "publication_scope": "Owner explicitly confirmed screened research summaries only on 2026-12-30. No private links/identifiers, verbatim personal transcripts, credentials, third-party private content or financial/health details. No rights assigned to train or redistribute.",
+  "rights": "No license assigned to conversation-derived summaries; existing repository code license unchanged; third-party rights independent.",
+  "fields": [
+    "record_id",
+    "date",
+    "topic",
+    "kind",
+    "language",
+    "summary",
+    "boundary",
+    "next",
+    "repo_tags",
+    "source_scope",
+    "publication",
+    "license",
+    "evidence_status"
+  ],
+  "limitations": [
+    "No raw conversation, private URL, account or location identifiers retained in public records.",
+    "Semantic deduplication screening performed against v1/v2; related topics may intentionally refine earlier direction, not additional source observations.",
+    "Incomplete searches and inaccessible/truncated material are held, not published. No claim of complete history or source license to train."
+  ],
+  "verification": "datasets/chatgpt-context-summary/verify_research_directions_v3.py"
+}

@@ -26,3 +26,6 @@ The user explicitly authorized publication of this 12-record summarized dataset 
 
 ## Screened research directions v2 (30 Dec 2026)
 The owner confirmed publication of screened research summaries only. [16 new records](research_directions_v2.jsonl) with research question/limits/next action, [manifest](research_directions_v2_manifest.json), [validator](verify_research_directions_v2.py). Prior 12 records unchanged; 28 combined records, incomplete account coverage; no raw chats or private links. Run `python datasets/chatgpt-context-summary/verify_research_directions_v2.py`. Rights as specified above.
+
+## Screened research directions v3 supplement (30 Dec 2026)
+[8 additional research summaries](research_directions_v3.jsonl), [manifest](research_directions_v3_manifest.json), [validator](verify_research_directions_v3.py). Combined 36 records across three separate releases; v1 and v2 unchanged. This pass searched 19 phrases, returned 38 distinct conversation matches and read 15 windows from 7 conversations, 7 truncated, with 11 unconsumed cursors. These counts overlap previous search work, not exhaustive account coverage. No private links, raw conversations or personal details; no training rights granted. Run `python datasets/chatgpt-context-summary/verify_research_directions_v3.py`.
