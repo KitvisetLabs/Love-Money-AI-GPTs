@@ -1,6 +1,6 @@
 {
   "owner": "Kanutsanan Pongpanna",
-  "round": "R102",
+  "round": "R103",
   "date": "2026-12-31 ICT",
   "scope": "Latest exact source snapshot; no account export or execution approval",
   "canonical_direction_snapshot": {
@@ -99,29 +99,29 @@
     }
   ],
   "latest_integration": {
-    "commit": "bffa72afe86424bc33247f21f9fb3e95b5381fef",
-    "path": "research/integration/cross_project_integration_r102.json",
-    "blob": "ea8f8a6d796c94e27ad4b6b8d89817adec3ad4d2",
+    "commit": "5975414027c02684c165da601c5d6b6312ae41ec",
+    "path": "research/integration/cross_project_integration_r103.json",
+    "blob": "f6f22267429aed6fbf9882959b05191fd44812d0",
     "source_pins": 41,
     "repos": 11
   },
   "model_registries": [
     {
       "repo": "KitvisetLabs/Kitviset-AI-App",
-      "commit": "5f509fdabbca250dd429f6520898aace6247d155",
+      "commit": "0bbea744839ffe0499c2b828e6f7b67b2c6c0146",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
-      "blob": "020db48b88b0c07f76821444b180cbb72fc23581"
+      "blob": "2c2ce9e7080e64ff26d075ff4be10580916b33bf"
     },
     {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "f6f7a33c828c818e8f8070eb1960d59328a4910a",
+      "commit": "0c4405a25d4db838fdbbfa28c31c8f8c33f5a024",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
-      "blob": "020db48b88b0c07f76821444b180cbb72fc23581"
+      "blob": "2c2ce9e7080e64ff26d075ff4be10580916b33bf"
     }
   ],
   "model_counts": {
-    "models": 310,
-    "full": 310,
+    "models": 313,
+    "full": 313,
     "abbreviated_held": 0,
     "code": 12,
     "actual_native": false
@@ -137,11 +137,11 @@
     "training_rights": false,
     "coverage_audit": {
       "repo": "KitvisetLabs/Love-Money-AI-GPTs",
-      "commit": "a7794f51076b531332eff84fa0b0b9d24c17c7e5",
-      "path": "datasets/chatgpt-context-summary/coverage-audit-r102.json",
-      "blob": "3b5274b389eec96a9fd7ea4ce08c77ea1275d44d",
+      "commit": "bd61ec284862200d484df77ff33f1264b2bec39a",
+      "path": "datasets/chatgpt-context-summary/coverage-audit-r103.json",
+      "blob": "90d1fcf9320d625f7beb24ef63331a1a1d066806",
       "new_records": 0,
-      "unconsumed_cursors": 2,
+      "unconsumed_cursors": 0,
       "legacy_unreconciled_cursor_tally": 14,
       "partial_queries": 1,
       "prior_truncated_context_held": true
@@ -150,58 +150,57 @@
   "next": [
     {
       "project": "SCM mandatory",
-      "research": "R103 mandatory: compare weighted/priority repairs with independently stipulated costs vs arbitrary choices; optical redundant independent anchors and outlier bounds; no actual sensing or source identity"
+      "research": "R104 mandatory: independent ranges on repair weights, minimizer sets and unresolved decisions; optical two-outlier/anchor alternatives and independent reference uncertainty, no actual sensing"
     },
     {
       "project": "KC/LM",
-      "research": "Independent peace measurements after abstract-only mixed results; distinct historical recipient receipt rather than repeated claim."
+      "research": "Independent site and event measures beyond duplicate district reporting; historical receipts/title/ration ledger."
     },
     {
       "project": "AW/PG",
-      "research": "Field fog vs humidifier, area and usable-water cost; DLD cash/opportunity denominator and distinct Pangola source."
+      "research": "Matched uptake recovery/cost and direct Pangola source; distinguish mixed cost and area weighting."
     },
     {
       "project": "UQ/Kit/LMH/AISU",
-      "research": "Global pause caps across segments, independent policy source/context, all-state rollback, endpoint linkage."
+      "research": "Checkpoint counters, protected challenge/replay, durable complete expectation scope and context observations."
     },
     {
       "project": "LKL/QGR",
-      "research": "T9 row108 exact CST comparison and doctrinal counts; pure math higher-order residual."
+      "research": "Next canonical T9 counts after CST contrast; new triad and exact numerical limits."
     },
     {
       "project": "Registry/dataset",
-      "research": "310 exact references, nine held; 2 current cursors and one partial. Only screened data; no raw."
+      "research": "313 exact refs; nine held; no current cursor, 1 partial and legacy14. Refine searches; screened-only."
     }
   ],
   "independent_readback": {
-    "round": "R102",
+    "round": "R103",
     "pins": 41,
     "repos": 11,
     "dataset_records": 60,
-    "registry_model_refs": 310,
-    "ci_success": 47,
-    "ci_total": 49,
+    "registry_model_refs": 313,
+    "ci_success": 50,
+    "ci_total": 51,
     "pending": [
-      52801640366,
-      52801399218
+      52803763440
     ],
-    "scope": "Independent exact 41/41 across 27 repo+commit, AW1891 and Lee acknowledgment correction; SCM two conflict cores and six repair candidates, affine anchors; TM3393 exact source; KC abstract mixed, all holds."
+    "scope": "Independent exact 41/41 across 28 repo+commit, AW1906 pass, SCM weighted costs and one-outlier fit toy, TM3401 exact primary, KC duplicate district rain no site measurement; all holds."
   },
   "instruction": "Start with current canonical project scope, latest integration and exact pins. Do not treat historical counts as current. Preserve owner trailer and evidence class; do not merge review PRs.",
   "root_exact_source_pin_readback": {
-    "round": "R102",
+    "round": "R103",
     "pins": 41,
     "repos": 11,
-    "actual_model_ci": 52801257699,
-    "actual_aw_ci": 52801505533,
-    "actual_aw_tests": 1891,
+    "actual_model_ci": 52803560675,
+    "actual_aw_ci": 52803737443,
+    "actual_aw_tests": 1906,
     "prior_central_ci": [
-      52800312608,
-      52800312606
+      52802067617,
+      52802067716
     ],
     "prior_handoff_ci": [
-      52800503946,
-      52800503891
+      52802238853,
+      52802238967
     ]
   },
   "repository_inventory": {
@@ -257,9 +256,9 @@
   },
   "model_intake_audit": {
     "repo": "KitvisetLabs/Kitviset-AI-App",
-    "commit": "5f509fdabbca250dd429f6520898aace6247d155",
-    "path": "docs/model-registry/r102-publisher-intake-audit.json",
-    "blob": "19e63bf990f4a486cc823087d9dd8c2286d80a8a",
+    "commit": "0bbea744839ffe0499c2b828e6f7b67b2c6c0146",
+    "path": "docs/model-registry/r103-publisher-intake-audit.json",
+    "blob": "4a76c468974ae56f3464d01d32fb76884a484e14",
     "held_this_pass": 9,
     "admitted": 3,
     "publisher_list_pages_visible": 5,
@@ -277,21 +276,21 @@
     "canonical_host": "KitvisetLabs/UQPU-GPU-Replacement-Research",
     "actual_synthetic_result": {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "1b31a2d99afa8bb9f1647b2ecc7e46484d3f0b0c",
-      "path": "benchmarks/results/scm-gate002-multiple-conflict-repairs-2026-12-31.json",
-      "blob": "4369eb9bd9eddb818dc33264c2ab45f0028163a7"
+      "commit": "0da2e8b9bae66ee0f2742db0fe0c8ad2b8212e76",
+      "path": "benchmarks/results/scm-gate002-stipulated-repair-cost-sensitivity-2026-12-31.json",
+      "blob": "1a3661f84c6e1f4871bf064aa010453088a73609"
     },
     "research_note": {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "f8dbe5861a263856e505b454b282738317636a70",
-      "path": "docs/SCM_GATE002_MULTIPLE_CONFLICT_REPAIRS_2026-12-31.md",
-      "blob": "58dc2e65e30fdefd7a8045894f983c374caef442"
+      "commit": "62ea72230c09b52f8d8985e71980d52844b7cee1",
+      "path": "docs/SCM_GATE002_STIPULATED_REPAIR_COST_SENSITIVITY_2026-12-31.md",
+      "blob": "d986396ad6bcd9c1a9142ee1ca78a22e25ad809b"
     },
     "qgr_crosswalk": {
       "repo": "KitvisetLabs/Quantum-Gravity-Research",
-      "commit": "4b797f58c8f9971d3b95b22d600c6d4ddbc61109",
-      "path": "research_tracks/QGR-008_G_PHASE12_SCM2_INDEPENDENT_AFFINE_TIME_REFERENCE_2026-12-30.md",
-      "blob": "835df339d941cb285e8d6ce5c6367c40584425b1"
+      "commit": "fa796605e7c0e7153b1433a50d72b268ea6bbfb8",
+      "path": "research_tracks/QGR-008_G_PHASE13_SCM2_REDUNDANT_AFFINE_ANCHOR_OUTLIER_2026-12-30.md",
+      "blob": "18665cd11c13caa72b57ec9ae0640246a23bc014"
     },
     "lkl_crosswalk": {
       "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
@@ -299,9 +298,9 @@
       "path": "RESEARCH_METHOD/GHOST_CAMERA_COMMUNICATION_RESEARCH_CROSSWALK_2026-12-30.md",
       "blob": "21fdedc64cb0717542088fd7e0ff19e6d6767acf"
     },
-    "evidence": "E0/E1 two minimal incompatible sets and six possible minimal repairs, none selected; independent affine anchors constrain candidate-dependent rescaling; no actual sensing/entity/source/communication.",
+    "evidence": "E0/E1 weighted repair selection conditional on stipulated costs, full null; only one omitted synthetic anchor fits assumed single-outlier model, no culprit/source/entity/sensing/communication.",
     "method": "Abhidhamma and Lokathibodi philosophical/textual basis, mathematical definitions, scientific/physical testing",
-    "next": "R103 mandatory: compare weighted/priority repairs with independently stipulated costs vs arbitrary choices; optical redundant independent anchors and outlier bounds; no actual sensing or source identity",
+    "next": "R104 mandatory: independent ranges on repair weights, minimizer sets and unresolved decisions; optical two-outlier/anchor alternatives and independent reference uncertainty, no actual sensing",
     "literature_matrix": {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
       "commit": "0a5c33b455c44489ee1edb8f80a112ee1ed425ab",
@@ -325,6 +324,20 @@
     "optics_extension": {
       "result": {
         "repo": "KitvisetLabs/Quantum-Gravity-Research",
+        "commit": "fa796605e7c0e7153b1433a50d72b268ea6bbfb8",
+        "path": "research_tracks/QGR-008_G_PHASE13_SCM2_REDUNDANT_AFFINE_ANCHOR_OUTLIER_2026-12-30.json",
+        "blob": "3e06372b1781675ac381db24ef3628217c011d41"
+      },
+      "script": {
+        "repo": "KitvisetLabs/Quantum-Gravity-Research",
+        "commit": "fa796605e7c0e7153b1433a50d72b268ea6bbfb8",
+        "path": "scripts/qgr008g_phase13_redundant_anchors.mjs",
+        "blob": "ae568696f72b6ceaffc1b89358294b6012094586"
+      }
+    },
+    "prior_optics_extension": {
+      "result": {
+        "repo": "KitvisetLabs/Quantum-Gravity-Research",
         "commit": "4b797f58c8f9971d3b95b22d600c6d4ddbc61109",
         "path": "research_tracks/QGR-008_G_PHASE12_SCM2_INDEPENDENT_AFFINE_TIME_REFERENCE_2026-12-30.json",
         "blob": "46ea8dd2fb347aa835970988e89f84837273eedc"
@@ -335,27 +348,13 @@
         "path": "scripts/qgr008g_phase12_affine_reference.mjs",
         "blob": "e7613cf840c25b5cdefe77997e691e8b5f9f749a"
       }
-    },
-    "prior_optics_extension": {
-      "result": {
-        "repo": "KitvisetLabs/Quantum-Gravity-Research",
-        "commit": "994720192fb0f052e43a632aead64a443490c2eb",
-        "path": "research_tracks/QGR-008_G_PHASE11_SCM2_CALIBRATED_TIME_VS_ARBITRARY_RESCALE_2026-12-30.json",
-        "blob": "d612ac3b16a757ff687ff0eec3aabeab66f22a0a"
-      },
-      "script": {
-        "repo": "KitvisetLabs/Quantum-Gravity-Research",
-        "commit": "994720192fb0f052e43a632aead64a443490c2eb",
-        "path": "scripts/qgr008g_phase11_time_rescale.mjs",
-        "blob": "a1a0282aea3460eae3149022295256999907ec50"
-      }
     }
   },
   "model_host_validation": {
     "repo": "KitvisetLabs/Kitviset-AI-App",
-    "commit": "85c3e43e7cc2b77d4216d710f18925bc2b47730e",
-    "path": "docs/model-registry/structural-validation-result-310-r102.json",
-    "blob": "81ffc13d6e028d5cf78341db3ad6ac032666e9f9"
+    "commit": "ed727bf241f57ac2beb56ba7229c68c45ce3001b",
+    "path": "docs/model-registry/structural-validation-result-313-r103.json",
+    "blob": "5bab5cb9142f181fc870443014cf53dd685acb86"
   },
   "lkl_count_correction": {
     "failed_run": 52793348270,
