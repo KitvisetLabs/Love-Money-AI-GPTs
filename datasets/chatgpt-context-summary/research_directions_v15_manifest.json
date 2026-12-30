@@ -1,0 +1,110 @@
+{
+  "dataset": "Screened ChatGPT research directions v15 supplement",
+  "created": "2026-12-30",
+  "owner": "Kanutsanan Pongpanna",
+  "records": 1,
+  "previous": [
+    {
+      "path": "chatgpt_available_context_dataset.jsonl",
+      "records": 12,
+      "commit": "dd2a8c86dd82e286abb2a62fe6082c2d08c6b604"
+    },
+    {
+      "path": "research_directions_v2.jsonl",
+      "records": 16,
+      "commit": "9bf6cb1ef61845c4d476bd5fa68e71964a47beb1"
+    },
+    {
+      "path": "research_directions_v3.jsonl",
+      "records": 8,
+      "commit": "4c19ee2a42d1252f307bdecbee8b92773f7ed5c1"
+    },
+    {
+      "path": "research_directions_v4.jsonl",
+      "records": 6,
+      "commit": "bded56b57df88297b3268151dab7f3b8dc565a35"
+    },
+    {
+      "path": "research_directions_v5.jsonl",
+      "records": 5,
+      "commit": "a45bdcc0c8f7d8c8449e521d285c931248e9582a"
+    },
+    {
+      "path": "research_directions_v6.jsonl",
+      "records": 3,
+      "commit": "d62bda5deb9131820091e694a81e2c64e0f94943"
+    },
+    {
+      "path": "research_directions_v7.jsonl",
+      "records": 2,
+      "commit": "185a9cbf9d8e6fc0a1d0ffa755bf947a95dbcea5"
+    },
+    {
+      "path": "research_directions_v8.jsonl",
+      "records": 1,
+      "commit": "3d44ca2f0fe66858f389f7ff4b9c2b73d24b0750"
+    },
+    {
+      "path": "research_directions_v9.jsonl",
+      "records": 1,
+      "commit": "8d63cdaba00aeefc3b2ab654c00d45a0db3d429f"
+    },
+    {
+      "path": "research_directions_v10.jsonl",
+      "records": 1,
+      "commit": "e5cbbc84ecaf8d868c1260325bf47b16bc2e0d76"
+    },
+    {
+      "path": "research_directions_v11.jsonl",
+      "records": 1,
+      "commit": "00f9bfc498b7daf8440d4304a98344e0611ad355"
+    },
+    {
+      "path": "research_directions_v12.jsonl",
+      "records": 1,
+      "commit": "21d7a6dc8db280e85780d7b1d407bf8f6d90a392"
+    },
+    {
+      "path": "research_directions_v13.jsonl",
+      "records": 1,
+      "commit": "84cc65569f6a1825c532890400f73a6d6f821def"
+    },
+    {
+      "path": "research_directions_v14.jsonl",
+      "records": 1,
+      "commit": "3de226c35d7fccbe6ca668eb4f4195a3e877e8dd"
+    }
+  ],
+  "combined_records": 60,
+  "coverage": {
+    "current_pass_search_calls": 6,
+    "continued_cursor_queries": 4,
+    "unique_conversations_returned": 29,
+    "partial_queries": 0,
+    "unconsumed_cursors": 17,
+    "read_windows_attempted": 1,
+    "read_windows_returned": 1,
+    "unique_conversations_read": 1,
+    "truncated_windows": 1,
+    "complete_account_export": false,
+    "description": "Six search calls; one truncated visible owner statement verified plus explicit direct site designation. Abstract staged network research only; specific site details remain in owner-authorized separate project register; no private links or raw content."
+  },
+  "publication_scope": "Owner approved screened research summaries only; no transcripts, private links, identifiers, allegations about actual individuals, personal finances or health.",
+  "rights": "No license assigned; no automatic training or redistribution permission. Existing code license unchanged.",
+  "fields": [
+    "record_id",
+    "date",
+    "topic",
+    "kind",
+    "language",
+    "summary",
+    "boundary",
+    "next",
+    "repo_tags",
+    "source_scope",
+    "publication",
+    "license",
+    "evidence_status"
+  ],
+  "verification": "datasets/chatgpt-context-summary/verify_research_directions_v15.py"
+}

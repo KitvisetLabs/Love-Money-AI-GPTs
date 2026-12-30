@@ -1,0 +1,53 @@
+{
+  "id": "LM-PEACE-PLACE-SCOPE-R73",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-30",
+  "evidence_class": "PUBLIC_ADMINISTRATIVE_SCOPE_AND_SYNTHETIC_SITE_TRANSFER",
+  "dataset_record": "CTX15-001",
+  "source": {
+    "creator": "กรมพัฒนาที่ดิน / RID historical irrigation table, 2564",
+    "url": "https://e-library.ldd.go.th/library/Ebook/bib10580.pdf#page=66",
+    "scope": "Appendix 2 listed irrigated area by district/subdistrict, not site-level supply or rights."
+  },
+  "public_source": {
+    "district_listed_rai": 9467,
+    "ban_du_listed_rai": 7241,
+    "si_sawang_listed_rai": 2226,
+    "conditional_ban_du_share": "7241/9467"
+  },
+  "cross_repo": {
+    "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+    "commit": "8f9084fab339891ad7bb8c94043a4fc9dc801608",
+    "path": "02-Design-and-Architecture/pre_feasibility/kc_ban_du_irrigation_administrative_scope_fixture.json"
+  },
+  "synthetic": {
+    "sites": [
+      {
+        "id": "A",
+        "public_admin_row": true,
+        "parcel_verified": false,
+        "independent_consent": false,
+        "expected": "hold"
+      },
+      {
+        "id": "B",
+        "public_admin_row": true,
+        "parcel_verified": true,
+        "independent_consent": false,
+        "expected": "hold"
+      },
+      {
+        "id": "C",
+        "public_admin_row": true,
+        "parcel_verified": true,
+        "independent_consent": true,
+        "expected": "comparative_review_only"
+      }
+    ],
+    "actual_site_rights": null,
+    "actual_construction_permission": null,
+    "actual_peace_effect": null
+  },
+  "boundary": "Invented localities for scope controls, no site comparison or selection in reality. Administrative irrigation share does not establish plot access or water entitlement. First project owner designation, site transfer, community consent and measured outcomes separate.",
+  "next": "Public-data pre-feasibility first; do not transfer site rights, affordability, water or peace outcome across venues."
+}
