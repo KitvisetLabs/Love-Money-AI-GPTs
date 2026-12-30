@@ -1,0 +1,44 @@
+{
+  "id": "LM-R110-AGGREGATE-SCOPE-RESIDUAL",
+  "owner": "Kanutsanan Pongpanna",
+  "historical": {
+    "creator": "DDbDP contributors",
+    "primary": "https://papyri.info/current/3481",
+    "second": "https://papyri.info/current/3482",
+    "rights": "DDbDP TEI CC BY3.0",
+    "reference": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/f254c8ee54962e2d693f878c2e5a20501462ae06/research/LM-HIST-REL-R187.md",
+    "conditional_arithmetic": [
+      1485,
+      3680
+    ],
+    "printed": [
+      1400,
+      3480
+    ],
+    "residuals": [
+      85,
+      200
+    ],
+    "actual_reconciled_balance": null
+  },
+  "water": {
+    "creator": "Campos et al.",
+    "primary": "https://doi.org/10.1038/s41545-025-00534-7",
+    "article_in_press": "https://www.nature.com/articles/s41545-025-00534-7_reference.pdf#page=1",
+    "rights": "Article in press CC BY4.0",
+    "reported_phases_h": [
+      12,
+      6
+    ],
+    "conditional_unassigned_h": 6,
+    "actual_energy": null
+  },
+  "scm": {
+    "creator": "KitvisetLabs QGR",
+    "reference": "https://github.com/KitvisetLabs/Quantum-Gravity-Research/blob/caf71c8207d2de407b28212d372dd8ab55585080/research_tracks/QGR-008_G_PHASE20_SCM2_PRIOR_ANCHOR_ERROR_PREDICTION_SENSITIVITY_2026-12-30.md",
+    "toy_prior_error_9_inconsistent": true,
+    "actual_source": null
+  },
+  "decision": "Unassigned residuals under hypothetical aggregation or constraints must not be silently assigned or treated as observed. Each scope retains independent provenance and uncertainty.",
+  "accepted_real_outcome": null
+}
