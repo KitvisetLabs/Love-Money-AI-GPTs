@@ -1,0 +1,251 @@
+{
+  "packet": "LM-HIST-REL-R188",
+  "input": "8515c3cf0ec3db1c88497d6d6429c75eb8f67efb",
+  "sources": [
+    {
+      "id": "correctedAccount",
+      "tm": 3483,
+      "creator": "DDbDP contributors; UPZ 1 92 (1927), earlier Paris or Leiden edition as listed",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3483.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3483.xml",
+      "blob": "ce069da317a0f8a400e20d92042c38469eb658ba",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3483"
+    },
+    {
+      "id": "cashLetter",
+      "tm": 3484,
+      "creator": "DDbDP contributors; UPZ 1 93 (1927), earlier Paris or Leiden edition as listed",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3484.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3484.xml",
+      "blob": "cda09269ab95db71066e8c6a43f240237d1cb94c",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3484"
+    },
+    {
+      "id": "documentaryAcknowledgments",
+      "tm": 3489,
+      "creator": "DDbDP contributors; UPZ 1 98 (1927), earlier Paris or Leiden edition as listed",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3489.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3489.xml",
+      "blob": "d903104482309d22adb0a6d85b6ab390a3f0e6fc",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3489"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "correctedAccount",
+      "tokens": [
+        "<num value=\"2180\">Βρπ</num>",
+        "<num value=\"1080\">Απ</num>",
+        "<num value=\"3680\">Γχπ</num>",
+        "<num value=\"1370\">Ατο</num>",
+        "<num value=\"2060\">Βξ</num>",
+        "<num value=\"2310\">Βτι</num>",
+        "<num value=\"1600\">Αχ</num>",
+        "<num value=\"1700\">Αψ</num>",
+        "<num value=\"1950\">Αϡν</num>",
+        "<num value=\"2410\">Βυι</num>"
+      ]
+    },
+    {
+      "source": "cashLetter",
+      "tokens": [
+        "<num value=\"8\">η</num> ἀργυρίου",
+        "<num value=\"4260\">Δσξ</num>",
+        "<num value=\"1000\">Α</num>",
+        "<num value=\"140\">ρμ</num>",
+        "<num value=\"5835\">Εωλε</num>",
+        "<num value=\"155\">ρνε</num>",
+        "<num value=\"3905\">Γϡε</num>",
+        "<num value=\"2235\">Βσλε</num>",
+        "<num value=\"3700\">Γψ</num>"
+      ]
+    },
+    {
+      "source": "documentaryAcknowledgments",
+      "tokens": [
+        "<num value=\"7600\">Ζχ</num>",
+        "<num value=\"1900\">Αϡ</num>",
+        "<num value=\"4200\">Δσ</num>",
+        "<num value=\"1200\">Ασ</num>",
+        "<num value=\"3000\">Γ</num>",
+        "<num value=\"1100\">Αρ</num>",
+        "τῶν μὴ δεδωκότων"
+      ],
+      "counts": {
+        "ἀπέχει.": 7
+      }
+    }
+  ],
+  "rows": [
+    {
+      "source": "correctedAccount",
+      "id": "UPZ 1 92",
+      "scope": "correctedAccount",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "cashLetter",
+      "id": "UPZ 1 93",
+      "scope": "cashLetter",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "documentaryAcknowledgments",
+      "id": "UPZ 1 98",
+      "scope": "documentaryAcknowledgments",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "correction": {
+      "new_components": [
+        2180,
+        600,
+        400,
+        500
+      ],
+      "old_first": 1080,
+      "subtotal": 3680,
+      "remainder": 1370,
+      "other_components": [
+        460,
+        1600,
+        250
+      ],
+      "other_subtotal": 2310,
+      "detail_components": [
+        250,
+        300,
+        160,
+        580,
+        80,
+        230
+      ],
+      "detail_printed": 1600,
+      "detail_next_printed": 1950,
+      "detail_final_printed": 2410,
+      "detail_residual": 100
+    },
+    "letter": {
+      "copper_equivalent_reported": 4260,
+      "silver_drachmas": 8,
+      "other_components": [
+        1000,
+        500,
+        380
+      ],
+      "conditional_source_basis": 6140,
+      "expenses": [
+        630,
+        1300,
+        3075,
+        70,
+        200,
+        200,
+        140,
+        100,
+        40,
+        80
+      ],
+      "printed_expenses": 5835,
+      "printed_remainder": 155,
+      "arithmetic_remainder": 305,
+      "unresolved": 150,
+      "other_subtotal": 3905,
+      "other_remainder": 2235,
+      "verso_components": [
+        3000,
+        400,
+        300
+      ]
+    },
+    "ack": {
+      "bundles": [
+        1000,
+        1000,
+        500,
+        1000,
+        1000,
+        1500,
+        1600
+      ],
+      "cash": [
+        250,
+        250,
+        125,
+        250,
+        250,
+        375,
+        400
+      ],
+      "bundle_sum": 7600,
+      "cash_sum": 1900,
+      "acknowledgments": 7,
+      "printed_initial": 4200,
+      "not_given": 1200,
+      "remaining": 3000,
+      "after_named": 1100,
+      "independent_receipt": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Inspect UPZ 98 further sections and seek independent dated receipt; distinguish acknowledgment, subtraction, scope and commodity."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Inspect UPZ 98 further sections and seek independent dated receipt; distinguish acknowledgment, subtraction, scope and commodity."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Inspect UPZ 98 further sections and seek independent dated receipt; distinguish acknowledgment, subtraction, scope and commodity."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Inspect UPZ 98 further sections and seek independent dated receipt; distinguish acknowledgment, subtraction, scope and commodity."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Inspect UPZ 98 further sections and seek independent dated receipt; distinguish acknowledgment, subtraction, scope and commodity."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Inspect UPZ 98 further sections and seek independent dated receipt; distinguish acknowledgment, subtraction, scope and commodity."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Inspect UPZ 98 further sections and seek independent dated receipt; distinguish acknowledgment, subtraction, scope and commodity."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Inspect UPZ 98 further sections and seek independent dated receipt; distinguish acknowledgment, subtraction, scope and commodity."
+    }
+  ],
+  "limits": [
+    "No independent transaction-level receipt, full settlement or verified market rate inferred; explicit acknowledgments within one register are documentary evidence not independent external witness.",
+    "LM-028 event-specific conditional arithmetic; LM-029 symbolic owner model not empirical financial or spiritual authority."
+  ]
+}

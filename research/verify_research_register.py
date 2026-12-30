@@ -4682,6 +4682,37 @@ def verify_r187():
     assert sum(e["listed_components"])==e["conditional_sum"]==3680 and e["conditional_sum"]-e["printed_total"]==e["difference"]==200 and e["actual_whole_balance"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R187: dated receipt roles, subtotal agreement and discrepancy, whole balance unknown.")
+def verify_r188():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R188.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a,b,c=(m[k] for k in ("correction","letter","ack"))
+    assert sum(a["new_components"])==a["subtotal"]==3680 and a["old_first"]!=a["new_components"][0] and sum(a["other_components"])==a["other_subtotal"]==2310
+    assert sum(a["detail_components"])==a["detail_printed"]==1600 and a["detail_printed"]+250+a["detail_residual"]==a["detail_next_printed"]==1950 and a["detail_next_printed"]+460==a["detail_final_printed"]==2410
+    assert b["copper_equivalent_reported"]+sum(b["other_components"])==b["conditional_source_basis"]==6140 and b["silver_drachmas"]==8 and sum(b["expenses"])==b["printed_expenses"]==5835
+    assert b["conditional_source_basis"]-b["printed_expenses"]==b["arithmetic_remainder"]==305 and b["arithmetic_remainder"]-b["printed_remainder"]==b["unresolved"]==150 and b["other_subtotal"]+b["other_remainder"]==6140 and sum(b["verso_components"])==3700
+    assert sum(c["bundles"])==c["bundle_sum"]==7600 and sum(c["cash"])==c["cash_sum"]==1900 and all(F(a,4)==b for a,b in zip(c["bundles"],c["cash"])) and len(c["cash"])==c["acknowledgments"]==7
+    assert c["printed_initial"]-c["not_given"]==c["remaining"]==3000 and c["remaining"]-c["cash_sum"]==c["after_named"]==1100 and c["independent_receipt"] is None
+    assert len(p["lane_status"])==8 and all(r["actual_independent_settlement"] is None for r in p["rows"])
+    print("R188: correction and residuals; seven acknowledgments within one register")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -4868,3 +4899,4 @@ if __name__=="__main__":
     verify_r185()
     verify_r186()
     verify_r187()
+    verify_r188()

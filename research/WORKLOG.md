@@ -194,3 +194,5 @@ undefined
 - [R186 loan collection and contingent refund](LM-HIST-REL-R186.md): valuation3½ twice not7; separate1000 cow and goose, no matched receipt.
 
 - [R187 documentary cash and scoped subtotals](LM-HIST-REL-R187.md): 3000−1400=1600 vs3100, 2800 matched conditional, 1485/1400 and3680/3480 discrepancies.
+
+- [R188 corrected accounts and seven acknowledgments](LM-HIST-REL-R188.md): UPZ92/93/98 exact evidence; residuals100/150 retained, acknowledged 1900 within one register, independent endpoint unknown.
