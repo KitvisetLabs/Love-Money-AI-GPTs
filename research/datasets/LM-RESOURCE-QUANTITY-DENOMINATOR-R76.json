@@ -1,0 +1,55 @@
+{
+  "id": "LM-RESOURCE-QUANTITY-DENOMINATOR-R76",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-30",
+  "evidence_class": "SOURCE_SPECIFIC_DENOMINATOR_AND_SYNTHETIC_EVENT_TYPING",
+  "source": {
+    "creator": "Ashraf Khalifa, Nujud Badawi, Rahaf Mohammed Mustafa Bedaiwi, Hairul Islam Mohamed Ibrahim (2026)",
+    "doi": "https://doi.org/10.3390/polym18232948",
+    "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+    "commit": "34e7fa9e6caa98fbeb44f7a9d078f34be22bb655",
+    "path": "docs/aw_m03di_khalifa_two_batch_denominator.json"
+  },
+  "historical_reference": {
+    "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+    "commit": "87d007d2db6b253191b4e0b286a0f192cba0c475",
+    "path": "research/LM-HIST-REL-R153.md",
+    "scope": "Historical grain/lentil accounting quantity and route; separate from modern physical resource."
+  },
+  "synthetic": [
+    {
+      "id": "repeated_summary",
+      "rows": [
+        {
+          "event": "summary",
+          "amount": 2.05
+        },
+        {
+          "event": "summary_repeat",
+          "amount": 2.05
+        }
+      ],
+      "naive_sum": 4.1,
+      "typed_amount": 2.05
+    },
+    {
+      "id": "independent_batches",
+      "rows": [
+        {
+          "event": "batch_A",
+          "amount": 1
+        },
+        {
+          "event": "batch_B",
+          "amount": 1.05
+        }
+      ],
+      "typed_amount": 2.05
+    }
+  ],
+  "actual_batch_measured": null,
+  "actual_recovery": null,
+  "actual_transaction_authority": null,
+  "scope": "Declared cumulative reported amount is not a duplicate batch. Hypothetical event controls only. Source denominators, commodity, rights, and actual delivery remain distinct.",
+  "next": "Use primary paired batch results/source document before accepting denominators; no financial or potable authority."
+}
