@@ -1,0 +1,23 @@
+{
+  "id": "R118_SCREENED_COVERAGE_AUDIT",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-31",
+  "combined_records": 60,
+  "releases": 15,
+  "previous_dataset_commit": "7fe0152bd970b76c473cb4331e45caff28aff06a",
+  "search_calls": 4,
+  "continued_cursor_queries": 2,
+  "retried_partial_queries": 0,
+  "unique_conversations_returned": 14,
+  "unconsumed_cursors": 2,
+  "legacy_unreconciled_cursor_tally": 14,
+  "partial_queries": 1,
+  "complete_account_export": false,
+  "new_records": 0,
+  "read_windows_attempted": 1,
+  "prior_truncated_context_held": true,
+  "decision": "Two previous cursors continued, one returned partial, one yields next cursor; new agricultural query yields another cursor. Literary/agricultural user window truncated and includes unchecked technical claims; hold all raw text. Existing research directions retained; no new screened record.",
+  "publication": "screened research only",
+  "next": "Continue two exact returned cursors, retry partial same query and preserve incomplete account coverage.",
+  "prior_exact_partial_query_held": true
+}
