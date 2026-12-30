@@ -37,7 +37,7 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 - [R53 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R53.md) — 24 exact source pins and distinct evidence boundaries.
 - [R52 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R52.md) — 24 exact sources and direct corrected evidence.
 - [R52 comparative historical charter scope](research/LM-CHARTER-LEGITIMACY-R52.md) — CTX8-001, normative and receipt distinction.
-- [Current machine-readable handoff](CURRENT_RESEARCH_HANDOFF.json) — exact current R71 integration, model registry and screened dataset references; historical snapshot separately.
+- [Current machine-readable handoff](CURRENT_RESEARCH_HANDOFF.json) — exact current R72 integration, model registry and screened dataset references; historical snapshot separately.
 - [R51 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R51.md) — 24 exact pins and current research scope.
 - [Screened research dataset v8](datasets/chatgpt-context-summary/README.md) — 53 cumulative concepts, no full export.
 - [R51 trust gap uncertainty](research/LM-INSTITUTIONAL-TRUST-ROUNDING-R51.md) — matched countries, conditional display rounding, no causal claims.
@@ -53,7 +53,7 @@ Third-party code, datasets, model weights, images, fonts, quotations, dependenci
 
 - [Public source-linked lexical retrieval benchmark R45](research/model-evaluation/RETRIEVAL_SCOPE_BASELINE_R45.md) — 8 source records, 12 fixed checks; compare actual retrieval models only after rights and runtime gates.
 
-- **[Current cross-project handoff for people and AI agents](CURRENT_RESEARCH_HANDOFF_2026-12-30.md)** — 11 verified directions, current model registry, screened dataset, [R71 cross-project evidence](research/integration/CROSS_PROJECT_INTEGRATION_R71.md) and reproducible next task. Earlier R02/R03 links below are historical.
+- **[Current cross-project handoff for people and AI agents](CURRENT_RESEARCH_HANDOFF_2026-12-30.md)** — 11 verified directions, current model registry, screened dataset, [R72 cross-project evidence](research/integration/CROSS_PROJECT_INTEGRATION_R72.md) and reproducible next task. Earlier R02/R03 links below are historical.
 
 - [Owner scope audit and research readiness](research/OWNER_SCOPE_AND_READINESS.md): read first, with original source locators and historical R02 baseline.
 
@@ -254,4 +254,5 @@ Independent verification 24/24; all source CI green after pending resolution.
 - [Applied CTX2-007](research/datasets/LM-PEACE-PARTICIPATION-DENOMINATOR-SCOPE-R72.json) — [Sieverding, Addam & Al Farran](https://doi.org/10.1371/journal.pone.0336198), [KC exact companion](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/904e5b40aa9a02750acf05ce9b646060249ea8ad/02-Design-and-Architecture/pre_feasibility/kc_community_center_final_denominator_fixture.json); public source distinct denominators and synthetic venue comparison, no actual efficacy. [Reproduce](research/verify_peace_participation_denominator_r72.py).
 
 ## R72 evidence map
+Independent 26/26, owner-designated site crosswalk; KC site verification green, LKL site CI pending at snapshot.
 [11 repositories](research/integration/CROSS_PROJECT_INTEGRATION_R72.md) · [ledger](research/integration/cross_project_integration_r72.json) · model207, screened59/14, AW489/1453 actual tests · owner site 26 pins total.
