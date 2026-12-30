@@ -466,3 +466,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R191 order, damaged parallel, and reported compliance/breach](LM-HIST-REL-R191.md): UPZ106–108 seven stages and actual transmission; petitioner reports bilingual posting and later breach, independent outcomes unknown.
 
 - [R192 fiscal receipt rule and administrative scope](LM-HIST-REL-R192.md): UPZ110–112, conditional fiscal day360 and sanctions; documented receipt requirement not actual receipt.
+
+- [R193 actual royal-bank deposit versus valuation](LM-HIST-REL-R193.md): UPZ114 I exact receipt, 2 talents4426dr4ob, no full settlement; separate UPZ115/116.
