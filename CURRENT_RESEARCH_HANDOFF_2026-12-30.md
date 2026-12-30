@@ -1,3 +1,7 @@
+## R118 independent cold-start verification
+
+42/42 exact source blobs across 11 repositories, 27 unique repo+commit; 48/49 source workflows green, UQ 52829176072 pending at independent check. Fresh owner inventory confirms 11 public, unarchived, push-enabled repositories. [AW host actual](https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/actions/runs/52829310815) 2131 pass, [SCM CPU](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/actions/runs/52829176011) synthetic only, [registry CI](https://github.com/KitvisetLabs/Kitviset-AI-App/actions/runs/52829034800) 354 unique refs,60 screened unchanged. Direct historical loan receipt but no repayment; energy scope no actual paid cost. No entity detection, native inference, site or financial authorization.
+
 ## Current research R118 (2026-12-31 ICT)
 
 [Machine-readable handoff](CURRENT_RESEARCH_HANDOFF.json) · [R118 integration](research/integration/CROSS_PROJECT_INTEGRATION_R118.md) · [exact ledger](research/integration/cross_project_integration_r118.json). UPZ125 acknowledged principal not repayment, Pangola historical field/dryer energy boundaries, Indonesian TEC PDF evidence checks, mandatory SCM partial multiplicity, KC inventory manual not actual site stock, 354 model references and 60 screened records. 42 exact source pins across 11 projects; 2131 AW host tests; four open PRs. No entity/communication, actual site clearance, native device or funds authority. Research-owner: Kanutsanan Pongpanna.
