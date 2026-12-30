@@ -2613,6 +2613,34 @@ def verify_r119():
     assert not d["transcription_available"] and d["amount"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R119: loan promise, all-obligation release, partial share and unavailable transcription.")
+def verify_r120():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R120.json").read_text(encoding="utf-8")); m=p["model"]; a=m["deacon"]; b=m["soldier"]; c=m["taxjoint"]; d=m["taxsplit"]; e=m["wheatprice"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert a["nomismata"]*a["deduct_per_coin_keratia"]==a["deduct_total_keratia"]==10 and a["months"]==2 and a["interest_stated_zero"] and a["private_need_stated"] and a["actual_repayment"] is None and a["keratia_conversion"] is None
+    assert b["denarii"]==100 and b["amount_unclear_characters"] and b["repayment_on_demand"] and b["actual_repayment"] is None
+    assert [c["drachmas"],c["obols"],c["chalcous"]]==[9,4,3] and c["obol_expansion_low"] and c["split_unknown"] and c["conversion"] is None
+    assert sum(d["per_person_drachmas"])==d["conditional_total_drachmas"]==4 and sum(d["per_person_obols"])==d["conditional_total_obols"]==4 and d["conversion"] is None
+    assert e["amount"] is None and e["price_per_quantity"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R120: weight deduction, party role, on-demand loan and joint vs split tax.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -2731,3 +2759,4 @@ if __name__=="__main__":
     verify_r116()
     verify_r117()
     verify_r119()
+    verify_r120()

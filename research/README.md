@@ -320,3 +320,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R118 cold-start grain-event typing](LM-HIST-REL-R118.md) — one source-annotated and five synthetic controls; [current all-project handoff](../CURRENT_RESEARCH_HANDOFF_2026-12-30.md).
 
 - [R119 Loan promise, release scope, missing source](LM-HIST-REL-R119.md): documentary amount and authorization scope.
+
+- [R120 Religious title, weighted loan and tax scope](LM-HIST-REL-R120.md): explicit documentary roles and same-unit arithmetic.

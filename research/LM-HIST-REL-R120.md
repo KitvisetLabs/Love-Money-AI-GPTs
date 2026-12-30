@@ -1,0 +1,16 @@
+# LM-HIST-REL-R120: Religious role, weighted loan and joint tax scope
+Research owner Kanutsanan Pongpanna. New dated primary document cases, no private transcript source and no modern financial advice.
+
+- DDbDP contributors; P.Cair. Masp. 2 67162 (1913): [TM 18918, pinned TEI](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/18/18918.xml), blob `e73f746644562ea6748b0361db1d98d70db95670`; DDbDP TEI CC BY 3.0; original analysis.
+- DDbDP contributors; P.Mich. 7 445 (1947), ZPE 206 (2018), C.Lat.Text.Pap. 2 (2025): [TM 69890, pinned TEI](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/69/69890.xml), blob `f9e31c5c77cb6b5dc594abe9f999545d0c1cfdeb`; DDbDP TEI CC BY 3.0; original analysis.
+- DDbDP contributors; O.Kellis 10 (2004): [TM 74534, pinned TEI](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/74/74534.xml), blob `7952f5ff528918269c1513006b82cd9364cfec56`; DDbDP TEI CC BY 3.0; original analysis.
+- DDbDP contributors; O.Kellis 14 (2004): [TM 74538, pinned TEI](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/74/74538.xml), blob `253177bc68bee31c5742fb862e2a5953d41e37ad`; DDbDP TEI CC BY 3.0; original analysis.
+- DDbDP contributors; O.Ont.Mus. 2 140 (1976): [TM 75159, pinned TEI](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/75/75159.xml), blob `e3fbf413a43222690e5a15805f0a8ae14f51001f`; DDbDP TEI CC BY 3.0; original analysis.
+
+- P.Cair. Masp. 2 67162, recto 7–25: deacon of martyr's holy house acknowledges private necessary loan from landowner. Two gold nomismata each less five keratia, stated aggregate two less ten, measured by public weight. The deduction arithmetic 2×5=10 is explicit; no modern coin conversion. Two months, explicitly without interest, and conditional security clause are terms not actual repayment. Deacon title does not prove institution borrower, piety or spiritual efficacy.
+- TM69890, Latin pinned current edition ll.6–11: 100 denarii (number partly unclear), repayment on request, recipient/procurator/heirs, several witness hands. Earlier translated versions can differ, so retain actual pinned edition and no salary-date, interest or real settlement assumption absent this read. Soldier role in loan is not army institutional debtor.
+- O.Kellis 10, ll.1–6: joint tax notation current/past year and 9 drachmas + 4 obols (low-certainty expansion) + 3 chalkoi, with collector acknowledgment. Keep separate typed units and uncertain numeral/expansion, no per-person allocation or exchange rate.
+- O.Kellis 14, ll.1–7: two people each listed 2 drachmas and 2 obols. Conditional same-account nominal total 4 drachmas +4 obols; evidence differs from joint unallocated O.Kellis 10. Not assumed same event/date or merged balance.
+- O.Ont.Mus. 2 140, ll.2–4: wheat price category, amount lost. Commodity label not price per quantity.
+
+LM-028 event-specific model distinguishes weighted deduction, time, units and actor capacity. LM-029 conceptual only; no financial/spiritual causal proof. No personal ranking, eight lane handoff and source gaps in JSON, raw LM027 retrieval remains held. Run `python3 research/verify_research_register.py`.
