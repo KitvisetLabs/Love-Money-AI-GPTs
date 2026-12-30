@@ -95,3 +95,7 @@ The owner confirmed publication of screened research summaries only. [16 new rec
 ## R68 — screened coverage and typed provenance handoff
 - [Coverage audit](coverage-audit-r68.json) — six calls, three continuations,25 distinct conversations,15 cursor backlog; 59/14 unchanged.
 - [Applied CTX2-013](../../research/datasets/LM-PROVENANCE-ENTITY-ACTIVITY-SCOPE-R68.json) — W3C [PROV-DM §2.1](https://www.w3.org/TR/prov-dm/); toy distinct source/output entity, activity and agent attribution; no actual authority. [Reproduce](../../research/verify_provenance_entity_activity_r68.py).
+
+## R69 — screened coverage and measurement uncertainty scope
+- [Coverage audit](coverage-audit-r69.json) — six calls,22 distinct conversations,17 outstanding; unchanged59/14.
+- [Applied CTX2-010](../../research/datasets/LM-UNCERTAINTY-COVARIANCE-SCOPE-R69.json) — NIST [TN1297 covariance and coverage](https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-c-nist-technical-communications-program), synthetic correlated components widen/narrow scope, no actual measurement. [Reproduce](../../research/verify_uncertainty_covariance_scope_r69.py).

@@ -1,0 +1,45 @@
+{
+  "id": "LM-UNCERTAINTY-COVARIANCE-SCOPE-R69",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-30",
+  "evidence_class": "PUBLIC_MEASUREMENT_METHOD_AND_SYNTHETIC_SCOPE",
+  "dataset_record": "CTX2-010",
+  "dataset_commit": "9bf6cb1ef61845c4d476bd5fa68e71964a47beb1",
+  "source": {
+    "creator": "Barry N. Taylor and Chris E. Kuyatt, NIST Technical Note1297",
+    "title": "Guidelines for Evaluating and Expressing the Uncertainty of NIST Measurement Results",
+    "url": "https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-c-nist-technical-communications-program",
+    "locator": "Appendix C combined standard uncertainty and covariance; [expanded uncertainty](https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-6-expanded-uncertainty)",
+    "rights": "Official NIST method reference; original arithmetic, no source data."
+  },
+  "synthetic": {
+    "uA": 3,
+    "uB": 4,
+    "coverage_factor": 2,
+    "rows": [
+      {
+        "rho": -1,
+        "variance": 1,
+        "combined_u": 1,
+        "expanded_u": 2
+      },
+      {
+        "rho": 0,
+        "variance": 25,
+        "combined_u": 5,
+        "expanded_u": 10
+      },
+      {
+        "rho": 1,
+        "variance": 49,
+        "combined_u": 7,
+        "expanded_u": 14
+      }
+    ],
+    "actual_correlation": null,
+    "actual_measured_uncertainty": null,
+    "actual_coverage_probability": null
+  },
+  "boundary": "Fictional components for sum with unit sensitivities; covariance changes combined uncertainty. k=2 alone does not prove 95% coverage. No actual machine or empirical uncertainty, no permission or authority.",
+  "next": "For each source specify endpoint and unit, paired observations, type of reported spread, covariance and coverage assumptions before comparing evidence."
+}

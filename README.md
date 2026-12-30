@@ -219,3 +219,7 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 
 ## R68 evidence map
 [11 repositories](research/integration/CROSS_PROJECT_INTEGRATION_R68.md) · [ledger](research/integration/cross_project_integration_r68.json) · model173, screened59/14, AW469/1393 actual tests.
+
+## R69 — screened coverage and measurement uncertainty scope
+- [Coverage audit](datasets/chatgpt-context-summary/coverage-audit-r69.json) — six calls,22 distinct conversations,17 outstanding; unchanged59/14.
+- [Applied CTX2-010](research/datasets/LM-UNCERTAINTY-COVARIANCE-SCOPE-R69.json) — NIST [TN1297 covariance and coverage](https://www.nist.gov/pml/nist-technical-note-1297/nist-tn-1297-appendix-c-nist-technical-communications-program), synthetic correlated components widen/narrow scope, no actual measurement. [Reproduce](research/verify_uncertainty_covariance_scope_r69.py).
