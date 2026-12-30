@@ -378,3 +378,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R147 fractional monthly wine accounting](LM-HIST-REL-R147.md): exact fractional subtotal, restored monetary consistency, residual +1½ not emended.
 
 - [R148 new-vine tax and fiscal scope](LM-HIST-REL-R148.md): exact one-sixth conditional, fractional residual and damaged components retained.
+
+- [R149 property and assent scope](LM-HIST-REL-R149.md): conditional area400 and 16 visible assent lines, no actual authorization.

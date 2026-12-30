@@ -3506,6 +3506,34 @@ def verify_r148():
     assert m["breweryNotice"]["actual_remedy"] is None and m["workshopInstruction"]["actual_access"] is None and m["oathLetter"]["actual_adjudication"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R148: conditional new vine tax fraction and damaged fiscal total scope.")
+def verify_r149():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R149.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["propertyNotice"]; b=m["assentFragments"]
+    assert a["length_cubits"]*a["width_cubits_unclear"]==a["conditional_rectangular_area_square_cubits"]==400 and a["actual_area"] is None and a["actual_sale"] is None
+    assert b["fragment_A_assent_rows"]+b["fragment_C_assent_rows"]==b["visible_assent_rows"]==16 and b["fragment_B_names_without_surviving_assent"]==5 and b["unique_people"] is None and b["actual_authorization"] is None
+    assert m["taxFragment"]["adjacent_untyped_22"]==22 and F(m["taxFragment"]["quarter_fragment"])==1194+F(1,4) and m["taxFragment"]["complete_total"] is None and m["taxFragment"]["actual_payment"] is None
+    assert m["claimReferral"]["actual_adjudication"] is None and m["cropRiskComplaint"]["actual_loss"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R149: conditional area and visible assent line scope, no completed authorization.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -3653,3 +3681,4 @@ if __name__=="__main__":
     verify_r146()
     verify_r147()
     verify_r148()
+    verify_r149()
