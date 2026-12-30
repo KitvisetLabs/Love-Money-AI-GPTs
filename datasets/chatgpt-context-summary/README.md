@@ -75,3 +75,7 @@ The owner confirmed publication of screened research summaries only. [16 new rec
 ## R63 — screened coverage and charitable-reserve distinction
 - [Coverage audit](coverage-audit-r63.json) — six searches, five distinct conversations, 26 remaining cursors; no new record, dataset still 59/14, no account-wide export.
 - [Applied CTX5-003: restricted vs free reserves](../../research/datasets/LM-CHARITABLE-RESERVES-SCOPE-R63.json) — Charity Commission (England/Wales), [CC19 §3.1](https://www.gov.uk/government/publications/charity-reserves-building-resilience-cc19/charities-and-reserves), synthetic total100/free20; no actual funds or legal advice. [Reproduce](../../research/verify_charitable_reserves_scope_r63.py).
+
+## R64 — screened coverage and cooperative governance scope
+- [Coverage audit](coverage-audit-r64.json) — seven searches, 21 distinct conversations, 24 remaining cursors; 59/14 unchanged, not complete export.
+- [Applied CTX4-002](../../research/datasets/LM-COOPERATIVE-VOTE-TRANSACTION-SCOPE-R64.json) — ILO [R193](https://www.ilo.org/resource/other/r193-promotion-cooperatives-recommendation-2002) and ICA [1995 principles](https://www.ica.coop/sites/default/files/2021-11/ICA%20Guidance%20Notes%20EN.pdf#page=2) distinguish member votes, capital and patronage; hypothetical allocations differ, no actual fund or legal/financial advice. [Reproduce](../../research/verify_cooperative_vote_transaction_r64.py).
