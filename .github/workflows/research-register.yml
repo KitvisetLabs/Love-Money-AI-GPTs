@@ -88,3 +88,4 @@ jobs:
       - run: python research/integration/verify_cross_project_integration_r51.py
       - run: python research/verify_charter_legitimacy_r52.py
       - run: python research/integration/verify_cross_project_integration_r52.py
+      - run: python research/integration/verify_current_handoff.py
