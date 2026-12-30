@@ -1,0 +1,3 @@
+# R89 scope application
+
+Research-owner: Kanutsanan Pongpanna. [DDbDP TM3300](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3300.xml), CC BY 3.0: accepted promise is not payment. [Kanooni and Kohan 2024](https://doi.org/10.1038/s41598-024-70637-7), CC BY-NC-ND 4.0: collected water is not acceptance for intended use. Original synthetic contrast only, no re-use of article illustrations or user chat. [Fixture](LM-INTERMEDIATE-AGREEMENT-OUTCOME-R89.json), [screened coverage audit](../../datasets/chatgpt-context-summary/coverage-audit-r89.json). No current cash, water, or authority claim. Next independent endpoint verification.

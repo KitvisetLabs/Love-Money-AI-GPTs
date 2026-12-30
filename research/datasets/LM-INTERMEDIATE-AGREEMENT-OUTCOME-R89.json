@@ -1,0 +1,44 @@
+{
+  "id": "LM-INTERMEDIATE-AGREEMENT-OUTCOME-R89",
+  "owner": "Kanutsanan Pongpanna",
+  "classification": "original synthetic comparator and historical scope, no private conversation",
+  "sources": [
+    {
+      "creator": "DDbDP contributors, P.Enteux.25 (1931)",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3300.xml",
+      "license": "CC BY 3.0",
+      "blob": "06c7fc6db7d4d13f064cc7e3e328de527c19f1dd"
+    },
+    {
+      "creator": "Amin Kanooni and Mohammad Reza Kohan (2024)",
+      "url": "https://doi.org/10.1038/s41598-024-70637-7",
+      "license": "CC BY-NC-ND 4.0; selected facts only"
+    }
+  ],
+  "comparators": [
+    {
+      "case": "historical_report",
+      "intermediate_agreement_reported": true,
+      "actual_payment": null
+    },
+    {
+      "case": "synthetic_capture",
+      "collection_reported": true,
+      "qualified_water": null
+    },
+    {
+      "case": "synthetic_control",
+      "intermediate_agreement_reported": true,
+      "independent_receipt": true,
+      "actual_payment": "documented in invented fixture only"
+    },
+    {
+      "case": "synthetic_quality",
+      "collection_reported": true,
+      "independent_quality_assessment": false,
+      "qualified_water": null
+    }
+  ],
+  "rule": "Reported intermediate outcome cannot populate a different endpoint. Only matching independent source scope may change that endpoint; null is unknown, not zero.",
+  "next": "Create held-out independent-payment and water-quality comparators; separate permission and outcome."
+}
