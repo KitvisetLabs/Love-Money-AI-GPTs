@@ -119,3 +119,4 @@ jobs:
       - run: python research/verify_cooperative_vote_transaction_r64.py
       - run: python research/integration/verify_cross_project_integration_r64.py
       - run: python research/verify_event_confounding_strata_r65.py
+      - run: python research/integration/verify_cross_project_integration_r65.py
