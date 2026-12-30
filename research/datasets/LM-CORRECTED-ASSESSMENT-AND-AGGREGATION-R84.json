@@ -1,0 +1,38 @@
+{
+  "id": "LM-CORRECTED-ASSESSMENT-AND-AGGREGATION-R84",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-30",
+  "evidence_class": "PRIMARY_HISTORICAL_AND_SYNTHETIC_DENOMINATOR",
+  "sources": [
+    {
+      "creator": "DDbDP contributors TM3271",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3271.xml",
+      "scope": "Corrected assessment, different metal currencies not same exchange unit",
+      "license": "CC BY 3.0"
+    },
+    {
+      "creator": "Saney Kunna, Sukhum Sukasame, Sukanya Kamphayae (DLD 2006 historical 2004 survey)",
+      "url": "https://nutrition.dld.go.th/images/research/research2549/R4919.pdf#page=5",
+      "scope": "Distinct groups/mean product vs product of means; rights unconfirmed, numerical facts only"
+    }
+  ],
+  "synthetic": {
+    "items": [
+      {
+        "quantity": 4,
+        "rate": 1
+      },
+      {
+        "quantity": 2,
+        "rate": 3
+      }
+    ],
+    "mean_of_products": 5,
+    "product_of_means": 6,
+    "actual_matched_unit": null
+  },
+  "actual_payment": null,
+  "actual_authority": null,
+  "actual_safety": null,
+  "scope": "Invented amounts; numerical arithmetic is not observed cash or economic equivalence."
+}
