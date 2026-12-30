@@ -168,3 +168,5 @@ undefined
 - [R173 access, survey and compensation](LM-HIST-REL-R173.md): typed historical claims not actual grants.
 
 - [R174 valuation, receipt claim and partial return](LM-HIST-REL-R174.md): historical claimed endpoints, no independent settlement.
+
+- [R175 temple documentary roles and alternative remedy](LM-HIST-REL-R175.md): 30 drachma valuation/alternative return, not 60 or payment; annotated referral not adjudication.

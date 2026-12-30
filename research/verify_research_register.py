@@ -4300,6 +4300,36 @@ def verify_r174():
     assert m["witnessRequest"]["requested_valuation_missing"] and m["witnessRequest"]["actual_award"] is None and m["damagedReferral"]["response_damaged"] and m["damagedReferral"]["actual_award"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R174: historic petition valuation, claimed receipt and partial return scope.")
+def verify_r175():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R175.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["value30"]; b=m["referral"]; c=m["isisTemple"]; d=m["houseDocument"]
+    assert a["claimed_item_value_drachmas"]==a["alternative_cash_requested"]==30 and a["mentions"]*30==a["naive_sum"]==60 and a["alternative_not_additive"]
+    assert a["mediation_then_judges"] and all(a[k] is None for k in ("actual_return","actual_cash","actual_award"))
+    assert b["handover_reported"] and b["referral_annotation_present"] and b["actual_inquiry_result"] is None
+    assert c["temple_role_reported"] and c["event_year"]==6 and c["verso_year"]==5 and c["matched_chronology"] is None and c["actual_temple_title"] is None
+    assert d["document_production_requested"] and d["actual_document"] is None and d["actual_title"] is None
+    assert m["templeRefuge"]["investigation_conditional"] and m["templeRefuge"]["actual_award"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R175: temple/house documentary scope, alternative 30 not 60, referral not adjudication.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -4473,3 +4503,4 @@ if __name__=="__main__":
     verify_r172()
     verify_r173()
     verify_r174()
+    verify_r175()
