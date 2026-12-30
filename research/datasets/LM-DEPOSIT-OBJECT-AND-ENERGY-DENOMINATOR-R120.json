@@ -1,0 +1,37 @@
+{
+  "id": "LM-R120-DEPOSIT-OBJECT-AND-ENERGY-DENOMINATOR",
+  "owner": "Kanutsanan Pongpanna",
+  "historical": {
+    "creator": "DDbDP contributors",
+    "primary": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3544.xml",
+    "reference": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/fe9a8a9e942028f8b4877afee7c558891a92b954/research/LM-HIST-REL-R197.md",
+    "rights": "DDbDP TEI CC BY3.0",
+    "document_deposited": true,
+    "contract_amount_drachmas": 250,
+    "contract_duration_years": 3,
+    "actual_cash_deposit": null,
+    "actual_installment": null
+  },
+  "agriculture": {
+    "creator": "Chia-Sheng Chen et al. (2024)",
+    "primary": "https://doi.org/10.6991/JTLR.202409_57(3).0008",
+    "reference": "https://github.com/KitvisetLabs/Pangola-Grass/blob/f73b1d3b62c929e2799ac069ad6ac7ffb1440415/research/operations/PG_CHEN2024_PANGOLA_DRYER_DRY_MASS_DENOMINATOR_SCOPE_2026-12-30.md",
+    "rights": "Official indexed primary, rights unconfirmed; facts/arithmetic",
+    "reported_as_is_kg": 23776.2,
+    "conditional_dry_proxy_kg": 21396.0438,
+    "reported_fuel_l": 1046,
+    "conditional_l_t_dry": 48.887542471753584,
+    "actual_accepted_dry_mass": null
+  },
+  "water": {
+    "creator": "Muhd Hazwan Hisyam Bin Abu Hassan et al. (2023)",
+    "primary": "https://doi.org/10.1088/1755-1315/1238/1/012013",
+    "rights": "Author publication copy CC BY3.0, selected factual data",
+    "reported_max12h_l": 0.3558,
+    "conditional_nameplate_sum_w": 423.64,
+    "actual_metered_sec": null,
+    "actual_lcow": null
+  },
+  "decision": "An actual deposit of a document is not a cash receipt. Dry mass estimated from rounded means is not measured paired accepted output; component ratings are not metered energy. Maintain distinct evidence type and source denominator.",
+  "actual_general_outcome": null
+}

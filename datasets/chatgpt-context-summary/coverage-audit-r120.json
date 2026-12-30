@@ -1,0 +1,23 @@
+{
+  "id": "R120_SCREENED_COVERAGE_AUDIT",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-31",
+  "combined_records": 60,
+  "releases": 15,
+  "previous_dataset_commit": "7fe0152bd970b76c473cb4331e45caff28aff06a",
+  "search_calls": 4,
+  "continued_cursor_queries": 0,
+  "retried_partial_queries": 1,
+  "unique_conversations_returned": 14,
+  "unconsumed_cursors": 1,
+  "legacy_unreconciled_cursor_tally": 14,
+  "partial_queries": 1,
+  "complete_account_export": false,
+  "new_records": 0,
+  "read_windows_attempted": 1,
+  "prior_truncated_context_held": true,
+  "decision": "One new cursor and one repeated partial. Complete user business-resource window includes potentially sensitive contact information and unverified business data, held rather than publishing raw. Other hits overlap previously recorded owner directions or unverified claims. No new distinct public record.",
+  "publication": "screened research only",
+  "next": "Continue new exact cursor and retry previous partial; preserve screened-only and incomplete-account scope.",
+  "prior_exact_partial_query_held": true
+}
