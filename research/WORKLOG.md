@@ -104,3 +104,5 @@ undefined
 - [R141 oath, price and guarantees](LM-HIST-REL-R141.md): 6 distinct source documents, conditional price/margin units and no realized transaction inference.
 
 - [R142 land and agricultural obligations](LM-HIST-REL-R142.md): 70/30 classes not principal, ten-aroura docket not double-counted.
+
+- [R143 grain-or-price, labor release and land complaint](LM-HIST-REL-R143.md): 18+6=24, alternative remedy and independent outcome hold.

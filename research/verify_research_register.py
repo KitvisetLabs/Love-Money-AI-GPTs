@@ -3318,6 +3318,36 @@ def verify_r142():
     assert m["growerArrears"]["owed_amount"] is None and m["growerArrears"]["actual_recovery"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R142: land category and repeated docket scope, no completed payment inference.")
+def verify_r143():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R143.json").read_text(encoding="utf-8")); m=p["model"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    a=m["grainOrPrice"]; b=m["workRelease"]
+    assert a["wheat_artabas"]+a["barley_artabas"]==a["stated_total_artabas"]==24 and a["wheat_label_low_confidence"] and a["alternative_price"]
+    assert all(a[k] is None for k in ("actual_delivery","actual_payment","price_amount"))
+    assert b["docket_day"]-b["letter_day"]==b["day_difference"]==2 and b["completion_claim"] and b["release_claim"]
+    assert b["actual_independent_completion"] is None and b["worker_count"] is None
+    assert m["landComplaint"]["complaint_claim"] and m["landComplaint"]["return_order"] and m["landComplaint"]["actual_return"] is None and m["landComplaint"]["land_area"] is None
+    assert all(m[k]["financial_amount"] is None for k in ("letterDelivery","agriculturalLetter"))
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R143: alternate grain-or-price remedy, completion and complaint scope.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -3459,3 +3489,4 @@ if __name__=="__main__":
     verify_r140()
     verify_r141()
     verify_r142()
+    verify_r143()
