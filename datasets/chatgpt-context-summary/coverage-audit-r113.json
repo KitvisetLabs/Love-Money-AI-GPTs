@@ -1,0 +1,23 @@
+{
+  "id": "R113_SCREENED_COVERAGE_AUDIT",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-31",
+  "combined_records": 60,
+  "releases": 15,
+  "previous_dataset_commit": "7fe0152bd970b76c473cb4331e45caff28aff06a",
+  "search_calls": 5,
+  "continued_cursor_queries": 3,
+  "retried_partial_queries": 1,
+  "unique_conversations_returned": 18,
+  "unconsumed_cursors": 2,
+  "legacy_unreconciled_cursor_tally": 14,
+  "partial_queries": 1,
+  "complete_account_export": false,
+  "new_records": 0,
+  "read_windows_attempted": 2,
+  "prior_truncated_context_held": true,
+  "decision": "Three exact cursors continued, one exhausted, two remain. Partial retry remains partial. Complete duplicate user SCM window confirms original mandate; one literary context truncated and held. No distinct screened record or raw/private publication.",
+  "publication": "screened research only",
+  "next": "Continue two exact cursors and retry held partial, screen distinct complete research contexts only.",
+  "prior_exact_partial_query_held": true
+}
