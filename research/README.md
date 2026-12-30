@@ -360,3 +360,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R138 seed and balance document scope](LM-HIST-REL-R138.md): mixed-unit reconciliation, duplicate sides and distinct rent roles.
 
 - [R139 duplicate order scope](LM-HIST-REL-R139.md): repeated amount and distinct administrative orders.
+
+- [R140 related order candidates](LM-HIST-REL-R140.md): same amount vs different date, incomplete linkage.
