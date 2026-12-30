@@ -354,3 +354,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R135 receipt candidate restoration scope](LM-HIST-REL-R135.md): second archival linkage, proxy and carry-forward.
 
 - [R136 P.Dion fraction residual](LM-HIST-REL-R136.md): local metal factor and account fraction propagation.
+
+- [R137 administrative act scope](LM-HIST-REL-R137.md): co-measurement, arrears and petition outcome boundaries.

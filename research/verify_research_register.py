@@ -3136,6 +3136,36 @@ def verify_r136():
     assert m["fragment"]["unit"] is None and m["fragment"]["context"] is None and m["date_fragment"]["amount"] is None
     assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
     print("R136: local metal rate candidate and fraction residual propagation.")
+def verify_r137():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    from fractions import Fraction as F
+    p=json.loads((DATA / "LM-HIST-REL-R137.json").read_text(encoding="utf-8")); m=p["model"]; a=m["grain"]; b=m["arrears"]
+    import re
+    documents={}
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\x00"+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); documents[s["id"]]=txt; r=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and 'target="http://creativecommons.org/licenses/by/3.0/"' in txt and all(token in txt for token in r["tokens"]),s["id"]
+        assert all(txt.count(token)==n for token,n in r.get("counts",{}).items()),s["id"]
+    assert documents["grain"].count('<num value="20">κ')==2
+    assert a["amount_artabas"]+a["repeated_second_hand_amount"]==a["naive_sum"]==40
+    assert a["single_document_claim"]==a["amount_artabas"]==20 and a["co_measurer"] and a["actual_delivery"] is None
+    assert b["amount_drachmas"]==500 and b["dispute_clause"] and b["actual_collection"] is None
+    assert m["petition"]["royal_dues_referenced"] and m["petition"]["amount"] is None and m["petition"]["actual_collection"] is None
+    assert not m["report"]["underlying_report_seen"] and m["report"]["reported_count"] is None and m["report"]["actual_count"] is None
+    assert m["complaint"]["housing_loss_claim"] and m["complaint"]["remedy_granted"] is None and m["complaint"]["independent_confirmation"] is None
+    assert all(r["actual_independent_settlement"] is None for r in p["rows"]) and len({r["id"] for r in p["lane_status"]})==8
+    print("R137: measurement claim vs administrative and petition act boundaries.")
 if __name__=="__main__":
     main()
     verify_r02()
@@ -3271,3 +3301,4 @@ if __name__=="__main__":
     verify_r134()
     verify_r135()
     verify_r136()
+    verify_r137()
