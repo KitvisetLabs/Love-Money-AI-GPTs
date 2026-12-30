@@ -1,0 +1,212 @@
+{
+  "id": "LM-BOT-MONETARY-SCOPE-R49",
+  "research_owner": "Kanutsanan Pongpanna",
+  "sources": [
+    {
+      "creator": "Bank of Thailand Monetary Statistics Team",
+      "id": "EC_MB_004_S2",
+      "url": "https://app.bot.or.th/BTWS_STAT/statistics/BOTWEBSTAT.aspx?language=ENG&reportID=7",
+      "updated": "2026-12-30 14:30 ICT",
+      "unit": "million THB",
+      "rows": "1,2,3,13,17",
+      "rights": "all rights reserved; selected numerical facts and independent arithmetic, no table reproduction"
+    },
+    {
+      "creator": "Bank of Thailand Monetary Statistics Team",
+      "id": "EC_MB_001_S2",
+      "url": "https://app.bot.or.th/BTWS_STAT/statistics/ReportPage.aspx?language=eng&reportID=2",
+      "metadata": "https://app.bot.or.th/BTWS_STAT/statistics/DownloadFile.aspx?file=EC_MB_001_S2_ENG.PDF#page=3",
+      "updated": "2026-12-30 14:30 ICT",
+      "unit": "million THB",
+      "rows": "30,31,35,36",
+      "rights": "all rights reserved; selected facts and independent calculations"
+    },
+    {
+      "creator": "Bank of Thailand Financial Institutions Data Team",
+      "id": "FI_CB_010_S3",
+      "url": "https://app.bot.or.th/BTWS_STAT/statistics/BOTWEBSTAT.aspx?language=th&reportID=155",
+      "updated": "2026-12-09 09:00 ICT",
+      "unit": "million THB",
+      "rows": "3–5,13–15,19–23",
+      "rights": "all rights reserved; selected facts and calculations"
+    }
+  ],
+  "access": "2026-12-30",
+  "rows": [
+    {
+      "period": "2026-11",
+      "bm_flag": "p",
+      "mb_flag": "p",
+      "broad": 28544599,
+      "narrow": 3849369,
+      "outside_currency": 2829970,
+      "transferable": 1019399,
+      "quasi": 24695230,
+      "base": 3305188,
+      "circulation": 3076785,
+      "odc_deposit": 228020,
+      "private_deposit": 383
+    },
+    {
+      "period": "2026-10",
+      "bm_flag": "",
+      "mb_flag": "",
+      "broad": 28502735,
+      "narrow": 3713395,
+      "outside_currency": 2714630,
+      "transferable": 998765,
+      "quasi": 24789340,
+      "base": 3126418,
+      "circulation": 2926549,
+      "odc_deposit": 199341,
+      "private_deposit": 527
+    },
+    {
+      "period": "2026-09",
+      "bm_flag": "r",
+      "mb_flag": "",
+      "broad": 28187742,
+      "narrow": 3660767,
+      "outside_currency": 2683439,
+      "transferable": 977328,
+      "quasi": 24526976,
+      "base": 3179940,
+      "circulation": 2903774,
+      "odc_deposit": 275612,
+      "private_deposit": 553
+    },
+    {
+      "period": "2026-08",
+      "bm_flag": "",
+      "mb_flag": "",
+      "broad": 28200736,
+      "narrow": 3649778,
+      "outside_currency": 2673583,
+      "transferable": 976195,
+      "quasi": 24550958,
+      "base": 3080491,
+      "circulation": 2897509,
+      "odc_deposit": 182254,
+      "private_deposit": 727
+    },
+    {
+      "period": "2026-07",
+      "bm_flag": "",
+      "mb_flag": "",
+      "broad": 28115220,
+      "narrow": 3618825,
+      "outside_currency": 2643902,
+      "transferable": 974923,
+      "quasi": 24496395,
+      "base": 3095951,
+      "circulation": 2884449,
+      "odc_deposit": 209774,
+      "private_deposit": 1728
+    },
+    {
+      "period": "2026-06",
+      "bm_flag": "r",
+      "mb_flag": "",
+      "broad": 27958748,
+      "narrow": 3625379,
+      "outside_currency": 2626952,
+      "transferable": 998427,
+      "quasi": 24333369,
+      "base": 3111191,
+      "circulation": 2854722,
+      "odc_deposit": 255335,
+      "private_deposit": 1134
+    }
+  ],
+  "actual_v8": [
+    {
+      "period": "2026-11",
+      "broad_to_base": 8.636301172580803,
+      "broad_residual": 0,
+      "narrow_residual": 0,
+      "base_residual": 0
+    },
+    {
+      "period": "2026-10",
+      "broad_to_base": 9.116738388788702,
+      "broad_residual": 0,
+      "narrow_residual": 0,
+      "base_residual": 1
+    },
+    {
+      "period": "2026-09",
+      "broad_to_base": 8.864237061076624,
+      "broad_residual": -1,
+      "narrow_residual": 0,
+      "base_residual": 1
+    },
+    {
+      "period": "2026-08",
+      "broad_to_base": 9.154623727191542,
+      "broad_residual": 0,
+      "narrow_residual": 0,
+      "base_residual": 1
+    },
+    {
+      "period": "2026-07",
+      "broad_to_base": 9.081287139234439,
+      "broad_residual": 0,
+      "narrow_residual": 0,
+      "base_residual": 0
+    },
+    {
+      "period": "2026-06",
+      "broad_to_base": 8.986509667841029,
+      "broad_residual": 0,
+      "narrow_residual": 0,
+      "base_residual": 0
+    }
+  ],
+  "loan_deposit_oct_p": [
+    {
+      "scope": "all domestic registered",
+      "credit": 17406353,
+      "deposit": 17217988,
+      "published": 101.09,
+      "computed_pct": 101.09400122708878
+    },
+    {
+      "scope": "all commercial banks gross",
+      "credit": 18469353,
+      "deposit": 18493654,
+      "published": 99.87,
+      "computed_pct": 99.86859816886377
+    },
+    {
+      "scope": "all commercial banks excluding interbank",
+      "credit": 15595390,
+      "deposit": 18063657,
+      "published": 86.34,
+      "computed_pct": 86.33572924906623
+    }
+  ],
+  "observed_broad_money_vintages": [
+    {
+      "period": "2026-10",
+      "earlier": 28492239,
+      "earlier_flag": "p",
+      "later": 28502735,
+      "later_flag": "",
+      "delta": 10496
+    },
+    {
+      "period": "2026-09",
+      "earlier": 28186546,
+      "earlier_flag": "",
+      "later": 28187742,
+      "later_flag": "r",
+      "delta": 1196
+    }
+  ],
+  "boundaries": {
+    "source_release_not_real_time": true,
+    "causal_effect": null,
+    "household_distribution": null,
+    "policy_or_transaction": false
+  }
+}
