@@ -1,0 +1,131 @@
+{
+  "id": "LM-R95-MEASUREMENT-COMPARABILITY",
+  "owner": "Kanutsanan Pongpanna",
+  "scope": "cross-project evidence classification; not actual new experiment",
+  "sources": [
+    {
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "commit": "c74a7ca55ba662eab8748a5ba4c06ae6959f4815",
+      "path": "docs/aw_m02dx_kim_supplemental_matched_energy.json",
+      "primary": "https://doi.org/10.3390/su182111185",
+      "assertion": "day2–4 energy excludes incomplete day1, pooled 23.27 kWh/L, separate 2019 trial"
+    },
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "commit": "af3f9045a29a471ea531362792215f3544bd40e7",
+      "path": "research/LM-HIST-REL-R172.md",
+      "assertion": "TM3335 damaged-area relief request is distinct from actual granted relief; prior rate may not transfer",
+      "primary_note": "Exact primary locator in the pinned LM note; no transfer of earlier rate across documents."
+    },
+    {
+      "repo": "KitvisetLabs/Quantum-Gravity-Research",
+      "commit": "d64751569d4a679b94fb7ddecaaedd993fd9bdbc",
+      "path": "research_tracks/QGR-008_G_PHASE5_SCM2_OPTICAL_ALIAS_TIMESTAMP_NULLS_2026-12-30.md",
+      "primary": "https://docs.baslerweb.com/electronic-shutter-types",
+      "assertion": "synthetic matched time sampling vs renumbering; no actual sensor or entity"
+    }
+  ],
+  "fixture": {
+    "predeclared_match_fields": [
+      "event",
+      "time_basis",
+      "denominator_type",
+      "source_scope"
+    ],
+    "cases": [
+      {
+        "id": "matched",
+        "input": [
+          "e1",
+          "t1",
+          "volume",
+          "s1"
+        ],
+        "expected": [
+          "e1",
+          "t1",
+          "volume",
+          "s1"
+        ],
+        "accepted": true
+      },
+      {
+        "id": "time_shift",
+        "input": [
+          "e1",
+          "t2",
+          "volume",
+          "s1"
+        ],
+        "expected": [
+          "e1",
+          "t1",
+          "volume",
+          "s1"
+        ],
+        "accepted": false
+      },
+      {
+        "id": "different_denom",
+        "input": [
+          "e1",
+          "t1",
+          "gross",
+          "s1"
+        ],
+        "expected": [
+          "e1",
+          "t1",
+          "qualified",
+          "s1"
+        ],
+        "accepted": false
+      },
+      {
+        "id": "same_request_actual",
+        "input": [
+          "request",
+          "t1",
+          "area",
+          "s1"
+        ],
+        "expected": [
+          "grant",
+          "t1",
+          "area",
+          "s1"
+        ],
+        "accepted": false
+      },
+      {
+        "id": "co_declaration",
+        "input": [
+          "e2",
+          "t2",
+          "volume",
+          "s2"
+        ],
+        "expected": [
+          "e2",
+          "t2",
+          "volume",
+          "s2"
+        ],
+        "accepted": true,
+        "scope": "caller co-declares, cannot verify authority"
+      }
+    ],
+    "actual_js_readback": {
+      "matches": [
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "assertions": 5,
+      "scope": "deterministic host V8 predicate only"
+    }
+  },
+  "accepted_real_outcome": null
+}
