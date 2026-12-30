@@ -1,0 +1,295 @@
+{
+  "packet": "LM-HIST-REL-R134",
+  "input": "6fa82e67b66f89bad67ed3c52df05e66b1cbd274",
+  "sources": [
+    {
+      "id": "loan150",
+      "tm": 3107,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3107.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3107.xml",
+      "blob": "46b05cf3f11a395a8d590396511bfef590a201e6",
+      "creator": "DDbDP contributors; P.Dion23 (1982)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3107"
+    },
+    {
+      "id": "loan40",
+      "tm": 3108,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3108.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3108.xml",
+      "blob": "17355f61ca2d3a64e2570fa36d93c0e259495bc3",
+      "creator": "DDbDP contributors; P.Dion24 (1982)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3108"
+    },
+    {
+      "id": "receipt60",
+      "tm": 3104,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3104.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3104.xml",
+      "blob": "6f535d90b934c195fb72bd82ac32bf6e596c4715",
+      "creator": "DDbDP contributors; P.Dion30 (1982)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3104"
+    },
+    {
+      "id": "loan54",
+      "tm": 3109,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3109.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3109.xml",
+      "blob": "4bb3dc4f7ac809a2f389269e11598feec6ff1d91",
+      "creator": "DDbDP contributors; P.Dion25 (1982)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3109"
+    },
+    {
+      "id": "carry150",
+      "tm": 3110,
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3110.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3110.xml",
+      "blob": "2b0e8608b958364ea08d7667a75936d265fec451",
+      "creator": "DDbDP contributors; P.Dion26 (1982)",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3110"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "loan150",
+      "tokens": [
+        "<num value=\"150\">",
+        "<num value=\"75\">",
+        "<num value=\"225\">",
+        "ἔγγυοι"
+      ]
+    },
+    {
+      "source": "loan40",
+      "tokens": [
+        "<num value=\"12\">ιβ",
+        "<num value=\"9\">θ",
+        "<num value=\"40\">μ",
+        "<num value=\"20\"/>",
+        "<num value=\"60\">ξ",
+        "Ἱππόνικο",
+        "Σεν"
+      ]
+    },
+    {
+      "source": "receipt60",
+      "tokens": [
+        "<num value=\"12\">ιβ",
+        "<num value=\"9\">θ",
+        "<num value=\"60\">ξ",
+        "Ἱππόνικ",
+        "Σεν",
+        "ἀποχ<ex>ῆς"
+      ]
+    },
+    {
+      "source": "loan54",
+      "tokens": [
+        "<num value=\"54\"/>",
+        "<num value=\"27\"/>",
+        "<num value=\"81\"/>",
+        "τόκων ἡμιολίων"
+      ]
+    },
+    {
+      "source": "carry150",
+      "tokens": [
+        "<num value=\"150\"/>",
+        "ω</unclear>φείληκεν",
+        "ἄτοκον",
+        "συγγραφῆς δαν"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "loan150",
+      "id": "R134-1",
+      "scope": {
+        "principal": 150,
+        "interest": 75,
+        "due": 225,
+        "ratio": "1/2",
+        "actual_payment": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "loan40",
+      "id": "R134-2",
+      "scope": {
+        "principal": 40,
+        "interest": 20,
+        "due": 60,
+        "ratio": "1/2",
+        "contract_date_tokens": [
+          12,
+          9,
+          7,
+          7
+        ],
+        "actual_payment": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "receipt60",
+      "id": "R134-3",
+      "scope": {
+        "claimed_quantity": 60,
+        "original_contract_date_tokens": [
+          12,
+          9,
+          7,
+          7
+        ],
+        "candidate_contract": "loan40",
+        "same_issuer_and_borrower_roles": true,
+        "matching_amount_due": true,
+        "matching_original_contract_date": true,
+        "source_restorations_present": true,
+        "independent_payment": null,
+        "link_status": "documentary_candidate_strong_not_independently_verified"
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "loan54",
+      "id": "R134-4",
+      "scope": {
+        "principal": 54,
+        "interest": 27,
+        "due": 81,
+        "ratio": "1/2",
+        "actual_payment": null
+      },
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "carry150",
+      "id": "R134-5",
+      "scope": {
+        "stated_obligation": 150,
+        "prior_loan_reference": true,
+        "interest_free_text": true,
+        "new_disbursement": null,
+        "actual_payment": null
+      },
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "loan150": {
+      "principal": 150,
+      "interest": 75,
+      "due": 225,
+      "ratio": "1/2",
+      "actual_payment": null
+    },
+    "loan40": {
+      "principal": 40,
+      "interest": 20,
+      "due": 60,
+      "ratio": "1/2",
+      "contract_date_tokens": [
+        12,
+        9,
+        7,
+        7
+      ],
+      "actual_payment": null
+    },
+    "receipt60": {
+      "claimed_quantity": 60,
+      "original_contract_date_tokens": [
+        12,
+        9,
+        7,
+        7
+      ],
+      "candidate_contract": "loan40",
+      "same_issuer_and_borrower_roles": true,
+      "matching_amount_due": true,
+      "matching_original_contract_date": true,
+      "source_restorations_present": true,
+      "independent_payment": null,
+      "link_status": "documentary_candidate_strong_not_independently_verified"
+    },
+    "loan54": {
+      "principal": 54,
+      "interest": 27,
+      "due": 81,
+      "ratio": "1/2",
+      "actual_payment": null
+    },
+    "carry150": {
+      "stated_obligation": 150,
+      "prior_loan_reference": true,
+      "interest_free_text": true,
+      "new_disbursement": null,
+      "actual_payment": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Validate P.Dion24/30 actual archival plate and chronology."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Distinguish documentary receipt linkage from enforcement."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Trace family/guardian roles, no personal status extrapolation."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Historical ritual/cult not explicit in selected lines; prior R133 separate."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Separate principal, interest and carryforward; no annual rates."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Retain supplied/unclear readings and exact candidate evidence; LM027 hold."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "No spiritual control inference."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Seek matching originals and independent reader."
+    }
+  ],
+  "limits": [
+    "Historical source-local comparison only. No general rate or modern financial advice. LM028 event-specific, LM029 symbolic. Source match not independent proof of settlement."
+  ]
+}

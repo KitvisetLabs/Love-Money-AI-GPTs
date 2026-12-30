@@ -348,3 +348,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R132 bank schedule/pledge scope](LM-HIST-REL-R132.md): principal vs schedule and numeral annotation mismatch.
 
 - [R133 P.Dion contract/receipt scope](LM-HIST-REL-R133.md): conditional clauses vs actual payments and cult dating.
+
+- [R134 P.Dion contract/receipt candidate](LM-HIST-REL-R134.md): principal/interest linkage and carryforward scope.
