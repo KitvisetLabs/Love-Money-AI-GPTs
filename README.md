@@ -216,3 +216,6 @@ Please cite [CITATION.cff](CITATION.cff) and exact commit, and attribute origina
 ## R68 — screened coverage and typed provenance handoff
 - [Coverage audit](datasets/chatgpt-context-summary/coverage-audit-r68.json) — six calls, three continuations,25 distinct conversations,15 cursor backlog; 59/14 unchanged.
 - [Applied CTX2-013](research/datasets/LM-PROVENANCE-ENTITY-ACTIVITY-SCOPE-R68.json) — W3C [PROV-DM §2.1](https://www.w3.org/TR/prov-dm/); toy distinct source/output entity, activity and agent attribution; no actual authority. [Reproduce](research/verify_provenance_entity_activity_r68.py).
+
+## R68 evidence map
+[11 repositories](research/integration/CROSS_PROJECT_INTEGRATION_R68.md) · [ledger](research/integration/cross_project_integration_r68.json) · model173, screened59/14, AW469/1393 actual tests.
