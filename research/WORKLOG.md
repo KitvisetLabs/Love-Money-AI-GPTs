@@ -524,3 +524,5 @@ undefined
 - [R275 historical debt monthly missing-source scope](LM-HIST-REL-R275.md): common lender subset, no imputation.
 
 - R198 [independent A11/B5 and LMH PEACE R48/ACCESS R42](integration/CROSS_PROJECT_INTEGRATION_R198.md). Research-owner: Kanutsanan Pongpanna.
+
+- [R276 bank-plus-Treasury fiscal proxy matched subperiod](LM-HIST-REL-R276.md).

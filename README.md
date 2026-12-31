@@ -1,3 +1,5 @@
+- **LM CORE R276:** [ดุลประมาณการธนาคารรวมเงินฝากคลัง](research/LM-HIST-REL-R276.md) · [machine packet](research/datasets/LM-HIST-REL-R276.json).
+
 - **R198:** [16 สายหลักสองชุด LMH PEACE R48+ACCESS R42](research/integration/CROSS_PROJECT_INTEGRATION_R198.md) · [A11](research/integration/core_research_round_r198.json) · [B5](research/integration/special_research_round_r198.json).
 
 - **LM CORE R275:** [หนี้รายเดือนและขอบเขต N/A](research/LM-HIST-REL-R275.md) · [machine packet](research/datasets/LM-HIST-REL-R275.json).

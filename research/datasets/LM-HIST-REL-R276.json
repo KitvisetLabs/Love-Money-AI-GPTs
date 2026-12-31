@@ -1,0 +1,204 @@
+{
+  "packet": "LM-HIST-REL-R276",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "CORE Love Money / nine-month and third-quarter local fiscal proxy with bank plus Treasury coverage",
+  "input": "a0db05bbd2cb8c9b962bba30dc951ffa39de08e7",
+  "access_date": "2026-12-31",
+  "local_date_ict": "2027-01-01",
+  "sources": [
+    {
+      "creator": "Fiscal Policy Office, Bank of Thailand and Comptroller General's Department",
+      "url": "https://www.fpo.go.th/main/getattachment/Economic-report/Fiscal-Situation-Report/6659/CNT0018551-1.pdf.aspx#page=29",
+      "locator": "PDF29 printed27 Table3/Chart2 and note4 visually verified, preliminary as of9 Aug2560",
+      "rights": "Historical factual values and original analysis only",
+      "source_bytes_verified": false
+    },
+    {
+      "creator": "Fiscal Policy Office",
+      "url": "https://www.fpo.go.th/main/getattachment/Economic-report/Fiscal-Situation-Report/6659/CNT0018551-1.pdf.aspx#page=28",
+      "locator": "PDF28 printed26 Table2/Chart1 notes 1/2 visually verified",
+      "rights": "Factual paraphrase only",
+      "source_bytes_verified": false
+    },
+    {
+      "creator": "Fiscal Policy Office",
+      "url": "https://www.fpo.go.th/main/getattachment/Economic-report/Fiscal-Situation-Report/6659/CNT0018551-1.pdf.aspx#page=30",
+      "locator": "PDF30 printed28 Table4 bank net and Treasury stock, same report; prior R271",
+      "rights": "Factual values only",
+      "source_bytes_verified": false
+    }
+  ],
+  "table": {
+    "unit": "million THB",
+    "years": [
+      2559,
+      2560
+    ],
+    "columns": [
+      "total_revenue",
+      "own_revenue",
+      "shared_tax",
+      "grant",
+      "estimated_expense",
+      "estimated_balance"
+    ],
+    "nine_month": [
+      [
+        486106,
+        49991,
+        208989,
+        227126,
+        436005,
+        50101
+      ],
+      [
+        487130,
+        55014,
+        224521,
+        207595,
+        420513,
+        66617
+      ]
+    ],
+    "third_quarter": [
+      [
+        159682,
+        19329,
+        70319,
+        70034,
+        142044,
+        17638
+      ],
+      [
+        147955,
+        21144,
+        77085,
+        49726,
+        137944,
+        10011
+      ]
+    ],
+    "conditional_first_six_month": [
+      [
+        326424,
+        30662,
+        138670,
+        157092,
+        293961,
+        32463
+      ],
+      [
+        339175,
+        33870,
+        147436,
+        157869,
+        282569,
+        56606
+      ]
+    ],
+    "delta9": [
+      1024,
+      5023,
+      15532,
+      -19531,
+      -15492,
+      16516
+    ],
+    "delta3": [
+      -11727,
+      1815,
+      6766,
+      -20308,
+      -4100,
+      -7627
+    ],
+    "delta6": [
+      12751,
+      3208,
+      8766,
+      777,
+      -11392,
+      24143
+    ],
+    "bank_net_stock": [
+      432803,
+      483617,
+      494460
+    ],
+    "treasury_stock": [
+      316,
+      6108,
+      5276
+    ],
+    "bank_nine_month_delta": 61657,
+    "treasury_nine_month_delta": 4960,
+    "bank_q3_delta": 10843,
+    "treasury_q3_delta": -832,
+    "conditional_narrative_offset_nine_month": 56466,
+    "conditional_narrative_offset_q3": 16886,
+    "scope": "Preliminary source 9 Aug2560; balance estimated from bank net deposit and Treasury stock change; expense is revenue minus balance. Unlike older 2013 R272 bank-only method.",
+    "limits": {
+      "actual_cash_balance": null,
+      "actual_expense_paid": null,
+      "actual_category_offsets": null,
+      "actual_causal_effect": null,
+      "actual_peace_effect": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare later primary fiscal preliminary release methodology and coverage, especially 2021/2022 definition of bank plus Treasury and missing loan-source observations; preserve vintage and actual cash null.",
+      "next": "Compare later primary fiscal preliminary release methodology and coverage, especially 2021/2022 definition of bank plus Treasury and missing loan-source observations; preserve vintage and actual cash null."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare later primary fiscal preliminary release methodology and coverage, especially 2021/2022 definition of bank plus Treasury and missing loan-source observations; preserve vintage and actual cash null.",
+      "next": "Compare later primary fiscal preliminary release methodology and coverage, especially 2021/2022 definition of bank plus Treasury and missing loan-source observations; preserve vintage and actual cash null."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare later primary fiscal preliminary release methodology and coverage, especially 2021/2022 definition of bank plus Treasury and missing loan-source observations; preserve vintage and actual cash null.",
+      "next": "Compare later primary fiscal preliminary release methodology and coverage, especially 2021/2022 definition of bank plus Treasury and missing loan-source observations; preserve vintage and actual cash null."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare later primary fiscal preliminary release methodology and coverage, especially 2021/2022 definition of bank plus Treasury and missing loan-source observations; preserve vintage and actual cash null.",
+      "next": "Compare later primary fiscal preliminary release methodology and coverage, especially 2021/2022 definition of bank plus Treasury and missing loan-source observations; preserve vintage and actual cash null."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare later primary fiscal preliminary release methodology and coverage, especially 2021/2022 definition of bank plus Treasury and missing loan-source observations; preserve vintage and actual cash null.",
+      "next": "Compare later primary fiscal preliminary release methodology and coverage, especially 2021/2022 definition of bank plus Treasury and missing loan-source observations; preserve vintage and actual cash null."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare later primary fiscal preliminary release methodology and coverage, especially 2021/2022 definition of bank plus Treasury and missing loan-source observations; preserve vintage and actual cash null.",
+      "next": "Compare later primary fiscal preliminary release methodology and coverage, especially 2021/2022 definition of bank plus Treasury and missing loan-source observations; preserve vintage and actual cash null."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare later primary fiscal preliminary release methodology and coverage, especially 2021/2022 definition of bank plus Treasury and missing loan-source observations; preserve vintage and actual cash null.",
+      "next": "Compare later primary fiscal preliminary release methodology and coverage, especially 2021/2022 definition of bank plus Treasury and missing loan-source observations; preserve vintage and actual cash null."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare later primary fiscal preliminary release methodology and coverage, especially 2021/2022 definition of bank plus Treasury and missing loan-source observations; preserve vintage and actual cash null.",
+      "next": "Compare later primary fiscal preliminary release methodology and coverage, especially 2021/2022 definition of bank plus Treasury and missing loan-source observations; preserve vintage and actual cash null."
+    }
+  ],
+  "limits": [
+    "Subperiod derived by subtraction only if same definitions and coverage; no actual month payment or linked institution IDs.",
+    "Category offset arithmetic conditional if same scope; narrative category claims not demonstrably same universe as proxy total.",
+    "Do not confuse combined stock-change proxy with bank-only net claim, or estimate with cash settlement."
+  ],
+  "next": "Compare later primary fiscal preliminary release methodology and coverage, especially 2021/2022 definition of bank plus Treasury and missing loan-source observations; preserve vintage and actual cash null."
+}
