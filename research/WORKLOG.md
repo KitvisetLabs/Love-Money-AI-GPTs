@@ -358,3 +358,5 @@ undefined
 - 2026-12-31 R153: 40 pins, independent A11/B5, historical monetary institutions and LMH PEACE R03. Research-owner: Kanutsanan Pongpanna.
 
 - R231 (2026-12-31): IMF SDR historical quota eligibility and exact balance sheet bridge R1970–72; see [packet](LM-HIST-REL-R231.md). Research-owner: Kanutsanan Pongpanna.
+
+- R154: [41 exact pins, independent A11/B5 and LMH PEACE R04](integration/CROSS_PROJECT_INTEGRATION_R154.md). Research-owner: Kanutsanan Pongpanna.

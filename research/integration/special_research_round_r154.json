@@ -1,0 +1,117 @@
+{
+  "round": "R154",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R154:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "d62aa05b0cef20cb30bd5ad9b7276240208a2446",
+          "path": "benchmarks/results/scm-gate002-grid-omission-hold-2026-12-31.json",
+          "blob": "7d4cb4a97f09b1f212019ade3c2e0bc394bf9f13"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "d62aa05b0cef20cb30bd5ad9b7276240208a2446",
+          "path": "docs/SCM_GATE002_GRID_OMISSION_HOLD_2026-12-31.md",
+          "blob": "7e2d9d9e55e25040f201028e3ec694b59eb17452"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "6e6c7fbd78c5facb063ca4e179ae1658990a4b41",
+          "path": "research_tracks/QGR-008_G_PHASE64_SCM2_TOY_EXPECTED_MODE_VERSION_SCOPE_2026-12-31.md",
+          "blob": "aba28505e0409ec517c0fbf4b7fd73d0da8870c7"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "6e6c7fbd78c5facb063ca4e179ae1658990a4b41",
+          "path": "research_tracks/QGR-008_G_PHASE64_SCM2_TOY_EXPECTED_MODE_VERSION_SCOPE_2026-12-31.json",
+          "blob": "cd759eda90929720cc4e54c02b44087821be9fe5"
+        }
+      ],
+      "delta": "96 finite mask cases exactly independently reconstructed; some feasible72 false24; all true4 false84 unknown8. QGR version scope toy2/7 pass. No real sensing/communication.",
+      "next": "Independent source-grid identity and duplicate records; comparator configuration pin.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R154:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "96011eb2ab8426dd6cc7f3189babe7ea7ad5db24",
+          "path": "docs/aw_g03fm_rice_free_channel_price_scope.json",
+          "blob": "6be48398b95d9178fc4aae759adcf1b8265d4204"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "96011eb2ab8426dd6cc7f3189babe7ea7ad5db24",
+          "path": "docs/aw_g03fn_cp_pangola_split_n_confound.json",
+          "blob": "60299b9e045d0b9bb2d99901493c2e7d7abf8f39"
+        }
+      ],
+      "delta": "Phetchaburi free-canal tariff not resource cost; 10 paired farms, +12935 THB/ha; CP Pangola split N 763 vs601 kg/rai, not water effect.",
+      "next": "Matched measured delivered water / qualified source; no current cost.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R154:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "4360b43df750722a32b4cc0577e4e93c221c8f79",
+          "path": "research/operations/PG_R154_AIR_N_SOIL_CONCENTRATION_SCOPE_2026-12-31.md",
+          "blob": "44a78e0f74f811d070438cb807d80577cb6a55ce"
+        }
+      ],
+      "delta": "Soil concentrations +.03/.06 g/kg Azolla contrasts, not atmospheric mass or origin.",
+      "next": "Source-specific isotopes and N balance.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R154:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "4360b43df750722a32b4cc0577e4e93c221c8f79",
+          "path": "research/operations/PG_R154_FUEL_OPPORTUNITY_COST_SCOPE_2026-12-31.md",
+          "blob": "4775978f83194418b2cb4be6cc0839a7394046d0"
+        }
+      ],
+      "delta": "Straw modeled cost91.7–186.9 USD/t, low GWP route soil amendment not fuel; no finished fuel evidence.",
+      "next": "Matched environmental and cost boundary; no manufacturing.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R154:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "4360b43df750722a32b4cc0577e4e93c221c8f79",
+          "path": "research/operations/PG_R154_FOOD_PROTEIN_FRACTION_IDENTITY_KENYA_SCOPE_2026-12-31.md",
+          "blob": "9efacd7ff2c38e6d9d319d2912dfb71c09b2b82e"
+        }
+      ],
+      "delta": "Ferguson cereal protein fraction identity 1.6/.87/.44 vs wheat16.12%; area not flour mass; Kenya source follow-up blocked, no verified Pangola food.",
+      "next": "Direct species/plant-part identity, food safety and reference authors; no consumption.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}
