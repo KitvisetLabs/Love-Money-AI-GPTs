@@ -5312,6 +5312,31 @@ def verify_r209():
     assert c["copy_mark"] and c["recorded_direction_against_new_charges"] and c["actual_distinct_petition_events"] is None and c["actual_collection"] is None and c["actual_execution"] is None and m["aggregate_money"] is None and len(p["lane_status"])==8
     print("R209: inheritance claim, interest-free grain obligation, conditional default and petition copy scope")
 
+
+def verify_r210():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    p=json.loads((DATA / "LM-HIST-REL-R210.json").read_text(encoding="utf-8")); m=p["model"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+bytes([0])+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); a=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and all(t in txt for t in a["tokens"])
+    a,b,c,d=(m[k] for k in ("custom193","agreement_scope","reciprocal_complaints","chronology"))
+    assert a["conditional_month_steps"]*a["conditional_month_days"]-a["first_day"]+a["last_day"]==a["conditional_elapsed_days"]==141 and a["year"]-a["earlier_source_year"]==a["regnal_label_gap"]==1 and a["actual_enforcement"] is None
+    assert len({(r["year"],r["month"],r["day"],tuple(r["roles"])) for r in m["agreement_references"]})==b["documentary_key_count"]==1 and not b["underlying_original_contract_verified"] and b["distinct_actual_agreements"] is None and b["actual_execution"] is None
+    assert c["claimantA"]==c["accusedB"] and c["claimantB"]==c["accusedA"] and c["penaltyA_copper_talents"]==c["penaltyB_copper_talents"]==30 and c["penaltyA_royal_drachmas"]==c["penaltyB_royal_silver_drachmas"]==300 and c["penaltyA_supplied"] and not c["penaltyA_silver_explicit"]
+    assert all(c[k] is None for k in ("actual_violator","actual_breach","actual_penalty_paid","actual_same_claim_event","combined_currency_total")) and d["agreement_year"]-d["residence_reference_year"]==d["conditional_year_label_gap"]==11 and d["actual_regnal_conversion"] is None and len(p["lane_status"])==8
+    print("R210: customary directions, common agreement key and reciprocal claims not paid penalties")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -5520,3 +5545,4 @@ if __name__=="__main__":
     verify_r207()
     verify_r208()
     verify_r209()
+    verify_r210()

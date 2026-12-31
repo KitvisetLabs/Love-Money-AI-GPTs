@@ -270,3 +270,5 @@ undefined
 - R209 — TM3591–3594 exact source, interest-free grain obligation22½ vs prior14, conditional default price, customary-charge copy and inheritance claim. Owner Kanutsanan Pongpanna.
 
 - R132 — [five priorities and eleven repos](integration/CROSS_PROJECT_INTEGRATION_R132.md), Thai summary, 41 pins, eight independent checks. Owner Kanutsanan Pongpanna.
+
+- R210 — TM3595–3598 exact source, customary charge endorsements and reciprocal agreement complaint scope; no paid penalty inference. Owner Kanutsanan Pongpanna.

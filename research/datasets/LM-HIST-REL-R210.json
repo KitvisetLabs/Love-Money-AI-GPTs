@@ -1,0 +1,250 @@
+{
+  "packet": "LM-HIST-REL-R210",
+  "input": "3a2fba63545cdc81722cd1a97668cfddfd9de818",
+  "sources": [
+    {
+      "id": "custom",
+      "tm": 3595,
+      "creator": "DDbDP contributors; UPZ 2 193 (1937 and other editions listed)",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3595.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3595.xml",
+      "blob": "134bc1483e31105e455d8f9415607422a515ad05",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3595"
+    },
+    {
+      "id": "decision",
+      "tm": 3596,
+      "creator": "DDbDP contributors; UPZ 2 194 (1937 and other editions listed)",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3596.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3596.xml",
+      "blob": "d09613d70082980950797cda79e00346275ed099",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3596"
+    },
+    {
+      "id": "claimantA",
+      "tm": 3597,
+      "creator": "DDbDP contributors; UPZ 2 195 (1937 and other editions listed)",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3597.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3597.xml",
+      "blob": "287b45f649083b8569153e7fbd5207aca93b970e",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3597"
+    },
+    {
+      "id": "claimantB",
+      "tm": 3598,
+      "creator": "DDbDP contributors; UPZ 2 196 (1937 and other editions listed)",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3598.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3598.xml",
+      "blob": "cc082cfed4d4246a02a5af6250dfec0794e93988",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3598"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "custom",
+      "tokens": [
+        "<num value=\"7\">ζ</num> <expan>Τῦ<ex>βι</ex></expan> <num value=\"20\">κ</num>",
+        "<num value=\"7\">ζ</num> Π<unclear>α</unclear>ῦν<unclear>ι</unclear>",
+        "<num value=\"11\">ι<unclear>α</unclear></num>",
+        "ἐκρίναμεν"
+      ]
+    },
+    {
+      "source": "decision",
+      "tokens": [
+        "<num value=\"51\">να</num>",
+        "Παῦνι <num value=\"13\">ιγ</num>",
+        "ἐπίτιμα",
+        "διεστειλάμεθα"
+      ]
+    },
+    {
+      "source": "claimantA",
+      "tokens": [
+        "<num value=\"51\">να</num> <expan><ex>ἔτει</ex></expan> Παῦνι <num value=\"13\">ιγ</num>",
+        "<num value=\"30\">λ</num>",
+        "<num value=\"300\">τ</num>",
+        "<desc>Demotic</desc>"
+      ]
+    },
+    {
+      "source": "claimantB",
+      "tokens": [
+        "<num value=\"51\">να</num> <expan><ex>ἔτους</ex></expan> Παῦνι <num value=\"13\">ιγ</num>",
+        "<num value=\"40\">μ</num>",
+        "<num value=\"30\">λ</num>",
+        "ἀργυρίου ἐπισήμου",
+        "<num value=\"300\">τ</num>",
+        "<num value=\"2\">β</num>"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "custom",
+      "id": "UPZ 2 193",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "decision",
+      "id": "UPZ 2 194",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "claimantA",
+      "id": "UPZ 2 195",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "claimantB",
+      "id": "UPZ 2 196",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "custom193": {
+      "year": 7,
+      "first_month": "Tybi",
+      "first_day": 20,
+      "last_month": "Pauni",
+      "last_day": 11,
+      "conditional_month_steps": 5,
+      "conditional_month_days": 30,
+      "conditional_elapsed_days": 141,
+      "earlier_source_year": 6,
+      "earlier_source_month": "Pauni",
+      "earlier_source_day": 11,
+      "regnal_label_gap": 1,
+      "recorded_directions": true,
+      "actual_enforcement": null,
+      "actual_charge_amount": null
+    },
+    "agreement_references": [
+      {
+        "source": "decision",
+        "year": 51,
+        "month": "Pauni",
+        "day": 13,
+        "roles": [
+          "Amenothes son of Horos",
+          "Petenephotes son of Petenephotes"
+        ]
+      },
+      {
+        "source": "claimantA",
+        "year": 51,
+        "month": "Pauni",
+        "day": 13,
+        "roles": [
+          "Amenothes son of Horos",
+          "Petenephotes son of Petenephotes"
+        ]
+      },
+      {
+        "source": "claimantB",
+        "year": 51,
+        "month": "Pauni",
+        "day": 13,
+        "roles": [
+          "Amenothes son of Horos",
+          "Petenephotes son of Petenephotes"
+        ]
+      }
+    ],
+    "agreement_scope": {
+      "documentary_key_count": 1,
+      "underlying_original_contract_verified": false,
+      "distinct_actual_agreements": null,
+      "decision_reported": true,
+      "actual_execution": null
+    },
+    "reciprocal_complaints": {
+      "claimantA": "Amenothes",
+      "accusedA": "Petenephotes",
+      "claimantB": "Petenephotes",
+      "accusedB": "Amenothes",
+      "same_agreement_reference": true,
+      "penaltyA_copper_talents": 30,
+      "penaltyA_supplied": true,
+      "penaltyA_royal_drachmas": 300,
+      "penaltyA_silver_explicit": false,
+      "penaltyB_copper_talents": 30,
+      "penaltyB_royal_silver_drachmas": 300,
+      "additional_legal_damage_unquantified": true,
+      "actual_violator": null,
+      "actual_breach": null,
+      "actual_penalty_paid": null,
+      "actual_same_claim_event": null,
+      "combined_currency_total": null
+    },
+    "chronology": {
+      "residence_reference_year": 40,
+      "agreement_year": 51,
+      "later_claim_year": 2,
+      "conditional_year_label_gap": 11,
+      "actual_regnal_conversion": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Follow subsequent agreement and complaint variants; independently verify adjudication execution, separate currency and actual payment."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Follow subsequent agreement and complaint variants; independently verify adjudication execution, separate currency and actual payment."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Follow subsequent agreement and complaint variants; independently verify adjudication execution, separate currency and actual payment."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Follow subsequent agreement and complaint variants; independently verify adjudication execution, separate currency and actual payment."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Follow subsequent agreement and complaint variants; independently verify adjudication execution, separate currency and actual payment."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Follow subsequent agreement and complaint variants; independently verify adjudication execution, separate currency and actual payment."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Follow subsequent agreement and complaint variants; independently verify adjudication execution, separate currency and actual payment."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Follow subsequent agreement and complaint variants; independently verify adjudication execution, separate currency and actual payment."
+    }
+  ],
+  "limits": [
+    "Year7 customary directives are not year6 endorsement or same actual execution; day arithmetic uses stipulated 30-day month labels only.",
+    "Three records cite same dated agreement, reciprocal accusations not independent findings and penalties not doubled or currency-combined. Later year2 cannot subtract from year51 without regnal conversion."
+  ]
+}

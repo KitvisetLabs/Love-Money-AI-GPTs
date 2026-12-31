@@ -22,7 +22,11 @@
 
 [69 curated research records / 20 preserved releases](datasets/chatgpt-context-summary/research_directions_v20_manifest.json). No raw transcript or full-account scope.
 
-## Latest historical-finance research R209
+## Latest historical-finance research R210
+
+[ข้อร้องเรียนสองฝ่ายและข้อตกลงร่วม / reciprocal claims](research/LM-HIST-REL-R210.md) · [machine evidence](research/datasets/LM-HIST-REL-R210.json). Distinguish one documentary agreement key and conditional penalties from actual payment.
+
+## Historical-finance research R209
 
 [Grain debt, conditional default and petition copy scope](research/LM-HIST-REL-R209.md) · [machine evidence](research/datasets/LM-HIST-REL-R209.json). Distinguish prior debt, written obligation and actual payment.
 
