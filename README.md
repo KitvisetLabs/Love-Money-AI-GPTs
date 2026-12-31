@@ -1,3 +1,5 @@
+- **LM CORE R247:** [Gambia ปิดบัญชีกับผลการประเมินโครงการ](research/LM-HIST-REL-R247.md) · [machine packet](research/datasets/LM-HIST-REL-R247.json).
+
 - **R169:** [16 สายหลักสองชุดและ LMH PEACE R19 + ACCESS R13](research/integration/CROSS_PROJECT_INTEGRATION_R169.md) · [A 11](research/integration/core_research_round_r169.json) · [B 5](research/integration/special_research_round_r169.json).
 
 - **LM CORE R246:** [Liberia โครงสร้างเงินกองทุนและการปิดโครงการ](research/LM-HIST-REL-R246.md) · [machine packet](research/datasets/LM-HIST-REL-R246.json).

@@ -6188,6 +6188,26 @@ def verify_r246():
     assert all(v is None for v in m["limits"].values())
     print("R246 Liberia project date state and planned suballocations, approximate outcomes held")
 
+
+def verify_r247():
+    m=json.loads((DATA/"LM-HIST-REL-R247.json").read_text(encoding="utf-8"))["model"]
+    p=m["project"]; e=m["evaluation"]; d=m["derived"]
+    assert sum(p["approved_by_recipient"])==d["approved"]==1300000
+    assert sum(p["net_and_reported_spend_by_recipient"])==d["net_reported"]==1294676
+    assert d["approved"]-d["net_reported"]==d["approved_minus_net"]==5324
+    assert abs(d["net_reported"]/d["approved"]*100-d["net_vs_approved_pct"])<1e-12
+    assert p["statuses_2023"]==p["statuses_2024"] and d["accounting_delivery_pct"]==100
+    assert [x["reported"]/x["target"] for x in e["outputs"]]==d["output_target_ratios"]
+    assert [x["reported"]-x["target"] for x in e["outputs"]]==d["output_target_deltas"]
+    assert e["outputs"][-1]["reported"]/e["outputs"][-1]["target"]*100==d["national_leaders_pct"]==68.75
+    assert d["national_leaders_report_text_pct"]==68
+    assert [x-y for x,y in zip(e["self_reported_perception_percent"],e["target_perception_percent"])]==d["perception_end_minus_target_pp"]
+    assert abs(e["midproject_male_youth_pct"]+e["midproject_female_youth_pct"]-d["midproject_youth_sum_pct"])<1e-12
+    assert e["baseline_once_midproject"] and e["quota"]["committee_meeting_30pct_target"] is None
+    assert e["quota"]["legislation_target"]=="yes" and e["quota"]["legislation_result"]=="no"
+    assert all(v is None for v in m["limits"].values())
+    print("R247 Gambia accounting closure, output targets and dated outcome limits")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6433,3 +6453,4 @@ if __name__=="__main__":
     verify_r244()
     verify_r245()
     verify_r246()
+    verify_r247()

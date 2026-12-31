@@ -408,3 +408,5 @@ undefined
 - R169: [independent A11/B5 and LMH PEACE R19 + ACCESS R13](integration/CROSS_PROJECT_INTEGRATION_R169.md). Research-owner: Kanutsanan Pongpanna.
 
 - R169 correction: [restore exact public POI literal](integration/R169_PUBLIC_POI_LITERAL_CORRECTION.md); source ledger unchanged; full CI rerun. Research-owner: Kanutsanan Pongpanna.
+
+- LM CORE R247: [Gambia independent evaluation/output targets and accounting closure](LM-HIST-REL-R247.md). Research-owner: Kanutsanan Pongpanna.
