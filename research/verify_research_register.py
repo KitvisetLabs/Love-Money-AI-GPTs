@@ -6050,6 +6050,28 @@ def verify_r240():
     assert all(v is None for v in m["limits"].values())
     print("R240 historical treaty dates, conditional scopes and fictional case routes; no actual result or current law")
 
+def verify_r241():
+    m=json.loads((DATA/"LM-HIST-REL-R241.json").read_text(encoding="utf-8"))["model"]
+    a,b=m["years"]; c=m["cross_refs"]; d=m["scope_residuals"]
+    for y in (a,b):
+        assert y["income"]-y["expense"]==y["pre_investment"]
+        assert y["pre_investment"]+y["investment_gain"]==y["net_movement"]
+        assert y["open_funds"]+y["net_movement"]==y["sofa_close"]
+        assert y["restricted_balance"]+y["endowment"]+y["unrestricted_balance"]==y["balance_group"]
+        assert y["restricted_sofa_incl_endowment"]+y["unrestricted_balance"]==y["sofa_close"]
+        assert y["operating_cash"]+y["investing_cash"]==y["cash_change"]
+        assert y["opening_cash"]+y["cash_change"]==y["cashflow_close"]
+    assert a["sofa_close"]==a["balance_group"]==b["open_funds"] and a["cashflow_close"]==a["balance_group_cash"]==b["opening_cash"]
+    assert b["sofa_close"]-b["balance_group"]==d["sofa_minus_balance_2024"]==5
+    assert b["cashflow_close"]-b["balance_group_cash"]==d["cashflow_minus_balance_2024"]==5
+    assert b["restricted_sofa_incl_endowment"]-b["restricted_balance"]-b["endowment"]==d["restricted_sofa_minus_balance_incl_endowment_2024"]==5
+    assert c["note23_deposits"]+c["note23_bank"]==b["balance_group_cash"]
+    assert c["noteB_close_bank"]+c["noteB_close_deposit"]==c["noteB_total_close"]==b["cashflow_close"]
+    assert c["noteB_total_close"]-(c["noteB_open_bank"]+c["noteB_open_deposit"]+c["noteB_total_motion"])==d["noteB_reported_close_minus_motion_implied_2024"]==5
+    assert b["balance_group"]-b["balance_charity"]==d["group_vs_charity_net_assets_2024"] and b["balance_group_cash"]-b["balance_charity_cash"]==d["group_vs_charity_cash_2024"]
+    assert all(v is None for v in m["limits"].values())
+    print("R241 extracted historic audited statement residuals preserved; no correction asserted or allegation")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6289,3 +6311,4 @@ if __name__=="__main__":
     verify_r238()
     verify_r239()
     verify_r240()
+    verify_r241()

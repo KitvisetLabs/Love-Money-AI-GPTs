@@ -1,0 +1,159 @@
+{
+  "packet": "LM-HIST-REL-R241",
+  "task": "CORE:Love-Money-AI-GPTs / global monetary institutions and political economy",
+  "input": "77acef9a51d9e7d3d194a50c57aa00e3d4e2d06d",
+  "access_date": "2026-12-31",
+  "sources": [
+    {
+      "id": "UK-USYN-ACCOUNTS-2024",
+      "creator": "United Synagogue annual trustees report and independent audit; UK Charity Commission archive",
+      "url": "https://register-of-charities.charitycommission.gov.uk/en/about-the-register-of-charities?_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_objectiveId=A17594823&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_mvcRenderCommandName=%2Ffull-print&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_organisationNumber=242552&p_p_cacheability=cacheLevelPage&p_p_id=uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet&p_p_lifecycle=2&p_p_mode=view&p_p_resource_id=%2Faccounts-resource&p_p_state=maximized",
+      "locator": "printed pp16–19 auditor, pp20–23 statements, p24 consolidation policy, note23 p35, note29; text extraction only",
+      "rights": "Selected facts and independent calculations, not copied tables or signatures; exact license unknown",
+      "source_bytes_verified": false
+    }
+  ],
+  "model": {
+    "institution": {
+      "name": "United Synagogue",
+      "report_year_end": "2024-12-31",
+      "unit": "thousand GBP, PDF indexed text; visual screenshot inaccessible",
+      "audit_opinion_reported": true,
+      "scope": "group consolidated separate from charity only; affiliate property title and daily control distinct"
+    },
+    "years": [
+      {
+        "year": 2023,
+        "income": 49571,
+        "expense": 45939,
+        "pre_investment": 3632,
+        "investment_gain": 827,
+        "net_movement": 4459,
+        "open_funds": 135988,
+        "sofa_close": 140447,
+        "balance_group": 140447,
+        "balance_charity": 134996,
+        "restricted_sofa_incl_endowment": 111956,
+        "restricted_balance": 111888,
+        "endowment": 68,
+        "unrestricted_balance": 28491,
+        "operating_cash": -477,
+        "investing_cash": 2265,
+        "cash_change": 1788,
+        "opening_cash": 7887,
+        "cashflow_close": 9675,
+        "balance_group_cash": 9675,
+        "balance_charity_cash": 8464
+      },
+      {
+        "year": 2024,
+        "income": 47207,
+        "expense": 49946,
+        "pre_investment": -2739,
+        "investment_gain": 904,
+        "net_movement": -1835,
+        "open_funds": 140447,
+        "sofa_close": 138612,
+        "balance_group": 138607,
+        "balance_charity": 133588,
+        "restricted_sofa_incl_endowment": 111788,
+        "restricted_balance": 111715,
+        "endowment": 68,
+        "unrestricted_balance": 26824,
+        "operating_cash": -2043,
+        "investing_cash": -1353,
+        "cash_change": -3396,
+        "opening_cash": 9675,
+        "cashflow_close": 6279,
+        "balance_group_cash": 6274,
+        "balance_charity_cash": 4843
+      }
+    ],
+    "cross_refs": {
+      "note23_deposits": 990,
+      "note23_bank": 5284,
+      "noteB_open_bank": 5522,
+      "noteB_bank_motion": -238,
+      "noteB_close_bank": 5289,
+      "noteB_open_deposit": 4153,
+      "noteB_deposit_motion": -3163,
+      "noteB_close_deposit": 990,
+      "noteB_total_motion": -3401,
+      "noteB_total_close": 6279,
+      "internal_fund_transfer_2024": 3613,
+      "internal_fund_transfer_2023": 3552
+    },
+    "scope_residuals": {
+      "sofa_minus_balance_2024": 5,
+      "cashflow_minus_balance_2024": 5,
+      "restricted_sofa_minus_balance_incl_endowment_2024": 5,
+      "noteB_reported_close_minus_motion_implied_2024": 5,
+      "group_vs_charity_net_assets_2024": 5019,
+      "group_vs_charity_cash_2024": 1431
+    },
+    "limits": {
+      "actual_corrected_balance": null,
+      "actual_source_of_residual": null,
+      "actual_current_cash": null,
+      "actual_current_rights": null,
+      "actual_beneficiary_access": null,
+      "actual_false_accounting": null,
+      "actual_causal_peace_effect": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Historical audited statements, cross-statement source/scope mismatch held without wrongdoing inference."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Historical audited statements, cross-statement source/scope mismatch held without wrongdoing inference."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Historical audited statements, cross-statement source/scope mismatch held without wrongdoing inference."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Historical audited statements, cross-statement source/scope mismatch held without wrongdoing inference."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Historical audited statements, cross-statement source/scope mismatch held without wrongdoing inference."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Historical audited statements, cross-statement source/scope mismatch held without wrongdoing inference."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Historical audited statements, cross-statement source/scope mismatch held without wrongdoing inference."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Historical audited statements, cross-statement source/scope mismatch held without wrongdoing inference."
+    }
+  ],
+  "limits": [
+    "Indexed text shows 5-thousand GBP differences across FY2024 cash/fund totals; visual screenshot inaccessible. Source or extraction ambiguity unresolved; no fraud, missing money, shared transaction or current balance inference.",
+    "Group and charity-only scopes differ; certain affiliate property legal title not sufficient for daily control or consolidation. Internal fund transfer is zero net group change.",
+    "Dated audit opinion, not independent re-audit, group ranking or causal peace claim."
+  ]
+}

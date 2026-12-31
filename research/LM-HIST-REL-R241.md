@@ -1,0 +1,11 @@
+# LM-HIST-REL-R241 — United Synagogue: งบองค์กรรวม เงินสด และความคลาดเคลื่อนข้ามงบ
+
+Research-owner: Kanutsanan Pongpanna · 31 ธันวาคม 2026
+
+[United Synagogue, Trustees’ Report and Annual Accounts FY2024, Charity Commission](https://register-of-charities.charitycommission.gov.uk/en/about-the-register-of-charities?_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_objectiveId=A17594823&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_mvcRenderCommandName=%2Ffull-print&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_organisationNumber=242552&p_p_cacheability=cacheLevelPage&p_p_id=uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet&p_p_lifecycle=2&p_p_mode=view&p_p_resource_id=%2Faccounts-resource&p_p_state=maximized) pp16–24, note23 p35. เอกสารระบุความเห็นผู้สอบบัญชีต่อชุดงบการเงินสิ้นปี2024 ไม่ใช่การตรวจบัญชีซ้ำโดยเรา. ข้อมูลจากข้อความสกัด PDF; เครื่องมือเปิดภาพหน้าไม่ได้. จำนวนเป็นพัน GBP ของงวดดังกล่าว ไม่ใช่ยอดปัจจุบัน.
+
+- ปี2024 งบกิจกรรมรวม 47,207−49,946=−2,739; กำไรลงทุน904 → −1,835. กองทุนเปิด140,447−1,835=138,612 ตาม SOFA แต่งบดุล138,607 ต่าง5. Restricted SOFA 111,788 รวม endowment68; งบดุล restricted111,715+68=111,783 ต่าง5. Unrestricted26,824 ตรงกัน; โอนภายใน3,613 สุทธิ0.
+- กระแสเงินสด −2,043−1,353=−3,396; 9,675−3,396=6,279 เทียบงบดุล6,274 ต่าง5. Note23 5,284+990=6,274; Note B ยอดปลาย5,289+990=6,279 แต่การเคลื่อนไหว−238−3,163=−3,401 ให้ยอด6,274. ยังไม่ทราบความคลาดเคลื่อนมาจากต้นฉบับหรือการสกัดข้อความ ไม่ถือว่าเป็นเงินสูญหายหรือเป็นธุรกรรมเดียวกัน. ปี2023 เงินสด7,887+1,788=9,675 และกองทุน135,988+4,459=140,447 ตรงกัน.
+- งบปี2024 กลุ่ม138,607 เทียบองค์กรเดี่ยว133,588 ต่าง5,019; เงินสดกลุ่ม6,274 กับองค์กรเดี่ยว4,843 ต่าง1,431 ไม่ใช่ยอดเพิ่มจากการนำมารวมอีกครั้ง. นโยบายงบรวมระบุทรัพย์สินบางแห่งที่มีสิทธิทางกฎหมายแต่ไม่ได้ควบคุมการดำเนินงานประจำวันจึงไม่รวมในงบ.
+
+บูรณาการ Love Money และ LMH PEACE: แยกแหล่ง งวด นิติบุคคล และผู้รับ, รักษาข้อขัดแย้งเป็นข้อมูลต้องตรวจ ไม่ใช่ข้อกล่าวหา; ทรัพย์สินไม่เท่ากับสิทธิการควบคุมหรือเงินที่ถึงผู้รับ. อภิธรรมเป็นกรอบจริยธรรม ไม่จัดอันดับศาสนาและไม่กล่าวอ้างผลสันติภาพ. [Machine packet](datasets/LM-HIST-REL-R241.json). รัน `python research/verify_research_register.py`. ต่อไปตรวจฉบับภาพ/เอกสารแก้ไขหากเข้าถึง และเทียบอีกสถาบันอย่างอิสระ.
