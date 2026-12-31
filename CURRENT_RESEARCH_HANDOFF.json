@@ -1,8 +1,8 @@
 {
   "owner": "Kanutsanan Pongpanna",
-  "round": "R128",
+  "round": "R129",
   "date": "2026-12-31 ICT",
-  "scope": "41 exact source artifacts across 11 repos, five separate priority evidence deltas; actual source CI and pending broad checks; no empirical deployment or account export.",
+  "scope": "41 exact evidence artifacts across 11 repositories, five priority deltas, actual source CI and pending broad checks; no empirical deployment or whole-account export.",
   "canonical_direction_snapshot": {
     "path": "research/integration/owner_cross_disciplinary_handoff_2026-12-30.json",
     "blob": "751d69d84d596706c76b22c8bb8a29b6da1c374b",
@@ -99,22 +99,22 @@
     }
   ],
   "latest_integration": {
-    "commit": "e5087f81dc32f6ec15fcb4ad893eb3fb322d9740",
-    "path": "research/integration/cross_project_integration_r128.json",
-    "blob": "4ebdc926acf451f7e5947ef0dd395743928897d6",
+    "commit": "9fc9201206c0a431e006c92603479a92198ef639",
+    "path": "research/integration/cross_project_integration_r129.json",
+    "blob": "96fb6a1ce61a903066d6e25dc9361cb753179251",
     "source_pins": 41,
     "repos": 11
   },
   "model_registries": [
     {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "1ecfb392594735e8046cfbc98ca2c08eee2f8b86",
+      "commit": "edbe6a3fb12a218b7d412e9cc8203612a61ed9c1",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
       "blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b"
     },
     {
       "repo": "KitvisetLabs/Kitviset-AI-App",
-      "commit": "1e83ab0b287611c883c58924a53bd73d4476e6a7",
+      "commit": "5a55ffd94cb806c7e52c401ab996716bd1a8862f",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
       "blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b"
     }
@@ -127,77 +127,68 @@
     "actual_native": false
   },
   "screened_dataset": {
-    "commit": "c9f448582b47c00fe02312d7e1a3fab21d91628c",
-    "path": "datasets/chatgpt-context-summary/research_directions_v20_manifest.json",
-    "blob": "271ad0a89214394105bf98f235a771e9f673d785",
-    "combined": 69,
-    "releases": 20,
+    "commit": "977e9562b536ce5f2c71c8568d0d7a9c9e5d0f90",
+    "path": "datasets/chatgpt-context-summary/research_directions_v21_manifest.json",
+    "blob": "75c8790551b6a61c016d130e98e64e4b52b2e85e",
+    "combined": 70,
+    "releases": 21,
     "complete_account_export": false,
     "raw_publication": false,
     "training_rights": false,
-    "scope": "R128 three targeted searches, one direct owner message duplicated earlier RO irrigation concept, 20 prior release bytes preserved, no new data.",
-    "coverage_audit": {
-      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
-      "commit": "5cc51e68134f742d5b05b71e2c0d84860bb3b1d7",
-      "path": "datasets/chatgpt-context-summary/coverage-audit-r128.json",
-      "blob": "87e30ba0003514ce443c8392d09099cb840f548b",
-      "new_records": 0,
-      "unconsumed_cursors": 0,
-      "partial_queries": 0
-    }
+    "scope": "v21 one abstract benign agricultural machinery research concept, 20 earlier releases unchanged, private/raw and specifications excluded; two continuation cursors held privately."
   },
   "next": [
     {
       "project": "SCM",
-      "research": "Further synthetic nuisance profiles with predeclared bounded weights and independent held controls; no real sensing."
+      "research": "Compare source-profile proportion before and conditional on selection; no real sensing or measured weights."
     },
     {
       "project": "AWG-AGRI",
-      "research": "Matched applicable crop deficit, actually delivered qualified water and lifecycle cost, not station or ambiguous reservoir identity."
+      "research": "Matched crop-specific deficit, usable delivered water and lifecycle cost/quality; no site or station substitution."
     },
     {
       "project": "AIR-N-FERTILIZER",
-      "research": "Independent air-origin and crop-available N mass and quality, no deployment or synthesis."
+      "research": "Matched air-origin and crop-available plant N mass, quality and cost; no chemical process."
     },
     {
       "project": "BIOMASS-FUEL",
-      "research": "Matched certified gasoline/diesel product and cost/lifecycle evidence, no procedures."
+      "research": "Matched qualified finished fuel and lifecycle cost/effects, no production instructions."
     },
     {
       "project": "PANGOLA-FOOD-FLOUR",
-      "research": "Direct polymer/starch identity and independent food-grade risk screening; no recipe."
+      "research": "Direct starch or component identity, independent human food safety controls, no consumption."
     },
     {
       "project": "All other projects and model/data",
-      "research": "Continue all 11; four API rechecks held, 364 exact refs unchanged, no weight authority; distinct screened searches only, no raw. Recheck broad UQ and central CI."
+      "research": "Continue all 11, preserve exact current source scope. Five publisher catalogs opened; exact Qwen3Guard prior match and four unavailable API checks; 364 model refs unchanged. Use exact private query cursors, no raw. Recheck CI."
     }
   ],
   "independent_readback": {
-    "round": "R128",
+    "round": "R129",
     "pins": 41,
     "repos": 11,
     "root_arithmetic_checks": 8,
-    "actual_aw_tests": 2281,
+    "actual_aw_tests": 2296,
     "model_refs": 364,
-    "dataset_records": 69,
+    "dataset_records": 70,
     "source_ci_snapshot": {
-      "success": 26,
+      "success": 24,
       "in_progress": 3,
       "queued": 0,
-      "unique_commit_checks": 16,
-      "scope": "Source snapshot; R127 central/handoff success, broad UQ pending. R128 all primary source CI success, broad UQ/archives pending; no empirical validation."
+      "unique_commit_checks": 15,
+      "scope": "Source snapshot; R128 central/handoff and broad UQ success. R129 all source-validation CI success, archive broad UQ pending; no empirical validation."
     }
   },
   "instruction": "Start with current canonical project scope, latest integration and exact pins. Do not treat historical counts as current. Preserve owner trailer and evidence class; do not merge review PRs.",
   "root_exact_source_pin_readback": {
-    "round": "R128",
+    "round": "R129",
     "pins": 41,
     "repos": 11,
-    "actual_model_ci": 52928120168,
-    "actual_aw_ci": 52928253516,
-    "actual_aw_tests": 2281,
-    "actual_uq_scm_ci": 52928110039,
-    "actual_lm_ci": 52928117274
+    "actual_model_ci": 52929123528,
+    "actual_aw_ci": 52929289539,
+    "actual_aw_tests": 2296,
+    "actual_uq_scm_ci": 52929133113,
+    "actual_lm_ci": 52929123456
   },
   "repository_inventory": {
     "checked": "2026-12-31 ICT R121",
@@ -252,10 +243,10 @@
   },
   "model_intake_audit": {
     "repo": "KitvisetLabs/Kitviset-AI-App",
-    "commit": "1e83ab0b287611c883c58924a53bd73d4476e6a7",
-    "path": "docs/model-registry/r128-publisher-watch.json",
-    "blob": "a1ed99e1b1a3e4a33bdf24c521281d50f2be22c5",
-    "scope": "Five lists reopened; four source API rechecks unavailable; no model execution or weight authority."
+    "commit": "5a55ffd94cb806c7e52c401ab996716bd1a8862f",
+    "path": "docs/model-registry/r129-publisher-watch.json",
+    "blob": "96b5bee5546e0be7cda42fa08de08752d45b995a",
+    "scope": "Five lists reopened, exact Qwen3Guard metadata prior match; four candidates held, no weights or native."
   },
   "scm": {
     "priority": "substantive research each cycle and morning report",
@@ -268,21 +259,21 @@
     "canonical_host": "KitvisetLabs/UQPU-GPU-Replacement-Research",
     "actual_synthetic_result": {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "35b832c50aa92eae5e22154cdb6c288817f0bf56",
-      "path": "benchmarks/results/scm-gate002-block-specific-bias-2026-12-31.json",
-      "blob": "592d312f147101a959234f12bb7e8f63f1859471"
+      "commit": "2fe15325b38083914251cc6d70f6f04dd2b10a05",
+      "path": "benchmarks/results/scm-gate002-bounded-profile-mixture-2026-12-31.json",
+      "blob": "b56c0f3460344c3de37d09869708bbc0bb6aed9f"
     },
     "research_note": {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "35b832c50aa92eae5e22154cdb6c288817f0bf56",
-      "path": "docs/SCM_GATE002_BLOCK_SPECIFIC_BIAS_2026-12-31.md",
-      "blob": "b7ac1276b6b0dd3c4dee9bfc7843bf9b0c0be8a8"
+      "commit": "2fe15325b38083914251cc6d70f6f04dd2b10a05",
+      "path": "docs/SCM_GATE002_BOUNDED_PROFILE_MIXTURE_2026-12-31.md",
+      "blob": "32fa7be3b4c88e476e28b3d125501ac196d57e7b"
     },
     "qgr_crosswalk": {
       "repo": "KitvisetLabs/Quantum-Gravity-Research",
-      "commit": "161c774e18f3e91275560204d5ba4e0c89066cb2",
-      "path": "research_tracks/QGR-008_G_PHASE38_SCM2_TOY_MIXTURE_VS_ROBUST_2026-12-31.json",
-      "blob": "d9f62457d5ed1ecbed6f77b529c564bd8f8c143d"
+      "commit": "e899b92f141c0ed3847e0095fc287ac3b7202278",
+      "path": "research_tracks/QGR-008_G_PHASE39_SCM2_TOY_MIXTURE_INTERVAL_2026-12-31.json",
+      "blob": "881aff995f2d0e1bccb60d98e4e75ab4e9ba2875"
     },
     "lkl_crosswalk": {
       "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
@@ -290,9 +281,9 @@
       "path": "RESEARCH_METHOD/GHOST_CAMERA_COMMUNICATION_RESEARCH_CROSSWALK_2026-12-30.md",
       "blob": "21fdedc64cb0717542088fd7e0ff19e6d6767acf"
     },
-    "evidence": "E0/E1 stipulated synthetic block-specific null and toy mixture vs robust, sixteen cases; no actual sensing, communication, identity or measured rate.",
+    "evidence": "E0/E1 four stipulated mixture bounds and invalid holds, no measured weights, actual sensing, communication, identity or measured false-positive rate.",
     "method": "Abhidhamma and Lokathibodi philosophical/textual basis, mathematical definitions, scientific/physical testing",
-    "next": "Further synthetic nuisance profiles with predeclared bounded weights and independent held controls; no real sensing.",
+    "next": "Compare source-profile proportion before and conditional on selection; no real sensing or measured weights.",
     "literature_matrix": {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
       "commit": "0a5c33b455c44489ee1edb8f80a112ee1ed425ab",
@@ -328,9 +319,9 @@
   },
   "model_host_validation": {
     "repo": "KitvisetLabs/Kitviset-AI-App",
-    "commit": "64c2b77b66d632639c7f87cdda9d724e467f7655",
-    "path": "docs/model-registry/structural-validation-result-364-r128.json",
-    "blob": "a36d6b577bb0b066e674e4e40360dbbfa06fc322"
+    "commit": "1b644351a7898deefd5da46f00a4f7cd8a7b060b",
+    "path": "docs/model-registry/structural-validation-result-364-r129.json",
+    "blob": "2f117477d1daa7cd9f132a42121753fd570495ba"
   },
   "lkl_count_correction": {
     "failed_run": 52793348270,
@@ -369,9 +360,9 @@
     ],
     "scope": "Owner direction plus starting scoped source checks; not an assertion of full research-cycle completion. All other projects retained.",
     "latest_delta": {
-      "commit": "e5087f81dc32f6ec15fcb4ad893eb3fb322d9740",
-      "path": "research/integration/cross_project_integration_r128.json",
-      "blob": "4ebdc926acf451f7e5947ef0dd395743928897d6",
+      "commit": "9fc9201206c0a431e006c92603479a92198ef639",
+      "path": "research/integration/cross_project_integration_r129.json",
+      "blob": "96fb6a1ce61a903066d6e25dc9361cb753179251",
       "entries": [
         "SCM",
         "AWG-AGRI",
@@ -382,27 +373,26 @@
     }
   },
   "prior_complete_snapshot": {
-    "round": "R127",
+    "round": "R128",
     "latest_integration": {
-      "commit": "6a1ed4545c6d36713e4054478a71c5bd1127453b",
-      "path": "research/integration/cross_project_integration_r127.json",
-      "blob": "b4b2ca3e46edd562d7531426775a39338d75ec29",
+      "commit": "e5087f81dc32f6ec15fcb4ad893eb3fb322d9740",
+      "path": "research/integration/cross_project_integration_r128.json",
+      "blob": "4ebdc926acf451f7e5947ef0dd395743928897d6",
       "source_pins": 41,
       "repos": 11
     },
-    "scope": "Central and handoff CI success; broad UQ pending at R128 snapshot."
+    "scope": "Source, central, handoff and broad UQ CI success."
   },
   "prior_screened_coverage_audit": {
     "repo": "KitvisetLabs/Love-Money-AI-GPTs",
-    "commit": "942616b494e89852a0a9e7a7272a21afcc54542c",
-    "path": "datasets/chatgpt-context-summary/coverage-audit-r126.json",
-    "blob": "a7157b0dcaaa4cb6ba865ab49ac1dfdaee082303",
+    "commit": "5cc51e68134f742d5b05b71e2c0d84860bb3b1d7",
+    "path": "datasets/chatgpt-context-summary/coverage-audit-r128.json",
+    "blob": "87e30ba0003514ce443c8392d09099cb840f548b",
     "new_records": 0,
-    "unconsumed_cursors": 1,
+    "unconsumed_cursors": 0,
     "partial_queries": 0
   },
   "prior_round": {
-    "last_prior_complete": "R126",
-    "r127": "All source, central/handoff CI passed, broader UQ still pending."
+    "last_prior_complete": "R128"
   }
 }
