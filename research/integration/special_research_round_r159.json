@@ -1,0 +1,117 @@
+{
+  "round": "R159",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R159:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "1c3d3b2cd15fe61d8bef852e40a1c899da3788ae",
+          "path": "benchmarks/results/scm-gate002-null-reason-scope-2026-12-31.json",
+          "blob": "3f16b7c37ab2b21695de1a82fafb6ce6c2f237ec"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "1c3d3b2cd15fe61d8bef852e40a1c899da3788ae",
+          "path": "docs/SCM_GATE002_NULL_REASON_SCOPE_2026-12-31.md",
+          "blob": "dfbde3f299c1cb2d5387283ac29e082b8bc81fd2"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "5499624cdedf1af16b565a66768833cfa4bd7aa9",
+          "path": "research_tracks/QGR-008_G_PHASE69_SCM2_TOY_PAYLOAD_BYTES_VS_LABEL_2026-12-31.md",
+          "blob": "cb6d7eb31c565673588cc6be954b04973d057dea"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "5499624cdedf1af16b565a66768833cfa4bd7aa9",
+          "path": "research_tracks/QGR-008_G_PHASE69_SCM2_TOY_PAYLOAD_BYTES_VS_LABEL_2026-12-31.json",
+          "blob": "77c5c51365dca3092c4e297114b4396f8b215832"
+        }
+      ],
+      "delta": "288 synthetic reason/source/key/payload controls64 accept224 hold, independent SHA pins exact; prior 96 reason counts39 feasible52 support5 covariance. QGR toy2/8. No sensing or communication.",
+      "next": "Continue independently pinned reason and missingness scope.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R159:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "6f159640f65b4ed678d93892a6be2acb02b204ca",
+          "path": "docs/aw_g03fw_rice_salinity_water_service_loss.json",
+          "blob": "4fe5192d0c630e94f3bcc47789a50f85d3ca844b"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "6f159640f65b4ed678d93892a6be2acb02b204ca",
+          "path": "docs/aw_g03fx_pangola_irrigation_accounting_residual.json",
+          "blob": "8400c18bba4b505a8d858796738b6a3b30e20af0"
+        }
+      ],
+      "delta": "AWD water saving33.09/24.68% and moderate salinity loss8.2%, no same-service. Pangola historical accounting residual−38.65/−141.21 and margin2248.63 not water causality.",
+      "next": "Matched usable crop service and actual water.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R159:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "88299c37147ce64daa400978399533584cd9b8f1",
+          "path": "research/operations/PG_R159_AIR_N_NUTRIENT_CYCLE_SCOPE_2026-12-31.md",
+          "blob": "ea35699ed405fe5a6f82025b35d1733113e63dd4"
+        }
+      ],
+      "delta": "C/N enzyme1.03–1.44 vs P.58–.88 normalized, no N provenance.",
+      "next": "Isotope/mass source.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R159:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "88299c37147ce64daa400978399533584cd9b8f1",
+          "path": "research/operations/PG_R159_FUEL_TEMPORAL_LCA_SCOPE_2026-12-31.md",
+          "blob": "eff4c479ae69fd26eb34efd59be3fcd257d7a3b4"
+        }
+      ],
+      "delta": "Straw burning vs incorporation LCA temporal distinction, reported68 vs69% up-to, no liquid fuel or economics proof.",
+      "next": "Matched system boundaries/high-level LCA.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R159:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "88299c37147ce64daa400978399533584cd9b8f1",
+          "path": "research/operations/PG_R159_FOOD_GHANA_FONIO_KENYA_SCOPE_2026-12-31.md",
+          "blob": "350aa0a6bf5335ffd2d4dc0f2d839c5a6cb02512"
+        }
+      ],
+      "delta": "Ghana black fonio (Digitaria iburua), late/early WAC1.20859 p.003, swelling ratio1.07653 p.143; not Pangola. Kenya source held.",
+      "next": "Direct grass species/part and food safety evidence, no consumption.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}

@@ -1,3 +1,5 @@
+- **R159:** [16 สายหลักสองชุดและ LMH PEACE R09 + ACCESS R01](research/integration/CROSS_PROJECT_INTEGRATION_R159.md) · [A 11](research/integration/core_research_round_r159.json) · [B 5](research/integration/special_research_round_r159.json).
+
 - **LM CORE R236:** [Waqf อินเดีย: ทะเบียนและการเงินเพื่อศาสนา](research/LM-HIST-REL-R236.md) · [machine packet](research/datasets/LM-HIST-REL-R236.json).
 
 - **R158:** [16 สายหลักสองชุดและ LMH PEACE R08 + ACCESS R01](research/integration/CROSS_PROJECT_INTEGRATION_R158.md) · [A 11](research/integration/core_research_round_r158.json) · [B 5](research/integration/special_research_round_r158.json).
