@@ -1,3 +1,5 @@
+- **R143:** [ห้าสายหลัก / 11 โครงการ และงานแป้งจากหญ้าเคนยา](research/integration/CROSS_PROJECT_INTEGRATION_R143.md) · [Machine ledger](research/integration/cross_project_integration_r143.json) · SCM16 cases, AW2510 pass, 41 source pins, 10 independent checks.
+
 - **R142:** [ห้าสายหลัก / 11 โครงการ](research/integration/CROSS_PROJECT_INTEGRATION_R142.md) · [Machine ledger](research/integration/cross_project_integration_r142.json) · SCM72 toy points, AW2495 actual test passes, 41 source pins; screened74/25.
 
 - **R141:** [ห้าสายหลัก / 11 โครงการ](research/integration/CROSS_PROJECT_INTEGRATION_R141.md) · [Machine ledger](research/integration/cross_project_integration_r141.json) · SCM45 toy rows, AW2480 test passes, 41 source pins; screened74/25.

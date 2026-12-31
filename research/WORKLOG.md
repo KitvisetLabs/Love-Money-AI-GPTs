@@ -312,3 +312,5 @@ undefined
 - R142 — [five priorities and eleven projects](integration/CROSS_PROJECT_INTEGRATION_R142.md), 41 exact artifacts, ten independent checks, AW2495 pass, finite SCM support/covariance grid and input boundary evidence. Owner Kanutsanan Pongpanna.
 
 - R220 — TM3655/3656/3658/3659 separate additional grain and silver, account request, seed refusal and complaint. Owner Kanutsanan Pongpanna.
+
+- R143 — [five priorities, owner Kenya grass-flour lead, eleven projects](integration/CROSS_PROJECT_INTEGRATION_R143.md), 41 exact artifacts, ten checks, actual AW2510 pass, source follow-up. Owner Kanutsanan Pongpanna.
