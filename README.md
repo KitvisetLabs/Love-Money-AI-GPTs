@@ -1,3 +1,5 @@
+- **R191:** [16 สายหลักสองชุดและ LMH PEACE R41 + ACCESS R35](research/integration/CROSS_PROJECT_INTEGRATION_R191.md) · [A 11](research/integration/core_research_round_r191.json) · [B 5](research/integration/special_research_round_r191.json).
+
 - **LM CORE R268:** [รายได้ท้องถิ่นจริงกับกลุ่มตัวอย่างและเป้าหมาย](research/LM-HIST-REL-R268.md) · [machine packet](research/datasets/LM-HIST-REL-R268.json).
 
 - **R190:** [16 สายหลักสองชุดและ LMH PEACE R40 + ACCESS R34](research/integration/CROSS_PROJECT_INTEGRATION_R190.md) · [A 11](research/integration/core_research_round_r190.json) · [B 5](research/integration/special_research_round_r190.json).

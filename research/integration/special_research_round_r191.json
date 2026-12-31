@@ -1,0 +1,117 @@
+{
+  "round": "R191",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R191:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "400fd7e3d0725846c55c4108d1bf20a79bef0427",
+          "path": "benchmarks/results/scm-gate002-group-count-declaration-scope-2026-12-31.json",
+          "blob": "9ffa1101b5f310dc093ae4bd092394879ba0eb75"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "400fd7e3d0725846c55c4108d1bf20a79bef0427",
+          "path": "docs/SCM_GATE002_GROUP_COUNT_DECLARATION_SCOPE_2026-12-31.md",
+          "blob": "1d90cf9412227bade3d9f4b4cdc122c6027dca0f"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "aa06f29e5edc762b21e4fe7af5e38391109e2bff",
+          "path": "research_tracks/QGR-008_G_PHASE101_SCM2_TOY_NORMALIZATION_POLICY_2026-12-31.md",
+          "blob": "7aa7b566780de957b84d8f3717cfdc935f984d2c"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "aa06f29e5edc762b21e4fe7af5e38391109e2bff",
+          "path": "research_tracks/QGR-008_G_PHASE101_SCM2_TOY_NORMALIZATION_POLICY_2026-12-31.json",
+          "blob": "6b8d962141f9ccadf2ae8081af8907cacd123797"
+        }
+      ],
+      "delta": "800 focused controls64 accepted736 held, 64 declaration scope negatives, 96 exact margins; corrected checkout narrow success. Distinct R190 focused736, R189 focused672 and earlier broad. QGR independent NFC policy2/7.",
+      "next": "Next independently expected declaration lineage scope.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R191:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "0d753ca8c7d65ef8b589e54879e81d61e6c8b89b",
+          "path": "docs/aw_g03ii_wu_drip_rice_irrigation_match.json",
+          "blob": "9732b99a160c4fb3ff034b636abd954c49ff363e"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "0d753ca8c7d65ef8b589e54879e81d61e6c8b89b",
+          "path": "docs/aw_g03ij_chevallier_pangola_total_water_scope.json",
+          "blob": "d3f754a3534e6d2302766bf7247ee97343922fd4"
+        }
+      ],
+      "delta": "Wu Taiwan irrigation diff6734m³/ha ratio.5921, WUE reciprocal .70175 only conditional, WUE statistically nonsignificant. Martinique combined rain+irrigation120mm/month and quoted yield25t conditional14400m³/ha/year→1.736kgDM/m³; no actual irrigation.",
+      "next": "Matched actual irrigation/yield and field measurement.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R191:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "07f1ba56a106eed1a3bcb523daf8248a52e44862",
+          "path": "research/operations/PG_R191_AIR_N_IMMEDIATE_TILLER_IDENTITY_2027-01-01.md",
+          "blob": "0f36fd3f69df3d31c9426e094d1bc310269dd0b4"
+        }
+      ],
+      "delta": "Eskew1981 visual TableIII immediate exp3 tiller inner sheath/panicle .091/.065=1.4; exp4 panicle .003/leaf−.002 retained; remaining plant maturity .344/.012 not same tiller, no longitudinal mass. R188 rights and R190 maturity partition retained.",
+      "next": "Matched experimental stages/units, no field N mass or device.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R191:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "07f1ba56a106eed1a3bcb523daf8248a52e44862",
+          "path": "research/operations/PG_R191_FUEL_RESIDUE_LCA_DISCREPANCY_2027-01-01.md",
+          "blob": "fd04f59997469cde00cd616c82e91a80d8fd557a"
+        }
+      ],
+      "delta": "Thai Kirasamutranon2025 LCA table11950.43 vs prose12837.68kgCO2e delta887.25; scope sum12128.17 residual177.74; baseline reduction94.7626/94.3737, case2 comparison46.6077/42.6436 not17.4%; no liquid fuel or production.",
+      "next": "High-level source boundary, actual reference scope and discrepancy.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R191:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "07f1ba56a106eed1a3bcb523daf8248a52e44862",
+          "path": "research/operations/PG_R191_FOOD_NATIVE_LEAF_RETENTION_AUDIT_2027-01-01.md",
+          "blob": "1f8dd4c579fa6e47a8ebba177090fff1c1f9d793"
+        }
+      ],
+      "delta": "Britz1985 native leaf physiology TableI starch retention17.03146/8.25535% vs17/8.3, conditional export77.22/84.63, rate ratio.495984 vs photo1.023256 not mass; R188 leaf8.6/18% dry distinct. Kenya and Chatterton visual/voucher/stem/safety held.",
+      "next": "Actual native authenticated fresh/dry stem/leaf, independent safety evidence.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}
