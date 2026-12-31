@@ -58,7 +58,11 @@
 
 [Petition, settlement and bank docket scope](research/LM-HIST-REL-R204.md) · [machine-readable evidence](research/datasets/LM-HIST-REL-R204.json). Distinguish copper/silver penalty and source-dependent tax records.
 
-## Latest R133 source publication (2026-12-31 ICT)
+## Latest R134 source publication (2026-12-31 ICT)
+
+[ห้าสายหลักและ 11 โครงการ](research/integration/CROSS_PROJECT_INTEGRATION_R134.md) · [41 exact artifacts](research/integration/cross_project_integration_r134.json). SCM joint inclusion, Pangola water stress, grain yield attribution, modeled fuel table discrepancy, forage fraction closure. 74 screened entries/25 releases; no raw data.
+
+## Historical R133 source publication (2026-12-31 ICT)
 
 [ห้าสายหลัก / Five priorities and eleven repositories](research/integration/CROSS_PROJECT_INTEGRATION_R133.md) · [43 exact artifacts](research/integration/cross_project_integration_r133.json). SCM minimum support, น้ำเสริมถึงแปลง 4/2/0 จาก 8 ลิตรจำลอง, N รากพืช, เชื้อเพลิงและเส้นใย. AW2360 checks, 74 screened records, 364 model refs; four review PRs unmerged.
 
