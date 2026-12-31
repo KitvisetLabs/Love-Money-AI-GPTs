@@ -6300,6 +6300,17 @@ def verify_r252():
     assert len(m["cases"])==8 and all(expected[x["kind"]]==x["expected"] for x in m["cases"]) and all(v is None for v in m["limits"].values())
     print("R252 oil-control dossier: diplomatic claims vs signed procurement, no actual law or transaction")
 
+def verify_r253():
+    from datetime import date
+    p=json.loads((DATA/"LM-HIST-REL-R253.json").read_text(encoding="utf-8"))["model"];d=p["derived"]
+    t=[date.fromisoformat(x["date"]) for x in p["stages"]]
+    assert [(b-a).days for a,b in zip(t,t[1:])]==d["adjacent_days"]==[6,2,1,111,101,22,88,4,10839]
+    assert (t[7]-t[3]).days==d["signature_to_entry_days"]==322 and (t[6]-t[5]).days==22 and (t[8]-t[7]).days==4
+    expected={"proposal":"draft_not_effect","negotiation":"request_not_instrument","accepted_form":"form_agreement_not_execution","signature":"signature_not_entry","senate_consent":"consent_not_president_act","ratification":"ratification_before_exchange","exchange_entry":"historical_entry_compilation_only","proclamation":"later_not_entry","replacement":"historical_scope_closed","claimed_purchase":"hold_no_transaction"}
+    assert len(p["cases"])==10 and all(expected[x["type"]]==x["expected"] for x in p["cases"])
+    assert not p["scope"]["actual_note_instrument_bytes_obtained"] and all(v is None for v in p["limits"].values())
+    print("R253 ratification chronology and note form: historical documentary scope only")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6551,3 +6562,4 @@ if __name__=="__main__":
     verify_r250()
     verify_r251()
     verify_r252()
+    verify_r253()

@@ -432,3 +432,5 @@ undefined
 - R252: [May–June oil-control dossier vs November signed monopoly procurement note](LM-HIST-REL-R252.md). R175 screened-only audit 74/25. Research-owner: Kanutsanan Pongpanna.
 
 - R175: [independent A11/B5 and LMH PEACE R25 + ACCESS R19](integration/CROSS_PROJECT_INTEGRATION_R175.md). Research-owner: Kanutsanan Pongpanna.
+
+- R253: [monopoly-note ratification form and historical treaty entry chronology](LM-HIST-REL-R253.md). Screened-only R176 audit 74/25. Research-owner: Kanutsanan Pongpanna.

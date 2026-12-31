@@ -1,0 +1,259 @@
+{
+  "packet": "LM-HIST-REL-R253",
+  "task": "CORE:Love-Money-AI-GPTs / institutions of trade, treaty approval and monetary governance",
+  "input": "32e0d32c8a872442971f4ad9027dba497ecf84f2",
+  "access_date": "2026-12-31",
+  "sources": [
+    {
+      "id": "d1002",
+      "creator": "Edwin L. Neville",
+      "date": "1937-11-04",
+      "url": "https://history.state.gov/historicaldocuments/frus1937v04/d1002",
+      "locator": "pp876–877: Siam seeks exchange of notes similar British practice",
+      "rights": "Public government archival facts and paraphrase only; no scan or extensive source text",
+      "source_bytes_verified": false,
+      "access_scope": "direct web archive/signed treaty compilation; original ratification instruments not obtained"
+    },
+    {
+      "id": "d1005",
+      "creator": "Acting Secretary of State",
+      "date": "1937-11-04",
+      "url": "https://history.state.gov/historicaldocuments/frus1937v04/d1005",
+      "locator": "p878: proposed integral-part introductory statement for monopoly/real property notes",
+      "rights": "Public government archival facts and paraphrase only; no scan or extensive source text",
+      "source_bytes_verified": false,
+      "access_scope": "direct web archive/signed treaty compilation; original ratification instruments not obtained"
+    },
+    {
+      "id": "d1014",
+      "creator": "Secretary of State",
+      "date": "1937-11-10",
+      "url": "https://history.state.gov/historicaldocuments/frus1937v04/d1014",
+      "locator": "pp884–885: US proposes conformable ratification instruments, Senate review, not Siam Assembly",
+      "rights": "Public government archival facts and paraphrase only; no scan or extensive source text",
+      "source_bytes_verified": false,
+      "access_scope": "direct web archive/signed treaty compilation; original ratification instruments not obtained"
+    },
+    {
+      "id": "d1015",
+      "creator": "Edwin L. Neville",
+      "date": "1937-11-12",
+      "url": "https://history.state.gov/historicaldocuments/frus1937v04/d1015",
+      "locator": "pp885–886: Siam accepts draft notes and governmental ratification distinct from royal treaty/protocol",
+      "rights": "Public government archival facts and paraphrase only; no scan or extensive source text",
+      "source_bytes_verified": false,
+      "access_scope": "direct web archive/signed treaty compilation; original ratification instruments not obtained"
+    },
+    {
+      "id": "d1016",
+      "creator": "Secretary of State",
+      "date": "1937-11-12",
+      "url": "https://history.state.gov/historicaldocuments/frus1937v04/d1016",
+      "locator": "p886: accepts Siam governmental ratification form, US presidential ratification with Senate consent",
+      "rights": "Public government archival facts and paraphrase only; no scan or extensive source text",
+      "source_bytes_verified": false,
+      "access_scope": "direct web archive/signed treaty compilation; original ratification instruments not obtained"
+    },
+    {
+      "id": "signed",
+      "creator": "United States and Siam; treaty collection editor",
+      "date": "1937-11-13",
+      "url": "https://tile.loc.gov/storage-services/service/ll/lltreaties/lltreaties-ustbv011/lltreaties-ustbv011.pdf#page=1036",
+      "locator": "printed pp1016 treaty chronology; pp1026–1028 final protocol and monopoly exchange notes, 53 Stat1731 TS940",
+      "rights": "Public government archival facts and paraphrase only; no scan or extensive source text",
+      "source_bytes_verified": false,
+      "access_scope": "direct web archive/signed treaty compilation; original ratification instruments not obtained"
+    }
+  ],
+  "prior_packets": [
+    "LM-HIST-REL-R250",
+    "LM-HIST-REL-R251",
+    "LM-HIST-REL-R252"
+  ],
+  "model": {
+    "stages": [
+      {
+        "id": "proposal",
+        "date": "1937-11-04"
+      },
+      {
+        "id": "conformity_request",
+        "date": "1937-11-10"
+      },
+      {
+        "id": "accepted_form",
+        "date": "1937-11-12"
+      },
+      {
+        "id": "signed",
+        "date": "1937-11-13"
+      },
+      {
+        "id": "siam_ratified",
+        "date": "1938-03-04"
+      },
+      {
+        "id": "senate_advice_consent",
+        "date": "1938-06-13"
+      },
+      {
+        "id": "us_ratified",
+        "date": "1938-07-05"
+      },
+      {
+        "id": "exchange_entry",
+        "date": "1938-10-01"
+      },
+      {
+        "id": "proclaimed",
+        "date": "1938-10-05"
+      },
+      {
+        "id": "replaced",
+        "date": "1968-06-08"
+      }
+    ],
+    "scope": {
+      "proposed_integral_wording_not_signed_verbatim": true,
+      "siam_royal_instrument_treaty_protocol_only_reported": true,
+      "siam_governmental_notes_ratification_form_accepted": true,
+      "us_presidential_instrument_notes_included_intended": true,
+      "senate_advice_distinct_from_ratification": true,
+      "exchange_and_entry_same_date": true,
+      "proclamation_after_effect": true,
+      "actual_note_instrument_bytes_obtained": false
+    },
+    "cases": [
+      {
+        "id": "intro_proposal",
+        "type": "proposal",
+        "expected": "draft_not_effect"
+      },
+      {
+        "id": "ratification_request",
+        "type": "negotiation",
+        "expected": "request_not_instrument"
+      },
+      {
+        "id": "form_accepted",
+        "type": "accepted_form",
+        "expected": "form_agreement_not_execution"
+      },
+      {
+        "id": "signed",
+        "type": "signature",
+        "expected": "signature_not_entry"
+      },
+      {
+        "id": "senate",
+        "type": "senate_consent",
+        "expected": "consent_not_president_act"
+      },
+      {
+        "id": "us_ratified",
+        "type": "ratification",
+        "expected": "ratification_before_exchange"
+      },
+      {
+        "id": "exchange",
+        "type": "exchange_entry",
+        "expected": "historical_entry_compilation_only"
+      },
+      {
+        "id": "proclamation",
+        "type": "proclamation",
+        "expected": "later_not_entry"
+      },
+      {
+        "id": "replaced",
+        "type": "replacement",
+        "expected": "historical_scope_closed"
+      },
+      {
+        "id": "purchase",
+        "type": "claimed_purchase",
+        "expected": "hold_no_transaction"
+      }
+    ],
+    "derived": {
+      "adjacent_days": [
+        6,
+        2,
+        1,
+        111,
+        101,
+        22,
+        88,
+        4,
+        10839
+      ],
+      "signature_to_entry_days": 322,
+      "senate_to_us_ratification_days": 22,
+      "entry_to_proclamation_days": 4
+    },
+    "limits": {
+      "actual_siam_notes_original_instrument": null,
+      "actual_us_original_instrument": null,
+      "actual_purchases": null,
+      "actual_monopoly_existence": null,
+      "actual_commercial_violation": null,
+      "actual_current_legal_authority": null,
+      "actual_peace_effect": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare official 1966 successor treaty and operative history; Article 3 monopoly procurement distinction, not current legal advice."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Compare official 1966 successor treaty and operative history; Article 3 monopoly procurement distinction, not current legal advice."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Compare official 1966 successor treaty and operative history; Article 3 monopoly procurement distinction, not current legal advice."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Compare official 1966 successor treaty and operative history; Article 3 monopoly procurement distinction, not current legal advice."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Compare official 1966 successor treaty and operative history; Article 3 monopoly procurement distinction, not current legal advice."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Compare official 1966 successor treaty and operative history; Article 3 monopoly procurement distinction, not current legal advice."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Compare official 1966 successor treaty and operative history; Article 3 monopoly procurement distinction, not current legal advice."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Compare official 1966 successor treaty and operative history; Article 3 monopoly procurement distinction, not current legal advice."
+    }
+  ],
+  "limits": [
+    "Negotiated differing institutional form does not establish that the original executed note instruments were inspected. Signed treaty compilation provides chronology, not procurement evidence.",
+    "The 1937 instrument was replaced June 8 1968 according to compilation; no current law advice or continuing treaty claim.",
+    "No causal peace result or actual purchases, rates or approval."
+  ]
+}

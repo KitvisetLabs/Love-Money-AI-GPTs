@@ -1,3 +1,5 @@
+- **LM CORE R253:** [สยาม–สหรัฐฯ การให้สัตยาบันการค้า 1937–1938](research/LM-HIST-REL-R253.md) · [machine packet](research/datasets/LM-HIST-REL-R253.json).
+
 - **R175:** [16 สายหลักสองชุดและ LMH PEACE R25 + ACCESS R19](research/integration/CROSS_PROJECT_INTEGRATION_R175.md) · [A 11](research/integration/core_research_round_r175.json) · [B 5](research/integration/special_research_round_r175.json).
 
 - **LM CORE R252:** [สยาม 1937: การค้าน้ำมันและข้ออ้างผูกขาด](research/LM-HIST-REL-R252.md) · [machine packet](research/datasets/LM-HIST-REL-R252.json).
