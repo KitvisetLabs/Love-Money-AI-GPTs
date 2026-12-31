@@ -26,7 +26,11 @@
 
 [69 curated research records / 20 preserved releases](datasets/chatgpt-context-summary/research_directions_v20_manifest.json). No raw transcript or full-account scope.
 
-## Latest historical-finance research R216
+## Latest historical-finance research R217
+
+[รายได้วัดและอำนาจพิจารณา / institutional revenue and jurisdiction](research/LM-HIST-REL-R217.md) · [machine evidence](research/datasets/LM-HIST-REL-R217.json). Documentary instructions and fiscal categories not receipts or current authority.
+
+## Historical-finance research R216
 
 [ภาษีและชื่อผู้จ่าย / parallel tax receipts](research/LM-HIST-REL-R216.md) · [machine evidence](research/datasets/LM-HIST-REL-R216.json). Historical duty scopes, payer distinctions and petition claims not title or actual aggregate payment.
 

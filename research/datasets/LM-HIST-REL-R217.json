@@ -1,0 +1,236 @@
+{
+  "packet": "LM-HIST-REL-R217",
+  "input": "9c56b223b5176226cb37e8613c0f56b5db01430c",
+  "sources": [
+    {
+      "id": "house223b",
+      "tm": 3640,
+      "creator": "DDbDP contributors; UPZ 2 223 b edition metadata",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3640.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3640.xml",
+      "blob": "3bcaacd5e61bb58d7485444ea9bab7841152ea4f",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3640"
+    },
+    {
+      "id": "templerevenue",
+      "tm": 3642,
+      "creator": "DDbDP contributors; P.Tebt. 1 6 edition metadata",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3642.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3642.xml",
+      "blob": "fd987c2d5e48958410a89a32688ac14bcefd7df8",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3642"
+    },
+    {
+      "id": "jurisdiction",
+      "tm": 3643,
+      "creator": "DDbDP contributors; P.Tebt. 1 7 edition metadata",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3643.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3643.xml",
+      "blob": "3f2c5e4be772186a1f1b4de5d3a85ae3a19088b7",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3643"
+    },
+    {
+      "id": "revenue_register",
+      "tm": 3644,
+      "creator": "DDbDP contributors; P.Tebt. 1 8 [1] edition metadata",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3644.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3644.xml",
+      "blob": "10912b57486ce409d788c1e3fbd1fbba3026230f",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3644"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "house223b",
+      "tokens": [
+        "<num value=\"2\"/>",
+        "<num value=\"3\"/>",
+        "Ἐρασιστράτου",
+        "Σεμμίν",
+        "ἴσοδος καὶ ἔξοδος"
+      ]
+    },
+    {
+      "source": "templerevenue",
+      "tokens": [
+        "ἱερᾶς γῆς",
+        "<lem resp=\"BL 5.146\">",
+        "προστετάχαμεν",
+        "<num value=\"31\">λα</num>",
+        "εἰς θησαυροὺς καὶ φιάλας καὶ ποτήρια"
+      ]
+    },
+    {
+      "source": "jurisdiction",
+      "tokens": [
+        "δέχεσθαι ἐγκλήματα",
+        "<lem resp=\"BL 5.146\">",
+        "Εἰρηναῖον",
+        "Φαμενὼθ <num value=\"23\">κγ</num>"
+      ]
+    },
+    {
+      "source": "revenue_register",
+      "tokens": [
+        "<num value=\"5712\">Εψιβ</num>",
+        "<num value=\"1312\">Ατιβ</num>",
+        "<num value=\"1366\">Ατξϛ</num>",
+        "<num value=\"5\">ε</num>",
+        "<num value=\"1800\">Αω</num>"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "house223b",
+      "id": "UPZ 2 223 b",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "templerevenue",
+      "id": "P.Tebt. 1 6",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "jurisdiction",
+      "id": "P.Tebt. 1 7",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "revenue_register",
+      "id": "P.Tebt. 1 8 [1]",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "house223b": {
+      "reported_two_parts": true,
+      "reported_three_cubit_label": true,
+      "same_neighbor_names_as223a": 2,
+      "entrance_exit_mentioned": true,
+      "actual_same_property": null,
+      "actual_area": null,
+      "actual_payment": null,
+      "actual_title": null
+    },
+    "templerevenue": {
+      "year": 31,
+      "month": "Panemos",
+      "day_damaged": true,
+      "royal_instruction": true,
+      "revenue_classes": [
+        "sacred land",
+        "offices/privileges and service revenues",
+        "commercial and wage contributions",
+        "collections and vessels"
+      ],
+      "reported_interference_and_withholding": true,
+      "order_to_preserve_and_restore": true,
+      "actual_amount": null,
+      "actual_collection": null,
+      "actual_execution": null,
+      "actual_causal_religious_effect": null
+    },
+    "jurisdiction": {
+      "year": 3,
+      "month": "Phamenoth",
+      "day": 23,
+      "complaints_against_finance_subordinates_referred_to_dioiketes": true,
+      "editorial_variant_retained": true,
+      "actual_case_count": null,
+      "actual_adjudication": null,
+      "actual_financial_settlement": null
+    },
+    "revenue_register": {
+      "damaged_first_drachmas": 5712,
+      "damaged_first_obols": 3,
+      "adjacent_partial_numeric": 28,
+      "actual_first_relationship": null,
+      "lycia_revenue_increase_talents": 6,
+      "lycia_remainder": 1312,
+      "lycia_obols": 4,
+      "customs_shortfall_talents": 2,
+      "customs_shortfall_remainder": 1366,
+      "purple_lease_years": 5,
+      "purple_annual_silver_talent": 1,
+      "purple_annual_remainder": 1800,
+      "stipulated_drachmas_talent": 6000,
+      "stipulated_obols_drachma": 6,
+      "conditional_increase_drachmas": "111938/3",
+      "conditional_increase_obols": 223876,
+      "conditional_customs_shortfall_drachmas": 13366,
+      "conditional_purple_annual_drachmas": 7800,
+      "conditional_five_year_nominal": 39000,
+      "actual_collection": null,
+      "actual_cross_category_total": null,
+      "actual_realized_lease_receipts": null
+    },
+    "cross_scope": {
+      "royal_orders_distinct_from_actual_enforcement": true,
+      "actual_aggregate_money": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare source categories, legal routing and evidence of collection; do not infer actual coverage from orders or aggregate unmatched currencies/time."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Compare source categories, legal routing and evidence of collection; do not infer actual coverage from orders or aggregate unmatched currencies/time."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Compare source categories, legal routing and evidence of collection; do not infer actual coverage from orders or aggregate unmatched currencies/time."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Compare source categories, legal routing and evidence of collection; do not infer actual coverage from orders or aggregate unmatched currencies/time."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Compare source categories, legal routing and evidence of collection; do not infer actual coverage from orders or aggregate unmatched currencies/time."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Compare source categories, legal routing and evidence of collection; do not infer actual coverage from orders or aggregate unmatched currencies/time."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Compare source categories, legal routing and evidence of collection; do not infer actual coverage from orders or aggregate unmatched currencies/time."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Compare source categories, legal routing and evidence of collection; do not infer actual coverage from orders or aggregate unmatched currencies/time."
+    }
+  ],
+  "limits": [
+    "House fragment shared neighbor names and measure not title or same unique transaction.",
+    "Revenue-protection decree reports claims and orders; no amounts/execution or supernatural efficacy.",
+    "Jurisdiction rule is historical referral direction, no proven outcome; damaged revenue register distinct categories and terms, no summed cross-category amounts."
+  ]
+}

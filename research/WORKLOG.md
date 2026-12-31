@@ -298,3 +298,5 @@ undefined
 - R216 — TM3635–3638; payer distinction despite nominal duplicate, tenth/twentieth duty and petition 7/16 scope. Owner Kanutsanan Pongpanna.
 
 - R139 — [five priorities and eleven projects](integration/CROSS_PROJECT_INTEGRATION_R139.md), 41 exact artifacts, eight independent checks, AW2450 pass. Owner Kanutsanan Pongpanna.
+
+- R217 — TM3640/3642–3644; house fragment, temple revenue protection, jurisdiction referral, fiscal category/period distinctions, no actual payment. Owner Kanutsanan Pongpanna.

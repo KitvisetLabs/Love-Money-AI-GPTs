@@ -1,0 +1,12 @@
+# R217 — house fragment, temple revenue protection, jurisdiction and fiscal register
+
+Research-owner: Kanutsanan Pongpanna | 2026-12-31 ICT
+
+**สรุปไทย:** เอกสารทางเศรษฐกิจโบราณแยกคำสั่งคุ้มครองรายได้วัดกับการจัดเก็บจริง คำสั่งส่งเรื่องร้องเรียนกับคำตัดสิน และตัวเลขเงินได้รายปีจากยอดขาดหรือยอดเพิ่มของภาษีคนละประเภท
+
+- [UPZ 2 223 b / TM3640](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3640.xml): damaged house fragment, mentions two parts, three cubit label, ingress/egress and neighbor names Erasistratos and Semminis also in R214 223a. Candidate textual relationship, not actual same property/area or buyer title; no reconstructing missing price.
+- [P.Tebt. 1 6 / TM3642](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3642.xml): year31 Panemos damaged day, royal instruction referencing priest complaints about sacred land, office/service revenues, commerce/wages and collected offerings. Orders preservation and recovery of revenues, distinguishes service rights and revenues from actual collection. Editorial BL variants retained; actual amounts and execution unknown.
+- [P.Tebt. 1 7 / TM3643](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3643.xml): year3 Phamenoth23 royal direction to refer complaints involving finance subordinates to the dioiketes Irenaios rather than other jurisdictions. Local editorial variant preserved; recorded rule not proof of a case outcome or financial privilege today.
+- [P.Tebt. 1 8 / TM3644](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3644.xml): damaged first number5712 drachmas3 obols near partial28, relationship unknown. Separate Lycia revenue increase6 talents1312 drachmas4 obols and customs sale shortfall2 talents1366: with stipulated6000 drachmas/talent and6 obols/drachma, conditional37312⅔ and13366 drachmas. Purple dye concession five-year term and stated annual silver1 talent1800, conditional7800/year ×5=39000 nominal, not actual collection. Different scope/currency/timing; no cross-category sum or verified economic outcome.
+
+DDbDP TEI CC BY3.0, exact digital revisions and edition metadata. [Machine packet](datasets/LM-HIST-REL-R217.json), reproduce `python research/verify_research_register.py`. Abhidhamma as ethical/source-critical lens only. Next seek dated execution/receipts and separate institutional functions from causal efficacy.

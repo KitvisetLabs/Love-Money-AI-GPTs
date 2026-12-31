@@ -5515,6 +5515,37 @@ def verify_r216():
     assert e["different_tax_rates_not_interchangeable"] and e["actual_total_tax"] is None and len(p["lane_status"])==8
     print("R216: distinct payer, tenth/twentieth duty, duplicate and petition scope")
 
+
+def verify_r217():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    from fractions import Fraction as F
+    import hashlib
+    p=json.loads((DATA / "LM-HIST-REL-R217.json").read_text(encoding="utf-8")); m=p["model"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+bytes([0])+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); a=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and all(t in txt for t in a["tokens"])
+    a,b,c,d,e=(m[k] for k in ("house223b","templerevenue","jurisdiction","revenue_register","cross_scope"))
+    assert a["reported_two_parts"] and a["reported_three_cubit_label"] and a["same_neighbor_names_as223a"]==2 and all(a[k] is None for k in ("actual_same_property","actual_area","actual_payment","actual_title"))
+    assert b["royal_instruction"] and b["day_damaged"] and b["order_to_preserve_and_restore"] and len(b["revenue_classes"])==4 and all(b[k] is None for k in ("actual_amount","actual_collection","actual_execution","actual_causal_religious_effect"))
+    assert c["complaints_against_finance_subordinates_referred_to_dioiketes"] and c["editorial_variant_retained"] and all(c[k] is None for k in ("actual_case_count","actual_adjudication","actual_financial_settlement"))
+    t=d["stipulated_drachmas_talent"]; o=d["stipulated_obols_drachma"]
+    v=d["lycia_revenue_increase_talents"]*t+d["lycia_remainder"]+F(d["lycia_obols"],o)
+    assert v==F(d["conditional_increase_drachmas"])==F(111938,3) and v*o==d["conditional_increase_obols"]==223876
+    assert d["customs_shortfall_talents"]*t+d["customs_shortfall_remainder"]==d["conditional_customs_shortfall_drachmas"]==13366
+    assert d["purple_annual_silver_talent"]*t+d["purple_annual_remainder"]==d["conditional_purple_annual_drachmas"]==7800 and d["purple_lease_years"]*d["conditional_purple_annual_drachmas"]==d["conditional_five_year_nominal"]==39000
+    assert all(d[k] is None for k in ("actual_first_relationship","actual_collection","actual_cross_category_total","actual_realized_lease_receipts")) and e["royal_orders_distinct_from_actual_enforcement"] and e["actual_aggregate_money"] is None and len(p["lane_status"])==8
+    print("R217: property fragment and revenue instructions, jurisdiction and non-combinable fiscal categories")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -5730,3 +5761,4 @@ if __name__=="__main__":
     verify_r214()
     verify_r215()
     verify_r216()
+    verify_r217()
