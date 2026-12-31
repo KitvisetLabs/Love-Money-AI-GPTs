@@ -384,3 +384,5 @@ undefined
 - R160: [independent A11/B5 and LMH PEACE R10 + ACCESS R04](integration/CROSS_PROJECT_INTEGRATION_R160.md). Research-owner: Kanutsanan Pongpanna.
 
 - R161: [independent A11/B5 and LMH PEACE R11 + ACCESS R05](integration/CROSS_PROJECT_INTEGRATION_R161.md). Research-owner: Kanutsanan Pongpanna.
+
+- R162: [independent A11/B5 and LMH PEACE R12 + ACCESS R06](integration/CROSS_PROJECT_INTEGRATION_R162.md). Research-owner: Kanutsanan Pongpanna.

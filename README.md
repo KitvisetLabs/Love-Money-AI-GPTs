@@ -1,3 +1,5 @@
+- **R162:** [16 สายหลักสองชุดและ LMH PEACE R12 + ACCESS R06](research/integration/CROSS_PROJECT_INTEGRATION_R162.md) · [A 11](research/integration/core_research_round_r162.json) · [B 5](research/integration/special_research_round_r162.json).
+
 - **LM CORE R239:** [กองทุนศาสนสถานระยะยาว: บำนาญ เงินสด และทรัพย์ถือแทน](research/LM-HIST-REL-R239.md) · [machine packet](research/datasets/LM-HIST-REL-R239.json).
 
 - **R161:** [16 สายหลักสองชุดและ LMH PEACE R11 + ACCESS R05](research/integration/CROSS_PROJECT_INTEGRATION_R161.md) · [A 11](research/integration/core_research_round_r161.json) · [B 5](research/integration/special_research_round_r161.json).
