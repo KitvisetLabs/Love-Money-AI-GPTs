@@ -547,3 +547,5 @@ undefined
 
 ## R203 2027-01-01 ICT
 - [Cross-project research](integration/CROSS_PROJECT_INTEGRATION_R203.md) 117 exact source pins; 16 separate primary tracks; independent LMH revision controls.
+
+- [R281 annual vintage](LM-HIST-REL-R281.md): year rev+13149 expense+13147 proxy+2; exact visual source and stock scope.
