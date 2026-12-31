@@ -258,3 +258,5 @@ undefined
 - R206 — TM3579–3582 exact source, repeated bank key, textual correction and different service-right stages, unknown actual transfers. Owner Kanutsanan Pongpanna.
 
 - R129 — [five priorities and eleven repos](integration/CROSS_PROJECT_INTEGRATION_R129.md), 41 pins, eight independent comparisons, source CI and remaining broad UQ status. Owner Kanutsanan Pongpanna.
+
+- R207 — TM3583–3586 exact primary, dual regnal labels, role-specific tenth levies and candidate plot/house identity hold. Owner Kanutsanan Pongpanna.

@@ -10,7 +10,11 @@
 
 [69 curated research records / 20 preserved releases](datasets/chatgpt-context-summary/research_directions_v20_manifest.json). No raw transcript or full-account scope.
 
-## Latest historical-finance research R206
+## Latest historical-finance research R207
+
+[Dual regnal dates and role-specific property evidence](research/LM-HIST-REL-R207.md) · [machine evidence](research/datasets/LM-HIST-REL-R207.json). Nominal levies do not prove payment or parcel identity.
+
+## Historical-finance research R206
 
 [Repeated bank key and service-right stages](research/LM-HIST-REL-R206.md) · [machine evidence](research/datasets/LM-HIST-REL-R206.json). Separate archival evidence and actual payment.
 

@@ -5232,6 +5232,33 @@ def verify_r206():
     assert m["fragment"]["amount"] is None and m["unavailable"]["absence_of_transaction"] is None and m["stage"]["different_condition"] and m["stage"]["aggregate_fraction"] is None and len(p["lane_status"])==8
     print("R206: repeated bank key, editorial age correction, stage-specific rights and unavailable source controls")
 
+
+def verify_r207():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    from fractions import Fraction as F
+    import hashlib
+    p=json.loads((DATA / "LM-HIST-REL-R207.json").read_text(encoding="utf-8")); m=p["model"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+bytes([0])+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); a=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and all(t in txt for t in a["tokens"])
+    for r in m["bank_rows"]:
+        assert r["year"][0]-r["year"][1]==3 and r["talents"]*6000+r["remainder"]==r["conditional_base"] and F(r["duty"],r["conditional_base"])==F(r["ratio"])==F(1,10) and r["actual_payment"] is None
+    a,b,c=m["contract181"],m["year14"],m["year15_candidate"]
+    assert a["conditional_month_span"]*a["conditional_days_per_month"]-a["contract_day"]+a["bank_day"]==a["conditional_elapsed_days"]==89 and a["reported_sellers"]==4 and F(a["printed_cubits"])==F(5,4) and a["actual_unique_area"] is None
+    assert F(m["bank_rows"][1]["conditional_base"],m["bank_rows"][2]["conditional_base"])==b["conditional_base_ratio"]==4 and b["actual_same_property"] is None and b["actual_total_share"] is None
+    assert F(m["bank_rows"][3]["conditional_base"],m["bank_rows"][0]["conditional_base"])==F(c["conditional_base_ratio"])==F(1,2) and c["earlier_bare_plot_later_house"] and c["actual_same_property"] is None and c["actual_resale_profit"] is None and m["aggregate_duty"] is None and len(p["lane_status"])==8
+    print("R207: role/date dual year labels, repeated area and candidate property identity controls")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -5437,3 +5464,4 @@ if __name__=="__main__":
     verify_r204()
     verify_r205()
     verify_r206()
+    verify_r207()
