@@ -260,3 +260,5 @@ undefined
 - R129 — [five priorities and eleven repos](integration/CROSS_PROJECT_INTEGRATION_R129.md), 41 pins, eight independent comparisons, source CI and remaining broad UQ status. Owner Kanutsanan Pongpanna.
 
 - R207 — TM3583–3586 exact primary, dual regnal labels, role-specific tenth levies and candidate plot/house identity hold. Owner Kanutsanan Pongpanna.
+
+- R130 — [five priorities and eleven repos](integration/CROSS_PROJECT_INTEGRATION_R130.md), 41 pins, independent calculations, registry watch and source/CI scope. Owner Kanutsanan Pongpanna.

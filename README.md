@@ -30,7 +30,11 @@
 
 [Petition, settlement and bank docket scope](research/LM-HIST-REL-R204.md) · [machine-readable evidence](research/datasets/LM-HIST-REL-R204.json). Distinguish copper/silver penalty and source-dependent tax records.
 
-## Latest R129 source publication (2026-12-31 ICT)
+## Latest R130 source publication (2026-12-31 ICT)
+
+[Five priority lane results and all 11 repositories](research/integration/CROSS_PROJECT_INTEGRATION_R130.md) · [41 exact artifacts](research/integration/cross_project_integration_r130.json). SCM source vs selection-conditioned mixture, Pangola soil/water and Thai AWG, N-residue C:N, biodiesel scope, hay-standard boundary. 364 model refs, 71 screened directions, AW2311 actual checks, four PRs unmerged.
+
+## Historical R129 source publication (2026-12-31 ICT)
 
 [Five priority lane results and all 11 repositories](research/integration/CROSS_PROJECT_INTEGRATION_R129.md) · [41 exact artifacts](research/integration/cross_project_integration_r129.json). SCM bounded profile mixture, blue-green rice cycles and capture scope, N residue interaction, fuel coproduct ranking, Pangola carbohydrate overlap. 364 model refs, 70 screened directions, AW2296 actual checks; four PRs unmerged, no physical efficacy.
 
