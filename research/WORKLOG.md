@@ -434,3 +434,5 @@ undefined
 - R175: [independent A11/B5 and LMH PEACE R25 + ACCESS R19](integration/CROSS_PROJECT_INTEGRATION_R175.md). Research-owner: Kanutsanan Pongpanna.
 
 - R253: [monopoly-note ratification form and historical treaty entry chronology](LM-HIST-REL-R253.md). Screened-only R176 audit 74/25. Research-owner: Kanutsanan Pongpanna.
+
+- R176: [independent A11/B5 and LMH PEACE R26 + ACCESS R20](integration/CROSS_PROJECT_INTEGRATION_R176.md). Research-owner: Kanutsanan Pongpanna.

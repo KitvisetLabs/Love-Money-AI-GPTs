@@ -1,0 +1,117 @@
+{
+  "round": "R176",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R176:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "05f212d283798c97837356f25eec184aa3c3bde3",
+          "path": "benchmarks/results/scm-gate002-group-payload-count-2026-12-31.json",
+          "blob": "65373118c3a25d0927ba62562de0ec0599ba4930"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "05f212d283798c97837356f25eec184aa3c3bde3",
+          "path": "docs/SCM_GATE002_GROUP_PAYLOAD_COUNT_2026-12-31.md",
+          "blob": "4ba900e76ee3d55b97f82b0cf1f1ac6d1cd65a4e"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "ee822b64c1b8fbb43ca2ef4468ac958ffab6cda4",
+          "path": "research_tracks/QGR-008_G_PHASE86_SCM2_TOY_SAME_ORIGIN_RECEIPTS_2026-12-31.md",
+          "blob": "c4f04f27224afd33ec72bb5e0f1cbcc85bcf87af"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "ee822b64c1b8fbb43ca2ef4468ac958ffab6cda4",
+          "path": "research_tracks/QGR-008_G_PHASE86_SCM2_TOY_SAME_ORIGIN_RECEIPTS_2026-12-31.json",
+          "blob": "4bfa963cc85a8d634be6ac8b281551bb8d4df394"
+        }
+      ],
+      "delta": "Compact group payload count736 controls64 accepted672 held incl64 typed count and64 count-pin holds; 96 exact margins; QGR2/8 same toy origin distinct IDs, zero actual independent.",
+      "next": "Separate explicit missing evidence and exact boundary scopes.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R176:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "32029a7db5b5a1a003ec44363ca8b750fb4b9dfc",
+          "path": "docs/aw_g03he_tabbal_rice_water_input_productivity_scope.json",
+          "blob": "eeff46dd97b6f0eaf4e3db255cb5e14d7a9c7b4b"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "32029a7db5b5a1a003ec44363ca8b750fb4b9dfc",
+          "path": "docs/aw_g03hf_parada_1962_mixed_pangola_n_boundary.json",
+          "blob": "f3fceaac8431bd34ea3073f34a1b50c11d33f144"
+        }
+      ],
+      "delta": "Tabbal conditional productivity +27.16–44.44% vs source25–48% aggregate, 1962 mixed Pangola255/276lb gain/ac/184d not irrigation.",
+      "next": "Matched actual water service and cost.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R176:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "a57e28a14e7e93a7c98b5df6d461ca7f5bc20600",
+          "path": "research/operations/PG_R176_AIR_N_MWEA_TABLE21_RECONCILIATION_SCOPE_2026-12-31.md",
+          "blob": "a9d0e92e6a7eb51f4246e58e138cb44a5127f5cc"
+        }
+      ],
+      "delta": "Oyange same study Table21 seven rows meanN12 vs printed11.1; biomass8855.714 vs8855.7; table maxima19303/32.8 vs abstract14920/37.6, earlier ratio held no tracer.",
+      "next": "Mass provenance and safety constraints.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R176:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "a57e28a14e7e93a7c98b5df6d461ca7f5bc20600",
+          "path": "research/operations/PG_R176_FUEL_HISTORIC_COST_SENSITIVITY_SCOPE_2026-12-31.md",
+          "blob": "92464c5609824672f08e772d279f46aadda5e79d"
+        }
+      ],
+      "delta": "Takimura model177/171/147JPY/L, differences3.390/16.949%, not additive or current/actual fuel costs.",
+      "next": "High level LCA boundaries, no hazardous process.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R176:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "a57e28a14e7e93a7c98b5df6d461ca7f5bc20600",
+          "path": "research/operations/PG_R176_FOOD_NATIVE_AMYLOSE_CHAIN_SCOPE_2026-12-31.md",
+          "blob": "0f182372cbe920a25baeae561ece6708c64f6e9f"
+        }
+      ],
+      "delta": "Native starch amylose18.7/19.6/19.8% DPn1040/1120/1420, range1.1pp ratio1.365; not Pangola approvals, R168 conditional hold/Kenya unverified.",
+      "next": "Direct species/part and safety evidence, no consumption.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}
