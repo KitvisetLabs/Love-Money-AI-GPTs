@@ -316,3 +316,5 @@ undefined
 - R143 — [five priorities, owner Kenya grass-flour lead, eleven projects](integration/CROSS_PROJECT_INTEGRATION_R143.md), 41 exact artifacts, ten checks, actual AW2510 pass, source follow-up. Owner Kanutsanan Pongpanna.
 
 - R221 — TM3660/3666/3667/3674/3675 erased label, land register copy chains and separate oil concession claims. Owner Kanutsanan Pongpanna.
+
+- R144 — [five priorities, grass flour literature, eleven projects](integration/CROSS_PROJECT_INTEGRATION_R144.md), 41 exact artifacts, ten checks, actual AW2525 pass, Kenya follow-up and 2026 source. Owner Kanutsanan Pongpanna.
