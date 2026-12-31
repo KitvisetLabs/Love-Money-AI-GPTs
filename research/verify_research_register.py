@@ -6268,6 +6268,24 @@ def verify_r250():
     assert all(m["signed"].values()) and all(m["draft"].values()) and all(v is None for v in m["limits"].values())
     print("R250 treaty scope: 9 fictional predicate controls; no actual title or authority")
 
+def verify_r251():
+    from datetime import date
+    m=json.loads((DATA/"LM-HIST-REL-R251.json").read_text(encoding="utf-8"))
+    dates=[date.fromisoformat(x["date"]) for x in m["sources"]]; q=m["model"]; d=q["derived"]
+    assert [(b-a).days for a,b in zip(dates,dates[1:])]==d["adjacent_days"]==[32,7,3,7,1,10]
+    assert (dates[-1]-dates[0]).days==d["total_days"]==60
+    assert sum(q["draft_two"].values())==d["draft_categories"]==4 and not q["signed"]["explicit_draft_transfer_no_delay_clause_retained"]
+    assert all(q["signed"][k] for k in ("payment_control_mfn","protocol_5_unconditional","protocol_5_competitive_relationships","protocol_5_treaty_preservation","protocol_1_national_treatment_floor","protocol_3_mfn_exceptions","monopoly_note_separate"))
+    def classify(x):
+        if x["control"] is False:return "trigger_not_established"
+        if x["control"] is None:return "hold_unknown_trigger"
+        if x["like"] is not True or any(x[k] is None for k in ("mfn","competition","treaty")):return "hold_unknown_comparison"
+        if not all(x[k] for k in ("mfn","competition","treaty")):return "toy_adverse_scope"
+        return "toy_review_only"
+    assert len(q["cases"])==9 and all(classify(x)==x["expected"] for x in q["cases"])
+    assert sum(classify(x)=="toy_review_only" for x in q["cases"])==1 and all(v is None for v in q["limits"].values())
+    print("R251 payment-control final protocol and draft placement: nine fictional controls, no actual transfer")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6517,3 +6535,4 @@ if __name__=="__main__":
     verify_r248()
     verify_r249()
     verify_r250()
+    verify_r251()

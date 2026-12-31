@@ -424,3 +424,5 @@ undefined
 - R250: [1937 signed reciprocal property vs draft and payment](LM-HIST-REL-R250.md). Screened-only coverage audit R173 retains 74/25. Research-owner: Kanutsanan Pongpanna.
 
 - R173: [independent A11/B5 and LMH PEACE R23 + ACCESS R17](integration/CROSS_PROJECT_INTEGRATION_R173.md). Research-owner: Kanutsanan Pongpanna.
+
+- R251: [1937 international-payment control, final protocol, monopoly note distinction](LM-HIST-REL-R251.md). R174 screened-only audit retains 74/25. Research-owner: Kanutsanan Pongpanna.

@@ -1,0 +1,264 @@
+{
+  "packet": "LM-HIST-REL-R251",
+  "task": "CORE:Love-Money-AI-GPTs / history of monetary and trade institutions",
+  "input": "2aecefa3dcdb668c063769ceb0804f04d82d4378",
+  "access_date": "2026-12-31",
+  "sources": [
+    {
+      "id": "d980",
+      "creator": "US Secretary of State",
+      "date": "1937-09-14",
+      "url": "https://history.state.gov/historicaldocuments/frus1937v04/d980",
+      "locator": "Draft (1) Art VIII, Draft (2) Art 3 pp850–851: separate transfer, exchange rates/surcharges, formalities and noncommercial rules",
+      "rights": "Public government archival facts and paraphrase only, no scan/text republication",
+      "source_bytes_verified": false,
+      "access_scope": "direct web archive text; not certified original"
+    },
+    {
+      "id": "d987",
+      "creator": "Edwin L. Neville",
+      "date": "1937-10-16",
+      "url": "https://history.state.gov/historicaldocuments/frus1937v04/d987",
+      "locator": "pp861–863: Siam proposes replace explicit payment paragraphs with general MFN",
+      "rights": "Public government archival facts and paraphrase only, no scan/text republication",
+      "source_bytes_verified": false,
+      "access_scope": "direct web archive text; not certified original"
+    },
+    {
+      "id": "d992",
+      "creator": "US Secretary of State",
+      "date": "1937-10-23",
+      "url": "https://history.state.gov/historicaldocuments/frus1937v04/d992",
+      "locator": "pp867–868: asks unconditional MFN and competitive/treaty preservation",
+      "rights": "Public government archival facts and paraphrase only, no scan/text republication",
+      "source_bytes_verified": false,
+      "access_scope": "direct web archive text; not certified original"
+    },
+    {
+      "id": "d993",
+      "creator": "Edwin L. Neville",
+      "date": "1937-10-26",
+      "url": "https://history.state.gov/historicaldocuments/frus1937v04/d993",
+      "locator": "pp868–869: Siam suggests protocol placement",
+      "rights": "Public government archival facts and paraphrase only, no scan/text republication",
+      "source_bytes_verified": false,
+      "access_scope": "direct web archive text; not certified original"
+    },
+    {
+      "id": "d998",
+      "creator": "Acting Secretary of State, Sumner Welles",
+      "date": "1937-11-02",
+      "url": "https://history.state.gov/historicaldocuments/frus1937v04/d998",
+      "locator": "pp873–875: initial transmitted wording and protocol seventh-paragraph locator",
+      "rights": "Public government archival facts and paraphrase only, no scan/text republication",
+      "source_bytes_verified": false,
+      "access_scope": "direct web archive text; not certified original"
+    },
+    {
+      "id": "d999",
+      "creator": "Acting Secretary of State, Sumner Welles",
+      "date": "1937-11-03",
+      "url": "https://history.state.gov/historicaldocuments/frus1937v04/d999",
+      "locator": "p875: replace original sixth and seventh paragraphs; protocol locator last paragraph",
+      "rights": "Public government archival facts and paraphrase only, no scan/text republication",
+      "source_bytes_verified": false,
+      "access_scope": "direct web archive text; not certified original"
+    },
+    {
+      "id": "signed",
+      "creator": "United States and Siam",
+      "date": "1937-11-13",
+      "url": "https://tile.loc.gov/storage-services/service/ll/lltreaties/lltreaties-ustbv011/lltreaties-ustbv011.pdf#page=1036",
+      "locator": "printed pp1019–1020 Art3 final para; pp1026–1027 final protocol §1/§3/§5; pp1027–1028 exchange of monopoly notes",
+      "rights": "Public government archival facts and paraphrase only, no scan/text republication",
+      "source_bytes_verified": false,
+      "access_scope": "direct web archive text; not certified original"
+    }
+  ],
+  "prior_packets": [
+    "LM-HIST-REL-R248",
+    "LM-HIST-REL-R249",
+    "LM-HIST-REL-R250"
+  ],
+  "model": {
+    "draft_two": {
+      "import_transfer_no_delay": true,
+      "fx_rate_taxes_any_article_comparators": true,
+      "formalities_like_article_comparator": true,
+      "noncommercial_nondiscrimination": true
+    },
+    "signed": {
+      "payment_control_mfn": true,
+      "protocol_5_unconditional": true,
+      "protocol_5_competitive_relationships": true,
+      "protocol_5_treaty_preservation": true,
+      "protocol_1_national_treatment_floor": true,
+      "protocol_3_mfn_exceptions": true,
+      "monopoly_note_separate": true,
+      "explicit_draft_transfer_no_delay_clause_retained": false
+    },
+    "cases": [
+      {
+        "id": "no_control",
+        "control": false,
+        "like": null,
+        "mfn": null,
+        "competition": null,
+        "treaty": null,
+        "expected": "trigger_not_established"
+      },
+      {
+        "id": "unknown_control",
+        "control": null,
+        "like": true,
+        "mfn": true,
+        "competition": true,
+        "treaty": true,
+        "expected": "hold_unknown_trigger"
+      },
+      {
+        "id": "matched",
+        "control": true,
+        "like": true,
+        "mfn": true,
+        "competition": true,
+        "treaty": true,
+        "expected": "toy_review_only"
+      },
+      {
+        "id": "mfn_unknown",
+        "control": true,
+        "like": true,
+        "mfn": null,
+        "competition": true,
+        "treaty": true,
+        "expected": "hold_unknown_comparison"
+      },
+      {
+        "id": "mfn_adverse",
+        "control": true,
+        "like": true,
+        "mfn": false,
+        "competition": true,
+        "treaty": true,
+        "expected": "toy_adverse_scope"
+      },
+      {
+        "id": "competition_adverse",
+        "control": true,
+        "like": true,
+        "mfn": true,
+        "competition": false,
+        "treaty": true,
+        "expected": "toy_adverse_scope"
+      },
+      {
+        "id": "treaty_adverse",
+        "control": true,
+        "like": true,
+        "mfn": true,
+        "competition": true,
+        "treaty": false,
+        "expected": "toy_adverse_scope"
+      },
+      {
+        "id": "unmatched_article",
+        "control": true,
+        "like": false,
+        "mfn": true,
+        "competition": true,
+        "treaty": true,
+        "expected": "hold_unknown_comparison"
+      },
+      {
+        "id": "unknown_competition",
+        "control": true,
+        "like": true,
+        "mfn": true,
+        "competition": null,
+        "treaty": true,
+        "expected": "hold_unknown_comparison"
+      }
+    ],
+    "derived": {
+      "adjacent_days": [
+        32,
+        7,
+        3,
+        7,
+        1,
+        10
+      ],
+      "total_days": 60,
+      "draft_categories": 4,
+      "signed_protocol_payment_constraints": 3,
+      "conditional_review_cases": 1
+    },
+    "limits": {
+      "actual_exchange_rate": null,
+      "actual_control_active": null,
+      "actual_transfer": null,
+      "actual_delay": null,
+      "actual_fees": null,
+      "actual_monopoly_purchase": null,
+      "actual_legal_violation": null,
+      "actual_current_law": null,
+      "actual_peace_effect": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Investigate R251 distinct monopoly note and contemporaneous Siamese oil monopoly correspondence 1937–38; actual purchase evidence and scope."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Investigate R251 distinct monopoly note and contemporaneous Siamese oil monopoly correspondence 1937–38; actual purchase evidence and scope."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Investigate R251 distinct monopoly note and contemporaneous Siamese oil monopoly correspondence 1937–38; actual purchase evidence and scope."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Investigate R251 distinct monopoly note and contemporaneous Siamese oil monopoly correspondence 1937–38; actual purchase evidence and scope."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Investigate R251 distinct monopoly note and contemporaneous Siamese oil monopoly correspondence 1937–38; actual purchase evidence and scope."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Investigate R251 distinct monopoly note and contemporaneous Siamese oil monopoly correspondence 1937–38; actual purchase evidence and scope."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Investigate R251 distinct monopoly note and contemporaneous Siamese oil monopoly correspondence 1937–38; actual purchase evidence and scope."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Investigate R251 distinct monopoly note and contemporaneous Siamese oil monopoly correspondence 1937–38; actual purchase evidence and scope."
+    }
+  ],
+  "limits": [
+    "General MFN plus final protocol §5 is not the same express absolute payment transfer guarantee in draft (2); no inferred actual delays/violations.",
+    "Protocol §1 supplements national-treatment matters and §3 exceptions qualify MFN scope. Monopoly procurement notes are distinct from payment rights.",
+    "Toy like-product matched comparison is a research control only; not substantive current law, treaty adjudication or financial advice."
+  ]
+}
