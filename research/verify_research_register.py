@@ -6094,6 +6094,25 @@ def verify_r242():
     assert m["institution"]["independent_examination_reported"] and not m["institution"]["audit_opinion_present"] and all(v is None for v in m["limits"].values())
     print("R242 independent examination, reported funds and deposits, conditional allocation; no actual cash flow reconstructed")
 
+def verify_r243():
+    m=json.loads((DATA/"LM-HIST-REL-R243.json").read_text(encoding="utf-8"))["model"]
+    c=m["cumulative"]; y=m["fy2023"]; d=m["derived"]
+    assert c["commitments"]-c["deposits"]==d["commitment_minus_deposit"]
+    assert c["deposits"]+c["agent_interest"]+c["recipient_interest_returned"]+c["other_income"]==c["sources"]
+    assert c["transfers"]-c["refunds"]==c["net_funded"]
+    assert c["net_funded"]-c["recipient_reported_spend"]==c["recipient_balance"]==d["cumulative_net_funded_less_reported_exp"]
+    assert c["net_funded"]+c["agent_fee"]+c["bank_charge"]+c["other_expenditure"]==d["cumulative_component_uses"]
+    assert c["uses_reported"]-d["cumulative_component_uses"]==d["cumulative_reported_minus_component_uses"]==1
+    assert c["sources"]-c["uses_reported"]==c["agent_closing_balance"]
+    assert y["deposits"]+y["agent_interest"]+y["recipient_interest_returned"]+y["other_income"]==y["sources"]
+    assert y["transfers"]-y["refunds"]==y["net_funded"]
+    assert y["net_funded"]+y["agent_fee"]+y["bank_charge"]+y["other_expenditure"]==y["uses"]
+    assert y["sources"]-y["uses"]==d["annual_agent_change"] and y["agent_opening"]+d["annual_agent_change"]==y["agent_closing"]
+    assert y["net_funded"]-y["recipient_spend_reported"]==d["annual_net_less_reported_exp"]
+    assert y["recipient_balance_change_reported"]-d["annual_net_less_reported_exp"]==1
+    assert all(v is None for v in m["limits"].values())
+    print("R243 historical PBF commitment deposit transfer and reported spend scopes, one-dollar residuals held")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6335,3 +6354,4 @@ if __name__=="__main__":
     verify_r240()
     verify_r241()
     verify_r242()
+    verify_r243()

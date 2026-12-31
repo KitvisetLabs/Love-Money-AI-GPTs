@@ -1,0 +1,138 @@
+{
+  "packet": "LM-HIST-REL-R243",
+  "task": "CORE:Love-Money-AI-GPTs / global monetary institutions and political economy",
+  "input": "dd81a1e6f9d79601291d53f3189dc638769f8166",
+  "access_date": "2026-12-31",
+  "sources": [
+    {
+      "id": "UN-PBF-FIN-2023",
+      "creator": "UNDP Multi-Partner Trust Fund Office, Peacebuilding Fund Consolidated Annual Financial Report 2023",
+      "url": "https://www.un.org/peacebuilding/sites/default/files/documents/pbf_2023_financial_report.pdf",
+      "locator": "Definitions, financial performance table1, table2 total, table3 interest, transfer section",
+      "rights": "Selected public facts and independent numerical derivations, source text and table not copied; exact reuse rights unverified",
+      "source_bytes_verified": false,
+      "access_scope": "indexed PDF text from search/find, direct open unavailable at this pass; no screenshot"
+    }
+  ],
+  "model": {
+    "institution": {
+      "name": "UN Peacebuilding Fund",
+      "period": "2023-12-31",
+      "document": "UNDP MPTF Office Consolidated Annual Financial Report 2023",
+      "contributor_count": 68,
+      "recipient_org_count": 104,
+      "unit": "USD",
+      "modality": "pass-through; approved allocations, administrative agent transfers, recipient reported expenditure separate"
+    },
+    "cumulative": {
+      "commitments": 1772459211,
+      "deposits": 1772248274,
+      "agent_interest": 31572964,
+      "recipient_interest_returned": 3587144,
+      "other_income": 21268,
+      "sources": 1807429650,
+      "transfers": 1819524375,
+      "refunds": 71247710,
+      "net_funded": 1748276665,
+      "agent_fee": 17670402,
+      "bank_charge": 32749,
+      "other_expenditure": 52080,
+      "uses_reported": 1766031897,
+      "agent_closing_balance": 41397753,
+      "recipient_reported_spend": 1546633596,
+      "recipient_balance": 201643069
+    },
+    "fy2023": {
+      "deposits": 161030751,
+      "agent_interest": 3780746,
+      "recipient_interest_returned": 37488,
+      "other_income": 21268,
+      "sources": 164870253,
+      "transfers": 184270682,
+      "refunds": 3838549,
+      "net_funded": 180432133,
+      "agent_fee": 1579210,
+      "bank_charge": 1963,
+      "other_expenditure": 31098,
+      "uses": 182044404,
+      "agent_opening": 58571904,
+      "agent_closing": 41397753,
+      "recipient_spend_reported": 176353492,
+      "recipient_balance_change_reported": 4078642
+    },
+    "derived": {
+      "commitment_minus_deposit": 210937,
+      "cumulative_net_funded_less_reported_exp": 201643069,
+      "cumulative_component_uses": 1766031896,
+      "cumulative_reported_minus_component_uses": 1,
+      "annual_net_less_reported_exp": 4078641,
+      "annual_reported_minus_calc_recipient_balance_change": 1,
+      "annual_agent_change": -17174151,
+      "delivery_ratio_conditional": 0.8846618083757355
+    },
+    "limits": {
+      "actual_current_funds": null,
+      "actual_recipient_household_receipt": null,
+      "actual_final_service_delivery": null,
+      "actual_2023_only_cohort_delivery_rate": null,
+      "actual_cause_of_residuals": null,
+      "actual_peace_effect": null,
+      "actual_fraud": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare dated public implementation/financial closure records and separate recipient organization vs household availability."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Compare dated public implementation/financial closure records and separate recipient organization vs household availability."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Compare dated public implementation/financial closure records and separate recipient organization vs household availability."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Compare dated public implementation/financial closure records and separate recipient organization vs household availability."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Compare dated public implementation/financial closure records and separate recipient organization vs household availability."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Compare dated public implementation/financial closure records and separate recipient organization vs household availability."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Compare dated public implementation/financial closure records and separate recipient organization vs household availability."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Compare dated public implementation/financial closure records and separate recipient organization vs household availability."
+    }
+  ],
+  "limits": [
+    "Historical MPTF report, indexed source, not re-audit or current balance. Commitments, deposits, approvals, transfers, refunds, expenditure, organizational balances and actual household access separate.",
+    "Cumulative and annual integer differences 1 USD retained as reported; source/extraction/rounding scope not independently resolved, no missing-money or fraud inference.",
+    "Reported expenditure divided by cumulative net funded represents accounting delivery rate per source definition, not people served or social impact. Annual transfers/spend need not same project cohort. No causal peace effect."
+  ]
+}
