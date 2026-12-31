@@ -26,7 +26,11 @@
 
 [69 curated research records / 20 preserved releases](datasets/chatgpt-context-summary/research_directions_v20_manifest.json). No raw transcript or full-account scope.
 
-## Latest historical-finance research R214
+## Latest historical-finance research R215
+
+[ค่าขนส่ง บัญชี และภาษี / freight, grain account and tax](research/LM-HIST-REL-R215.md) · [machine evidence](research/datasets/LM-HIST-REL-R215.json). Documentary receipts and conditional differences, not duplicated payments or title.
+
+## Historical-finance research R214
 
 [สัมปทานและการรับเงิน / concession and receipt scope](research/LM-HIST-REL-R214.md) · [machine evidence](research/datasets/LM-HIST-REL-R214.json). Conditional terms and documentary acknowledgment, not independently verified cash use or title.
 

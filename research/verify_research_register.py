@@ -5455,6 +5455,37 @@ def verify_r214():
     assert e["receipt_documentary_acknowledgment"] and e["reported_acknowledged_copper_talents"]==2 and e["repeated_total_same_amount"] and e["different_writer_at_request"] and e["reported_illiteracy_claim"] and e["actual_use_of_funds"] is None and e["actual_independent_settlement"] is None and m["actual_aggregate_money"] is None and len(p["lane_status"])==8
     print("R214: conditional concession and freight, damaged property scope and receipt acknowledgment without duplication")
 
+
+def verify_r215():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    from fractions import Fraction as F
+    import hashlib
+    p=json.loads((DATA / "LM-HIST-REL-R215.json").read_text(encoding="utf-8")); m=p["model"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+bytes([0])+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); a=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and all(t in txt for t in a["tokens"])
+    a,b,c,d,e,f=(m[k] for k in ("oil_freight","joint_receipt","house_account","grain_account","tax","cross_document"))
+    assert a["oil_quantity_metretes"]*a["unit_freight_drachmas"]==a["reported_copper_drachmas"]==800 and a["documentary_acknowledgment"] and a["repeat_total_mentions"]==3 and all(a[k] is None for k in ("actual_oil_delivery","actual_oil_purchase_price","actual_independent_settlement"))
+    assert (b["period_last_day"]-b["period_first_day"]+1)*b["reported_daily_drachmas"]==b["reported_talents"]*b["conditional_talent_drachmas"]+b["reported_remainder"]==b["conditional_total"]==14800 and b["year_damaged"] and b["reported_person_count"]==4 and all(b[k] is None for k in ("actual_year","actual_person_shares","actual_independent_settlement"))
+    assert sum(c["day8_components_drachma"])==c["day8_printed"]==11
+    ob=c["conditional_obols_per_drachma"]; net=sum(c["conditional_Dionysius_gross_components"])-c["conditional_remainder_drachma"]-F(c["conditional_remainder_obols"])/ob; printed=c["printed_total_drachmas"]+F(c["printed_total_obols"])/ob
+    assert net==F(c["conditional_net_drachmas"]) and printed==F(c["conditional_printed_drachmas"]) and (net-printed)*ob==c["conditional_difference_obols"]==1 and c["actual_account_reconciliation"] is None
+    assert sum(map(F,d["visible_joint_allocations_artabas"]))==F(d["conditional_lower_sum"])==F(15,2) and d["reported_initial_artabas"]-d["printed_used"]==d["printed_remaining"]==2 and d["printed_used"]-F(d["conditional_lower_sum"])==F(d["conditional_visible_gap"])==F(1,2)
+    assert sum(map(F,d["later_allocations"]))==F(d["printed_later_total"]) and F(d["printed_later_total"])-d["printed_remaining"]==F(d["printed_excess"])==F(1,2) and all(d[k] is None for k in ("actual_delivered_grain","actual_person_shares","actual_missing_reading"))
+    assert e["reported_copper_talents"]*e["stipulated_talent_drachmas"]==e["conditional_base"]==18000 and F(e["reported_tax_drachmas"],e["conditional_base"])==F(e["conditional_ratio"])==F(1,20) and e["documentary_bank_deposit"] and all(e[k] is None for k in ("actual_full_purchase_payment","actual_title","actual_independent_settlement"))
+    assert f["cash_and_grain_units_distinct"] and f["actual_aggregate_money"] is None and f["actual_related_payment"] is None and len(p["lane_status"])==8
+    print("R215: freight and joint receipt, conditional household variance, grain and tax scope")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -5668,3 +5699,4 @@ if __name__=="__main__":
     verify_r212()
     verify_r213()
     verify_r214()
+    verify_r215()

@@ -1,0 +1,13 @@
+# R215 — oil freight, joint receipt, household grain and tax deposits
+
+Research-owner: Kanutsanan Pongpanna | 2026-12-31 ICT
+
+**สรุปไทย:** แยกลายรับเงินขนส่งออกจากราคาสินค้า ยอดรับรวมจากส่วนแบ่งแต่ละคน บัญชีเงินจากบัญชีธัญพืช และภาษีจากราคาซื้อขาย พร้อมรักษาตัวเลขที่ชำรุดหรือไม่ลงตัว
+
+- [UPZ 2 228 / TM3630](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3630.xml): year36 Mesore19, oil freight acknowledgment80 metretes ×10 copper drachmas =800. Recto calculation and verso counterpart repeat800, not2400; actual delivered oil and price of oil unknown.
+- [UPZ 2 229 / TM3631](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3631.xml): joint four-person acknowledgment, Epeiph1–10 inclusive ten days at reported1480 daily, 14800=2 talents2800 under stipulated6000/talent. Repeat total not four shares or separate grants. Verso year5 plus lost character; exact year unresolved. Actual independent settlement unknown.
+- [UPZ 2 158 b / TM3632](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3632.xml): household account daily amounts and printed subtotals. Day8 components10+1=11 drachmas. Conditional assumption that Dionysius's12+18+10+5 less stated remainder1 drachma2¾ obols belongs to one total gives43 drachmas3¼ obols at6 obols/drachma, vs printed43 drachmas2¼ obols; difference1 obol. Interpretation and restorations uncertain, not a corrected total or proven balance.
+- [UPZ 2 158 c / TM3633](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3633.xml): grain account10 artabas, printed used8 and residual2. Counting visible joint recipient quantities once gives1½+1½+1+1½+1½+½=7½, conditional missing half against printed8; damaged sign and unknown individual shares retained. Later separate month quantities1¼+1¼=2½ and printed excess½ relative to remaining2. No actual personal receipt established.
+- [UPZ 2 175 c / TM3634](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3634.xml): year36 Choiak9 documentary twentieth transfer-duty bank deposit900 on reported copper3 talents; using6000 drachmas/talent gives18000 and ratio1/20. Not actual full purchase settlement or title; damaged underlying agreement.
+
+DDbDP primary TEI CC BY3.0, exact source revision and edition metadata. [Machine packet](datasets/LM-HIST-REL-R215.json); reproduce `python research/verify_research_register.py`. Abhidhamma as epistemic lens, not physical proof. Next independent receipts and scope, no modern financial authority.

@@ -290,3 +290,5 @@ undefined
 - R214 — TM3624/3625/3627–3629; damaged property scope, conditional fishery concession/freight and interpreter receipt acknowledgment, no duplicate. Owner Kanutsanan Pongpanna.
 
 - R137 — [five priorities and eleven projects](integration/CROSS_PROJECT_INTEGRATION_R137.md), 43 exact artifacts, nine checks, AW2420 final pass; stale corrected source snapshot guard resolved by nav. Owner Kanutsanan Pongpanna.
+
+- R215 — TM3630–3634; receipt800 and joint14800, household one-obol discrepancy, grain half-artaba uncertainty and twentieth duty900. Owner Kanutsanan Pongpanna.
