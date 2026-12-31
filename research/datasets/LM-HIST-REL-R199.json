@@ -1,0 +1,206 @@
+{
+  "packet": "LM-HIST-REL-R199",
+  "input": "dfcc862000348ac9ac14e7a005f1fa34ce6b4943",
+  "sources": [
+    {
+      "id": "receipt",
+      "tm": 3557,
+      "creator": "DDbDP contributors; UPZ 2 156 (1935), earlier editions listed",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3557.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3557.xml",
+      "blob": "564e54c45f150c730302944af07962ca05fd061c",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; facts and original arithmetic",
+      "metadata_url": "https://papyri.info/current/3557"
+    },
+    {
+      "id": "works",
+      "tm": 3558,
+      "creator": "DDbDP contributors; UPZ 2 157 (1935), earlier editions listed",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3558.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3558.xml",
+      "blob": "617480d5c557fff3633a6fb4d206a0f0ab014d05",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; facts and original arithmetic",
+      "metadata_url": "https://papyri.info/current/3558"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "receipt",
+      "tokens": [
+        "<num value=\"26\">κϛ</num> Τῦβι <num value=\"19\">ιθ</num>",
+        "ἔχει Νικάνωρ",
+        "<num value=\"22\">κβ</num> καὶ <num value=\"23\">κγ</num>",
+        "ἀργυρίου <expan><ex>δραχμὰς</ex></expan> <num value=\"20\">κ</num>",
+        "ἄνευ δοκιμαστι"
+      ]
+    },
+    {
+      "source": "works",
+      "tokens": [
+        "<num value=\"32400\"/>",
+        "<num value=\"32460\"/>",
+        "<num value=\"282\">σπβ</num>",
+        "<num value=\"8460\">Ηυξ</num>",
+        "<num value=\"24000\"/>",
+        "<num value=\"8980\">Ηϡπ</num>",
+        "<num value=\"1890\">Αωϙ</num>",
+        "<num value=\"1630\">Αχλ</num>",
+        "<num value=\"12500\"/>",
+        "<num value=\"13700\"/>",
+        "<num value=\"10300\"/>",
+        "<num value=\"4150\">Δρν</num>",
+        "<num value=\"6150\">Ϛρν</num>"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "receipt",
+      "id": "UPZ 2 156",
+      "scope": "receipt",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "works",
+      "id": "UPZ 2 157",
+      "scope": "works",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "receipt": {
+      "year": 26,
+      "month": "Tybi",
+      "day": 19,
+      "prior_years": [
+        22,
+        23
+      ],
+      "reported_silver_drachmas": 20,
+      "assayer_fee_excluded": true,
+      "actual_fee": null,
+      "actual_full_settlement": null
+    },
+    "works": {
+      "year": 5,
+      "initial_bodies_or_count": 1080,
+      "conditional_rate_naubia": 30,
+      "reported_initial_naubia": 32400,
+      "additional_naubia": 60,
+      "reported_total_naubia": 32460,
+      "reported_excluded_count": 282,
+      "reported_deduction_naubia": 8460,
+      "reported_available_naubia": 24000,
+      "visible_conditional_count_groups": [
+        14,
+        44,
+        53,
+        61,
+        21,
+        5,
+        15,
+        3,
+        58,
+        7
+      ],
+      "conditional_count_sum": 281,
+      "count_residual": 1,
+      "canal_main": [
+        4120,
+        2240,
+        670,
+        1555,
+        335,
+        60
+      ],
+      "canal_adjacent": [
+        2000,
+        1000,
+        1000
+      ],
+      "reported_canal_total": 8980,
+      "banks": [
+        1150,
+        70,
+        280,
+        90,
+        300
+      ],
+      "reported_bank_total": 1890,
+      "enclosures": [
+        540,
+        660,
+        180,
+        150,
+        100
+      ],
+      "excluded_adjacent_150": 150,
+      "reported_enclosure_total": 1630,
+      "reported_subtotal": 12500,
+      "other_1200": 1200,
+      "reported_total": 13700,
+      "reported_remaining": 10300,
+      "planned_future_addition": 4150,
+      "reported_final_remaining": 6150,
+      "actual_future_completion": null,
+      "actual_labor_or_payment": null,
+      "naubia_to_m3": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Review adjacent source for separately documented actual work completion, labor/payment or independent monetary receipt; no conversion of ancient work quantity to modern irrigation."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Review adjacent source for separately documented actual work completion, labor/payment or independent monetary receipt; no conversion of ancient work quantity to modern irrigation."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Review adjacent source for separately documented actual work completion, labor/payment or independent monetary receipt; no conversion of ancient work quantity to modern irrigation."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Review adjacent source for separately documented actual work completion, labor/payment or independent monetary receipt; no conversion of ancient work quantity to modern irrigation."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Review adjacent source for separately documented actual work completion, labor/payment or independent monetary receipt; no conversion of ancient work quantity to modern irrigation."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Review adjacent source for separately documented actual work completion, labor/payment or independent monetary receipt; no conversion of ancient work quantity to modern irrigation."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Review adjacent source for separately documented actual work completion, labor/payment or independent monetary receipt; no conversion of ancient work quantity to modern irrigation."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Review adjacent source for separately documented actual work completion, labor/payment or independent monetary receipt; no conversion of ancient work quantity to modern irrigation."
+    }
+  ],
+  "limits": [
+    "Historical administrative ledger, not independently measured engineering work or modern water supply. Adjacent subordinate quantities not added to matched subtotal; conditional people/group gap unresolved.",
+    "Receipt scoped to textual 20 silver drachmas excluding assayer charge; full settlement and fee unknown. No current payment authority or supernatural causality."
+  ]
+}

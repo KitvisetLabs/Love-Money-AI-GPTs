@@ -221,3 +221,5 @@ undefined
 
 ## 2026-12-31 ICT — R121
 - [Five mandatory lanes and all 11 research repositories](integration/CROSS_PROJECT_INTEGRATION_R121.md): 41 exact pin readbacks, separate substantive deltas; 364 model metadata references, 65 screened records. Corrective R198 and v16 CI 52919372631 passed. Source CI snapshot retains other pending checks. No real sensing/food/fuel/farm deployment or financial authority.
+
+- [R199 historical works evidence](LM-HIST-REL-R199.md): 32460−8460=24000; matched 13700 executed-account subtotal and conditional 6150 after planned additions; fee and future completion held.

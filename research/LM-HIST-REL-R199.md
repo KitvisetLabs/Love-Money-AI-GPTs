@@ -1,0 +1,14 @@
+# R199 — scope of historical public works accounts and a distinct silver receipt
+
+Research owner Kanutsanan Pongpanna. Primary documentary evidence, historical administration and agricultural infrastructure, no modern payment or operational instruction.
+
+- [DDbDP contributors; UPZ 2 156 (1935), earlier editions listed](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3557.xml) exact blob `564e54c45f150c730302944af07962ca05fd061c`, [metadata](https://papyri.info/current/3557); DDbDP TEI CC BY 3.0. Original analysis, accessed 2026-12-31.
+- [DDbDP contributors; UPZ 2 157 (1935), earlier editions listed](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3558.xml) exact blob `617480d5c557fff3633a6fb4d206a0f0ab014d05`, [metadata](https://papyri.info/current/3558); DDbDP TEI CC BY 3.0. Original analysis, accessed 2026-12-31.
+
+UPZ 2 156 ll1–14 year26 Tybi19: Nikanor (collector, supplied above line2) acknowledges 20 silver drachmas from Orsenouphis, in relation to an earlier pottery-related levy/account for years22 and23. Explicit wording excludes assayer charge (ll12–13); no actual charge value or full settlement, and not two separate 20s. Preserve the unclear/erased reading in ll7; no modern levy inference.
+
+UPZ 2 157: a damaged account of works in Theban region, year5. Main numbers ll6–9 conditional 1080×30=32400, +60=32460 naubia; the factor30 is implied arithmetic, not universal labor productivity. ll36–38 282×30=8460 and 32460−8460=24000 remaining. Conditional sum of visible grouped counts (14+44+53+61+21+5+15+3+58+7)=281 vs printed282; difference1 unresolved, not a missing invented worker. The group labels are diverse and damaged; do not identify every count as actual labor performed.
+
+Canal ll43–49 main-column 4120+2240+670+1555+335+60=8980 matches printed; adjacent 2000+1000+1000 has unverified scope, not 4000 additional executed quantity. Bank ll51–56 1150+70+280+90+300=1890. Enclosure ll58–65 540+660+180+150+100=1630; the separately excluded 150 at line59 does not belong in the matched sum. Combined 8980+1890+1630=12500, +1200 other premises=13700, available 24000−13700=10300. Additional 4150 in ll71–74 is explicitly future work to add by Mesore30; conditional 10300−4150=6150 matches printed final remainder. It is not proof of actual completion. No conversion of naubia to m³, actual wages or locally available water.
+
+Method: LM028 event-specific accounting and Abhidhamma-inspired distinction of observed statement vs conditions and interpretation. A cross-project example of the importance of not equating planned work, gross supply, and measured accepted outcomes. No spiritual causal claim. Next actual independent receipt/commissioning or historical work report; do not transfer ancient counts to modern engineering. Run `python research/verify_research_register.py`; eight lane status rows retained.
