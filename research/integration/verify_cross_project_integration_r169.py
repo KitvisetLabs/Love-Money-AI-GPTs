@@ -12,5 +12,5 @@ assert d['navigation']['actual_ci_tests']==2966 and d['navigation']['packets']==
 assert d['model']['observed']['models']==364 and not d['model']['authorization'] and d['dataset']['screened']==74 and d['dataset']['prior_release_blobs_preserved']==25 and not d['dataset']['raw_publication']
 p=d['lmh_peace_finance'];assert p['actual'] is None and p['empirical_peace_effect'] is None and p['synthetic_outcomes']['actual_approval'] is None and p['recipient_access']['actual_finance'] is None and p['recipient_access']['actual_peace_effect'] is None and len(A['tracks'][-1]['sublanes'])==3
 assert d['original_uq_host']['accepted']==525 and not d['original_uq_host']['comparison_validated']
-assert len(d['review'])==4 and all(x['unmerged'] for x in d['review']) and d['owner_site_designation']['latitude']==15.6882795 and d['owner_site_designation']['longitude']==102.9899302 and d['owner_site_designation']['build_permission'] is None
+assert len(d['review'])==4 and all(x['unmerged'] for x in d['review']) and d['owner_site_designation']['latitude']==15.6882795 and d['owner_site_designation']['longitude']==102.9898702 and d['owner_site_designation']['build_permission'] is None
 print('R169 A/B independent, finite identity controls, historic UN Peacebuilding Fund source and interval group mix; no empirical claim')

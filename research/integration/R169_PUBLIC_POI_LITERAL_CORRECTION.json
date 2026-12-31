@@ -1,0 +1,30 @@
+{
+  "round": "R169",
+  "owner": "Kanutsanan Pongpanna",
+  "failed_runs": [
+    52988897121,
+    52988936662
+  ],
+  "source_pin": {
+    "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+    "sha": "5b499e5c4dbf5b2306f53a93a366d156525157b5",
+    "event": "pull_request",
+    "owner_trailer_verified": true,
+    "ci": [
+      {
+        "id": 52988459865,
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_maintenance_budget_denominator_history_fixture.json",
+    "blob": "73681c826a20d15c11438c6fb541c97ad2b9fbab"
+  },
+  "incorrect_generated_longitude": 102.9899302,
+  "correct_public_POI_longitude": 102.9898702,
+  "latitude": 15.6882795,
+  "source_ledger_and_handoff_unchanged": true,
+  "build_permission": null,
+  "reason": "Numeric token substitution in generated markdown/verifier changed the longitude literal; immutable ledger and public site source retained correct original value; restore exact literal without weakening the assertion.",
+  "status": "corrected pending hosted CI"
+}

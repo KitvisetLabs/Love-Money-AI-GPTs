@@ -2,7 +2,7 @@
 
 Research-owner: Kanutsanan Pongpanna · 31 ธันวาคม 2026
 
-ทุก 16 สายหลักเป็นอิสระและขยายเลนย่อยได้; อภิธรรมเป็นกรอบจริยธรรม คนอื่น/AI ทำต่อได้ตามแหล่งและขอบเขต. สถานที่จุฬามณี สวนสาระธรรมวาสนาบารมี **15.6882795°N, 102.9899302°E WGS84** เป็นหมุดสาธารณะตามเจ้าของ ไม่ยืนยันสิทธิหรือผลสันติภาพ.
+ทุก 16 สายหลักเป็นอิสระและขยายเลนย่อยได้; อภิธรรมเป็นกรอบจริยธรรม คนอื่น/AI ทำต่อได้ตามแหล่งและขอบเขต. สถานที่จุฬามณี สวนสาระธรรมวาสนาบารมี **15.6882795°N, 102.9898702°E WGS84** เป็นหมุดสาธารณะตามเจ้าของ ไม่ยืนยันสิทธิหรือผลสันติภาพ.
 
 ## A: 11 original research tracks
 - **UQPU-GPU-Replacement-Research:** W19 independently pinned revision/source residual and route manifest, 525 accepted and 18 adverse controls; stipulated not financial or hardware economics. Next: W20 independent context and route manifest scope. [source](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/blob/a10e36f3bf8dfb539c4771fde0587b947ca34ff6/benchmarks/results/qgr-exp05-w19-revision-residual-2026-12-31.json)
