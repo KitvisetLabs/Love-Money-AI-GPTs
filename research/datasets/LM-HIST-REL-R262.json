@@ -1,0 +1,316 @@
+{
+  "packet": "LM-HIST-REL-R262",
+  "task": "CORE Love Money / historical Thai fiscal revenue series, VAT transition and crisis denominator controls",
+  "input": "55f299df9e85835c1c1af6155580b7e4230b859d",
+  "access_date": "2026-12-31",
+  "local_date_ict": "2027-01-01",
+  "sources": [
+    {
+      "id": "RD_FY",
+      "creator": "Thai Revenue Department",
+      "url": "https://www.rd.go.th/753.html",
+      "locator": "FY2535–2544 table, million baht, last update Nov16 2001, page updated2018",
+      "rights": "Official public historical source; factual quantities and independent arithmetic, no reproduction of layout or text",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "BOT1998",
+      "creator": "Bank of Thailand, table source Comptroller-General's Department Ministry of Finance",
+      "url": "https://www.bot.or.th/content/dam/bot/documents/en/thai-economy/state-of-thai-economy/annual-report/annual-econ-report-en-1998.pdf#page=95",
+      "locator": "Annual Economic Report1998 Table19 printed89; visually checked; government revenue billion baht, VAT rate effective16 Aug1997 narrative",
+      "rights": "Official public historical source; factual quantities and independent arithmetic, no reproduction of layout or text",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "IMF1997",
+      "creator": "IMF",
+      "url": "https://www.imf.org/en/news/articles/2015/09/14/01/49/pr9737",
+      "locator": "1997 stand-by approved program VAT7→10 plan; not causal identification",
+      "rights": "Official public historical source; factual quantities and independent arithmetic, no reproduction of layout or text",
+      "source_bytes_verified": false
+    }
+  ],
+  "prior_packets": [
+    "LM-HIST-REL-R260",
+    "LM-HIST-REL-R261"
+  ],
+  "model": {
+    "rd": {
+      "years_be": [
+        2535,
+        2536,
+        2537,
+        2538,
+        2539,
+        2540,
+        2541,
+        2542,
+        2543,
+        2544
+      ],
+      "unit": "THB million",
+      "rows": {
+        "total": [
+          261042,
+          300468,
+          366586,
+          444146,
+          507729,
+          518714,
+          498964,
+          452317,
+          461322,
+          499882
+        ],
+        "pit": [
+          52945,
+          56835,
+          67386,
+          85754,
+          108785,
+          115005,
+          122946,
+          106070,
+          91790,
+          101149
+        ],
+        "cit": [
+          87273,
+          104038,
+          133162,
+          157148,
+          171852,
+          162709,
+          99478,
+          108820,
+          145554,
+          149667
+        ],
+        "vat": [
+          66614,
+          112583,
+          134791,
+          163122,
+          184155,
+          195730,
+          232388,
+          201976,
+          192510,
+          215318
+        ],
+        "sbt": [
+          9629,
+          16764,
+          21228,
+          28312,
+          33405,
+          34286,
+          35241,
+          21311,
+          17015,
+          12852
+        ],
+        "bt": [
+          37783,
+          2739,
+          1441,
+          1082,
+          572,
+          266,
+          342,
+          185,
+          126,
+          84
+        ],
+        "stamp": [
+          3781,
+          3876,
+          4752,
+          5284,
+          5286,
+          4738,
+          2991,
+          2824,
+          3351,
+          3410
+        ],
+        "petroleum": [
+          2884,
+          3448,
+          3603,
+          3196,
+          3430,
+          5635,
+          5316,
+          10872,
+          10739,
+          17154
+        ],
+        "other": [
+          134,
+          184,
+          224,
+          249,
+          244,
+          344,
+          263,
+          258,
+          236,
+          248
+        ]
+      }
+    },
+    "bot": {
+      "years": [
+        1996,
+        1997,
+        1998
+      ],
+      "unit": "THB billion",
+      "government_total": [
+        850.2,
+        844.2,
+        727.4
+      ],
+      "taxation": [
+        779.2,
+        763.5,
+        656.8
+      ],
+      "vat": [
+        148.4,
+        139,
+        162.7
+      ],
+      "cit": [
+        169,
+        159.4,
+        90.8
+      ],
+      "general_sales": [
+        186.1,
+        176.6,
+        199.6
+      ],
+      "reported_vat_growth_1998_pct": 17,
+      "reported_cit_growth_1998_pct": -43.1
+    },
+    "derived": {
+      "line_sums": [
+        261043,
+        300467,
+        366587,
+        444147,
+        507729,
+        518713,
+        498965,
+        452316,
+        461321,
+        499882
+      ],
+      "line_sum_minus_printed": [
+        1,
+        -1,
+        1,
+        1,
+        0,
+        -1,
+        1,
+        -1,
+        -1,
+        0
+      ],
+      "descriptive_vat_bt_sbt": [
+        114026,
+        132086,
+        157460,
+        192516,
+        218132,
+        230282,
+        267971,
+        223472,
+        209651,
+        228254
+      ],
+      "transition_delta": [
+        45969,
+        -35044,
+        18060
+      ],
+      "crisis_delta": [
+        -19750,
+        36658,
+        -63231
+      ],
+      "rd_vat_minus_bot_million": [
+        56730,
+        69688
+      ],
+      "rd_vat_growth_1998_pct": 18.728861186328103,
+      "bot_vat_growth_from_rounded": 17.05035971223021
+    },
+    "limits": {
+      "actual_net_gross_reconciliation": null,
+      "actual_category_overlap": null,
+      "causal_tax_effect": null,
+      "actual_current_tax_rate": null,
+      "individual_taxpayer_receipts": null,
+      "actual_peace_effect": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Trace FY1997–98 Ministry of Finance gross/net refunds and budget records, identify collection basis before comparing sources."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Trace FY1997–98 Ministry of Finance gross/net refunds and budget records, identify collection basis before comparing sources."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Trace FY1997–98 Ministry of Finance gross/net refunds and budget records, identify collection basis before comparing sources."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Trace FY1997–98 Ministry of Finance gross/net refunds and budget records, identify collection basis before comparing sources."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Trace FY1997–98 Ministry of Finance gross/net refunds and budget records, identify collection basis before comparing sources."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Trace FY1997–98 Ministry of Finance gross/net refunds and budget records, identify collection basis before comparing sources."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Trace FY1997–98 Ministry of Finance gross/net refunds and budget records, identify collection basis before comparing sources."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Trace FY1997–98 Ministry of Finance gross/net refunds and budget records, identify collection basis before comparing sources."
+    }
+  ],
+  "limits": [
+    "RD department collections and BOT government receipts differ; no gross/net or timing reconciliation established. Fiscal years not calendar denominators.",
+    "VAT/SBT/business tax descriptive grouping not an official series nor causal base. Exact published line sums differ ±1 million from printed totals; rounding possible, not proven.",
+    "No current tax rate, policy advice, or causal crisis/peace inference."
+  ]
+}

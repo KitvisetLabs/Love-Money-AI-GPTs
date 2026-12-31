@@ -1,3 +1,5 @@
+- **LM CORE R262:** [รายได้ภาษีไทย 2535–2544 และวิกฤต](research/LM-HIST-REL-R262.md) · [machine packet](research/datasets/LM-HIST-REL-R262.json).
+
 - **R184:** [16 สายหลักสองชุดและ LMH PEACE R34 + ACCESS R28](research/integration/CROSS_PROJECT_INTEGRATION_R184.md) · [A 11](research/integration/core_research_round_r184.json) · [B 5](research/integration/special_research_round_r184.json).
 
 - **LM CORE R261:** [รอยต่อภาษีสัญญารัฐและฎีกา971/2542](research/LM-HIST-REL-R261.md) · [machine packet](research/datasets/LM-HIST-REL-R261.json).

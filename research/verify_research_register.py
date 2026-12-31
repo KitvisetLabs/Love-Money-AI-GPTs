@@ -6406,6 +6406,15 @@ def verify_r261():
     assert all(classify(x)==x["expected"] for x in m["cases"]) and c["award_satisfied"] is None and all(v is None for v in m["limits"].values())
     print("R261 decree scope and reported judgment arithmetic, no actual settlement or present law")
 
+def verify_r262():
+    m=json.loads((DATA/"LM-HIST-REL-R262.json").read_text(encoding="utf-8"))["model"]; r=m["rd"]["rows"]; b=m["bot"]; d=m["derived"]
+    s=[sum(v[i] for k,v in r.items() if k!="total") for i in range(10)]; assert s==d["line_sums"] and [v-r["total"][i] for i,v in enumerate(s)]==d["line_sum_minus_printed"]==[1,-1,1,1,0,-1,1,-1,-1,0]
+    x=[r["vat"][i]+r["bt"][i]+r["sbt"][i] for i in range(10)]; assert x==d["descriptive_vat_bt_sbt"] and [r["vat"][1]-r["vat"][0],r["bt"][1]-r["bt"][0],x[1]-x[0]]==d["transition_delta"]==[45969,-35044,18060]
+    assert [r["total"][6]-r["total"][5],r["vat"][6]-r["vat"][5],r["cit"][6]-r["cit"][5]]==d["crisis_delta"]==[-19750,36658,-63231]
+    assert [r["vat"][5]-round(b["vat"][1]*1000),r["vat"][6]-round(b["vat"][2]*1000)]==d["rd_vat_minus_bot_million"]==[56730,69688]
+    assert abs((r["vat"][6]/r["vat"][5]-1)*100-d["rd_vat_growth_1998_pct"])<1e-9 and abs((b["vat"][2]/b["vat"][1]-1)*100-d["bot_vat_growth_from_rounded"])<1e-9 and all(v is None for v in m["limits"].values())
+    print("R262 historical fiscal series residuals and separate collection scopes; no causal or current law claim")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6666,3 +6675,4 @@ if __name__=="__main__":
     verify_r259()
     verify_r260()
     verify_r261()
+    verify_r262()

@@ -468,3 +468,5 @@ undefined
 - LM CORE R261: [VAT government contract transition and judgment](LM-HIST-REL-R261.md). Research-owner: Kanutsanan Pongpanna.
 
 - R184: [independent A11/B5 and LMH PEACE R34 + ACCESS R28](integration/CROSS_PROJECT_INTEGRATION_R184.md). Research-owner: Kanutsanan Pongpanna.
+
+- LM CORE R262: [Thai fiscal revenue series and scope discrepancy](LM-HIST-REL-R262.md), official RD/BOT historical figures. Research-owner: Kanutsanan Pongpanna.
