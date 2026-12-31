@@ -1,0 +1,117 @@
+{
+  "round": "R179",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R179:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "ef493ace0c3220ca5443b438022129f3857e3ba8",
+          "path": "benchmarks/results/scm-gate002-group-count-lineage-2026-12-31.json",
+          "blob": "49592059c879261bee8b0271c004e1802908373a"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "ef493ace0c3220ca5443b438022129f3857e3ba8",
+          "path": "docs/SCM_GATE002_GROUP_COUNT_LINEAGE_2026-12-31.md",
+          "blob": "79a59b9145a38c507ee6bdc7abd838ee504f3d2b"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "d5c9eed23df9ed55d49ef0cb436a10e8fcc8a616",
+          "path": "research_tracks/QGR-008_G_PHASE89_SCM2_TOY_PARTITION_LABEL_AUTHORITY_2026-12-31.md",
+          "blob": "f2781b194504a65fd2df884a9ebf14c800c37446"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "d5c9eed23df9ed55d49ef0cb436a10e8fcc8a616",
+          "path": "research_tracks/QGR-008_G_PHASE89_SCM2_TOY_PARTITION_LABEL_AUTHORITY_2026-12-31.json",
+          "blob": "216d92af71bcb468caa3c22df8a9fe0bf433460d"
+        }
+      ],
+      "delta": "Compact group count-lineage992 controls64 accepted928 held,64 lineage holds and64 scope holds;96 exact source margins. QGR2/7 exact/reverse, renamed/swapped labels same partition but held scope; no actual evidence.",
+      "next": "Separate explicit missing evidence and exact boundary scopes.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R179:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "6c39d97d70a8e3198ea8b0aba4a3187c5bfa079a",
+          "path": "docs/aw_g03hk_xu_rice_water_budget_scope_conflict.json",
+          "blob": "2ca29d3f1cd151c142d832ed095971587237472f"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "6c39d97d70a8e3198ea8b0aba4a3187c5bfa079a",
+          "path": "docs/aw_g03hl_chang_pangola_climate_regression_df.json",
+          "blob": "b11dfd2a7eccb3257f8c384ff1319664b8a3b0d0"
+        }
+      ],
+      "delta": "Xu rice P45 total56710 vs36850m³/ha, precipitation39370 both, negative residual−2520 scope conflict no irrigation-only; Chang 5/6 seasonal cuts df1/2/7, pooled R².854 not irrigation response.",
+      "next": "Matched actual water service and cost.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R179:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "4aadb5b13d803d83b5563f8a8d1eff8de0a998a7",
+          "path": "research/operations/PG_R179_AIR_N_JAPONICA_DENOMINATOR_SCOPE_2026-12-31.md",
+          "blob": "b4d9439bfc59b984edeccdc57a8219791c77736e"
+        }
+      ],
+      "delta": "Suraphonphinit2023 biomass NUE ratio1.554 vs grain1.068 and actual grain .9884 NS, gross output/input not air N origin.",
+      "next": "Mass provenance and safety constraints.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R179:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "4aadb5b13d803d83b5563f8a8d1eff8de0a998a7",
+          "path": "research/operations/PG_R179_FUEL_FALLOW_LAND_COST_SCOPE_2026-12-31.md",
+          "blob": "e18cceb4792cee12aa93497f8558e713514dd192"
+        }
+      ],
+      "delta": "Takahashi2010 modeled costs147/365JPY/L; total avoidance6300/8700t vs normalized1.26/.6444kg/L reverse, not product carbon intensity.",
+      "next": "High level LCA boundaries, no hazardous process.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R179:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "4aadb5b13d803d83b5563f8a8d1eff8de0a998a7",
+          "path": "research/operations/PG_R179_FOOD_GRAIN_GEOMETRY_KENYA_SCOPE_2026-12-31.md",
+          "blob": "5233b79dd69f0604347eff802b0d399add41bfa3"
+        }
+      ],
+      "delta": "Babadoudou2026 grain geometry measured7598m⁻¹ vs sphere7228.916 ratio1.05106, no starch/food qualification; R168/Kenya held.",
+      "next": "Direct species/part and safety evidence, no consumption.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}
