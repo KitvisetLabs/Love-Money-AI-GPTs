@@ -1,0 +1,117 @@
+{
+  "round": "R174",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R174:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "a6041424ec70e1b682ce5bcd7654db9b23e38de7",
+          "path": "benchmarks/results/scm-gate002-group-context-frame-2026-12-31.json",
+          "blob": "d99af3c053f8f78c346d1bed4451872acc6ad67e"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "a6041424ec70e1b682ce5bcd7654db9b23e38de7",
+          "path": "docs/SCM_GATE002_GROUP_CONTEXT_FRAME_2026-12-31.md",
+          "blob": "65a2c48d38488d02da77c97d20ea50faa5940f3f"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "b9e2e9fd384f6fd33b7f0f2b10cd7965598c4690",
+          "path": "research_tracks/QGR-008_G_PHASE84_SCM2_TOY_OBSERVATION_COUNT_SCOPE_2026-12-31.md",
+          "blob": "36cc59e946d1f26eed6d46f8d8d3a0eec1bab7f3"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "b9e2e9fd384f6fd33b7f0f2b10cd7965598c4690",
+          "path": "research_tracks/QGR-008_G_PHASE84_SCM2_TOY_OBSERVATION_COUNT_SCOPE_2026-12-31.json",
+          "blob": "9f9edcb46b408b803ccddef850952119b96eb710"
+        }
+      ],
+      "delta": "Compact group frame544 controls64 accepted480 held, 64 wrong/missing frame holds, 96 source margins exact. QGR 2/8 known fixture2 vs actual0 and independent0; six inflated/missing/class held.",
+      "next": "Separate explicit missing evidence and exact boundary scopes.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R174:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "a716c6f2216be6f41cea0363ed334aa235daa1ea",
+          "path": "docs/aw_g03ha_quang_rice_block_drying_index_scope.json",
+          "blob": "af584497c674ce940471b960da26a33421565836"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "a716c6f2216be6f41cea0363ed334aa235daa1ea",
+          "path": "docs/aw_g03hb_hendy_pangola_rain_season_interaction.json",
+          "blob": "3a837a6e0b90b99598fc2d123110fc2d5d3fecb2"
+        }
+      ],
+      "delta": "Quang rice drying index0.6 elapsed time not savings; Hendy five dry matter totals and rain1948.18mm, high-zero DM11000lb/ac, no irrigation volume.",
+      "next": "Matched actual water service and cost.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R174:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "5d1c18cd38e4c65feadd09e8c3d96a2894b01c5c",
+          "path": "research/operations/PG_R174_AIR_N_MWEA_YIELD_SCOPE_2026-12-31.md",
+          "blob": "4f1a53e351e8cd8670d76712c5f8cafd1fddf401"
+        }
+      ],
+      "delta": "Oyange Mwea pot yields +31.395/+21.739% descriptive; p=.144/.072 NS, prose4.4 vs table4.3, no field air N.",
+      "next": "Mass provenance and safety constraints.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R174:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "5d1c18cd38e4c65feadd09e8c3d96a2894b01c5c",
+          "path": "research/operations/PG_R174_FUEL_CHIBA_LAND_BOUNDARY_SCOPE_2026-12-31.md",
+          "blob": "7673ca0db8ca836507ddac1e44ebe98e948fd376"
+        }
+      ],
+      "delta": "Chiba modeled current/abandoned land133/140JPY/L and1.31/1.41kgCO2e/L; both modeled unprofitable, not actual fuel.",
+      "next": "High level LCA boundaries, no hazardous process.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R174:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "5d1c18cd38e4c65feadd09e8c3d96a2894b01c5c",
+          "path": "research/operations/PG_R174_FOOD_CARYOPSIS_MICROSTRUCTURE_KENYA_SCOPE_2026-12-31.md",
+          "blob": "8f1580841c4f84d2382c1f3b59acc0be508e36fa"
+        }
+      ],
+      "delta": "Native D.exilis grain proximate sum12.18%, conditional carbohydrate87.82≈88 not starch assay or Pangola; R168 definition held, Kenya unverified.",
+      "next": "Direct species/part and safety evidence, no consumption.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}
