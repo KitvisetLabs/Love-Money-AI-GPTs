@@ -1,0 +1,253 @@
+{
+  "packet": "LM-HIST-REL-R275",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "CORE Love Money / monthly local debt stock coverage and common lender scope",
+  "input": "8259ce79a7a0185d04d65973a51b1478213201b8",
+  "access_date": "2026-12-31",
+  "local_date_ict": "2027-01-01",
+  "sources": [
+    {
+      "creator": "Fiscal Policy Office with Bank of Thailand and Public Debt Management Office",
+      "url": "https://www.fpo.go.th/main/getattachment/Economic-report/Fiscal-Situation-Report/6659/CNT0018551-1.pdf.aspx#page=30",
+      "locator": "PDF30 printed28 Table5, visual source confirmed previous round",
+      "rights": "Historical factual values and original analytical comparison only",
+      "source_bytes_verified": false
+    }
+  ],
+  "table": {
+    "unit": "million THB",
+    "months": [
+      "2559-09",
+      "2559-10",
+      "2559-11",
+      "2559-12",
+      "2560-01",
+      "2560-02",
+      "2560-03",
+      "2560-04",
+      "2560-05",
+      "2560-06"
+    ],
+    "rows": {
+      "bank": [
+        18340,
+        18071,
+        18054,
+        17668,
+        17508,
+        17285,
+        16930,
+        16721,
+        16986,
+        16885
+      ],
+      "commercial": [
+        8323,
+        8229,
+        8242,
+        8058,
+        7921,
+        7830,
+        7628,
+        7550,
+        7693,
+        7590
+      ],
+      "sfi": [
+        10017,
+        9842,
+        9812,
+        9610,
+        9587,
+        9455,
+        9302,
+        9171,
+        9293,
+        9295
+      ],
+      "other": [
+        14868,
+        317,
+        308,
+        14814,
+        263,
+        271,
+        15406,
+        262,
+        254,
+        211
+      ],
+      "provincial": [
+        2347,
+        null,
+        null,
+        2347,
+        null,
+        null,
+        2492,
+        null,
+        null,
+        null
+      ],
+      "municipal": [
+        11516,
+        null,
+        null,
+        11516,
+        null,
+        null,
+        11899,
+        null,
+        null,
+        null
+      ],
+      "pension": [
+        685,
+        null,
+        null,
+        685,
+        null,
+        null,
+        749,
+        null,
+        null,
+        null
+      ],
+      "regional": [
+        240,
+        237,
+        228,
+        226,
+        223,
+        231,
+        226,
+        222,
+        214,
+        211
+      ],
+      "foreign": [
+        80,
+        80,
+        80,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        0
+      ],
+      "printed_total": [
+        33208,
+        18388,
+        18362,
+        32482,
+        17771,
+        17556,
+        32336,
+        16983,
+        17240,
+        17096
+      ]
+    },
+    "complete_indices": [
+      0,
+      3,
+      6
+    ],
+    "incomplete_indices": [
+      1,
+      2,
+      4,
+      5,
+      7,
+      8,
+      9
+    ],
+    "missing_cells": 21,
+    "common_lender_stock": [
+      18660,
+      18388,
+      18362,
+      17934,
+      17771,
+      17556,
+      17196,
+      16983,
+      17240,
+      17096
+    ],
+    "matched_quarter_change": -872,
+    "matched_bank_change": -1410,
+    "matched_other_change": 538,
+    "common_change": -1564,
+    "common_component_changes": [
+      -1455,
+      -29,
+      -80
+    ],
+    "invalid_mixed_coverage_total_change": -16112,
+    "limits": {
+      "actual_june_all_lender_total": null,
+      "actual_total_debt_change": null,
+      "actual_repayments": null,
+      "actual_peace_effect": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Reconcile 2017 fiscal balance Table3 footnote4 bank-plus-Treasury proxy vs older bank-only estimate, preliminary release and same nine-month scope; no actual cash inference.",
+      "next": "Reconcile 2017 fiscal balance Table3 footnote4 bank-plus-Treasury proxy vs older bank-only estimate, preliminary release and same nine-month scope; no actual cash inference."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Reconcile 2017 fiscal balance Table3 footnote4 bank-plus-Treasury proxy vs older bank-only estimate, preliminary release and same nine-month scope; no actual cash inference.",
+      "next": "Reconcile 2017 fiscal balance Table3 footnote4 bank-plus-Treasury proxy vs older bank-only estimate, preliminary release and same nine-month scope; no actual cash inference."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Reconcile 2017 fiscal balance Table3 footnote4 bank-plus-Treasury proxy vs older bank-only estimate, preliminary release and same nine-month scope; no actual cash inference.",
+      "next": "Reconcile 2017 fiscal balance Table3 footnote4 bank-plus-Treasury proxy vs older bank-only estimate, preliminary release and same nine-month scope; no actual cash inference."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Reconcile 2017 fiscal balance Table3 footnote4 bank-plus-Treasury proxy vs older bank-only estimate, preliminary release and same nine-month scope; no actual cash inference.",
+      "next": "Reconcile 2017 fiscal balance Table3 footnote4 bank-plus-Treasury proxy vs older bank-only estimate, preliminary release and same nine-month scope; no actual cash inference."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Reconcile 2017 fiscal balance Table3 footnote4 bank-plus-Treasury proxy vs older bank-only estimate, preliminary release and same nine-month scope; no actual cash inference.",
+      "next": "Reconcile 2017 fiscal balance Table3 footnote4 bank-plus-Treasury proxy vs older bank-only estimate, preliminary release and same nine-month scope; no actual cash inference."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Reconcile 2017 fiscal balance Table3 footnote4 bank-plus-Treasury proxy vs older bank-only estimate, preliminary release and same nine-month scope; no actual cash inference.",
+      "next": "Reconcile 2017 fiscal balance Table3 footnote4 bank-plus-Treasury proxy vs older bank-only estimate, preliminary release and same nine-month scope; no actual cash inference."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Reconcile 2017 fiscal balance Table3 footnote4 bank-plus-Treasury proxy vs older bank-only estimate, preliminary release and same nine-month scope; no actual cash inference.",
+      "next": "Reconcile 2017 fiscal balance Table3 footnote4 bank-plus-Treasury proxy vs older bank-only estimate, preliminary release and same nine-month scope; no actual cash inference."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Reconcile 2017 fiscal balance Table3 footnote4 bank-plus-Treasury proxy vs older bank-only estimate, preliminary release and same nine-month scope; no actual cash inference.",
+      "next": "Reconcile 2017 fiscal balance Table3 footnote4 bank-plus-Treasury proxy vs older bank-only estimate, preliminary release and same nine-month scope; no actual cash inference."
+    }
+  ],
+  "limits": [
+    "N/A explicitly no data; do not impute zero. June foreign debt explicitly zero is different.",
+    "Complete reported coverage only September, December, March; not evidence of universal debt inventory. Other months sum available categories.",
+    "Common lender stock bank+regional+foreign is a comparable reported subset, not total actual debt or flow."
+  ],
+  "next": "Reconcile 2017 fiscal balance Table3 footnote4 bank-plus-Treasury proxy vs older bank-only estimate, preliminary release and same nine-month scope; no actual cash inference."
+}
