@@ -440,3 +440,5 @@ undefined
 - R254: [1966 successor treaty procurement and monetary transfer scope](LM-HIST-REL-R254.md). Screened R177 audit74/25. Research-owner: Kanutsanan Pongpanna.
 
 - R177: [independent A11/B5 and LMH PEACE R27 + ACCESS R21](integration/CROSS_PROJECT_INTEGRATION_R177.md). Research-owner: Kanutsanan Pongpanna.
+
+- R255: [1966 successor enterprise/property/tax comparator scope](LM-HIST-REL-R255.md). R178 screened audit74/25. Research-owner: Kanutsanan Pongpanna.

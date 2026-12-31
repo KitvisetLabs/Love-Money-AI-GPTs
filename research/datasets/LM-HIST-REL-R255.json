@@ -1,0 +1,194 @@
+{
+  "packet": "LM-HIST-REL-R255",
+  "task": "CORE:Love-Money-AI-GPTs / historical enterprise, monetary institutions, tax and property",
+  "input": "4f96075df3ee957fee89d54e05ee2280ca586f45",
+  "access_date": "2026-12-31",
+  "sources": [
+    {
+      "id": "UNTS9345",
+      "creator": "Kingdom of Thailand and United States of America",
+      "date": "1966-05-29",
+      "url": "https://treaties.un.org/doc/publication/unts/volume%20652/volume-652-i-9345-english.pdf#page=2",
+      "locator": "UNTS652 pp270–278 ArticleII, ArticlesIV–VI; p288 ArticleXII.4(b) industrial investment promotion exception",
+      "rights": "Official treaty factual paraphrase only; no text or scan redistribution",
+      "source_bytes_verified": false,
+      "access_scope": "direct English official UN publication; Thai text not inspected"
+    },
+    {
+      "id": "TS940",
+      "creator": "United States and Siam",
+      "date": "1937-11-13",
+      "url": "https://tile.loc.gov/storage-services/service/ll/lltreaties/lltreaties-ustbv011/lltreaties-ustbv011.pdf#page=1036",
+      "locator": "printed pp1017–1018 Art1 local law/movable/immovable and reciprocal third-country condition; pp1020–1021 Art4/5 corporate status and consent; final protocol §1",
+      "rights": "Official government archival factual paraphrase only",
+      "source_bytes_verified": false,
+      "access_scope": "direct archival text"
+    }
+  ],
+  "prior_packets": [
+    "LM-HIST-REL-R250",
+    "LM-HIST-REL-R253",
+    "LM-HIST-REL-R254"
+  ],
+  "model": {
+    "reserved_sectors": [
+      "communications",
+      "transport",
+      "fiduciary_functions",
+      "deposit_taking_banking",
+      "land_other_natural_resources_exploitation",
+      "domestic_trade_indigenous_agricultural_products"
+    ],
+    "scope": {
+      "general_enterprise_national_treatment": true,
+      "reserved_third_country_floor": true,
+      "reserved_professions_separate": true,
+      "operation_of_established_enterprise_separate": true,
+      "lease_needed_immovable_national_treatment": true,
+      "movable_acquisition_with_share_limit": true,
+      "property_disposal_distinct_from_acquisition": true,
+      "intellectual_property_local_law": true,
+      "tax_third_country_floor": true,
+      "resident_or_active_company_national_floor": true,
+      "tax_reciprocity_and_double_tax_exceptions": true,
+      "family_nonresident_tax_exceptions": true,
+      "company_income_attribution_limit": true,
+      "police_formality_fees_third_country_ceiling": true,
+      "industrial_investment_mfn_exception": true,
+      "old_immovable_situs_law_and_reciprocity": true,
+      "old_corporate_status_branch_consent_separate": true
+    },
+    "cases": [
+      {
+        "id": "general_company",
+        "kind": "enterprise_nonreserved",
+        "expected": "historical_nt_scope_only"
+      },
+      {
+        "id": "deposit_bank",
+        "kind": "enterprise_reserved",
+        "expected": "reserved_comparator_scope"
+      },
+      {
+        "id": "fiduciary",
+        "kind": "enterprise_reserved",
+        "expected": "reserved_comparator_scope"
+      },
+      {
+        "id": "domestic_indigenous_agriculture",
+        "kind": "enterprise_reserved",
+        "expected": "reserved_comparator_scope"
+      },
+      {
+        "id": "profession",
+        "kind": "reserved_profession",
+        "expected": "separate_professional_scope"
+      },
+      {
+        "id": "lease",
+        "kind": "needed_property_lease",
+        "expected": "lease_not_title"
+      },
+      {
+        "id": "shares",
+        "kind": "movable_shares",
+        "expected": "article_iv_limit_crosscheck"
+      },
+      {
+        "id": "resident_tax",
+        "kind": "tax_resident",
+        "expected": "historical_nt_tax_scope_subject_exceptions"
+      },
+      {
+        "id": "third_country_tax",
+        "kind": "tax_nonresident",
+        "expected": "historical_third_country_floor"
+      },
+      {
+        "id": "foreign_income",
+        "kind": "company_income",
+        "expected": "attribution_scope_not_actual_tax"
+      },
+      {
+        "id": "investment_incentive",
+        "kind": "industrial_investment",
+        "expected": "separate_mfn_exception"
+      },
+      {
+        "id": "title",
+        "kind": "claimed_title",
+        "expected": "held_actual_title"
+      }
+    ],
+    "derived": {
+      "sector_categories": 6,
+      "tax_comparator_scopes": 2,
+      "case_count": 12,
+      "enterprise_reserved_cases": 3
+    },
+    "limits": {
+      "actual_bank_license": null,
+      "actual_company_registration": null,
+      "actual_land_title": null,
+      "actual_tax_due": null,
+      "actual_investment_incentive": null,
+      "actual_current_legal_authority": null,
+      "actual_peace_effect": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare 1966 ArtII arbitration/recognition, ArtIII property protection and ArtXIII interstate dispute mechanism; distinguish source scope and actual outcomes."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Compare 1966 ArtII arbitration/recognition, ArtIII property protection and ArtXIII interstate dispute mechanism; distinguish source scope and actual outcomes."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Compare 1966 ArtII arbitration/recognition, ArtIII property protection and ArtXIII interstate dispute mechanism; distinguish source scope and actual outcomes."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Compare 1966 ArtII arbitration/recognition, ArtIII property protection and ArtXIII interstate dispute mechanism; distinguish source scope and actual outcomes."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Compare 1966 ArtII arbitration/recognition, ArtIII property protection and ArtXIII interstate dispute mechanism; distinguish source scope and actual outcomes."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Compare 1966 ArtII arbitration/recognition, ArtIII property protection and ArtXIII interstate dispute mechanism; distinguish source scope and actual outcomes."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Compare 1966 ArtII arbitration/recognition, ArtIII property protection and ArtXIII interstate dispute mechanism; distinguish source scope and actual outcomes."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Compare 1966 ArtII arbitration/recognition, ArtIII property protection and ArtXIII interstate dispute mechanism; distinguish source scope and actual outcomes."
+    }
+  ],
+  "limits": [
+    "Enterprise national treatment subject to reserved sector scope is not automatic licensing, authorization or payment system operation.",
+    "Leasing needed immovable property and disposing of property differ from rights to acquire land; share limits cross-reference Article IV.",
+    "Tax comparator floors and exceptions are historical text, not current tax advice or right to exemption; no real tax calculation."
+  ]
+}

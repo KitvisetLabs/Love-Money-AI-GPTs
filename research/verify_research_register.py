@@ -6320,6 +6320,14 @@ def verify_r254():
     assert len(m["cases"])==10 and all(expected[x["scope"]]==x["expected"] for x in m["cases"]) and all(m["scope"].values()) and all(v is None for v in m["limits"].values())
     print("R254 historical treaty procurement and transfer scope, no actual rate or contract")
 
+def verify_r255():
+    m=json.loads((DATA/"LM-HIST-REL-R255.json").read_text(encoding="utf-8"))["model"];d=m["derived"]
+    assert len(set(m["reserved_sectors"]))==d["sector_categories"]==6 and d["tax_comparator_scopes"]==2
+    expected={"enterprise_nonreserved":"historical_nt_scope_only","enterprise_reserved":"reserved_comparator_scope","reserved_profession":"separate_professional_scope","needed_property_lease":"lease_not_title","movable_shares":"article_iv_limit_crosscheck","tax_resident":"historical_nt_tax_scope_subject_exceptions","tax_nonresident":"historical_third_country_floor","company_income":"attribution_scope_not_actual_tax","industrial_investment":"separate_mfn_exception","claimed_title":"held_actual_title"}
+    assert len(m["cases"])==d["case_count"]==12 and sum(x["kind"]=="enterprise_reserved" for x in m["cases"])==d["enterprise_reserved_cases"]==3
+    assert all(expected[x["kind"]]==x["expected"] for x in m["cases"]) and all(m["scope"].values()) and all(v is None for v in m["limits"].values())
+    print("R255 enterprise/property/tax historical scope, no license or real tax advice")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6573,3 +6581,4 @@ if __name__=="__main__":
     verify_r252()
     verify_r253()
     verify_r254()
+    verify_r255()
