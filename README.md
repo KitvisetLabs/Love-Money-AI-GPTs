@@ -26,7 +26,11 @@
 
 [69 curated research records / 20 preserved releases](datasets/chatgpt-context-summary/research_directions_v20_manifest.json). No raw transcript or full-account scope.
 
-## Latest historical-finance research R210
+## Latest historical-finance research R211
+
+[คำรับรองและเงินจัดสรรวัด / appropriation and offset](research/LM-HIST-REL-R211.md) · [machine evidence](research/datasets/LM-HIST-REL-R211.json). Different hands, repeated totals and proposed offsets are not actual disbursements.
+
+## Historical-finance research R210
 
 [ข้อร้องเรียนสองฝ่ายและข้อตกลงร่วม / reciprocal claims](research/LM-HIST-REL-R210.md) · [machine evidence](research/datasets/LM-HIST-REL-R210.json). Distinguish one documentary agreement key and conditional penalties from actual payment.
 

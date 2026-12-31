@@ -274,3 +274,5 @@ undefined
 - R210 — TM3595–3598 exact source, customary charge endorsements and reciprocal agreement complaint scope; no paid penalty inference. Owner Kanutsanan Pongpanna.
 
 - R133 — [five priorities and eleven repos](integration/CROSS_PROJECT_INTEGRATION_R133.md), 43 exact artifacts, nine independent checks, including supplemental marginal water. Owner Kanutsanan Pongpanna.
+
+- R211 — TM3599–3602; no-sale attestation scope, annual temple allocation discrepancies20/180 and proposed offset90 vs repeated 250 order; no actual payments. Owner Kanutsanan Pongpanna.

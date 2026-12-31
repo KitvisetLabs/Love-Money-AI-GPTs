@@ -5337,6 +5337,36 @@ def verify_r210():
     assert all(c[k] is None for k in ("actual_violator","actual_breach","actual_penalty_paid","actual_same_claim_event","combined_currency_total")) and d["agreement_year"]-d["residence_reference_year"]==d["conditional_year_label_gap"]==11 and d["actual_regnal_conversion"] is None and len(p["lane_status"])==8
     print("R210: customary directions, common agreement key and reciprocal claims not paid penalties")
 
+
+def verify_r211():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    p=json.loads((DATA / "LM-HIST-REL-R211.json").read_text(encoding="utf-8")); m=p["model"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+bytes([0])+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); a=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and all(t in txt for t in a["tokens"])
+        if s["id"]=="order": assert txt.count('<num value="250">σν</num>')==3
+        if s["id"]=="offset": assert txt.count('<num value="90">ϙ</num>')==3
+    a,b,c,d,e=(m[k] for k in ("attestation","annual","offset","order","cross_document"))
+    assert a["attested_no_sale_in_scope"] and a["officials"]==2 and a["actual_universal_no_sale"] is None and a["actual_title"] is None
+    assert b["later_day"]-b["first_day"]==b["conditional_days_elapsed"]==24
+    assert b["center_remainder"]==b["side_remainder"] and b["second_hand_remainder"]==b["fourth_hand_remainder"]
+    assert b["center_remainder"]-b["second_hand_remainder"]==b["conditional_center_second_gap"]==20 and b["fifth_hand_subscribed_remainder"]-b["fifth_hand_printed_total_remainder"]==b["conditional_fifth_gap"]==180 and b["actual_correct_number"] is None and b["actual_disbursement"] is None
+    assert c["ship_talents"]+c["anchors_talents"]==c["printed_total_talents"]==c["expense_talents"]==90 and c["expense_mentions"]==3 and c["actual_offset"] is None and c["actual_return_receipt"] is None and c["actual_denomination"] is None
+    assert d["request_copper_talents"]==d["order_copper_talents"]==d["printed_total_copper_talents"]==d["one_nominal_order_amount"]==250 and d["mentions"]==3 and d["actual_payment"] is None and d["actual_execution"] is None
+    assert e["shared_nominal_250"] and e["actual_same_transaction"] is None and e["aggregate_currency"] is None and e["actual_residual"] is None and len(p["lane_status"])==8
+    print("R211: scoped sale attestation, divergent appropriation endorsements, proposed offset and repeated order scope")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -5546,3 +5576,4 @@ if __name__=="__main__":
     verify_r208()
     verify_r209()
     verify_r210()
+    verify_r211()

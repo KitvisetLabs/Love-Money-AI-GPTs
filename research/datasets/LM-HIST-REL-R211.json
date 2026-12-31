@@ -1,0 +1,236 @@
+{
+  "packet": "LM-HIST-REL-R211",
+  "input": "366ff03ed548b25a70f541e09bc06dfef9e48c56",
+  "sources": [
+    {
+      "id": "attestation",
+      "tm": 3599,
+      "creator": "DDbDP contributors; UPZ 2 197 (1937, P.Tor.Amen.12 1981 edition metadata)",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3599.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3599.xml",
+      "blob": "9d9bde76a0308c6dc255ad289fe86764b252f410",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3599"
+    },
+    {
+      "id": "annual",
+      "tm": 3600,
+      "creator": "DDbDP contributors; UPZ 2 198 (1957 edition metadata)",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3600.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3600.xml",
+      "blob": "9152d6f6e0c7678fdf02312f6a673811ef05b478",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3600"
+    },
+    {
+      "id": "offset",
+      "tm": 3601,
+      "creator": "DDbDP contributors; UPZ 2 199 (1957 edition metadata)",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3601.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3601.xml",
+      "blob": "9bef0bb70de2985d17d3f8eb4d6cd246521119da",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3601"
+    },
+    {
+      "id": "order",
+      "tm": 3602,
+      "creator": "DDbDP contributors; UPZ 2 200 (1957 edition metadata)",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3602.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3602.xml",
+      "blob": "e51731bc1cceeec4afde88efcde6363b0bc2ab03",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3602"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "attestation",
+      "tokens": [
+        "ἐφʼ ἡμῶν",
+        "<reg>ὠνὴ</reg>",
+        "ψιλοῦ τόπου",
+        "<num value=\"52\">νβ</num>",
+        "<num value=\"11\">ια</num>"
+      ]
+    },
+    {
+      "source": "annual",
+      "tokens": [
+        "κατʼ ἔτος",
+        "<handShift new=\"m2\"/>",
+        "<handShift new=\"m5\"/>",
+        "<num value=\"1000\">Α</num>",
+        "<num value=\"1020\">Ακ</num>",
+        "<num value=\"1200\">Ασ</num>",
+        "<num value=\"28\">κη</num>"
+      ]
+    },
+    {
+      "source": "offset",
+      "tokens": [
+        "<num value=\"250\">σν</num>",
+        "<num value=\"90\">ϙ</num>",
+        "<num value=\"50\">ν</num>",
+        "<num value=\"40\">μ</num>",
+        "<num value=\"17\">ι<hi rend=\"supraline\">ζ</hi></num>",
+        "ἀναπέμψας"
+      ]
+    },
+    {
+      "source": "order",
+      "tokens": [
+        "Παχὼν <num value=\"18\">ιη</num>",
+        "<num value=\"250\">σν</num>",
+        "<handShift new=\"m2\"/>",
+        "σύμβολον ποίησαι",
+        "ὑπολογηθήσεται"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "attestation",
+      "id": "UPZ 2 197",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "annual",
+      "id": "UPZ 2 198",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "offset",
+      "id": "UPZ 2 199",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "order",
+      "id": "UPZ 2 200",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "attestation": {
+      "year": 52,
+      "month": "Phamenoth",
+      "day": 11,
+      "officials": 2,
+      "scope": "before named officials, house or bare plot at Memnoneia, year52",
+      "attested_no_sale_in_scope": true,
+      "actual_universal_no_sale": null,
+      "actual_title": null
+    },
+    "annual": {
+      "year": 37,
+      "first_day": 4,
+      "later_day": 28,
+      "conditional_days_elapsed": 24,
+      "center_remainder": 1020,
+      "side_remainder": 1020,
+      "second_hand_remainder": 1000,
+      "fourth_hand_remainder": 1000,
+      "fifth_hand_subscribed_remainder": 1200,
+      "fifth_hand_printed_total_remainder": 1020,
+      "conditional_center_second_gap": 20,
+      "conditional_fifth_gap": 180,
+      "common_talent_base": 1,
+      "actual_disbursement": null,
+      "actual_correct_number": null
+    },
+    "offset": {
+      "year": 40,
+      "month": "Phaophi",
+      "day": 17,
+      "purchase_talents": 250,
+      "expense_talents": 90,
+      "ship_talents": 50,
+      "anchors_talents": 40,
+      "printed_total_talents": 90,
+      "expense_mentions": 3,
+      "requested_account_offset": true,
+      "actual_return_receipt": null,
+      "actual_offset": null,
+      "actual_denomination": null
+    },
+    "order": {
+      "year": 40,
+      "month": "Pachon",
+      "day": 18,
+      "request_copper_talents": 250,
+      "order_copper_talents": 250,
+      "printed_total_copper_talents": 250,
+      "mentions": 3,
+      "one_nominal_order_amount": 250,
+      "actual_execution": null,
+      "actual_payment": null
+    },
+    "cross_document": {
+      "shared_temple": true,
+      "shared_banker_reference": true,
+      "shared_nominal_250": true,
+      "actual_same_transaction": null,
+      "aggregate_currency": null,
+      "actual_residual": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Follow documentary payment receipts and reconcile divergent endorsement hands without assuming independent settlement."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Follow documentary payment receipts and reconcile divergent endorsement hands without assuming independent settlement."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Follow documentary payment receipts and reconcile divergent endorsement hands without assuming independent settlement."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Follow documentary payment receipts and reconcile divergent endorsement hands without assuming independent settlement."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Follow documentary payment receipts and reconcile divergent endorsement hands without assuming independent settlement."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Follow documentary payment receipts and reconcile divergent endorsement hands without assuming independent settlement."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Follow documentary payment receipts and reconcile divergent endorsement hands without assuming independent settlement."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Follow documentary payment receipts and reconcile divergent endorsement hands without assuming independent settlement."
+    }
+  ],
+  "limits": [
+    "No-sale attestation constrained to officials and regnal year; no title proof.",
+    "Annual account remainder discrepancy within different hands; no emendation or actual disbursement.",
+    "Repeated 90 and 250 totals do not multiply money. 199 does not explicitly identify denomination, 200 is copper. No cross-document settlement."
+  ]
+}
