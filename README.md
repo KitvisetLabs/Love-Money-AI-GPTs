@@ -1,3 +1,5 @@
+- **LM CORE R270:** [รายจ่ายตัวอย่างกับประมาณการดุลการคลังท้องถิ่น](research/LM-HIST-REL-R270.md) · [machine packet](research/datasets/LM-HIST-REL-R270.json).
+
 - **R192:** [16 สายหลักสองชุดและ LMH PEACE R42 + ACCESS R36](research/integration/CROSS_PROJECT_INTEGRATION_R192.md) · [A 11](research/integration/core_research_round_r192.json) · [B 5](research/integration/special_research_round_r192.json).
 
 - **LM CORE R269:** [งบประมาณ 2552 ฉบับเดิม/เพิ่มเติมและตัวหาร](research/LM-HIST-REL-R269.md) · [machine packet](research/datasets/LM-HIST-REL-R269.json).

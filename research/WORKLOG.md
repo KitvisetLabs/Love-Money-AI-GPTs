@@ -500,3 +500,5 @@ undefined
 - LM CORE R269: [budget revision and denominator scope](LM-HIST-REL-R269.md). Research-owner: Kanutsanan Pongpanna.
 
 - R192: [independent A11/B5 and LMH PEACE R42 + ACCESS R36](integration/CROSS_PROJECT_INTEGRATION_R192.md). Research-owner: Kanutsanan Pongpanna.
+
+- LM CORE R270: [historical sample expenditures and net claim balance](LM-HIST-REL-R270.md). Research-owner: Kanutsanan Pongpanna.

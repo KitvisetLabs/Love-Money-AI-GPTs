@@ -1,0 +1,258 @@
+{
+  "packet": "LM-HIST-REL-R270",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "CORE Love Money / historical local sampled expenditure versus net claim estimated aggregate balance",
+  "input": "53692088e2277d3ce2b431b68f6ba201c99fc3a9",
+  "access_date": "2026-12-31",
+  "local_date_ict": "2027-01-01",
+  "sources": [
+    {
+      "id": "FPO_TABLE3",
+      "creator": "Fiscal Policy Office Local Fiscal Data Center",
+      "url": "https://fpo.go.th/main/getattachment/Economic-report/%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B8%A7%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%97%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%96%E0%B8%B4%E0%B9%88%E0%B8%99/9292/local2549-2552.pdf.aspx#page=7",
+      "locator": "printed7, Table3 and chart visually verified, 2098/7853 each year",
+      "rights": "Factual historical values only; no source scan reproduction",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "FPO_TABLE4",
+      "creator": "Fiscal Policy Office Local Fiscal Data Center",
+      "url": "https://fpo.go.th/main/getattachment/Economic-report/%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B8%A7%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%97%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%96%E0%B8%B4%E0%B9%88%E0%B8%99/9292/local2549-2552.pdf.aspx#page=8",
+      "locator": "printed8 visual Table4 spending by form",
+      "rights": "Factual values only",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "FPO_TABLE5",
+      "creator": "Fiscal Policy Office Local Fiscal Data Center",
+      "url": "https://fpo.go.th/main/getattachment/Economic-report/%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B8%A7%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%97%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%96%E0%B8%B4%E0%B9%88%E0%B8%99/9292/local2549-2552.pdf.aspx#page=10",
+      "locator": "printed10 visual table5 and footnote2 net claim estimate FY2547–52; earlier DLA distinct",
+      "rights": "Factual values only",
+      "source_bytes_verified": false
+    }
+  ],
+  "table": {
+    "unit": "million THB",
+    "sample_counts": [
+      2098,
+      2098
+    ],
+    "population": 7853,
+    "matched_entity_ids": null,
+    "expense_category_columns": [
+      "BE",
+      "total",
+      "central",
+      "recurring",
+      "investment",
+      "special",
+      "carryover"
+    ],
+    "expense_category_rows": [
+      [
+        2551,
+        159496,
+        11874.9,
+        77594.5,
+        27044.64,
+        27109.35,
+        15872.61
+      ],
+      [
+        2552,
+        146294.54,
+        13303.56,
+        73318.82,
+        20118.17,
+        27300.6,
+        12253.39
+      ]
+    ],
+    "expense_form_columns": [
+      "BE",
+      "total",
+      "PAO",
+      "municipal",
+      "subdistrict",
+      "Bangkok",
+      "Pattaya"
+    ],
+    "expense_form_rows": [
+      [
+        2551,
+        159496.01,
+        37684.43,
+        75441.73,
+        26553.79,
+        15689.15,
+        4126.91
+      ],
+      [
+        2552,
+        146294.54,
+        42437.34,
+        52699.87,
+        12518.67,
+        34936.58,
+        3702.08
+      ]
+    ],
+    "estimated_net_claim_columns": [
+      "BE",
+      "revenue",
+      "expense",
+      "balance"
+    ],
+    "estimated_net_claim_rows": [
+      [
+        2547,
+        250875.86,
+        195753.6,
+        55122.26
+      ],
+      [
+        2548,
+        295272.94,
+        253482.94,
+        41790
+      ],
+      [
+        2549,
+        310590.09,
+        293906.59,
+        16683.5
+      ],
+      [
+        2550,
+        334792.2,
+        326433.12,
+        8359.08
+      ],
+      [
+        2551,
+        359267,
+        373872.92,
+        -14605.92
+      ],
+      [
+        2552,
+        369357.5,
+        375102.5,
+        -5745
+      ]
+    ],
+    "prior_R268_sample_revenue_components": [
+      31423.79,
+      75806.16,
+      42072.05
+    ],
+    "prior_R268_hybrid_total": 270286.95,
+    "derived": {
+      "expense_category_deltas": [
+        -13201.46,
+        1428.66,
+        -4275.68,
+        -6926.47,
+        191.25,
+        -3619.22
+      ],
+      "expense_form_deltas": [
+        -13201.47,
+        4752.91,
+        -22741.86,
+        -14035.12,
+        19247.43,
+        -424.83
+      ],
+      "source_residual_category": [
+        0,
+        0
+      ],
+      "source_residual_form": [
+        0,
+        0
+      ],
+      "form_minus_category_total": [
+        0.01,
+        0
+      ],
+      "investment_shares": [
+        16.95631238400963,
+        13.751825597865782
+      ],
+      "investment_amount_change_pct": -25.611248661472295,
+      "estimated_deficit_change": 8860.92,
+      "estimated_deficit_magnitude_decrease_pct": 60.666633803279765,
+      "estimated_remaining_deficit_pct": 39.333366196720235,
+      "printed_table5_delta_pct": 37.45,
+      "printed_narrative_pct": 27.45,
+      "conditional_same_sample_balance": 3007.46,
+      "invalid_hybrid_minus_sample_expense": 123992.41
+    },
+    "limits": {
+      "actual_national_budget_balance": null,
+      "actual_same_sample_balance": null,
+      "actual_participant_weights": null,
+      "actual_net_claim_bridge": null,
+      "actual_causal_effect": null,
+      "actual_peace_effect": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Find historical NET CLAIM monetary/deposit definition and source revision, compare actual same-coverage fiscal flow. Keep inferred cash and causal effects null.",
+      "next": "Find historical NET CLAIM monetary/deposit definition and source revision, compare actual same-coverage fiscal flow. Keep inferred cash and causal effects null."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Find historical NET CLAIM monetary/deposit definition and source revision, compare actual same-coverage fiscal flow. Keep inferred cash and causal effects null.",
+      "next": "Find historical NET CLAIM monetary/deposit definition and source revision, compare actual same-coverage fiscal flow. Keep inferred cash and causal effects null."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Find historical NET CLAIM monetary/deposit definition and source revision, compare actual same-coverage fiscal flow. Keep inferred cash and causal effects null.",
+      "next": "Find historical NET CLAIM monetary/deposit definition and source revision, compare actual same-coverage fiscal flow. Keep inferred cash and causal effects null."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Find historical NET CLAIM monetary/deposit definition and source revision, compare actual same-coverage fiscal flow. Keep inferred cash and causal effects null.",
+      "next": "Find historical NET CLAIM monetary/deposit definition and source revision, compare actual same-coverage fiscal flow. Keep inferred cash and causal effects null."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Find historical NET CLAIM monetary/deposit definition and source revision, compare actual same-coverage fiscal flow. Keep inferred cash and causal effects null.",
+      "next": "Find historical NET CLAIM monetary/deposit definition and source revision, compare actual same-coverage fiscal flow. Keep inferred cash and causal effects null."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Find historical NET CLAIM monetary/deposit definition and source revision, compare actual same-coverage fiscal flow. Keep inferred cash and causal effects null.",
+      "next": "Find historical NET CLAIM monetary/deposit definition and source revision, compare actual same-coverage fiscal flow. Keep inferred cash and causal effects null."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Find historical NET CLAIM monetary/deposit definition and source revision, compare actual same-coverage fiscal flow. Keep inferred cash and causal effects null.",
+      "next": "Find historical NET CLAIM monetary/deposit definition and source revision, compare actual same-coverage fiscal flow. Keep inferred cash and causal effects null."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Find historical NET CLAIM monetary/deposit definition and source revision, compare actual same-coverage fiscal flow. Keep inferred cash and causal effects null.",
+      "next": "Find historical NET CLAIM monetary/deposit definition and source revision, compare actual same-coverage fiscal flow. Keep inferred cash and causal effects null."
+    }
+  ],
+  "limits": [
+    "Reports with 2098 entities each year do not establish same entity IDs; do not extrapolate from sample.",
+    "FY2547–2552 Table5 estimates based on bank net claims, not observed national budget cash receipts/expenses.",
+    "Do not mix hybrid 2552 nationwide grants with sample expenses; even source-aligned component balance is conditional only.",
+    "No actual LMH financial authority or peace effect."
+  ],
+  "next": "Find historical NET CLAIM monetary/deposit definition and source revision, compare actual same-coverage fiscal flow. Keep inferred cash and causal effects null."
+}
