@@ -1,0 +1,111 @@
+{
+  "round": "R153",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R153:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "05b50499a5fd1ac1ce6aa9d2eebf9ba96312b843",
+          "path": "benchmarks/results/scm-gate002-nested-source-grid-2026-12-31.json",
+          "blob": "66e41202747037e28fd21750c23bcf7d900c964c"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "05b50499a5fd1ac1ce6aa9d2eebf9ba96312b843",
+          "path": "docs/SCM_GATE002_NESTED_SOURCE_GRID_2026-12-31.md",
+          "blob": "5496dedf767f838b8c8c713ae525eccc517ab1ed"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "6331f1d77c9636cb7eadeb92433b7c97e00daa1c",
+          "path": "research_tracks/QGR-008_G_PHASE63_SCM2_TOY_EXPECTED_MODE_MISMATCH_2026-12-31.json",
+          "blob": "1213792bb2a462b97c8d5ac1ab1f32a26790b78e"
+        }
+      ],
+      "delta": "32 nested sampled-grid cases, coarse39 vs fine57 feasible points,12 widths expanded, components35→32; expected-mode mismatch controls two of seven synthetic pass. No continuous or empirical inference.",
+      "next": "Consider independent source profile and exact finite sampling gap certificates.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R153:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "e975611e12c0011258ddc712ab0bc1e13d28cfbb",
+          "path": "docs/aw_g03fk_thai_dry_rice_irrigation_cost_scope.json",
+          "blob": "81fddd27dbf90bd18fd197e75411aac29e9a1263"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "e975611e12c0011258ddc712ab0bc1e13d28cfbb",
+          "path": "docs/aw_g03fl_pangola_farm_nutrient_yield_scope.json",
+          "blob": "a972c8c8386566f2ae052719231958b14e7f98d8"
+        }
+      ],
+      "delta": "Thai dry rice irrigation cost and total-cost residual; Chiang Mai farm Pangola nutrient denominator and printed total discrepancy; no measured water.",
+      "next": "Matched actual water and qualified delivery, no current rate.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R153:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "b2a4f82cf7f77b9dc6a3b0a0524278799ba8b2d6",
+          "path": "research/operations/PG_R153_AIR_N_SEASON_SCOPE_2026-12-31.md",
+          "blob": "07c19d8b221607c14dd567e5c7bc953c83c27674"
+        }
+      ],
+      "delta": "Tanzania 2023–24 seasons treatment vs control83.33/50% relative and pooled68.18%; season p values differ, N origin unknown.",
+      "next": "Find isotope/source-specific N and recurrence.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R153:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "b2a4f82cf7f77b9dc6a3b0a0524278799ba8b2d6",
+          "path": "research/operations/PG_R153_FUEL_CARBON_SHARE_SCOPE_2026-12-31.md",
+          "blob": "bb7dc5b4cfcf886d4e0d404862e1c600dbbd6cc8"
+        }
+      ],
+      "delta": "Boro/Verma ethanol modeled component1.16/2.90=40% vs38.5 reported, residual1.5pp; no qualified finished gasoline/diesel.",
+      "next": "Full matched source inventory and product unit.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R153:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "b2a4f82cf7f77b9dc6a3b0a0524278799ba8b2d6",
+          "path": "research/operations/PG_R153_FOOD_PERENNIAL_GRAIN_NETWORK_KENYA_SCOPE_2026-12-31.md",
+          "blob": "2d150d2f56e4d3650f886d3744759857bde622e8"
+        }
+      ],
+      "delta": "Intermediate wheatgrass grain vs wheat extensibility83.4/82.9 ~1.006, resistance .176/.867 ~.203; washed protein fraction not whole flour/Pangola. Kenya held.",
+      "next": "Direct species/plant-part identity, functional and safety evidence; no recipe.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}
