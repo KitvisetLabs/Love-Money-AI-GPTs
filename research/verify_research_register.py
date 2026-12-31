@@ -6072,6 +6072,28 @@ def verify_r241():
     assert all(v is None for v in m["limits"].values())
     print("R241 extracted historic audited statement residuals preserved; no correction asserted or allegation")
 
+def verify_r242():
+    from decimal import Decimal as D
+    m=json.loads((DATA/"LM-HIST-REL-R242.json").read_text(encoding="utf-8"),parse_float=D)["model"]
+    a,b=m["years"]; c=m["allocation"]; d=m["derived"]
+    for y in (a,b):
+        assert y["income"]-y["expenses"]==y["net"]==y["closing"]-y["opening"]
+        assert y["unrestricted_close"]+y["restricted_close"]==y["closing"]
+        assert y["debtors"]+y["deposits"]+y["cash"]-y["creditors"]==y["net_current"]
+        assert y["net_current"]+y["tangible"]==y["closing"]
+    assert b["cash"]-a["cash"]==d["cash_change"] and b["deposits"]-a["deposits"]==d["deposit_change"]
+    assert d["cash_change"]+d["deposit_change"]==d["cash_plus_deposit_change"]
+    assert b["net_current"]-a["net_current"]==d["net_current_change"] and b["tangible"]-a["tangible"]==d["tangible_change"]
+    assert d["net_current_change"]+d["tangible_change"]==b["net"]
+    assert sum(c["community_components"])==c["community_support"] and sum(c["gurdwara_components"])==c["gurdwara_support"]
+    assert c["community_support"]+c["gurdwara_support"]==c["total_support"]
+    assert c["total_support"]+c["direct_cost"]+c["grants_reported"]==b["expenses"]
+    assert c["restricted_income"]-c["restricted_expense"]==c["reported_restricted_change"]==b["restricted_close"]-a["restricted_close"]
+    assert c["total_support"]*c["community_declared_share"]==d["conditional_community_30_percent"]
+    assert c["community_support"]-d["conditional_community_30_percent"]==d["conditional_community_residual"]
+    assert m["institution"]["independent_examination_reported"] and not m["institution"]["audit_opinion_present"] and all(v is None for v in m["limits"].values())
+    print("R242 independent examination, reported funds and deposits, conditional allocation; no actual cash flow reconstructed")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6312,3 +6334,4 @@ if __name__=="__main__":
     verify_r239()
     verify_r240()
     verify_r241()
+    verify_r242()

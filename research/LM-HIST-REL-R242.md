@@ -1,0 +1,11 @@
+# LM-HIST-REL-R242 — ศูนย์ซิกข์เลสเตอร์: การตรวจสอบบัญชีอิสระ เงินฝาก และค่าใช้จ่ายชุมชน
+
+Research-owner: Kanutsanan Pongpanna · 31 ธันวาคม 2026
+
+[Leicester Sikh Centre and Guru Amardas Gurdwara, report for 30 April 2024, Charity Commission](https://register-of-charities.charitycommission.gov.uk/en/charity-search?_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_objectiveId=A16621040&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_mvcRenderCommandName=%2Ffull-print&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_organisationNumber=1017427&p_p_cacheability=cacheLevelPage&p_p_id=uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet&p_p_lifecycle=2&p_p_mode=view&p_p_resource_id=%2Faccounts-resource&p_p_state=maximized), pp5–13. รายงานผู้ตรวจสอบอิสระตามมาตรา145 เป็น independent examination ไม่ใช่ความเห็นสอบบัญชีเต็มรูปแบบ และไม่ครอบคลุมการรับรองงบว่าแสดงฐานะอย่างถูกต้องเป็นธรรม. หมายเหตุระบุใช้ข้อยกเว้นการจัดทำงบกระแสเงินสด; ไม่สร้างรายการกระแสเงินจริงทดแทน. ตัวเลข GBP เป็นงวดบัญชีที่ระบุ.
+
+- 2024 รายรับ328,586−รายจ่าย185,937=142,649; กองทุน1,101,439→1,244,088. 2023 สุทธิ259,795−187,877=71,918; 1,029,521→1,101,439. กองทุนจำกัดวัตถุประสงค์ปี2024 รับ22,732 จ่าย31,770 สุทธิ−9,038; 26,510→17,472. ไม่เท่ากับเงินสดจำกัดสิทธิที่ใช้ได้จริง.
+- เงินสดปี2024 ลด195,698→46,334 (−149,364) ขณะที่เงินฝากระยะสั้นใน current investments เพิ่ม256,047→582,396 (+326,349). ยอดรวมสองหมวดเพิ่ม176,985; เป็นผลต่างยอด ณ วันบัญชี ไม่ใช่หลักฐานการโอนเงินสดรายธุรกรรม. สินทรัพย์หมุนเวียนสุทธิเพิ่ม180,081 และ tangible assets ลด37,432; รวมเปลี่ยน142,649 ตรงการเปลี่ยนกองทุน.
+- ต้นทุนกิจกรรมรวม185,937 = 84,563 direct +4,000 grants +97,374 support. Community support29,211 กับ Gurdwara68,163; นโยบายจัดสรรตามเวลาบริหาร30/70. การคำนวณ30% ของ97,374=29,212.2 ต่างรายงาน1.2 GBP; เก็บส่วนต่างโดยไม่สรุปเงินหายหรือภาระงานที่วัดจริง. ไม่ถือเงินสด เงินฝาก กองทุน และรายจ่ายสนับสนุนเป็นตัวแทนเดียวกัน.
+
+บูรณาการ Love Money, LMH PEACE และจุฬามณี: แยกขอบเขตการตรวจบัญชี อำนาจในการใช้ทรัพย์ เงินสดตามวัตถุประสงค์ และหลักฐานถึงผู้รับ, เคารพทุกศาสนา ใช้อภิธรรมเป็นจริยธรรมมิใช่คะแนนบุคคลหรือหลักฐานผลสันติภาพ. [Machine packet](datasets/LM-HIST-REL-R242.json); `python research/verify_research_register.py`. ต่อไปศึกษาองค์กรสาธารณประโยชน์ต่างเขตและหลักฐานการใช้เงินตรงวัตถุประสงค์.
