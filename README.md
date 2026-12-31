@@ -1,3 +1,5 @@
+- **R197:** [16 สายหลักสองชุดและ LMH PEACE R47 + ACCESS R41](research/integration/CROSS_PROJECT_INTEGRATION_R197.md) · [A 11](research/integration/core_research_round_r197.json) · [B 5](research/integration/special_research_round_r197.json).
+
 - **LM CORE R274:** [โครงสร้างยอดคงค้างเงินกู้ท้องถิ่น](research/LM-HIST-REL-R274.md) · [machine packet](research/datasets/LM-HIST-REL-R274.json).
 
 - **R196:** [16 สายหลักสองชุดและ LMH PEACE R46 + ACCESS R40](research/integration/CROSS_PROJECT_INTEGRATION_R196.md) · [A 11](research/integration/core_research_round_r196.json) · [B 5](research/integration/special_research_round_r196.json).

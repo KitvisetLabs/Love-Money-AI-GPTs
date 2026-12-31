@@ -1,0 +1,117 @@
+{
+  "round": "R197",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R197:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "7a300facafbc2ba870b6ffad32c1de4c4798128e",
+          "path": "benchmarks/results/scm-gate002-group-count-anchor-ancestry-2026-12-31.json",
+          "blob": "65c676b67067d5f0a816aaefe87dae10ac1082cc"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "7a300facafbc2ba870b6ffad32c1de4c4798128e",
+          "path": "docs/SCM_GATE002_GROUP_COUNT_ANCHOR_ANCESTRY_2026-12-31.md",
+          "blob": "211bc8ea6a2e0eaf09026928febc6218a0421b7b"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "1c78637a3d848e332fccc5d6088038c305bbe834",
+          "path": "research_tracks/QGR-008_G_PHASE107_SCM2_TOY_NESTED_PAYLOAD_2026-12-31.md",
+          "blob": "e229c81ed775cca7ddd8712efdf5980a4f4bcbdf"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "1c78637a3d848e332fccc5d6088038c305bbe834",
+          "path": "research_tracks/QGR-008_G_PHASE107_SCM2_TOY_NESTED_PAYLOAD_2026-12-31.json",
+          "blob": "e34e5e408c4c051ba17b7303e71e591043981ce6"
+        }
+      ],
+      "delta": "672 focused checks64 accepted608 held, new anchor-ancestry64 and96 independent margins; older R196608 and R1951056 separate; QGR nested payload structure2/7; no actual sensation/communication.",
+      "next": "Next independent anchor ancestry scope.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R197:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "aa9f7da5cf5055f5b65fadadcef80df62b1366a6",
+          "path": "docs/aw_g03iu_chen_rice_biochar_quality_confound.json",
+          "blob": "3fed1874ef62ae1f24f7ff7320adf05a88dd63e9"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "aa9f7da5cf5055f5b65fadadcef80df62b1366a6",
+          "path": "docs/aw_g03iv_lopez_pangola_pk_split_fixed_total.json",
+          "blob": "c039749287e62802935fb82f1fb81e5d6bd5a3a1"
+        }
+      ],
+      "delta": "Chen AWD+biochar joint grain+18.7/13.4%, conditional equal-grain area .84246/.881834 not water. Lopez fixed P/K200/250kg/ha/year with 1/2/4/6 splits, six-way33⅓/41⅔ each, annual unchanged, no irrigation.",
+      "next": "Actual metered irrigation and matched crop service.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R197:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "e25a7f15bf482a4d12f0e48d5da4f5a2ff9e2745",
+          "path": "research/operations/PG_R197_AIR_N_CULTIVAR_SOURCE_BOUNDS_2027-01-01.md",
+          "blob": "97d0ec345bbe05466b3948b7db86f684b59449c1"
+        }
+      ],
+      "delta": "Ma2019 cultivar whole-system22.3/38.9kgN/ha ×plant+weed1–2.5% conditional .223–.5575/.389–.9725 overlapping; rice-only unknown, shared R196 team not independent replication.",
+      "next": "Primary rice-only fertilizer and matched tracer denominator.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R197:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "e25a7f15bf482a4d12f0e48d5da4f5a2ff9e2745",
+          "path": "research/operations/PG_R197_FUEL_ETHANOL_SCENARIO_COMPARISON_2027-01-01.md",
+          "blob": "4d4721ca22acc354df8700020e876384757a3d4b"
+        }
+      ],
+      "delta": "Rathnayake2018 OCR modeled rice LCA 1.5019/3.6607/1.4887 kgCO2e/L, ratio2.437379, −.8789%; not physical finished fuel or actual allocation.",
+      "next": "Independent finished fuel high-level lifecycle boundary.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R197:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "e25a7f15bf482a4d12f0e48d5da4f5a2ff9e2745",
+          "path": "research/operations/PG_R197_FOOD_CHLOROPLAST_ASSAY_SCOPE_2027-01-01.md",
+          "blob": "5545437ee2b23abdb4fe5beb5daf850f240aada7"
+        }
+      ],
+      "delta": "Chatterton1972 OCR fresh leaf chloroplast starch vs photosynthesis non-tiller r≈−.66 vs tiller−.04, squared .4356/.0016 conditional not yield. Hunter original table and Kenya registry/cert held.",
+      "next": "Authenticated primary isolated starch table and Kenya official approval evidence.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}
