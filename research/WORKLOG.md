@@ -296,3 +296,5 @@ undefined
 - R138 — [five priorities and eleven projects](integration/CROSS_PROJECT_INTEGRATION_R138.md), 41 exact artifacts, eight scope checks, AW2435 pass; distinct origins and qualified denominators. Owner Kanutsanan Pongpanna.
 
 - R216 — TM3635–3638; payer distinction despite nominal duplicate, tenth/twentieth duty and petition 7/16 scope. Owner Kanutsanan Pongpanna.
+
+- R139 — [five priorities and eleven projects](integration/CROSS_PROJECT_INTEGRATION_R139.md), 41 exact artifacts, eight independent checks, AW2450 pass. Owner Kanutsanan Pongpanna.

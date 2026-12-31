@@ -78,7 +78,11 @@
 
 [Petition, settlement and bank docket scope](research/LM-HIST-REL-R204.md) · [machine-readable evidence](research/datasets/LM-HIST-REL-R204.json). Distinguish copper/silver penalty and source-dependent tax records.
 
-## Latest R138 source publication (2026-12-31 ICT)
+## Latest R139 source publication (2026-12-31 ICT)
+
+[ห้าสายหลักและ 11 โครงการ](research/integration/CROSS_PROJECT_INTEGRATION_R139.md) · [41 exact artifacts](research/integration/cross_project_integration_r139.json). SCM marginal covariance, rice water productivity, Azolla alternative reference mass, old fuel price, starch partition. 74 screened/25 preserved.
+
+## Historical R138 source publication (2026-12-31 ICT)
 
 [ห้าสายหลักและ 11 โครงการ](research/integration/CROSS_PROJECT_INTEGRATION_R138.md) · [41 exact artifacts](research/integration/cross_project_integration_r138.json). Weighted covariance, rice stage water, grain label recovery, logistics/capital boundary, leaf enzyme identity. 74 screened/25 preserved.
 
