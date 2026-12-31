@@ -322,3 +322,5 @@ undefined
 - R222 — TM3676/3678/3681/3682 concession custom, disputed lease, distinct property claims. Owner Kanutsanan Pongpanna.
 
 - R145 — [five priorities, grass flour lineage, eleven projects](integration/CROSS_PROJECT_INTEGRATION_R145.md), 41 exact artifacts, ten independent checks, AW2540 pass, Kenya native access status and provenance. Owner Kanutsanan Pongpanna.
+
+- R223 — TM3683/3684/3685/3686/3689 separate property, grain pledge, irrigation loss and sacred flock claims. Owner Kanutsanan Pongpanna.

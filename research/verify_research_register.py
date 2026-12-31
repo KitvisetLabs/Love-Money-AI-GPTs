@@ -5688,6 +5688,34 @@ def verify_r222():
     assert all(x[k] is None for x in (c,d) for k in ("actual_cash_loss","actual_recovery")) and e["same_date_different_claimants"] and e["conditional_no_join"] and e["actual_shared_incident_scope"] is None and e["actual_aggregate_claims"] is None and e["not_absence"] and len(p["lane_status"])==8
     print("R222: concession order, disputed lease and distinct property claim valuations")
 
+def verify_r223():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    from fractions import Fraction as F
+    import hashlib
+    p=json.loads((DATA / "LM-HIST-REL-R223.json").read_text(encoding="utf-8")); m=p["model"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+bytes([0])+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); a=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and all(t in txt for t in a["tokens"])
+    a,b,c,d,e,f=(m[k] for k in ("property200","grain_pledge","flood_claim","irrigation_claim","sacred_flock","cross_scope"))
+    assert a["year"]==4 and a["day"]==8 and a["copper_drachmas_label"]==200 and a["fragment_damaged"] and a["actual_cash_loss"] is None and a["actual_recovery"] is None
+    assert F(b["additional_purchase_label_artabas"],b["pledged_royal_wheat_artabas"])==F(b["conditional_purchase_to_pledge_frac"])==F(4,75) and b["reported_delivery_obstruction"] and all(b[k] is None for k in ("actual_delivery","actual_purchase","actual_aggregate_delivered"))
+    assert F(c["claimed_loss_artabas"])/F(c["reported_area"])==F(c["conditional_claim_artabas_per_aroura"])==F(80,9) and c["actual_loss"] is None and c["actual_recovery"] is None
+    n=d["end_regnal_year"]-d["start_regnal_year"]+1
+    assert n==d["conditional_year_count"]==5 and n*d["annual_claim_grain_artabas"]==d["printed_total_grain_artabas"]==150 and n*d["annual_claim_copper_talents"]==d["printed_total_copper_talents"]==15 and d["repeated_remedy_request"] and all(d[k] is None for k in ("actual_loss","actual_paid","actual_restored_irrigation"))
+    assert e["reported_sacred_sheep"]==e["repeated_flock_count"]==40 and F(e["uncertain_subgroup_label"],e["reported_sacred_sheep"])==F(e["conditional_subgroup_fraction"])==F(3,10) and all(e[k] is None for k in ("actual_flock_recovered","actual_subgroup_identity","actual_seizure"))
+    assert f["same_date_property_claim_context_R222"] and f["actual_same_incident"] is None and f["actual_aggregate"] is None and len(p["lane_status"])==8
+    print("R223: distinct grain obligations, irrigation claims and uncertain flock subgroup")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -5909,3 +5937,4 @@ if __name__=="__main__":
     verify_r220()
     verify_r221()
     verify_r222()
+    verify_r223()

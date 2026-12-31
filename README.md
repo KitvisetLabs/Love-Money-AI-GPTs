@@ -36,7 +36,11 @@
 
 [69 curated research records / 20 preserved releases](datasets/chatgpt-context-summary/research_directions_v20_manifest.json). No raw transcript or full-account scope.
 
-## Latest historical-finance research R222
+## Latest historical-finance research R223
+
+- [R223 wheat obligations, irrigation and sacred flock](research/LM-HIST-REL-R223.md): crop claims and separate units, conditional arithmetic, no actual collection.
+
+## Historical-finance research R222
 
 - [R222 disputed rent and property claim scope](research/LM-HIST-REL-R222.md): 36 vs30 alleged rent, false advance6, separate property claims not collected.
 
