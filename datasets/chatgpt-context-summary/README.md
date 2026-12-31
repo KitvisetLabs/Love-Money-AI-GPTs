@@ -154,3 +154,6 @@ The owner confirmed publication of screened research summaries only. [16 new rec
 
 ## Screened v16 supplement (31 Dec 2026)
 [Five owner-directed priority research questions](research_directions_v16.jsonl), [manifest](research_directions_v16_manifest.json), [validator](verify_research_directions_v16.py). Total 65 across 16 releases; prior 60 records and 15 release blobs preserved. SCM controls, crop-specific air-water, air-derived agricultural nutrient, specific biomass fuel-product evidence and fresh/dry Pangola candidate food ingredient. Direct visible directions only; no new account search, no raw chats, no full-account export, no training rights. Directions are not evidence of efficacy.
+
+## Screened v17 supplement (31 Dec 2026)
+[One screened research concept](research_directions_v17.jsonl) · [manifest](research_directions_v17_manifest.json) · [validator](verify_research_directions_v17.py): 66 across 17 releases, prior 16 blobs unchanged. Cellulose-to-starch product-class question, not process recipe or food safety claim. Account coverage incomplete; no raw/private data or training rights.
