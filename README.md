@@ -14,7 +14,11 @@
 
 [Petition, settlement and bank docket scope](research/LM-HIST-REL-R204.md) · [machine-readable evidence](research/datasets/LM-HIST-REL-R204.json). Distinguish copper/silver penalty and source-dependent tax records.
 
-## Latest R127 source publication (2026-12-31 ICT)
+## Latest R128 source publication (2026-12-31 ICT)
+
+[Five priority lane results and all 11 repositories](research/integration/CROSS_PROJECT_INTEGRATION_R128.md) · [41 exact artifacts](research/integration/cross_project_integration_r128.json). SCM independent block bias, crop phenology and wheel/AC water, plant N/biomass, diesel economic conflict, forage dry fraction. 364 model refs, 69 screened directions, AW2281 actual checks; four PRs unmerged, no physical efficacy.
+
+## Historical R127 source publication (2026-12-31 ICT)
 
 [Five priority lane results and all 11 repositories](research/integration/CROSS_PROJECT_INTEGRATION_R127.md) · [41 exact artifacts](research/integration/cross_project_integration_r127.json). SCM block bias, Thai paddy/sorbent scope, nitrogen tracer, modeled fuel intersections, conserved forage matrix. 364 model refs, 69 screened directions, AW2266 actual host checks; four PRs unmerged, no physical efficacy.
 

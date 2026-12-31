@@ -252,3 +252,5 @@ undefined
 - R127 — [five priorities and 11 repo sources](integration/CROSS_PROJECT_INTEGRATION_R127.md), 41 exact pins, eight independent arithmetic checks; source results published and broad UQ CI still running. Owner Kanutsanan Pongpanna.
 
 - R205 — TM3575–3578 exact source, conditional three twentieth levies, service-right fraction and witness count, explicit acknowledgment without asserted cash transfer. Owner Kanutsanan Pongpanna.
+
+- R128 — [five priorities and eleven repos](integration/CROSS_PROJECT_INTEGRATION_R128.md), 41 pins, eight independent calculations, actual source checks, broad UQ pending. Owner Kanutsanan Pongpanna.
