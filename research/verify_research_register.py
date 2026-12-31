@@ -5486,6 +5486,35 @@ def verify_r215():
     assert f["cash_and_grain_units_distinct"] and f["actual_aggregate_money"] is None and f["actual_related_payment"] is None and len(p["lane_status"])==8
     print("R215: freight and joint receipt, conditional household variance, grain and tax scope")
 
+
+def verify_r216():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    from fractions import Fraction as F
+    import hashlib
+    p=json.loads((DATA / "LM-HIST-REL-R216.json").read_text(encoding="utf-8")); m=p["model"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+bytes([0])+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); a=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and all(t in txt for t in a["tokens"])
+    a,b,c,d,e=(m[k] for k in ("tax175b","tax179b","tax166b","petition170b","cross_scope"))
+    for x in (a,b):
+        assert x["consideration_copper_talents"]*x["conditional_dr_per_talent"]==x["conditional_base"] and F(x["tax_drachmas"],x["conditional_base"])==F(x["conditional_ratio"]) and x["documentary_bank_tax_deposit"] and x["actual_title"] is None and x["actual_full_purchase_settlement"] is None
+    assert a["payer"]!=a["earlier_R215_payer"] and a["same_date_bank_nominal_amount"] and a["distinct_named_payer"] and 30-a["day"]+a["registration_day"]==a["conditional_30day_gap"]==26 and a["actual_independent_transactions"] is None and a["actual_aggregate_tax"] is None
+    assert F(a["conditional_ratio"])==F(1,20) and F(b["conditional_ratio"])==F(1,10) and b["actual_land_area"] is None
+    assert c["consideration_talents"]*c["conditional_dr_per_talent"]+c["consideration_remainder"]==c["conditional_base"]==10000 and F(c["tax_drachmas"],c["conditional_base"])==F(c["conditional_ratio"])==F(1,20) and c["duplicate_marked"] and c["area_unit_uncertain"] and all(c[k] is None for k in ("actual_distinct_transactions","actual_paid_consideration","actual_title"))
+    assert F(d["claimed_share_cubit_labels"],d["claimed_ancestral_house_cubit_labels"])==F(d["conditional_fraction"])==F(7,16) and 1-F(d["conditional_fraction"])==F(d["conditional_complement"])==F(9,16) and d["requested_compensation_copper_talents"]==5 and d["petition_allegation_only"] and all(d[k] is None for k in ("actual_title","actual_claim_granted","actual_paid_compensation"))
+    assert e["different_tax_rates_not_interchangeable"] and e["actual_total_tax"] is None and len(p["lane_status"])==8
+    print("R216: distinct payer, tenth/twentieth duty, duplicate and petition scope")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -5700,3 +5729,4 @@ if __name__=="__main__":
     verify_r213()
     verify_r214()
     verify_r215()
+    verify_r216()

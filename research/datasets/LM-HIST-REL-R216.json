@@ -1,0 +1,239 @@
+{
+  "packet": "LM-HIST-REL-R216",
+  "input": "6a8aa1c0082dcf51ad4483da158045b87b387379",
+  "sources": [
+    {
+      "id": "tax175b",
+      "tm": 3635,
+      "creator": "DDbDP contributors; UPZ 2 175 b edition metadata",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3635.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3635.xml",
+      "blob": "6e95b1c202692e4f94b1e0c941785ffb75978606",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3635"
+    },
+    {
+      "id": "tax179b",
+      "tm": 3636,
+      "creator": "DDbDP contributors; UPZ 2 179 b edition metadata",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3636.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3636.xml",
+      "blob": "77eb8fd91dc39815d4168cb7de90d2d95c4aec81",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3636"
+    },
+    {
+      "id": "tax166b",
+      "tm": 3637,
+      "creator": "DDbDP contributors; UPZ 2 166 b edition metadata",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3637.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3637.xml",
+      "blob": "73f0915015c952bb0b618c95e11abc4cb8f4a2db",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3637"
+    },
+    {
+      "id": "petition170b",
+      "tm": 3638,
+      "creator": "DDbDP contributors; UPZ 2 170 b edition metadata",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3638.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3638.xml",
+      "blob": "1c60d3881adfdd4368a8150d5fc127a942ed0495",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3638"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "tax175b",
+      "tokens": [
+        "Χοίαχ <num value=\"9\">θ</num>",
+        "Ὧρος Ὥρου",
+        "<num value=\"3\">γ</num>",
+        "<num value=\"900\">ϡ</num>",
+        "Τῦβι <num value=\"5\">ε</num>",
+        "<handShift new=\"m2\"/>"
+      ]
+    },
+    {
+      "source": "tax179b",
+      "tokens": [
+        "Παχὼν <num value=\"15\">ιε</num>",
+        "δεκάτης ἐνκυκλίου",
+        "<num value=\"10\">ι</num>",
+        "<num value=\"2\">β</num>",
+        "<num value=\"1200\">Ασ</num>"
+      ]
+    },
+    {
+      "source": "tax166b",
+      "tokens": [
+        "<div type=\"textpart\" xml:id=\"_Bdupl\"",
+        "<num value=\"1/2\">𐅵</num>",
+        "<num value=\"1\">α</num> <num value=\"4000\">Δ</num>",
+        "<num value=\"500\">φ</num>"
+      ]
+    },
+    {
+      "source": "petition170b",
+      "tokens": [
+        "<num value=\"16\"/>",
+        "<num value=\"7\"/>",
+        "<num value=\"5\">ε</num>",
+        "<num value=\"44\">μδ</num>"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "tax175b",
+      "id": "UPZ 2 175 b",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "tax179b",
+      "id": "UPZ 2 179 b",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "tax166b",
+      "id": "UPZ 2 166 b",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "petition170b",
+      "id": "UPZ 2 170 b",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "tax175b": {
+      "year": 36,
+      "month": "Choiak",
+      "day": 9,
+      "payer": "Horos son of Horos",
+      "earlier_R215_payer": "Hasos son of Horos",
+      "same_date_bank_nominal_amount": true,
+      "distinct_named_payer": true,
+      "consideration_copper_talents": 3,
+      "tax_drachmas": 900,
+      "conditional_dr_per_talent": 6000,
+      "conditional_base": 18000,
+      "conditional_ratio": "1/20",
+      "registration_day": 5,
+      "registration_month": "Tybi",
+      "conditional_30day_gap": 26,
+      "documentary_bank_tax_deposit": true,
+      "actual_independent_transactions": null,
+      "actual_aggregate_tax": null,
+      "actual_full_purchase_settlement": null,
+      "actual_title": null
+    },
+    "tax179b": {
+      "year": 52,
+      "month": "Pachon",
+      "day": 15,
+      "reported_bare_plot_cubit_labels": 10,
+      "consideration_copper_talents": 2,
+      "tax_drachmas": 1200,
+      "conditional_dr_per_talent": 6000,
+      "conditional_base": 12000,
+      "conditional_ratio": "1/10",
+      "documentary_bank_tax_deposit": true,
+      "actual_land_area": null,
+      "actual_full_purchase_settlement": null,
+      "actual_title": null
+    },
+    "tax166b": {
+      "year": 29,
+      "month": "Phamenoth",
+      "day": 9,
+      "reported_plot_measure": "5/2",
+      "area_unit_uncertain": true,
+      "consideration_talents": 1,
+      "consideration_remainder": 4000,
+      "conditional_dr_per_talent": 6000,
+      "conditional_base": 10000,
+      "tax_drachmas": 500,
+      "conditional_ratio": "1/20",
+      "duplicate_marked": true,
+      "actual_distinct_transactions": null,
+      "actual_paid_consideration": null,
+      "actual_title": null
+    },
+    "petition170b": {
+      "claimed_ancestral_house_cubit_labels": 16,
+      "claimed_share_cubit_labels": 7,
+      "conditional_fraction": "7/16",
+      "conditional_complement": "9/16",
+      "requested_compensation_copper_talents": 5,
+      "petition_allegation_only": true,
+      "actual_title": null,
+      "actual_claim_granted": null,
+      "actual_paid_compensation": null
+    },
+    "cross_scope": {
+      "different_tax_rates_not_interchangeable": true,
+      "actual_total_tax": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare distinct named payers and duty purposes, bank deposit versus ownership or actual purchase settlement."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Compare distinct named payers and duty purposes, bank deposit versus ownership or actual purchase settlement."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Compare distinct named payers and duty purposes, bank deposit versus ownership or actual purchase settlement."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Compare distinct named payers and duty purposes, bank deposit versus ownership or actual purchase settlement."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Compare distinct named payers and duty purposes, bank deposit versus ownership or actual purchase settlement."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Compare distinct named payers and duty purposes, bank deposit versus ownership or actual purchase settlement."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Compare distinct named payers and duty purposes, bank deposit versus ownership or actual purchase settlement."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Compare distinct named payers and duty purposes, bank deposit versus ownership or actual purchase settlement."
+    }
+  ],
+  "limits": [
+    "175b and 175c share date, banker and amounts but named payer differs: no assumed same or distinct actual payment or aggregate.",
+    "179b tenth vs 166b twentieth: historical documentary scope not tax advice or present authority. Duplicate marker not independent event.",
+    "170b claimant share and compensation request not adjudication, title, payment or assumed truth."
+  ]
+}
