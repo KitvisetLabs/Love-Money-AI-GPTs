@@ -5783,6 +5783,43 @@ def verify_r225():
     assert all(v is None for block in m.values() for k,v in block.items() if k.startswith("actual_")) and e["repeated_dedicated_130_prior_R224"] and len(p["lane_status"])==8
     print("R225: sacred crop mismatches, repeated rent deductions and conditional unit controls")
 
+
+def verify_r226():
+    from fractions import Fraction as F
+    from urllib.request import urlopen
+    from urllib.error import HTTPError, URLError
+    from time import sleep
+    import hashlib, json
+    from pathlib import Path
+    p=json.loads((Path(__file__).parent/"datasets/LM-HIST-REL-R226.json").read_text(encoding="utf-8")); m=p["model"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+bytes([0])+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); a=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and all(t in txt for t in a["tokens"])
+    a,b,c,e=(m[k] for k in ("assessment68","assessment69","adjustment70","cross_scope"))
+    assert F(a["year53_restored_area"])+a["area_added_restored"]==F(a["subtotal_area"])
+    assert F(a["year53_estimated_rent"])+F(a["rent_added"])==F(a["subtotal_rent"]) and F(a["prior_R225_rent"])-F(a["year53_estimated_rent"])==F(799,4)
+    assert sum(a["second_area_components"])==a["second_area"]==43 and sum(a["second_rent_components"])==a["second_rent"]==67
+    assert F(a["subtotal_area"])+a["second_area"]==F(a["final_area"]) and F(a["subtotal_rent"])+a["second_rent"]==F(a["final_rent"])
+    assert sum(map(F,b["wheat_area_components"]))==F(b["wheat_component_area"]) and sum(map(F,b["wheat_rent_components"]))==F(b["wheat_component_rent"])
+    assert F(b["wheat_component_area"])-b["wheat_printed_area"]==F(b["area_discrepancy"])==F(47,4) and F(b["wheat_component_rent"])-b["wheat_printed_rent"]==F(b["rent_discrepancy"])==F(225,4)
+    assert sum(map(F,b["barley_area_components"]))==b["barley_area"]==91 and sum(map(F,b["barley_rent_components"]))==F(b["barley_rent"])
+    assert sum(map(F,b["lentils_area_components"]))==F(b["lentils_area"]) and sum(map(F,b["lentils_rent_components"]))==F(b["lentils_component_rent"])
+    assert F(b["lentils_component_rent"])-F(b["lentils_printed_rent"])==F(b["lentils_discrepancy"])==F(1,4)
+    assert 34*F(9,2)-b["printed_34_rent"]==10 and F(b["printed_37half_rent"])-F(75,2)*3==10
+    assert sum(map(F,c["wheat_rent_components"]))==F(c["wheat_rent_sum"]) and sum(map(F,c["seed_components"]))==F(c["seed_total"])
+    assert c["surplus_base"]-F(c["seed_total"])==F(c["erased_remaining_rent"])==F(c["conditional_790_minus_seed"])==F(c["printed_prior_total"])
+    assert sum(map(F,c["prior_offset_components"]))==F(c["printed_prior_total"]) and F(c["erased_remaining_rent"])-F(c["above_replacement_rent"])==c["difference"]==25
+    assert all(v is None for block in m.values() for k,v in block.items() if k.startswith("actual_")) and e["source_restorations_retained"] and len(p["lane_status"])==8
+    print("R226: restored rent, nonreconciling rows and prior versus supra-line correction")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6007,3 +6044,4 @@ if __name__=="__main__":
     verify_r223()
     verify_r224()
     verify_r225()
+    verify_r226()
