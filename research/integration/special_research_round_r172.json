@@ -1,0 +1,117 @@
+{
+  "round": "R172",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R172:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "4de8a933265acdd86599e0117486d7b5c967da5e",
+          "path": "benchmarks/results/scm-gate002-group-context-lineage-2026-12-31.json",
+          "blob": "1a029b33e21fbd18c43d261a83ccaff3ffa8486d"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "4de8a933265acdd86599e0117486d7b5c967da5e",
+          "path": "docs/SCM_GATE002_GROUP_CONTEXT_LINEAGE_2026-12-31.md",
+          "blob": "36c09c6313f5896b06c3c24e4211906c2ed893a0"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "d5ceee5d725d63bf85cbf60e03093061cf158433",
+          "path": "research_tracks/QGR-008_G_PHASE82_SCM2_TOY_JOINT_RATIONAL_SCOPE_2026-12-31.md",
+          "blob": "80b2359454b89ddecfcdc80c40b7a6c2ae347bb0"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "d5ceee5d725d63bf85cbf60e03093061cf158433",
+          "path": "research_tracks/QGR-008_G_PHASE82_SCM2_TOY_JOINT_RATIONAL_SCOPE_2026-12-31.json",
+          "blob": "719f410aa417ef458fb4c7434b1ad26ac8703adf"
+        }
+      ],
+      "delta": "Compact context lineage416 controls64 accepted352 held, 64 wrong/missing lineage holds, 96 exact source margins. QGR 2/8 exact/equivalent joint bound/cut, six held.",
+      "next": "Separate explicit missing evidence and exact boundary scopes.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R172:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "3bcdd1c16968fcc90ec6b763215f864d97847123",
+          "path": "docs/aw_g03gw_bueno_rice_adaptation_scope.json",
+          "blob": "80fc440292d053a52f337b8bbb7786e789c84619"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "3bcdd1c16968fcc90ec6b763215f864d97847123",
+          "path": "docs/aw_g03gx_jones_pangola_irrigation_extrapolation.json",
+          "blob": "4ca0949fc51e3b86c701c6035ff955e7f407b98b"
+        }
+      ],
+      "delta": "Bueno rice nonadapted losses9–13/6–17%; Jones Pangola modeled gain difference33kg/ha/yr, N extrapolated70kg/ha/yr; no matched water delivery.",
+      "next": "Matched actual water service and cost.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R172:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "45ce38e5fa393be53d1a8b610442b59b77913c36",
+          "path": "research/operations/PG_R172_AIR_N_METRIC_RANK_REVERSAL_SCOPE_2026-12-31.md",
+          "blob": "2dbcde233055bcfccbda8e58043ca11492461c4a"
+        }
+      ],
+      "delta": "Malyan T4/T7 methane remaining86.8/80.1 vs yield-scaled GWP72.6/84.8 rank reversal but source says at par, not measured air N.",
+      "next": "Mass provenance and safety constraints.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R172:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "45ce38e5fa393be53d1a8b610442b59b77913c36",
+          "path": "research/operations/PG_R172_FUEL_PUNJAB_AVOIDED_IMPACT_SCOPE_2026-12-31.md",
+          "blob": "d3d4dbd2915c50dcfec30da7c684c97d84c3aac6"
+        }
+      ],
+      "delta": "Punjab paddy straw energy ethanol/methane5.6/8=.7; modeled avoided GWP2549/2750=.926909, ethanol literature-derived, not actual petroleum fuel.",
+      "next": "High level LCA boundaries, no hazardous process.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R172:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "45ce38e5fa393be53d1a8b610442b59b77913c36",
+          "path": "research/operations/PG_R172_FOOD_NATIVE_FONIO_TABLE_RECONCILIATION_KENYA_SCOPE_2026-12-31.md",
+          "blob": "6de6a984b9e4ea7ca7191384319d2a55f5afda33"
+        }
+      ],
+      "delta": "Raw brown fonio recomputed BV420/SB644 vs printed440/664 residual20 each, white exact458/631. R168 assumed definition still held; no Pangola safety, Kenya held.",
+      "next": "Direct species/part and safety evidence, no consumption.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}
