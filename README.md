@@ -1,3 +1,5 @@
+- **R177:** [16 สายหลักสองชุดและ LMH PEACE R27 + ACCESS R21](research/integration/CROSS_PROJECT_INTEGRATION_R177.md) · [A 11](research/integration/core_research_round_r177.json) · [B 5](research/integration/special_research_round_r177.json).
+
 - **LM CORE R254:** [ไทย–สหรัฐฯ 1966: การชำระเงินและการจัดซื้อรัฐ](research/LM-HIST-REL-R254.md) · [machine packet](research/datasets/LM-HIST-REL-R254.json).
 
 - **R176:** [16 สายหลักสองชุดและ LMH PEACE R26 + ACCESS R20](research/integration/CROSS_PROJECT_INTEGRATION_R176.md) · [A 11](research/integration/core_research_round_r176.json) · [B 5](research/integration/special_research_round_r176.json).
