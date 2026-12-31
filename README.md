@@ -1,3 +1,5 @@
+- **LM CORE R227:** [การขึ้นทะเบียนใหม่ ภาระ และคำสาบาน](research/LM-HIST-REL-R227.md) · [machine packet](research/datasets/LM-HIST-REL-R227.json). Original stream distinct from five-special.
+
 ## ข้อกำหนดเจ้าของล่าสุด: 2 ชุดประมวลผลแยกกัน
 
 [11 งานวิจัยหลักเดิม + 5 งานวิจัยพิเศษเพิ่มเติม](research/integration/OWNER_DUAL_PROCESSING_2026-12-31.md) · [machine directive](research/integration/OWNER_DUAL_PROCESSING_2026-12-31.json). ผลและสถานะแยกชุด, ไม่ใช้ความก้าวหน้าชุดใดแทนอีกชุด.

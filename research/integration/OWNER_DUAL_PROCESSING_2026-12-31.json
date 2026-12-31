@@ -62,7 +62,13 @@
     "commit_shared_allowed": true,
     "same_artifact_credited_twice": false,
     "hold_if_no_new_evidence": true,
-    "review_prs_unmerged": true
+    "review_prs_unmerged": true,
+    "all_16_are_primary": true,
+    "expand_sublanes_when_substantive": true,
+    "sublane_parent_id_required": true,
+    "preserve_existing_lanes": true,
+    "parallel_with_available_resources": true,
+    "no_claim_unlimited_concurrency": true
   },
   "examples": {
     "CORE:UQPU-GPU-Replacement-Research": "Original CPU/GPU replacement software research; not special SCM",
@@ -71,5 +77,16 @@
     "SPECIAL:AWG-AGRI": "Separate applied AW agricultural service and cost/demand question",
     "SPECIAL:SCM": "Separate synthetic methodology, measurement-control question; not empirical spirit evidence"
   },
-  "publication": "Filtered research directive, no raw chat."
+  "publication": "Filtered research directive, no raw chat.",
+  "sublane_handoff": [
+    "parent_track",
+    "task_id",
+    "source_license",
+    "inputs",
+    "output",
+    "evidence_status",
+    "ci",
+    "next_action",
+    "handoff"
+  ]
 }

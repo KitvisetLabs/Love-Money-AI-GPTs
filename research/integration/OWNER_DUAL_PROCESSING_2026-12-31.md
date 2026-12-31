@@ -22,3 +22,5 @@ Research-owner: Kanutsanan Pongpanna · effective 2026-12-31 (ICT)
 - QGR: คณิตศาสตร์และคัมภีร์เดิม A; SCM toy scope B. LKL textual canon A; อ้างอิง B ได้แต่ไม่ยืมเครดิต.
 
 Each cycle publishes separate core and special machine ledgers, exact source pins, task-specific next action, CI and evidence scope. The shared integration index is only a navigation layer. Morning report has separate A 11 and B 5 sections. Maintain all original research charters, attribution and rights; no raw chat. No empirical supernatural claims, no unqualified product outcomes.
+
+**เพิ่มเติม 18:42 ICT:** ทั้ง 16 สายเป็นสายหลักโดยมีเลนย่อยของตัวเอง. สร้างเลนย่อย/agent เพิ่มเมื่อพบคำถามวิจัยใหม่ที่มีสาระ; ระบุ parent track, task, source/license, input/output, evidence/CI, next action; ทำขนานตามทรัพยากรที่มี จัดคิววนต่อ ไม่ทิ้งงานเดิม ไม่อ้างความคืบหน้าที่ยังไม่ได้ทำ และไม่ตั้งเพดานต่อการแตกคำถามวิจัย.

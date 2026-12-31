@@ -5820,6 +5820,38 @@ def verify_r226():
     assert all(v is None for block in m.values() for k,v in block.items() if k.startswith("actual_")) and e["source_restorations_retained"] and len(p["lane_status"])==8
     print("R226: restored rent, nonreconciling rows and prior versus supra-line correction")
 
+
+def verify_r227():
+    from fractions import Fraction as F
+    from urllib.request import urlopen
+    from urllib.error import HTTPError, URLError
+    from time import sleep
+    import hashlib, json
+    from pathlib import Path
+    p=json.loads((Path(__file__).parent/"datasets/LM-HIST-REL-R227.json").read_text(encoding="utf-8")); m=p["model"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+bytes([0])+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); a=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and all(t in txt for t in a["tokens"])
+    a,b,c,d,e,f=(m[k] for k in ("rent_transfer73","residual74","undertaking75","revenue77","oath78","cross_scope"))
+    assert a["area_components"][0]*F(a["rates_first_two"][0])==a["regularized_first_label"]==100 and a["area_components"][1]*F(a["rates_first_two"][1])==a["second_label"]==25
+    assert a["regularized_first_label"]+a["second_label"]==a["printed_subtotal"]==125 and a["printed_subtotal"]+sum(a["other_rent_labels"])==a["printed_total_rent"]==215
+    assert a["original_first_label"]+a["second_label"]+sum(a["other_rent_labels"])==a["conditional_original_sum"]==240 and sum(a["area_components"])==a["printed_area"]==50
+    assert sum(map(F,b["area_components"]))==F(b["area_component_sum"]) and sum(map(F,b["rent_components"]))==F(b["rent_component_sum"])
+    assert F(b["area_component_sum"])-F(b["printed_area"])==F(b["area_discrepancy"])==F(1,8) and F(b["rent_component_sum"])-F(b["printed_rent"])==F(b["rent_discrepancy"])==F(35,48)
+    assert sum(map(F,b["deduct_area_components"]))==b["deduct_area"]==15 and F(b["printed_area"])-b["deduct_area"]==F(b["remaining_area"]) and F(b["printed_rent"])-b["deduct_prior_rent"]==F(b["remaining_rent"])
+    assert sum(c["resident_area_labels"])==c["resident_subtotal"]==69 and c["resident_subtotal"]+c["other_area"]==c["undertaking_total_area"]==c["undertaking_total_artabas"]==93 and c["separate_loan_wheat_artabas"]==120
+    assert F(d["grain_label_unclear"])/F(d["area"])==F(d["conditional_artabas_per_aroura"])==F(40,33) and e["reported_area"]-F(e["reported_sown_area"])-F(e["reported_remainder"])==e["conditional_unclassified_area"]==11
+    assert e["sworn_report"] and f["same_label16half_not_identity"] and all(v is None for block in m.values() for k,v in block.items() if k.startswith("actual_")) and len(p["lane_status"])==8
+    print("R227: regularized rent, residual mismatch, undertaking and oath boundaries")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6045,3 +6077,4 @@ if __name__=="__main__":
     verify_r224()
     verify_r225()
     verify_r226()
+    verify_r227()
