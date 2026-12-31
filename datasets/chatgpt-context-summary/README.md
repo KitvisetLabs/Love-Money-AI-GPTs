@@ -160,3 +160,6 @@ The owner confirmed publication of screened research summaries only. [16 new rec
 
 ## Screened v18 supplement (31 Dec 2026)
 [One screened energy-cost research concept](research_directions_v18.jsonl) · [manifest](research_directions_v18_manifest.json) · [validator](verify_research_directions_v18.py): 67 across 18 releases, prior 17 blobs unchanged. Air-nutrient cost sensitivity, not actual fusion, prices, or fertilizer production. No raw/private data or training rights.
+
+## Screened v19 (31 Dec 2026)
+[Screened nutrient/water delivery question](research_directions_v19.jsonl) · [manifest](research_directions_v19_manifest.json) · [validator](verify_research_directions_v19.py): 68 across 19 releases; prior 18 exact blobs preserved. Qualify nutrient and water endpoints separately, no procedures or actual use. Incomplete coverage; no raw data or training rights.
