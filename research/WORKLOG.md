@@ -496,3 +496,5 @@ undefined
 - LM CORE R268: [historical collected receipts and scope](LM-HIST-REL-R268.md). Research-owner: Kanutsanan Pongpanna.
 
 - R191: [independent A11/B5 and LMH PEACE R41 + ACCESS R35](integration/CROSS_PROJECT_INTEGRATION_R191.md). Research-owner: Kanutsanan Pongpanna.
+
+- LM CORE R269: [budget revision and denominator scope](LM-HIST-REL-R269.md). Research-owner: Kanutsanan Pongpanna.
