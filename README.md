@@ -1,3 +1,5 @@
+- **LM CORE R274:** [โครงสร้างยอดคงค้างเงินกู้ท้องถิ่น](research/LM-HIST-REL-R274.md) · [machine packet](research/datasets/LM-HIST-REL-R274.json).
+
 - **R196:** [16 สายหลักสองชุดและ LMH PEACE R46 + ACCESS R40](research/integration/CROSS_PROJECT_INTEGRATION_R196.md) · [A 11](research/integration/core_research_round_r196.json) · [B 5](research/integration/special_research_round_r196.json).
 
 - **LM CORE R273:** [รายได้ท้องถิ่นเบื้องต้นและประมาณการปี2556](research/LM-HIST-REL-R273.md) · [machine packet](research/datasets/LM-HIST-REL-R273.json).

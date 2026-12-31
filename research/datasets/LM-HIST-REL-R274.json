@@ -1,0 +1,141 @@
+{
+  "packet": "LM-HIST-REL-R274",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "CORE Love Money / historical local debt stock by lender source, bank and pawnshop boundary",
+  "input": "c169e3513f7d99f314d2edd71d21e9cdc38f95eb",
+  "access_date": "2026-12-31",
+  "local_date_ict": "2027-01-01",
+  "sources": [
+    {
+      "creator": "Fiscal Policy Office; State Audit Office, Bank of Thailand, Regional Urban Development Fund data",
+      "url": "https://www.fpo.go.th/main/getattachment/Economic-report/Risk-of-Fiscal-Report/5327/CNT0010348-1.pdf.aspx#page=75",
+      "locator": "PDF75 printed66 Table7.2, visual Thai numerals, as-of 19 July2555 document",
+      "rights": "Historical factual numbers and original analysis only, no chart reproduction",
+      "source_bytes_verified": false
+    }
+  ],
+  "table": {
+    "unit": "million THB",
+    "years": [
+      2552,
+      2553,
+      2554
+    ],
+    "columns": [
+      "municipal_support_fund",
+      "provincial_accumulated_fund",
+      "commercial_banks_and_SFIs_including_pawnshop",
+      "regional_urban_development_fund",
+      "joint_RUDF_GSB_project"
+    ],
+    "stock_components": [
+      [
+        7359,
+        1217,
+        5064,
+        619,
+        138
+      ],
+      [
+        8091,
+        1495,
+        10926,
+        531,
+        341
+      ],
+      [
+        8478,
+        1553,
+        17270,
+        507,
+        467
+      ]
+    ],
+    "printed_total": [
+      14397,
+      21384,
+      28275
+    ],
+    "bank_share_pct": [
+      35.17399458220463,
+      51.09427609427609,
+      61.078691423519004
+    ],
+    "total_delta": 13878,
+    "bank_delta": 12206,
+    "bank_share_of_delta_pct": 87.95215448911947,
+    "bank_growth_pct": 241.0347551342812,
+    "stock_component_deltas": [
+      1119,
+      336,
+      12206,
+      -112,
+      329
+    ],
+    "source_scope": "Bank/SFI includes loans used to operate local pawnshops; split is not available. Reported aggregate stocks, not loan flow, qualified public debt total or guaranteed liability.",
+    "limits": {
+      "actual_loan_drawdowns": null,
+      "actual_repayments": null,
+      "pawnshop_split": null,
+      "actual_central_government_guarantee": null,
+      "actual_causal_effect": null,
+      "actual_peace_effect": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare 2017 FPO Table5 monthly local debt coverage, separate quarterly-only reported sources and N/A from zero. Carry bank/treasury scope and historical vintage; identify matched reporting dates.",
+      "next": "Compare 2017 FPO Table5 monthly local debt coverage, separate quarterly-only reported sources and N/A from zero. Carry bank/treasury scope and historical vintage; identify matched reporting dates."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare 2017 FPO Table5 monthly local debt coverage, separate quarterly-only reported sources and N/A from zero. Carry bank/treasury scope and historical vintage; identify matched reporting dates.",
+      "next": "Compare 2017 FPO Table5 monthly local debt coverage, separate quarterly-only reported sources and N/A from zero. Carry bank/treasury scope and historical vintage; identify matched reporting dates."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare 2017 FPO Table5 monthly local debt coverage, separate quarterly-only reported sources and N/A from zero. Carry bank/treasury scope and historical vintage; identify matched reporting dates.",
+      "next": "Compare 2017 FPO Table5 monthly local debt coverage, separate quarterly-only reported sources and N/A from zero. Carry bank/treasury scope and historical vintage; identify matched reporting dates."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare 2017 FPO Table5 monthly local debt coverage, separate quarterly-only reported sources and N/A from zero. Carry bank/treasury scope and historical vintage; identify matched reporting dates.",
+      "next": "Compare 2017 FPO Table5 monthly local debt coverage, separate quarterly-only reported sources and N/A from zero. Carry bank/treasury scope and historical vintage; identify matched reporting dates."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare 2017 FPO Table5 monthly local debt coverage, separate quarterly-only reported sources and N/A from zero. Carry bank/treasury scope and historical vintage; identify matched reporting dates.",
+      "next": "Compare 2017 FPO Table5 monthly local debt coverage, separate quarterly-only reported sources and N/A from zero. Carry bank/treasury scope and historical vintage; identify matched reporting dates."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare 2017 FPO Table5 monthly local debt coverage, separate quarterly-only reported sources and N/A from zero. Carry bank/treasury scope and historical vintage; identify matched reporting dates.",
+      "next": "Compare 2017 FPO Table5 monthly local debt coverage, separate quarterly-only reported sources and N/A from zero. Carry bank/treasury scope and historical vintage; identify matched reporting dates."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare 2017 FPO Table5 monthly local debt coverage, separate quarterly-only reported sources and N/A from zero. Carry bank/treasury scope and historical vintage; identify matched reporting dates.",
+      "next": "Compare 2017 FPO Table5 monthly local debt coverage, separate quarterly-only reported sources and N/A from zero. Carry bank/treasury scope and historical vintage; identify matched reporting dates."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare 2017 FPO Table5 monthly local debt coverage, separate quarterly-only reported sources and N/A from zero. Carry bank/treasury scope and historical vintage; identify matched reporting dates.",
+      "next": "Compare 2017 FPO Table5 monthly local debt coverage, separate quarterly-only reported sources and N/A from zero. Carry bank/treasury scope and historical vintage; identify matched reporting dates."
+    }
+  ],
+  "limits": [
+    "Do not substitute OCR Thai numeral errors for visually verified table values.",
+    "Growth of bank stock does not establish borrowing, default, repayment or ultimate public exposure; lending categories may have different reporting scopes.",
+    "Historic discussion of loan term and debt service as a fraction of investment expenditure is distinct from stock share; do not treat historical rule as current legal advice or compliance."
+  ],
+  "next": "Compare 2017 FPO Table5 monthly local debt coverage, separate quarterly-only reported sources and N/A from zero. Carry bank/treasury scope and historical vintage; identify matched reporting dates."
+}

@@ -516,3 +516,5 @@ undefined
 - [R273 preliminary versus forecast local revenue](LM-HIST-REL-R273.md): source vintage, composition and fiscal denominator.
 
 - R196: [independent A11/B5 and LMH PEACE R46 + ACCESS R40](integration/CROSS_PROJECT_INTEGRATION_R196.md). Research-owner: Kanutsanan Pongpanna.
+
+- [R274 historical local lender source stocks](LM-HIST-REL-R274.md): bank/SFI and pawnshop scope, no actual flow.
