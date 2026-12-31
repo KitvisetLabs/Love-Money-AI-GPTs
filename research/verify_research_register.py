@@ -5176,6 +5176,35 @@ def verify_r204():
     assert len(p["lane_status"])==8
     print("R204: corrected property share, settlement vs conditional penalties, subsequent non-claim and distinct bank docket")
 
+
+def verify_r205():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    from fractions import Fraction as F
+    import hashlib
+    p=json.loads((DATA / "LM-HIST-REL-R205.json").read_text(encoding="utf-8")); m=p["model"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+bytes([0])+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); a=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and all(t in txt for t in a["tokens"])
+    for r in m["bank_rows"]:
+        assert r["talents"]*m["conditional_drachmas_per_talent"]+r["remainder"]==r["conditional_base"] and F(r["reported_duty"],r["conditional_base"])==F(r["ratio"])==F(1,20) and r["actual_payment"] is None
+    a,b,c=(m[k] for k in ("translated_contract","year30","full_receipt"))
+    assert F(1,2)*F(1,3)==F(a["half_of_third"]) and sum(a["line_witness_counts"])==a["stated_witness_total"]==16
+    assert a["conditional_month_days"]-a["day"]+a["bank_day"]==a["conditional_elapsed_days"]==21 and a["price_acknowledged"] and a["explicit_contract_numeric_price"] is None and a["actual_cash_transfer"] is None
+    assert b["bank_day"]-b["registration_day"]==b["conditional_gap"]==5 and b["actual_title"] is None
+    assert c["date_supplied"] and c["full_price_acknowledged"] and c["amount"] is None and c["actual_currency"] is None and c["actual_cash_transfer"] is None and m["combined_amount"] is None
+    assert len(p["lane_status"])==8
+    print("R205: service-right fraction, witness count, separate bank assessment and full price acknowledgment scope")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -5379,3 +5408,4 @@ if __name__=="__main__":
     verify_r202()
     verify_r203()
     verify_r204()
+    verify_r205()

@@ -250,3 +250,5 @@ undefined
 - R204 (2026-12-31 ICT) — verified DDbDP TM3571–3574 source anchors, recorded settlement vs conditional penalties, separate bank record and nonclaim. Reproduce via `python research/verify_research_register.py`; owner Kanutsanan Pongpanna.
 
 - R127 — [five priorities and 11 repo sources](integration/CROSS_PROJECT_INTEGRATION_R127.md), 41 exact pins, eight independent arithmetic checks; source results published and broad UQ CI still running. Owner Kanutsanan Pongpanna.
+
+- R205 — TM3575–3578 exact source, conditional three twentieth levies, service-right fraction and witness count, explicit acknowledgment without asserted cash transfer. Owner Kanutsanan Pongpanna.
