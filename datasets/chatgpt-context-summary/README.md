@@ -157,3 +157,6 @@ The owner confirmed publication of screened research summaries only. [16 new rec
 
 ## Screened v17 supplement (31 Dec 2026)
 [One screened research concept](research_directions_v17.jsonl) · [manifest](research_directions_v17_manifest.json) · [validator](verify_research_directions_v17.py): 66 across 17 releases, prior 16 blobs unchanged. Cellulose-to-starch product-class question, not process recipe or food safety claim. Account coverage incomplete; no raw/private data or training rights.
+
+## Screened v18 supplement (31 Dec 2026)
+[One screened energy-cost research concept](research_directions_v18.jsonl) · [manifest](research_directions_v18_manifest.json) · [validator](verify_research_directions_v18.py): 67 across 18 releases, prior 17 blobs unchanged. Air-nutrient cost sensitivity, not actual fusion, prices, or fertilizer production. No raw/private data or training rights.
