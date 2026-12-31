@@ -1,0 +1,117 @@
+{
+  "round": "R156",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R156:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "fa30be9e1d2041a7810a60b347da88b16211e594",
+          "path": "benchmarks/results/scm-gate002-grid-origin-config-2026-12-31.json",
+          "blob": "e81ccbe4a7a118c68eea0633c3cd4e72cdf53839"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "fa30be9e1d2041a7810a60b347da88b16211e594",
+          "path": "docs/SCM_GATE002_GRID_ORIGIN_CONFIG_2026-12-31.md",
+          "blob": "bb65e8ae89300fa5c4c0175882e871fdd3759b1f"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "b0d0d78bd4097d29f5f51f400aad27d91a3a4a46",
+          "path": "research_tracks/QGR-008_G_PHASE66_SCM2_TOY_CONFIG_VALUE_SCOPE_SEPARATION_2026-12-31.md",
+          "blob": "1b6e9f0e2005c2c752dace8ffcf61df218c8190d"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "b0d0d78bd4097d29f5f51f400aad27d91a3a4a46",
+          "path": "research_tracks/QGR-008_G_PHASE66_SCM2_TOY_CONFIG_VALUE_SCOPE_SEPARATION_2026-12-31.json",
+          "blob": "1221a590e55e9cc5f5ed67aa567d74aa6afdbf04"
+        }
+      ],
+      "delta": "256 finite grid origin/config controls: 64 accepted, 192 holds; separate QGR config/value scope 2/7. Exact documentary synthetic only, no sensing or communication.",
+      "next": "Continue independently fixed manifest/config provenance.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R156:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "ee9e94eebbe6bb6b8af76cd56f44e9226a999922",
+          "path": "docs/aw_g03fq_rice_irrigation_vs_consumptive_denominator.json",
+          "blob": "52af75a82f4f10069668c09db4fa136cde7791b2"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "ee9e94eebbe6bb6b8af76cd56f44e9226a999922",
+          "path": "docs/aw_g03fr_pangola_rainfall_seasonal_confound.json",
+          "blob": "5bae122cf3f661e80e2f35ec451b2ad6d0919640"
+        }
+      ],
+      "delta": "RD41 irrigation productivity ratio3.379 vs consumptive footprint .479 not reciprocal; historical Pangola rainfall +629.92mm, not irrigation effect.",
+      "next": "Measured delivered water and cost with matched conditions.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R156:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "3c6f228d5a7c7c890cd3b5ae2f7b485131e7680e",
+          "path": "research/operations/PG_R156_AIR_N_YIELD_COMPARATOR_SCOPE_2026-12-31.md",
+          "blob": "131c03fa68002365399d76e01909bc3e0631b15a"
+        }
+      ],
+      "delta": "Azolla 4.02 vs RDF4.25t/ha, 5.41% lower; not noninferiority or atmospheric source.",
+      "next": "Isotope/actual N source mass.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R156:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "3c6f228d5a7c7c890cd3b5ae2f7b485131e7680e",
+          "path": "research/operations/PG_R156_FUEL_EGYPT_BOUNDARY_SCOPE_2026-12-31.md",
+          "blob": "ed26a7d087acc1133264b40f58edf00c26adca99"
+        }
+      ],
+      "delta": "Egypt modeled electricity residual124TJ/180.5m kgCO2e, gross/net552GWh; not gasoline/diesel.",
+      "next": "Matched finished product/high-level LCA only.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R156:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "3c6f228d5a7c7c890cd3b5ae2f7b485131e7680e",
+          "path": "research/operations/PG_R156_FOOD_STORAGE_MARKERS_KENYA_SCOPE_2026-12-31.md",
+          "blob": "59d6c4dca0c60ceb12b4ba1befd4b09aa34a4965"
+        }
+      ],
+      "delta": "IWG grain 6mo carotenoid remaining20–30%, peroxide increase100–300%, FFA fat basis. Kenya native archive held, no Pangola or food safety.",
+      "next": "Direct species evidence and qualified food study sources.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}

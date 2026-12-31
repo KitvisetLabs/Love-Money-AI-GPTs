@@ -1,0 +1,332 @@
+{
+  "round": "R156",
+  "queue": "A-CORE-11",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "CORE:UQPU-GPU-Replacement-Research",
+      "task_id": "R156:CORE:UQPU-GPU-Replacement-Research",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "fa30be9e1d2041a7810a60b347da88b16211e594",
+          "path": "benchmarks/results/qgr-exp05-w06-lineage-acceptance-2026-12-31.json",
+          "blob": "f3d9cc1ad38ce171355b358257a88d9ea27e5932"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "fa30be9e1d2041a7810a60b347da88b16211e594",
+          "path": "docs/QGR_EXP05_W06_LINEAGE_ACCEPTANCE_2026-12-31.md",
+          "blob": "8431a9d81d494eb31236f6d752259ce908420677"
+        }
+      ],
+      "delta": "W06 actual five independent host tasks and prior frame lineage, 525 accepted; no GPU or QPU comparator.",
+      "next": "Continue independent lineage/descriptor exact accepted task host scope.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "CORE:Kitviset-AI-App",
+      "task_id": "R156:CORE:Kitviset-AI-App",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Kitviset-AI-App",
+          "sha": "29a16c4c710f8a5e83c9438886a068347f67c79b",
+          "path": "research/quant-trading/prototypes/synthetic-receipt-recovery-v1/validation-result.json",
+          "blob": "4d4dfef9e08068010aec35c5027c326f6311b1d7"
+        },
+        {
+          "repo": "KitvisetLabs/Kitviset-AI-App",
+          "sha": "29a16c4c710f8a5e83c9438886a068347f67c79b",
+          "path": "docs/mobile-ai-super-app/prototypes/local-thai-queue-transition-v1/validation-result.json",
+          "blob": "6c9ba1ce8ee149c30f29d6d03ec73a1c499a53e3"
+        },
+        {
+          "repo": "KitvisetLabs/Kitviset-AI-App",
+          "sha": "29a16c4c710f8a5e83c9438886a068347f67c79b",
+          "path": "docs/model-registry/structural-validation-result-364-r156.json",
+          "blob": "e1ad05f1233d5d6f7468ed08bd5deb5c49f72a58"
+        }
+      ],
+      "delta": "Receipt recovery epoch9→10, two historical IDs preserved, 7 holds; separate Thai state transition rev6→7 queue1→0 history1→2, seven holds; no real workflow.",
+      "next": "Continue independent original quant and mobile state controls.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "CORE:Pangola-Grass",
+      "task_id": "R156:CORE:Pangola-Grass",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "3c6f228d5a7c7c890cd3b5ae2f7b485131e7680e",
+          "path": "research/operations/PG_CORE_R156_CHIANG_MAI_TABLE_RECONCILIATION_2026-12-31.md",
+          "blob": "d13f032aa3254d4a3c13dd3327bc7fda649462f0"
+        },
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "3c6f228d5a7c7c890cd3b5ae2f7b485131e7680e",
+          "path": "datasets/pg-core-r156-chiang-mai-tables.json",
+          "blob": "12ed25b5da7e9421fe78eebc63aaef9db0450a62"
+        }
+      ],
+      "delta": "Historical Chiang Mai tables R2413.3 vs2431.4 residual18.1kg/rai; ST−0.4, 5 fields vs 3 rep source ambiguity; no current paid lot.",
+      "next": "Resolve author/table denominator and current lot cost.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "CORE:Quantum-Gravity-Research",
+      "task_id": "R156:CORE:Quantum-Gravity-Research",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "b0d0d78bd4097d29f5f51f400aad27d91a3a4a46",
+          "path": "research_tracks/QGR-008_PHASE242_VITAKKATTIKA_MIXED_POLARITY_CLOSURE_2026-12-31.md",
+          "blob": "6ef223d7498360b2e7d38777457d5f06b3b0a2e5"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "b0d0d78bd4097d29f5f51f400aad27d91a3a4a46",
+          "path": "research_tracks/QGR-009_PHASE235_OFFSET_PAIR_BIAS_CONDITIONS_2026-12-31.md",
+          "blob": "05d99ec6845c25e695d23022f6888a45724106b0"
+        }
+      ],
+      "delta": "T7 mixed 197 printed14 tokens sum290 vs conditional expanded304; no full count. Odd d paired offset bias ±3/(2d) same half else zero across128 checks.",
+      "next": "Continue source scope and exact mathematics.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "CORE:Contactless-Propulsion-Research",
+      "task_id": "R156:CORE:Contactless-Propulsion-Research",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Contactless-Propulsion-Research",
+          "sha": "bed1a115adc92f55d88467f53c0bfddb55346ff9",
+          "path": "docs/CIVILIAN_2015_2017_POPULATION_THRESHOLD_INCOME_3687_4096_2026-12-31.md",
+          "blob": "0894922c5e24653b5f76c57674b00f6d7ef48bc2"
+        }
+      ],
+      "delta": "Civilian 2015/17 historic threshold4486283/5783554, sample3687/4096 differs adjacent; no vehicle engineering.",
+      "next": "Continue historical civilian aggregates.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "CORE:Agro-Atmospheric-Water-Research",
+      "task_id": "R156:CORE:Agro-Atmospheric-Water-Research",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "ee9e94eebbe6bb6b8af76cd56f44e9226a999922",
+          "path": "docs/aw_m01ge_fog_shade_model_drainage_hold.json",
+          "blob": "1046f0ab771a43e7a25a8861afc94e308f56e8f5"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "ee9e94eebbe6bb6b8af76cd56f44e9226a999922",
+          "path": "docs/aw_m02gg_condensate_heterogeneous_unit_hours.json",
+          "blob": "67cf21ca3257ea763e5404b4829c29217d0ee15e"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "ee9e94eebbe6bb6b8af76cd56f44e9226a999922",
+          "path": "docs/aw_m03gk_desiccant_dry_support_denominator.json",
+          "blob": "be994c25be3ce97c519f4115567f27d903254ae2"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "ee9e94eebbe6bb6b8af76cd56f44e9226a999922",
+          "path": "docs/aw_m04fr_neutral_fog_ion_balance_not_clearance.json",
+          "blob": "51eef44bf295184a6e0cfb07ffa7c36c1de39f39"
+        }
+      ],
+      "delta": "Four AW machine distinct sources: fog model drainage assumed, heterogeneous condensate4298.1 vs uniform6576, sorbent denominator .107kg/kg sand synthetic, fog nitrate62.1488mg/L not potability.",
+      "next": "Matched qualified output, cost and health controls.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "CORE:Love-Money-AI-GPTs",
+      "task_id": "R156:CORE:Love-Money-AI-GPTs",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "30f7ee7c3c675b2afa4246fbe55b245ab840b775",
+          "path": "research/datasets/LM-HIST-REL-R233.json",
+          "blob": "1dff35a4fac83d5aa20c4d4c941eb5bd3f7b67e1"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "30f7ee7c3c675b2afa4246fbe55b245ab840b775",
+          "path": "research/LM-HIST-REL-R233.md",
+          "blob": "89d64e23a998c6308f59f4e7ecaa870f9274fcb6"
+        }
+      ],
+      "delta": "ACU historical Kabul draft/1975 operations, 22.3/68.0/109.9/142.56 million AMU 1976/77/78/80, 1979 unknown; early 1AMU=1SDR conditional, actual net saving unknown.",
+      "next": "Compare Latin American clearing historical official source.",
+      "sublanes": [
+        {
+          "id": "LM-HIST-REL-R233",
+          "source_pins": [
+            {
+              "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+              "sha": "30f7ee7c3c675b2afa4246fbe55b245ab840b775",
+              "path": "research/datasets/LM-HIST-REL-R233.json",
+              "blob": "1dff35a4fac83d5aa20c4d4c941eb5bd3f7b67e1"
+            },
+            {
+              "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+              "sha": "30f7ee7c3c675b2afa4246fbe55b245ab840b775",
+              "path": "research/LM-HIST-REL-R233.md",
+              "blob": "89d64e23a998c6308f59f4e7ecaa870f9274fcb6"
+            }
+          ],
+          "task": "Global monetary history and institutional cooperation",
+          "next": "Original Latin America clearing history."
+        }
+      ],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "CORE:AI-Social-Universe",
+      "task_id": "R156:CORE:AI-Social-Universe",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/AI-Social-Universe",
+          "sha": "b6cfd5c370ab4e0079643e7b9e356d7e9dab1c23",
+          "path": "research/architecture/aisu_review_signed_zero_roundtrip_scope_fixture.json",
+          "blob": "f6e3cf45d7a3d47eb7c9f0a1f3a56da51cc1a0f5"
+        }
+      ],
+      "delta": "Six signed zero raw forms; default negative sign 2 vs float/Decimal3, distinct byte round-trip; no authority.",
+      "next": "Compare pair/witness signed zero raw vs sign.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "CORE:Ketskaew-Chulamani-Research",
+      "task_id": "R156:CORE:Ketskaew-Chulamani-Research",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+          "sha": "a46f535153dc91d3c33009965f36060fb59b90e0",
+          "path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_shoulder_portfolio_scope_fixture.json",
+          "blob": "9d40390b4c18937fd95e91ea3820f46e95d06d75"
+        }
+      ],
+      "delta": "FY66 shoulder 16 rows21 planned places239m, same BR5045 road code and budget across separate roles not interchangeable.",
+      "next": "Next lighting7.1m and parent reconciliation, historical only.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "CORE:Lokathibodi-Scriptural-Research",
+      "task_id": "R156:CORE:Lokathibodi-Scriptural-Research",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+          "sha": "0e5e83deb2b5cf3297b22cab1bf6d52b3ac2dde5",
+          "path": "RESEARCH_METHOD/LKL_WP05_R241_T14_PARITTARAMMANATTIKA_MIXED_CLOSURE_CST.md",
+          "blob": "135e3c02917748d1610fa271a3902ab3518c3da1"
+        },
+        {
+          "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+          "sha": "0e5e83deb2b5cf3297b22cab1bf6d52b3ac2dde5",
+          "path": "RESEARCH_METHOD/LKL_WP05_R241_T14_PARITTARAMMANATTIKA_MIXED_CLOSURE_CST.json",
+          "blob": "87d79809463d4ccb8e3625846326f9008f77c719"
+        }
+      ],
+      "delta": "T14 closure 6/6 exact normalized; visible12/16 totals36/90 vs positive21/105; five omissions not zeros.",
+      "next": "T15 Hīnattika fresh primary sources.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "CORE:LiMeiHua-Money-Infrastructure-Research",
+      "task_id": "R156:CORE:LiMeiHua-Money-Infrastructure-Research",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+          "sha": "799a0efc06790c84aaecec50158a74b8b9c09355",
+          "path": "research/financial-concepts/CORE_R320_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_PAIR_METADATA_DECLARATION_FILE_SCOPE_ARTIFACT_2026-12-31.md",
+          "blob": "55c7c2f9c5f3f7d8f95874d05485a7382082fb90"
+        },
+        {
+          "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+          "sha": "799a0efc06790c84aaecec50158a74b8b9c09355",
+          "path": "research/peace-finance/R06_REVIEW_RECEIPT_DIFFERENCING_SCOPE_2026-12-31.md",
+          "blob": "80f6e8c20e5477dfc9801e7fc48080fabfa8350e"
+        },
+        {
+          "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+          "sha": "799a0efc06790c84aaecec50158a74b8b9c09355",
+          "path": "research/peace-finance/r06_review_scope.json",
+          "blob": "a1cf58f565d5ff85a956819eae252594e2815d8d"
+        },
+        {
+          "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+          "sha": "799a0efc06790c84aaecec50158a74b8b9c09355",
+          "path": "research/peace-finance/verify_r06.py",
+          "blob": "673fbe6e2d43c7d5905968d11196020230802360"
+        }
+      ],
+      "delta": "Original R320 retrieval artifact scope independent; PEACE-R06 six receipt fields and five count differencing cases four held; same net count can hide changed people; no data actual release.",
+      "next": "Original R321 and additional R07 multi-release lineage/no real participants.",
+      "sublanes": [
+        {
+          "id": "LMH-CORE-R320",
+          "source_pins": [
+            {
+              "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+              "sha": "799a0efc06790c84aaecec50158a74b8b9c09355",
+              "path": "research/financial-concepts/CORE_R320_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_PAIR_METADATA_DECLARATION_FILE_SCOPE_ARTIFACT_2026-12-31.md",
+              "blob": "55c7c2f9c5f3f7d8f95874d05485a7382082fb90"
+            }
+          ],
+          "task": "Original retrieval file/artifact scope",
+          "next": "Independent declared proof scope follow-up."
+        },
+        {
+          "id": "LMH-PEACE-R06",
+          "source_pins": [
+            {
+              "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+              "sha": "799a0efc06790c84aaecec50158a74b8b9c09355",
+              "path": "research/peace-finance/R06_REVIEW_RECEIPT_DIFFERENCING_SCOPE_2026-12-31.md",
+              "blob": "80f6e8c20e5477dfc9801e7fc48080fabfa8350e"
+            },
+            {
+              "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+              "sha": "799a0efc06790c84aaecec50158a74b8b9c09355",
+              "path": "research/peace-finance/r06_review_scope.json",
+              "blob": "a1cf58f565d5ff85a956819eae252594e2815d8d"
+            },
+            {
+              "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+              "sha": "799a0efc06790c84aaecec50158a74b8b9c09355",
+              "path": "research/peace-finance/verify_r06.py",
+              "blob": "673fbe6e2d43c7d5905968d11196020230802360"
+            }
+          ],
+          "task": "Additive peace-finance ethics and scoped receipt",
+          "next": "R07 lineage and unknown overlap control."
+        }
+      ],
+      "accepted_endpoint": null
+    }
+  ]
+}
