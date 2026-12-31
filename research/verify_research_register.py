@@ -5974,6 +5974,23 @@ def verify_r236():
     assert f["actual_individual_loan"] is f["actual_repayment"] is None and m["institution"]["actual_property_revenue"] is None and all(v is None for v in m["limits"].values()) and len(p["lane_status"])==8
     print("R236 historic waqf registry and finance report scope; no title, current law or peace claim")
 
+def verify_r237():
+    p=json.loads((DATA/"LM-HIST-REL-R237.json").read_text(encoding="utf-8"))
+    m=p["model"]; h=m["historical"]; s=m["synthetic"]
+    assert h["section36_submission_days"]==30 and h["section36_close_month_days"]==["06-30","12-31"] and h["section38_audit_discretionary"]
+    assert h["th_fiscal_window"]==["2024-10-01","2025-09-30"] and h["th_report_frequency_per_fy"]==1
+    total=s["opening"]; rev=exp=transfer=personal=0
+    for row in s["halves"]:
+        rev+=sum(row["income"]); exp+=sum(row["expenses"]); transfer+=row["internal_transfer"]; personal+=row["personal_gift_excluded"]
+        total+=sum(row["income"])-sum(row["expenses"]); assert total==row["closing"]
+    assert (rev,exp,rev-exp,total)==(s["annual_income"],s["annual_expense"],s["annual_net"],1150)
+    assert total-transfer==s["wrong_transfer_as_expense_closing"] and total+personal==s["wrong_personal_gift_as_income_closing"]
+    for c in s["controls"]:
+        assert c["submitted_within_window"]==(None if c["days"] is None else c["days"]<=h["section36_submission_days"])
+        assert c["signature_recorded"]==c["countersigned"] and c["actual_audit"] is None and c["audit_document"] is None
+    assert all(v is None for v in m["limits"].values()) and len(p["lane_status"])==8
+    print("R237 historic temple reporting plus fictional stock-flow/receipt controls; no audit or actual funds established")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6209,3 +6226,4 @@ if __name__=="__main__":
     verify_r234()
     verify_r235()
     verify_r236()
+    verify_r237()

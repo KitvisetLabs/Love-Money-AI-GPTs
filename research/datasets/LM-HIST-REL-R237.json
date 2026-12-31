@@ -1,0 +1,208 @@
+{
+  "packet": "LM-HIST-REL-R237",
+  "task": "CORE:Love-Money-AI-GPTs / global monetary institutions and political economy",
+  "input": "ea585cde1be6c728a3310979ea0002250f243020",
+  "access_date": "2026-12-31",
+  "sources": [
+    {
+      "id": "CEYLON-BTO-1931-CONSOLIDATED",
+      "creator": "Ceylon legislature; consolidated text hosted by Sri Lanka Public Trustee",
+      "url": "https://www.publictrustee.gov.lk/wp-content/themes/publictrustee/pdf/Buddhist_Temporalities.pdf",
+      "locator": "cover; §§20,24–25,29–31,35–39,40 (PDF pp 10–18)",
+      "rights": "Historical source facts and independent paraphrase only; no copied text or license claim",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "TH-ONAB-SKA-FY2568",
+      "creator": "Songkhla Provincial Office of Buddhism, 10 January 2025",
+      "url": "https://ska.onab.go.th/th/content/category/detail/id/1643/iid/92096",
+      "locator": "2015 resolution 407/2558 and FY2568 reporting window",
+      "rights": "Historical published facts only, source page reserved rights",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "TH-ONAB-NAN-2021",
+      "creator": "Nan Provincial Office of Buddhism, 2 August 2021",
+      "url": "https://nan.onab.go.th/th/content/category/detail/id/18/iid/9804",
+      "locator": "listing of accounting form and resolution 407; PDF is scanned and not independently transcribed",
+      "rights": "Facts only, no form or scan redistributed",
+      "source_bytes_verified": false
+    }
+  ],
+  "model": {
+    "historical": {
+      "ordinance_year": 1931,
+      "consolidated_amendment_years": [
+        1940,
+        1941,
+        1947,
+        1955
+      ],
+      "section24_directed_bank_account_only": true,
+      "section24_cash_cap_rupees": 100,
+      "section24_written_exception": true,
+      "section35_accounts_inventory_distinct": true,
+      "section36_close_month_days": [
+        "06-30",
+        "12-31"
+      ],
+      "section36_submission_days": 30,
+      "section36_missing_countersign_disclosure": true,
+      "section38_audit_discretionary": true,
+      "section40_historical_exclusion_not_adopted": true,
+      "th_resolution_date": "2015-07-20",
+      "th_resolution": "407/2558",
+      "th_notice_date": "2025-01-10",
+      "th_fiscal_window": [
+        "2024-10-01",
+        "2025-09-30"
+      ],
+      "th_report_frequency_per_fy": 1
+    },
+    "synthetic": {
+      "units": "fictional units, not historical rupees or actual Thai baht",
+      "opening": 1000,
+      "halves": [
+        {
+          "income": [
+            700,
+            300
+          ],
+          "expenses": [
+            400,
+            200,
+            150
+          ],
+          "internal_transfer": 400,
+          "personal_gift_excluded": 50,
+          "closing": 1250
+        },
+        {
+          "income": [
+            600,
+            200
+          ],
+          "expenses": [
+            500,
+            250,
+            150
+          ],
+          "internal_transfer": 200,
+          "personal_gift_excluded": 0,
+          "closing": 1150
+        }
+      ],
+      "annual_income": 1800,
+      "annual_expense": 1650,
+      "annual_net": 150,
+      "wrong_transfer_as_expense_closing": 550,
+      "wrong_personal_gift_as_income_closing": 1200,
+      "controls": [
+        {
+          "case": "day30 countersigned",
+          "days": 30,
+          "countersigned": true,
+          "missing_disclosed": false,
+          "audit_document": null,
+          "submitted_within_window": true,
+          "signature_recorded": true,
+          "actual_audit": null
+        },
+        {
+          "case": "day30 missing disclosed",
+          "days": 30,
+          "countersigned": false,
+          "missing_disclosed": true,
+          "audit_document": null,
+          "submitted_within_window": true,
+          "signature_recorded": false,
+          "actual_audit": null
+        },
+        {
+          "case": "day31",
+          "days": 31,
+          "countersigned": true,
+          "missing_disclosed": false,
+          "audit_document": null,
+          "submitted_within_window": false,
+          "signature_recorded": true,
+          "actual_audit": null
+        },
+        {
+          "case": "day unknown",
+          "days": null,
+          "countersigned": null,
+          "missing_disclosed": null,
+          "audit_document": null,
+          "submitted_within_window": null,
+          "signature_recorded": null,
+          "actual_audit": null
+        }
+      ]
+    },
+    "limits": {
+      "actual_current_law": null,
+      "actual_title": null,
+      "actual_receipts": null,
+      "actual_property_inventory": null,
+      "actual_audit": null,
+      "actual_community_benefit": null,
+      "actual_causal_peace_effect": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare dated actual anonymized or public audited accounts and period definitions; distinguish formal reporting and actual audit, no group ranking."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Compare dated actual anonymized or public audited accounts and period definitions; distinguish formal reporting and actual audit, no group ranking."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Compare dated actual anonymized or public audited accounts and period definitions; distinguish formal reporting and actual audit, no group ranking."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Compare dated actual anonymized or public audited accounts and period definitions; distinguish formal reporting and actual audit, no group ranking."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Compare dated actual anonymized or public audited accounts and period definitions; distinguish formal reporting and actual audit, no group ranking."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Compare dated actual anonymized or public audited accounts and period definitions; distinguish formal reporting and actual audit, no group ranking."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Compare dated actual anonymized or public audited accounts and period definitions; distinguish formal reporting and actual audit, no group ranking."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Compare dated actual anonymized or public audited accounts and period definitions; distinguish formal reporting and actual audit, no group ranking."
+    }
+  ],
+  "limits": [
+    "Historical consolidated Ceylon source with subsequent amendments listed; not verification of current law. Thai 2025 notice is a later distinct jurisdiction and fiscal reporting scope.",
+    "Synthetic arithmetic is not actual income, audit, money, ownership or entitlement. An internal transfer is neither new income nor expense. Personal offerings remain outside this sample unless evidence establishes institution scope.",
+    "Historical eligibility restrictions are described as history, not adopted in peace-finance design. No religious, sex, identity or spiritual ranking. No legal, financial or peace efficacy claim."
+  ]
+}
