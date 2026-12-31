@@ -416,3 +416,5 @@ undefined
 - LM CORE R248: [Siam–US mission land signed notes vs negotiating proposal](LM-HIST-REL-R248.md). Research-owner: Kanutsanan Pongpanna.
 
 - R171: [independent A11/B5 and LMH PEACE R21 + ACCESS R15](integration/CROSS_PROJECT_INTEGRATION_R171.md). Research-owner: Kanutsanan Pongpanna.
+
+- LM CORE R249: [Siam mortgage correspondence and title scope](LM-HIST-REL-R249.md). Research-owner: Kanutsanan Pongpanna.

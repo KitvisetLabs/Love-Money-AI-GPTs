@@ -6231,6 +6231,25 @@ def verify_r248():
     assert all(v is None for v in m["limits"].values())
     print("R248 signed mission-land notes vs proposal, source-bound possession/title scope")
 
+
+def verify_r249():
+    from datetime import date
+    m=json.loads((DATA/"LM-HIST-REL-R249.json").read_text(encoding="utf-8"))["model"]
+    d=m["derived"]; r=m["reported_events"]; by={x["id"]:date.fromisoformat(x["date"]) for x in m["documents"]}
+    assert len(by)==d["selected_documents"]==7
+    assert (by["797"]-by["796"]).days==d["oct28_to_oct29_days"]==1
+    assert (by["800"]-by["796"]).days==d["oct28_to_jan11_days"]==75
+    assert (by["802"]-by["800"]).days==d["jan11_to_feb27_days"]==47
+    assert (date.fromisoformat(r["devawongse_reply"])-date.fromisoformat(r["brodie_note"])).days==d["feb27_to_mar6_days"]==7
+    assert (by["804"]-by["803"]).days==d["mar10_to_jun23_days"]==105
+    assert (by["804"]-by["796"]).days==d["oct28_to_jun23_days"]==238
+    assert r["individual_foreign_office_referral"] and r["proposed_exchange_not_authorized"] and not r["closed_dossier_mortgage_answer"]
+    assert r["secret_protocol_belief_reported_not_authenticated"]
+    expected={"firm_request":"request_not_mortgage","informal_statement":"case_review_not_title","diplomatic_record":"record_not_perfected_lien","vested_prior_claim":"historical_preservation_position_not_parcel_proof","future_purchase":"domestic_law_scope_not_treaty_grant","mortgage_predicate_question":"unresolved_in_dossier","reported_injury":"report_and_await_instructions_not_remedy"}
+    assert len(m["cases"])==7 and all(expected[x["evidence"]]==x["expected"] for x in m["cases"])
+    assert all(v is None for v in m["limits"].values())
+    print("R249 1922 mortgage inquiry vs actual title/registry and MFN historical scope")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6478,3 +6497,4 @@ if __name__=="__main__":
     verify_r246()
     verify_r247()
     verify_r248()
+    verify_r249()
