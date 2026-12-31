@@ -350,3 +350,5 @@ undefined
 - 2026-12-31 R151: independent A11/B5, new LMH peace-finance sublane, original finance trade treaty comparator, 42 pins/10 checks. Research-owner: Kanutsanan Pongpanna.
 
 - 2026-12-31 R229: Japanese monetary exchange treaty terms and institutional historical parity, crosswalk LMH PEACE. Research-owner: Kanutsanan Pongpanna.
+
+- 2026-12-31 R152: A11/B5 independent and PEACE R02, SCM additional counter skew oracle, 43 exact pins, 10 checks. Research-owner: Kanutsanan Pongpanna.
