@@ -5119,6 +5119,34 @@ def verify_r202():
     assert t["documentary_deposit_verb"] and all(t[k] is None for k in ("amount","assessed_base","actual_paid_amount","linked_to_Hermias_case")) and len(p["lane_status"])==8
     print("R202: earlier decision citation, multi-regnal conditional arithmetic, new ruling and separate fragment")
 
+
+def verify_r203():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    from fractions import Fraction as F
+    import hashlib
+    p=json.loads((DATA / "LM-HIST-REL-R203.json").read_text(encoding="utf-8")); m=p["model"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+bytes([0])+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); a=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and all(t in txt for t in a["tokens"])
+    assert len(m["bankRows"])==6 and m["conditional_drachmas_per_talent"]==6000
+    for r in m["bankRows"]:
+        assert r["talents"]*6000+r["remainder"]==r["conditionalBase"] and F(r["reportedDuty"],r["conditionalBase"])==F(r["ratio"]) and r["actual_independent_payment"] is None
+    assert [r["ratio"] for r in m["bankRows"]]==["1/20"]*4+["1/10"]*2
+    a=m["registration49"]; assert a["bankDay"]-a["registrationDay"]==a["conditionalGap"]==3 and a["actual_area_entitlement"] is None
+    assert m["registration50"]["day_damaged"] and m["registration50"]["actual_gap"] is None and m["earlier_contract_candidate"]["actual_unique_legal_title"] is None and m["aggregate_duty"] is None
+    assert len(p["lane_status"])==8
+    print("R203: six bank docket source-scoped twentieth/tenth ratios and separate date/contract scope")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -5320,3 +5348,4 @@ if __name__=="__main__":
     verify_r200()
     verify_r201()
     verify_r202()
+    verify_r203()

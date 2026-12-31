@@ -241,3 +241,5 @@ undefined
 
 ## 2026-12-31 ICT — R125
 - [Five priority source deltas and all 11 repos](integration/CROSS_PROJECT_INTEGRATION_R125.md): 41 exact artifacts, ten independent arithmetic checks, AW2236 actual host tests, 364 models and 68 screened; remaining broad CI recorded.
+
+- [R203 historic property fiscal dockets](LM-HIST-REL-R203.md): source-local duty fractions, corrected bank place and scope; no actual title/independent payment.

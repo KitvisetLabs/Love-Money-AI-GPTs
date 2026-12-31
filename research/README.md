@@ -486,3 +486,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 [R201 Historical property hearing](LM-HIST-REL-R201.md) · [register](datasets/LM-HIST-REL-R201.json): repeated petition vs explicit adjudicative decision, conditional shares and execution held.
 
 [R202 Later hearing and tax fragment](LM-HIST-REL-R202.md) · [register](datasets/LM-HIST-REL-R202.json): prior decision explicitly cited, 24+35+29=88 conditional, later decision and unquantified tax separate.
+
+[R203 Six property duty dockets](LM-HIST-REL-R203.md) · [register](datasets/LM-HIST-REL-R203.json): four conditional twentieth and two tenth ratios, dates and candidate contracts distinct.
