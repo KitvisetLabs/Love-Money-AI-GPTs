@@ -248,3 +248,5 @@ undefined
 - [Five separate priority deltas and all eleven repos](integration/CROSS_PROJECT_INTEGRATION_R126.md): 41 exact pins, seven independent bounded comparisons, AW2251 tests, 364 models, 68 screened; final broad CI pending.
 
 - R204 (2026-12-31 ICT) — verified DDbDP TM3571–3574 source anchors, recorded settlement vs conditional penalties, separate bank record and nonclaim. Reproduce via `python research/verify_research_register.py`; owner Kanutsanan Pongpanna.
+
+- R127 — [five priorities and 11 repo sources](integration/CROSS_PROJECT_INTEGRATION_R127.md), 41 exact pins, eight independent arithmetic checks; source results published and broad UQ CI still running. Owner Kanutsanan Pongpanna.
