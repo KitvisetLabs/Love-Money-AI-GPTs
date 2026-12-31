@@ -1,0 +1,123 @@
+{
+  "round": "R158",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R158:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "e1115ae3ee7077eaa01d350e16ebc49c3b31a6cc",
+          "path": "benchmarks/results/scm-gate002-null-label-scope-2026-12-31.json",
+          "blob": "deede4273b87cdc83fc1669cbbfdf04091fb031e"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "e1115ae3ee7077eaa01d350e16ebc49c3b31a6cc",
+          "path": "docs/SCM_GATE002_NULL_LABEL_SCOPE_2026-12-31.md",
+          "blob": "d1aaac797031d0c09ac4a53ff886308dcc301d96"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "d2a571e5fb8b2646f2411e691b8648cfa7f6297d",
+          "path": "research_tracks/QGR-008_G_PHASE68_SCM2_TOY_ORIGIN_REVISION_PAYLOAD_SCOPE_2026-12-31.md",
+          "blob": "7757d81bf1186cd1c0faf4020740dde0a9df40f2"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "d2a571e5fb8b2646f2411e691b8648cfa7f6297d",
+          "path": "research_tracks/QGR-008_G_PHASE68_SCM2_TOY_ORIGIN_REVISION_PAYLOAD_SCOPE_2026-12-31.json",
+          "blob": "11cebd933f23eb04b6ebb7d40bd83ddeb6f096d1"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "34715441e3331b74d307c61b87e5bbb8fcef7348",
+          "path": "research/integration/scm/2026-12-31-scm2-row-timing-reference-light.md",
+          "blob": "d348ae314bba095f0efb3ac47c5f2eff0d8e2414"
+        }
+      ],
+      "delta": "256 source/label/payload controls64 accepted192 held; independent declaration pins exact and QGR toy2/8. Concurrent separate ordinary optical timing reference 3796 cases, D skew0/144 judged,48 held; blind, leakage and over-range false positives preserved. No real sensor.",
+      "next": "Continue origin/data identity and null evidence scope.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R158:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "9a5ffac95e9da8abb9401ed5250f20eb5973def9",
+          "path": "docs/aw_g03fu_rice_nursery_water_depth_scale.json",
+          "blob": "40af87f984b247a66d7af076e76958c2df683c44"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "9a5ffac95e9da8abb9401ed5250f20eb5973def9",
+          "path": "docs/aw_g03fv_pangola_fertility_margin_not_awg.json",
+          "blob": "96fbb3e460c5fe51ca2b44f1f4b7db1555f5457e"
+        }
+      ],
+      "delta": "Nursery normalized 2184 vs1256m³/rai, reduced water adverse growth; historic Pangola fertility incremental1.5134THB/kg not price/irrigation.",
+      "next": "Matched delivery, carbon baselines and denominators.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R158:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "78215921c065e58da5c2de3d1059bfea95a2b509",
+          "path": "research/operations/PG_R158_AIR_N_EFFICIENCY_RANK_SCOPE_2026-12-31.md",
+          "blob": "5f6a16c5857e4de795ea5d519ff4d0498bedb855"
+        }
+      ],
+      "delta": "Normalized recovery1.09475 vs agronomic.998615 and yield1.00449, not atmospheric origin.",
+      "next": "Source-specific isotope/N accounting.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R158:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "78215921c065e58da5c2de3d1059bfea95a2b509",
+          "path": "research/operations/PG_R158_FUEL_NEGATIVE_NET_REVENUE_SCOPE_2026-12-31.md",
+          "blob": "b8379a2e9e5524da3f21490715f38393aa0dad58"
+        }
+      ],
+      "delta": "Biomass modeled negative net revenue, best−508.2kUSD/year vs−640.5, +132.3 still negative; no finished fuel.",
+      "next": "Matched LCA and final product, no production.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R158:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "78215921c065e58da5c2de3d1059bfea95a2b509",
+          "path": "research/operations/PG_R158_FOOD_MINERAL_RANK_KENYA_SCOPE_2026-12-31.md",
+          "blob": "d6a95e0a830f7f52d8ea118b3ea1dd8d1a6569b0"
+        }
+      ],
+      "delta": "IWG grain Zn/Cu 5.653/5.610, protein+1.1pp despite Mg−15; no Pangola food test; Kenya held.",
+      "next": "Direct grass species/plant part and safety evidence, not consumption.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}
