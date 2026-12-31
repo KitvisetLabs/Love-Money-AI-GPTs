@@ -1,8 +1,8 @@
 {
   "owner": "Kanutsanan Pongpanna",
-  "round": "R121",
+  "round": "R122",
   "date": "2026-12-31 ICT",
-  "scope": "Latest source publication with 41 exact artifacts across 11 repositories, five substantive owner-priority lanes; source CI snapshot includes remaining checks. Not account export, real experimental results, or execution approval.",
+  "scope": "42 exact source artifacts across 11 repos, five substantive priority lanes and parallel SCM; CI snapshot includes remaining checks. No physical or account-export claim.",
   "canonical_direction_snapshot": {
     "path": "research/integration/owner_cross_disciplinary_handoff_2026-12-30.json",
     "blob": "751d69d84d596706c76b22c8bb8a29b6da1c374b",
@@ -99,24 +99,24 @@
     }
   ],
   "latest_integration": {
-    "commit": "1e2556ab044d0e668fb4ddbf5075639017a026bd",
-    "path": "research/integration/cross_project_integration_r121.json",
-    "blob": "fce4f30746f3c56ea8c96f9b48853c2720e24c30",
-    "source_pins": 41,
+    "commit": "e8e8e6dab56be067681d708a6f55c4080c1869c0",
+    "path": "research/integration/cross_project_integration_r122.json",
+    "blob": "375561013ca4ed421221c3679d7446610b3338a6",
+    "source_pins": 42,
     "repos": 11
   },
   "model_registries": [
     {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "1cea6321f4bdb82b25a7fc2c40111dcc7ad5d401",
+      "commit": "1920f2b544378d2dfd4a20f3699618f8b1675879",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
-      "blob": "b7485f740ab598cefeae41b516a41b60a90b6057"
+      "blob": "00f394242be1d8fc0efba8b13eeddbc825914c12"
     },
     {
       "repo": "KitvisetLabs/Kitviset-AI-App",
-      "commit": "20639728a49b8dd0c83925300e5d855ee892ccc9",
+      "commit": "12f64ab2f354c979583367222815b2282a1d6a40",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
-      "blob": "b7485f740ab598cefeae41b516a41b60a90b6057"
+      "blob": "00f394242be1d8fc0efba8b13eeddbc825914c12"
     }
   ],
   "model_counts": {
@@ -127,73 +127,72 @@
     "actual_native": false
   },
   "screened_dataset": {
-    "commit": "439cbd07703a04997245f29319a7e2543b9b0d26",
-    "path": "datasets/chatgpt-context-summary/research_directions_v16_manifest.json",
-    "blob": "9a15f4420f04d8c7612968c51b984c888bbbdea4",
-    "combined": 65,
-    "releases": 16,
+    "commit": "6b57be9b27c3c703eb0badc2271f3b6d889bed10",
+    "path": "datasets/chatgpt-context-summary/research_directions_v17_manifest.json",
+    "blob": "d341b27114df68c5d501781a5b5ba21aa28cc753",
+    "combined": 66,
+    "releases": 17,
     "complete_account_export": false,
     "raw_publication": false,
     "training_rights": false,
-    "scope": "Five screened direct owner directions, prior 60 records unchanged; no new search; incomplete corpus coverage."
+    "scope": "One new screened product-class direction; prior 16 releases byte-pinned; incomplete coverage."
   },
   "next": [
     {
       "project": "SCM",
-      "research": "Predeclare training/holdout overlap count and nuisance null; compare held-out control rather than reuse."
+      "research": "Predeclare partial overlap, ordinary noise model and independent held-out decision rule; no real sensing."
     },
     {
       "project": "AWG-AGRI",
-      "research": "Matched local irrigation demand, usable water and alternative supply cost; distinguish raw capture and quality-qualified volume."
+      "research": "Matched local seasonal deficit and quality-qualified actual atmospheric water, independent field cost, not sizing from foreign study."
     },
     {
       "project": "AIR-N-FERTILIZER",
-      "research": "Seek independent agronomic N provenance and crop outcomes, no chemical production recipe."
+      "research": "Independent matched crop-only retention, no chemical procedure or fertilizer production claim."
     },
     {
       "project": "BIOMASS-FUEL",
-      "research": "Seek independent product-class quality and lifecycle energy evidence; source scope and no operating procedure."
+      "research": "Independent specification-qualified petroleum-range product evidence and lifecycle cost, no operational production."
     },
     {
       "project": "PANGOLA-FOOD-FLOUR",
-      "research": "Plant-part-specific starch, contaminant and food regulatory evidence; no tasting or recommendation."
+      "research": "High-level product identity and plant-part-specific starch/contaminants evidence, human clearance only from qualified source."
     },
     {
-      "project": "All other 11 repositories",
-      "research": "Continue after current exact source pins. R198 historical collector vs bank annotations; LKL next Pañhā root/object; LMH/Kit/UQ/AISU independent temporal/content pins; QGR exact bounds and CP civilian aggregates; KC peace-first public pre-feasibility. Preserve open review branches."
-    },
-    {
-      "project": "Registry and dataset",
-      "research": "Monitor five publisher catalogs; hold 3 exact historical rechecks and newer Dory abbreviation; continue safe source coverage, no full export. Recheck outstanding CI and correction records."
+      "project": "All other projects and model/data",
+      "research": "Continue source-bound tasks on all 11, recheck pending CI incl LKL escape correction, UQ broad invariants/archives, LM v17 and central. Hold Dory exact head/diff/weight terms and incomplete ChatGPT coverage."
     }
   ],
   "independent_readback": {
-    "round": "R121",
-    "pins": 41,
+    "round": "R122",
+    "pins": 42,
     "repos": 11,
-    "root_arithmetic_checks": 13,
-    "actual_aw_tests": 2176,
+    "root_arithmetic_checks": 10,
+    "actual_aw_tests": 2191,
     "model_refs": 364,
-    "dataset_records": 65,
+    "dataset_records": 66,
     "source_ci_snapshot": {
-      "success": 26,
-      "failure": 2,
-      "in_progress": 4,
-      "scope": "At exact source-pin readback; previous two Love Money failures known verifier NUL escape; fix b12e2431f927dece2af81e9d699453ec4d11ce55, source results and assertions unchanged, corrective run 52919372631 completed success. Other pending runs listed per pin; never claim all passed.",
-      "unique_commit_checks": 18
-    },
-    "scope": "Root exact connector readback and separate arithmetic; no independent physical verification."
+      "success": 25,
+      "in_progress": 5,
+      "failure": 1,
+      "unique_commit_checks": 18,
+      "scope": "Snapshot only. AISU initial syntax failure 52920506305; corrected commit 601917026c6717d43d1aaf72697656e2364419c6, fixture unchanged, rerun 52920797623 success. LKL CST escape correction b4d20cc2 pending. R121 central handoff success; UQ broad invariants still running. Preserve failures and recheck.",
+      "prior_r121_handoff_success": [
+        52919750131,
+        52919750127
+      ]
+    }
   },
   "instruction": "Start with current canonical project scope, latest integration and exact pins. Do not treat historical counts as current. Preserve owner trailer and evidence class; do not merge review PRs.",
   "root_exact_source_pin_readback": {
-    "round": "R121",
-    "pins": 41,
+    "round": "R122",
+    "pins": 42,
     "repos": 11,
-    "actual_model_ci": 52919350443,
-    "actual_aw_ci": 52919291199,
-    "actual_aw_tests": 2176,
-    "actual_uq_scm_ci": 52919011935,
-    "corrected_lm_ci": 52919372631
+    "actual_model_ci": 52920443586,
+    "actual_aw_ci": 52920745971,
+    "actual_aw_tests": 2191,
+    "actual_uq_scm_ci": 52920436945,
+    "actual_lm_ci": 52920487869
   },
   "repository_inventory": {
     "checked": "2026-12-31 ICT R121",
@@ -248,12 +247,10 @@
   },
   "model_intake_audit": {
     "repo": "KitvisetLabs/Kitviset-AI-App",
-    "commit": "20639728a49b8dd0c83925300e5d855ee892ccc9",
-    "path": "docs/model-registry/r121-reconciliation-audit.json",
-    "blob": "af3a8a096d7e42725ff1993d4ce08ad3897ddb57",
-    "held_exact_recheck": 3,
-    "held_latest_abbreviated": 1,
-    "scope": "metadata only; no weight or license permission implied"
+    "commit": "12f64ab2f354c979583367222815b2282a1d6a40",
+    "path": "docs/model-registry/r122-publisher-watch.json",
+    "blob": "55127020cb2cf8862ac6b57c7ab25fc614420de9",
+    "scope": "Dory GGUF API pin refresh; prior BF16 discrepancy held, no weights."
   },
   "scm": {
     "priority": "substantive research each cycle and morning report",
@@ -266,9 +263,9 @@
     "canonical_host": "KitvisetLabs/UQPU-GPU-Replacement-Research",
     "actual_synthetic_result": {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "93ffe695039b03937aff93edf33bb01c2fa515cf",
-      "path": "benchmarks/results/scm-gate002-selection-holdout-null-2026-12-31.json",
-      "blob": "fdff652e76220ca757e7f3c765735b4df13f387c"
+      "commit": "2fab407d5ebf9709b7f7914b2b6510630c95584d",
+      "path": "benchmarks/results/scm-gate002-selected-holdout-overlap-count-2026-12-31.json",
+      "blob": "368dc0608fa8ce99c841a9661679afa2873178b5"
     },
     "research_note": {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
@@ -288,9 +285,9 @@
       "path": "RESEARCH_METHOD/GHOST_CAMERA_COMMUNICATION_RESEARCH_CROSSWALK_2026-12-30.md",
       "blob": "21fdedc64cb0717542088fd7e0ff19e6d6767acf"
     },
-    "evidence": "E0/E1 synthetic post-selection reuse vs independent holdout 1 vs 5/16 under stipulated data; no actual sensing/entity/communication or real false-positive rate.",
+    "evidence": "E0/E1 synthetic overlap 0–4 counts, no sensing/entities/communication or measured reliability; concurrent paired-dropout boundaries.",
     "method": "Abhidhamma and Lokathibodi philosophical/textual basis, mathematical definitions, scientific/physical testing",
-    "next": "Predeclare training/holdout overlap count and nuisance null; compare held-out control rather than reuse.",
+    "next": "Predeclare partial overlap, ordinary noise model and independent held-out decision rule; no real sensing.",
     "literature_matrix": {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
       "commit": "0a5c33b455c44489ee1edb8f80a112ee1ed425ab",
@@ -326,9 +323,9 @@
   },
   "model_host_validation": {
     "repo": "KitvisetLabs/Kitviset-AI-App",
-    "commit": "ec58084427ac54d72d5b857543abe0fc600aabb8",
-    "path": "docs/model-registry/structural-validation-result-364-r121.json",
-    "blob": "58eacd2618783ae83c6ce46425143dd097660552"
+    "commit": "93572caaefe325c84431eaaeb3ac775219e7830b",
+    "path": "docs/model-registry/structural-validation-result-364-r122.json",
+    "blob": "0781bbcefd1f4a41e2235dbfb2e358aea48fa02e"
   },
   "lkl_count_correction": {
     "failed_run": 52793348270,
@@ -367,9 +364,9 @@
     ],
     "scope": "Owner direction plus starting scoped source checks; not an assertion of full research-cycle completion. All other projects retained.",
     "latest_delta": {
-      "commit": "1e2556ab044d0e668fb4ddbf5075639017a026bd",
-      "path": "research/integration/cross_project_integration_r121.json",
-      "blob": "fce4f30746f3c56ea8c96f9b48853c2720e24c30",
+      "commit": "e8e8e6dab56be067681d708a6f55c4080c1869c0",
+      "path": "research/integration/cross_project_integration_r122.json",
+      "blob": "375561013ca4ed421221c3679d7446610b3338a6",
       "entries": [
         "SCM",
         "AWG-AGRI",
@@ -380,15 +377,15 @@
     }
   },
   "prior_complete_snapshot": {
-    "round": "R119",
+    "round": "R121",
     "latest_integration": {
-      "commit": "188406fb714bd40c51476d068eadd676dec5716e",
-      "path": "research/integration/cross_project_integration_r119.json",
-      "blob": "71cc98bb01db6fee195e74f259157a5cd8c6d343",
-      "source_pins": 42,
+      "commit": "1e2556ab044d0e668fb4ddbf5075639017a026bd",
+      "path": "research/integration/cross_project_integration_r121.json",
+      "blob": "fce4f30746f3c56ea8c96f9b48853c2720e24c30",
+      "source_pins": 41,
       "repos": 11
     },
-    "scope": "Last pre-gap complete integration; not current counts. R120 interrupted after source commits."
+    "scope": "R121 source and central CI success, UQ broad CI still pending"
   },
   "prior_screened_coverage_audit": {
     "repo": "KitvisetLabs/Love-Money-AI-GPTs",
