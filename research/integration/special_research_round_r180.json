@@ -1,0 +1,117 @@
+{
+  "round": "R180",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R180:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "e8ef742d62f44dfd1a6d91364a6121cf0e10f76f",
+          "path": "benchmarks/results/scm-gate002-group-count-expected-2026-12-31.json",
+          "blob": "ee46516218cb904e30c76d132dcf99e43f5605b5"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "e8ef742d62f44dfd1a6d91364a6121cf0e10f76f",
+          "path": "docs/SCM_GATE002_GROUP_COUNT_EXPECTED_2026-12-31.md",
+          "blob": "f3daaaefcae39e800a39bce13eef10876aeaedef"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "58654fa84184606b5534a3d920e57a3e45ce5e17",
+          "path": "research_tracks/QGR-008_G_PHASE90_SCM2_TOY_PARTITION_LABEL_MAPPING_2026-12-31.md",
+          "blob": "1b3a27ceb0a991cc97e3cbe84745b2cdcc5157cf"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "58654fa84184606b5534a3d920e57a3e45ce5e17",
+          "path": "research_tracks/QGR-008_G_PHASE90_SCM2_TOY_PARTITION_LABEL_MAPPING_2026-12-31.json",
+          "blob": "bcba2a56c3bbd0a266e98bf6018964f7b3ca4a6b"
+        }
+      ],
+      "delta": "Compact group count-expected1056 controls64 accepted992 held,64 expected pin,64 lineage,64 scope;96 exact source margins. QGR2/7 exact/reverse, renamed mapping held independent authority, no actual evidence.",
+      "next": "Separate explicit missing evidence and exact boundary scopes.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R180:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "896e6e5d9dc05956af11d688d2b9d08258e41032",
+          "path": "docs/aw_g03hm_liang_rice_water_productivity_service_control.json",
+          "blob": "23bfdff747412198fc51ad1c9d23d3c209ce3fb0"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "896e6e5d9dc05956af11d688d2b9d08258e41032",
+          "path": "docs/aw_g03hn_qdas_south_johnstone_pangola_rain_scope.json",
+          "blob": "449dd55c60d47d34de7193286b06008f10e717f5"
+        }
+      ],
+      "delta": "Liang reported irrigation savings19.4/29.7% and conditional yield proxies1.0615–1.1091/1.0433–1.0770 not actual; South Johnstone rainfall under82in annual, Pangola550lb liveweight/ac/yr not irrigation.",
+      "next": "Matched actual water service and cost.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R180:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "c5709857cfdab42ecaf85cc5ae975250cd4a99fb",
+          "path": "research/operations/PG_R180_AIR_N_TANZANIA_POOL_RECONCILIATION_SCOPE_2027-01-01.md",
+          "blob": "59773aa008221ef2f50163a90193e40a2d159a52"
+        }
+      ],
+      "delta": "Marzouk2024 Tanzania Table2 pool42.4452/28.86528/32.112/36.08 vs reported42.4/29.02/32.11/36.08, residuals kept; no actual tracer N.",
+      "next": "Mass provenance and safety constraints.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R180:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "c5709857cfdab42ecaf85cc5ae975250cd4a99fb",
+          "path": "research/operations/PG_R180_FUEL_STRAW_LIFECYCLE_COST_RANGE_SCOPE_2027-01-01.md",
+          "blob": "344e2537e897d138888fe3642a79c27382ea7378"
+        }
+      ],
+      "delta": "Negi2025 modeled cost91.7–186.9USD/t span95.2 ratio2.038, lowest GWP−435.2 soil amendment not fuel, no paired cost.",
+      "next": "High level LCA boundaries, no hazardous process.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R180:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "c5709857cfdab42ecaf85cc5ae975250cd4a99fb",
+          "path": "research/operations/PG_R180_FOOD_FONIO_TISSUE_GENOME_SCOPE_2027-01-01.md",
+          "blob": "8e9eaff2b2f631fd3ec044dcec5ce40872a53e78"
+        }
+      ],
+      "delta": "Abrouk2020 four tissues expressed44,542 (74.3%) conditional denominator~59,949, distinct resequenced183 accession set, no Pangola assay/R168/Kenya held.",
+      "next": "Direct species/part and safety evidence, no consumption.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}
