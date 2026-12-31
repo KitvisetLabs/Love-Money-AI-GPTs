@@ -1,3 +1,5 @@
+- **R193:** [16 สายหลักสองชุดและ LMH PEACE R43 + ACCESS R37](research/integration/CROSS_PROJECT_INTEGRATION_R193.md) · [A 11](research/integration/core_research_round_r193.json) · [B 5](research/integration/special_research_round_r193.json).
+
 - **LM CORE R270:** [รายจ่ายตัวอย่างกับประมาณการดุลการคลังท้องถิ่น](research/LM-HIST-REL-R270.md) · [machine packet](research/datasets/LM-HIST-REL-R270.json).
 
 - **R192:** [16 สายหลักสองชุดและ LMH PEACE R42 + ACCESS R36](research/integration/CROSS_PROJECT_INTEGRATION_R192.md) · [A 11](research/integration/core_research_round_r192.json) · [B 5](research/integration/special_research_round_r192.json).
