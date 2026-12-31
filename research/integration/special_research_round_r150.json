@@ -1,0 +1,107 @@
+{
+  "round": "R150",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R150:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "722dbdc9a9bfec89976960176c3a886bbd9164d1",
+          "path": "benchmarks/results/scm-gate002-compulsory-polygon-source-bands-2026-12-31.json",
+          "blob": "8b385510cee5925e5d03a36b440a149dfe04aab7"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "722dbdc9a9bfec89976960176c3a886bbd9164d1",
+          "path": "docs/SCM_GATE002_COMPULSORY_POLYGON_SOURCE_BANDS_2026-12-31.md",
+          "blob": "68f50d3d9dbad989d43e65c701340e4bff313bd3"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "f09c758748d707cd9323074cda5d9aeea8df9314",
+          "path": "research_tracks/QGR-008_G_PHASE60_SCM2_TOY_DUPLICATE_KEY_VALUE_SCOPE_2026-12-31.json",
+          "blob": "7c401566d7d1d2a79e949ca975e0635c218548b7"
+        }
+      ],
+      "delta": "48 exact polygon cases, 36 valid, 27 selected,6 gaps,21 bracket roots; QGR duplicate-key controls2/7 pass, no independent measurements.",
+      "next": "Separate source uncertainty and ordinary-signal controls.",
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R150:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "90d7082dd7b049c0af2dcebc9231098ffb249db3",
+          "path": "docs/aw_g03fe_thai_rice_rainy_cost_clock.json",
+          "blob": "ccabc6296d5452688a470f45be5557ece6ba91a3"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "90d7082dd7b049c0af2dcebc9231098ffb249db3",
+          "path": "docs/aw_g03ff_pangola_k_year_confounder.json",
+          "blob": "244663afa607e92911c5950ed15b654f78b3c0b6"
+        }
+      ],
+      "delta": "Special agriculture two independent packets: rainy trial costs and extra irrigation events vs known yield; Pangola year/K confound.",
+      "next": "Qualified marginal crop service separate from original machine mechanisms.",
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R150:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "680802378a7571a885e221d3f4ff527f888545a8",
+          "path": "research/operations/PG_R150_AIR_N_AREA_BASIS_SCOPE_2026-12-31.md",
+          "blob": "2f6aca5a01a501b0dcdf9f7952de13b4365cdfa4"
+        }
+      ],
+      "delta": "Asakawa1988 fresh60–63t/ha and60–110kgN/ha, origin not established.",
+      "next": "Matched source N uptake and biomass, no manufacturing.",
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R150:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "680802378a7571a885e221d3f4ff527f888545a8",
+          "path": "research/operations/PG_R150_FUEL_ALLOCATION_SCOPE_2026-12-31.md",
+          "blob": "fc4f9c53f748119e5ccbbfa66bb01fad935641da"
+        }
+      ],
+      "delta": "Wang2024 value/energy allocation .202/.5563 kgCO₂e/dry kg straw, ratio2.754, no full fuel lifecycle.",
+      "next": "Matched product-specific full LCA; no process.",
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R150:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "680802378a7571a885e221d3f4ff527f888545a8",
+          "path": "research/operations/PG_R150_FOOD_KENYA_MAIZE_TEXTURE_COMPARATOR_2026-12-31.md",
+          "blob": "8cd9f5b345a0426d845e9250f7048d6bd72415fb"
+        }
+      ],
+      "delta": "Onyango2014 maize stiffness rank reversal: 1.375 stiff vs .1875 thin (within formats), safety and Pangola not provided.",
+      "next": "Dish-specific material identity/safety/performance gate; Gao comparison, original Kabarak watch.",
+      "accepted_endpoint": null
+    }
+  ],
+  "source_scope": "Separate additional primary artifacts; no credit substituted for A."
+}
