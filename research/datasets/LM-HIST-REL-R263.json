@@ -1,0 +1,220 @@
+{
+  "packet": "LM-HIST-REL-R263",
+  "task": "CORE Love Money / historical treasury remittance vs consolidated government scope and fiscal subtotal discrepancy",
+  "input": "5840eb79c7df1dfbddf331b15dad24b07e9188b7",
+  "access_date": "2026-12-31",
+  "local_date_ict": "2027-01-01",
+  "sources": [
+    {
+      "id": "BOT2000",
+      "creator": "Bank of Thailand, Comptroller-General's Department Ministry of Finance",
+      "url": "https://www.bot.or.th/content/dam/bot/documents/en/research-and-publications/reports/others-report/Annual-00.pdf#page=28",
+      "locator": "Annual 2000 p22 Table14 visually inspected; treasury remitted revenue narrative",
+      "rights": "Official historical report factual values only, no layout or full text reproduction",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "BOT1998",
+      "creator": "Bank of Thailand",
+      "url": "https://www.bot.or.th/content/dam/bot/documents/en/thai-economy/state-of-thai-economy/annual-report/annual-econ-report-en-1998.pdf#page=95",
+      "locator": "1998 Table19 p89 visually inspected in R185; 1998 tax656.8bn",
+      "rights": "Official report facts only",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "IMF2001",
+      "creator": "IMF Statistical Appendix / Thai authorities",
+      "url": "https://www.elibrary.imf.org/downloadpdf/view/journals/002/2001/155/002.2001.issue-155-en.pdf#page=31",
+      "locator": "Tables23 and24, table23 footnote1 fiscal year and consolidation; text accessed, screenshot not available",
+      "rights": "Marked not for redistribution; limited factual figures and independently derived comparisons only",
+      "source_bytes_verified": false
+    }
+  ],
+  "prior_packets": [
+    "LM-HIST-REL-R262"
+  ],
+  "model": {
+    "bot": {
+      "years": [
+        1998,
+        1999,
+        2000
+      ],
+      "unit": "0.1 billion baht",
+      "treasury_revenue": [
+        7274,
+        7099,
+        7481
+      ],
+      "tax": [
+        6494,
+        6201,
+        6614
+      ],
+      "income": [
+        2149,
+        2137,
+        2354
+      ],
+      "consumption_printed": [
+        3491,
+        3164,
+        3009
+      ],
+      "vat": [
+        1627,
+        1321,
+        1379
+      ],
+      "sbt": [
+        340,
+        208,
+        166
+      ],
+      "excise": [
+        1524,
+        1636,
+        1631
+      ],
+      "trade": [
+        657,
+        664,
+        844
+      ],
+      "other_taxes": [
+        197,
+        234,
+        241
+      ],
+      "other_revenue": [
+        779,
+        898,
+        867
+      ],
+      "consumption_reported_growth_2000_pct": 0.4,
+      "prior_1998_report_tax": 6568
+    },
+    "imf": {
+      "years": [
+        "1997/98",
+        "1998/99",
+        "1999/00"
+      ],
+      "unit": "0.1 billion baht",
+      "consolidated_revenue": [
+        7533,
+        7391,
+        7903
+      ],
+      "tax": [
+        6657,
+        6410,
+        6908
+      ],
+      "business_tax_vat": [
+        1627,
+        1321,
+        1380
+      ],
+      "coverage": "GFS consolidated central government includes extrabudgetary funds, social security and fiscalized financial-sector restructuring; FY Oct–Sep"
+    },
+    "derive": {
+      "revenue_imf_minus_bot": [
+        259,
+        292,
+        422
+      ],
+      "tax_imf_minus_bot": [
+        163,
+        209,
+        294
+      ],
+      "business_vat_imf_minus_bot": [
+        0,
+        0,
+        1
+      ],
+      "bot_consumption_components": [
+        3491,
+        3165,
+        3176
+      ],
+      "bot_consumption_residual": [
+        0,
+        1,
+        167
+      ],
+      "bot_tax_group_sum_minus_print": [
+        0,
+        -2,
+        -166
+      ],
+      "bot_1998_tax_revision": -74,
+      "printed_subtotal_growth_pct": -4.898862199747156,
+      "components_growth_pct": 0.3475513428120136
+    },
+    "limits": {
+      "actual_gross_net_bridge": null,
+      "actual_refunds": null,
+      "actual_reclassification_amount": null,
+      "actual_current_tax_rate": null,
+      "causal_recovery": null,
+      "actual_peace_effect": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Seek official Finance Ministry gross/net tax and refunds breakdown; distinguish publication revisions and subtotal transcription."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Seek official Finance Ministry gross/net tax and refunds breakdown; distinguish publication revisions and subtotal transcription."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Seek official Finance Ministry gross/net tax and refunds breakdown; distinguish publication revisions and subtotal transcription."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Seek official Finance Ministry gross/net tax and refunds breakdown; distinguish publication revisions and subtotal transcription."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Seek official Finance Ministry gross/net tax and refunds breakdown; distinguish publication revisions and subtotal transcription."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Seek official Finance Ministry gross/net tax and refunds breakdown; distinguish publication revisions and subtotal transcription."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Seek official Finance Ministry gross/net tax and refunds breakdown; distinguish publication revisions and subtotal transcription."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Seek official Finance Ministry gross/net tax and refunds breakdown; distinguish publication revisions and subtotal transcription."
+    }
+  ],
+  "limits": [
+    "Do not add IMF and BOT national receipts; fiscal scope differs.",
+    "Printed BOT2000 consumption subtotal300.9 vs row sum317.6, 16.7bn discrepancy; 16.6 SBT coincides with top group residual, not confirmed omission.",
+    "Historical revenue/rates do not establish gross-to-net reconciliation, fiscal causes, or current laws."
+  ]
+}

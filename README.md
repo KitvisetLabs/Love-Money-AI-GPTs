@@ -1,3 +1,5 @@
+- **LM CORE R263:** [รายได้เข้าคลังเทียบรัฐบาลกลาง 1998–2000](research/LM-HIST-REL-R263.md) · [machine packet](research/datasets/LM-HIST-REL-R263.json).
+
 - **R185:** [16 สายหลักสองชุดและ LMH PEACE R35 + ACCESS R29](research/integration/CROSS_PROJECT_INTEGRATION_R185.md) · [A 11](research/integration/core_research_round_r185.json) · [B 5](research/integration/special_research_round_r185.json).
 
 - **LM CORE R262:** [รายได้ภาษีไทย 2535–2544 และวิกฤต](research/LM-HIST-REL-R262.md) · [machine packet](research/datasets/LM-HIST-REL-R262.json).

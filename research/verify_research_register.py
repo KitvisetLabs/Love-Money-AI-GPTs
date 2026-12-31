@@ -6415,6 +6415,16 @@ def verify_r262():
     assert abs((r["vat"][6]/r["vat"][5]-1)*100-d["rd_vat_growth_1998_pct"])<1e-9 and abs((b["vat"][2]/b["vat"][1]-1)*100-d["bot_vat_growth_from_rounded"])<1e-9 and all(v is None for v in m["limits"].values())
     print("R262 historical fiscal series residuals and separate collection scopes; no causal or current law claim")
 
+def verify_r263():
+    m=json.loads((DATA/"LM-HIST-REL-R263.json").read_text(encoding="utf-8"))["model"]; b=m["bot"]; f=m["imf"]; d=m["derive"]
+    assert [x-y for x,y in zip(f["consolidated_revenue"],b["treasury_revenue"])]==d["revenue_imf_minus_bot"]==[259,292,422]
+    assert [x-y for x,y in zip(f["tax"],b["tax"])]==d["tax_imf_minus_bot"]==[163,209,294] and [x-y for x,y in zip(f["business_tax_vat"],b["vat"])]==d["business_vat_imf_minus_bot"]==[0,0,1]
+    c=[sum(x) for x in zip(b["vat"],b["sbt"],b["excise"])]; assert c==d["bot_consumption_components"]==[3491,3165,3176]
+    assert [x-y for x,y in zip(c,b["consumption_printed"])]==d["bot_consumption_residual"]==[0,1,167]
+    assert [b["income"][i]+b["consumption_printed"][i]+b["trade"][i]+b["other_taxes"][i]-b["tax"][i] for i in range(3)]==d["bot_tax_group_sum_minus_print"]==[0,-2,-166]
+    assert b["tax"][0]-b["prior_1998_report_tax"]==d["bot_1998_tax_revision"]==-74 and all(v is None for v in m["limits"].values())
+    print("R263 separate fiscal coverage, actual source subtotal discrepancy, no causal/current law claim")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6676,3 +6686,4 @@ if __name__=="__main__":
     verify_r260()
     verify_r261()
     verify_r262()
+    verify_r263()
