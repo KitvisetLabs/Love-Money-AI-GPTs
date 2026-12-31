@@ -233,3 +233,6 @@ undefined
 - [Five priority lanes and all 11 repos](integration/CROSS_PROJECT_INTEGRATION_R123.md): 41 pinned artifacts, eight independent bounded arithmetic controls, 364 model refs, 67 screened directions, AW 2206 host checks; pending CI retained.
 
 - [R201 petition and documented hearing](LM-HIST-REL-R201.md): distinguish copy, claim, order, decision, title and execution; source rights preserved.
+
+## 2026-12-31 ICT — R124
+- [Five separate priority deltas and all 11 repos](integration/CROSS_PROJECT_INTEGRATION_R124.md): 41 exact pins, 11 independent bounded arithmetic comparisons, 68 screened, 364 model refs, AW 2221 actual host tests. Pending broad CI retained.
