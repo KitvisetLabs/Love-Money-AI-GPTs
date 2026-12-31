@@ -1,0 +1,117 @@
+{
+  "round": "R168",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R168:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "78bc0f920da6ec2e26fb2dd12f6268c5423b178a",
+          "path": "benchmarks/results/scm-gate002-margin-revision-domain-2026-12-31.json",
+          "blob": "eb645e847ff0068f3f5fb3188b6f928f11e21467"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "78bc0f920da6ec2e26fb2dd12f6268c5423b178a",
+          "path": "docs/SCM_GATE002_MARGIN_REVISION_DOMAIN_2026-12-31.md",
+          "blob": "415c5cef74ffbd04ce31b68f9719867ae88dc10d"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "f4b492ffb3aa4ce360a46cd4826532c7684dd477",
+          "path": "research_tracks/QGR-008_G_PHASE78_SCM2_TOY_STRICT_INCLUSIVE_RANGE_CUT_2026-12-31.md",
+          "blob": "b265c6c14c7bd69391971258d11750f658243a51"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "f4b492ffb3aa4ce360a46cd4826532c7684dd477",
+          "path": "research_tracks/QGR-008_G_PHASE78_SCM2_TOY_STRICT_INCLUSIVE_RANGE_CUT_2026-12-31.json",
+          "blob": "ced69bfe9bc8c05e93853690cce2f137935ac9ad"
+        }
+      ],
+      "delta": "896 canonical rational controls64 accepted832 held; new96 wrong/missing revision/domain digests, 96 exact source margins. QGR strict/inclusive six thresholds differ at endpoints.",
+      "next": "Separate explicit missing evidence and exact boundary scopes.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R168:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "c6c2f3d3e6f3998c0b783a724f8409d30499a5ef",
+          "path": "docs/aw_g03go_rice_straw_flooding_static_storage_scope.json",
+          "blob": "fb40b927f2531f838df4eeb7b5e57ca2c6783233"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "c6c2f3d3e6f3998c0b783a724f8409d30499a5ef",
+          "path": "docs/aw_g03gp_pangola_pot_field_water_confounding.json",
+          "blob": "0a72f6541cc4fb0ec894d7958e1e927eb68a165c"
+        }
+      ],
+      "delta": "Thai rice ponding5–10cm gives80–160m³/rai stock not withdrawal; Pangola pot/field unweighted61.25/77.5 vs printed60/75, confounders and no water volume.",
+      "next": "Matched actual water service and cost.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R168:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "c1a7a8cb6db85f90bc877a35f9d6644311984f2f",
+          "path": "research/operations/PG_R168_AIR_N_LOSS_RECOVERY_RANK_SCOPE_2026-12-31.md",
+          "blob": "25ea184467c3a432413d48a4a48a8d030ae89690"
+        }
+      ],
+      "delta": "Azolla reduced N ammonia remaining49.7/33.1 vs apparent recovery146.5/139.1 ranking reverse, not isotope air-N.",
+      "next": "Mass provenance and safety constraints.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R168:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "c1a7a8cb6db85f90bc877a35f9d6644311984f2f",
+          "path": "research/operations/PG_R168_FUEL_ECONOMIC_ALLOCATION_SCOPE_2026-12-31.md",
+          "blob": "38ed8febc38ddcdfc6779a9f799e76209daffbab"
+        }
+      ],
+      "delta": "India rice-straw ethanol modeled GWP2.82×.86=2.4252 electricity, residual.3948 ≠ hydro scenario .07; benefits−.392 and alternate3.35 not finished gasoline/diesel.",
+      "next": "High level LCA boundaries, no hazardous process.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R168:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "c1a7a8cb6db85f90bc877a35f9d6644311984f2f",
+          "path": "research/operations/PG_R168_FOOD_FONIO_FTIR_MASS_CLOSURE_KENYA_SCOPE_2026-12-31.md",
+          "blob": "1ffbf2a03ebbf5d2042f21c8a49865553b84e253"
+        }
+      ],
+      "delta": "Nigeria white fonio partial proximate96.08%, conditional remainder3.92, trough170/breakdown110 RVU conditional, no Pangola food; Kenya held.",
+      "next": "Direct species/part and safety evidence, no consumption.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}

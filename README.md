@@ -1,3 +1,5 @@
+- **R168:** [16 สายหลักสองชุดและ LMH PEACE R18 + ACCESS R12](research/integration/CROSS_PROJECT_INTEGRATION_R168.md) · [A 11](research/integration/core_research_round_r168.json) · [B 5](research/integration/special_research_round_r168.json).
+
 - **LM CORE R245:** [PBF 2025 เงินสัญญา เงินรับ และยอดยกมา](research/LM-HIST-REL-R245.md) · [machine packet](research/datasets/LM-HIST-REL-R245.json).
 
 - **R167:** [16 สายหลักสองชุดและ LMH PEACE R17 + ACCESS R11](research/integration/CROSS_PROJECT_INTEGRATION_R167.md) · [A 11](research/integration/core_research_round_r167.json) · [B 5](research/integration/special_research_round_r167.json).
