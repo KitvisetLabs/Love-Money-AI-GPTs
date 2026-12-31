@@ -179,3 +179,7 @@ The owner confirmed publication of screened research summaries only. [16 new rec
 ## v21 screened supplement
 
 70 combined records across 21 releases, 20 prior releases byte-pinned. [Manifest](research_directions_v21_manifest.json), [abstract benign agricultural open machinery research direction](research_directions_v21.jsonl), [verification](verify_research_directions_v21.py). No machine specifications, raw chat or full-account export.
+
+## v22 screened supplement
+
+71 combined records across 22 releases; 21 prior byte-pinned. [Manifest](research_directions_v22_manifest.json), [abstract institutional buyer-linked capacity research](research_directions_v22.jsonl), [verification](verify_research_directions_v22.py). No actual financial service, business details, raw chat or complete account export.
