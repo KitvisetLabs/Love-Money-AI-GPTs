@@ -218,3 +218,6 @@ undefined
 - [R198 sacred-site administrative receipts](LM-HIST-REL-R198.md): source-scoped 490 naïve vs conditional 210, no independent settlement or title.
 
 - R198 CI 52918976143 failed at Git blob header hash: generated verifier encoded a literal backslash sequence instead of NUL separator. Corrected to bytes([0]) without altering source pins or lowering any assertion; rerun pending.
+
+## 2026-12-31 ICT — R121
+- [Five mandatory lanes and all 11 research repositories](integration/CROSS_PROJECT_INTEGRATION_R121.md): 41 exact pin readbacks, separate substantive deltas; 364 model metadata references, 65 screened records. Corrective R198 and v16 CI 52919372631 passed. Source CI snapshot retains other pending checks. No real sensing/food/fuel/farm deployment or financial authority.
