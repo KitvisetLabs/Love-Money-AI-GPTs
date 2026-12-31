@@ -1,3 +1,5 @@
+- **LM CORE R266:** [เป้าหมายรายได้ท้องถิ่น 2542–2549](research/LM-HIST-REL-R266.md) · [machine packet](research/datasets/LM-HIST-REL-R266.json).
+
 - **R188:** [16 สายหลักสองชุดและ LMH PEACE R38 + ACCESS R32](research/integration/CROSS_PROJECT_INTEGRATION_R188.md) · [A 11](research/integration/core_research_round_r188.json) · [B 5](research/integration/special_research_round_r188.json).
 
 - **LM CORE R265:** [ฉบับรายได้รัฐบาลและตัวหาร GDP FY/CY](research/LM-HIST-REL-R265.md) · [machine packet](research/datasets/LM-HIST-REL-R265.json).

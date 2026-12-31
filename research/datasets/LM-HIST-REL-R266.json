@@ -1,0 +1,265 @@
+{
+  "packet": "LM-HIST-REL-R266",
+  "task": "CORE Love Money / historical Thai fiscal decentralization, central vs local powers and revenue denominator",
+  "research_owner": "Kanutsanan Pongpanna",
+  "input": "9bd5a1620cae096e421000dad2e85f09564fde66",
+  "access_date": "2026-12-31",
+  "local_date_ict": "2027-01-01",
+  "sources": [
+    {
+      "id": "GAZETTE2542",
+      "creator": "Royal Thai Government Gazette",
+      "url": "https://www.ratchakitcha.soc.go.th/DATA/PDF/2542/A/114/48.PDF#page=16",
+      "locator": "Vol116 issue114A 17 Nov BE2542 pp63–65 §§30–34; extracted official text; visual screenshot not accessible",
+      "rights": "Historical statutory facts and paraphrase only; no scan reproduction",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "FPO2566",
+      "creator": "Fiscal Policy Office, Ministry of Finance",
+      "url": "https://www.fpo.go.th/main/getattachment/Economic-report/Fiscal-Situation-Report/17893/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B9%8C%E0%B8%94%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B8%87-%E0%B8%9B%E0%B8%B5%E0%B8%87%E0%B8%9A%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%B2%E0%B8%93-2566-%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88-5-%E0%B8%81%E0%B8%B8%E0%B8%A1%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B9%8C-2566.pdf.aspx#page=141",
+      "locator": "February BE2566 issue5 printed139/PDF141, visually read target tables and notes1/2",
+      "rights": "Official factual values only; no source document reproduction",
+      "source_bytes_verified": false
+    }
+  ],
+  "statute": {
+    "version": "original BE2542 historical only",
+    "government_revenue_definition": "Text says government revenue, not explicitly net government revenue",
+    "target_by_year": {
+      "2544": 20,
+      "2549": 35
+    },
+    "transfer_years": 4,
+    "readiness_max_years": 10,
+    "review_max_years": 5,
+    "report_yearly": true,
+    "allocation_dimensions": [
+      "own revenue",
+      "staff",
+      "population",
+      "operating costs",
+      "service quality",
+      "needs"
+    ],
+    "allocation_fair": true,
+    "central_public_service_obligations": true
+  },
+  "table": {
+    "unit": "THB million",
+    "ratio_unit": "percent",
+    "scope": "FPO target table, BE2543 actual per footnote1; subsequent targets not actual cash; transfer budget centrally located included per footnote2",
+    "columns": [
+      "BE",
+      "local_total",
+      "own",
+      "central_collected_shared",
+      "plan_VAT",
+      "grant",
+      "net_government",
+      "printed_pct",
+      "centrally_located_transfer_budget_known"
+    ],
+    "rows": [
+      [
+        2543,
+        94721,
+        17404,
+        45096,
+        null,
+        32222,
+        749949,
+        12.63,
+        0
+      ],
+      [
+        2544,
+        159753,
+        17702,
+        55652,
+        12669,
+        73730,
+        772574,
+        20.68,
+        32339.6
+      ],
+      [
+        2545,
+        175850,
+        21084,
+        58144,
+        19349,
+        77273,
+        803651,
+        21.88,
+        27061.8
+      ],
+      [
+        2546,
+        184066,
+        22258,
+        60218,
+        35504,
+        66086,
+        829496,
+        22.19,
+        0
+      ],
+      [
+        2547,
+        241948,
+        24786,
+        82623,
+        43100,
+        91438,
+        1063600,
+        22.75,
+        0
+      ],
+      [
+        2548,
+        293750,
+        27019,
+        102520,
+        49000,
+        115211,
+        1250000,
+        23.5,
+        0
+      ],
+      [
+        2549,
+        327113,
+        29110,
+        110190,
+        61800,
+        126013,
+        1360000,
+        24.05,
+        0
+      ]
+    ],
+    "derived": [
+      {
+        "year": 2543,
+        "components_residual": -1,
+        "net_ratio": 12.630325528802626,
+        "own_ratio": 18.37396142354916,
+        "exclude_known_transfer_ratio": null,
+        "conditional_net_target_gap": null
+      },
+      {
+        "year": 2544,
+        "components_residual": 0,
+        "net_ratio": 20.678019192983456,
+        "own_ratio": 11.080856071560472,
+        "exclude_known_transfer_ratio": 16.49206419061475,
+        "conditional_net_target_gap": -5238.1999999999825
+      },
+      {
+        "year": 2545,
+        "components_residual": 0,
+        "net_ratio": 21.8813888118101,
+        "own_ratio": 11.989764003411999,
+        "exclude_known_transfer_ratio": 18.51403158833872,
+        "conditional_net_target_gap": null
+      },
+      {
+        "year": 2546,
+        "components_residual": 0,
+        "net_ratio": 22.19010097697879,
+        "own_ratio": 12.092401638542697,
+        "exclude_known_transfer_ratio": null,
+        "conditional_net_target_gap": null
+      },
+      {
+        "year": 2547,
+        "components_residual": 1,
+        "net_ratio": 22.748025573523883,
+        "own_ratio": 10.24435002562534,
+        "exclude_known_transfer_ratio": null,
+        "conditional_net_target_gap": null
+      },
+      {
+        "year": 2548,
+        "components_residual": 0,
+        "net_ratio": 23.5,
+        "own_ratio": 9.19795744680851,
+        "exclude_known_transfer_ratio": null,
+        "conditional_net_target_gap": null
+      },
+      {
+        "year": 2549,
+        "components_residual": 0,
+        "net_ratio": 24.052426470588234,
+        "own_ratio": 8.8990654605595,
+        "exclude_known_transfer_ratio": null,
+        "conditional_net_target_gap": 148886.99999999994
+      }
+    ],
+    "limits": {
+      "actual_local_receipts": null,
+      "law_denominator_equivalence": null,
+      "actual_legal_compliance": null,
+      "actual_peace_effect": null,
+      "current_law": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Retrieve Gazette amendment BE2549 and distinguish revised targets, budget vs realized transfers, and actual cash receipt; compare FPO table editions and denominator definitions.",
+      "next": "Retrieve Gazette amendment BE2549 and distinguish revised targets, budget vs realized transfers, and actual cash receipt; compare FPO table editions and denominator definitions."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Retrieve Gazette amendment BE2549 and distinguish revised targets, budget vs realized transfers, and actual cash receipt; compare FPO table editions and denominator definitions.",
+      "next": "Retrieve Gazette amendment BE2549 and distinguish revised targets, budget vs realized transfers, and actual cash receipt; compare FPO table editions and denominator definitions."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Retrieve Gazette amendment BE2549 and distinguish revised targets, budget vs realized transfers, and actual cash receipt; compare FPO table editions and denominator definitions.",
+      "next": "Retrieve Gazette amendment BE2549 and distinguish revised targets, budget vs realized transfers, and actual cash receipt; compare FPO table editions and denominator definitions."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Retrieve Gazette amendment BE2549 and distinguish revised targets, budget vs realized transfers, and actual cash receipt; compare FPO table editions and denominator definitions.",
+      "next": "Retrieve Gazette amendment BE2549 and distinguish revised targets, budget vs realized transfers, and actual cash receipt; compare FPO table editions and denominator definitions."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Retrieve Gazette amendment BE2549 and distinguish revised targets, budget vs realized transfers, and actual cash receipt; compare FPO table editions and denominator definitions.",
+      "next": "Retrieve Gazette amendment BE2549 and distinguish revised targets, budget vs realized transfers, and actual cash receipt; compare FPO table editions and denominator definitions."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Retrieve Gazette amendment BE2549 and distinguish revised targets, budget vs realized transfers, and actual cash receipt; compare FPO table editions and denominator definitions.",
+      "next": "Retrieve Gazette amendment BE2549 and distinguish revised targets, budget vs realized transfers, and actual cash receipt; compare FPO table editions and denominator definitions."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Retrieve Gazette amendment BE2549 and distinguish revised targets, budget vs realized transfers, and actual cash receipt; compare FPO table editions and denominator definitions.",
+      "next": "Retrieve Gazette amendment BE2549 and distinguish revised targets, budget vs realized transfers, and actual cash receipt; compare FPO table editions and denominator definitions."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Retrieve Gazette amendment BE2549 and distinguish revised targets, budget vs realized transfers, and actual cash receipt; compare FPO table editions and denominator definitions.",
+      "next": "Retrieve Gazette amendment BE2549 and distinguish revised targets, budget vs realized transfers, and actual cash receipt; compare FPO table editions and denominator definitions."
+    }
+  ],
+  "limits": [
+    "BE2543 VAT dash remains null; residual arithmetic excludes missing component, not assertion zero.",
+    "Transfer budget subtraction is hypothetical scope exclusion, not reported cash realization.",
+    "Historical statutory targets are not interchangeable with FPO net denominator or factual compliance.",
+    "LMH PEACE comparative principle only: actual authority, payment and peace effect unestablished."
+  ],
+  "next": "Retrieve Gazette amendment BE2549 and distinguish revised targets, budget vs realized transfers, and actual cash receipt; compare FPO table editions and denominator definitions."
+}
