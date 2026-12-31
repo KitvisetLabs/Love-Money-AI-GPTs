@@ -286,3 +286,5 @@ undefined
 - R213 — TM3620–3623; appraisals vs bank instructions, shared land area with 1/4 aroura textual discrepancy, no actual title or cash. Owner Kanutsanan Pongpanna.
 
 - R136 — [five priorities and eleven projects](integration/CROSS_PROJECT_INTEGRATION_R136.md), 41 exact artifacts, eight independent checks, AW2405 pass, pending Valentini locator correction. Owner Kanutsanan Pongpanna.
+
+- R214 — TM3624/3625/3627–3629; damaged property scope, conditional fishery concession/freight and interpreter receipt acknowledgment, no duplicate. Owner Kanutsanan Pongpanna.

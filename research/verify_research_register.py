@@ -5425,6 +5425,36 @@ def verify_r213():
     assert c["same_claimant_and_nominal_area"] and all(c[k] is None for k in ("actual_aggregate_price","actual_same_transaction","actual_title","actual_receipt","actual_rent","actual_fee")) and len(p["lane_status"])==8
     print("R213: land valuation stages, shrine docket, parallel property fraction discrepancy and title scope")
 
+
+def verify_r214():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    from fractions import Fraction as F
+    import hashlib
+    p=json.loads((DATA / "LM-HIST-REL-R214.json").read_text(encoding="utf-8")); m=p["model"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+bytes([0])+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); a=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and all(t in txt for t in a["tokens"])
+    a,b,c,d,e=(m[k] for k in ("plot","house","fish","freight","receipt"))
+    assert a["damaged"] and a["reported_copper_number"]==1500 and a["amount_unit_uncertain"] and a["actual_payment"] is None and a["actual_title"] is None
+    assert b["reported_width_cubits"]==3 and b["shared_well_referenced"] and all(b[k] is None for k in ("actual_length","actual_area","actual_well_share","actual_payment","actual_title"))
+    assert c["revised_offer_talents"]-c["earlier_concession_talents"]==c["conditional_difference_talents"]==c["reported_deduction_talents"]==3
+    u=c["stipulated_talent_drachmas"]; base=c["revised_offer_talents"]*u; extra=c["additional_minimum_talents"]*u+c["additional_remainder"]
+    assert F(extra,base)==F(c["conditional_additional_ratio"])==F(1,10) and base+extra==c["reported_minimum_total_talents"]*u+c["reported_total_remainder"]==c["conditional_minimum_total_drachmas"]==165000
+    assert c["conditional_difference_talents"]*u==c["conditional_previous_gap_drachmas"]==18000 and c["minimum_condition_depends_on_recovery"] and all(c[k] is None for k in ("actual_cash","actual_fishery_recovery","actual_guarantee_executed"))
+    v=d["negotiated_talents"]*d["stipulated_talent_drachmas"]; assert v-d["initial_offer_copper_drachmas"]==d["conditional_difference"]==2000 and F(v,d["initial_offer_copper_drachmas"])==F(d["conditional_ratio"])==F(3,2) and d["same_nominal_talent_repeated"] and all(d[k] is None for k in ("actual_paid","actual_freight_paid","actual_delivery"))
+    assert e["receipt_documentary_acknowledgment"] and e["reported_acknowledged_copper_talents"]==2 and e["repeated_total_same_amount"] and e["different_writer_at_request"] and e["reported_illiteracy_claim"] and e["actual_use_of_funds"] is None and e["actual_independent_settlement"] is None and m["actual_aggregate_money"] is None and len(p["lane_status"])==8
+    print("R214: conditional concession and freight, damaged property scope and receipt acknowledgment without duplication")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -5637,3 +5667,4 @@ if __name__=="__main__":
     verify_r211()
     verify_r212()
     verify_r213()
+    verify_r214()

@@ -26,7 +26,11 @@
 
 [69 curated research records / 20 preserved releases](datasets/chatgpt-context-summary/research_directions_v20_manifest.json). No raw transcript or full-account scope.
 
-## Latest historical-finance research R213
+## Latest historical-finance research R214
+
+[สัมปทานและการรับเงิน / concession and receipt scope](research/LM-HIST-REL-R214.md) · [machine evidence](research/datasets/LM-HIST-REL-R214.json). Conditional terms and documentary acknowledgment, not independently verified cash use or title.
+
+## Historical-finance research R213
 
 [ขั้นประเมินและสิทธิที่ดิน / sacred site and land appraisal](research/LM-HIST-REL-R213.md) · [machine evidence](research/datasets/LM-HIST-REL-R213.json). Parallel reading and nominal valuation are not paid purchase or title.
 

@@ -1,0 +1,12 @@
+# R214 — damaged land scope, fishery concession, proposed freight and documentary receipt
+
+Research-owner: Kanutsanan Pongpanna | 2026-12-31 ICT
+
+**สรุปไทย:** แยกสิทธิที่ดินและทรัพย์ส่วนกลางจากกรรมสิทธิ์จริง เปรียบเทียบราคาเสนอและเงื่อนไขทำประโยชน์ในสัมปทานประมงกับค่าขนส่งเกษตร รวมถึงหลักฐานรับเงินที่มีผู้เขียนแทน โดยไม่ถือว่าทุกตัวเลขคือการจ่ายจริง
+
+- [UPZ 2 222 / TM3624](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3624.xml) damaged offer for bare land, copper number1500 retained with lost surrounding unit/terms. [UPZ 2 223 a / TM3625](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3625.xml) year40 Pauni25 width3 cubits, boundaries and shared well, copper exchange20 talents; length, actual area, well share, title and paid amount unknown.
+- [UPZ 2 225 / TM3627](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3627.xml) year2 Phaophi25, fishery quarter concession22 talents versus supplied later offer25 with conditions depending on recovery of fishing after disturbance. Difference3 talents, matching separate criticized deduction nominal3; no actual recovery/payment. Required additional tenth2 talents3000 and minimum27 talents3000: under stipulated6000 drachmas/talent, 150000×1/10=15000=2 talents3000, total165000. Docket repeats25, not second payment. Earlier vs later may differ terms, no actual guarantee.
+- [UPZ 2 226 / TM3628](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3628.xml) agricultural freight negotiations report initial4000 copper drachmas and proposed1 talent, repeated in direction. Conditional6000/talent, difference2000 and ratio3/2, not observed price paid, actual delivery, or service quantity.
+- [UPZ 2 227 / TM3629](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3629.xml) year36 Epeiph27 interpreter explicitly acknowledges2 copper talents from banker; printed total repeats2, not4. Separate writer signed/wrote at recipient's request because recipient reported not knowing letters. This is actual documentary acknowledgment, not independently verified subsequent use of funds or two transactions.
+
+DDbDP primary TEI CC BY3.0; precise revision and edition metadata. [Machine packet](datasets/LM-HIST-REL-R214.json), reproduce `python research/verify_research_register.py`. Abhidhamma as epistemic lens only. Next find actual linked receipts, independent custody, and terms, not modern financial authority.
