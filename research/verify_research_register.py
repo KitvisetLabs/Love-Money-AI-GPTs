@@ -5259,6 +5259,32 @@ def verify_r207():
     assert F(m["bank_rows"][3]["conditional_base"],m["bank_rows"][0]["conditional_base"])==F(c["conditional_base_ratio"])==F(1,2) and c["earlier_bare_plot_later_house"] and c["actual_same_property"] is None and c["actual_resale_profit"] is None and m["aggregate_duty"] is None and len(p["lane_status"])==8
     print("R207: role/date dual year labels, repeated area and candidate property identity controls")
 
+
+def verify_r208():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    from fractions import Fraction as F
+    import hashlib
+    p=json.loads((DATA / "LM-HIST-REL-R208.json").read_text(encoding="utf-8")); m=p["model"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+bytes([0])+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); a=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and all(t in txt for t in a["tokens"])
+    a,b,c,d=(m[k] for k in ("petition","seed","claim","bank"))
+    assert 1-F(a["reported_claim_fraction"])==F(a["conditional_unclaimed_fraction"])==F(1,3) and a["group_supplied_parallel"] and a["actual_entitlement"] is None and a["actual_collected_amount"] is None
+    assert b["sesame_area_aroura"]==20 and b["demotic_omitted"] and b["seed_mass"] is None and b["actual_delivery"] is None
+    assert c["allegation_only"] and c["reported_value_copper_talents"]==10 and c["actual_loss"] is None and c["actual_payment"] is None
+    assert F(d["reported_duty"],d["reported_copper_base"])==F(d["conditional_ratio"])==F(1,10) and d["base_occurrences"]==d["duty_occurrences"]==2 and d["actual_paid_amount"] is None and d["actual_title"] is None and m["aggregate_money"] is None and len(p["lane_status"])==8
+    print("R208: customary claim, seed-area oath, property-loss allegation and nonduplicated bank docket")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -5465,3 +5491,4 @@ if __name__=="__main__":
     verify_r205()
     verify_r206()
     verify_r207()
+    verify_r208()

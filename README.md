@@ -14,7 +14,11 @@
 
 [69 curated research records / 20 preserved releases](datasets/chatgpt-context-summary/research_directions_v20_manifest.json). No raw transcript or full-account scope.
 
-## Latest historical-finance research R207
+## Latest historical-finance research R208
+
+[Customary claims, seed oath and settlement docket](research/LM-HIST-REL-R208.md) · [machine evidence](research/datasets/LM-HIST-REL-R208.json). Separate claim, allocation, physical area and monetary evidence.
+
+## Historical-finance research R207
 
 [Dual regnal dates and role-specific property evidence](research/LM-HIST-REL-R207.md) · [machine evidence](research/datasets/LM-HIST-REL-R207.json). Nominal levies do not prove payment or parcel identity.
 
