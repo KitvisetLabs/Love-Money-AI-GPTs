@@ -324,3 +324,5 @@ undefined
 - R145 — [five priorities, grass flour lineage, eleven projects](integration/CROSS_PROJECT_INTEGRATION_R145.md), 41 exact artifacts, ten independent checks, AW2540 pass, Kenya native access status and provenance. Owner Kanutsanan Pongpanna.
 
 - R223 — TM3683/3684/3685/3686/3689 separate property, grain pledge, irrigation loss and sacred flock claims. Owner Kanutsanan Pongpanna.
+
+- R146 — [five priorities, source attribution, eleven projects](integration/CROSS_PROJECT_INTEGRATION_R146.md), 42 exact artifacts, eleven independent checks, actual AW2555 pass, SCM3 separate commit preserved. Owner Kanutsanan Pongpanna.
