@@ -1,0 +1,117 @@
+{
+  "round": "R167",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R167:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "0ff51a615102a8571b75ecf8188582f30f774326",
+          "path": "benchmarks/results/scm-gate002-margin-key-digest-2026-12-31.json",
+          "blob": "f5abb883bda04141f3dd16ab5a6d36b92199347d"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "0ff51a615102a8571b75ecf8188582f30f774326",
+          "path": "docs/SCM_GATE002_MARGIN_KEY_DIGEST_2026-12-31.md",
+          "blob": "fc22afa6edc9c6c032169d87e103719f2282bbb1"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "51127c430b011430d624066f840d7bd55635e340",
+          "path": "research_tracks/QGR-008_G_PHASE77_SCM2_TOY_CONDITIONAL_RANGE_THRESHOLD_2026-12-31.md",
+          "blob": "b917ca7316e94c3cb8d13d4c1eeac7958bde70c9"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "51127c430b011430d624066f840d7bd55635e340",
+          "path": "research_tracks/QGR-008_G_PHASE77_SCM2_TOY_CONDITIONAL_RANGE_THRESHOLD_2026-12-31.json",
+          "blob": "b38d4ebb5cc4c38da01c5150e9f407cfe1e07d75"
+        }
+      ],
+      "delta": "800 canonical rational controls64 accepted736 held; 96 additional source+key digests held, exact source. QGR toy interval10/6–25/6 six thresholds, one gt/three unresolved/two le.",
+      "next": "Separate explicit missing evidence and exact boundary scopes.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R167:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "53af14b7a774f0a7bc6b4197c1246f18ce79bdac",
+          "path": "docs/aw_g03gm_rice_shallow_groundwater_water_saving_bound.json",
+          "blob": "319493e78305b7cb06fd5b074c56203f98916722"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "53af14b7a774f0a7bc6b4197c1246f18ce79bdac",
+          "path": "docs/aw_g03gn_pangola_regrowth_total_n_response_bound.json",
+          "blob": "a82d396d90da089bb5ffda991bbd6b6d95ef2020"
+        }
+      ],
+      "delta": "Rice combined 6–14% reduction, cross-bound 57.6–215.04 m³/rai not paired; Pangola DM marginal1175/64=18.359375 kg/kg N, no water.",
+      "next": "Matched actual water service and cost.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R167:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "b5261129cc40a0359426fed5ed29f24fc26facf8",
+          "path": "research/operations/PG_R167_AIR_N_TRACER_POOL_SCOPE_2026-12-31.md",
+          "blob": "610f5ffec10199483750ee117c0ff26676c07c45"
+        }
+      ],
+      "delta": "Azolla tracer longer microbial persistence in source; synthetic plant25/35 and microbes40/10 separate pools, not measured air N.",
+      "next": "Mass provenance and safety constraints.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R167:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "b5261129cc40a0359426fed5ed29f24fc26facf8",
+          "path": "research/operations/PG_R167_FUEL_LAND_USE_CHANGE_SCOPE_2026-12-31.md",
+          "blob": "88bc1d156f4321e069f735fae6e1fbba91811fd8"
+        }
+      ],
+      "delta": "Japan rice straw ethanol historic LCA scenarios remaining CO2 index41/58/103.5; costs102/134/151 Yen/L, land-use boundary not gasoline/diesel.",
+      "next": "High level LCA boundaries, no hazardous process.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R167:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "b5261129cc40a0359426fed5ed29f24fc26facf8",
+          "path": "research/operations/PG_R167_FOOD_FONIO_AMYLOSE_SWELLING_KENYA_SCOPE_2026-12-31.md",
+          "blob": "e64a85147a8f2035a9a5d9a997274c57aa431e69"
+        }
+      ],
+      "delta": "Acha/iburu grain amylose equal28%, swelling7.3/7.8 conditional .5 difference, not Pangola food; Kenya held.",
+      "next": "Direct species/part and safety evidence, no consumption.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}

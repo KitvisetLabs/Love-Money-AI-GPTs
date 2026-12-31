@@ -1,0 +1,16 @@
+import json,pathlib,re
+root=pathlib.Path(__file__).parent
+d=json.loads((root/'cross_project_integration_r167.json').read_text()); A=json.loads((root/'core_research_round_r167.json').read_text()); B=json.loads((root/'special_research_round_r167.json').read_text())
+assert d['round']=='R167' and A==d['core_queue'] and B==d['special_queue'] and len(A['tracks'])==11 and len(B['tracks'])==5 and A['all_primary'] and B['all_primary']
+assert len(d['pins'])==48 and len({x['repo'] for x in d['pins']})==11 and all(x['owner_trailer_verified'] and re.fullmatch('[0-9a-f]{40}',x['sha']) and re.fullmatch('[0-9a-f]{40}',x['blob']) for x in d['pins'])
+def keys(q): return {(p['repo'],p['path'],p['blob']) for x in q['tracks'] for p in x['source_pins']}
+assert not (keys(A)&keys(B)) and all(x['accepted_endpoint'] is None for x in A['tracks']+B['tracks'])
+assert len(d['independent_arithmetic'])==12 and all(x['actual']==x['expected'] for x in d['independent_arithmetic'])
+s=d['scm']; r=s['actual_host']['rows']; assert len(r)==800 and sum(x['result']=='accepted' for x in r)==64 and s['objective']['independentMeasurementCount']==0 and not s['actual_host']['actual_sensing'] and not s['actual_host']['actual_communication']
+assert s['additional_counter_skew']['independent']['observations']==5440 and s['historical_extra_target_record']['pin']['blob']=='7b6766ddf36e3634f045858b7f1e2fd12f4c3046'
+assert d['navigation']['actual_ci_tests']==2930 and d['navigation']['packets']==981 and [x['partition'] for x in d['water']['packets']]==['original_machine']*4+['special_applied_agriculture']*2 and all(x['accepted'] is None for x in d['water']['packets'])
+assert d['model']['observed']['models']==364 and not d['model']['authorization'] and d['dataset']['screened']==74 and d['dataset']['prior_release_blobs_preserved']==25 and not d['dataset']['raw_publication']
+p=d['lmh_peace_finance'];assert p['actual'] is None and p['empirical_peace_effect'] is None and p['synthetic_outcomes']['actual_approval'] is None and p['recipient_access']['actual_finance'] is None and p['recipient_access']['actual_peace_effect'] is None and len(A['tracks'][-1]['sublanes'])==3
+assert d['original_uq_host']['accepted']==525 and not d['original_uq_host']['comparison_validated']
+assert len(d['review'])==4 and all(x['unmerged'] for x in d['review']) and d['owner_site_designation']['latitude']==15.6882795 and d['owner_site_designation']['longitude']==102.9898702 and d['owner_site_designation']['build_permission'] is None
+print('R167 A/B independent, finite identity controls, historic UN Peacebuilding Fund source and interval group mix; no empirical claim')
