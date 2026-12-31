@@ -173,3 +173,5 @@ The owner confirmed publication of screened research summaries only. [16 new rec
 ## v20 screened supplement (2026-12-31)
 
 69 combined records across 20 releases, 19 prior releases byte-pinned. [Manifest](research_directions_v20_manifest.json), [abstract institutional capital-source matching direction](research_directions_v20.jsonl), [verification](verify_research_directions_v20.py). One complete owner message; truncated neighboring context and commercial details excluded. Not an account export, financial service or training authorization.
+
+- R128 coverage-only pass: [audit](coverage-audit-r128.json), three new queries, one direct owner message overlapping existing saline-water concept. 69 records across 20 prior unchanged releases. No raw publication or complete account export.
