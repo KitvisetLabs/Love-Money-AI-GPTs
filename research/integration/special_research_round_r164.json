@@ -1,0 +1,117 @@
+{
+  "round": "R164",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R164:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "4578682efdb058360de8a0c27c8407589ed311c2",
+          "path": "benchmarks/results/scm-gate002-margin-type-scope-2026-12-31.json",
+          "blob": "d1d00738af0abe3d417732feca90c68091963d16"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "4578682efdb058360de8a0c27c8407589ed311c2",
+          "path": "docs/SCM_GATE002_MARGIN_TYPE_SCOPE_2026-12-31.md",
+          "blob": "f364e4a874cf5eacf55df5e590e022d439bd1632"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "788601a667daec974a4d55d4eab6a23fd217918e",
+          "path": "research_tracks/QGR-008_G_PHASE74_SCM2_TOY_COVERAGE_DENOMINATOR_SCOPE_2026-12-31.md",
+          "blob": "3667777de32a00d27e866f17ae0b246a0fd81724"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "788601a667daec974a4d55d4eab6a23fd217918e",
+          "path": "research_tracks/QGR-008_G_PHASE74_SCM2_TOY_COVERAGE_DENOMINATOR_SCOPE_2026-12-31.json",
+          "blob": "9d5833c433e70df0140f32ba4373da0af5d18fdf"
+        }
+      ],
+      "delta": "512 synthetic typed exact named rational controls64 accepted448 held; numeric/boolean/null type vs missing/extra components. 96 frozen source pairs and SHA pins exact. QGR denominator drop unknown rejected,2/8 toy pass.",
+      "next": "Separate explicit missing evidence and exact boundary scopes.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R164:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "8908302e96dc2af213a973af99d604795c38a73c",
+          "path": "docs/aw_g03gg_rice_stubble_awd_water_productivity_aggregation.json",
+          "blob": "f5624c558163ea748b9fe13c09014f19a5819afd"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "8908302e96dc2af213a973af99d604795c38a73c",
+          "path": "docs/aw_g03gh_pangola_irrigated_forage_species_scope.json",
+          "blob": "ca67e5c72ef8a69cb4df4b2c57ca56971f631351"
+        }
+      ],
+      "delta": "Rice total water −47.98/42.82%, ratio means differs from reported productivity; Pangola historical irrigated 18907lb/acre/y≈3390.709kg/rai/y not water productivity.",
+      "next": "Matched actual water service and cost.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R164:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "2a94fa535e84b38a906820a3f84413b6facc2b53",
+          "path": "research/operations/PG_R164_AIR_N_RELATIVE_YIELD_SCOPE_2026-12-31.md",
+          "blob": "e7b08d82a9882526b72d7743909aeef5df27c87c"
+        }
+      ],
+      "delta": "Azolla/Lemna relative yields1.41/.32 sum1.73; hypothetical .8+.8=1.6, no air N provenance.",
+      "next": "Mass provenance and safety constraints.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R164:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "2a94fa535e84b38a906820a3f84413b6facc2b53",
+          "path": "research/operations/PG_R164_FUEL_CUBA_LCA_SCORE_SCOPE_2026-12-31.md",
+          "blob": "f5dff18d1baafabde550adb22ad310d3d316f5aa"
+        }
+      ],
+      "delta": "Cuba LCA ReCiPe score difference2122090 vs printed2119390 residual2700; no actual liquid fuel economics or product LCA.",
+      "next": "High level LCA boundaries, no hazardous process.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R164:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "2a94fa535e84b38a906820a3f84413b6facc2b53",
+          "path": "research/operations/PG_R164_FOOD_FONIO_THERMAL_IDENTITY_KENYA_SCOPE_2026-12-31.md",
+          "blob": "680624f14a734ad9ed03990e56da22619797c487"
+        }
+      ],
+      "delta": "White fonio isolated starch thermal enthalpy7.1+6.6+1.3=15J/g, not mass conversion or Pangola; Kenya source held.",
+      "next": "Direct species/part and safety evidence, no consumption.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}
