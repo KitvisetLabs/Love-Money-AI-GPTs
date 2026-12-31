@@ -1,0 +1,25 @@
+import json,pathlib,re
+root=pathlib.Path(__file__).parent
+d=json.loads((root/'cross_project_integration_r188.json').read_text()); A=json.loads((root/'core_research_round_r188.json').read_text()); B=json.loads((root/'special_research_round_r188.json').read_text())
+assert d['round']=='R188' and A==d['core_queue'] and B==d['special_queue'] and len(A['tracks'])==11 and len(B['tracks'])==5 and A['all_primary'] and B['all_primary']
+assert len(d['pins'])==66 and len({x['repo'] for x in d['pins']})==11 and all(x['owner_trailer_verified'] and re.fullmatch('[0-9a-f]{40}',x['sha']) and re.fullmatch('[0-9a-f]{40}',x['blob']) for x in d['pins'])
+def keys(q): return {(p['repo'],p['path'],p['blob']) for x in q['tracks'] for p in x['source_pins']}
+assert not (keys(A)&keys(B)) and all(x['accepted_endpoint'] is None for x in A['tracks']+B['tracks'])
+assert len(d['independent_arithmetic'])==12 and all(x['actual']==x['expected'] for x in d['independent_arithmetic'])
+s=d['scm']; r=s['actual_host']['rows']; assert len(r)==608 and sum(x['result']=='accepted' for x in r)==64 and s['objective']['independentMeasurementCount']==0 and not s['actual_host']['actual_sensing'] and not s['actual_host']['actual_communication']
+assert s['additional_counter_skew']['independent']['observations']==5440 and s['historical_extra_target_record']['pin']['blob']=='7b6766ddf36e3634f045858b7f1e2fd12f4c3046'
+assert d['navigation']['actual_ci_tests']==3308 and d['navigation']['packets']==1107 and [x['partition'] for x in d['water']['packets']]==['original_machine']*4+['special_applied_agriculture']*2 and all(x['accepted'] is None for x in d['water']['packets'])
+assert d['model']['observed']['models']==364 and not d['model']['authorization'] and d['dataset']['screened']==74 and d['dataset']['prior_release_blobs_preserved']==25 and not d['dataset']['raw_publication']
+p=d['lmh_peace_finance'];assert p['actual'] is None and p['empirical_peace_effect'] is None and p['synthetic_outcomes']['actual_approval'] is None and p['recipient_access']['actual_finance'] is None and p['recipient_access']['actual_peace_effect'] is None and len(A['tracks'][-1]['sublanes'])==3
+assert d['original_uq_host']['accepted']==525 and not d['original_uq_host']['comparison_validated']
+assert len(d['review'])==4 and all(x['unmerged'] for x in d['review']) and d['owner_site_designation']['latitude']==15.6882795 and d['owner_site_designation']['longitude']==102.9898702 and d['owner_site_designation']['build_permission'] is None
+assert d['kit_initial_failed_r173']['job']==164083589535 and d['kit_initial_failed_r173']['corrected_job']==164084180893 and d['kit_initial_failed_r173']['provenance']['blob']=='cc20d524d967cba59e4cadb687c6b1f519fe26e4'
+assert d['r180_lkl_inflection_correction']['failed_run']==53005007965 and d['r180_lkl_inflection_correction']['corrected']['blob']=='b371144568ae55fe6c50a9d5d0a5fd834ecd09cf'
+assert d['r181_lmh_helper_correction']['failed_job']==164123878896 and d['r181_lmh_helper_correction']['corrected']['blob']=='d5554e78981603c590dccb216ce56b2e6b407ad7'
+assert d['scm']['prior_R180_full_scope']['rows']==1056
+assert d['scm']['prior_R187_focused_scope']['rows']==1056 and d['scm']['prior_R187_focused_scope']['pin']['blob']=='346ce4894e0eb19275cad2a7b222346d4414187b'
+assert d['r188_okamoto_rights_correction']['license']=='CC BY-NC-ND 4.0' and d['r188_okamoto_rights_correction']['old']['blob']=='84d649c81a4f4edba73fd6e55a550f51ed7cb4ca'
+assert d['concurrent_preserved_r186']['pin']['blob']=='dbf491d486318d706646231475745eb687c34694'
+assert d['r184_lmh_filename_correction']['failed_job']==164139098317 and d['r184_lmh_filename_correction']['old_code']['blob']==d['r184_lmh_filename_correction']['corrected_code']['blob']=='861d2c655bfb516be6b11e3a9c367ffc32879240' and d['r184_lmh_filename_correction']['old_test']['blob']=='80701dfc7d5ab4a9b44f6ad4fffa79d43502ac14' and d['r184_lmh_filename_correction']['corrected_test']['blob']=='2a7e065edf253807c2ad994965e72731aa30800f'
+assert d['r169_public_poi_correction']['source_ledger_preserved'] and d['r169_public_poi_correction']['failed_runs']==[52988897121,52988936662]
+print('R188 A/B independent, finite identity controls, FPO editions and GDP, focused count lineage, independent conflict review and corrections; no empirical claim')

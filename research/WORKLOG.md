@@ -482,3 +482,5 @@ undefined
 - R187: [independent A11/B5 and LMH PEACE R37 + ACCESS R31](integration/CROSS_PROJECT_INTEGRATION_R187.md). Research-owner: Kanutsanan Pongpanna.
 
 - LM CORE R265: [FPO edition revisions and FY/CY GDP](LM-HIST-REL-R265.md), visual source, denominator distinctions. Research-owner: Kanutsanan Pongpanna.
+
+- R188: [independent A11/B5 and LMH PEACE R38 + ACCESS R32](integration/CROSS_PROJECT_INTEGRATION_R188.md). Research-owner: Kanutsanan Pongpanna.
