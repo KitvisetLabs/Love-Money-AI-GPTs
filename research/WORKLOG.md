@@ -514,3 +514,5 @@ undefined
 - R195: [independent A11/B5 and LMH PEACE R45 + ACCESS R39](integration/CROSS_PROJECT_INTEGRATION_R195.md). Research-owner: Kanutsanan Pongpanna.
 
 - [R273 preliminary versus forecast local revenue](LM-HIST-REL-R273.md): source vintage, composition and fiscal denominator.
+
+- R196: [independent A11/B5 and LMH PEACE R46 + ACCESS R40](integration/CROSS_PROJECT_INTEGRATION_R196.md). Research-owner: Kanutsanan Pongpanna.

@@ -1,0 +1,117 @@
+{
+  "round": "R196",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R196:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "e12beb686ce6825a0fb45683f00a6d6618d7ca04",
+          "path": "benchmarks/results/scm-gate002-group-count-anchor-lineage-scope-2026-12-31.json",
+          "blob": "b68d615f98a7594f87b7654960e1927fe7e24574"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "e12beb686ce6825a0fb45683f00a6d6618d7ca04",
+          "path": "docs/SCM_GATE002_GROUP_COUNT_ANCHOR_LINEAGE_SCOPE_2026-12-31.md",
+          "blob": "f48b51f1451ab2ec77107cc78821874b879d2cb6"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "5dfdce28ad3c0a3c769ed0626cbb4d66b21c2744",
+          "path": "research_tracks/QGR-008_G_PHASE106_SCM2_TOY_PAYLOAD_STRUCTURE_2026-12-31.md",
+          "blob": "76ac6971f2b10c0fad231b8e9e3aa120f9803bea"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "5dfdce28ad3c0a3c769ed0626cbb4d66b21c2744",
+          "path": "research_tracks/QGR-008_G_PHASE106_SCM2_TOY_PAYLOAD_STRUCTURE_2026-12-31.json",
+          "blob": "3eb7c97de631ca1cef58eb29401396e226a2aec8"
+        }
+      ],
+      "delta": "608 focused controls64 accepted544 held, independent new anchor-lineage scope64 and all96 margin rows; focus excludes older categories, prior R195 focused1056 retained separately from R187/R180; QGR payload value/unit toy2/7, no actual sensing.",
+      "next": "Next independent anchor ancestry, preserve focused histories.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R196:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "7b63e227c8204deecd984a6c5313e92cc9ce30de",
+          "path": "docs/aw_g03is_zeng_rice_control_saving_scope.json",
+          "blob": "64591ebdfdd5aef39fa5da1bb822f3412a450081"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "7b63e227c8204deecd984a6c5313e92cc9ce30de",
+          "path": "docs/aw_g03it_ladeira_irrigation_fertilizer_interaction.json",
+          "blob": "cba3598839c55e126a908814cf3fee9b8c62ceb7"
+        }
+      ],
+      "delta": "Zeng Taiwan dry irrigation saving2.9–6.5%, wet8.8–19.3%; synthetic1000L saves29–65/88–193L not AWG or grain-equivalent. Ladeira aggregate three species dry yields control5.4/irrig6.7/fert7.1/both9.9t/ha, interaction1.5 not Pangola-only.",
+      "next": "Matched meter and crop yield/qualified water.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R196:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "b85aa925c0f09ddc188f739bc1f86b8f4a94599c",
+          "path": "research/operations/PG_R196_AIR_N_PLANT_SOIL_SOURCE_PARTITION_2027-01-01.md",
+          "blob": "6760324e93116874edb178e640a33cccd8893293"
+        }
+      ],
+      "delta": "Bei2013 plant including weeds49% soil51%, conditional heterotrophic sources .3333/.4975 under distinct ratio denominator; rice-only unknown.",
+      "next": "Independent primary matched rice-specific tracer and actual nitrogen fertilizer denominator.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R196:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "b85aa925c0f09ddc188f739bc1f86b8f4a94599c",
+          "path": "research/operations/PG_R196_FUEL_NATIONAL_PROJECTION_DENOMINATOR_2027-01-01.md",
+          "blob": "6eb7b31ce4c93160e0cd186b988e02e824ec7d05"
+        }
+      ],
+      "delta": "Hassan2021 CC BY4 published copy; projected avoided system oil1.1334/1.2875 vs coal1.0902/1.2985kgCO2e per projected L includes electricity co-product .502/.621kWh/L, not product carbon intensity or delivered fuel.",
+      "next": "Independent finished fuel LCA exact allocation boundary.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R196:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "b85aa925c0f09ddc188f739bc1f86b8f4a94599c",
+          "path": "research/operations/PG_R196_FOOD_EXTRACTABLE_CARBOHYDRATE_IDENTITY_2027-01-01.md",
+          "blob": "2972947019e48f60d10cf3ef8c8420029b3d0687"
+        }
+      ],
+      "delta": "Ford/Williams1973 named Pangola combined extractable carbohydrate9 vs Setaria7.2%, ratio1.25 not isolated starch; Hunter1970 original table held, Kenya native IR/OPAC and approval/cert unverified.",
+      "next": "Authenticated isolated starch table and qualified food science, Kenya source.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}
