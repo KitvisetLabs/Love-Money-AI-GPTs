@@ -34,7 +34,11 @@
 
 [69 curated research records / 20 preserved releases](datasets/chatgpt-context-summary/research_directions_v20_manifest.json). No raw transcript or full-account scope.
 
-## Latest historical-finance research R221
+## Latest historical-finance research R222
+
+- [R222 disputed rent and property claim scope](research/LM-HIST-REL-R222.md): 36 vs30 alleged rent, false advance6, separate property claims not collected.
+
+## Historical-finance research R221
 
 - [R221 land register copy chain and oil concession claims](research/LM-HIST-REL-R221.md): repeated area24 vs distinct date, fractions34 3/32, separate claimed15/10 not paid.
 

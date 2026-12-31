@@ -5660,6 +5660,34 @@ def verify_r221():
     assert f["separate_claims_same_lessee"] and f["actual_aggregate_paid"] is None and f["actual_linked_claims"] is None and len(f["unavailable_pinned_tm"])==11 and f["absence_not_established"] and len(p["lane_status"])==8
     print("R221: copy chain repeated area, erased numeral, separate oil claims")
 
+def verify_r222():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    from fractions import Fraction as F
+    import hashlib
+    p=json.loads((DATA / "LM-HIST-REL-R222.json").read_text(encoding="utf-8")); m=p["model"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+bytes([0])+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); a=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and all(t in txt for t in a["tokens"])
+    a,b,c,d,e=(m[k] for k in ("concession_custom","lease_complaint","property_claim700","property_claim_fraction","cross_scope"))
+    assert a["receipt_endorsement_Tybi_day"]-a["order_Tybi_day"]==a["conditional_day_gap"]==2 and a["beer_and_natron_concession"] and a["actual_tax_amount"] is None and a["actual_execution"] is None
+    x=b["alleged_agreed_wheat_artabas"]; y=b["alleged_recorded_artabas"]; n=b["land_arouras"]
+    assert x-y==b["conditional_rent_gap"]==6 and F(x,n)==b["conditional_agreed_per_aroura"]==6 and F(y,n)==b["conditional_recorded_per_aroura"]==5 and F(x-y,x)==F(b["conditional_gap_pct"])==F(1,6)
+    assert b["alleged_false_advance_artabas"]==6 and all(b[k] is None for k in ("actual_advance","actual_paid_rent","actual_wrongdoing"))
+    assert c["copper_drachmas_label"]==700 and c["listed_doors"]==2 and c["other_objects_unpriced"]
+    assert d["garment_talent"]*d["stipulated_drachmas_per_talent"]+d["garment_drachmas_remainder"]==d["conditional_first_garment_value"]==10000 and d["conditional_first_garment_value"]+d["second_garment_value"]+d["vessel_content_cash"]==d["conditional_claim_value_total"]==15600 and d["edited_currency_labels"]
+    assert all(x[k] is None for x in (c,d) for k in ("actual_cash_loss","actual_recovery")) and e["same_date_different_claimants"] and e["conditional_no_join"] and e["actual_shared_incident_scope"] is None and e["actual_aggregate_claims"] is None and e["not_absence"] and len(p["lane_status"])==8
+    print("R222: concession order, disputed lease and distinct property claim valuations")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -5880,3 +5908,4 @@ if __name__=="__main__":
     verify_r219()
     verify_r220()
     verify_r221()
+    verify_r222()

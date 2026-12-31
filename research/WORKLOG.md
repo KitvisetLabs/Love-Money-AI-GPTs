@@ -318,3 +318,5 @@ undefined
 - R221 — TM3660/3666/3667/3674/3675 erased label, land register copy chains and separate oil concession claims. Owner Kanutsanan Pongpanna.
 
 - R144 — [five priorities, grass flour literature, eleven projects](integration/CROSS_PROJECT_INTEGRATION_R144.md), 41 exact artifacts, ten checks, actual AW2525 pass, Kenya follow-up and 2026 source. Owner Kanutsanan Pongpanna.
+
+- R222 — TM3676/3678/3681/3682 concession custom, disputed lease, distinct property claims. Owner Kanutsanan Pongpanna.

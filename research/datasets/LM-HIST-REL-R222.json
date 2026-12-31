@@ -1,0 +1,234 @@
+{
+  "packet": "LM-HIST-REL-R222",
+  "input": "28df3dd3e5d7d47946c27d579f43c9864cb959b7",
+  "sources": [
+    {
+      "id": "concession_custom",
+      "tm": 3676,
+      "creator": "DDbDP contributors; P.Tebt. 1 40 edition metadata",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3676.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3676.xml",
+      "blob": "ef93707b212a51f224ff2447fd966a53d5af6b7d",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3676"
+    },
+    {
+      "id": "lease_complaint",
+      "tm": 3678,
+      "creator": "DDbDP contributors; P.Tebt. 1 42 edition metadata",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3678.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3678.xml",
+      "blob": "a4ede5de512cf5538616650f6ce74172e6a995fe",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3678"
+    },
+    {
+      "id": "property_claim700",
+      "tm": 3681,
+      "creator": "DDbDP contributors; P.Tebt. 1 45 edition metadata",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3681.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3681.xml",
+      "blob": "d0a5a50093c788f5c212a85928bcf52c5f230099",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3681"
+    },
+    {
+      "id": "property_claim_fraction",
+      "tm": 3682,
+      "creator": "DDbDP contributors; P.Tebt. 1 46 edition metadata",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3682.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3682.xml",
+      "blob": "4c16afa1e82acb0adbd47497a8ad16fe0706d404",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3682"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "concession_custom",
+      "tokens": [
+        "τὴν ζυτηρὰν",
+        "καὶ νιτρικὴν",
+        "<num value=\"53\">νγ</num> Τῦβι <num value=\"15\">ιε</num>",
+        "<num value=\"53\">νγ</num> Τῦβι <num value=\"13\">ιγ</num>",
+        "Pylon 5 (2024) 9 §25"
+      ]
+    },
+    {
+      "source": "lease_complaint",
+      "tokens": [
+        "<num value=\"6\">ϛ</num> ἐκφορίου",
+        "<num value=\"36\">λϛ</num>",
+        "<num value=\"30\">λ</num>",
+        "ἐν προδόματι <expan><ex>ἀρτάβας</ex></expan> <num value=\"6\">ϛ</num>",
+        "ἱερέως"
+      ]
+    },
+    {
+      "source": "property_claim700",
+      "tokens": [
+        "<num value=\"8\">η</num>",
+        "τοῦ Μεσορὴ τοῦ <num value=\"4\">δ</num>",
+        "<num value=\"2\">β</num>",
+        "<num value=\"700\">ψ</num>"
+      ]
+    },
+    {
+      "source": "property_claim_fraction",
+      "tokens": [
+        "<num value=\"8\">η</num> τοῦ",
+        "Μεσορὴ τοῦ <num value=\"4\">δ</num>",
+        "<num value=\"1\">α</num>  <num value=\"4000\">Δ</num>",
+        "<num value=\"1600\">Αχ</num>",
+        "PN T.M. Hickey"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "concession_custom",
+      "id": "P.Tebt. 1 40",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "lease_complaint",
+      "id": "P.Tebt. 1 42",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "property_claim700",
+      "id": "P.Tebt. 1 45",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "property_claim_fraction",
+      "id": "P.Tebt. 1 46",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "concession_custom": {
+      "year": 53,
+      "order_Tybi_day": 13,
+      "receipt_endorsement_Tybi_day": 15,
+      "conditional_day_gap": 2,
+      "beer_and_natron_concession": true,
+      "request_customs_followed": true,
+      "actual_tax_amount": null,
+      "actual_execution": null
+    },
+    "lease_complaint": {
+      "reported_claimant_roles": [
+        "priest",
+        "royal cultivator"
+      ],
+      "land_arouras": 6,
+      "alleged_agreed_wheat_artabas": 36,
+      "alleged_recorded_artabas": 30,
+      "alleged_false_advance_artabas": 6,
+      "conditional_rent_gap": 6,
+      "conditional_agreed_per_aroura": 6,
+      "conditional_recorded_per_aroura": 5,
+      "conditional_gap_pct": "1/6",
+      "actual_advance": null,
+      "actual_paid_rent": null,
+      "actual_wrongdoing": null
+    },
+    "property_claim700": {
+      "year": 4,
+      "month": "Mesore",
+      "day": 8,
+      "copper_drachmas_label": 700,
+      "listed_doors": 2,
+      "other_objects_unpriced": true,
+      "actual_cash_loss": null,
+      "actual_recovery": null
+    },
+    "property_claim_fraction": {
+      "year": 4,
+      "month": "Mesore",
+      "day": 8,
+      "garment_talent": 1,
+      "garment_drachmas_remainder": 4000,
+      "second_garment_value": 4000,
+      "vessel_content_cash": 1600,
+      "stipulated_drachmas_per_talent": 6000,
+      "conditional_first_garment_value": 10000,
+      "conditional_claim_value_total": 15600,
+      "edited_currency_labels": true,
+      "actual_cash_loss": null,
+      "actual_recovery": null
+    },
+    "cross_scope": {
+      "same_date_different_claimants": true,
+      "conditional_no_join": true,
+      "actual_shared_incident_scope": null,
+      "actual_aggregate_claims": null,
+      "unavailable_tm": 3677,
+      "not_absence": true,
+      "context_deferred_tm": [
+        3679,
+        3680
+      ]
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Seek dated adjudication/payment and exact contracts, distinguish documentary allegation and recovery, no totals across claimant scopes."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Seek dated adjudication/payment and exact contracts, distinguish documentary allegation and recovery, no totals across claimant scopes."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Seek dated adjudication/payment and exact contracts, distinguish documentary allegation and recovery, no totals across claimant scopes."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Seek dated adjudication/payment and exact contracts, distinguish documentary allegation and recovery, no totals across claimant scopes."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Seek dated adjudication/payment and exact contracts, distinguish documentary allegation and recovery, no totals across claimant scopes."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Seek dated adjudication/payment and exact contracts, distinguish documentary allegation and recovery, no totals across claimant scopes."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Seek dated adjudication/payment and exact contracts, distinguish documentary allegation and recovery, no totals across claimant scopes."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Seek dated adjudication/payment and exact contracts, distinguish documentary allegation and recovery, no totals across claimant scopes."
+    }
+  ],
+  "limits": [
+    "Historical concession instruction not execution; dated endorsement is not collection.",
+    "Lease alleged numbers and advance disputed, do not treat as actual contract or payment.",
+    "Property claims share date and reported actors but distinct claimant and item scopes; conditional inventory arithmetic not cash loss or recovery."
+  ]
+}
