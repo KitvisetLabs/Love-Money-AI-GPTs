@@ -6388,6 +6388,24 @@ def verify_r260():
     assert all(classify(x)==x["expected"] for x in m["cases"]) and all(v is None for v in m["limits"].values())
     print("R260 visually checked enactment, transitional scope and reported award; no actual settlement or current legal claim")
 
+def verify_r261():
+    from datetime import date
+    from decimal import Decimal, ROUND_HALF_UP
+    m=json.loads((DATA/"LM-HIST-REL-R261.json").read_text(encoding="utf-8"))["model"]; t={k:date.fromisoformat(v) for k,v in m["dates"].items()}; d=m["derived"]
+    assert (t["decree_signed"]-t["cutover"]).days==d["effective_to_signature"]==48 and (t["gazette"]-t["cutover"]).days==d["effective_to_gazette"]==57
+    assert (t["contract"]-t["cutover"]).days==d["cutover_to_contract"]==15 and (t["notice_received"]-t["election"]).days==d["election_to_received"]==5
+    c=m["court"]; assert sum(c["reported_wage_receipts_thb"])==c["wage_total"]==761533824 and sum(c["reported_price_adjustment_receipts_thb"])==c["adjustment_total"]==10499790 and c["wage_total"]+c["adjustment_total"]==c["combined"]==772033614
+    a=(Decimal(c["wage_total"])*Decimal("0.037")+Decimal(c["adjustment_total"])*Decimal("0.07")).quantize(Decimal("0.01"),rounding=ROUND_HALF_UP)
+    assert int(a*100)==c["award_principal_satang"]==2891173679 and c["award_principal_satang"]+c["interest_cap_satang"]==c["total_satang"]==3184493472
+    def classify(x):
+        if x["registered"] is None:return "hold_registration"
+        if x["party"]!="government":return "party_outside_scope"
+        if min(date.fromisoformat(x["bid"]),date.fromisoformat(x["contract"]))>=t["cutover"]:return "not_pre_cutover"
+        if x["old_compliance"] is None:return "hold_old_tax"
+        return "historical_conditional_exemption_scope" if x["registered"] and x["old_compliance"] else "not_established"
+    assert all(classify(x)==x["expected"] for x in m["cases"]) and c["award_satisfied"] is None and all(v is None for v in m["limits"].values())
+    print("R261 decree scope and reported judgment arithmetic, no actual settlement or present law")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6647,3 +6665,4 @@ if __name__=="__main__":
     verify_r258()
     verify_r259()
     verify_r260()
+    verify_r261()

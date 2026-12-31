@@ -1,3 +1,5 @@
+- **LM CORE R261:** [รอยต่อภาษีสัญญารัฐและฎีกา971/2542](research/LM-HIST-REL-R261.md) · [machine packet](research/datasets/LM-HIST-REL-R261.json).
+
 - **R183:** [16 สายหลักสองชุดและ LMH PEACE R33 + ACCESS R27](research/integration/CROSS_PROJECT_INTEGRATION_R183.md) · [A 11](research/integration/core_research_round_r183.json) · [B 5](research/integration/special_research_round_r183.json).
 
 - **LM CORE R260:** [ไทย: กฎหมาย VAT และรอยต่อภาษีการค้า](research/LM-HIST-REL-R260.md) · [machine packet](research/datasets/LM-HIST-REL-R260.json).

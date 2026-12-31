@@ -1,0 +1,211 @@
+{
+  "packet": "LM-HIST-REL-R261",
+  "task": "CORE Love Money / Thai VAT historical government contract transition and adjudication",
+  "input": "58da9d7b40ed9b5f5f7fb58460e30b14e9e85bb3",
+  "access_date": "2026-12-31",
+  "local_date_ict": "2027-01-01",
+  "sources": [
+    {
+      "id": "DECREE249",
+      "creator": "Thai Royal Gazette, Revenue Department repository",
+      "url": "https://rd.go.th/fileadmin/user_upload/kormor/newlaw/dc249.pdf",
+      "locator": "Visual scan pp17–18, vol109 issue14, 27 Feb2535; dated18 Feb; §§2–3 actual text",
+      "rights": "Official public historical source; factual paraphrase only, no document reproduction",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "RD_INDEX",
+      "creator": "Revenue Department",
+      "url": "https://rd.go.th/1603.html",
+      "locator": "Index incorrectly labels No249 year2521; actual scan title and date2535; preserve discrepancy",
+      "rights": "Official public historical source; factual paraphrase only, no document reproduction",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "J971",
+      "creator": "Supreme Court tax division as published by Revenue Department",
+      "url": "https://www.rd.go.th/16673.html",
+      "locator": "Decision971/2542 lines41–58, reported receipt amounts and affirmed judgment; user-facing facts only; no underlying receipts",
+      "rights": "Official public historical source; factual paraphrase only, no document reproduction",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "ACT30",
+      "creator": "Royal Gazette",
+      "url": "https://www.rd.go.th/fileadmin/user_upload/kormor/newlaw/p30.pdf#page=124",
+      "locator": "§24 prior completed sales/services distinct from decree249 bid/contract pathway",
+      "rights": "Official public historical source; factual paraphrase only, no document reproduction",
+      "source_bytes_verified": false
+    }
+  ],
+  "prior_packets": [
+    "LM-HIST-REL-R259",
+    "LM-HIST-REL-R260"
+  ],
+  "model": {
+    "dates": {
+      "cutover": "1992-01-01",
+      "decree_signed": "1992-02-18",
+      "gazette": "1992-02-27",
+      "bid": "1991-08-05",
+      "contract": "1992-01-16",
+      "guidance": "1992-08-24",
+      "election": "1992-10-15",
+      "notice_received": "1992-10-20",
+      "suit": "1998-02-06"
+    },
+    "derived": {
+      "effective_to_signature": 48,
+      "effective_to_gazette": 57,
+      "bid_to_cutover": 149,
+      "cutover_to_contract": 15,
+      "election_to_received": 5
+    },
+    "scope": {
+      "registered_82_3": true,
+      "government_category_required": true,
+      "bid_or_contract_before_cutover": true,
+      "old_business_tax_compliance_required": true,
+      "retroactive_effect": true,
+      "section24_completed_scope_distinct": true,
+      "rd_index_year2521_conflicts_scan2535": true
+    },
+    "court": {
+      "decision": "971/2542",
+      "reported_wage_receipts_thb": [
+        142965085,
+        79080000,
+        18750000,
+        12673739,
+        64241261,
+        33588739,
+        97830000,
+        97830000,
+        82830000,
+        15000000,
+        116745000
+      ],
+      "reported_price_adjustment_receipts_thb": [
+        1076130,
+        5380650,
+        1408110,
+        2634900
+      ],
+      "wage_total": 761533824,
+      "adjustment_total": 10499790,
+      "combined": 772033614,
+      "wage_claim_millipercent": 37,
+      "adjustment_claim_millipercent": 70,
+      "award_principal_satang": 2891173679,
+      "interest_cap_satang": 293319793,
+      "total_satang": 3184493472,
+      "affirmed": true,
+      "listed_instalments": "5, 7–13; later claim wording includes 14, no additional receipt inferred",
+      "award_satisfied": null,
+      "original_receipts_not_obtained": true
+    },
+    "cases": [
+      {
+        "registered": true,
+        "party": "government",
+        "bid": "1991-12-31",
+        "contract": "1992-01-16",
+        "old_compliance": true,
+        "expected": "historical_conditional_exemption_scope"
+      },
+      {
+        "registered": true,
+        "party": "government",
+        "bid": "1992-01-01",
+        "contract": "1992-01-16",
+        "old_compliance": true,
+        "expected": "not_pre_cutover"
+      },
+      {
+        "registered": true,
+        "party": "private",
+        "bid": "1991-12-31",
+        "contract": "1992-01-16",
+        "old_compliance": true,
+        "expected": "party_outside_scope"
+      },
+      {
+        "registered": true,
+        "party": "government",
+        "bid": "1991-12-31",
+        "contract": "1992-01-16",
+        "old_compliance": null,
+        "expected": "hold_old_tax"
+      },
+      {
+        "registered": null,
+        "party": "government",
+        "bid": "1991-12-31",
+        "contract": "1992-01-16",
+        "old_compliance": true,
+        "expected": "hold_registration"
+      }
+    ],
+    "limits": {
+      "actual_payment_of_award": null,
+      "current_law": null,
+      "actual_tax_incidence": null,
+      "actual_compliance_elsewhere": null,
+      "actual_peace_effect": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare other historical civil tax disputes and contract allocation, separate administrative guidance from judgment and settlement; no current law."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Compare other historical civil tax disputes and contract allocation, separate administrative guidance from judgment and settlement; no current law."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Compare other historical civil tax disputes and contract allocation, separate administrative guidance from judgment and settlement; no current law."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Compare other historical civil tax disputes and contract allocation, separate administrative guidance from judgment and settlement; no current law."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Compare other historical civil tax disputes and contract allocation, separate administrative guidance from judgment and settlement; no current law."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Compare other historical civil tax disputes and contract allocation, separate administrative guidance from judgment and settlement; no current law."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Compare other historical civil tax disputes and contract allocation, separate administrative guidance from judgment and settlement; no current law."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Compare other historical civil tax disputes and contract allocation, separate administrative guidance from judgment and settlement; no current law."
+    }
+  ],
+  "limits": [
+    "Decision971/2542 separate from previous reported 2960/2540; do not combine amounts. Source lists wage instalment scope 5,7–13 but later claim wording includes14; no extra receipt inferred.",
+    "Tax assessment and judgment do not establish final collection. No construction/defense detail used. Historical not current legal advice."
+  ]
+}
