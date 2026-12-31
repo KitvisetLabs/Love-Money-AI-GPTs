@@ -394,3 +394,5 @@ undefined
 - R165: [independent A11/B5 and LMH PEACE R15 + ACCESS R09](integration/CROSS_PROJECT_INTEGRATION_R165.md). Research-owner: Kanutsanan Pongpanna.
 
 - R166: [independent A11/B5 and LMH PEACE R16 + ACCESS R10](integration/CROSS_PROJECT_INTEGRATION_R166.md). Research-owner: Kanutsanan Pongpanna.
+
+- LM CORE R244: [PBF 2024 certified cents reconciliation and R243 residual](LM-HIST-REL-R244.md). Research-owner: Kanutsanan Pongpanna.

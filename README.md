@@ -1,3 +1,5 @@
+- **LM CORE R244:** [UN กองทุนสันติภาพ 2024: กระทบยอดระดับเซนต์](research/LM-HIST-REL-R244.md) · [machine packet](research/datasets/LM-HIST-REL-R244.json).
+
 - **R166:** [16 สายหลักสองชุดและ LMH PEACE R16 + ACCESS R10](research/integration/CROSS_PROJECT_INTEGRATION_R166.md) · [A 11](research/integration/core_research_round_r166.json) · [B 5](research/integration/special_research_round_r166.json).
 
 - **LM CORE R243:** [กองทุนสันติภาพ UN: เงินสมทบ โอน รายจ่ายและเงินถึงผู้รับ](research/LM-HIST-REL-R243.md) · [machine packet](research/datasets/LM-HIST-REL-R243.json).
