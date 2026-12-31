@@ -1,8 +1,8 @@
 {
   "owner": "Kanutsanan Pongpanna",
-  "round": "R157",
+  "round": "R158",
   "date": "2026-12-31",
-  "scope": "R157 11 original + 5 independent special tracks, plus LMH PEACE R07 and ACCESS-R01. No double credit or actual financial/spiritual effect.",
+  "scope": "R158 11 original + 5 independent special tracks, plus LMH PEACE R08 and ACCESS-R02. No double credit or actual financial/spiritual effect.",
   "canonical_direction_snapshot": {
     "path": "research/integration/owner_cross_disciplinary_handoff_2026-12-30.json",
     "blob": "751d69d84d596706c76b22c8bb8a29b6da1c374b",
@@ -99,22 +99,22 @@
     }
   ],
   "latest_integration": {
-    "commit": "69c06a54c9bb63f9c0780a7c33233dd2b2a6f6d4",
-    "path": "research/integration/cross_project_integration_r157.json",
-    "blob": "bae1508bb3a8ebf7e148e222e3c892897287e841",
-    "source_pins": 46,
+    "commit": "997120fbbea36f3092d9fd9c115c5e0e3db66173",
+    "path": "research/integration/cross_project_integration_r158.json",
+    "blob": "84a338fcaa70de5a9e73992c8e914f8d07da2ce2",
+    "source_pins": 47,
     "repos": 11
   },
   "model_registries": [
     {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "e74146f934a7ed2cd90dee90f14a195c2f6e1f93",
+      "commit": "f22a0f0ed3f094e3e970a982cc4a6a1e0bab77e6",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
       "blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b"
     },
     {
       "repo": "KitvisetLabs/Kitviset-AI-App",
-      "commit": "30fc8d0f29eef8bd097c79d2cbcefbf0ed8aca1b",
+      "commit": "f7500b695989b86de6b87fa390fafafc2e87e714",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
       "blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b"
     }
@@ -135,12 +135,12 @@
     "complete_account_export": false,
     "raw_publication": false,
     "training_rights": false,
-    "scope": "R157 74/25 exact, ALADI distinct queries no hits; earlier incomplete account coverage unchanged",
+    "scope": "R158 74/25 exact, WACH/WAMA distinct queries no hits; earlier incomplete account coverage unchanged",
     "coverage_audit": {
       "repo": "KitvisetLabs/Love-Money-AI-GPTs",
-      "commit": "067a04f28660cc63c4a4ac47ffc91545e8072b00",
-      "path": "datasets/chatgpt-context-summary/coverage-audit-r157.json",
-      "blob": "3abc8341cadf6920e597af867cfa06ecfef4ef1d",
+      "commit": "00e6b20ed1c27317372f05f8c168eebf45320807",
+      "path": "datasets/chatgpt-context-summary/coverage-audit-r158.json",
+      "blob": "98712683a9f3143a79a3ac18a5ed6b25e0227d8f",
       "new_records": 0
     }
   },
@@ -183,11 +183,11 @@
     },
     {
       "project": "CORE:Lokathibodi-Scriptural-Research",
-      "research": "T16 new primary source."
+      "research": "T16 next15 canonical source."
     },
     {
       "project": "CORE:LiMeiHua-Money-Infrastructure-Research",
-      "research": "R322 old, PEACE-R08 multi-release scope, independent PEACE-ACCESS-R02 missingness; no actual release/trade."
+      "research": "R323 old, PEACE-R09 roles/purpose, independent ACCESS-R03 deadline and necessary cashout; no actual release/trade."
     },
     {
       "project": "SPECIAL:SCM",
@@ -211,32 +211,32 @@
     }
   ],
   "independent_readback": {
-    "round": "R157",
-    "pins": 46,
+    "round": "R158",
+    "pins": 47,
     "repos": 11,
-    "root_arithmetic_checks": 11,
-    "actual_aw_tests": 2750,
+    "root_arithmetic_checks": 12,
+    "actual_aw_tests": 2768,
     "model_refs": 364,
     "dataset_records": 74,
     "source_ci_snapshot": {
-      "success": 24,
-      "in_progress": 4,
-      "queued": 0,
+      "success": 26,
+      "in_progress": 3,
+      "queued": 1,
       "failure": 0,
-      "unique_commit_checks": 16,
-      "scope": "R156 all CI passed; R157 exact source and archive snapshot."
+      "unique_commit_checks": 17,
+      "scope": "R157 central and handoff checked; R158 exact source and archive snapshot."
     }
   },
   "instruction": "Read two separate primary queues and canonical project scopes. Expand substantive sublanes while retaining existing work; LMH peace-finance is additional. No double counting; preserve rights, owner attribution and review PRs.",
   "root_exact_source_pin_readback": {
-    "round": "R157",
-    "pins": 46,
+    "round": "R158",
+    "pins": 47,
     "repos": 11,
-    "actual_model_ci": 52968034956,
-    "actual_aw_ci": 52968148428,
-    "actual_aw_tests": 2750,
-    "actual_uq_scm_ci": 52968002689,
-    "actual_lm_ci": 52968011729
+    "actual_model_ci": 52969828003,
+    "actual_aw_ci": 52969997372,
+    "actual_aw_tests": 2768,
+    "actual_uq_scm_ci": 52969840173,
+    "actual_lm_ci": 52969936567
   },
   "repository_inventory": {
     "owner": "KitvisetLabs",
@@ -303,9 +303,9 @@
   },
   "model_intake_audit": {
     "repo": "KitvisetLabs/Kitviset-AI-App",
-    "commit": "30fc8d0f29eef8bd097c79d2cbcefbf0ed8aca1b",
-    "path": "docs/model-registry/r157-publisher-watch.json",
-    "blob": "b325a71dfebc2f232bc4ef4f87d3b8cf95902d28",
+    "commit": "f7500b695989b86de6b87fa390fafafc2e87e714",
+    "path": "docs/model-registry/r158-publisher-watch.json",
+    "blob": "300006246a283338ac21e5f03a931ff32874129b",
     "scope": "Five official catalogs, four exact unchanged, Alibaba held; no runtime"
   },
   "scm": {
@@ -319,21 +319,21 @@
     "canonical_host": "KitvisetLabs/UQPU-GPU-Replacement-Research",
     "actual_synthetic_result": {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "223d743e9d7a513f4e3ef951482aa4e5dd7435f5",
-      "path": "benchmarks/results/scm-gate002-declaration-payload-identity-2026-12-31.json",
-      "blob": "0907f7ada0a56d533ef176703474c522cb117db7"
+      "commit": "e1115ae3ee7077eaa01d350e16ebc49c3b31a6cc",
+      "path": "benchmarks/results/scm-gate002-null-label-scope-2026-12-31.json",
+      "blob": "deede4273b87cdc83fc1669cbbfdf04091fb031e"
     },
     "research_note": {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "223d743e9d7a513f4e3ef951482aa4e5dd7435f5",
-      "path": "docs/SCM_GATE002_DECLARATION_PAYLOAD_IDENTITY_2026-12-31.md",
-      "blob": "2a31df1dca44c54a06ee541d7a58349929efb3bf"
+      "commit": "e1115ae3ee7077eaa01d350e16ebc49c3b31a6cc",
+      "path": "docs/SCM_GATE002_NULL_LABEL_SCOPE_2026-12-31.md",
+      "blob": "d1aaac797031d0c09ac4a53ff886308dcc301d96"
     },
     "qgr_crosswalk": {
       "repo": "KitvisetLabs/Quantum-Gravity-Research",
-      "commit": "017aaa8d4809170f885e4b72597f3f4f09319a49",
-      "path": "research_tracks/QGR-008_G_PHASE67_SCM2_TOY_ORIGIN_CONFIG_DATA_PIN_2026-12-31.json",
-      "blob": "fe7a4c635bfb40d349e1e0e62ffe10dec07eb203"
+      "commit": "d2a571e5fb8b2646f2411e691b8648cfa7f6297d",
+      "path": "research_tracks/QGR-008_G_PHASE68_SCM2_TOY_ORIGIN_REVISION_PAYLOAD_SCOPE_2026-12-31.json",
+      "blob": "11cebd933f23eb04b6ebb7d40bd83ddeb6f096d1"
     },
     "lkl_crosswalk": {
       "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
@@ -341,7 +341,7 @@
       "path": "RESEARCH_METHOD/GHOST_CAMERA_COMMUNICATION_RESEARCH_CROSSWALK_2026-12-30.md",
       "blob": "21fdedc64cb0717542088fd7e0ff19e6d6767acf"
     },
-    "evidence": "244 exact declaration payload controls, 32 independently reconstructed SHA256 declaration pins, no physical evidence or measurement.",
+    "evidence": "256 exact label/source/payload controls, 32 independent pins; 3796 separate synthetic optical timing cases independently reproduced, no physical evidence or measurement.",
     "method": "Abhidhamma and Lokathibodi philosophical/textual basis, mathematical definitions, scientific/physical testing",
     "next": "Continue origin/data identity and null evidence scope.",
     "literature_matrix": {
@@ -384,22 +384,28 @@
     },
     "current_lkl_temporal_crosswalk": {
       "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
-      "commit": "2400ed6652dbc4e696c8e688cb85bb7d28651672",
-      "path": "RESEARCH_METHOD/LKL_WP05_R242_T15_HINATTIKA_CLOSURE_CST.md",
-      "blob": "101102a0fdcbb113ca0545b1e523c8f59a880d95"
+      "commit": "f930d73451ec6ee0b28873ff9006395f12ea3b92",
+      "path": "RESEARCH_METHOD/LKL_WP05_R243_T16_MICCHATTANIYATATTIKA_OPENING_CST.md",
+      "blob": "7e1c6888b9622af1f11420e40334443347182462"
     },
     "additional_counter_skew": {
       "repo": "KitvisetLabs/Love-Money-AI-GPTs",
       "commit": "2164718ea169fe0b85f8a5ecc367803b15054d57",
       "path": "research/integration/scm/2026-12-31-scm1-counter-skew-clipping.md",
       "blob": "d677fe8cd33a4908c021d530f7f0cfceb9e8eeaa"
+    },
+    "additional_optical_timing": {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "commit": "34715441e3331b74d307c61b87e5bbb8fcef7348",
+      "path": "research/integration/scm/2026-12-31-scm2-row-timing-reference-light.md",
+      "blob": "d348ae314bba095f0efb3ac47c5f2eff0d8e2414"
     }
   },
   "model_host_validation": {
     "repo": "KitvisetLabs/Kitviset-AI-App",
-    "commit": "4827e61d0662d0424ded0aada4320179898cbcb9",
-    "path": "docs/model-registry/structural-validation-result-364-r157.json",
-    "blob": "aa7da9d2b93ce75426e1c97af5dff6aa52869a85"
+    "commit": "e73c2cb0912da3877956fffc6ab06a690b206991",
+    "path": "docs/model-registry/structural-validation-result-364-r158.json",
+    "blob": "57ad98d05e34da7f8ed72a3a49c774247b8a9c03"
   },
   "lkl_count_correction": {
     "failed_run": 52793348270,
@@ -438,10 +444,10 @@
     ],
     "scope": "Owner direction plus starting scoped source checks; not an assertion of full research-cycle completion. All other projects retained.",
     "latest_delta": {
-      "commit": "69c06a54c9bb63f9c0780a7c33233dd2b2a6f6d4",
-      "path": "research/integration/cross_project_integration_r157.json",
-      "blob": "bae1508bb3a8ebf7e148e222e3c892897287e841",
-      "source_pins": 46,
+      "commit": "997120fbbea36f3092d9fd9c115c5e0e3db66173",
+      "path": "research/integration/cross_project_integration_r158.json",
+      "blob": "84a338fcaa70de5a9e73992c8e914f8d07da2ce2",
+      "source_pins": 47,
       "repos": 11,
       "entries": [
         "SCM",
@@ -453,21 +459,21 @@
     }
   },
   "prior_complete_snapshot": {
-    "round": "R156",
+    "round": "R157",
     "latest_integration": {
-      "commit": "60a29a296a4f7d4cdba6b5943a51cc99d6470323",
-      "path": "research/integration/cross_project_integration_r156.json",
-      "blob": "e3d3842142123b0f057e41eb61f8817b3b06d404",
-      "source_pins": 43,
+      "commit": "69c06a54c9bb63f9c0780a7c33233dd2b2a6f6d4",
+      "path": "research/integration/cross_project_integration_r157.json",
+      "blob": "bae1508bb3a8ebf7e148e222e3c892897287e841",
+      "source_pins": 46,
       "repos": 11
     },
-    "scope": "R156 all source, broad, archive, central and handoff passed"
+    "scope": "R157 source/central/handoff verified, broad recheck separate"
   },
   "prior_screened_coverage_audit": {
     "repo": "KitvisetLabs/Love-Money-AI-GPTs",
-    "commit": "067a04f28660cc63c4a4ac47ffc91545e8072b00",
-    "path": "datasets/chatgpt-context-summary/coverage-audit-r157.json",
-    "blob": "3abc8341cadf6920e597af867cfa06ecfef4ef1d",
+    "commit": "00e6b20ed1c27317372f05f8c168eebf45320807",
+    "path": "datasets/chatgpt-context-summary/coverage-audit-r158.json",
+    "blob": "98712683a9f3143a79a3ac18a5ed6b25e0227d8f",
     "new_records": 0,
     "unconsumed_cursors": 0,
     "partial_queries": 0
@@ -671,15 +677,15 @@
       "blob": "13f375e95027e9a150ae26afb3fbdec7f26217f4"
     },
     "core": {
-      "commit": "69c06a54c9bb63f9c0780a7c33233dd2b2a6f6d4",
-      "path": "research/integration/core_research_round_r157.json",
-      "blob": "1edb7731d7a02fd334d9063f1a50739a90bb41f5",
+      "commit": "997120fbbea36f3092d9fd9c115c5e0e3db66173",
+      "path": "research/integration/core_research_round_r158.json",
+      "blob": "f3a25055656207b81e449a1e8e0377a7db0f2a40",
       "tracks": 11
     },
     "special": {
-      "commit": "69c06a54c9bb63f9c0780a7c33233dd2b2a6f6d4",
-      "path": "research/integration/special_research_round_r157.json",
-      "blob": "901493d7dc01fe453e909ab914cf14682cb4d379",
+      "commit": "997120fbbea36f3092d9fd9c115c5e0e3db66173",
+      "path": "research/integration/special_research_round_r158.json",
+      "blob": "ca4df63a69201540b813757ff8a245b06155441a",
       "tracks": 5
     },
     "governance": [
@@ -762,9 +768,9 @@
     "scope": "World financial systems and monetary history",
     "current_comparative_packet": {
       "repo": "KitvisetLabs/Love-Money-AI-GPTs",
-      "commit": "5227b15b3fb53e6ecdf2ac7ae0c5688684b015c4",
-      "path": "research/datasets/LM-HIST-REL-R234.json",
-      "blob": "949205d50c58f76c34c76276b9f4bdd5281ee437"
+      "commit": "3991aee6371796c0d035633de8544fc16b358416",
+      "path": "research/datasets/LM-HIST-REL-R235.json",
+      "blob": "bef8282ac1f23f26ea89079ed28095c999a1a030"
     },
     "next_primary": {
       "scope": "African regional clearing or international monetary institutional archives, separate gross net and actual use."
@@ -773,47 +779,47 @@
   "lmh_peace_finance": {
     "doc": {
       "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
-      "commit": "d7d0472c7176d7e1613c9b1d149860c8eb4cac6f",
-      "path": "research/peace-finance/R07_MULTI_RELEASE_LINEAGE_2026-12-31.md",
-      "blob": "01d21f2cda05992b09c5b39064f239d33f7b4718"
+      "commit": "59e07d8645399d80d9f2b3dc5525e158066d7fc4",
+      "path": "research/peace-finance/R08_LINEAGE_PEER_COMPLETENESS_SCOPE_2026-12-31.md",
+      "blob": "1b54e3097df589c996650d089faa8b16bb87acc0"
     },
     "hypotheses": {
       "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
-      "commit": "d7d0472c7176d7e1613c9b1d149860c8eb4cac6f",
-      "path": "research/peace-finance/r07_lineage.json",
-      "blob": "3b9a789e75286b107b9b8a96902003c37e0a148e"
+      "commit": "59e07d8645399d80d9f2b3dc5525e158066d7fc4",
+      "path": "research/peace-finance/r08_scope.json",
+      "blob": "dde87cb524f3632bb39f294ce7bbe947fa13d84b"
     },
     "verifier": {
       "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
-      "commit": "d7d0472c7176d7e1613c9b1d149860c8eb4cac6f",
-      "path": "research/peace-finance/verify_r07.py",
-      "blob": "2a408b4863c26ee24c3d7414d7e921d61962077b"
+      "commit": "59e07d8645399d80d9f2b3dc5525e158066d7fc4",
+      "path": "research/peace-finance/verify_r08.py",
+      "blob": "92d68c0a53ab278281f0371132911ee1dbefd4f2"
     },
-    "source_ci": 52968170575,
-    "owner_scope": "Additional A LMH PEACE R07, separate original R321 and PEACE-ACCESS-R01.",
-    "next": "R08 independent lineage receipt and access R02, no actual release",
+    "source_ci": 52970010983,
+    "owner_scope": "Additional A LMH PEACE R08, separate original R322 and PEACE-ACCESS-R02.",
+    "next": "R09 lineage scope and access R03; no actual release",
     "recipient_access": {
       "doc": {
         "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
-        "commit": "d7d0472c7176d7e1613c9b1d149860c8eb4cac6f",
-        "path": "research/peace-finance/access/README.md",
-        "blob": "a6a3a72d046b4ab059b8a99c84a65d1a6034e5d6"
+        "commit": "59e07d8645399d80d9f2b3dc5525e158066d7fc4",
+        "path": "research/peace-finance/access/R02_CASHOUT_MISSING_DENOMINATORS_2026-12-31.md",
+        "blob": "816d5b03190cbe2f218d86bfdfdebeb395ede210"
       },
       "hypotheses": {
         "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
-        "commit": "d7d0472c7176d7e1613c9b1d149860c8eb4cac6f",
-        "path": "research/peace-finance/access/r01_access.json",
-        "blob": "a44effd548a09c2b647af14ac21f59799fb57971"
+        "commit": "59e07d8645399d80d9f2b3dc5525e158066d7fc4",
+        "path": "research/peace-finance/access/r02_cashout.json",
+        "blob": "ff4aa010843b1d80551951cf4422bce777c3e961"
       },
       "verifier": {
         "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
-        "commit": "d7d0472c7176d7e1613c9b1d149860c8eb4cac6f",
-        "path": "research/peace-finance/access/verify_r01.py",
-        "blob": "4444c4260a25d37b909d828976a971d351709e1a"
+        "commit": "59e07d8645399d80d9f2b3dc5525e158066d7fc4",
+        "path": "research/peace-finance/access/verify_r02.py",
+        "blob": "f9ab651e87b073d0127075fa5e7a41b71a2c8013"
       },
-      "source_ci": 52968170575,
+      "source_ci": 52970010983,
       "scope": "Independent fictional recipient availability and required all-in cost, no actual release/funds/people",
-      "next": "PEACE-ACCESS-R02 denominator missingness and mandatory vs optional cashout; maintain separate R07 lineage"
+      "next": "ACCESS-R03 deadline and required cashout operational definitions with hold on unavailable/unknown status; independent of lineage"
     }
   }
 }
