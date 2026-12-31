@@ -1,3 +1,5 @@
+- **LM CORE R257:** [ไทย–สหรัฐฯ 1937/1966: โควตา ศุลกากร และการขนส่ง](research/LM-HIST-REL-R257.md) · [machine packet](research/datasets/LM-HIST-REL-R257.json).
+
 - **R179:** [16 สายหลักสองชุดและ LMH PEACE R29 + ACCESS R23](research/integration/CROSS_PROJECT_INTEGRATION_R179.md) · [A 11](research/integration/core_research_round_r179.json) · [B 5](research/integration/special_research_round_r179.json).
 
 - **LM CORE R256:** [ไทย–สหรัฐฯ 1966: นิติบุคคลและการระงับข้อพิพาท](research/LM-HIST-REL-R256.md) · [machine packet](research/datasets/LM-HIST-REL-R256.json).

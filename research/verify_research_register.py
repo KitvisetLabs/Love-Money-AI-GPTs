@@ -6335,6 +6335,20 @@ def verify_r256():
     assert len(m["cases"])==d["case_count"]==11 and all(expected[x["type"]]==x["expected"] for x in m["cases"]) and all(v is None for v in m["limits"].values())
     print("R256 historical company, private arbitration and interstate panel scopes, no actual remedy")
 
+def verify_r257():
+    m=json.loads((DATA/"LM-HIST-REL-R257.json").read_text(encoding="utf-8"))["model"];t=m["toy"]
+    assert t["representative_partner"]/t["representative_total"]==t["conditional_share"]==0.25 and t["total_permitted"]*t["conditional_share"]==t["conditional_allotment"]==250
+    def classify(x):
+        if x["regime"]=="1937": return "old_mutual_waiver_scope" if x["waiver"] else "old_proportionate_scope"
+        if x["interest"] is None:return "hold_interest_unknown"
+        if x["interest"] is False:return "interest_trigger_absent"
+        if x["third_allotment"] is None:return "hold_third_allotment_unknown"
+        if x["third_allotment"] is False:return "third_allotment_trigger_absent"
+        if x["special"] is None:return "hold_special_scope"
+        return "new_conditional_allotment_scope"
+    assert len(m["cases"])==8 and all(classify(x)==x["expected"] for x in m["cases"]) and all(m["scope"].values()) and all(v is None for v in m["limits"].values())
+    print("R257 historical quota/customs/transport triggers, no actual allotment")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6590,3 +6604,4 @@ if __name__=="__main__":
     verify_r254()
     verify_r255()
     verify_r256()
+    verify_r257()

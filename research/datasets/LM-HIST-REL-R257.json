@@ -1,0 +1,198 @@
+{
+  "packet": "LM-HIST-REL-R257",
+  "task": "CORE:Love-Money-AI-GPTs / historical commerce, customs, shipping and fair trade",
+  "input": "f250cc45f0bb9e73deb3baffc04b8a0950f56222",
+  "access_date": "2026-12-31",
+  "local_date_ict": "2027-01-01",
+  "sources": [
+    {
+      "id": "UNTS9345",
+      "creator": "Kingdom of Thailand and United States of America",
+      "date": "1966-05-29",
+      "url": "https://treaties.un.org/doc/publication/unts/volume%20652/volume-652-i-9345-english.pdf#page=2",
+      "locator": "UNTS652 pp278–284 ArtsVIII,IX,X",
+      "rights": "Official treaty facts/paraphrase only; no scan or extensive text copied",
+      "source_bytes_verified": false,
+      "access_scope": "English official publication; Thai text not inspected"
+    },
+    {
+      "id": "TS940",
+      "creator": "United States and Siam",
+      "date": "1937-11-13",
+      "url": "https://tile.loc.gov/storage-services/service/ll/lltreaties/lltreaties-ustbv011/lltreaties-ustbv011.pdf#page=1036",
+      "locator": "printed pp1019–1022 Arts3,6–11, quotas and navigation",
+      "rights": "Official government archive factual paraphrase only",
+      "source_bytes_verified": false,
+      "access_scope": "direct archived publication"
+    }
+  ],
+  "prior_packets": [
+    "LM-HIST-REL-R251",
+    "LM-HIST-REL-R254",
+    "LM-HIST-REL-R256"
+  ],
+  "model": {
+    "scope": {
+      "old_quota_share_previous_representative_period": true,
+      "old_mutual_waiver": true,
+      "new_important_interest": true,
+      "new_approx_total_quantity_or_value_on_request": true,
+      "new_if_third_country_allotments_proportionate_special_factors": true,
+      "new_noncommercial_nonarbitrary_restrictions": true,
+      "new_exchange_stringency_necessary": true,
+      "new_regional_and_gatt_exceptions": true,
+      "new_customs_publish_uniform_notice_appeals": true,
+      "new_nominal_penalties_clerical_good_faith": true,
+      "new_marine_insurance_nondiscrimination": true,
+      "new_flag_papers_and_port_national_mfn": true,
+      "old_coasting_mfn_separate": true,
+      "new_coasting_inland_fisheries_reservation": true
+    },
+    "toy": {
+      "total_permitted": 1000,
+      "representative_total": 800,
+      "representative_partner": 200,
+      "conditional_share": 0.25,
+      "conditional_allotment": 250
+    },
+    "cases": [
+      {
+        "id": "old_request",
+        "regime": "1937",
+        "interest": true,
+        "third_allotment": null,
+        "special": null,
+        "waiver": false,
+        "expected": "old_proportionate_scope"
+      },
+      {
+        "id": "old_waived",
+        "regime": "1937",
+        "interest": true,
+        "third_allotment": null,
+        "special": null,
+        "waiver": true,
+        "expected": "old_mutual_waiver_scope"
+      },
+      {
+        "id": "new_matched",
+        "regime": "1966",
+        "interest": true,
+        "third_allotment": true,
+        "special": "none",
+        "waiver": null,
+        "expected": "new_conditional_allotment_scope"
+      },
+      {
+        "id": "new_unknown_special",
+        "regime": "1966",
+        "interest": true,
+        "third_allotment": true,
+        "special": null,
+        "waiver": null,
+        "expected": "hold_special_scope"
+      },
+      {
+        "id": "new_no_third",
+        "regime": "1966",
+        "interest": true,
+        "third_allotment": false,
+        "special": "none",
+        "waiver": null,
+        "expected": "third_allotment_trigger_absent"
+      },
+      {
+        "id": "new_unknown_interest",
+        "regime": "1966",
+        "interest": null,
+        "third_allotment": true,
+        "special": "none",
+        "waiver": null,
+        "expected": "hold_interest_unknown"
+      },
+      {
+        "id": "new_no_interest",
+        "regime": "1966",
+        "interest": false,
+        "third_allotment": true,
+        "special": "none",
+        "waiver": null,
+        "expected": "interest_trigger_absent"
+      },
+      {
+        "id": "new_unknown_third",
+        "regime": "1966",
+        "interest": true,
+        "third_allotment": null,
+        "special": "none",
+        "waiver": null,
+        "expected": "hold_third_allotment_unknown"
+      }
+    ],
+    "limits": {
+      "actual_quota": null,
+      "actual_representative_trade": null,
+      "actual_allotment": null,
+      "actual_customs_ruling": null,
+      "actual_insurance": null,
+      "actual_vessel_access": null,
+      "actual_current_law": null,
+      "actual_peace_effect": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare customs and treaty trade mechanisms with primary GATT 1947 Articles I, XI, XIII; historical scope not current compliance."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Compare customs and treaty trade mechanisms with primary GATT 1947 Articles I, XI, XIII; historical scope not current compliance."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Compare customs and treaty trade mechanisms with primary GATT 1947 Articles I, XI, XIII; historical scope not current compliance."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Compare customs and treaty trade mechanisms with primary GATT 1947 Articles I, XI, XIII; historical scope not current compliance."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Compare customs and treaty trade mechanisms with primary GATT 1947 Articles I, XI, XIII; historical scope not current compliance."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Compare customs and treaty trade mechanisms with primary GATT 1947 Articles I, XI, XIII; historical scope not current compliance."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Compare customs and treaty trade mechanisms with primary GATT 1947 Articles I, XI, XIII; historical scope not current compliance."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Compare customs and treaty trade mechanisms with primary GATT 1947 Articles I, XI, XIII; historical scope not current compliance."
+    }
+  ],
+  "limits": [
+    "1937 and 1966 quota comparators have different triggers: mutually agreed waiver versus third-country allotments and special factors. Toy 250 not actual quantity/value allocation.",
+    "Customs procedural fairness, ability to appeal, marine insurance and vessel access rules are distinct from actual permission, shipment or remedy.",
+    "Scope of historical legal texts only; no current legal advice or peace efficacy."
+  ]
+}

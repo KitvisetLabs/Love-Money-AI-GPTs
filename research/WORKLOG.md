@@ -448,3 +448,5 @@ undefined
 - R256: [1966 company status, private arbitration and interstate dispute structure](LM-HIST-REL-R256.md). R179 screened audit74/25. Research-owner: Kanutsanan Pongpanna.
 
 - R179: [independent A11/B5 and LMH PEACE R29 + ACCESS R23](integration/CROSS_PROJECT_INTEGRATION_R179.md). Research-owner: Kanutsanan Pongpanna.
+
+- R257: [historical quota/customs/shipping trigger comparison](LM-HIST-REL-R257.md). R180 screened audit74/25, local ICT Jan1 2027. Research-owner: Kanutsanan Pongpanna.
