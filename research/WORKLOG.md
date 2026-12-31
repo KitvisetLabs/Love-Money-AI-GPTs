@@ -504,3 +504,5 @@ undefined
 - LM CORE R270: [historical sample expenditures and net claim balance](LM-HIST-REL-R270.md). Research-owner: Kanutsanan Pongpanna.
 
 - R193: [independent A11/B5 and LMH PEACE R43 + ACCESS R37](integration/CROSS_PROJECT_INTEGRATION_R193.md). Research-owner: Kanutsanan Pongpanna.
+
+- [R271 bank stock/change and local Treasury scope](LM-HIST-REL-R271.md): exact residuals, no cash flow or causal result.

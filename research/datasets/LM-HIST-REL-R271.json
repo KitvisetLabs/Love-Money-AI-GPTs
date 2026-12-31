@@ -1,0 +1,231 @@
+{
+  "packet": "LM-HIST-REL-R271",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "CORE Love Money / historical local balance net bank claim stock and change",
+  "input": "d052ee858054ffefc9ec9b79e6f344cbbeeb0222",
+  "access_date": "2026-12-31",
+  "local_date_ict": "2027-01-01",
+  "sources": [
+    {
+      "creator": "Fiscal Policy Office; Bank of Thailand and Comptroller General's Department underlying source",
+      "url": "https://www.fpo.go.th/main/getattachment/Economic-report/Fiscal-Situation-Report/6659/CNT0018551-1.pdf.aspx#page=30",
+      "locator": "PDF30 printed28 Table4 visually verified, Sep2559–Jun2560",
+      "rights": "Historical factual values and original analysis only; no source reproduction or broader reuse claim",
+      "source_bytes_verified": false
+    },
+    {
+      "creator": "Fiscal Policy Office",
+      "url": "https://www.fpo.go.th/main/getattachment/Economic-report/Risk-of-Fiscal-Report/5327/CNT0010348-1.pdf.aspx#page=74",
+      "locator": "Chart7.1 note printed64, methodology only; chart numbers not used in this packet",
+      "rights": "Factual methodology paraphrase only",
+      "source_bytes_verified": false
+    }
+  ],
+  "table": {
+    "unit": "million THB",
+    "period": [
+      "2559-09",
+      "2559-10",
+      "2559-11",
+      "2559-12",
+      "2560-01",
+      "2560-02",
+      "2560-03",
+      "2560-04",
+      "2560-05",
+      "2560-06"
+    ],
+    "bank_deposits": [
+      451143,
+      503385,
+      475515,
+      456559,
+      511736,
+      505040,
+      500547,
+      524437,
+      512638,
+      511345
+    ],
+    "bank_loans": [
+      18340,
+      18071,
+      18054,
+      17668,
+      17508,
+      17285,
+      16930,
+      16721,
+      16986,
+      16885
+    ],
+    "bank_net_stock": [
+      432803,
+      485314,
+      457461,
+      438891,
+      494228,
+      487755,
+      483617,
+      507716,
+      495651,
+      494460
+    ],
+    "bank_month_change": [
+      -23640,
+      52511,
+      -27852,
+      -18570,
+      55337,
+      -6473,
+      -4139,
+      24099,
+      -12065,
+      -1191
+    ],
+    "treasury_stock": [
+      316,
+      1872,
+      1165,
+      1168,
+      1165,
+      7886,
+      6108,
+      9815,
+      7563,
+      5276
+    ],
+    "treasury_month_change": [
+      -2185,
+      1556,
+      -707,
+      4,
+      -4,
+      6721,
+      -1778,
+      3707,
+      -2252,
+      -2287
+    ],
+    "combined_stock": [
+      433119,
+      487186,
+      458626,
+      440059,
+      495393,
+      495641,
+      489725,
+      517531,
+      503214,
+      499736
+    ],
+    "derived": {
+      "stock_net_residual": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        -1,
+        0
+      ],
+      "bank_flow_residual_excluding_sep": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        -1,
+        0,
+        0,
+        0
+      ],
+      "treasury_flow_residual_excluding_sep": [
+        0,
+        0,
+        1,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bank_deposit_delta": 60202,
+      "bank_loan_delta": -1455,
+      "bank_net_delta": 61657,
+      "treasury_delta": 4960,
+      "combined_delta": 66617,
+      "combined_change_pct": 15.380761407373031,
+      "bank_printed_month_sum_excluding_sep": 61657,
+      "treasury_printed_month_sum_excluding_sep": 4960
+    },
+    "limits": {
+      "actual_cash_flow": null,
+      "loan_repayments": null,
+      "actual_national_budget_balance": null,
+      "actual_causal_effect": null,
+      "actual_peace_effect": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare FY2552–2555 historical Net Claim proxy revisions using visual chart values and same-period revenue; separate expenditure estimate and actual cash. Later reconcile Table5 missing debt coverage without zero imputation.",
+      "next": "Compare FY2552–2555 historical Net Claim proxy revisions using visual chart values and same-period revenue; separate expenditure estimate and actual cash. Later reconcile Table5 missing debt coverage without zero imputation."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare FY2552–2555 historical Net Claim proxy revisions using visual chart values and same-period revenue; separate expenditure estimate and actual cash. Later reconcile Table5 missing debt coverage without zero imputation.",
+      "next": "Compare FY2552–2555 historical Net Claim proxy revisions using visual chart values and same-period revenue; separate expenditure estimate and actual cash. Later reconcile Table5 missing debt coverage without zero imputation."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare FY2552–2555 historical Net Claim proxy revisions using visual chart values and same-period revenue; separate expenditure estimate and actual cash. Later reconcile Table5 missing debt coverage without zero imputation.",
+      "next": "Compare FY2552–2555 historical Net Claim proxy revisions using visual chart values and same-period revenue; separate expenditure estimate and actual cash. Later reconcile Table5 missing debt coverage without zero imputation."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare FY2552–2555 historical Net Claim proxy revisions using visual chart values and same-period revenue; separate expenditure estimate and actual cash. Later reconcile Table5 missing debt coverage without zero imputation.",
+      "next": "Compare FY2552–2555 historical Net Claim proxy revisions using visual chart values and same-period revenue; separate expenditure estimate and actual cash. Later reconcile Table5 missing debt coverage without zero imputation."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare FY2552–2555 historical Net Claim proxy revisions using visual chart values and same-period revenue; separate expenditure estimate and actual cash. Later reconcile Table5 missing debt coverage without zero imputation.",
+      "next": "Compare FY2552–2555 historical Net Claim proxy revisions using visual chart values and same-period revenue; separate expenditure estimate and actual cash. Later reconcile Table5 missing debt coverage without zero imputation."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare FY2552–2555 historical Net Claim proxy revisions using visual chart values and same-period revenue; separate expenditure estimate and actual cash. Later reconcile Table5 missing debt coverage without zero imputation.",
+      "next": "Compare FY2552–2555 historical Net Claim proxy revisions using visual chart values and same-period revenue; separate expenditure estimate and actual cash. Later reconcile Table5 missing debt coverage without zero imputation."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare FY2552–2555 historical Net Claim proxy revisions using visual chart values and same-period revenue; separate expenditure estimate and actual cash. Later reconcile Table5 missing debt coverage without zero imputation.",
+      "next": "Compare FY2552–2555 historical Net Claim proxy revisions using visual chart values and same-period revenue; separate expenditure estimate and actual cash. Later reconcile Table5 missing debt coverage without zero imputation."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare FY2552–2555 historical Net Claim proxy revisions using visual chart values and same-period revenue; separate expenditure estimate and actual cash. Later reconcile Table5 missing debt coverage without zero imputation.",
+      "next": "Compare FY2552–2555 historical Net Claim proxy revisions using visual chart values and same-period revenue; separate expenditure estimate and actual cash. Later reconcile Table5 missing debt coverage without zero imputation."
+    }
+  ],
+  "limits": [
+    "September printed change compares to August outside this table. Do not include it in September-to-June telescoping.",
+    "Net bank stock is deposits minus bank loans, not deposits alone; combined row includes treasury stock. Retain ±1 printed residuals; do not repair source.",
+    "Net Claim estimates fiscal balance, estimated expenditure is revenue less proxy, not observed payments.",
+    "No current authority, cash settlement or peace efficacy."
+  ],
+  "next": "Compare FY2552–2555 historical Net Claim proxy revisions using visual chart values and same-period revenue; separate expenditure estimate and actual cash. Later reconcile Table5 missing debt coverage without zero imputation."
+}
