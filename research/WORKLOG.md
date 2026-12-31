@@ -306,3 +306,5 @@ undefined
 - R218 — year51 pledges and measured acknowledgment; conditional difference one, future annual obligation and missing text controls. Owner Kanutsanan Pongpanna.
 
 - R141 — [five priorities and eleven projects](integration/CROSS_PROJECT_INTEGRATION_R141.md), 41 exact artifacts, 10 independent checks, AW2480 pass. Source tolerance, common irrigation, reference sensitivity and product-scope evidence. Owner Kanutsanan Pongpanna.
+
+- R219 — TM3650–3654 property share/valuation alternatives and distinct silver and dues instruction scopes. Owner Kanutsanan Pongpanna.

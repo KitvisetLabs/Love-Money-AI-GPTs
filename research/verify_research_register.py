@@ -5578,6 +5578,35 @@ def verify_r218():
     assert e["exact_metadata_records"]==2 and e["edition_text_available"]==0 and e["actual_absence_of_historical_documents"] is None and len(p["lane_status"])==8
     print("R218: distinct pledges, measured acknowledgment, nominal future obligation and text-absent metadata")
 
+def verify_r219():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    from fractions import Fraction as F
+    import hashlib
+    p=json.loads((DATA / "LM-HIST-REL-R219.json").read_text(encoding="utf-8")); m=p["model"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+bytes([0])+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); a=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and all(t in txt for t in a["tokens"])
+    a,b,c,d,e,f=(m[k] for k in ("property_inventory","administrative_context","silver_report","dues_17","dues_18","cross_scope"))
+    assert F(a["copper_talent_value_label"])/F(a["source_fraction"])==a["conditional_if_share_valued_whole_talents"]==6 and F(a["copper_talent_value_label"])*F(a["source_fraction"])==F(a["conditional_if_whole_valued_share_talents"])==F(1,6)
+    assert a["reported_property_boundary"] and all(a[k] is None for k in ("actual_valuation_scope","actual_title","actual_transfer","actual_payment","actual_case_outcome"))
+    assert b["source_reviewed"] and b["financial_values_extracted"]==0 and b["actual_financial_claim"] is None
+    assert c["silver_drachmas_label"]==8 and c["recto_reprinted_elsewhere"] and c["damaged_role"] and c["editorial_variant"] and all(c[k] is None for k in ("actual_payer","actual_payment","actual_settlement"))
+    assert d["reported_visit_days"][1]-d["reported_visit_days"][0]==d["conditional_visit_interval_days"]==1 and d["reported_visit_days"][0]-d["letter_day_unclear"]==d["conditional_notice_interval_days"]==4
+    assert d["expenses_warning"] and all(d[k] is None for k in ("actual_due_amount","actual_cost","actual_collection"))
+    assert e["letter_month_day_damaged"] and e["dues_to_official_and_cultivators"] and e["actual_due_amount"] is None and e["actual_collection"] is None
+    assert f["same_named_administration_not_same_obligation"] and f["mixed_copper_silver_units_not_combined"] and f["actual_aggregate"] is None and f["actual_same_due_or_case"] is None and len(p["lane_status"])==8
+    print("R219: property share and value alternatives, damaged silver label, dues instruction vs actual collection")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -5795,3 +5824,4 @@ if __name__=="__main__":
     verify_r216()
     verify_r217()
     verify_r218()
+    verify_r219()

@@ -28,7 +28,11 @@
 
 [69 curated research records / 20 preserved releases](datasets/chatgpt-context-summary/research_directions_v20_manifest.json). No raw transcript or full-account scope.
 
-## Latest historical-finance research R218
+## Latest historical-finance research R219
+
+- [R219 property inventory and dues notices](research/LM-HIST-REL-R219.md): conditional valuation scope, damaged silver label, no transaction or collection claims.
+
+## Historical-finance research R218
 
 - [R218 grain roles, promises vs measured acknowledgment](research/LM-HIST-REL-R218.md): conditional wheat100/pulse60 versus acknowledged wheat100/pulse61; restored terms and unmatched roles; no aggregate.
 
