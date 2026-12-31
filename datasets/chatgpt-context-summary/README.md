@@ -151,3 +151,6 @@ The owner confirmed publication of screened research summaries only. [16 new rec
 - [R106 screened coverage audit](coverage-audit-r106.json): 60/15 unchanged; 5 searches,18 distinct conversations,two current cursors,one partial, one targeted context confirms existing owner priority only. Not complete account export.
 
 - [R107 screened coverage audit](coverage-audit-r107.json): 60/15 unchanged; 5 searches,26 distinct conversations,3 current cursors,1 partial. Not account-wide export.
+
+## Screened v16 supplement (31 Dec 2026)
+[Five owner-directed priority research questions](research_directions_v16.jsonl), [manifest](research_directions_v16_manifest.json), [validator](verify_research_directions_v16.py). Total 65 across 16 releases; prior 60 records and 15 release blobs preserved. SCM controls, crop-specific air-water, air-derived agricultural nutrient, specific biomass fuel-product evidence and fresh/dry Pangola candidate food ingredient. Direct visible directions only; no new account search, no raw chats, no full-account export, no training rights. Directions are not evidence of efficacy.
