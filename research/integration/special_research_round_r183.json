@@ -1,0 +1,117 @@
+{
+  "round": "R183",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R183:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "7ec8a33f668223bc7b96d822b8fadccbd880c095",
+          "path": "benchmarks/results/scm-gate002-group-count-expected-ancestry-2026-12-31.json",
+          "blob": "8fe69151b84403db317ceb04ec4fd3f076b93183"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "7ec8a33f668223bc7b96d822b8fadccbd880c095",
+          "path": "docs/SCM_GATE002_GROUP_COUNT_EXPECTED_ANCESTRY_2026-12-31.md",
+          "blob": "a462fbf7e2c335fe515f1c0bd5bc9c8fdc22a1ea"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "592c6b4f35c6bfae1c3acdf03a2e572df0239763",
+          "path": "research_tracks/QGR-008_G_PHASE93_SCM2_TOY_INVERSE_MAPPING_CONSISTENCY_2026-12-31.md",
+          "blob": "de6f160772cd1c5f480518515c469c070ae82531"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "592c6b4f35c6bfae1c3acdf03a2e572df0239763",
+          "path": "research_tracks/QGR-008_G_PHASE93_SCM2_TOY_INVERSE_MAPPING_CONSISTENCY_2026-12-31.json",
+          "blob": "85367de8bc78e8af0f14a9af00e0b58c9b46c3a3"
+        }
+      ],
+      "delta": "800 focused controls64 accepted736 held incl64 expected ancestry/64 expected scope; exact96 margins; prior R1801056/R1701088 preserved. QGR inverse mapping consistency 2/7 only independently expected maps, no actual sensing.",
+      "next": "Expected ancestry and independent scope next.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R183:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "1873a33c58c81934f33a3bd4b02a90a74781d759",
+          "path": "docs/aw_g03hs_icar2024_rice_field_total_water_productivity.json",
+          "blob": "b293781e34a09b28d4fbe1b2787d6ed3244a8b0d"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "1873a33c58c81934f33a3bd4b02a90a74781d759",
+          "path": "docs/aw_g03ht_martinez_sen_pangola_bilingual_yield_conflict.json",
+          "blob": "1f39ad6d6163488ec592c3401c6f480008c9a81c"
+        }
+      ],
+      "delta": "ICAR total rain+irrigation1036.2/976.2mm conditional reduction5.79%, yield -7.47%, not irrigation-only; Martínez bilingual23.2/32.2t fresh, DM8.5, CP .0468/.3315 vs printed .35/.46 unresolved.",
+      "next": "Matched actual service and source denominator.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R183:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "c0d8a7d1291b8fd80f5d7e287af51a6867e346ef",
+          "path": "research/operations/PG_R183_AIR_N_TRACER_MATCHED_SCOPE_2027-01-01.md",
+          "blob": "9e1c512ff39166516e8011c8049e58dd031d3671"
+        }
+      ],
+      "delta": "Yao2018 labelled fertilizer PA/P recovery1.12857 vs loss.791045, different denominators, not atmospheric N; R176 held.",
+      "next": "Direct atmospheric tracer and common mass denominator.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R183:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "c0d8a7d1291b8fd80f5d7e287af51a6867e346ef",
+          "path": "research/operations/PG_R183_FUEL_LIFECYCLE_UNIT_DISCREPANCY_2027-01-01.md",
+          "blob": "752a488a618d3d0e110721ea8c8eb479957e7816"
+        }
+      ],
+      "delta": "Roy2012 ethanol model energy10.43–11.56 MJ/L cost88.54–137.55 JPY/L; CO2 printed1106.34–1144.94kg/L held, if kg/m³ conditional1.10634–1.14494, not actual fuel.",
+      "next": "Find original emissions table, high-level only.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R183:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "c0d8a7d1291b8fd80f5d7e287af51a6867e346ef",
+          "path": "research/operations/PG_R183_FOOD_CHAD_GRAIN_COMPOSITION_SCOPE_2027-01-01.md",
+          "blob": "a54aca72ee56ad0ed51af0fc9be16e79a24ed443"
+        }
+      ],
+      "delta": "Kayalto2026 Chad D.exilis grain fiber3.82 sugar85.46 ash1.53 g/100g; conditional sum90.81 residual9.19 only if disjoint, no starch or Pangola safety; Kenya and R168 held.",
+      "next": "Full assay moisture/starch/species/part; no consumption.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}

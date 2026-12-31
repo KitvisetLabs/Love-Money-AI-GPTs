@@ -462,3 +462,5 @@ undefined
 - R182: [independent A11/B5 and LMH PEACE R32 + ACCESS R26](integration/CROSS_PROJECT_INTEGRATION_R182.md). Research-owner: Kanutsanan Pongpanna.
 
 - LM CORE R260: [Thai VAT enactment and transitional claim](LM-HIST-REL-R260.md), statute scans and historical Revenue Department ruling. Research-owner: Kanutsanan Pongpanna.
+
+- R183: [independent A11/B5 and LMH PEACE R33 + ACCESS R27](integration/CROSS_PROJECT_INTEGRATION_R183.md). Research-owner: Kanutsanan Pongpanna.

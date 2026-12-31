@@ -1,3 +1,5 @@
+- **R183:** [16 สายหลักสองชุดและ LMH PEACE R33 + ACCESS R27](research/integration/CROSS_PROJECT_INTEGRATION_R183.md) · [A 11](research/integration/core_research_round_r183.json) · [B 5](research/integration/special_research_round_r183.json).
+
 - **LM CORE R260:** [ไทย: กฎหมาย VAT และรอยต่อภาษีการค้า](research/LM-HIST-REL-R260.md) · [machine packet](research/datasets/LM-HIST-REL-R260.json).
 
 - **R182:** [16 สายหลักสองชุดและ LMH PEACE R32 + ACCESS R26](research/integration/CROSS_PROJECT_INTEGRATION_R182.md) · [A 11](research/integration/core_research_round_r182.json) · [B 5](research/integration/special_research_round_r182.json).
