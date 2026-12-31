@@ -1,0 +1,117 @@
+{
+  "round": "R165",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R165:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "31c5255b6fd0a8da7f916aafc0118f795fe82df1",
+          "path": "benchmarks/results/scm-gate002-margin-canonical-scope-2026-12-31.json",
+          "blob": "c16557dc8621efc1910a03d4d5c4fd0a66483228"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "31c5255b6fd0a8da7f916aafc0118f795fe82df1",
+          "path": "docs/SCM_GATE002_MARGIN_CANONICAL_SCOPE_2026-12-31.md",
+          "blob": "3f7e262c8b3c3f708dec7294510ff5976e3d4fcd"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "b2e57f03a4e97a4df2fae2f5f3f51490edba870f",
+          "path": "research_tracks/QGR-008_G_PHASE75_SCM2_TOY_WEIGHTED_COVERAGE_SCOPE_2026-12-31.md",
+          "blob": "4056c8163e8625f686e967cdbaf2c67c43041d4d"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "b2e57f03a4e97a4df2fae2f5f3f51490edba870f",
+          "path": "research_tracks/QGR-008_G_PHASE75_SCM2_TOY_WEIGHTED_COVERAGE_SCOPE_2026-12-31.json",
+          "blob": "3ac338fd177a1b78a3f08da02a749ec2118e1907"
+        }
+      ],
+      "delta": "608 canonical named rational controls64 accepted544 held; noncanonical equivalent, invalid denominator and whitespace held. 96 frozen source pairs and SHA exact. QGR weighted3/6 vs unweighted2/3,2/8 toy pass.",
+      "next": "Separate explicit missing evidence and exact boundary scopes.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R165:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "19a2f6fb6367d851668808e0685beeaf2ba5a8fb",
+          "path": "docs/aw_g03gi_rice_awd_seedling_age_water_service.json",
+          "blob": "beed915e98c9f5c9f1246a1c04b6cabe8b3d56a8"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "19a2f6fb6367d851668808e0685beeaf2ba5a8fb",
+          "path": "docs/aw_g03gj_pangola_split_nitrogen_water_comparator_scope.json",
+          "blob": "ae1dc187db13e20b21cd3ced2f31cea78b9f2633"
+        }
+      ],
+      "delta": "Rice total water −42.8–53.7%, 21d best productivity vs 30d less input/yield; Pangola historic nitrogen unit conversion 0/87.5/112.5/150kg/ha vs ambiguous75kg/ha, no advice or water response.",
+      "next": "Matched actual water service and cost.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R165:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "af7077326746e8b3537012322616c19beba554b6",
+          "path": "research/operations/PG_R165_AIR_N_ANNUAL_POTENTIAL_SCOPE_2026-12-31.md",
+          "blob": "e944401213e47f23ddb8e73da8af64e814216940"
+        }
+      ],
+      "delta": "Azolla annualized potential35t×3.5%=1225kg N/ha/y versus rounded1200, not actual delivery or recipient crop.",
+      "next": "Mass provenance and safety constraints.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R165:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "af7077326746e8b3537012322616c19beba554b6",
+          "path": "research/operations/PG_R165_FUEL_TAIWAN_LCA_DENOMINATOR_SCOPE_2026-12-31.md",
+          "blob": "8f7f4f9e14b7eced42a4dfa05ef9edba8279a623"
+        }
+      ],
+      "delta": "Taiwan ethanol weight-burden index rice100/Napier53/Eucalyptus72, differs by acreage and ethanol-yield denominator, no liquid fuel LCA.",
+      "next": "High level LCA boundaries, no hazardous process.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R165:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "af7077326746e8b3537012322616c19beba554b6",
+          "path": "research/operations/PG_R165_FOOD_FONIO_MINERAL_MATRIX_KENYA_SCOPE_2026-12-31.md",
+          "blob": "e77ce8fdd95827f923d19e8dfd3521fa2f4d3e72"
+        }
+      ],
+      "delta": "Mali white fonio grain Fe/Zn/phytate concentration ratios.037572/.6875/.251509 not retention or Pangola, Kenya held.",
+      "next": "Direct species/part and safety evidence, no consumption.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}

@@ -1,3 +1,5 @@
+- **R165:** [16 สายหลักสองชุดและ LMH PEACE R15 + ACCESS R09](research/integration/CROSS_PROJECT_INTEGRATION_R165.md) · [A 11](research/integration/core_research_round_r165.json) · [B 5](research/integration/special_research_round_r165.json).
+
 - **LM CORE R242:** [ศูนย์ซิกข์เลสเตอร์: การตรวจอิสระ เงินฝาก ค่าใช้จ่ายชุมชน](research/LM-HIST-REL-R242.md) · [machine packet](research/datasets/LM-HIST-REL-R242.json).
 
 - **R164:** [16 สายหลักสองชุดและ LMH PEACE R14 + ACCESS R08](research/integration/CROSS_PROJECT_INTEGRATION_R164.md) · [A 11](research/integration/core_research_round_r164.json) · [B 5](research/integration/special_research_round_r164.json).
