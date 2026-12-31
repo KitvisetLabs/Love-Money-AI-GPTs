@@ -1,0 +1,162 @@
+{
+  "packet": "LM-HIST-REL-R228",
+  "task": "CORE:Love-Money-AI-GPTs / LM-HIST / international trade diplomacy and financial institutions",
+  "input": "490509519240f846777bb557a6236ab971a8a7ce",
+  "access_date": "2026-12-31",
+  "sources": [
+    {
+      "id": "US-SIAM-1833",
+      "creator": "Siam and United States plenipotentiaries; United States Statutes at Large, vol.8 pp454–456",
+      "url": "https://www.govinfo.gov/content/pkg/STATUTE-8/pdf/STATUTE-8-Pg454.pdf",
+      "locator": "printed pp454–455 Art1/2/3/4/6",
+      "rights": "historical government treaty text; factual paraphrase, no reproduced pages",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "US-SIAM-1856",
+      "creator": "Siam and United States plenipotentiaries; Treaties and Other International Agreements of the United States 1776–1949, vol.11 printed985–987",
+      "url": "https://tile.loc.gov/storage-services/service/ll/lltreaties/lltreaties-ustbv011/lltreaties-ustbv011.pdf#page=1003",
+      "locator": "ArtVI VIII X XI, printed985–987",
+      "rights": "historical treaty text in government collection; factual paraphrase only",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "GB-SIAM-1855",
+      "creator": "Siam and British plenipotentiaries; World and Japan database transcript",
+      "url": "https://worldjpn.net/documents/texts/docs/18550418.T1E.html",
+      "locator": "Arts I II VI VIII X XI XII",
+      "rights": "historical treaty facts only; transcript itself attributes Wikisource, not independent manuscript, full text not reproduced",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "NAT-1855",
+      "creator": "National Archives of Thailand",
+      "url": "https://www.nat.go.th/คลังความรู้/รายละเอียด/ArticleId/1538/-Bowring-Treaty",
+      "locator": "archive catalogue entry กต 78/22",
+      "rights": "attribution and factual metadata only",
+      "source_bytes_verified": false
+    }
+  ],
+  "model": {
+    "us1833": {
+      "signed": "1833-03-20",
+      "ratifications_exchanged": "1836-04-14",
+      "sale_rate_tical_per_fathom": 1700,
+      "specie_purchase_rate_tical_per_fathom": 1500,
+      "fathom_english_inches": 78,
+      "fathom_siamese_inches": 96,
+      "measurement_replaces_other_listed_charges": true,
+      "refit_refresh_market_only_exempt": true,
+      "reciprocal_commercial_debt_asset_sale": true,
+      "residual_discharge_and_personal_punishment_bar": true,
+      "actual_debt_relief": null,
+      "actual_peace_effect": null,
+      "actual_receipts": null
+    },
+    "us1856": {
+      "signed": "1856-05-29",
+      "import_value_rate": "3/100",
+      "measurement_replaced": true,
+      "full_drawback_unsaleable_reexported": true,
+      "one_export_impost": true,
+      "bullion_personal_effects_free": true,
+      "joint_valuation_assessment_max_each": 2,
+      "joint_panel_limit_total": 4,
+      "scarcity_export_notice_days": 30,
+      "revision_wait_years": 10,
+      "revision_notice_months": 12,
+      "religious_exercise_for_US_citizens": true,
+      "worship_site_consent": true,
+      "master_service_consent_restriction": true,
+      "actual_receipts": null,
+      "actual_dispute_resolution": null,
+      "actual_peace_effect": null
+    },
+    "gb1855": {
+      "signed": "1855-04-18",
+      "effective_stipulated": "1856-04-06",
+      "import_value_rate": "3/100",
+      "one_export_impost": true,
+      "joint_valuation_assessment_max_each": 2,
+      "christian_exercise_for_British_subjects": true,
+      "worship_site_consent": true,
+      "master_service_consent_restriction": true,
+      "scarcity_notice_days_in_transcribed_article": null,
+      "revision_wait_years": 10,
+      "revision_notice_months": 12,
+      "archive_ref": "กต 78/22",
+      "actual_receipts": null,
+      "actual_peace_effect": null
+    },
+    "synthetic_comparison": {
+      "breadth_fathom": 5,
+      "old_selling_duty_tical": 8500,
+      "old_purchase_only_duty_tical": 7500,
+      "old_gap_tical": 1000,
+      "old_rate_ratio": "17/15",
+      "assumed_import_value_tical": 100000,
+      "new_import_duty_tical": 3000,
+      "conditional_equal_old_sell_import_value_tical": "850000/3",
+      "conditional_equal_old_purchase_import_value_tical": 250000,
+      "comparison_scope": "Arithmetic equality of old measurement duty and new import duty alone, not comparable total fiscal burden; export and cargo value actual unknown.",
+      "actual_trade_volume": null,
+      "actual_revenue_change": null,
+      "actual_peace_effect": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Trace primary customs revenue, actual claims, court/consular reports and Thai language versions; compare other regions. Treat religious/trade status and peace clauses as institutional context not observed outcomes."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Trace primary customs revenue, actual claims, court/consular reports and Thai language versions; compare other regions. Treat religious/trade status and peace clauses as institutional context not observed outcomes."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Trace primary customs revenue, actual claims, court/consular reports and Thai language versions; compare other regions. Treat religious/trade status and peace clauses as institutional context not observed outcomes."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Trace primary customs revenue, actual claims, court/consular reports and Thai language versions; compare other regions. Treat religious/trade status and peace clauses as institutional context not observed outcomes."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Trace primary customs revenue, actual claims, court/consular reports and Thai language versions; compare other regions. Treat religious/trade status and peace clauses as institutional context not observed outcomes."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Trace primary customs revenue, actual claims, court/consular reports and Thai language versions; compare other regions. Treat religious/trade status and peace clauses as institutional context not observed outcomes."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Trace primary customs revenue, actual claims, court/consular reports and Thai language versions; compare other regions. Treat religious/trade status and peace clauses as institutional context not observed outcomes."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Trace primary customs revenue, actual claims, court/consular reports and Thai language versions; compare other regions. Treat religious/trade status and peace clauses as institutional context not observed outcomes."
+    }
+  ],
+  "limits": [
+    "Treaty stipulation differs from observed implementation and causal peace outcomes.",
+    "No legal or financial advice; historic dates and article scope only.",
+    "Transcription source identity and rights limited; no source byte hash or purported independent exact edition verification."
+  ]
+}

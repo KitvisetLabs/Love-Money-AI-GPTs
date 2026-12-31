@@ -5852,6 +5852,26 @@ def verify_r227():
     assert e["sworn_report"] and f["same_label16half_not_identity"] and all(v is None for block in m.values() for k,v in block.items() if k.startswith("actual_")) and len(p["lane_status"])==8
     print("R227: regularized rent, residual mismatch, undertaking and oath boundaries")
 
+
+def verify_r228():
+    from fractions import Fraction as F
+    from pathlib import Path
+    import json
+    p=json.loads((Path(__file__).parent/"datasets/LM-HIST-REL-R228.json").read_text(encoding="utf-8")); m=p["model"]
+    assert p["task"].startswith("CORE:Love-Money-AI-GPTs") and len(p["sources"])==4
+    assert all(s["url"].startswith("https://") and s["locator"] and s["rights"] and not s["source_bytes_verified"] for s in p["sources"])
+    a,b,c,d=(m[k] for k in ("us1833","us1856","gb1855","synthetic_comparison"))
+    assert a["sale_rate_tical_per_fathom"]==1700 and a["specie_purchase_rate_tical_per_fathom"]==1500 and a["residual_discharge_and_personal_punishment_bar"]
+    assert d["breadth_fathom"]*a["sale_rate_tical_per_fathom"]==d["old_selling_duty_tical"]==8500 and d["breadth_fathom"]*a["specie_purchase_rate_tical_per_fathom"]==d["old_purchase_only_duty_tical"]==7500
+    assert d["old_selling_duty_tical"]-d["old_purchase_only_duty_tical"]==d["old_gap_tical"]==1000 and F(a["sale_rate_tical_per_fathom"],a["specie_purchase_rate_tical_per_fathom"])==F(d["old_rate_ratio"])==F(17,15)
+    rate=F(b["import_value_rate"]); assert rate==F(c["import_value_rate"])==F(3,100) and d["assumed_import_value_tical"]*rate==d["new_import_duty_tical"]==3000
+    assert F(d["old_selling_duty_tical"])/rate==F(d["conditional_equal_old_sell_import_value_tical"]) and F(d["old_purchase_only_duty_tical"])/rate==d["conditional_equal_old_purchase_import_value_tical"]
+    assert b["joint_valuation_assessment_max_each"]==c["joint_valuation_assessment_max_each"]==2 and 2*b["joint_valuation_assessment_max_each"]==b["joint_panel_limit_total"]==4
+    assert b["one_export_impost"] and c["one_export_impost"] and b["master_service_consent_restriction"] and c["master_service_consent_restriction"] and b["worship_site_consent"] and c["worship_site_consent"]
+    assert b["scarcity_export_notice_days"]==30 and c["scarcity_notice_days_in_transcribed_article"] is None
+    assert all(v is None for block in m.values() for k,v in block.items() if k.startswith("actual_")) and len(p["lane_status"])==8
+    print("R228: historic trade, debt and religious scope, independent arithmetic only; no source-byte or peace efficacy claim")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6078,3 +6098,4 @@ if __name__=="__main__":
     verify_r225()
     verify_r226()
     verify_r227()
+    verify_r228()

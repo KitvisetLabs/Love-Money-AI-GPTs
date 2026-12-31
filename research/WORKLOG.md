@@ -344,3 +344,5 @@ undefined
 - 2026-12-31 R227 original core: TM3709–3714 source arithmetic, independent payment not proven. 18:42 ICT owner clarifies all 16 are principal; autonomous sublanes within each, resource-aware. Research-owner: Kanutsanan Pongpanna.
 
 - 2026-12-31 R150 A11 B5 separate substantive results, 11 local charter pins, finance global focus, 48 artifacts, 10 checks. Research-owner: Kanutsanan Pongpanna.
+
+- 2026-12-31 R228 original international trade/diplomatic finance sublane, 1833/1855/1856 treaty article scope and synthetic comparison, peace outcome null. Research-owner: Kanutsanan Pongpanna.
