@@ -1,0 +1,117 @@
+{
+  "round": "R182",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R182:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "0fc3768a981788874aa9c1116e6258bd92c18a6c",
+          "path": "benchmarks/results/scm-gate002-group-count-expected-scope-2026-12-31.json",
+          "blob": "112c9ddb23446baa61b422ab6499b9c81d8ccff9"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "0fc3768a981788874aa9c1116e6258bd92c18a6c",
+          "path": "docs/SCM_GATE002_GROUP_COUNT_EXPECTED_SCOPE_2026-12-31.md",
+          "blob": "098eb630dc013f736a5b68b19f1898376544cc2a"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "c6828bb86824b8728c94617b06611040f262ef23",
+          "path": "research_tracks/QGR-008_G_PHASE92_SCM2_TOY_EXPECTED_MAPPING_INJECTIVITY_2026-12-31.md",
+          "blob": "14e3c5a9552106125b621cff9da3e6f6bc8b9587"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "c6828bb86824b8728c94617b06611040f262ef23",
+          "path": "research_tracks/QGR-008_G_PHASE92_SCM2_TOY_EXPECTED_MAPPING_INJECTIVITY_2026-12-31.json",
+          "blob": "08afb2085ccb253fb1359f1ab7264b318cb2ac78"
+        }
+      ],
+      "delta": "736 focused controls64 accepted672 held incl64 expected-scope and64 expected-lineage; exact96 margins, prior broad R1801056/R1701088 kept. QGR injective predeclared map2/7 toy, no empirical evidence.",
+      "next": "Separate independently expected revision and mapping scope.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R182:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "7cc641a0690f5504ce94e5a0c075c3de75b0cf98",
+          "path": "docs/aw_g03hq_morshed_rice_total_water_and_yield_conflict.json",
+          "blob": "283b1464518d960d5e9a61dc6020ab99cb8624b5"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "7cc641a0690f5504ce94e5a0c075c3de75b0cf98",
+          "path": "docs/aw_g03hr_balbuena_pangola_grazing_interval_scope.json",
+          "blob": "b678ddfbd973c3162e12f9d366aed7f49e1fd0d0"
+        }
+      ],
+      "delta": "Morshed total water126.8/111.8/106.8/101.8cm incl rain; T2/3 reduction19.29/25.88 vs printed15.49/22.39. Balbuena5.6/6.8t DM/ha, grazing58/44.2d not irrigation.",
+      "next": "Matched actual field delivery and qualified service.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R182:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "9355429baebe8a3f9df57125e291ca010cd13661",
+          "path": "research/operations/PG_R182_AIR_N_CO_CULTIVATION_RANGE_SCOPE_2027-01-01.md",
+          "blob": "961f7076830d82ec32264543ecaa16db4304fd91"
+        }
+      ],
+      "delta": "Yang2025 N2O remaining .914–.983 / yield1.062–1.083 yields conditional intensity .843952–.925612 not paired data or tracer N; R176 hold.",
+      "next": "Matched treatment row and N tracer evidence.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R182:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "9355429baebe8a3f9df57125e291ca010cd13661",
+          "path": "research/operations/PG_R182_FUEL_COPRODUCT_DAMAGE_SCOPE_2027-01-01.md",
+          "blob": "c189fdb42c737ba94244b7b3c610edfc9b881d7e"
+        }
+      ],
+      "delta": "Mojoodi2026 alternate straw H2+silica LCA metrics .0016 DALY,.0000033 species-year,22.7 USD2013 resource impact not price or licensed fuel; functional unit mass unknown.",
+      "next": "Exact functional unit and finished-fuel scope; high-level only.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R182:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "9355429baebe8a3f9df57125e291ca010cd13661",
+          "path": "research/operations/PG_R182_FOOD_FONIO_SCREENING_LINEAGE_SCOPE_2027-01-01.md",
+          "blob": "7c573db2fe5fccd438750e92487f7378eb356d3c"
+        }
+      ],
+      "delta": "Ezekiel2012 52 fonio/30 sesame metabolite identities union55 gives conditional shared27, possible overlapping material with2014 not independent prevalence; Kenya/R168 held.",
+      "next": "Direct species/part voucher and qualified safety evidence.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}

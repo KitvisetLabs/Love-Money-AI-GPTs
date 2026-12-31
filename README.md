@@ -1,3 +1,5 @@
+- **R182:** [16 สายหลักสองชุดและ LMH PEACE R32 + ACCESS R26](research/integration/CROSS_PROJECT_INTEGRATION_R182.md) · [A 11](research/integration/core_research_round_r182.json) · [B 5](research/integration/special_research_round_r182.json).
+
 - **LM CORE R259:** [ไทยและ GATT ช่วงเปลี่ยนผ่านภาษี 1982–1991](research/LM-HIST-REL-R259.md) · [machine packet](research/datasets/LM-HIST-REL-R259.json).
 
 - **R181:** [16 สายหลักสองชุดและ LMH PEACE R31 + ACCESS R25](research/integration/CROSS_PROJECT_INTEGRATION_R181.md) · [A 11](research/integration/core_research_round_r181.json) · [B 5](research/integration/special_research_round_r181.json).
