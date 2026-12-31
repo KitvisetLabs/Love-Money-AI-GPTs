@@ -1,0 +1,59 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "round": "R201",
+  "central_commit": "300a5ed18794c8d4393756c0f50cc046cdd4d8a7",
+  "central_ledger_blob": "98ad57d27f2a5cb33720701e16cf11ac8bcad11a",
+  "source_commit": "57a78f248488f86a8289cd02a43e5a8c091fc46b",
+  "run": 53035647621,
+  "job": 164222499384,
+  "pins": [
+    {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "commit": "983fde7e0d8a05dabaa312da5076eef5dd100c00",
+      "path": "research/quant-trading/prototypes/synthetic-recovery-authority-result-count-next-ancestry-chain-v1/validation-result.json",
+      "blob": "8783bebcc421096bb9e9e706fd5eca785e156b5d"
+    },
+    {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "commit": "983fde7e0d8a05dabaa312da5076eef5dd100c00",
+      "path": "docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-next-ancestry-chain-v1/validation-result.json",
+      "blob": "423317aa01824612c743779f6d372b058326cde0"
+    },
+    {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "commit": "983fde7e0d8a05dabaa312da5076eef5dd100c00",
+      "path": "docs/model-registry/structural-validation-result-364-r201.json",
+      "blob": "0c3166c8c8b301df4f67ba5e29ec99ef005a9619"
+    },
+    {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "commit": "983fde7e0d8a05dabaa312da5076eef5dd100c00",
+      "path": "docs/r201-next-evidence-confirmation.json",
+      "blob": "09017730e2649f483048e89435304a8ec7191324"
+    }
+  ],
+  "independent_job_packet_exact": [
+    [
+      "ACTUAL_HOST_KIT_RECOVERY_AUTHORITY_RESULT_COUNT_NEXT_ANCESTRY_CHAIN",
+      1,
+      true,
+      49
+    ],
+    [
+      "ACTUAL_HOST_KIT_THAI_CONTEXT_TOKEN_RESULT_COUNT_NEXT_ANCESTRY_CHAIN",
+      1,
+      true,
+      49
+    ],
+    [
+      "ACTUAL_HOST_MODEL_REGISTRY_STRUCTURE",
+      1,
+      true,
+      null
+    ]
+  ],
+  "previous_corrected_archive": "71d00d3f07ae5f4a5fa6f0b67758b3284802bcbb",
+  "semantic_rows_unchanged": true,
+  "actual_native_devices": 0,
+  "scope": "Unique NEXT class removes historical R185 parser ambiguity; same 49 row result. Earlier R201 central evidence remains true and immutable."
+}
