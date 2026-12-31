@@ -6436,6 +6436,15 @@ def verify_r264():
     assert [a-n for a,n in zip(f["net_government_revenue"],b["treasury_revenue"])]==d["net_fpo_minus_bot"]==[6063,-787,1984] and m["limits"]["actual_gross_net_full_bridge"] is None
     print("R264 official historical refund and net arithmetic, residual remains; blank not actual zero")
 
+def verify_r265():
+    m=json.loads((DATA/"LM-HIST-REL-R265.json").read_text(encoding="utf-8"))["model"]; a=m["edition_2017"]; b=m["edition_2022"]; d=m["derived"]
+    assert {k:[n-o for n,o in zip(b[k],a[k])] for k in a}==d["revisions"] and d["revisions"]["net"]==[-2,-2,-2]
+    assert [n-(g-h) for n,g,h in zip(b["net"],b["gross"],b["deduct"])]==d["net_print_minus_recomputed"]==[0,1,-1] and [n-v-o for n,v,o in zip(b["refund_total"],b["refund_vat"],b["refund_other"])]==d["refund_print_minus_components"]==[0,0,-1]
+    assert [x-y for x,y in zip(b["gdp_fy"],b["gdp_cy"])]==d["fy_minus_cy_gdp"]==[9031,-50267,-80597]
+    assert [round(100*x/y,3) for x,y in zip(b["vat"],b["gdp_fy"])]==b["published_vat_fy_pct"] and [round(100*x/y,3) for x,y in zip(b["vat"],b["gdp_cy"])]==b["published_vat_cy_pct"]
+    assert [round(100*x/y,3) for x,y in zip(b["net"],b["gdp_fy"])]==b["published_net_fy_pct"] and d["net_fy_pct"][2]>d["net_fy_pct"][1] and d["net_cy_pct"][2]<d["net_cy_pct"][1] and all(v is None for v in m["limits"].values())
+    print("R265 historical edition residuals and fiscal/calendar denominators; no causal or current law claim")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6699,3 +6708,4 @@ if __name__=="__main__":
     verify_r262()
     verify_r263()
     verify_r264()
+    verify_r265()

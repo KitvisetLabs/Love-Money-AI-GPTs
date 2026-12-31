@@ -1,3 +1,5 @@
+- **LM CORE R265:** [ฉบับรายได้รัฐบาลและตัวหาร GDP FY/CY](research/LM-HIST-REL-R265.md) · [machine packet](research/datasets/LM-HIST-REL-R265.json).
+
 - **R187:** [16 สายหลักสองชุดและ LMH PEACE R37 + ACCESS R31](research/integration/CROSS_PROJECT_INTEGRATION_R187.md) · [A 11](research/integration/core_research_round_r187.json) · [B 5](research/integration/special_research_round_r187.json).
 
 - **LM CORE R264:** [สะพานรายได้-เงินคืนภาษี 2541–2543](research/LM-HIST-REL-R264.md) · [machine packet](research/datasets/LM-HIST-REL-R264.json).
