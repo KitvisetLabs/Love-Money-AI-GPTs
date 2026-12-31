@@ -1,0 +1,117 @@
+{
+  "round": "R195",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R195:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "dcf2e230cad5b97bbcde4473e1ba389afc87e1c4",
+          "path": "benchmarks/results/scm-gate002-group-count-anchor-lineage-2026-12-31.json",
+          "blob": "071b679cb0087b5ac17d7420154d6d3fc9b7a069"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "dcf2e230cad5b97bbcde4473e1ba389afc87e1c4",
+          "path": "docs/SCM_GATE002_GROUP_COUNT_ANCHOR_LINEAGE_2026-12-31.md",
+          "blob": "9dacdb57d533bdf1052a872b9d77bd13667c9c18"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "eadc968a37dbb5449a2b0024270d91530e8fe8a1",
+          "path": "research_tracks/QGR-008_G_PHASE105_SCM2_TOY_STAGE_PAIR_PAYLOAD_2026-12-31.md",
+          "blob": "33e17a59faa676240988293f2b478679d633c3ed"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "eadc968a37dbb5449a2b0024270d91530e8fe8a1",
+          "path": "research_tracks/QGR-008_G_PHASE105_SCM2_TOY_STAGE_PAIR_PAYLOAD_2026-12-31.json",
+          "blob": "d844ed303e6f0e2905b6d180538a11aa5a616d40"
+        }
+      ],
+      "delta": "1056 focused anchor-lineage checks64 accepted992 held, independent new64 and 96 margin rows, distinct R187/R180 1056; QGR toy stage pair payload2/7, no empirical measurement.",
+      "next": "Next independently expected anchor lineage scope.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R195:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "aa5eadc8e329013e5a174ca5ecba859ec5a8291e",
+          "path": "docs/aw_g03iq_islam_rice_validation_fixed_input.json",
+          "blob": "0ad019d07faeab157d44f09a51d1a5ebfce200bd"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "aa5eadc8e329013e5a174ca5ecba859ec5a8291e",
+          "path": "docs/aw_g03ir_middleton_crop_cut_frequency_service.json",
+          "blob": "02677ee95946cebebe80b0710bcf13422e43b4a8"
+        }
+      ],
+      "delta": "Islam 2025 validation separate prior 2024 overlap; rounded WP .89/.61+45.9016% vs reported43.8, derived WP not independent; Middleton48 weeks intervals3/6/12 nominal16/8/4, not actual cuts or water service.",
+      "next": "Matched actual meter, crop water service and yield.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R195:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "c6c6868cd000972054e14664e70986366b2ab861",
+          "path": "research/operations/PG_R195_AIR_N_CULTIVAR_TRACER_CONTRAST_2027-01-01.md",
+          "blob": "db269368edc2b7115d688610d5b915d13c381c76"
+        }
+      ],
+      "delta": "Liu2025 standard-N cultivar rice root tracer9.22/4.15=2.221687; heterotrophic changes−15.799%/+188.182% opposite; CC BY-NC-ND4 source only.",
+      "next": "Independent actual nitrate/fertilizer denominator or matched tracer.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R195:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "c6c6868cd000972054e14664e70986366b2ab861",
+          "path": "research/operations/PG_R195_FUEL_ETHANOL_ENERGY_RATIO_SCOPE_2027-01-01.md",
+          "blob": "e5487daeaed446ddf834f948b321bb49cbfdad6c"
+        }
+      ],
+      "delta": "Patel/Singh2024 ethanol NER1.20/3.10/3.28, inverse .833/.323/.305 conditional; cradle-to-gate1L, rice exact GHG unknown, not gasoline/diesel.",
+      "next": "Independent finished diesel/gasoline high-level LCA denominator, no processing claims.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R195:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "c6c6868cd000972054e14664e70986366b2ab861",
+          "path": "research/operations/PG_R195_FOOD_HAY_COMPOSITION_AND_KENYA_SOURCE_2027-01-01.md",
+          "blob": "c7a17a9cc2b2c0ddd08e308cc073d4ee879d389f"
+        }
+      ],
+      "delta": "Hunter/Siebert1985 Pangola hay cell soluble212.52 vs water soluble189g/kgDM difference23.52; Speargrass151.753−190=−38.247 adverse; neither starch. Hunter1970 primary table still inaccessible. Kabarak recognition event not food clearance.",
+      "next": "Original isolated starch analytical table, authenticated tissue and Kenya clearance sources.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}
