@@ -268,3 +268,5 @@ undefined
 - R131 — [five priorities and eleven repos](integration/CROSS_PROJECT_INTEGRATION_R131.md), 41 pins, eight independent checks, source/CI status. Owner Kanutsanan Pongpanna.
 
 - R209 — TM3591–3594 exact source, interest-free grain obligation22½ vs prior14, conditional default price, customary-charge copy and inheritance claim. Owner Kanutsanan Pongpanna.
+
+- R132 — [five priorities and eleven repos](integration/CROSS_PROJECT_INTEGRATION_R132.md), Thai summary, 41 pins, eight independent checks. Owner Kanutsanan Pongpanna.

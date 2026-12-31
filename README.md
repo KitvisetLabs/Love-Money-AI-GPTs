@@ -46,7 +46,11 @@
 
 [Petition, settlement and bank docket scope](research/LM-HIST-REL-R204.md) · [machine-readable evidence](research/datasets/LM-HIST-REL-R204.json). Distinguish copper/silver penalty and source-dependent tax records.
 
-## Latest R131 source publication (2026-12-31 ICT)
+## Latest R132 source publication (2026-12-31 ICT)
+
+[ห้าสายหลัก / Five priority lanes and 11 repositories](research/integration/CROSS_PROJECT_INTEGRATION_R132.md) · [41 exact artifacts](research/integration/cross_project_integration_r132.json). SCM ตัวส่วนที่รับประกัน, น้ำเกษตรและต้นทุน, N รายช่วงวัย, สมบัติเชื้อเพลิง, หญ้าแห้งและอาหารปลอดภัย. 364 model refs, 73 screened directions, AW2341 checks, four PRs unmerged.
+
+## Historical R131 source publication (2026-12-31 ICT)
 
 [Five priority lane results and all 11 repositories](research/integration/CROSS_PROJECT_INTEGRATION_R131.md) · [41 exact artifacts](research/integration/cross_project_integration_r131.json). SCM bounded selection boxes, rice drought/salinity and AW quality, legume N attribution, historical lge cost, Pangola regrowth composition. 364 model refs, 72 screened directions, AW2326 checks, four PRs unmerged.
 
