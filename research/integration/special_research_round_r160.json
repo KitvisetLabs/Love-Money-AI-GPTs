@@ -1,0 +1,117 @@
+{
+  "round": "R160",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R160:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "b7206d0c805cf74ca1f1bec07035a83d50960511",
+          "path": "benchmarks/results/scm-gate002-null-reason-overlap-2026-12-31.json",
+          "blob": "d673666e92a2aa1bb8009fb9996cc70df37d718b"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "b7206d0c805cf74ca1f1bec07035a83d50960511",
+          "path": "docs/SCM_GATE002_NULL_REASON_OVERLAP_2026-12-31.md",
+          "blob": "a3469563a5ca01b862488bf65958f3fdd911e0ee"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "c83dfbe558cca1355b88c8bef0c751af1af4e161",
+          "path": "research_tracks/QGR-008_G_PHASE70_SCM2_TOY_BYTE_TYPE_ORDER_HYPOTHESIS_2026-12-31.md",
+          "blob": "06a3ee6d5568c14450fb3aa4e433dc3eb36e863b"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "c83dfbe558cca1355b88c8bef0c751af1af4e161",
+          "path": "research_tracks/QGR-008_G_PHASE70_SCM2_TOY_BYTE_TYPE_ORDER_HYPOTHESIS_2026-12-31.json",
+          "blob": "056c780b5e412c2b4786a680572089af482027ea"
+        }
+      ],
+      "delta": "320 synthetic controls64 accepted256 held; 96 frozen source classes39 feasible35 support-only17 support+covariance5 covariance-only; no empty. Independent SHA exact; QGR typed order 2/8 toy, no detection.",
+      "next": "Continue overlap/missingness scope with independent negative controls.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R160:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "233f0faf7cd94bc98ed33187f1130ca4de377d0b",
+          "path": "docs/aw_g03fy_rice_resource_subsidy_denominator.json",
+          "blob": "0113dea713db6d526395a856f70d76d09f62a252"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "233f0faf7cd94bc98ed33187f1130ca4de377d0b",
+          "path": "docs/aw_g03fz_pangola_depth_target_not_metered_irrigation.json",
+          "blob": "134e00e393f528c20fa035d7c08a64cb946e5ddc"
+        }
+      ],
+      "delta": "Rice 600THB/rai /683kg/rai =878.477THB/t subsidy allocation, not water tariff. Pangola plot geometric1.5m³ not metered, array48m³.",
+      "next": "Matched service and usable water.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R160:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "b7345a672c2709b69bc5b601e8740d4172c195f5",
+          "path": "research/operations/PG_R160_AIR_N_POT_YIELD_DENOMINATOR_SCOPE_2026-12-31.md",
+          "blob": "e0fe67f16926ae978027446ba2b165e13c54e4e4"
+        }
+      ],
+      "delta": "Bangladesh mixed compost pot yield recalculated61.3885/105.0035/123.0139% not air nitrogen.",
+      "next": "Source attribution, measured N provenance.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R160:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "b7345a672c2709b69bc5b601e8740d4172c195f5",
+          "path": "research/operations/PG_R160_FUEL_COPRODUCT_LCA_SCOPE_2026-12-31.md",
+          "blob": "a3c1009481b13ef02940947b84eea0314ed7c4dc"
+        }
+      ],
+      "delta": "Historical coproduct-credited LCA −15 kgCO2e/t straw not product-specific fuel LCA.",
+      "next": "High-level system boundary and economics, no hazardous process.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R160:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "b7345a672c2709b69bc5b601e8740d4172c195f5",
+          "path": "research/operations/PG_R160_FOOD_GHANA_CONFERENCE_KENYA_SCOPE_2026-12-31.md",
+          "blob": "8c2bdd9f455b628eb45f8bac82ec5b35c8eb80e7"
+        }
+      ],
+      "delta": "Ghana Digitaria exilis grain 6/9 formulations historical similar acceptability, not Pangola or 60/90 people. Kenya primary source held.",
+      "next": "Direct species/part and safety evidence, no consumption.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}

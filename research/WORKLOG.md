@@ -380,3 +380,5 @@ undefined
 - R236: [historic Waqf register/finance source reconciliation](LM-HIST-REL-R236.md). Research-owner: Kanutsanan Pongpanna.
 
 - R159: [independent A11/B5 and LMH PEACE R09 + ACCESS R01](integration/CROSS_PROJECT_INTEGRATION_R159.md). Research-owner: Kanutsanan Pongpanna.
+
+- R160: [independent A11/B5 and LMH PEACE R10 + ACCESS R04](integration/CROSS_PROJECT_INTEGRATION_R160.md). Research-owner: Kanutsanan Pongpanna.
