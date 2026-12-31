@@ -1,3 +1,5 @@
+- **LM CORE R238:** [บัญชีสอบบัญชีจริง: กองทุนและเงินสดสถาบันพุทธศาสนาอังกฤษ](research/LM-HIST-REL-R238.md) · [machine packet](research/datasets/LM-HIST-REL-R238.json).
+
 - **R160:** [16 สายหลักสองชุดและ LMH PEACE R10 + ACCESS R04](research/integration/CROSS_PROJECT_INTEGRATION_R160.md) · [A 11](research/integration/core_research_round_r160.json) · [B 5](research/integration/special_research_round_r160.json).
 
 - **LM CORE R237:** [บัญชีทรัพย์วัดซีลอนและไทย: งวดบัญชีกับการตรวจสอบ](research/LM-HIST-REL-R237.md) · [machine packet](research/datasets/LM-HIST-REL-R237.json).

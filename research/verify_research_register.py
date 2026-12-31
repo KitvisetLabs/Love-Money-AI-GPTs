@@ -5991,6 +5991,25 @@ def verify_r237():
     assert all(v is None for v in m["limits"].values()) and len(p["lane_status"])==8
     print("R237 historic temple reporting plus fictional stock-flow/receipt controls; no audit or actual funds established")
 
+def verify_r238():
+    d=json.loads((DATA/"LM-HIST-REL-R238.json").read_text(encoding="utf-8"))["model"]
+    a,b=d["years"]; c=d["conditional"]
+    for y in (a,b):
+        assert y["income"]-y["expenses"]==y["net_before_investment"]
+        assert y["net_before_investment"]-y["investment_loss"]==y["net_fund_change"]
+        assert y["opening_funds"]+y["net_fund_change"]==y["closing_funds"]
+        assert y["net_operating"]+y["net_investing"]+y["net_financing"]==y["cash_delta"]==y["cash_close"]-y["cash_open"]
+        assert y["restricted_close"]+y["designated_close"]+y["general_unrestricted_close"]==y["closing_funds"]
+    assert a["closing_funds"]==b["opening_funds"] and a["cash_close"]==b["cash_open"]
+    assert b["net_fund_change"]-b["cash_delta"]==c["fund_change_vs_cash_2025"]
+    assert b["current_assets"]-b["current_liabilities"]==c["net_current_assets_2025"]
+    assert a["current_assets"]-a["current_liabilities"]==c["net_current_assets_2024"]
+    assert c["net_current_assets_2025"]-c["net_current_assets_2024"]==c["net_current_assets_difference"]
+    assert b["general_unrestricted_close"]-a["general_unrestricted_close"]==c["general_unrestricted_change"]
+    assert b["restricted_close"]-a["restricted_close"]==c["restricted_change"]
+    assert all(v is None for v in d["limits"].values())
+    print("R238 historical reported audited funds versus cash, no current or beneficiary claim")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6227,3 +6246,4 @@ if __name__=="__main__":
     verify_r235()
     verify_r236()
     verify_r237()
+    verify_r238()

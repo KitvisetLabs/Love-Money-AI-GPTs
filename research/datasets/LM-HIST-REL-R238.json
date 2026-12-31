@@ -1,0 +1,142 @@
+{
+  "packet": "LM-HIST-REL-R238",
+  "task": "CORE:Love-Money-AI-GPTs / global monetary institutions and political economy",
+  "input": "6dbcdd48bd4ef669d874274d185ab9e8bbf30122",
+  "access_date": "2026-12-31",
+  "sources": [
+    {
+      "id": "UK-LBC-ACCOUNT-2025",
+      "creator": "London Buddhist Centre, council and independent auditor; Charity Commission for England and Wales, filed annual accounts FY2025",
+      "url": "https://register-of-charities.charitycommission.gov.uk/en/charity-search?_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_objectiveId=A18237895&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_mvcRenderCommandName=%2Ffull-print&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_organisationNumber=255420&p_p_cacheability=cacheLevelPage&p_p_id=uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet&p_p_lifecycle=2&p_p_mode=view&p_p_resource_id=%2Faccounts-resource&p_p_state=maximized",
+      "locator": "printed pp8–10 audit, pp12–14 statements, note29 comparator; public filed PDF text extraction",
+      "rights": "Select factual totals and independent arithmetic, no copied tables, identifiers of individual trustees or auditor signature; reuse license not verified",
+      "source_bytes_verified": false
+    }
+  ],
+  "model": {
+    "institution": {
+      "name": "London Buddhist Centre",
+      "jurisdiction": "England and Wales",
+      "period_end": "2025-03-31",
+      "comparison_end": "2024-03-31",
+      "independent_audit_opinion_reported": true,
+      "audit_scope": "financial statements, not all other information",
+      "ocr_continued_report_header_2024_conflicts_with_2025_statements": true
+    },
+    "years": [
+      {
+        "fy": 2024,
+        "income": 1955057,
+        "expenses": 1945069,
+        "net_before_investment": 9988,
+        "investment_loss": 40279,
+        "net_fund_change": -30291,
+        "opening_funds": 4520194,
+        "closing_funds": 4489903,
+        "cash_open": 802551,
+        "cash_close": 615116,
+        "net_operating": 214084,
+        "net_investing": -316832,
+        "net_financing": -84687,
+        "cash_delta": -187435,
+        "restricted_close": 24309,
+        "designated_close": 3954593,
+        "general_unrestricted_close": 511001,
+        "current_assets": 779944,
+        "current_liabilities": 229261
+      },
+      {
+        "fy": 2025,
+        "income": 1994869,
+        "expenses": 2109861,
+        "net_before_investment": -114992,
+        "investment_loss": 21916,
+        "net_fund_change": -136908,
+        "opening_funds": 4489903,
+        "closing_funds": 4352995,
+        "cash_open": 615116,
+        "cash_close": 589126,
+        "net_operating": 145459,
+        "net_investing": -80337,
+        "net_financing": -91112,
+        "cash_delta": -25990,
+        "restricted_close": 23830,
+        "designated_close": 3980875,
+        "general_unrestricted_close": 348290,
+        "current_assets": 690703,
+        "current_liabilities": 328121
+      }
+    ],
+    "conditional": {
+      "fund_change_vs_cash_2025": -110918,
+      "net_current_assets_2025": 362582,
+      "net_current_assets_2024": 550683,
+      "net_current_assets_difference": -188101,
+      "general_unrestricted_change": -162711,
+      "restricted_change": -479
+    },
+    "limits": {
+      "actual_current_balance": null,
+      "actual_spend_by_beneficiary": null,
+      "actual_free_cash": null,
+      "actual_title_verified": null,
+      "actual_external_community_effect": null,
+      "actual_causal_peace_effect": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare different audited religious institution, separate endowment restricted/unrestricted, funds, cash and actual payee delivery."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Compare different audited religious institution, separate endowment restricted/unrestricted, funds, cash and actual payee delivery."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Compare different audited religious institution, separate endowment restricted/unrestricted, funds, cash and actual payee delivery."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Compare different audited religious institution, separate endowment restricted/unrestricted, funds, cash and actual payee delivery."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Compare different audited religious institution, separate endowment restricted/unrestricted, funds, cash and actual payee delivery."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Compare different audited religious institution, separate endowment restricted/unrestricted, funds, cash and actual payee delivery."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Compare different audited religious institution, separate endowment restricted/unrestricted, funds, cash and actual payee delivery."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Compare different audited religious institution, separate endowment restricted/unrestricted, funds, cash and actual payee delivery."
+    }
+  ],
+  "limits": [
+    "Auditor's documented opinion is evidence of audit report, not independent re-audit or transaction-by-transaction verification. Report continuation header says 2024 while statements and auditor FY2025. Preserve as document/possible OCR inconsistency.",
+    "Actual historical reported values in GBP at specific entity/period only; no present balances, legal advice, comparison of religions, welfare outcome or peace causality.",
+    "Restrictions/designations do not equal cash; net asset and cash movement are different. No actual spend or beneficiaries inferred."
+  ]
+}
