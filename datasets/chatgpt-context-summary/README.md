@@ -191,3 +191,7 @@ The owner confirmed publication of screened research summaries only. [16 new rec
 ## v24 screened supplement
 
 73 records across 24 releases, 23 prior unchanged. [Manifest](research_directions_v24_manifest.json), [BitNet compatibility research question](research_directions_v24.jsonl), [verification](verify_research_directions_v24.py). No code, weights, raw chat, redistribution or training authorization.
+
+## v25 screened supplement
+
+74 records/25 releases, 24 older releases unchanged. [Manifest](research_directions_v25_manifest.json), [indoor Pangola drying research](research_directions_v25.jsonl), [verification](verify_research_directions_v25.py). No machine specs, raw chats or full-account export.

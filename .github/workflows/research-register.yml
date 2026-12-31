@@ -144,6 +144,7 @@ jobs:
       - run: python datasets/chatgpt-context-summary/verify_research_directions_v22.py
       - run: python datasets/chatgpt-context-summary/verify_research_directions_v23.py
       - run: python datasets/chatgpt-context-summary/verify_research_directions_v24.py
+      - run: python datasets/chatgpt-context-summary/verify_research_directions_v25.py
       - run: python research/verify_peace_place_scope_r73.py
       - run: python research/integration/verify_cross_project_integration_r73.py
       - run: python research/verify_peace_procurement_stage_r74.py
