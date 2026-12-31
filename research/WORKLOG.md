@@ -326,3 +326,5 @@ undefined
 - R223 — TM3683/3684/3685/3686/3689 separate property, grain pledge, irrigation loss and sacred flock claims. Owner Kanutsanan Pongpanna.
 
 - R146 — [five priorities, source attribution, eleven projects](integration/CROSS_PROJECT_INTEGRATION_R146.md), 42 exact artifacts, eleven independent checks, actual AW2555 pass, SCM3 separate commit preserved. Owner Kanutsanan Pongpanna.
+
+- R224 — TM3691/3693/3696–3698 receipt/request, release and register category scopes. Owner Kanutsanan Pongpanna.

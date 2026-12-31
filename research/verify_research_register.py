@@ -5716,6 +5716,35 @@ def verify_r223():
     assert f["same_date_property_claim_context_R222"] and f["actual_same_incident"] is None and f["actual_aggregate"] is None and len(p["lane_status"])==8
     print("R223: distinct grain obligations, irrigation claims and uncertain flock subgroup")
 
+def verify_r224():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    from fractions import Fraction as F
+    import hashlib
+    p=json.loads((DATA / "LM-HIST-REL-R224.json").read_text(encoding="utf-8")); m=p["model"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+bytes([0])+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); a=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and all(t in txt for t in a["tokens"])
+    a,b,c,d,e,f=(m[k] for k in ("received_and_requested","pledge_release","land_register","allocation_fragments","sacred_register_crosswalk","cross_scope"))
+    assert a["documentary_received_artaba_label"]==1 and a["requested_lentil_artabas"]+a["requested_fenugreek_artabas"]==a["conditional_requested_quantity_sum"]==4 and all(a[k] is None for k in ("received_item_identity","actual_requested_delivery","actual_combined_quantity"))
+    assert b["claimed_wheat_per_person_artabas"]==2 and b["release_and_return_instruction"] and b["sacred_animal_provision_role"] and all(b[k] is None for k in ("actual_number_persons","actual_total_wheat","actual_release"))
+    assert sum(map(F,c["village_area_components"]))-sum(map(F,c["garden_area_components"]))==F(c["village_remaining"])==F(139,2)
+    assert F(283,2)+130==F(c["primary_sacred_total"])==F(543,2) and F(c["primary_sacred_total"])+sum(map(F,c["secondary_sacred_components"]))==F(c["sacred_total"])==F(2335,8)
+    assert F(c["sacred_sown_restored"])==F(1203,8) and F(c["land_category_label"])==F(1091,32) and c["prior_R221_matching_area_not_identity"] and c["actual_title"] is None and c["actual_payment"] is None
+    assert sum(d["portion_labels"])==d["reported_total"]==50 and sum(d["other_portion_labels"])==sum(d["other_seed_status"])==d["other_total"]==40 and d["actual_distinct_allocations"] is None and d["actual_executed"] is None
+    assert sum(e["components_year41_42"])==e["conditional_total130"]==130 and F(e["primary_total"])==F(c["primary_sacred_total"]) and F(e["sacred_total"])==F(c["sacred_total"]) and e["wet_dry_source_difference"] and e["actual_same_plot"] is None and e["actual_independent_confirmation"] is None
+    assert f["same_label_34_3_32_not_title"] and f["actual_aggregate"] is None and len(p["lane_status"])==8
+    print("R224: received versus requested goods and overlapping restored land-register categories")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -5938,3 +5967,4 @@ if __name__=="__main__":
     verify_r221()
     verify_r222()
     verify_r223()
+    verify_r224()

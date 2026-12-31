@@ -38,7 +38,11 @@
 
 [69 curated research records / 20 preserved releases](datasets/chatgpt-context-summary/research_directions_v20_manifest.json). No raw transcript or full-account scope.
 
-## Latest historical-finance research R223
+## Latest historical-finance research R224
+
+- [R224 receipt and land register categories](research/LM-HIST-REL-R224.md): requested goods distinct; sacred land matched printed fractions, no independent title or payment.
+
+## Historical-finance research R223
 
 - [R223 wheat obligations, irrigation and sacred flock](research/LM-HIST-REL-R223.md): crop claims and separate units, conditional arithmetic, no actual collection.
 
