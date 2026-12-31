@@ -166,3 +166,6 @@ The owner confirmed publication of screened research summaries only. [16 new rec
 
 ## R125 coverage audit (31 Dec 2026)
 [Coverage audit](coverage-audit-r125.json): both R124 targeted search continuation cursors exhausted, duplicate concepts held. 68 screened directions/19 releases remain, no new record or full-account export.
+
+## R126 coverage audit (31 Dec 2026)
+[Coverage audit](coverage-audit-r126.json): three targeted searches, one new continuation cursor, existing topics overlapped. 68 screened summaries across 19 releases unchanged; no new direct source window or full-account export.
