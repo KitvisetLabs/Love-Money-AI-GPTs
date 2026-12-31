@@ -5935,6 +5935,16 @@ def verify_r232():
     assert all(v is None for v in m["limits"].values()) and len(p["lane_status"])==8
     print("R232: historical EPU gross/offset/settlement residuals and extensions, no present authority or peace claim")
 
+def verify_r233():
+    from fractions import Fraction
+    p=json.loads((Path(__file__).parent/"datasets/LM-HIST-REL-R233.json").read_text()); m=p["model"]; t=m["gross_reported_transactions"]; v=t["values"]; q=m["fixture"]
+    assert v[1]-v[0]==t["difference_1976_77"] and v[2]-v[1]==t["difference_1977_78"] and v[4]-v[2]==t["difference_1978_80"] and v[3] is t["actual_1979"] is None
+    assert Fraction(v[1],v[0])==Fraction(t["comparison_1977_1976_ratio"]) and Fraction(v[4],v[0])==Fraction(t["comparison_1980_1976_ratio"])
+    assert m["historical_institution"]["early_members"]==6 and m["historical_institution"]["reported_1978_members"]==7 and m["historical_institution"]["historical_AMU_per_SDR"]==1 and m["historical_institution"]["actual_current_unit"] is None
+    x,y,z=q["gross"]; assert [z-x,x-y,y-z]==q["net_positions"] and sum(q["net_positions"])==0 and sum(q["gross"])==q["gross_total"] and sum(n for n in q["net_positions"] if n>0)==q["positive_net_total"] and q["gross_total"]-q["positive_net_total"]==q["conditional_difference"]
+    assert all(v is None for v in m["limits"].values()) and all(t[k] is None for k in ("observed_net_settlement","observed_fx_saved","observed_payment_cost")) and len(p["lane_status"])==8
+    print("R233 historical ACU scope and reported volume, no net saving or causal peace")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6166,3 +6176,4 @@ if __name__=="__main__":
     verify_r230()
     verify_r231()
     verify_r232()
+    verify_r233()

@@ -1,0 +1,168 @@
+{
+  "packet": "LM-HIST-REL-R233",
+  "task": "CORE:Love-Money-AI-GPTs / global monetary institutions and political economy",
+  "input": "e0d6ef2bbc0758e139e075e2d4ffc347c986cddb",
+  "access_date": "2026-12-31",
+  "sources": [
+    {
+      "id": "ECAFE-1972",
+      "creator": "United Nations ECAFE, Economic Survey of Asia and the Far East 1972",
+      "url": "https://www.unescap.org/sites/default/files/publications/Economic%20survey%20of%20Asia%20and%20the%20Far%20East%201972.pdf#page=125",
+      "locator": "Chapter XIII pp110–112, 1970 Kabul preparatory and March 1971 draft",
+      "rights": "factual paraphrase and independently derived arithmetic only; source rights unverified",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "ESCAP-1976",
+      "creator": "UN ESCAP Development Planning Division, Economic and Social Survey of Asia and the Pacific 1976, published Bangkok 1977",
+      "url": "https://repository.unescap.org/server/api/core/bitstreams/3c162568-eaf6-424b-b54d-123c6ab8f191/content#page=100",
+      "locator": "Printed pp92–93, paragraphs436–437; early six members, petroleum/gas excluded",
+      "rights": "selected facts only, no redistribution",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "ESCAP-1978",
+      "creator": "UN ESCAP, Economic and Social Survey of Asia and the Pacific 1978",
+      "url": "https://www.unescap.org/sites/default/files/publications/Economic%20and%20social%20survey%20of%20Asia%20and%20the%20Pacific%201978.pdf#page=97",
+      "locator": "Printed p87, paras243–245 and footnote76",
+      "rights": "facts and calculations only",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "ESCAP-TODAY-1982",
+      "creator": "United Nations Information Service, ESCAP, Bangkok; ESCAP Today February 1982",
+      "url": "https://repository.unescap.org/server/api/core/bitstreams/7ff9fddb-172d-4e56-ac10-96e28b0bdc70/content#page=35",
+      "locator": "Publication page explicitly not an official record; printed p37, 1978 and 1980 value of transactions",
+      "rights": "institutional information publication, not original ledger; factual figures only",
+      "source_bytes_verified": false
+    }
+  ],
+  "model": {
+    "historical_institution": {
+      "kabul_conference_year": 1970,
+      "preparatory_draft_year": 1971,
+      "established_month": "1974-12",
+      "operations": "1975-11-01",
+      "early_members": 6,
+      "reported_1978_members": 7,
+      "early_petroleum_gas_excluded": true,
+      "regional_reserve_bank_separate_proposal": true,
+      "historical_AMU_per_SDR": 1,
+      "historical_AMU_based_on_SDR": true,
+      "actual_current_membership": null,
+      "actual_current_unit": null,
+      "actual_1971_draft_bytes": null
+    },
+    "gross_reported_transactions": {
+      "scale": "hundredths of million AMU",
+      "years": [
+        1976,
+        1977,
+        1978,
+        1979,
+        1980
+      ],
+      "values": [
+        2230,
+        6800,
+        10990,
+        null,
+        14256
+      ],
+      "difference_1976_77": 4570,
+      "difference_1977_78": 4190,
+      "difference_1978_80": 3266,
+      "actual_1979": null,
+      "comparison_1977_1976_ratio": "680/223",
+      "comparison_1980_1976_ratio": "7128/1115",
+      "observed_net_settlement": null,
+      "observed_fx_saved": null,
+      "observed_payment_cost": null
+    },
+    "fixture": {
+      "unit": "synthetic arbitrary units, unrelated to ACU volumes",
+      "gross": [
+        40,
+        30,
+        20
+      ],
+      "net_positions": [
+        -20,
+        10,
+        10
+      ],
+      "gross_total": 90,
+      "positive_net_total": 20,
+      "conditional_difference": 70,
+      "actual_transaction": null,
+      "actual_savings": null,
+      "directions": [
+        "A->B",
+        "B->C",
+        "C->A"
+      ]
+    },
+    "limits": {
+      "actual_trade_causation": null,
+      "actual_peace_effect": null,
+      "actual_household_outcomes": null,
+      "actual_current_law": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare historic Latin American clearing/ALADI founding documentation; identify actual net-clearing ratios and distinguish reported volume, settlement, and currency valuation."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Compare historic Latin American clearing/ALADI founding documentation; identify actual net-clearing ratios and distinguish reported volume, settlement, and currency valuation."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Compare historic Latin American clearing/ALADI founding documentation; identify actual net-clearing ratios and distinguish reported volume, settlement, and currency valuation."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Compare historic Latin American clearing/ALADI founding documentation; identify actual net-clearing ratios and distinguish reported volume, settlement, and currency valuation."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Compare historic Latin American clearing/ALADI founding documentation; identify actual net-clearing ratios and distinguish reported volume, settlement, and currency valuation."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Compare historic Latin American clearing/ALADI founding documentation; identify actual net-clearing ratios and distinguish reported volume, settlement, and currency valuation."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Compare historic Latin American clearing/ALADI founding documentation; identify actual net-clearing ratios and distinguish reported volume, settlement, and currency valuation."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Compare historic Latin American clearing/ALADI founding documentation; identify actual net-clearing ratios and distinguish reported volume, settlement, and currency valuation."
+    }
+  ],
+  "limits": [
+    "1972 draft/1976–78 institutional survey, 1982 informational publication not an audited payment ledger. The latter explicitly not an official record.",
+    "1979 and actual net settlement absent; no interpolation, no present exchange rates or financial authority.",
+    "Only compare reported historic AMU transaction volume conditionally across sources with scope unknown; not observed reserve saving, political intent, or causal peace. Early exclusions and membership not current.",
+    "Synthetic three-party arithmetic is illustrative, not payment instructions or real transfers."
+  ]
+}
