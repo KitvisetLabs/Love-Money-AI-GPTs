@@ -6311,6 +6311,15 @@ def verify_r253():
     assert not p["scope"]["actual_note_instrument_bytes_obtained"] and all(v is None for v in p["limits"].values())
     print("R253 ratification chronology and note form: historical documentary scope only")
 
+def verify_r254():
+    from datetime import date
+    m=json.loads((DATA/"LM-HIST-REL-R254.json").read_text(encoding="utf-8"))["model"];d=m["derived"]
+    t=[date.fromisoformat(m["dates"][k]) for k in ("signed","exchange","entry","registered")]
+    assert [(b-a).days for a,b in zip(t,t[1:])]==d["adjacent_days"]==[710,31,191] and (t[2]-t[0]).days==d["signed_to_entry_days"]==741
+    expected={"government_trade":"historical_commercial_scope","competition_opportunity":"opportunity_not_award","government_contract":"fair_comparator_not_contract","multiple_rate_imf_approved":"historical_rate_rule_only","multiple_rate_no_imf":"transfer_day_rate_scope_only","consultation":"consultation_not_determined_rate","health_welfare_necessity":"exception_scope_not_actual_restriction","stability_necessity":"note_scope_not_actual_restriction","claimed_transaction":"held_actual_unknown"}
+    assert len(m["cases"])==10 and all(expected[x["scope"]]==x["expected"] for x in m["cases"]) and all(m["scope"].values()) and all(v is None for v in m["limits"].values())
+    print("R254 historical treaty procurement and transfer scope, no actual rate or contract")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6563,3 +6572,4 @@ if __name__=="__main__":
     verify_r251()
     verify_r252()
     verify_r253()
+    verify_r254()

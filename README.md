@@ -1,3 +1,5 @@
+- **LM CORE R254:** [ไทย–สหรัฐฯ 1966: การชำระเงินและการจัดซื้อรัฐ](research/LM-HIST-REL-R254.md) · [machine packet](research/datasets/LM-HIST-REL-R254.json).
+
 - **R176:** [16 สายหลักสองชุดและ LMH PEACE R26 + ACCESS R20](research/integration/CROSS_PROJECT_INTEGRATION_R176.md) · [A 11](research/integration/core_research_round_r176.json) · [B 5](research/integration/special_research_round_r176.json).
 
 - **LM CORE R253:** [สยาม–สหรัฐฯ การให้สัตยาบันการค้า 1937–1938](research/LM-HIST-REL-R253.md) · [machine packet](research/datasets/LM-HIST-REL-R253.json).
