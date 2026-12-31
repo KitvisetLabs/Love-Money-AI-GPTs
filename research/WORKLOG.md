@@ -264,3 +264,5 @@ undefined
 - R130 — [five priorities and eleven repos](integration/CROSS_PROJECT_INTEGRATION_R130.md), 41 pins, independent calculations, registry watch and source/CI scope. Owner Kanutsanan Pongpanna.
 
 - R208 — TM3587–3590 exact primary, customary claims and seed-area oath, property-loss allegation versus recorded nominal duty; no verified collection. Owner Kanutsanan Pongpanna.
+
+- R131 — [five priorities and eleven repos](integration/CROSS_PROJECT_INTEGRATION_R131.md), 41 pins, eight independent checks, source/CI status. Owner Kanutsanan Pongpanna.

@@ -38,7 +38,11 @@
 
 [Petition, settlement and bank docket scope](research/LM-HIST-REL-R204.md) · [machine-readable evidence](research/datasets/LM-HIST-REL-R204.json). Distinguish copper/silver penalty and source-dependent tax records.
 
-## Latest R130 source publication (2026-12-31 ICT)
+## Latest R131 source publication (2026-12-31 ICT)
+
+[Five priority lane results and all 11 repositories](research/integration/CROSS_PROJECT_INTEGRATION_R131.md) · [41 exact artifacts](research/integration/cross_project_integration_r131.json). SCM bounded selection boxes, rice drought/salinity and AW quality, legume N attribution, historical lge cost, Pangola regrowth composition. 364 model refs, 72 screened directions, AW2326 checks, four PRs unmerged.
+
+## Historical R130 source publication (2026-12-31 ICT)
 
 [Five priority lane results and all 11 repositories](research/integration/CROSS_PROJECT_INTEGRATION_R130.md) · [41 exact artifacts](research/integration/cross_project_integration_r130.json). SCM source vs selection-conditioned mixture, Pangola soil/water and Thai AWG, N-residue C:N, biodiesel scope, hay-standard boundary. 364 model refs, 71 screened directions, AW2311 actual checks, four PRs unmerged.
 
