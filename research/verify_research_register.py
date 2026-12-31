@@ -6365,6 +6365,16 @@ def verify_r258():
     assert len(m["cases"])==d["case_count"]==7 and all(classify(x)==x["expected"] for x in m["cases"]) and all(v is None for v in m["limits"].values())
     print("R258 GATT quota allocation and Thailand accession chronology, historical scope only")
 
+def verify_r259():
+    from datetime import date
+    m=json.loads((DATA/"LM-HIST-REL-R259.json").read_text(encoding="utf-8"))["model"];t={k:date.fromisoformat(v) for k,v in m["dates"].items()}; d=m["derived"]
+    assert (t["first_end"]-t["review"]).days==d["first_extension"]==1096
+    assert (t["final_end"]-t["first_end"]).days==d["final_extension"]==549
+    assert (t["requested_end"]-t["first_end"]).days==d["requested_extension"]==731 and (t["requested_end"]-t["final_end"]).days==d["shorter_than_requested"]==182
+    assert (t["document_date"]-t["decision"]).days==d["decision_to_document"]==7 and (t["chair_recollection"]-t["first_council"]).days==d["date_discrepancy"]==7
+    assert [e["kind"] for e in m["events"]]==["protocol_review","council_first_extension","government_request","contracting_party_decision"] and all(e["actual_tax_change"] is None for e in m["events"]) and all(v is None for v in m["limits"].values()) and all(m["scope"].values())
+    print("R259 historical Thai tax transitions, request versus decision, implementation unknown")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6622,3 +6632,4 @@ if __name__=="__main__":
     verify_r256()
     verify_r257()
     verify_r258()
+    verify_r259()

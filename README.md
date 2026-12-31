@@ -1,3 +1,5 @@
+- **LM CORE R259:** [ไทยและ GATT ช่วงเปลี่ยนผ่านภาษี 1982–1991](research/LM-HIST-REL-R259.md) · [machine packet](research/datasets/LM-HIST-REL-R259.json).
+
 - **R181:** [16 สายหลักสองชุดและ LMH PEACE R31 + ACCESS R25](research/integration/CROSS_PROJECT_INTEGRATION_R181.md) · [A 11](research/integration/core_research_round_r181.json) · [B 5](research/integration/special_research_round_r181.json).
 
 - **LM CORE R258:** [GATT และไทย: โควตาและสถานะภาคี 1982](research/LM-HIST-REL-R258.md) · [machine packet](research/datasets/LM-HIST-REL-R258.json).

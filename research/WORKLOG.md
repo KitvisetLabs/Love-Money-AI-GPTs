@@ -456,3 +456,5 @@ undefined
 - R258: [GATT historical quota rules and Thai accession protocol](LM-HIST-REL-R258.md). R181 screened audit74/25. Research-owner: Kanutsanan Pongpanna.
 
 - R181: [independent A11/B5 and LMH PEACE R31 + ACCESS R25](integration/CROSS_PROJECT_INTEGRATION_R181.md). Research-owner: Kanutsanan Pongpanna.
+
+- LM CORE R259: [Thai GATT tax transition](LM-HIST-REL-R259.md). Distinguish request/adoption/enactment; conflicting date preserved. Research-owner: Kanutsanan Pongpanna.
