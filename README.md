@@ -1,3 +1,5 @@
+- **LM CORE R272:** [ประมาณการ Net Claim ต่างฉบับ](research/LM-HIST-REL-R272.md) · [machine packet](research/datasets/LM-HIST-REL-R272.json).
+
 - **R194:** [16 สายหลักสองชุดและ LMH PEACE R44 + ACCESS R38](research/integration/CROSS_PROJECT_INTEGRATION_R194.md) · [A 11](research/integration/core_research_round_r194.json) · [B 5](research/integration/special_research_round_r194.json).
 
 - **LM CORE R271:** [เงินฝากสุทธิและการเปลี่ยนแปลง Net Claim](research/LM-HIST-REL-R271.md) · [machine packet](research/datasets/LM-HIST-REL-R271.json).

@@ -1,0 +1,154 @@
+{
+  "packet": "LM-HIST-REL-R272",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "CORE Love Money / historical local fiscal Net Claim estimate vintage reconciliation",
+  "input": "974253266fabbb741f8647808b4698a8f32f1dec",
+  "access_date": "2026-12-31",
+  "local_date_ict": "2027-01-01",
+  "sources": [
+    {
+      "creator": "Fiscal Policy Office with Bank of Thailand",
+      "url": "https://www.fpo.go.th/main/getattachment/Economic-report/Risk-of-Fiscal-Report/5327/CNT0010348-1.pdf.aspx#page=74",
+      "locator": "PDF74 printed65 chart7.1 visual Thai numerals and methodology",
+      "rights": "Factual historical values and original arithmetic only; no chart reproduction",
+      "source_bytes_verified": false
+    },
+    {
+      "creator": "Fiscal Policy Office with Office of Decentralization Committee",
+      "url": "https://www.fpo.go.th/main/getattachment/Economic-report/Risk-of-Fiscal-Report/5327/CNT0010348-1.pdf.aspx#page=72",
+      "locator": "PDF72 printed63 table7.1 visually verified preliminary FY2554,2555",
+      "rights": "Factual historical values only",
+      "source_bytes_verified": false
+    },
+    {
+      "creator": "Fiscal Policy Office",
+      "url": "https://www.fpo.go.th/main/getattachment/Economic-report/Risk-of-Fiscal-Report/5327/CNT0010348-1.pdf.aspx#page=75",
+      "locator": "PDF75 printed66 narrative balances rounded −5745 and43584; no independent cash",
+      "rights": "Factual scope only",
+      "source_bytes_verified": false
+    }
+  ],
+  "table": {
+    "unit": "million THB",
+    "years": [
+      2552,
+      2553,
+      2554,
+      2555
+    ],
+    "estimated_balance": [
+      -5744.99,
+      44264.56,
+      46791.31,
+      43583.81
+    ],
+    "estimated_expense": [
+      330852.96,
+      334893.25,
+      380983.15,
+      462168.19
+    ],
+    "derived_revenue": [
+      325107.97,
+      379157.81,
+      427774.46,
+      505752
+    ],
+    "reported_revenue_components_2554_2555": [
+      [
+        43794.47,
+        214467.91,
+        169512.08
+      ],
+      [
+        45037,
+        239623,
+        221092
+      ]
+    ],
+    "reported_revenue_totals": [
+      427774.46,
+      505752
+    ],
+    "reported_status": "preliminary",
+    "derived_expense_change_pct": [
+      1.2211739015422385,
+      13.7625646381347,
+      21.30935187028613
+    ],
+    "prior_R270_FY2552": {
+      "revenue": 369357.5,
+      "estimated_expense": 375102.5,
+      "estimated_balance": -5745
+    },
+    "same_year_vintage_revision": [
+      -44249.53,
+      -44249.54,
+      0.01
+    ],
+    "limits": {
+      "actual_national_budget_balance": null,
+      "actual_cash_received": null,
+      "actual_cash_expense": null,
+      "revision_cause": null,
+      "actual_peace_effect": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Study FY2556 forecast composition and debt coverage, then compare 2017 Table5 missing-source months without imputation. Retain document vintages and no actual cash or causal claims.",
+      "next": "Study FY2556 forecast composition and debt coverage, then compare 2017 Table5 missing-source months without imputation. Retain document vintages and no actual cash or causal claims."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Study FY2556 forecast composition and debt coverage, then compare 2017 Table5 missing-source months without imputation. Retain document vintages and no actual cash or causal claims.",
+      "next": "Study FY2556 forecast composition and debt coverage, then compare 2017 Table5 missing-source months without imputation. Retain document vintages and no actual cash or causal claims."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Study FY2556 forecast composition and debt coverage, then compare 2017 Table5 missing-source months without imputation. Retain document vintages and no actual cash or causal claims.",
+      "next": "Study FY2556 forecast composition and debt coverage, then compare 2017 Table5 missing-source months without imputation. Retain document vintages and no actual cash or causal claims."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Study FY2556 forecast composition and debt coverage, then compare 2017 Table5 missing-source months without imputation. Retain document vintages and no actual cash or causal claims.",
+      "next": "Study FY2556 forecast composition and debt coverage, then compare 2017 Table5 missing-source months without imputation. Retain document vintages and no actual cash or causal claims."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Study FY2556 forecast composition and debt coverage, then compare 2017 Table5 missing-source months without imputation. Retain document vintages and no actual cash or causal claims.",
+      "next": "Study FY2556 forecast composition and debt coverage, then compare 2017 Table5 missing-source months without imputation. Retain document vintages and no actual cash or causal claims."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Study FY2556 forecast composition and debt coverage, then compare 2017 Table5 missing-source months without imputation. Retain document vintages and no actual cash or causal claims.",
+      "next": "Study FY2556 forecast composition and debt coverage, then compare 2017 Table5 missing-source months without imputation. Retain document vintages and no actual cash or causal claims."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Study FY2556 forecast composition and debt coverage, then compare 2017 Table5 missing-source months without imputation. Retain document vintages and no actual cash or causal claims.",
+      "next": "Study FY2556 forecast composition and debt coverage, then compare 2017 Table5 missing-source months without imputation. Retain document vintages and no actual cash or causal claims."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Study FY2556 forecast composition and debt coverage, then compare 2017 Table5 missing-source months without imputation. Retain document vintages and no actual cash or causal claims.",
+      "next": "Study FY2556 forecast composition and debt coverage, then compare 2017 Table5 missing-source months without imputation. Retain document vintages and no actual cash or causal claims."
+    }
+  ],
+  "limits": [
+    "The same fiscal year has distinct source vintage and scope; chart2013 is a proxy, not independently observed expenditure.",
+    "Visual Thai numerals supersede machine OCR only for this chart. Do not silently revise earlier source.",
+    "Revenue for2552/2553 reconstructed from proxy plus expenditure, not direct revenue table.",
+    "Preliminary FY2554/55; no causal peace, payment, debt authority or current finance."
+  ],
+  "next": "Study FY2556 forecast composition and debt coverage, then compare 2017 Table5 missing-source months without imputation. Retain document vintages and no actual cash or causal claims."
+}
