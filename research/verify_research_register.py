@@ -5147,6 +5147,35 @@ def verify_r203():
     assert len(p["lane_status"])==8
     print("R203: six bank docket source-scoped twentieth/tenth ratios and separate date/contract scope")
 
+
+def verify_r204():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    from fractions import Fraction as F
+    import hashlib
+    p=json.loads((DATA / "LM-HIST-REL-R204.json").read_text(encoding="utf-8")); m=p["model"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+bytes([0])+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); a=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and all(t in txt for t in a["tokens"])
+    a,b,c,d=(m[k] for k in ("petition","agreement","waiver","bank"))
+    assert F(a["corrected_claim_cubits"],a["reported_whole_cubits"])==F(a["conditional_claim_fraction"])==F(7,16) and a["erased_claim_cubits"]==16
+    assert b["recorded_settlement"] and b["counterparties"]==5 and b["subject"]==a["corrected_claim_cubits"] and b["original_claim_copper_talents"]==a["copper_claim_talents"]
+    assert F(b["conditional_penalty_copper_talents"],b["original_claim_copper_talents"])==b["conditional_same_denomination_penalty_claim_ratio"]==4 and b["conditional_penalty_silver_drachmas"]==400
+    assert all(b[k] is None for k in ("actual_breach","actual_penalty_payment","actual_sale_payment","actual_title")) and m["combined_currency_total"] is None
+    assert c["year"]==45 and c["source_damaged"] and c["amount"] is None and c["actual_tax_paid"] is None
+    assert d["bank_day"]-d["registration_day"]==d["conditional_gap_days"]==1 and F(d["reported_duty"],d["reported_copper_base"])==F(d["conditional_ratio"])==F(1,10) and d["base_unclear"] and d["different_counterparty_named"] and d["actual_link_to_agreement"] is None and d["actual_payment"] is None
+    assert len(p["lane_status"])==8
+    print("R204: corrected property share, settlement vs conditional penalties, subsequent non-claim and distinct bank docket")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -5349,3 +5378,4 @@ if __name__=="__main__":
     verify_r201()
     verify_r202()
     verify_r203()
+    verify_r204()

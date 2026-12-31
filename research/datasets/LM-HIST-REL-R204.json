@@ -1,0 +1,223 @@
+{
+  "packet": "LM-HIST-REL-R204",
+  "input": "fa2f3f2cecbfa5bee9d5f05853ae0944a6806ba3",
+  "sources": [
+    {
+      "id": "petition",
+      "tm": 3571,
+      "creator": "DDbDP contributors; UPZ 2 170 a (1937 and other editions listed)",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3571.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3571.xml",
+      "blob": "e06478a173bee796e65394facd56b465c0946fcb",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3571"
+    },
+    {
+      "id": "agreement",
+      "tm": 3572,
+      "creator": "DDbDP contributors; UPZ 2 171 (1937 and other editions listed)",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3572.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3572.xml",
+      "blob": "af853c6f7f4a83120014114237251f84b97500ff",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3572"
+    },
+    {
+      "id": "waiver",
+      "tm": 3573,
+      "creator": "DDbDP contributors; UPZ 2 172 (1937 and other editions listed)",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3573.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3573.xml",
+      "blob": "659246cffa10dbe3a6170e4496d3b5f0d324804a",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3573"
+    },
+    {
+      "id": "bank",
+      "tm": 3574,
+      "creator": "DDbDP contributors; UPZ 2 173 (1937 and other editions listed)",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3574.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3574.xml",
+      "blob": "41741f391769b24611071c0ad10a8ca718d6aacb",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3574"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "petition",
+      "tokens": [
+        "<num value=\"16\"/>",
+        "<num value=\"7\"/></add><del rend=\"corrected\">",
+        "<num value=\"44\">μδ</num>",
+        "<num value=\"5\">ε</num>"
+      ]
+    },
+    {
+      "source": "agreement",
+      "tokens": [
+        "<num value=\"44\">μδ</num> Μεσορὴ <num value=\"25\">κε</num>",
+        "τοῖς πέντε <num value=\"5\"/>",
+        "<num value=\"16\"/>",
+        "ἑπτὰ <num value=\"7\"/>",
+        "πέντε <num value=\"5\"/>",
+        "εἴκοσι <num value=\"20\"/>",
+        "τετρακοσίας <num value=\"400\"/>"
+      ]
+    },
+    {
+      "source": "waiver",
+      "tokens": [
+        "<num value=\"45\">με</num>",
+        "ἐπιδέκατον",
+        "<handShift new=\"m2\"/>"
+      ]
+    },
+    {
+      "source": "bank",
+      "tokens": [
+        "<gap reason=\"ellipsis\" quantity=\"14\" unit=\"line\"><desc>Demotic</desc></gap>",
+        "<num value=\"7\">ζ</num>",
+        "<num value=\"3000\"><unclear>Γ</unclear></num>",
+        "<num value=\"300\">τ</num>",
+        "<num value=\"3\">γ</num>",
+        "<num value=\"2\">β</num>"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "petition",
+      "id": "UPZ 2 170 a",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "agreement",
+      "id": "UPZ 2 171",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "waiver",
+      "id": "UPZ 2 172",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "bank",
+      "id": "UPZ 2 173",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "petition": {
+      "year": 44,
+      "reported_whole_cubits": 16,
+      "corrected_claim_cubits": 7,
+      "erased_claim_cubits": 16,
+      "conditional_claim_fraction": "7/16",
+      "copper_claim_talents": 5,
+      "actual_payment": null,
+      "actual_title": null
+    },
+    "agreement": {
+      "year": 44,
+      "month": "Mesore",
+      "day": 25,
+      "previous_petition_month": "Epeiph",
+      "counterparties": 5,
+      "whole": 16,
+      "subject": 7,
+      "recorded_settlement": true,
+      "prior_sale_reported": true,
+      "original_claim_copper_talents": 5,
+      "conditional_penalty_copper_talents": 20,
+      "conditional_penalty_silver_drachmas": 400,
+      "conditional_same_denomination_penalty_claim_ratio": 4,
+      "actual_breach": null,
+      "actual_penalty_payment": null,
+      "actual_sale_payment": null,
+      "actual_title": null
+    },
+    "waiver": {
+      "year": 45,
+      "reported_additional_tenth_non_claim": true,
+      "amount": null,
+      "actual_tax_paid": null,
+      "source_damaged": true
+    },
+    "bank": {
+      "year": 44,
+      "scope": "Epagomenal days after Mesore; same docket day2 registry and day3 bank",
+      "registration_day": 2,
+      "bank_day": 3,
+      "conditional_gap_days": 1,
+      "cubits": 7,
+      "reported_copper_base": 3000,
+      "base_unclear": true,
+      "reported_duty": 300,
+      "conditional_ratio": "1/10",
+      "different_counterparty_named": true,
+      "demotic_omitted_lines": 14,
+      "actual_payment": null,
+      "actual_link_to_agreement": null
+    },
+    "combined_currency_total": null
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare subsequent bank or settlement documents with explicit payer, recipient, denomination, triggering event and dates; no inference from shared area."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Compare subsequent bank or settlement documents with explicit payer, recipient, denomination, triggering event and dates; no inference from shared area."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Compare subsequent bank or settlement documents with explicit payer, recipient, denomination, triggering event and dates; no inference from shared area."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Compare subsequent bank or settlement documents with explicit payer, recipient, denomination, triggering event and dates; no inference from shared area."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Compare subsequent bank or settlement documents with explicit payer, recipient, denomination, triggering event and dates; no inference from shared area."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Compare subsequent bank or settlement documents with explicit payer, recipient, denomination, triggering event and dates; no inference from shared area."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Compare subsequent bank or settlement documents with explicit payer, recipient, denomination, triggering event and dates; no inference from shared area."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Compare subsequent bank or settlement documents with explicit payer, recipient, denomination, triggering event and dates; no inference from shared area."
+    }
+  ],
+  "limits": [
+    "Petition, settlement acknowledgment, subsequent non-claim and separately named bank docket have different roles; no independent confirmation of ownership, payment or actual breach.",
+    "The copper-to-copper comparison is conditional; silver amount is separate, never added or exchanged. Shared seven cubits does not alone establish transaction identity. Damaged readings remain."
+  ]
+}

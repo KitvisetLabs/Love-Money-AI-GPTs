@@ -2,6 +2,10 @@
 
 [อ่านเจตนารมณ์และแผนต่อยอด](research/integration/FIVE_MANDATORY_LANES_2026-12-31.md) · [machine-readable JSON](research/integration/FIVE_MANDATORY_LANES_2026-12-31.json). SCM, น้ำจากอากาศเพื่อแพงโกล่า/ข้าว, ปุ๋ยจากอากาศ, เชื้อเพลิงชีวมวลฟาง/แพงโกล่า, แป้งแพงโกล่าสำหรับอาหาร. ทุกสายอื่นดำเนินการตามเดิม. Research-owner: Kanutsanan Pongpanna.
 
+## Latest historical-finance research R204
+
+[Petition, settlement and bank docket scope](research/LM-HIST-REL-R204.md) · [machine-readable evidence](research/datasets/LM-HIST-REL-R204.json). Distinguish copper/silver penalty and source-dependent tax records.
+
 ## Latest R126 source publication (2026-12-31 ICT)
 
 [Five priority lane results and all 11 repositories](research/integration/CROSS_PROJECT_INTEGRATION_R126.md) · [41 exact artifacts](research/integration/cross_project_integration_r126.json). SCM partial partition bounds; wheat source deficit/quality; biological N transfer; paired ethanol LCA; plant stem polymer ambiguity. 364 model references, 68 screened records, AW2251 tests; four review PRs unmerged. No empirical sensing, real fuel/food or physical deployment.
