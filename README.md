@@ -1,3 +1,5 @@
+- **LM CORE R230:** [Bretton Woods โควตา สิทธิออกเสียง สถาบันการเงินโลก](research/LM-HIST-REL-R230.md) · [machine packet](research/datasets/LM-HIST-REL-R230.json).
+
 - **R152:** [16 สายหลักสองชุดและ LMH PEACE R02](research/integration/CROSS_PROJECT_INTEGRATION_R152.md) · [A 11](research/integration/core_research_round_r152.json) · [B 5](research/integration/special_research_round_r152.json).
 
 - **LM CORE R229:** [ญี่ปุ่น เงินตราและการค้าระหว่างประเทศ](research/LM-HIST-REL-R229.md) · [machine packet](research/datasets/LM-HIST-REL-R229.json).

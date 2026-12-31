@@ -1,0 +1,193 @@
+{
+  "packet": "LM-HIST-REL-R230",
+  "task": "CORE:Love-Money-AI-GPTs / global monetary institutions and political economy",
+  "input": "037216183e139b2b553dfe5d840cebe1dbd34a89",
+  "access_date": "2026-12-31",
+  "sources": [
+    {
+      "id": "IMF-ORIGINAL-1945",
+      "creator": "Governments adopting Bretton Woods IMF Articles; United States Department of State, 60 Stat. 1401–1435",
+      "url": "https://www.govinfo.gov/content/pkg/STATUTE-60/pdf/STATUTE-60-Pg1401.pdf",
+      "locator": "Arts I, III §3, IV §§1/3/5/7, V §8, VI §1, XII §5/7, XIV §1, XX §1, Schedule A printed pp1401–1433",
+      "rights": "historical intergovernmental legal text; factual paraphrase and selected facts only, no copied pages",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "BW-FINAL-ACT",
+      "creator": "United Nations Monetary and Financial Conference; US Department of State 1948 Proceedings and Documents, vol.1",
+      "url": "https://fraser.stlouisfed.org/files/docs/publications/books/1948_state_bwood_v1.pdf#page=951",
+      "locator": "Final Act VII, International Economic Problems, printed941; Annex A Article I",
+      "rights": "historical governmental conference record; factual paraphrase only",
+      "source_bytes_verified": false
+    }
+  ],
+  "model": {
+    "original": {
+      "formulated": "1944-07-22",
+      "effective": "1945-12-27",
+      "multilateral_current_payment_purpose": true,
+      "orderly_exchange_purpose": true,
+      "international_trade_employment_purpose": true,
+      "subscription_equals_quota": true,
+      "minimum_gold_quota_pct": 25,
+      "minimum_gold_net_reserves_pct": 10,
+      "minimum_rule": "smaller",
+      "balance_own_currency": true,
+      "spot_parity_band_pct": 1,
+      "member_proposes_change_after_consultation": true,
+      "first_cumulative_parity_pct": 10,
+      "second_additional_pct": 10,
+      "uniform_change_large_quota_approval_threshold_pct": 10,
+      "service_charge_pct": "3/4",
+      "service_min_pct": "1/2",
+      "service_max_pct": 1,
+      "capital_outflow_boundary": true,
+      "base_votes": 250,
+      "quota_per_additional_vote_USD": 100000,
+      "ordinary_votes_cast_majority": true,
+      "special_vote_adjustment_USD": 400000,
+      "annual_audit": true,
+      "not_relief_or_reconstruction": true,
+      "actual_quota_payment": null,
+      "actual_fx_cost": null,
+      "actual_peace_effect": null
+    },
+    "schedule": {
+      "subset": [
+        {
+          "country": "United States",
+          "quota_million": 2750,
+          "formula_votes": 27750
+        },
+        {
+          "country": "United Kingdom",
+          "quota_million": 1300,
+          "formula_votes": 13250
+        },
+        {
+          "country": "China",
+          "quota_million": 550,
+          "formula_votes": 5750
+        },
+        {
+          "country": "India",
+          "quota_million": 400,
+          "formula_votes": 4250
+        },
+        {
+          "country": "Ethiopia",
+          "quota_million": 6,
+          "formula_votes": 310
+        },
+        {
+          "country": "Iceland",
+          "quota_million": 1,
+          "formula_votes": 260
+        }
+      ],
+      "quota_total_selected_million": 5007,
+      "votes_total_selected": 51570,
+      "largest_smallest_quota_ratio": 2750,
+      "largest_smallest_formula_votes_ratio": "2775/26",
+      "largest_quota_share_selected": "2750/5007",
+      "largest_votes_share_selected": "925/1719",
+      "denmark_initial_quota_not_specified": true,
+      "actual_membership_snapshot": null,
+      "actual_vote_results": null,
+      "actual_current_quota": null
+    },
+    "illustrative": {
+      "quota_units": 100,
+      "net_reserve_cases": [
+        100,
+        250,
+        500
+      ],
+      "minimum_gold_cases": [
+        10,
+        25,
+        25
+      ],
+      "balance_at_minimum": [
+        90,
+        75,
+        75
+      ],
+      "parity_quote": 100,
+      "spot_band_illustration": [
+        99,
+        101
+      ],
+      "hypothetical_purchase": 1000,
+      "uniform_charge_at_default": "15/2",
+      "range_charge_at_min_max": [
+        5,
+        10
+      ],
+      "actual_transaction": null,
+      "actual_fx_eligibility": null
+    },
+    "final_act": {
+      "fund_alone_insufficient": true,
+      "commodity_price_fairness_to_producers_and_consumers": true,
+      "cooperative_trade_employment_goals": true,
+      "actual_policy_outcome": null,
+      "actual_causal_peace_effect": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare primary membership and actual transaction/voting records with original articles; trace amendments separately, compare later reserve and multilateral systems, no present policy advice."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Compare primary membership and actual transaction/voting records with original articles; trace amendments separately, compare later reserve and multilateral systems, no present policy advice."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Compare primary membership and actual transaction/voting records with original articles; trace amendments separately, compare later reserve and multilateral systems, no present policy advice."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Compare primary membership and actual transaction/voting records with original articles; trace amendments separately, compare later reserve and multilateral systems, no present policy advice."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Compare primary membership and actual transaction/voting records with original articles; trace amendments separately, compare later reserve and multilateral systems, no present policy advice."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Compare primary membership and actual transaction/voting records with original articles; trace amendments separately, compare later reserve and multilateral systems, no present policy advice."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Compare primary membership and actual transaction/voting records with original articles; trace amendments separately, compare later reserve and multilateral systems, no present policy advice."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Compare primary membership and actual transaction/voting records with original articles; trace amendments separately, compare later reserve and multilateral systems, no present policy advice."
+    }
+  ],
+  "limits": [
+    "Original 1944/1945 articles not current amended articles; quota schedule is not membership snapshot or actual vote.",
+    "Selected sample only; no full institutional share, no real gold payment or exchange eligibility.",
+    "Treaty purposes and Final Act recommendations do not establish observed employment, prosperity or peace."
+  ]
+}

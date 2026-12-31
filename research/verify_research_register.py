@@ -5890,6 +5890,27 @@ def verify_r229():
     assert len(p["lane_status"])==8
     print("R229: Japanese treaty weight, historical parity and source-local religious/court scope; no actual peace or finance claim")
 
+
+def verify_r230():
+    from pathlib import Path
+    from fractions import Fraction as F
+    import json
+    p=json.loads((Path(__file__).parent/"datasets/LM-HIST-REL-R230.json").read_text(encoding="utf-8")); m=p["model"]
+    assert p["task"].startswith("CORE:Love-Money-AI-GPTs") and len(p["sources"])==2 and all(s["url"].startswith("https://") and s["locator"] and s["rights"] and not s["source_bytes_verified"] for s in p["sources"])
+    a,b,c,d=(m[k] for k in ("original","schedule","illustrative","final_act"))
+    assert a["subscription_equals_quota"] and a["minimum_rule"]=="smaller" and a["minimum_gold_quota_pct"]==25 and a["minimum_gold_net_reserves_pct"]==10 and a["balance_own_currency"]
+    assert a["base_votes"]==250 and a["quota_per_additional_vote_USD"]==100000 and all(a["base_votes"]+r["quota_million"]*1000000//a["quota_per_additional_vote_USD"]==r["formula_votes"] for r in b["subset"])
+    assert sum(r["quota_million"] for r in b["subset"])==b["quota_total_selected_million"]==5007 and sum(r["formula_votes"] for r in b["subset"])==b["votes_total_selected"]==51570
+    assert F(b["subset"][0]["quota_million"],b["subset"][-1]["quota_million"])==b["largest_smallest_quota_ratio"] and F(b["subset"][0]["formula_votes"],b["subset"][-1]["formula_votes"])==F(b["largest_smallest_formula_votes_ratio"])
+    assert F(b["subset"][0]["quota_million"],b["quota_total_selected_million"])==F(b["largest_quota_share_selected"]) and F(b["subset"][0]["formula_votes"],b["votes_total_selected"])==F(b["largest_votes_share_selected"])
+    assert [min(F(c["quota_units"]*25,100),F(r*10,100)) for r in c["net_reserve_cases"]]==c["minimum_gold_cases"] and [c["quota_units"]-x for x in c["minimum_gold_cases"]]==c["balance_at_minimum"]
+    assert [F(c["parity_quote"]*(100-a["spot_parity_band_pct"]),100),F(c["parity_quote"]*(100+a["spot_parity_band_pct"]),100)]==c["spot_band_illustration"]
+    assert F(c["hypothetical_purchase"])*F(a["service_charge_pct"])/100==F(c["uniform_charge_at_default"])
+    assert [F(c["hypothetical_purchase"])*F(a["service_min_pct"])/100,F(c["hypothetical_purchase"])*a["service_max_pct"]/100]==c["range_charge_at_min_max"]
+    assert a["not_relief_or_reconstruction"] and d["fund_alone_insufficient"] and b["denmark_initial_quota_not_specified"] and all(v is None for block in m.values() for k,v in block.items() if k.startswith("actual_"))
+    assert len(p["lane_status"])==8
+    print("R230: original Bretton Woods quota, voting and cash boundaries, no current law/actual peace claim")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6118,3 +6139,4 @@ if __name__=="__main__":
     verify_r227()
     verify_r228()
     verify_r229()
+    verify_r230()

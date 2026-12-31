@@ -352,3 +352,5 @@ undefined
 - 2026-12-31 R229: Japanese monetary exchange treaty terms and institutional historical parity, crosswalk LMH PEACE. Research-owner: Kanutsanan Pongpanna.
 
 - 2026-12-31 R152: A11/B5 independent and PEACE R02, SCM additional counter skew oracle, 43 exact pins, 10 checks. Research-owner: Kanutsanan Pongpanna.
+
+- 2026-12-31 R230 core global monetary institutions, original 1944/45 quota/Voting/fee scope and Final Act VII, causal outcomes null. Research-owner: Kanutsanan Pongpanna.
