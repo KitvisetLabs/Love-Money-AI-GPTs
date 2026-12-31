@@ -1,0 +1,117 @@
+{
+  "round": "R157",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R157:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "223d743e9d7a513f4e3ef951482aa4e5dd7435f5",
+          "path": "benchmarks/results/scm-gate002-declaration-payload-identity-2026-12-31.json",
+          "blob": "0907f7ada0a56d533ef176703474c522cb117db7"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "223d743e9d7a513f4e3ef951482aa4e5dd7435f5",
+          "path": "docs/SCM_GATE002_DECLARATION_PAYLOAD_IDENTITY_2026-12-31.md",
+          "blob": "2a31df1dca44c54a06ee541d7a58349929efb3bf"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "017aaa8d4809170f885e4b72597f3f4f09319a49",
+          "path": "research_tracks/QGR-008_G_PHASE67_SCM2_TOY_ORIGIN_CONFIG_DATA_PIN_2026-12-31.md",
+          "blob": "1df931d1d142174411b67919040a776e588c8dcb"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "017aaa8d4809170f885e4b72597f3f4f09319a49",
+          "path": "research_tracks/QGR-008_G_PHASE67_SCM2_TOY_ORIGIN_CONFIG_DATA_PIN_2026-12-31.json",
+          "blob": "fe7a4c635bfb40d349e1e0e62ffe10dec07eb203"
+        }
+      ],
+      "delta": "244 frozen declaration/payload controls64 accepted180 held; genuine null value not missing key or fabricated zero. Independent SHA256 declaration pins exact; separate QGR origin/config/data 2/8 synthetic pass.",
+      "next": "Continue origin/data identity and null evidence scope.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R157:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "90fea25de89333bc57f1becf9484932985c70c94",
+          "path": "docs/aw_g03fs_rice_pump_carbon_baseline.json",
+          "blob": "62efa15ac92b235e6f1dd6b8519393029638746f"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "90fea25de89333bc57f1becf9484932985c70c94",
+          "path": "docs/aw_g03ft_pangola_tdn_not_dry_harvest.json",
+          "blob": "7a067a3b7151c70fe251087e491ee41f6f74f46f"
+        }
+      ],
+      "delta": "Thai pump/gravity irrigation emissions4.8167 vs wet total1.1807; historical TDN common−giant3729.25 vs OCR3329.75, no water/DM or AWG actual.",
+      "next": "Matched delivery, carbon baselines and denominators.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R157:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "fe126dae67a9272f60d7cd2faf6b1974eea656ac",
+          "path": "research/operations/PG_R157_AIR_N_NONLIMITING_SCOPE_2026-12-31.md",
+          "blob": "57a784b17b61008f47e38858d9ab0d5bc0695a2e"
+        }
+      ],
+      "delta": "N nonlimiting grain mass −8%, equal mass hypothetical count+8.6957%, actual yield nonsignificant; not air N.",
+      "next": "Source-specific isotope/N accounting.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R157:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "fe126dae67a9272f60d7cd2faf6b1974eea656ac",
+          "path": "research/operations/PG_R157_FUEL_WATER_FOOTPRINT_SCOPE_2026-12-31.md",
+          "blob": "b7a8450915701cdb239d607e29f778618d9dcd83"
+        }
+      ],
+      "delta": "Rice straw ethanol WF14.07 vs paddy13.64, residual.43; GWP contrast13.75 vs corn; not finished fuels or own AW water.",
+      "next": "Matched LCA and final product, no production.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R157:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "fe126dae67a9272f60d7cd2faf6b1974eea656ac",
+          "path": "research/operations/PG_R157_FOOD_STARCH_MATRIX_KENYA_SCOPE_2026-12-31.md",
+          "blob": "8f20b2e5ccee984df9fef295d5e78ccb51903766"
+        }
+      ],
+      "delta": "IWG flour total starch difference .8pp vs resistant2.1pp; extracted purity88.9 conflicting text>90; no Pangola or human qualification; Kenya source held.",
+      "next": "Direct grass species/plant part and safety evidence, not consumption.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}
