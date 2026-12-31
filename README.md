@@ -1,3 +1,5 @@
+- **R173:** [16 สายหลักสองชุดและ LMH PEACE R23 + ACCESS R17](research/integration/CROSS_PROJECT_INTEGRATION_R173.md) · [A 11](research/integration/core_research_round_r173.json) · [B 5](research/integration/special_research_round_r173.json).
+
 - **LM CORE R250:** [สยาม–สหรัฐฯ 1937: เงื่อนไขอสังหาริมทรัพย์และการชำระเงิน](research/LM-HIST-REL-R250.md) · [machine packet](research/datasets/LM-HIST-REL-R250.json).
 
 - **R172:** [16 สายหลักสองชุดและ LMH PEACE R22 + ACCESS R16](research/integration/CROSS_PROJECT_INTEGRATION_R172.md) · [A 11](research/integration/core_research_round_r172.json) · [B 5](research/integration/special_research_round_r172.json).

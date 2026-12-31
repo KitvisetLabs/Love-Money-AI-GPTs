@@ -1,0 +1,117 @@
+{
+  "round": "R173",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R173:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "5269e0e576cb5fc2bf4accbc31e136d2ce70d59a",
+          "path": "benchmarks/results/scm-gate002-group-context-chain-2026-12-31.json",
+          "blob": "f5e4a5d77fd72a3e5fad8fd62115b9a8377498b0"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "5269e0e576cb5fc2bf4accbc31e136d2ce70d59a",
+          "path": "docs/SCM_GATE002_GROUP_CONTEXT_CHAIN_2026-12-31.md",
+          "blob": "eece989efe0497024758dee4a06c716f6d696578"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "6f0cb925ad3c0f5566a9537bf613ec35273f5e43",
+          "path": "research_tracks/QGR-008_G_PHASE83_SCM2_TOY_BOUND_ASSUMPTION_CLASS_SCOPE_2026-12-31.md",
+          "blob": "dae35450a98c67d5c7a33b7a6923c2414bed2a5d"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "6f0cb925ad3c0f5566a9537bf613ec35273f5e43",
+          "path": "research_tracks/QGR-008_G_PHASE83_SCM2_TOY_BOUND_ASSUMPTION_CLASS_SCOPE_2026-12-31.json",
+          "blob": "ad6d64cfbb7b5cb8f026d7da0b2a7305d6be37b3"
+        }
+      ],
+      "delta": "Compact group context chain480 controls64 accepted416 held, 64 chain and64 lineage holds, 96 exact source margins. QGR 2/8 exact/equivalent bound class; measured/calibrated relabel held.",
+      "next": "Separate explicit missing evidence and exact boundary scopes.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R173:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "3a96dffc2ccce4b42f3c3e046dc9396bc8989981",
+          "path": "docs/aw_g03gy_chuong_rice_water_productivity_residual.json",
+          "blob": "55b0d65c56ed3c97f644d1cea93126ec19734333"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "3a96dffc2ccce4b42f3c3e046dc9396bc8989981",
+          "path": "docs/aw_g03gz_blunt_pangola_stocking_and_water_boundary.json",
+          "blob": "3f35d165e867e9c574de2d783196ab50b2a6c009"
+        }
+      ],
+      "delta": "Chuong rice printed WUE versus source total computation discrepancy (4cm vs5cm method); Blunt conditional1332.16kg/ha/yr vs1330, no irrigation volume.",
+      "next": "Matched actual water service and cost.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R173:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "d762c568a4a751a2fd2c4ef4603ace5dbbfaa22e",
+          "path": "research/operations/PG_R173_AIR_N_POT_FIELD_SCOPE_2026-12-31.md",
+          "blob": "e8f6a79624816d7aaef6f908cb86ba29697f76dc"
+        }
+      ],
+      "delta": "Kimani pot methane36.2 vs55.4gC/m² reduction34.657%, N2O NS, same trial thesis not field or air N.",
+      "next": "Mass provenance and safety constraints.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R173:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "d762c568a4a751a2fd2c4ef4603ace5dbbfaa22e",
+          "path": "research/operations/PG_R173_FUEL_PRICE_LCA_SENSITIVITY_SCOPE_2026-12-31.md",
+          "blob": "db2d22ddc83f4f56b655e1e7155399f83a2a863c"
+        }
+      ],
+      "delta": "Soam modeled price+12.5% and GHG+2.3%, conditional ratio .184 not process elasticity or actual fuel.",
+      "next": "High level LCA boundaries, no hazardous process.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R173:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "d762c568a4a751a2fd2c4ef4603ace5dbbfaa22e",
+          "path": "research/operations/PG_R173_FOOD_MIXED_MATRIX_VISCOSITY_KENYA_SCOPE_2026-12-31.md",
+          "blob": "85acab7dbe49afefabfd3c834cced479a3e26655"
+        }
+      ],
+      "delta": "Aondoakaa mixed fonio starch and leaf extract final−peak545/995 vs setback873/1577; inferred trough665/967 conditional only. R168 definition still held; Kenya not verified, no Pangola safety.",
+      "next": "Direct species/part and safety evidence, no consumption.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}
