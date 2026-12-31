@@ -1,3 +1,5 @@
+- **LM CORE R268:** [รายได้ท้องถิ่นจริงกับกลุ่มตัวอย่างและเป้าหมาย](research/LM-HIST-REL-R268.md) · [machine packet](research/datasets/LM-HIST-REL-R268.json).
+
 - **R190:** [16 สายหลักสองชุดและ LMH PEACE R40 + ACCESS R34](research/integration/CROSS_PROJECT_INTEGRATION_R190.md) · [A 11](research/integration/core_research_round_r190.json) · [B 5](research/integration/special_research_round_r190.json).
 
 - **LM CORE R267:** [ฉบับแก้ไข 2549 และเขตขั้นต่ำรายได้ท้องถิ่น](research/LM-HIST-REL-R267.md) · [machine packet](research/datasets/LM-HIST-REL-R267.json).

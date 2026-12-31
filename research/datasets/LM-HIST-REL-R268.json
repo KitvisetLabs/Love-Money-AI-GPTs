@@ -1,0 +1,235 @@
+{
+  "packet": "LM-HIST-REL-R268",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "CORE Love Money / historical actual collected local revenue vs targets and sample/aggregate scope",
+  "input": "f47cef0345ab12534ab3ba21fcd96b95d678fce4",
+  "access_date": "2026-12-31",
+  "local_date_ict": "2027-01-01",
+  "sources": [
+    {
+      "id": "FPO2549_2552",
+      "creator": "Fiscal Policy Office, Local Fiscal Data Center; DLA as specified",
+      "url": "https://fpo.go.th/main/getattachment/Economic-report/%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B8%A7%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%97%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%96%E0%B8%B4%E0%B9%88%E0%B8%99/9292/local2549-2552.pdf.aspx#page=3",
+      "locator": "2010 historical report; pp1,3,5 figures/Table1/2 and footnotes visually read",
+      "rights": "Official historical facts and calculations only, no reproduction of scans",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "FPO2566",
+      "creator": "Fiscal Policy Office, Ministry of Finance",
+      "url": "https://www.fpo.go.th/main/getattachment/Economic-report/Fiscal-Situation-Report/17893/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B9%8C%E0%B8%94%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B8%87-%E0%B8%9B%E0%B8%B5%E0%B8%87%E0%B8%9A%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%B2%E0%B8%93-2566-%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88-5-%E0%B8%81%E0%B8%B8%E0%B8%A1%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B9%8C-2566.pdf.aspx#page=141",
+      "locator": "February2566 target table printed139/PDF141, visually verified R189/R190",
+      "rights": "Factual historical values only",
+      "source_bytes_verified": false
+    }
+  ],
+  "table": {
+    "unit": "million THB",
+    "columns": [
+      "BE",
+      "printed_total",
+      "own",
+      "central_collected_shared",
+      "grant"
+    ],
+    "rows": [
+      [
+        2549,
+        327113,
+        29110.41,
+        171989.59,
+        126013
+      ],
+      [
+        2550,
+        357424.15,
+        32021.46,
+        186028.69,
+        139374
+      ],
+      [
+        2551,
+        420075.42,
+        59518.98,
+        212716.44,
+        147840
+      ],
+      [
+        2552,
+        270286.95,
+        31423.79,
+        75806.16,
+        163057
+      ]
+    ],
+    "scope": [
+      "DLA FY2549 data",
+      "DLA FY2550 data",
+      "Combined sources 2098+5755=7853 FY2551",
+      "FY2552 hybrid: own and shared from 2098; grant national 163057, footnote sample grant42072.05"
+    ],
+    "target_2551": [
+      376740,
+      35224,
+      193676,
+      147840
+    ],
+    "target_2552": 414382,
+    "table2_nongrant": {
+      "columns": [
+        "BE",
+        "printed_total",
+        "PAO",
+        "municipal",
+        "subdistrict",
+        "Bangkok",
+        "Pattaya"
+      ],
+      "rows": [
+        [
+          2550,
+          218050.14,
+          29001.94,
+          52004.99,
+          85510.17,
+          50053.01,
+          1480.03
+        ],
+        [
+          2551,
+          272235.42,
+          36155.48,
+          62672.02,
+          126735.91,
+          45470.64,
+          1201.37
+        ],
+        [
+          2552,
+          107299.94,
+          32927.52,
+          26486.14,
+          6706.22,
+          38718.47,
+          2461.59
+        ]
+      ]
+    },
+    "coverage": {
+      "sample": 2098,
+      "population": 7853,
+      "sample_grant": 42072.05,
+      "national_grant": 163057,
+      "municipal_total_2550_printed": 1160,
+      "municipal_subtypes_2550": [
+        23,
+        129,
+        1124
+      ],
+      "fy2550_subdistrict": 6500,
+      "fy2550_special_and_pao": 77,
+      "fy2551_sample_municipal_printed": 861,
+      "fy2551_sample_subtypes": [
+        23,
+        117,
+        858
+      ]
+    },
+    "derived": {
+      "sum_rows_residual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "table2_minus_table1_nongrant": [
+        -0.01,
+        0,
+        69.99
+      ],
+      "sample_aligned_total_table1": 149302,
+      "sample_nongrant_table1": 107229.95,
+      "hybrid_minus_sample_grant_scope": 120984.95,
+      "sample_population_fraction": 0.26715904749777153,
+      "sample_grant_fraction": 0.25802050816585614,
+      "actual_2551_minus_target": [
+        43335.42,
+        24294.98,
+        19040.44,
+        0
+      ],
+      "actual_2551_minus_2550": 62651.27,
+      "printed_narrative_delta": 62651.42,
+      "actual_grants_2552_minus_2551": 15217,
+      "printed_narrative_grant_delta": 8466,
+      "actual_grant_delta_pct": 10.2928841991342,
+      "municipal_type_residual_2550": 116,
+      "municipal_sample_subtypes_residual_2551": 137
+    },
+    "limits": {
+      "actual_national_2552_total": null,
+      "actual_same_sample_table2_bridge": null,
+      "individual_receipts": null,
+      "actual_legal_compliance": null,
+      "actual_causal_effect": null,
+      "actual_peace_effect": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare original and revised FY2552 target grants, national net denominator, and contemporaneous budget documents; separately study expenditures and scope of sample.",
+      "next": "Compare original and revised FY2552 target grants, national net denominator, and contemporaneous budget documents; separately study expenditures and scope of sample."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare original and revised FY2552 target grants, national net denominator, and contemporaneous budget documents; separately study expenditures and scope of sample.",
+      "next": "Compare original and revised FY2552 target grants, national net denominator, and contemporaneous budget documents; separately study expenditures and scope of sample."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare original and revised FY2552 target grants, national net denominator, and contemporaneous budget documents; separately study expenditures and scope of sample.",
+      "next": "Compare original and revised FY2552 target grants, national net denominator, and contemporaneous budget documents; separately study expenditures and scope of sample."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare original and revised FY2552 target grants, national net denominator, and contemporaneous budget documents; separately study expenditures and scope of sample.",
+      "next": "Compare original and revised FY2552 target grants, national net denominator, and contemporaneous budget documents; separately study expenditures and scope of sample."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare original and revised FY2552 target grants, national net denominator, and contemporaneous budget documents; separately study expenditures and scope of sample.",
+      "next": "Compare original and revised FY2552 target grants, national net denominator, and contemporaneous budget documents; separately study expenditures and scope of sample."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare original and revised FY2552 target grants, national net denominator, and contemporaneous budget documents; separately study expenditures and scope of sample.",
+      "next": "Compare original and revised FY2552 target grants, national net denominator, and contemporaneous budget documents; separately study expenditures and scope of sample."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare original and revised FY2552 target grants, national net denominator, and contemporaneous budget documents; separately study expenditures and scope of sample.",
+      "next": "Compare original and revised FY2552 target grants, national net denominator, and contemporaneous budget documents; separately study expenditures and scope of sample."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare original and revised FY2552 target grants, national net denominator, and contemporaneous budget documents; separately study expenditures and scope of sample.",
+      "next": "Compare original and revised FY2552 target grants, national net denominator, and contemporaneous budget documents; separately study expenditures and scope of sample."
+    }
+  ],
+  "limits": [
+    "FY2552 printed hybrid aggregate cannot be extrapolated to nationwide or called sample actual total.",
+    "FY2551 total combines DLA and data-center records; no causal conclusions from own revenue change.",
+    "Source discrepancies visually present: do not impute missing entities or repaired entries as measured.",
+    "No actual LMH payment/authority or peace result."
+  ],
+  "next": "Compare original and revised FY2552 target grants, national net denominator, and contemporaneous budget documents; separately study expenditures and scope of sample."
+}
