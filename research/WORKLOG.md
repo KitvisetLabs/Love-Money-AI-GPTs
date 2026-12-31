@@ -238,3 +238,6 @@ undefined
 - [Five separate priority deltas and all 11 repos](integration/CROSS_PROJECT_INTEGRATION_R124.md): 41 exact pins, 11 independent bounded arithmetic comparisons, 68 screened, 364 model refs, AW 2221 actual host tests. Pending broad CI retained.
 
 - [R202 later property hearing](LM-HIST-REL-R202.md): multi-regnal conditional count and second actual ruling, no title or tax amount.
+
+## 2026-12-31 ICT — R125
+- [Five priority source deltas and all 11 repos](integration/CROSS_PROJECT_INTEGRATION_R125.md): 41 exact artifacts, ten independent arithmetic checks, AW2236 actual host tests, 364 models and 68 screened; remaining broad CI recorded.
