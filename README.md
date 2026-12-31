@@ -2,7 +2,11 @@
 
 [อ่านเจตนารมณ์และแผนต่อยอด](research/integration/FIVE_MANDATORY_LANES_2026-12-31.md) · [machine-readable JSON](research/integration/FIVE_MANDATORY_LANES_2026-12-31.json). SCM, น้ำจากอากาศเพื่อแพงโกล่า/ข้าว, ปุ๋ยจากอากาศ, เชื้อเพลิงชีวมวลฟาง/แพงโกล่า, แป้งแพงโกล่าสำหรับอาหาร. ทุกสายอื่นดำเนินการตามเดิม. Research-owner: Kanutsanan Pongpanna.
 
-## Latest R121 source publication (2026-12-31 ICT)
+## Latest R122 source publication (2026-12-31 ICT)
+
+[Five mandatory lane results and all 11 repositories](research/integration/CROSS_PROJECT_INTEGRATION_R122.md) · [42 exact artifact pins](research/integration/cross_project_integration_r122.json). SCM partial reuse and paired dropout, dew/crop reference scope, fixed tracer partition, DME separate baseline, pooled forage vs starch. 364 model references, 66 screened records, AW 2191 actual host tests; four review PRs unmerged. No physical efficacy or human food clearance.
+
+## Historical R121 source publication (2026-12-31 ICT)
 
 [Five required lane results and all 11 repositories](research/integration/CROSS_PROJECT_INTEGRATION_R121.md) · [41 exact artifact pins](research/integration/cross_project_integration_r121.json). New SCM independent null control; crop-specific water; air-N tissue vs provenance; distinct biomass product maxima; Pangola fresh/dry food ingredient scope. 364 model references and 65 screened records, AW 2176 actual host checks; four review PRs unmerged. CI snapshot includes remaining checks, no real efficacy or food clearance.
 
