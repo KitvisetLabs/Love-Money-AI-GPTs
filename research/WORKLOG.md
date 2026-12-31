@@ -308,3 +308,5 @@ undefined
 - R141 — [five priorities and eleven projects](integration/CROSS_PROJECT_INTEGRATION_R141.md), 41 exact artifacts, 10 independent checks, AW2480 pass. Source tolerance, common irrigation, reference sensitivity and product-scope evidence. Owner Kanutsanan Pongpanna.
 
 - R219 — TM3650–3654 property share/valuation alternatives and distinct silver and dues instruction scopes. Owner Kanutsanan Pongpanna.
+
+- R142 — [five priorities and eleven projects](integration/CROSS_PROJECT_INTEGRATION_R142.md), 41 exact artifacts, ten independent checks, AW2495 pass, finite SCM support/covariance grid and input boundary evidence. Owner Kanutsanan Pongpanna.

@@ -1,3 +1,5 @@
+- **R142:** [ห้าสายหลัก / 11 โครงการ](research/integration/CROSS_PROJECT_INTEGRATION_R142.md) · [Machine ledger](research/integration/cross_project_integration_r142.json) · SCM72 toy points, AW2495 actual test passes, 41 source pins; screened74/25.
+
 - **R141:** [ห้าสายหลัก / 11 โครงการ](research/integration/CROSS_PROJECT_INTEGRATION_R141.md) · [Machine ledger](research/integration/cross_project_integration_r141.json) · SCM45 toy rows, AW2480 test passes, 41 source pins; screened74/25.
 
 ## ข้อกำหนดเจ้าของล่าสุด: ห้าสายหลักทุกวงรอบ
