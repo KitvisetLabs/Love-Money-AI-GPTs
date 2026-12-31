@@ -1,0 +1,375 @@
+{
+  "round": "R161",
+  "queue": "A-CORE-11",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "CORE:UQPU-GPU-Replacement-Research",
+      "task_id": "R161:CORE:UQPU-GPU-Replacement-Research",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "3f77e2c905f3168960e8f52b2b46feeeb41af2a1",
+          "path": "benchmarks/results/qgr-exp05-w11-cost-domain-2026-12-31.json",
+          "blob": "591badcb33784056d8535f2a84fc4409d411c41d"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "3f77e2c905f3168960e8f52b2b46feeeb41af2a1",
+          "path": "docs/QGR_EXP05_W11_COST_DOMAIN_2026-12-31.md",
+          "blob": "0374a4903cf5aa10571a29a695f71c1774d7dfd4"
+        }
+      ],
+      "delta": "W11 exact host workload and per-domain cost caps, 525 accepted and 12 adverse controls; stipulated not financial or hardware economics.",
+      "next": "W12 deterministic domain caps and exact scope.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "CORE:Kitviset-AI-App",
+      "task_id": "R161:CORE:Kitviset-AI-App",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Kitviset-AI-App",
+          "sha": "9fea9fb12a1c334e24303c9524ffe9b6cebe05d8",
+          "path": "research/quant-trading/prototypes/synthetic-recovery-cap-succession-v1/validation-result.json",
+          "blob": "d93b2eb2b3d14bdb9cc9dfd75eb9231b5067b658"
+        },
+        {
+          "repo": "KitvisetLabs/Kitviset-AI-App",
+          "sha": "9fea9fb12a1c334e24303c9524ffe9b6cebe05d8",
+          "path": "docs/mobile-ai-super-app/prototypes/local-thai-context-batch-order-v1/validation-result.json",
+          "blob": "db65da7486bfced2dc40d4769442368452016f60"
+        },
+        {
+          "repo": "KitvisetLabs/Kitviset-AI-App",
+          "sha": "9fea9fb12a1c334e24303c9524ffe9b6cebe05d8",
+          "path": "docs/model-registry/structural-validation-result-364-r161.json",
+          "blob": "4d67efbce144ed449c59acfcaf7fa483339f7790"
+        }
+      ],
+      "delta": "Original cap succession epoch15→16 counter6→7 cap6→8; separate atomic Thai order rev11→12 [4,2,1]→[5,2,2], one accepted seven held each.",
+      "next": "Keep quant and mobile research distinct, no live orders.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "CORE:Pangola-Grass",
+      "task_id": "R161:CORE:Pangola-Grass",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "4dc3a5692a7a379f8d2f534649bbdc496fae8d0d",
+          "path": "research/operations/PG_CORE_R161_ORD_GRAZING_DENOMINATOR_SCOPE_2026-12-31.md",
+          "blob": "9f62ac5f09d0acbca577295d6278f6b6b0f16905"
+        },
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "4dc3a5692a7a379f8d2f534649bbdc496fae8d0d",
+          "path": "datasets/pg-core-r161-ord-grazing.json",
+          "blob": "a21f3fe156bb3d354dfdb5e9cb14406062ac280a"
+        }
+      ],
+      "delta": "Ord 1978 modeled individual gain177.832→105.016 while area924.7264→1323.2016; historic denominator effect.",
+      "next": "Historical matched cost and actual output, no stocking advice.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "CORE:Quantum-Gravity-Research",
+      "task_id": "R161:CORE:Quantum-Gravity-Research",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "2cccbb151f2588c337c0f5a53802c7d9a0d9df7b",
+          "path": "research_tracks/QGR-008_PHASE247_VITAKKATTIKA_PACCAYA_NEGATIVE_PREDOMINANCE_2026-12-31.md",
+          "blob": "0bd08af5ea93796472ee1c46165d6206547cc619"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "2cccbb151f2588c337c0f5a53802c7d9a0d9df7b",
+          "path": "research_tracks/QGR-009_PHASE240_ADMISSIBLE_WEIGHT_FRACTION_BOUND_2026-12-31.md",
+          "blob": "9f29a96ba104fb9c4722146e1d3281a6a0d5225b"
+        }
+      ],
+      "delta": "T7 221–228 negative predominance 1 label/5 body/10 vatthu/7 rebirth. Integer weight fraction limit d/15 for odd d<15, bound2/(W+1),512 controls.",
+      "next": "Canonical passage and exact math continue.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "CORE:Contactless-Propulsion-Research",
+      "task_id": "R161:CORE:Contactless-Propulsion-Research",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Contactless-Propulsion-Research",
+          "sha": "13ff006c67c653313c6f271d06862819b97c9837",
+          "path": "docs/CIVILIAN_2015_2017_ALL_WITNESS_INTERVAL_CERTIFICATE_2026-12-31.md",
+          "blob": "532504282bea92c5bd4e9c4782aa2db203f47696"
+        }
+      ],
+      "delta": "Civilian historical aggregate interval certificate 810k toy cross-products: z5 no failures [0,.9], z11 780 failures [.9,1]. No physical model or actual covariance.",
+      "next": "Civilian historical aggregates docs-only.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "CORE:Agro-Atmospheric-Water-Research",
+      "task_id": "R161:CORE:Agro-Atmospheric-Water-Research",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "5428127dfd7d02175596cf408fcd1e8dfc12b2cf",
+          "path": "docs/aw_m01gj_fog_clog_deposition_drainage_scope.json",
+          "blob": "331d62ea508ac25b60200717b069e9ecdc07b589"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "5428127dfd7d02175596cf408fcd1e8dfc12b2cf",
+          "path": "docs/aw_m02gl_condensate_mean_rounding_time_scope.json",
+          "blob": "331f9ff6083ad71ea5a46b2b531a01e9a1da5be5"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "5428127dfd7d02175596cf408fcd1e8dfc12b2cf",
+          "path": "docs/aw_m03gp_rotary_desiccant_uptake_geometric_scope.json",
+          "blob": "aa64ba2540ad85d1b41eaaa0e1c6ba771593eaaa"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "5428127dfd7d02175596cf408fcd1e8dfc12b2cf",
+          "path": "docs/aw_m04fw_fog_rain_concentration_deposition_distinction.json",
+          "blob": "fa5f56adc694320d6ada3d25ca3de7c60669f75c"
+        }
+      ],
+      "delta": "Fog model excludes drainage, conditional .02394; condensate rounded month121.66 vs121.7524 estimated; sorbent uptake normalized .483831 not liquid; fog nutrient volume conditional195 not observed.",
+      "next": "Matched qualified water and life-cycle cost.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "CORE:Love-Money-AI-GPTs",
+      "task_id": "R161:CORE:Love-Money-AI-GPTs",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "a3414c446e30ce3a3f052c7757202fa6d1df1f26",
+          "path": "research/datasets/LM-HIST-REL-R238.json",
+          "blob": "3881a1d7e977bb79269a944a941b3e3106e393e4"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "a3414c446e30ce3a3f052c7757202fa6d1df1f26",
+          "path": "research/LM-HIST-REL-R238.md",
+          "blob": "7e7752f764d2c2831286dd1131e9da4589ded5d3"
+        }
+      ],
+      "delta": "London Buddhist Centre filed FY2025 audited statements: funds−136908 GBP vs cash−25990; restricted+designated+general funds reconciled, net current assets362582 not free cash. FY2024 net+9988 before investment vs net funds−30291.",
+      "next": "Church Commissioners FY2024/2023 endowment report and restricted scope.",
+      "sublanes": [
+        {
+          "id": "LM-HIST-REL-R238",
+          "source_pins": [
+            {
+              "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+              "sha": "a3414c446e30ce3a3f052c7757202fa6d1df1f26",
+              "path": "research/datasets/LM-HIST-REL-R238.json",
+              "blob": "3881a1d7e977bb79269a944a941b3e3106e393e4"
+            },
+            {
+              "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+              "sha": "a3414c446e30ce3a3f052c7757202fa6d1df1f26",
+              "path": "research/LM-HIST-REL-R238.md",
+              "blob": "7e7752f764d2c2831286dd1131e9da4589ded5d3"
+            }
+          ],
+          "task": "Historical religious/financial institutions audit and stock-flow comparator",
+          "next": "Another dated audited annual report, no causal peace proof."
+        }
+      ],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "CORE:AI-Social-Universe",
+      "task_id": "R161:CORE:AI-Social-Universe",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/AI-Social-Universe",
+          "sha": "df670cdb18c824a542e2056618f9989cbdc41344",
+          "path": "research/architecture/aisu_review_unicode_sign_scope_fixture.json",
+          "blob": "1616f2835c1d20a356d67294b8974e9c7e0f7f67"
+        }
+      ],
+      "delta": "Six toy Unicode/ASCII pairs raw5/NFKC3/strict1/exact1; no authority.",
+      "next": "Additional scoped Unicode confusables, no actual auth.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "CORE:Ketskaew-Chulamani-Research",
+      "task_id": "R161:CORE:Ketskaew-Chulamani-Research",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+          "sha": "6b75fae7f4e2766a5a2e96dd61e6a11f5b024b0a",
+          "path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_routine_maintenance_history_fixture.json",
+          "blob": "c8f2e9fad61a4cfa1e9a3eece9c1c7cb5eebbde7"
+        }
+      ],
+      "delta": "Historical FY62–66 same routine-budget row, FY64→65 same 53.58m THB with 4.922km quantity change, nominal rate ratio .995793. Public POI no rights/actual work/peace.",
+      "next": "Review same-scope maintenance budget components and exact quantities.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "CORE:Lokathibodi-Scriptural-Research",
+      "task_id": "R161:CORE:Lokathibodi-Scriptural-Research",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+          "sha": "8d8689fe8aa9d39de531a9b48d6d8e9c748879b2",
+          "path": "RESEARCH_METHOD/LKL_WP05_R246_T16_MICCHATTANIYATATTIKA_PACCAYA_NEGATIVE_CST.md",
+          "blob": "af1eb2cc11b1d334f4e116061afec8c42a42c5ca"
+        },
+        {
+          "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+          "sha": "8d8689fe8aa9d39de531a9b48d6d8e9c748879b2",
+          "path": "RESEARCH_METHOD/LKL_WP05_R246_T16_MICCHATTANIYATATTIKA_PACCAYA_NEGATIVE_CST.json",
+          "blob": "f8eeb72ec7e57538d65d58a751866dbdbfc1b44a"
+        }
+      ],
+      "delta": "T16 40–56 incl55.2 17/18 exact, negative/mixed counts20/15/3 totals106/101/3; variant preserved, textual only.",
+      "next": "T16 next57.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "CORE:LiMeiHua-Money-Infrastructure-Research",
+      "task_id": "R161:CORE:LiMeiHua-Money-Infrastructure-Research",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+          "sha": "080c3564b0ec12fcb09bded69411106d4cf6007b",
+          "path": "research/financial-concepts/CORE_R325_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_SCOPE_ROLE_MANIFEST_METADATA_SCOPE_DECLARATION_2026-12-31.md",
+          "blob": "3f63b9ecffd6b952d4501120b267e312c8e2df4f"
+        },
+        {
+          "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+          "sha": "080c3564b0ec12fcb09bded69411106d4cf6007b",
+          "path": "research/peace-finance/R11_CHANGED_EVIDENCE_FRESHNESS_2026-12-31.md",
+          "blob": "6765dae5172f006b9aaa196321c484ddd517b0e6"
+        },
+        {
+          "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+          "sha": "080c3564b0ec12fcb09bded69411106d4cf6007b",
+          "path": "research/peace-finance/r11_changed_evidence.json",
+          "blob": "26262062e5a039fcc49265d6037bd38d8944a122"
+        },
+        {
+          "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+          "sha": "080c3564b0ec12fcb09bded69411106d4cf6007b",
+          "path": "research/peace-finance/verify_r11.py",
+          "blob": "45df585145e5dbcee360da8339d879d914a422b6"
+        },
+        {
+          "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+          "sha": "080c3564b0ec12fcb09bded69411106d4cf6007b",
+          "path": "research/peace-finance/access/R05_CASHOUT_STAGE_FEE_RIGHTS_2026-12-31.md",
+          "blob": "47437b2c6d9de0b677c5a182e5fcae4fa43ef741"
+        },
+        {
+          "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+          "sha": "080c3564b0ec12fcb09bded69411106d4cf6007b",
+          "path": "research/peace-finance/access/r05_integrated.json",
+          "blob": "4b9951e42aa7f83d20f5fd443f2252b88dc6b7bd"
+        },
+        {
+          "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+          "sha": "080c3564b0ec12fcb09bded69411106d4cf6007b",
+          "path": "research/peace-finance/access/verify_r05.py",
+          "blob": "edd7fd379c35a396f7b81602ef5766a4c611bcaa"
+        }
+      ],
+      "delta": "Original R325 role metadata declaration separate. PEACE-R11 evidence revision 6 cases one desk fresh five held. ACCESS-R05 8 toy people 2 usable1 late5 held; necessary fee, rights and endpoint scope.",
+      "next": "R326 original, R12 peer evidence revision vector; ACCESS-R06 cost-known/unknown and rights bounds.",
+      "sublanes": [
+        {
+          "id": "LMH-CORE-R325",
+          "source_pins": [
+            {
+              "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+              "sha": "080c3564b0ec12fcb09bded69411106d4cf6007b",
+              "path": "research/financial-concepts/CORE_R325_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_SCOPE_ROLE_MANIFEST_METADATA_SCOPE_DECLARATION_2026-12-31.md",
+              "blob": "3f63b9ecffd6b952d4501120b267e312c8e2df4f"
+            }
+          ],
+          "task": "Original metadata scope declarations",
+          "next": "R326 original."
+        },
+        {
+          "id": "LMH-PEACE-R11",
+          "source_pins": [
+            {
+              "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+              "sha": "080c3564b0ec12fcb09bded69411106d4cf6007b",
+              "path": "research/peace-finance/R11_CHANGED_EVIDENCE_FRESHNESS_2026-12-31.md",
+              "blob": "6765dae5172f006b9aaa196321c484ddd517b0e6"
+            },
+            {
+              "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+              "sha": "080c3564b0ec12fcb09bded69411106d4cf6007b",
+              "path": "research/peace-finance/r11_changed_evidence.json",
+              "blob": "26262062e5a039fcc49265d6037bd38d8944a122"
+            },
+            {
+              "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+              "sha": "080c3564b0ec12fcb09bded69411106d4cf6007b",
+              "path": "research/peace-finance/verify_r11.py",
+              "blob": "45df585145e5dbcee360da8339d879d914a422b6"
+            }
+          ],
+          "task": "Distinct fictional changed evidence freshness",
+          "next": "R12 peer evidence revisions."
+        },
+        {
+          "id": "LMH-PEACE-ACCESS-R05",
+          "source_pins": [
+            {
+              "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+              "sha": "080c3564b0ec12fcb09bded69411106d4cf6007b",
+              "path": "research/peace-finance/access/R05_CASHOUT_STAGE_FEE_RIGHTS_2026-12-31.md",
+              "blob": "47437b2c6d9de0b677c5a182e5fcae4fa43ef741"
+            },
+            {
+              "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+              "sha": "080c3564b0ec12fcb09bded69411106d4cf6007b",
+              "path": "research/peace-finance/access/r05_integrated.json",
+              "blob": "4b9951e42aa7f83d20f5fd443f2252b88dc6b7bd"
+            },
+            {
+              "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+              "sha": "080c3564b0ec12fcb09bded69411106d4cf6007b",
+              "path": "research/peace-finance/access/verify_r05.py",
+              "blob": "edd7fd379c35a396f7b81602ef5766a4c611bcaa"
+            }
+          ],
+          "task": "Distinct rights, necessary fee/cashout stage scope",
+          "next": "R06 aggregate bounds and known/unknown cost."
+        }
+      ],
+      "accepted_endpoint": null
+    }
+  ]
+}

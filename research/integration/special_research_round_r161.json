@@ -1,0 +1,117 @@
+{
+  "round": "R161",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R161:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "3f77e2c905f3168960e8f52b2b46feeeb41af2a1",
+          "path": "benchmarks/results/scm-gate002-boundary-missingness-2026-12-31.json",
+          "blob": "990a87dfd8a609189df97ccfe9bc173b0f8d70d1"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "3f77e2c905f3168960e8f52b2b46feeeb41af2a1",
+          "path": "docs/SCM_GATE002_BOUNDARY_MISSINGNESS_2026-12-31.md",
+          "blob": "d29e49f6b3c9d76cd113962caca48513de3e6993"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "2cccbb151f2588c337c0f5a53802c7d9a0d9df7b",
+          "path": "research_tracks/QGR-008_G_PHASE71_SCM2_TOY_MISSING_VS_ZERO_SCOPE_2026-12-31.md",
+          "blob": "17738870e050de895627dc4e05226c9de7f8e0f9"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "2cccbb151f2588c337c0f5a53802c7d9a0d9df7b",
+          "path": "research_tracks/QGR-008_G_PHASE71_SCM2_TOY_MISSING_VS_ZERO_SCOPE_2026-12-31.json",
+          "blob": "31f853f6a4ad2e17aa2333184b6294f7e88817ab"
+        }
+      ],
+      "delta": "320 synthetic exact rational sign/equality controls64 accepted256 held; 96 frozen source rows support/covariance signs 27 zero/positive35 negative/positive12 positive/positive17 negative/negative5 zero/negative. QGR sparse missing vs zero toy2/8 pass, no real sensing.",
+      "next": "Separate explicit missing evidence and exact boundary scopes.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R161:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "5428127dfd7d02175596cf408fcd1e8dfc12b2cf",
+          "path": "docs/aw_g03ga_rice_rd41_water_and_root_service.json",
+          "blob": "6f04646f98ffa51b970b9da05b93bb0cb2b4e65e"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "5428127dfd7d02175596cf408fcd1e8dfc12b2cf",
+          "path": "docs/aw_g03gb_pangola_cut_interval_demand_confound.json",
+          "blob": "6ebd58ecf33532ad256eae8d303ef513a6e04908"
+        }
+      ],
+      "delta": "RD41 AWD water reductions52/32% root ratio1.267887/1.344637; Pangola interval forage ratio1.411876, no metered water or same service.",
+      "next": "Matched actual water service and cost.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R161:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "4dc3a5692a7a379f8d2f534649bbdc496fae8d0d",
+          "path": "research/operations/PG_R161_AIR_N_CONTAMINANT_DILUTION_SCOPE_2026-12-31.md",
+          "blob": "b1b7e3df89abe6433af9326f150e04cc71e8627f"
+        }
+      ],
+      "delta": "Pb uptake1.3264 versus concentration .9026, hypothetical yield ratio1.469532 not measured air N provenance.",
+      "next": "Mass provenance and safety constraints.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R161:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "4dc3a5692a7a379f8d2f534649bbdc496fae8d0d",
+          "path": "research/operations/PG_R161_FUEL_GHG_SIGN_SCOPE_2026-12-31.md",
+          "blob": "24b624339e4fe887aaaa652137a44209b93ed617"
+        }
+      ],
+      "delta": "Heat LCA −61 to856 kgCO2e/Mg straw, span917, cost .096 USD/kWh heat not liquid fuel.",
+      "next": "High level LCA boundaries, no hazardous process.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R161:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "4dc3a5692a7a379f8d2f534649bbdc496fae8d0d",
+          "path": "research/operations/PG_R161_FOOD_GHANA_ACCESSION_KENYA_SCOPE_2026-12-31.md",
+          "blob": "2d37dd43550f1bb99daed86d021929f9a218bb2b"
+        }
+      ],
+      "delta": "Ghana fonio grain five accession location means913.25/788.416, opposite location differences150.63/−156.67; not Pangola conversion. Kenya source held.",
+      "next": "Direct species/part and safety evidence, no consumption.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}

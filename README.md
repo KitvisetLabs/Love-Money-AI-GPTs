@@ -1,3 +1,5 @@
+- **R161:** [16 สายหลักสองชุดและ LMH PEACE R11 + ACCESS R05](research/integration/CROSS_PROJECT_INTEGRATION_R161.md) · [A 11](research/integration/core_research_round_r161.json) · [B 5](research/integration/special_research_round_r161.json).
+
 - **LM CORE R238:** [บัญชีสอบบัญชีจริง: กองทุนและเงินสดสถาบันพุทธศาสนาอังกฤษ](research/LM-HIST-REL-R238.md) · [machine packet](research/datasets/LM-HIST-REL-R238.json).
 
 - **R160:** [16 สายหลักสองชุดและ LMH PEACE R10 + ACCESS R04](research/integration/CROSS_PROJECT_INTEGRATION_R160.md) · [A 11](research/integration/core_research_round_r160.json) · [B 5](research/integration/special_research_round_r160.json).
