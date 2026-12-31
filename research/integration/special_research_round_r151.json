@@ -1,0 +1,111 @@
+{
+  "round": "R151",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R151:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "fe0526f09cb4502363d5882fbf754ee968917dc7",
+          "path": "benchmarks/results/scm-gate002-inclusion-polygon-grid-2026-12-31.json",
+          "blob": "7b9bd4f4942a618f433e99790030db8991e30177"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "fe0526f09cb4502363d5882fbf754ee968917dc7",
+          "path": "docs/SCM_GATE002_INCLUSION_POLYGON_GRID_2026-12-31.md",
+          "blob": "53e20c31d18284f3f63f81e66c21559ec8045e50"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "619b999bfeafbc1bd439e26d051b8f94a7aa4f63",
+          "path": "research_tracks/QGR-008_G_PHASE61_SCM2_TOY_KEY_NORMALIZATION_SCOPE_2026-12-31.json",
+          "blob": "6953acac39746ac58402d93ae3020936633c2017"
+        }
+      ],
+      "delta": "96 exact inclusion-grid rows, 44 support-qualified,39 selected; QGR normalized-key alias/collision control1/7 exact, no measurements.",
+      "next": "Separate ordinary-signal false positives and independent keys.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R151:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "385ea8978bedc0c328804c6da8d04a88a80c94f0",
+          "path": "docs/aw_g03fg_thai_watershed_footprint_scope.json",
+          "blob": "1014baa2fe309e314f8301b4406bc76da2463896"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "385ea8978bedc0c328804c6da8d04a88a80c94f0",
+          "path": "docs/aw_g03fh_pangola_grazing_rain_unit.json",
+          "blob": "b72b3c8f4df782d4d502be1363d4dcbb0643403e"
+        }
+      ],
+      "delta": "Modeled major rice nonrain basis1700–1875m³/ha; Papgola rain unit discrepancy137.795cm vs122cm, not local delivery.",
+      "next": "Matched marginal crop-service and actual field data.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R151:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "e95230aa08b1c71f699911fb7edda0efadcedfb1",
+          "path": "research/operations/PG_R151_AIR_N_UPTAKE_SCOPE_2026-12-31.md",
+          "blob": "7c277b8e9ecb559181bfe70fe3ecb9e964139470"
+        }
+      ],
+      "delta": "Singh1986 30/60 mineral inputs, difference30, ratio.5, no air-origin.",
+      "next": "Source-specific N mass and uptake.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R151:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "e95230aa08b1c71f699911fb7edda0efadcedfb1",
+          "path": "research/operations/PG_R151_FUEL_LCA_RANK_SCOPE_2026-12-31.md",
+          "blob": "1dcb5f067bbcd2366e1f1fb5235c2926f15db692"
+        }
+      ],
+      "delta": "Peng modeled ethanol GHG rank C vs energy ratio rank A; B−C4273.5 kgCO₂e, no finished fuel.",
+      "next": "Find scope-matched gasoline/diesel lifecycle, not manufacture.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R151:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "e95230aa08b1c71f699911fb7edda0efadcedfb1",
+          "path": "research/operations/PG_R151_FOOD_AMYLOSE_RANGE_KENYA_SCOPE_2026-12-31.md",
+          "blob": "da27081c72d721325d445b4b43693de198318afb"
+        }
+      ],
+      "delta": "Gao 2025/26 reported amylose ranges60552/67431 g/mol ratio1.1136, 4 overlapping authors, conversion28.4 vs yield35.84 not comparable; Kenya native access held.",
+      "next": "Compare exact material source/identity, dish-specific functionality and safety; no recipe or consumption.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}

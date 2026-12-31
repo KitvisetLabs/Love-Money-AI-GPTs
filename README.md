@@ -1,3 +1,5 @@
+- **R151:** [16 สายหลักและสายย่อยการเงินโลกเพื่อสันติภาพ](research/integration/CROSS_PROJECT_INTEGRATION_R151.md) · [A 11](research/integration/core_research_round_r151.json) · [B 5](research/integration/special_research_round_r151.json).
+
 - **LM CORE R228:** [สยาม การเงินการค้าระหว่างประเทศและสันติภาพเชิงสถาบัน](research/LM-HIST-REL-R228.md) · [machine packet](research/datasets/LM-HIST-REL-R228.json).
 
 - **R150:** [16 สายหลักแยกสองชุด](research/integration/CROSS_PROJECT_INTEGRATION_R150.md) · [A 11](research/integration/core_research_round_r150.json) · [B 5](research/integration/special_research_round_r150.json) · [แกนการเงินโลก Love Money](research/integration/LOVE_MONEY_GLOBAL_FINANCE_FOCUS_2026-12-31.md).
