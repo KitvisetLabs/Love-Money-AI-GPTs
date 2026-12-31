@@ -372,3 +372,5 @@ undefined
 - R234: [historical ALADI adjusted gross, advance transfers, and settlement](LM-HIST-REL-R234.md). Research-owner: Kanutsanan Pongpanna.
 
 - R157: [independent A11/B5 and LMH PEACE R07 + ACCESS R01](integration/CROSS_PROJECT_INTEGRATION_R157.md). Research-owner: Kanutsanan Pongpanna.
+
+- R235: [WACH–WAMA historical protocol, governance and scope](LM-HIST-REL-R235.md). Research-owner: Kanutsanan Pongpanna.

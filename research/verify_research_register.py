@@ -5955,6 +5955,16 @@ def verify_r234():
     assert m["institution"]["period_months"]==4 and m["institution"]["liquidity_support_separate"] and e["actual_receiver_availability"] is None and all(v is None for v in m["limits"].values()) and len(p["lane_status"])==8
     print("R234 historical ALADI adjusted gross and transfer scope; no current financial or peace claim")
 
+def verify_r235():
+    from datetime import date
+    p=json.loads((Path(__file__).parent/"datasets/LM-HIST-REL-R235.json").read_text()); m=p["model"]; c=m["chronology"]; t=c["decision_programme"]; g=m["governance"]; s=m["secondary_series"]
+    assert (date.fromisoformat(c["protocol_signature"])-date.fromisoformat(c["decision"])).days==c["signature_gap_days"]==360
+    assert sum(t["protocol_months"])==9 and sum(t["implementation_months"])==5 and sum(t["protocol_months"]+t["implementation_months"])==t["conditional_serial_months"] and t["takeoff_period"] is t["actual_completion_date"] is None
+    assert c["definitive_ratifications_required"]==7 and c["definitive_entry_date"] is None and g["member_vote_count"]==1 and g["consensus_or_alternate_rule"] and not g["executive_secretary_vote"] and g["actual_vote"] is None
+    assert g["director_first_years"]+g["director_renewal_years"]==g["director_max_conditional_years"] and g["annual_budget_formula_determined_separately"] and g["extra_budget_equal_share"] and g["actual_budget_formula"] is None
+    assert s["peak_volume"]-s["later_volume"]==s["conditional_decrease"] and not s["primary_annual_report_retrieved"] and s["cause_verified"] is None and all(v is None for v in m["limits"].values()) and len(p["lane_status"])==8
+    print("R235 historical WACH/WAMA decision, protocol, governance and secondary series; no current authority or peace claim")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6188,3 +6198,4 @@ if __name__=="__main__":
     verify_r232()
     verify_r233()
     verify_r234()
+    verify_r235()

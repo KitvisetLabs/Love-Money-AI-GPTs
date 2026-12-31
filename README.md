@@ -1,3 +1,5 @@
+- **LM CORE R235:** [West African Clearing House → WAMA](research/LM-HIST-REL-R235.md) · [machine packet](research/datasets/LM-HIST-REL-R235.json).
+
 - **R157:** [16 สายหลักสองชุดและ LMH PEACE R07 + ACCESS R01](research/integration/CROSS_PROJECT_INTEGRATION_R157.md) · [A 11](research/integration/core_research_round_r157.json) · [B 5](research/integration/special_research_round_r157.json).
 
 - **LM CORE R234:** [ALADI การชำระเงินภูมิภาคลาตินอเมริกา](research/LM-HIST-REL-R234.md) · [machine packet](research/datasets/LM-HIST-REL-R234.json).
