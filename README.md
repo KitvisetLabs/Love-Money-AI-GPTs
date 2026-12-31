@@ -1,3 +1,5 @@
+- **R145:** [ห้าสายหลัก / 11 โครงการและแหล่งที่มาของอะไมโลส](research/integration/CROSS_PROJECT_INTEGRATION_R145.md) · [Machine ledger](research/integration/cross_project_integration_r145.json) · SCM20 cases, AW2540 pass, 41 source pins, ten independent checks.
+
 - **R144:** [ห้าสายหลัก / 11 โครงการและแป้งอะไมโลสปี 2026](research/integration/CROSS_PROJECT_INTEGRATION_R144.md) · [Machine ledger](research/integration/cross_project_integration_r144.json) · SCM12 cases, AW2525 pass, 41 source pins, ten independent checks.
 
 - **R143:** [ห้าสายหลัก / 11 โครงการ และงานแป้งจากหญ้าเคนยา](research/integration/CROSS_PROJECT_INTEGRATION_R143.md) · [Machine ledger](research/integration/cross_project_integration_r143.json) · SCM16 cases, AW2510 pass, 41 source pins, 10 independent checks.
