@@ -1,3 +1,5 @@
+- **R178:** [16 สายหลักสองชุดและ LMH PEACE R28 + ACCESS R22](research/integration/CROSS_PROJECT_INTEGRATION_R178.md) · [A 11](research/integration/core_research_round_r178.json) · [B 5](research/integration/special_research_round_r178.json).
+
 - **LM CORE R255:** [ไทย–สหรัฐฯ 1966: กิจการ ทรัพย์สิน และภาษี](research/LM-HIST-REL-R255.md) · [machine packet](research/datasets/LM-HIST-REL-R255.json).
 
 - **R177:** [16 สายหลักสองชุดและ LMH PEACE R27 + ACCESS R21](research/integration/CROSS_PROJECT_INTEGRATION_R177.md) · [A 11](research/integration/core_research_round_r177.json) · [B 5](research/integration/special_research_round_r177.json).

@@ -1,0 +1,117 @@
+{
+  "round": "R178",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R178:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "7a71d8402aca70088969e6bfd8431eab2f33d17b",
+          "path": "benchmarks/results/scm-gate002-group-count-scope-2026-12-31.json",
+          "blob": "47908ad6e573071ec1022e67a82871f314903700"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "7a71d8402aca70088969e6bfd8431eab2f33d17b",
+          "path": "docs/SCM_GATE002_GROUP_COUNT_SCOPE_2026-12-31.md",
+          "blob": "8b816c77a92d63e09a02abd256422aedb520e480"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "a51f9b498c84caf512ed3d14e50085aeb29e67f3",
+          "path": "research_tracks/QGR-008_G_PHASE88_SCM2_TOY_GROUP_SIZE_PARTITION_SCOPE_2026-12-31.md",
+          "blob": "f5c8d4689bd4d96168a229fcbd8b79e9caf12753"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "a51f9b498c84caf512ed3d14e50085aeb29e67f3",
+          "path": "research_tracks/QGR-008_G_PHASE88_SCM2_TOY_GROUP_SIZE_PARTITION_SCOPE_2026-12-31.json",
+          "blob": "edb9fb8041f84abe23bc70b5167c0610d87bc902"
+        }
+      ],
+      "delta": "Compact group count-scope928 controls64 accepted864 held: scope64 value64 type96 missing32 pin64;96 source margins. QGR2/8 group size partition exact/reverse, swapped membership/renamed origin held, no actual evidence.",
+      "next": "Separate explicit missing evidence and exact boundary scopes.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R178:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "f38d4b409197397d7e26440a15eaacac4bee6ebd",
+          "path": "docs/aw_g03hi_brar_rice_puddling_water_economic_scope.json",
+          "blob": "c54416ec3e99537747f467632364e62a4815a78f"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "f38d4b409197397d7e26440a15eaacac4bee6ebd",
+          "path": "docs/aw_g03hj_chen_pangola_pot_daily_water_fresh_dry_scope.json",
+          "blob": "ce9bd9ff9f73d00e8474800c949acd87cc55710a"
+        }
+      ],
+      "delta": "Brar historical irrigation131.7/132.1/143.6cm conditional13170/13210/14360m³/ha; Chen pot daily1000 vs1200mL −16.67% fresh338.5/339g, dry78.4g only1000, no field supply.",
+      "next": "Matched actual water service and cost.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R178:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "fe1a4d1b7231ee352dec1b2c90075f8299c01b9f",
+          "path": "research/operations/PG_R178_AIR_N_TR8_TILLER_SCOPE_2026-12-31.md",
+          "blob": "7418292d4ed6d594b0f6e846a3079eb06b0df7b3"
+        }
+      ],
+      "delta": "Ahmad Sabah TR8 41 tillers vs27/32, +51.852/+28.125%, 30 nominal units no tracer; R176 correction retained.",
+      "next": "Mass provenance and safety constraints.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R178:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "fe1a4d1b7231ee352dec1b2c90075f8299c01b9f",
+          "path": "research/operations/PG_R178_FUEL_THAI_SCENARIO_OVERLAP_SCOPE_2026-12-31.md",
+          "blob": "bfa5b38c958060e2d8044fe3b0a6fbede23708e6"
+        }
+      ],
+      "delta": "Strobel modeled71 cases,47 competitive,34 high potential; overlap10–34 conditional common universe, not actual fuel.",
+      "next": "High level LCA boundaries, no hazardous process.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R178:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "fe1a4d1b7231ee352dec1b2c90075f8299c01b9f",
+          "path": "research/operations/PG_R178_FOOD_FONIO_ACCESSION_SCOPE_2026-12-31.md",
+          "blob": "ff5b7e07bfd5ec4b9100a85d450135f29d916d93"
+        }
+      ],
+      "delta": "Kaczmarek2025 fonio265 accessions and topology subsample54 (20.377% conditional), separate domestications not Pangola; R168 and Kenya held.",
+      "next": "Direct species/part and safety evidence, no consumption.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}
