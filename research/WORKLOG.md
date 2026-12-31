@@ -278,3 +278,5 @@ undefined
 - R211 — TM3599–3602; no-sale attestation scope, annual temple allocation discrepancies20/180 and proposed offset90 vs repeated 250 order; no actual payments. Owner Kanutsanan Pongpanna.
 
 - R134 — [five priorities and eleven projects](integration/CROSS_PROJECT_INTEGRATION_R134.md), 41 exact artifacts, eight scope checks, screened duplicate hold, AW2375 pass. Owner Kanutsanan Pongpanna.
+
+- R212 — TM3603–3605; reported remaining copper balance160, conditional difference90 and weight/money scope; damaged ship order, no actual settlement. Owner Kanutsanan Pongpanna.

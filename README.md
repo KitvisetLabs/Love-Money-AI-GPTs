@@ -26,7 +26,11 @@
 
 [69 curated research records / 20 preserved releases](datasets/chatgpt-context-summary/research_directions_v20_manifest.json). No raw transcript or full-account scope.
 
-## Latest historical-finance research R211
+## Latest historical-finance research R212
+
+[ยอดคงเหลือและหน่วยน้ำหนักกับเงิน / temple bank scope](research/LM-HIST-REL-R212.md) · [machine evidence](research/datasets/LM-HIST-REL-R212.json). Nominal matches, duplicate fragments, and damaged year are not actual settlement.
+
+## Historical-finance research R211
 
 [คำรับรองและเงินจัดสรรวัด / appropriation and offset](research/LM-HIST-REL-R211.md) · [machine evidence](research/datasets/LM-HIST-REL-R211.json). Different hands, repeated totals and proposed offsets are not actual disbursements.
 

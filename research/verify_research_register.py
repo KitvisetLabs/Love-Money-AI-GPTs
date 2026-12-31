@@ -5367,6 +5367,33 @@ def verify_r211():
     assert e["shared_nominal_250"] and e["actual_same_transaction"] is None and e["aggregate_currency"] is None and e["actual_residual"] is None and len(p["lane_status"])==8
     print("R211: scoped sale attestation, divergent appropriation endorsements, proposed offset and repeated order scope")
 
+
+def verify_r212():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    p=json.loads((DATA / "LM-HIST-REL-R212.json").read_text(encoding="utf-8")); m=p["model"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+bytes([0])+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); a=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and all(t in txt for t in a["tokens"])
+    a,b,c,d=(m[k] for k in ("shortfall","anchor_order","ship_expense","cross_document"))
+    assert a["earlier_registered_copper_talents"]-a["reported_remaining_copper_talents"]==a["conditional_difference"]==90 and a["bank_report_day"]-a["priest_report_day"]==a["conditional_gap_days"]==1 and a["mesore_response_day"]-a["mesore_request_day"]==a["conditional_mesore_gap"]==1
+    assert a["temple_report_and_bank_record_repeat"] and a["actual_paid_amount"] is None and a["actual_same_settlement_R211"] is None
+    assert b["anchor_count_in_document"]==2 and b["source_repeated_two_anchor_weight_refs"] and b["total_iron_weight_talents"]*b["stipulated_mina_per_weight_talent"]*b["market_price_drachmas_per_mina"]==b["conditional_price_drachmas"]==240000
+    assert b["conditional_price_drachmas"]//b["stipulated_drachmas_per_money_talent"]==b["conditional_price_money_talents"]==b["reported_copper_order_talents"]==40 and all(b[k] is None for k in ("actual_purchased_weight","actual_payment","actual_same_settlement_R211"))
+    assert c["missing_year_character"] and c["actual_year"] is None and c["reported_money_talents"]*c["conditional_drachmas_per_talent"]+c["reported_remainder"]==c["conditional_drachmas"]==220600 and c["vinegar_choes"]==30 and all(c[k] is None for k in ("actual_total_cost","actual_delivery","actual_same_settlement_R211"))
+    assert d["actual_linkage"] is None and d["actual_total_disbursement"] is None and len(p["lane_status"])==8
+    print("R212: reported balance, weight/money unit boundaries, duplicate and damaged chronology controls")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -5577,3 +5604,4 @@ if __name__=="__main__":
     verify_r209()
     verify_r210()
     verify_r211()
+    verify_r212()

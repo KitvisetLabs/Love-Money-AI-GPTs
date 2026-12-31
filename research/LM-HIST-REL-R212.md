@@ -1,0 +1,11 @@
+# R212 — temple bank shortfall, distinct weight and money, damaged ship order
+
+Research-owner: Kanutsanan Pongpanna | 2026-12-31 ICT
+
+**สรุปไทย:** เอกสารธนาคารรายงานยอดคงเหลือ 160 จากยอดอ้างเดิม 250 ต่าง 90 แต่ไม่ยืนยันว่าจ่ายตามคำสั่งรอบก่อน; แยกน้ำหนักเหล็กในเอกสารโบราณออกจากมูลค่าเงิน และรักษาวันปีที่ชำรุดไว้
+
+- [UPZ 2 201 / TM3603](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3603.xml): temple priests' bank balance, reported initial250 copper talents from named payers and remaining160 (repeated in the priest letter); difference90 conditional arithmetic, not observed payment. Year40 Epeiph25 priest letter and Epeiph26 bank report gap1; Mesore14 request and Mesore15 endorsement gap1; receipt or settlement unknown. Similar amounts and institution to R211 UPZ2 199/200 justify a candidate relation, not actual identity.
+- [UPZ 2 202 / TM3604](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3604.xml): archival fragments and duplicates repeatedly refer to two anchors, eight weight talents of iron, and a partly restored market-price report500 drachmas per mina (Pauni19); conditional conventional60 minae per weight talent and6000 drachmas per monetary talent give8×60×500=240000 drachmas=40 monetary talents, consistent with copper order40. Weight and monetary units distinct; supplied and duplicate readings retained, no proof of purchase or payment. Compare R211's anchor allocation40 only as nominal candidate.
+- [UPZ 2 203 / TM3605](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3605.xml): damaged ship-expense order, year written 4 plus gap (no inferred year), verso36 copper talents+4600, conditional 220600 drachmas under6000/talent; recto vinegar30 choes is separate volume, not money or delivered quantity. R211 ship50 is not established as same event.
+
+DDbDP original TEI CC BY3.0, exact revision and edition metadata. [Machine packet](datasets/LM-HIST-REL-R212.json). Reproduce `python research/verify_research_register.py`. Abhidhamma as epistemic framework only; neither religious intent nor payment implies causal supernatural efficacy. Next independently linked receipts and documentary identity checks.

@@ -1,0 +1,195 @@
+{
+  "packet": "LM-HIST-REL-R212",
+  "input": "22803a92fa787bb1f8e461c4ca6c358475453ae5",
+  "sources": [
+    {
+      "id": "shortfall",
+      "tm": 3603,
+      "creator": "DDbDP contributors; UPZ 2 201 (1957 edition metadata)",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3603.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3603.xml",
+      "blob": "1334340f20c6bde30a76daf57a4c56d41436358d",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3603"
+    },
+    {
+      "id": "anchor_order",
+      "tm": 3604,
+      "creator": "DDbDP contributors; UPZ 2 202 (1957 edition metadata)",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3604.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3604.xml",
+      "blob": "034fcc60375e15316706d951eb84fbc9d393a7e6",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3604"
+    },
+    {
+      "id": "ship_expense",
+      "tm": 3605,
+      "creator": "DDbDP contributors; UPZ 2 203 (1957 edition metadata)",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3605.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3605.xml",
+      "blob": "8550d136d949f76253374408a5d5f139b44a2cd0",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3605"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "shortfall",
+      "tokens": [
+        "<num value=\"250\">σν</num>",
+        "<num value=\"160\">ρξ</num>",
+        "Ἐπεὶφ <num value=\"26\">κϛ</num>",
+        "Ἐπεὶφ <num value=\"25\">κε</num>",
+        "Μεσορὴ <num value=\"14\">ιδ</num>",
+        "Μεσορὴ <num value=\"15\">ιε</num>"
+      ]
+    },
+    {
+      "source": "anchor_order",
+      "tokens": [
+        "<num value=\"2\"/>",
+        "<num value=\"8\">η</num>",
+        "<num value=\"40\">μ</num>",
+        "<num value=\"500\">φ</num>",
+        "Π<supplied reason=\"lost\">α</supplied>ῦνι <num value=\"19\">ιθ</num>",
+        "<div type=\"textpart\" xml:id=\"_Fr2dupl\""
+      ]
+    },
+    {
+      "source": "ship_expense",
+      "tokens": [
+        "<num value=\"4\">δ</num><gap reason=\"lost\" quantity=\"1\" unit=\"character\"/>",
+        "<num value=\"30\">λ</num>",
+        "<num value=\"36\">λϛ</num>",
+        "<num value=\"4600\">Δχ</num>",
+        "ἱεροῦ πλοίου"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "shortfall",
+      "id": "UPZ 2 201",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "anchor_order",
+      "id": "UPZ 2 202",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "ship_expense",
+      "id": "UPZ 2 203",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "shortfall": {
+      "year": 40,
+      "earlier_registered_copper_talents": 250,
+      "reported_remaining_copper_talents": 160,
+      "conditional_difference": 90,
+      "temple_report_and_bank_record_repeat": true,
+      "bank_report_day": 26,
+      "priest_report_day": 25,
+      "conditional_gap_days": 1,
+      "mesore_request_day": 14,
+      "mesore_response_day": 15,
+      "conditional_mesore_gap": 1,
+      "actual_paid_amount": null,
+      "actual_same_settlement_R211": null
+    },
+    "anchor_order": {
+      "source_repeated_two_anchor_weight_refs": true,
+      "anchor_count_in_document": 2,
+      "total_iron_weight_talents": 8,
+      "market_price_drachmas_per_mina": 500,
+      "stipulated_mina_per_weight_talent": 60,
+      "stipulated_drachmas_per_money_talent": 6000,
+      "conditional_price_drachmas": 240000,
+      "conditional_price_money_talents": 40,
+      "reported_copper_order_talents": 40,
+      "actual_purchased_weight": null,
+      "actual_payment": null,
+      "actual_same_settlement_R211": null
+    },
+    "ship_expense": {
+      "damaged_year_prefix": 4,
+      "missing_year_character": true,
+      "reported_money_talents": 36,
+      "reported_remainder": 4600,
+      "conditional_drachmas_per_talent": 6000,
+      "conditional_drachmas": 220600,
+      "vinegar_choes": 30,
+      "actual_year": null,
+      "actual_total_cost": null,
+      "actual_delivery": null,
+      "actual_same_settlement_R211": null
+    },
+    "cross_document": {
+      "same_institution_candidate": true,
+      "shared_nominal_90_40": true,
+      "actual_linkage": null,
+      "actual_total_disbursement": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Find independently linked receipts and date/denomination scope; do not equate matching amounts to cash settlement."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Find independently linked receipts and date/denomination scope; do not equate matching amounts to cash settlement."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Find independently linked receipts and date/denomination scope; do not equate matching amounts to cash settlement."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Find independently linked receipts and date/denomination scope; do not equate matching amounts to cash settlement."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Find independently linked receipts and date/denomination scope; do not equate matching amounts to cash settlement."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Find independently linked receipts and date/denomination scope; do not equate matching amounts to cash settlement."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Find independently linked receipts and date/denomination scope; do not equate matching amounts to cash settlement."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Find independently linked receipts and date/denomination scope; do not equate matching amounts to cash settlement."
+    }
+  ],
+  "limits": [
+    "Bank reports balance and priest attestation, not verified disbursement; 250−160=90 does not identify where the difference went.",
+    "Anchor references duplicate damaged edition text, weight and monetary talents separate. 60 and 6000 conversions stipulated; no actual price or delivery.",
+    "Ship order damaged year, vinegar volume separate, no actual settlement."
+  ]
+}
