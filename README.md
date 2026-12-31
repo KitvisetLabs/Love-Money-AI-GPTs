@@ -1,3 +1,5 @@
+- **R204:** [16 สายหลักสองชุด + LMH PEACE R54 + ACCESS R48](research/integration/CROSS_PROJECT_INTEGRATION_R204.md) · [A11](research/integration/core_research_round_r204.json) · [B5](research/integration/special_research_round_r204.json).
+
 - **LM CORE R281:** [ดุลปี2565 และการปรับฉบับข้อมูลรายปี](research/LM-HIST-REL-R281.md) · [machine packet](research/datasets/LM-HIST-REL-R281.json).
 
 - **R203:** [16 สายหลักสองชุด + LMH PEACE R53 + ACCESS R47](research/integration/CROSS_PROJECT_INTEGRATION_R203.md) · [A11](research/integration/core_research_round_r203.json) · [B5](research/integration/special_research_round_r203.json).
