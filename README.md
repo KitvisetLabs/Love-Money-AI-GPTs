@@ -1,3 +1,5 @@
+- **R166:** [16 สายหลักสองชุดและ LMH PEACE R16 + ACCESS R10](research/integration/CROSS_PROJECT_INTEGRATION_R166.md) · [A 11](research/integration/core_research_round_r166.json) · [B 5](research/integration/special_research_round_r166.json).
+
 - **LM CORE R243:** [กองทุนสันติภาพ UN: เงินสมทบ โอน รายจ่ายและเงินถึงผู้รับ](research/LM-HIST-REL-R243.md) · [machine packet](research/datasets/LM-HIST-REL-R243.json).
 
 - **R165:** [16 สายหลักสองชุดและ LMH PEACE R15 + ACCESS R09](research/integration/CROSS_PROJECT_INTEGRATION_R165.md) · [A 11](research/integration/core_research_round_r165.json) · [B 5](research/integration/special_research_round_r165.json).

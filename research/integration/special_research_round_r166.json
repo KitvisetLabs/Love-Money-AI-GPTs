@@ -1,0 +1,117 @@
+{
+  "round": "R166",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R166:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "f127810f73866ea4a939af5a067e3121cba86289",
+          "path": "benchmarks/results/scm-gate002-margin-byte-scope-2026-12-31.json",
+          "blob": "104a01f25fad0b861c2464d0695a8be480a9a64e"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "f127810f73866ea4a939af5a067e3121cba86289",
+          "path": "docs/SCM_GATE002_MARGIN_BYTE_SCOPE_2026-12-31.md",
+          "blob": "1752b5eb2b069631f340daa1a22efc8b5632c6f1"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "1f977857f1748d8a57cf28b51f47c998027845f5",
+          "path": "research_tracks/QGR-008_G_PHASE76_SCM2_TOY_WEIGHTED_UNKNOWN_RANGE_2026-12-31.md",
+          "blob": "1b92b0a768b145b36f5a7f37edd40f8c1e3336ac"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "1f977857f1748d8a57cf28b51f47c998027845f5",
+          "path": "research_tracks/QGR-008_G_PHASE76_SCM2_TOY_WEIGHTED_UNKNOWN_RANGE_2026-12-31.json",
+          "blob": "78431a931a234a675daf89146eaf5a03f6b08320"
+        }
+      ],
+      "delta": "704 canonical named rational byte controls64 accepted640 held,96 wrong/missing/foreign margin byte digest; source exact. QGR conditional weighted range10/6–25/6,2/8 synthetic pass.",
+      "next": "Separate explicit missing evidence and exact boundary scopes.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R166:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "5a40e59cbf1352bb63741adeaa6f50ab86cf6a9d",
+          "path": "docs/aw_g03gk_rice_irrigation_arsenic_matched_service.json",
+          "blob": "6daa0d90874d7d0f58307a33be26bc5d9281f29d"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "5a40e59cbf1352bb63741adeaa6f50ab86cf6a9d",
+          "path": "docs/aw_g03gl_pangola_nitrogen_cut_cross_factor_baseline.json",
+          "blob": "b1127cf02d065e31641a20c124e3f2c46a936646"
+        }
+      ],
+      "delta": "Arkansas early AWD irrigation1427m³/ha lower, 17.97%, RR arsenic+17.03% vs RS−2.62%, no matched quality. Pangola 5×3×3=45 conditional subplots, no water.",
+      "next": "Matched actual water service and cost.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R166:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "a3fa50091c5df32093ed27a53ac3aafa420513e3",
+          "path": "research/operations/PG_R166_AIR_N_EMISSION_RECOVERY_SCOPE_2026-12-31.md",
+          "blob": "02db14767145d31c5498b62a5cdff3829354b28b"
+        }
+      ],
+      "delta": "Relative ammonia loss remaining74.8/56.7/45.4, independent multiplier42.4116 synthetic; no isotope air N.",
+      "next": "Mass provenance and safety constraints.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R166:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "a3fa50091c5df32093ed27a53ac3aafa420513e3",
+          "path": "research/operations/PG_R166_FUEL_THAI_PADDY_BOUNDARY_SCOPE_2026-12-31.md",
+          "blob": "f63baaa4f31a77e92240a8ae753518ab934fd414"
+        }
+      ],
+      "delta": "Thai paddy cradle-farmgate per1000kg640kgCO2e/1800MJ/.42kgPM10; not straw or finished gasoline/diesel.",
+      "next": "High level LCA boundaries, no hazardous process.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R166:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "a3fa50091c5df32093ed27a53ac3aafa420513e3",
+          "path": "research/operations/PG_R166_FOOD_FONIO_VARIETY_BLEND_KENYA_SCOPE_2026-12-31.md",
+          "blob": "b3d410b20828f416b503e483b70e80c4a6f37ec9"
+        }
+      ],
+      "delta": "Fonio TFF44.69−38.62=6.07pp conditional, NFF9.66 separate material; no food safety or Pangola conversion. Kenya held.",
+      "next": "Direct species/part and safety evidence, no consumption.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}
