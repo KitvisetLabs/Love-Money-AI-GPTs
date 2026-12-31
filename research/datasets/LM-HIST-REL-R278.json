@@ -1,0 +1,288 @@
+{
+  "packet": "LM-HIST-REL-R278",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "CORE Love Money historical local debt reporting coverage across two vintages",
+  "input": "aa1e0cb841c0e000ebf64f3f39f388d5835a19fd",
+  "access_date": "2026-12-31",
+  "local_date_ict": "2027-01-01",
+  "sources": [
+    {
+      "creator": "Fiscal Policy Office, Bank of Thailand and Public Debt Management Office",
+      "url": "https://www.fpo.go.th/main/getattachment/Economic-report/Fiscal-Situation-Report/15868/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B9%8C%E0%B8%94%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B8%87-%E0%B8%9B%E0%B8%B5%E0%B8%87%E0%B8%9A%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%B2%E0%B8%93-2565-%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88-7-%E0%B9%80%E0%B8%A1%E0%B8%A9%E0%B8%B2%E0%B8%A2%E0%B8%99-2565.pdf.aspx#page=34",
+      "locator": "April 2022 Table 5 PDF34 printed32; visual checked",
+      "rights": "Historical numeric facts and original analysis only",
+      "source_bytes_verified": false
+    },
+    {
+      "creator": "Fiscal Policy Office, Bank of Thailand and Public Debt Management Office",
+      "url": "https://www.fpo.go.th/main/getattachment/Economic-report/Fiscal-Situation-Report/16710/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B9%8C%E0%B8%94%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B8%87-%E0%B8%9B%E0%B8%B5%E0%B8%87%E0%B8%9A%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%B2%E0%B8%93-2565-%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88-10-%E0%B8%81%E0%B8%A3%E0%B8%81%E0%B8%8E%E0%B8%B2%E0%B8%84%E0%B8%A1-2565.pdf.aspx#page=37",
+      "locator": "July 2022 Tables 4–5 PDF37 printed35; visual checked",
+      "rights": "Historical numeric facts and original analysis only",
+      "source_bytes_verified": false
+    }
+  ],
+  "table": {
+    "unit": "million THB",
+    "months": [
+      "2021-09",
+      "2021-10",
+      "2021-11",
+      "2021-12",
+      "2022-01",
+      "2022-02",
+      "2022-03"
+    ],
+    "april": {
+      "bank": [
+        9446,
+        9229,
+        9246,
+        8644
+      ],
+      "other": [
+        27101,
+        "dash",
+        "dash",
+        "dash"
+      ],
+      "total": [
+        36547,
+        9229,
+        9246,
+        8644
+      ],
+      "provincial": [
+        2254,
+        null,
+        null,
+        null
+      ],
+      "municipal": [
+        9322,
+        null,
+        null,
+        null
+      ],
+      "pension": [
+        324,
+        null,
+        null,
+        null
+      ],
+      "regional": [
+        182,
+        null,
+        null,
+        null
+      ],
+      "foreign": [
+        "dash",
+        "dash",
+        "dash",
+        "dash"
+      ],
+      "treasury_onloan": [
+        15019,
+        null,
+        null,
+        null
+      ]
+    },
+    "july": {
+      "bank": [
+        9446,
+        9229,
+        9246,
+        8644,
+        8636,
+        8529,
+        8122
+      ],
+      "commercial": [
+        3058,
+        2992,
+        2904,
+        2786,
+        2740,
+        2720,
+        2573
+      ],
+      "sfi": [
+        6388,
+        6237,
+        6342,
+        5858,
+        5896,
+        5809,
+        5549
+      ],
+      "other": [
+        27101,
+        27112,
+        27108,
+        27486,
+        27104,
+        27136,
+        27233
+      ],
+      "provincial": [
+        2254,
+        2267,
+        2267,
+        2277,
+        2358,
+        2358,
+        2409
+      ],
+      "municipal": [
+        9322,
+        9322,
+        9322,
+        9693,
+        9273,
+        9301,
+        9340
+      ],
+      "pension": [
+        324,
+        324,
+        324,
+        324,
+        281,
+        281,
+        281
+      ],
+      "regional": [
+        182,
+        180,
+        176,
+        173,
+        173,
+        177,
+        184
+      ],
+      "foreign": [
+        "dash",
+        null,
+        null,
+        "dash",
+        null,
+        null,
+        "dash"
+      ],
+      "treasury_onloan": [
+        15019,
+        15019,
+        15019,
+        15019,
+        15019,
+        15019,
+        15019
+      ],
+      "total": [
+        36547,
+        36341,
+        36354,
+        36130,
+        35740,
+        35665,
+        35355
+      ],
+      "other_residual": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "derived": {
+      "september_december_total": -417,
+      "september_december_bank": -802,
+      "september_december_other": 385,
+      "september_march_total": -1192,
+      "september_march_bank": -1324,
+      "september_march_other": 132,
+      "invalid_mixed_delta": -27903,
+      "dec_treasury_revision": 1,
+      "dec_combined_revision": 1,
+      "feb_table4_minus_table5": 1
+    },
+    "table4": {
+      "dec_treasury": [
+        19693,
+        19694
+      ],
+      "dec_combined": [
+        648752,
+        648753
+      ],
+      "feb_bank_table4": 8530,
+      "feb_bank_table5": 8529
+    },
+    "limits": {
+      "actual_debt_repayment": null,
+      "actual_new_borrowing": null,
+      "actual_financial_autonomy": null,
+      "actual_peace_effect": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "R279 compare six-month local fiscal proxy with earlier vintage, net deposits versus underlying debt scope and revised monthly values.",
+      "next": "R279 compare six-month local fiscal proxy with earlier vintage, net deposits versus underlying debt scope and revised monthly values."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "R279 compare six-month local fiscal proxy with earlier vintage, net deposits versus underlying debt scope and revised monthly values.",
+      "next": "R279 compare six-month local fiscal proxy with earlier vintage, net deposits versus underlying debt scope and revised monthly values."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "R279 compare six-month local fiscal proxy with earlier vintage, net deposits versus underlying debt scope and revised monthly values.",
+      "next": "R279 compare six-month local fiscal proxy with earlier vintage, net deposits versus underlying debt scope and revised monthly values."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "R279 compare six-month local fiscal proxy with earlier vintage, net deposits versus underlying debt scope and revised monthly values.",
+      "next": "R279 compare six-month local fiscal proxy with earlier vintage, net deposits versus underlying debt scope and revised monthly values."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "R279 compare six-month local fiscal proxy with earlier vintage, net deposits versus underlying debt scope and revised monthly values.",
+      "next": "R279 compare six-month local fiscal proxy with earlier vintage, net deposits versus underlying debt scope and revised monthly values."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "R279 compare six-month local fiscal proxy with earlier vintage, net deposits versus underlying debt scope and revised monthly values.",
+      "next": "R279 compare six-month local fiscal proxy with earlier vintage, net deposits versus underlying debt scope and revised monthly values."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "R279 compare six-month local fiscal proxy with earlier vintage, net deposits versus underlying debt scope and revised monthly values.",
+      "next": "R279 compare six-month local fiscal proxy with earlier vintage, net deposits versus underlying debt scope and revised monthly values."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "R279 compare six-month local fiscal proxy with earlier vintage, net deposits versus underlying debt scope and revised monthly values.",
+      "next": "R279 compare six-month local fiscal proxy with earlier vintage, net deposits versus underlying debt scope and revised monthly values."
+    }
+  ],
+  "limits": [
+    "Q1 preliminary data versus previous year's Q1; 7850 reported units vs 7853 in older 2017 report not a matched panel.",
+    "Bank and Treasury balance change defines proxy; expense computed from revenue minus proxy. Separate stock from flow and actual expense.",
+    "Narrative category movements conditional residual only; no actual matching expense ledger or causal effect."
+  ],
+  "next": "R279 compare six-month local fiscal proxy with earlier vintage, net deposits versus underlying debt scope and revised monthly values."
+}

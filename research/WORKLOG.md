@@ -532,3 +532,5 @@ undefined
 - [R277 preliminary Q1 proxy and Treasury share](LM-HIST-REL-R277.md).
 
 - R200 [independent A11/B5 and LMH PEACE R50/ACCESS R44](integration/CROSS_PROJECT_INTEGRATION_R200.md). Research-owner: Kanutsanan Pongpanna.
+
+- [R278 vintage debt coverage](LM-HIST-REL-R278.md): full-scope −417 vs mixed invalid −27,903; later revisions preserved.
