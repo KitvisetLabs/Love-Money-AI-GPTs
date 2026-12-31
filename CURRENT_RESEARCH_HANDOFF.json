@@ -1,8 +1,8 @@
 {
   "owner": "Kanutsanan Pongpanna",
-  "round": "R142",
+  "round": "R143",
   "date": "2026-12-31 ICT",
-  "scope": "41 exact artifacts across 11 repositories, ten independent scope checks and five mandatory lanes; no physical deployment, actual sensing or causal efficacy.",
+  "scope": "41 exact artifacts across 11 repositories, ten independent checks, five mandatory lanes including owner Kenya flour source inquiry; no physical efficacy.",
   "canonical_direction_snapshot": {
     "path": "research/integration/owner_cross_disciplinary_handoff_2026-12-30.json",
     "blob": "751d69d84d596706c76b22c8bb8a29b6da1c374b",
@@ -99,22 +99,22 @@
     }
   ],
   "latest_integration": {
-    "commit": "e4f29943878097170028851762aa16eddbd8e6ae",
-    "path": "research/integration/cross_project_integration_r142.json",
-    "blob": "b80e506ee750370f7146cf762181c156d08fc076",
+    "commit": "07ea9e6cb2409d2d67d48067a0b89501d00d93d0",
+    "path": "research/integration/cross_project_integration_r143.json",
+    "blob": "3928d11afdb9de14a5df55bb468b891af13ed9ab",
     "source_pins": 41,
     "repos": 11
   },
   "model_registries": [
     {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "88845ccea59f95c104f0b5ee1297247353438f08",
+      "commit": "a8f3987b5f62190ee14a06eb903e93e5e25d7e6c",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
       "blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b"
     },
     {
       "repo": "KitvisetLabs/Kitviset-AI-App",
-      "commit": "46c218aa276228a9abe525baab26421f3ffcc6dc",
+      "commit": "8ab4931b10f7bc8adc360fbee63250d51e89cdb4",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
       "blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b"
     }
@@ -135,47 +135,47 @@
     "complete_account_export": false,
     "raw_publication": false,
     "training_rights": false,
-    "scope": "R142 unchanged74/25 exact preserved; two owner windows truncated, two private search cursors held, no raw or distinct new entry.",
+    "scope": "R143 unchanged74/25 exact preserved, one private search cursor, new Kenya public research lead separately recorded in PG; no raw.",
     "coverage_audit": {
       "repo": "KitvisetLabs/Love-Money-AI-GPTs",
-      "commit": "584a44817df0d6291e021bb3902a454d656efe3b",
-      "path": "datasets/chatgpt-context-summary/coverage-audit-r142.json",
-      "blob": "4e4495fd9ae1379e1c70e20312dacf6a135e84df",
+      "commit": "434bc2fde6950083e6f14789076a65b23d3578a9",
+      "path": "datasets/chatgpt-context-summary/coverage-audit-r143.json",
+      "blob": "c6c442d1907ad2eed22f1462ab1730443eb49492",
       "new_records": 0
     }
   },
   "next": [
     {
       "project": "SCM",
-      "research": "Examine continuous fixed inclusion pair with varying source weight, keep ordinary nuisance only and exact bounds."
+      "research": "Continuous reverse-inclusion case with derivative sign changes, ordinary synthetic only."
     },
     {
       "project": "AWG-AGRI",
-      "research": "Matched field delivered useful water and lifecycle cost with explicit baseline service, not station."
+      "research": "Same-condition qualified delivered crop service and LCOW with baseline; no potable/field claim."
     },
     {
       "project": "AIR-N-FERTILIZER",
-      "research": "Matched source label, mass/time integration and measured whole-system crop N, no production."
+      "research": "Matched source-specific measured uptake and time/mass, no manufacturing."
     },
     {
       "project": "BIOMASS-FUEL",
-      "research": "Seek independent product-standard matched gasoline/diesel and cultivation/GHG allocation, no production."
+      "research": "Find matched certified gasoline/diesel product and LCA scope, no manufacture."
     },
     {
       "project": "PANGOLA-FOOD-FLOUR",
-      "research": "Matched fresh/dry plant-part starch mass under defined light history and legitimate food safety; no recipes or consumption."
+      "research": "Every-round Kabarak/KIPI/KEBS and primary source follow-up; Zhang et al. Bioresource Tech 2026 DOI10.1016/j.biortech.2026.134274, abstract68.2% amylose in vitro, full denominator/rights and Pangola application held."
     },
     {
       "project": "All others/model/data",
-      "research": "Continue eleven; model364/16/2, three exact prior matches and two API holds, screened74/25 unchanged, two truncated windows and two cursors held. Recheck broad and R129 long CI."
+      "research": "Continue all eleven. Registry364/16/2, four exact prior model matches and one incomplete. Screened74/25 exact unchanged; one cursor held. Recheck R143 LKL and broad UQ CI, R129 long."
     }
   ],
   "independent_readback": {
-    "round": "R142",
+    "round": "R143",
     "pins": 41,
     "repos": 11,
     "root_arithmetic_checks": 10,
-    "actual_aw_tests": 2495,
+    "actual_aw_tests": 2510,
     "model_refs": 364,
     "dataset_records": 74,
     "source_ci_snapshot": {
@@ -184,19 +184,19 @@
       "queued": 0,
       "failure": 0,
       "unique_commit_checks": 16,
-      "scope": "R141 broad, source, integration and handoff completed successfully; R129 broad step15 running. R142 source snapshot."
+      "scope": "R142 broad, central and handoff completed successfully; R129 broad step15 running. R143 source snapshot, pending LKL and UQ."
     }
   },
   "instruction": "Start with current canonical project scope, latest integration and exact pins. Do not treat historical counts as current. Preserve owner trailer and evidence class; do not merge review PRs.",
   "root_exact_source_pin_readback": {
-    "round": "R142",
+    "round": "R143",
     "pins": 41,
     "repos": 11,
-    "actual_model_ci": 52947168788,
-    "actual_aw_ci": 52947479919,
-    "actual_aw_tests": 2495,
-    "actual_uq_scm_ci": 52947176029,
-    "actual_lm_ci": 52947131345
+    "actual_model_ci": 52948776611,
+    "actual_aw_ci": 52948806321,
+    "actual_aw_tests": 2510,
+    "actual_uq_scm_ci": 52948757131,
+    "actual_lm_ci": 52948729828
   },
   "repository_inventory": {
     "checked": "2026-12-31 ICT R130",
@@ -264,10 +264,10 @@
   },
   "model_intake_audit": {
     "repo": "KitvisetLabs/Kitviset-AI-App",
-    "commit": "46c218aa276228a9abe525baab26421f3ffcc6dc",
-    "path": "docs/model-registry/r142-publisher-watch.json",
-    "blob": "590cc7e012b0de34e0a1a4f19e9f50dc1e12396f",
-    "scope": "Five official catalogs, three exact prior Qwen Apache2/DeepSeek MIT/NVIDIA OpenMDW1.1, two unavailable Wan/Alibaba held. No runtime."
+    "commit": "8ab4931b10f7bc8adc360fbee63250d51e89cdb4",
+    "path": "docs/model-registry/r143-publisher-watch.json",
+    "blob": "9fde2df7495f7409e697aedaf30ebb14108a9c52",
+    "scope": "Five catalogs, four exact prior models, incomplete Alibaba held, custom license preserved. No runtime."
   },
   "scm": {
     "priority": "substantive research each cycle and morning report",
@@ -280,21 +280,21 @@
     "canonical_host": "KitvisetLabs/UQPU-GPU-Replacement-Research",
     "actual_synthetic_result": {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "624f7a25fd36f5709e2dcc315892917c696af09a",
-      "path": "benchmarks/results/scm-gate002-selected-score-marginal-grid-2026-12-31.json",
-      "blob": "6a8397e8cd3c39d993a5bf0a70faac72c20492fc"
+      "commit": "c18efba01f7db30bda4a80bec38306a4e05f2c03",
+      "path": "benchmarks/results/scm-gate002-continuous-selected-bounds-2026-12-31.json",
+      "blob": "387c30547b5308d005948a1f00793855df158ff2"
     },
     "research_note": {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "624f7a25fd36f5709e2dcc315892917c696af09a",
-      "path": "docs/SCM_GATE002_SELECTED_SCORE_MARGINAL_GRID_2026-12-31.md",
-      "blob": "ec8c3a7277b1cbbd84f12dd9e458b82bcaf58cd6"
+      "commit": "c18efba01f7db30bda4a80bec38306a4e05f2c03",
+      "path": "docs/SCM_GATE002_CONTINUOUS_SELECTED_BOUNDS_2026-12-31.md",
+      "blob": "ac5c1710b90ac82604543dd7328e644251582055"
     },
     "qgr_crosswalk": {
       "repo": "KitvisetLabs/Quantum-Gravity-Research",
-      "commit": "92cbe02c0e27c11c76ad56bbe6414164d774c2e8",
-      "path": "research_tracks/QGR-008_G_PHASE52_SCM2_TOY_MISSING_BRIDGE_CONTROL_2026-12-31.json",
-      "blob": "2b74e9940f371ebdd66dde72644180062fd62a34"
+      "commit": "a079e46bcdaae53d21b62e3e90bda7023bf04ea1",
+      "path": "research_tracks/QGR-008_G_PHASE53_SCM2_TOY_MANIFEST_COMPLETENESS_2026-12-31.json",
+      "blob": "9e4cc3ab73b3a6bc3ec2e266c512f5908ade3d53"
     },
     "lkl_crosswalk": {
       "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
@@ -302,9 +302,9 @@
       "path": "RESEARCH_METHOD/GHOST_CAMERA_COMMUNICATION_RESEARCH_CROSSWALK_2026-12-30.md",
       "blob": "21fdedc64cb0717542088fd7e0ff19e6d6767acf"
     },
-    "evidence": "Actual72 stipulated finite points,33 support feasible,54 covariance feasible,28 both. Exact clipped selected-score interval per point only, no observations.",
+    "evidence": "16 synthetic continuous fixed-pair conditions,12 feasible,11 exact, one lower extremum certified rational bracket, exact upper. No sensing or communication.",
     "method": "Abhidhamma and Lokathibodi philosophical/textual basis, mathematical definitions, scientific/physical testing",
-    "next": "Examine continuous fixed inclusion pair with varying source weight, keep ordinary nuisance only and exact bounds.",
+    "next": "Continuous reverse-inclusion case with derivative sign changes, ordinary synthetic only.",
     "literature_matrix": {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
       "commit": "0a5c33b455c44489ee1edb8f80a112ee1ed425ab",
@@ -340,9 +340,9 @@
   },
   "model_host_validation": {
     "repo": "KitvisetLabs/Kitviset-AI-App",
-    "commit": "2a6455ac003ae3f6392bdcdb8cc541fb2a4deb7a",
-    "path": "docs/model-registry/structural-validation-result-364-r142.json",
-    "blob": "400af477914a25a76a296c9fbeabb38a0fa322be"
+    "commit": "faeec039b2fa2a63cb734baf6aafc13a1811d00d",
+    "path": "docs/model-registry/structural-validation-result-364-r143.json",
+    "blob": "e67248b8017cd0e1b47857ff1c5157f6ea136695"
   },
   "lkl_count_correction": {
     "failed_run": 52793348270,
@@ -381,9 +381,9 @@
     ],
     "scope": "Owner direction plus starting scoped source checks; not an assertion of full research-cycle completion. All other projects retained.",
     "latest_delta": {
-      "commit": "e4f29943878097170028851762aa16eddbd8e6ae",
-      "path": "research/integration/cross_project_integration_r142.json",
-      "blob": "b80e506ee750370f7146cf762181c156d08fc076",
+      "commit": "07ea9e6cb2409d2d67d48067a0b89501d00d93d0",
+      "path": "research/integration/cross_project_integration_r143.json",
+      "blob": "3928d11afdb9de14a5df55bb468b891af13ed9ab",
       "source_pins": 41,
       "repos": 11,
       "entries": [
@@ -396,29 +396,29 @@
     }
   },
   "prior_complete_snapshot": {
-    "round": "R141",
+    "round": "R142",
     "latest_integration": {
-      "commit": "a00b311c32a4f7fb97f1527357dab94dba85b5c3",
-      "path": "research/integration/cross_project_integration_r141.json",
-      "blob": "9a13025948783f6e359ddadbe9432e3f61f2fe93",
+      "commit": "e4f29943878097170028851762aa16eddbd8e6ae",
+      "path": "research/integration/cross_project_integration_r142.json",
+      "blob": "b80e506ee750370f7146cf762181c156d08fc076",
       "source_pins": 41,
       "repos": 11
     },
-    "scope": "R141 all source broad, central and handoff CI passed; LKL historical correction preserved."
+    "scope": "R142 all source broad, central and handoff CI passed; historical LKL correction preserved."
   },
   "prior_screened_coverage_audit": {
     "repo": "KitvisetLabs/Love-Money-AI-GPTs",
-    "commit": "584a44817df0d6291e021bb3902a454d656efe3b",
-    "path": "datasets/chatgpt-context-summary/coverage-audit-r142.json",
-    "blob": "4e4495fd9ae1379e1c70e20312dacf6a135e84df",
+    "commit": "434bc2fde6950083e6f14789076a65b23d3578a9",
+    "path": "datasets/chatgpt-context-summary/coverage-audit-r143.json",
+    "blob": "c6c442d1907ad2eed22f1462ab1730443eb49492",
     "new_records": 0,
-    "unconsumed_cursors": 2,
+    "unconsumed_cursors": 1,
     "partial_queries": 0
   },
   "prior_round": {
-    "last_prior_complete": "R141",
-    "r129": "Long broad UQ step15 running, not cancelled.",
-    "r141": "All R141 source, integration and handoff CI passed."
+    "last_prior_complete": "R142",
+    "r129": "Long broad UQ step15 pending",
+    "r142": "All source and central/handoff CI passed."
   },
   "aw_marginal_service_supplement": {
     "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
@@ -511,5 +511,26 @@
       }
     ],
     "scope": "Original failure retained; corrected assertions separately bind T12 and T13 pinned sources, body/count and source digest guards intact."
+  },
+  "owner_grass_flour_source_lead": {
+    "owner_video": "https://youtu.be/UuyXtcOgIGA?si=XLk5_hquXbhu1DYZ",
+    "exact_repo_pin": {
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "commit": "42dd9bf3a8b41ddfdc6e41c96f55d13b8e11a1d1",
+      "path": "research/operations/PG_R143_FOOD_KABARAK_GRASS_UGALI_LEAD_2026-12-31.md",
+      "blob": "394d5ea29e901b629a7c7ac9ffebd3695f2af270"
+    },
+    "team": [
+      "Faith Wandia",
+      "Salome Njeri",
+      "Innocent Bahati",
+      "Edgar Ruto"
+    ],
+    "source": "https://kabarak.ac.ke/research-news/kabu-students-revolutionize-food-production-in-an-innovation-making-ugali-from-grass",
+    "government": "https://www.nacosti.go.ke/nacosti/STRI%20Bulletin/STIR%20BULLETIN%202023%2C%20VOLUME%202%2C%20APRIL%20TO%20JUNE%202023.pdf#page=35",
+    "accepted": null,
+    "follow_up_primary": "https://doi.org/10.1016/j.biortech.2026.134274",
+    "follow_up_scope": "Authors' abstract reports68.2%, full text/denominator, safety, reproduction, rights and Pangola applicability not verified.",
+    "next": "Every-round Kabarak/KIPI/KEBS and primary source follow-up; Zhang et al. Bioresource Tech 2026 DOI10.1016/j.biortech.2026.134274, abstract68.2% amylose in vitro, full denominator/rights and Pangola application held."
   }
 }
