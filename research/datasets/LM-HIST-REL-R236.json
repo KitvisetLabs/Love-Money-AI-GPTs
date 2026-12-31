@@ -1,0 +1,177 @@
+{
+  "packet": "LM-HIST-REL-R236",
+  "task": "CORE:Love-Money-AI-GPTs / global monetary institutions and political economy",
+  "input": "0e3a89c41da21b2c8d53607d1d39b7cc00efbe84",
+  "access_date": "2026-12-31",
+  "sources": [
+    {
+      "id": "PIB-2017-1486072",
+      "creator": "India Ministry of Minority Affairs, Rajya Sabha written reply, 29 March 2017",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1486072&lang=2&reg=48",
+      "locator": "WAMSI 28 February 2017 and State Board role",
+      "rights": "government factual figures only, no copied table",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "PIB-2021-1780947",
+      "creator": "India Ministry of Minority Affairs, Rajya Sabha written reply 13 Dec 2021",
+      "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1780947&lang=1&reg=3",
+      "locator": "grants 2016–17 through 2020–21 and reported five-year interest free loans",
+      "rights": "selected factual figures only",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "PIB-2022-1796198",
+      "creator": "India Ministry of Minority Affairs, Rajya Sabha 7 Feb 2022",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1796198&lang=2&reg=48",
+      "locator": "reported loan period 2016–17 through 2020–21, 24 projects and annex32 rows; no property-level revenue maintained centrally",
+      "rights": "selected facts, aggregate calculation; no copied constituent table",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "PIB-2022-1796194",
+      "creator": "India Ministry of Minority Affairs, Rajya Sabha 7 Feb 2022",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1796194&lang=2&reg=48",
+      "locator": "WAMSI registration and GIS as reported",
+      "rights": "facts only",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "PIB-2022-1845931",
+      "creator": "India Ministry of Minority Affairs, Lok Sabha 28 Jul 2022",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1845931&lang=2&reg=48",
+      "locator": "cumulative loans/projects, records/GIS/digitized estates",
+      "rights": "facts only",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "PIB-2023-1895837",
+      "creator": "India Ministry of Minority Affairs, Lok Sabha 2 Feb 2023",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1895837&lang=2&reg=48",
+      "locator": "December 2022 registration/GIS; historic complaint and decision scope only",
+      "rights": "facts only; no current legal advice",
+      "source_bytes_verified": false
+    }
+  ],
+  "model": {
+    "institution": {
+      "historical_state_board_administration": true,
+      "central_property_revenue_not_maintained": true,
+      "registration_distinct_from_gis_and_estate_digits": true,
+      "urban_development_loan_interest_free_reported": true,
+      "actual_current_law": null,
+      "actual_title": null,
+      "actual_property_revenue": null
+    },
+    "registration": {
+      "asof": [
+        "2017-02-28",
+        "2022-02-07",
+        "2022-07-28",
+        "2022-12"
+      ],
+      "counts": [
+        556549,
+        785934,
+        833558,
+        865646
+      ],
+      "gis": [
+        null,
+        233264,
+        292106,
+        353850
+      ],
+      "annex_row_count_feb2022": 32,
+      "annex_sum_feb2022": 785934,
+      "estate_digitized_july2022": 328140,
+      "difference_2017_to_feb2022": 229385,
+      "difference_feb_to_dec2022": 79712,
+      "actual_new_assets": null
+    },
+    "financing_lakh_INR": {
+      "government_grants_2016_21": [
+        280,
+        1218,
+        1495,
+        1491,
+        300
+      ],
+      "grant_total": 4784,
+      "loan_report_dec2021": 1761.9,
+      "loan_report_feb2022": 1861.93,
+      "unresolved_report_difference": 100.03,
+      "projects_feb2022": 24,
+      "cumulative_july2022_crore": 71.54,
+      "cumulative_july2022_lakh": 7154,
+      "cumulative_projects": 237,
+      "cumulative_states": 16,
+      "actual_repayment": null,
+      "actual_project_revenue": null,
+      "actual_individual_loan": null
+    },
+    "limits": {
+      "actual_current_policy": null,
+      "actual_religious_population": null,
+      "actual_title_verified": null,
+      "actual_community_benefit": null,
+      "actual_causal_peace_effect": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare another religious/charitable financial institution historical records; preserve legal and accounting boundaries and no religious ranking."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Compare another religious/charitable financial institution historical records; preserve legal and accounting boundaries and no religious ranking."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Compare another religious/charitable financial institution historical records; preserve legal and accounting boundaries and no religious ranking."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Compare another religious/charitable financial institution historical records; preserve legal and accounting boundaries and no religious ranking."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Compare another religious/charitable financial institution historical records; preserve legal and accounting boundaries and no religious ranking."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Compare another religious/charitable financial institution historical records; preserve legal and accounting boundaries and no religious ranking."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Compare another religious/charitable financial institution historical records; preserve legal and accounting boundaries and no religious ranking."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Compare another religious/charitable financial institution historical records; preserve legal and accounting boundaries and no religious ranking."
+    }
+  ],
+  "limits": [
+    "Government replies are dated administrative reports not current law or proof of title. Registration changes not identified as new property, wealth or faith counts.",
+    "GIS mappings and digitized estate records have different units; ratios are reported-record quotients, not verified geographic/legal completion.",
+    "Grants to council and onward loans are distinct; two reports with apparently similar period differ by 100.03 lakh; no evidence of correction or missing money. No project-specific lending/cost or repayment inferred.",
+    "No group ranking, actual religious influence, supernatural or causal peace evidence. No current legal or financial advice."
+  ]
+}

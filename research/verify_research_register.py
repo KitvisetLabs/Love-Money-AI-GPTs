@@ -5965,6 +5965,15 @@ def verify_r235():
     assert s["peak_volume"]-s["later_volume"]==s["conditional_decrease"] and not s["primary_annual_report_retrieved"] and s["cause_verified"] is None and all(v is None for v in m["limits"].values()) and len(p["lane_status"])==8
     print("R235 historical WACH/WAMA decision, protocol, governance and secondary series; no current authority or peace claim")
 
+def verify_r236():
+    from decimal import Decimal as D
+    p=json.loads((Path(__file__).parent/"datasets/LM-HIST-REL-R236.json").read_text()); m=p["model"]; a=m["registration"]; f=m["financing_lakh_INR"]
+    assert a["counts"][1]-a["counts"][0]==a["difference_2017_to_feb2022"] and a["counts"][3]-a["counts"][1]==a["difference_feb_to_dec2022"] and a["annex_sum_feb2022"]==a["counts"][1] and a["annex_row_count_feb2022"]==32
+    assert a["gis"][0] is None and all(0<g<n for g,n in zip(a["gis"][1:],a["counts"][1:])) and a["actual_new_assets"] is None
+    assert sum(f["government_grants_2016_21"])==f["grant_total"] and D(str(f["loan_report_feb2022"]))-D(str(f["loan_report_dec2021"]))==D(str(f["unresolved_report_difference"])) and D(str(f["cumulative_july2022_crore"]))*100==f["cumulative_july2022_lakh"]
+    assert f["actual_individual_loan"] is f["actual_repayment"] is None and m["institution"]["actual_property_revenue"] is None and all(v is None for v in m["limits"].values()) and len(p["lane_status"])==8
+    print("R236 historic waqf registry and finance report scope; no title, current law or peace claim")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6199,3 +6208,4 @@ if __name__=="__main__":
     verify_r233()
     verify_r234()
     verify_r235()
+    verify_r236()

@@ -376,3 +376,5 @@ undefined
 - R235: [WACH–WAMA historical protocol, governance and scope](LM-HIST-REL-R235.md). Research-owner: Kanutsanan Pongpanna.
 
 - R158: [independent A11/B5 and LMH PEACE R08 + ACCESS R01](integration/CROSS_PROJECT_INTEGRATION_R158.md). Research-owner: Kanutsanan Pongpanna.
+
+- R236: [historic Waqf register/finance source reconciliation](LM-HIST-REL-R236.md). Research-owner: Kanutsanan Pongpanna.
