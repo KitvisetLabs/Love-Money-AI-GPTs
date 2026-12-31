@@ -1,3 +1,5 @@
+- **LM CORE R234:** [ALADI การชำระเงินภูมิภาคลาตินอเมริกา](research/LM-HIST-REL-R234.md) · [machine packet](research/datasets/LM-HIST-REL-R234.json).
+
 - **R156:** [16 สายหลักสองชุดและ LMH PEACE R06](research/integration/CROSS_PROJECT_INTEGRATION_R156.md) · [A 11](research/integration/core_research_round_r156.json) · [B 5](research/integration/special_research_round_r156.json).
 
 - **LM CORE R233:** [Asian Clearing Union 1970–1980](research/LM-HIST-REL-R233.md) · [machine packet](research/datasets/LM-HIST-REL-R233.json).

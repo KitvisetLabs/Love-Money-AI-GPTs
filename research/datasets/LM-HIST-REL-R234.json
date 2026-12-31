@@ -1,0 +1,138 @@
+{
+  "packet": "LM-HIST-REL-R234",
+  "task": "CORE:Love-Money-AI-GPTs / global monetary institutions and political economy",
+  "input": "1ed5f4d366173d531bb50aaae9fa2b875f91a91a",
+  "access_date": "2026-12-31",
+  "sources": [
+    {
+      "id": "ALADI-SEC-DI-1742",
+      "creator": "ALADI Secretaría General, Evaluación del funcionamiento del sistema de pagos en el año 2002, 7 April 2003",
+      "url": "https://www2.aladi.org/nsfaladi/convenio.nsf/documentos/%24file/2002%20-%20ALADISECdi%201742%20-%20anual.pdf",
+      "locator": "printed pp1–3, 5 note, 17–19 Cuadros 10–11; original institutional annual assessment",
+      "rights": "selected factual aggregate values and original arithmetic only; redistribution rights unverified; no copied tables",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "ALADI-SEC-STUDY53",
+      "creator": "ALADI Secretaría General, study 053, chapter II",
+      "url": "https://www2.aladi.org/biblioteca/Publicaciones/ALADI/Secretaria_General/SEC_Estudios/053.pdf#page=9",
+      "locator": "printed pp8–10, Acuerdo de México 1965, Convenio 25 Aug 1982, distinct credit and multilateral mechanisms; Santo Domingo complementary",
+      "rights": "factual paraphrase only; historical report",
+      "source_bytes_verified": false
+    }
+  ],
+  "model": {
+    "institution": {
+      "mexico_agreement_year": 1965,
+      "reciprocal_agreement_date": "1982-08-25",
+      "period_months": 4,
+      "credit_lines_bilateral": true,
+      "clearing_multilateral": true,
+      "liquidity_support_separate": true,
+      "santo_domingo_start": 1971,
+      "possible_lines_after_1973": 66,
+      "operating_lines_reported": 64,
+      "actual_current_members": null,
+      "actual_current_authority": null
+    },
+    "exact_2002_USD_cents": {
+      "primary_closing": 39434302176,
+      "advance": 52356482748,
+      "adjusted_gross": 91790784924,
+      "actual_receiver_availability": null,
+      "actual_fee": null
+    },
+    "reported_million_USD": {
+      "total_1966_2002": {
+        "gross": 213075.4,
+        "transferred": 64499.9,
+        "reported_saving_pct": 69.7,
+        "conditional_difference": 148575.5
+      },
+      "year_1986": {
+        "gross": 6672.6,
+        "transferred": 1066.3,
+        "reported_compensation_pct": 84
+      },
+      "year_2002": {
+        "gross": 917.9,
+        "transferred": 660.2,
+        "advance": 523.6,
+        "estimated_imports": 41022.4,
+        "reported_compensation_pct": 28.1,
+        "reported_trade_coverage_pct": 2.2,
+        "illustrative_potential_compensation_pct": 46,
+        "illustrative_potential_saved_million": 423,
+        "conditional_difference": 257.7,
+        "conditional_potential_additional_million": 165.3
+      },
+      "year_2001": {
+        "gross": 1472.8,
+        "transferred": 840.7,
+        "reported_compensation_pct": 42.9
+      }
+    },
+    "limits": {
+      "actual_current_payment_advice": null,
+      "actual_current_law": null,
+      "actual_household_outcomes": null,
+      "actual_causal_peace_effect": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare other regional historical monetary institutions and evidence of actual recipient outcomes; gross/net and rights separate."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Compare other regional historical monetary institutions and evidence of actual recipient outcomes; gross/net and rights separate."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Compare other regional historical monetary institutions and evidence of actual recipient outcomes; gross/net and rights separate."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Compare other regional historical monetary institutions and evidence of actual recipient outcomes; gross/net and rights separate."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Compare other regional historical monetary institutions and evidence of actual recipient outcomes; gross/net and rights separate."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Compare other regional historical monetary institutions and evidence of actual recipient outcomes; gross/net and rights separate."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Compare other regional historical monetary institutions and evidence of actual recipient outcomes; gross/net and rights separate."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Compare other regional historical monetary institutions and evidence of actual recipient outcomes; gross/net and rights separate."
+    }
+  ],
+  "limits": [
+    "Historical annual assessment: nominal USD and rounded figures in stated units, not modern exchange rate or actual cost per user.",
+    "Do not add gross and advance again; advance is component of adjusted gross and included in adjusted transferred definition. Do not sum both debit and credit sides as gross.",
+    "Potential compensation 46%/423m is report's illustrative alternative not verified actual savings. Intra-regional imports 2002 estimated; trade coverage not percent of all global trade.",
+    "No real financial operations or personal score, no policy or causal peace conclusion."
+  ]
+}

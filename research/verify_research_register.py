@@ -5945,6 +5945,16 @@ def verify_r233():
     assert all(v is None for v in m["limits"].values()) and all(t[k] is None for k in ("observed_net_settlement","observed_fx_saved","observed_payment_cost")) and len(p["lane_status"])==8
     print("R233 historical ACU scope and reported volume, no net saving or causal peace")
 
+def verify_r234():
+    from fractions import Fraction
+    p=json.loads((Path(__file__).parent/"datasets/LM-HIST-REL-R234.json").read_text()); m=p["model"]; e=m["exact_2002_USD_cents"]; t=m["reported_million_USD"]; x=t["year_2002"]; y=t["total_1966_2002"]; z=t["year_1986"]
+    assert e["primary_closing"]+e["advance"]==e["adjusted_gross"] and round(100*Fraction(e["advance"],e["adjusted_gross"]),1)==57.0
+    assert round(x["gross"]-x["transferred"],1)==x["conditional_difference"] and round(100*(x["gross"]-x["transferred"])/x["gross"],1)==x["reported_compensation_pct"]
+    assert round(x["illustrative_potential_saved_million"]-x["conditional_difference"],1)==x["conditional_potential_additional_million"] and round(100*x["gross"]/x["estimated_imports"],1)==x["reported_trade_coverage_pct"]
+    assert round(y["gross"]-y["transferred"],1)==y["conditional_difference"] and round(100*(y["gross"]-y["transferred"])/y["gross"],1)==y["reported_saving_pct"] and round(100*(z["gross"]-z["transferred"])/z["gross"])==z["reported_compensation_pct"]
+    assert m["institution"]["period_months"]==4 and m["institution"]["liquidity_support_separate"] and e["actual_receiver_availability"] is None and all(v is None for v in m["limits"].values()) and len(p["lane_status"])==8
+    print("R234 historical ALADI adjusted gross and transfer scope; no current financial or peace claim")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6177,3 +6187,4 @@ if __name__=="__main__":
     verify_r231()
     verify_r232()
     verify_r233()
+    verify_r234()
