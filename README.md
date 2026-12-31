@@ -1,3 +1,7 @@
+## ข้อกำหนดเจ้าของล่าสุด: 2 ชุดประมวลผลแยกกัน
+
+[11 งานวิจัยหลักเดิม + 5 งานวิจัยพิเศษเพิ่มเติม](research/integration/OWNER_DUAL_PROCESSING_2026-12-31.md) · [machine directive](research/integration/OWNER_DUAL_PROCESSING_2026-12-31.json). ผลและสถานะแยกชุด, ไม่ใช้ความก้าวหน้าชุดใดแทนอีกชุด.
+
 - **R149:** [ห้าสายหลัก / 11 โครงการและหลักฐานแป้งโมล](research/integration/CROSS_PROJECT_INTEGRATION_R149.md) · [Machine ledger](research/integration/cross_project_integration_r149.json) · SCM30 joint cases, AW2606 pass, 43 pinned artifacts.
 
 - **LM-HIST R226:** [ค่าเช่าคาดการณ์และการแก้รายการ](research/LM-HIST-REL-R226.md) · [machine packet](research/datasets/LM-HIST-REL-R226.json); restored and erased figures retained.

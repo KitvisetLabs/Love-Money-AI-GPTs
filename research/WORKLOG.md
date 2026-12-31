@@ -338,3 +338,5 @@ undefined
 - 2026-12-31 R226: TM3704–3706 exact scope, crop/rent arithmetic not actual settlement. Research-owner: Kanutsanan Pongpanna.
 
 - 2026-12-31 R149: 43 exact pins, all 11 projects, 10 independent checks; Kenya graduation source and molar denominator. Research-owner: Kanutsanan Pongpanna.
+
+- 2026-12-31 18:40 ICT owner clarified two independent concurrent processing queues A core 11 and B special 5. Separate artifacts, status and handoff; no duplicate credit. Research-owner: Kanutsanan Pongpanna.

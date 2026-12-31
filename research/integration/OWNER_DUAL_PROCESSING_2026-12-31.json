@@ -1,0 +1,75 @@
+{
+  "id": "OWNER-DUAL-PROCESSING-20261231",
+  "owner": "Kanutsanan Pongpanna",
+  "effective_date_ict": "2026-12-31",
+  "scope": "Two independent concurrently processed research queues; no substitution or same-result double credit. Shared repositories and cross-references permitted.",
+  "core": {
+    "queue_id": "A-CORE-11",
+    "track_ids": [
+      "CORE:UQPU-GPU-Replacement-Research",
+      "CORE:Kitviset-AI-App",
+      "CORE:Pangola-Grass",
+      "CORE:Quantum-Gravity-Research",
+      "CORE:Contactless-Propulsion-Research",
+      "CORE:Agro-Atmospheric-Water-Research",
+      "CORE:Love-Money-AI-GPTs",
+      "CORE:AI-Social-Universe",
+      "CORE:Ketskaew-Chulamani-Research",
+      "CORE:Lokathibodi-Scriptural-Research",
+      "CORE:LiMeiHua-Money-Infrastructure-Research"
+    ],
+    "canonical_repo_names": [
+      "UQPU-GPU-Replacement-Research",
+      "Kitviset-AI-App",
+      "Pangola-Grass",
+      "Quantum-Gravity-Research",
+      "Contactless-Propulsion-Research",
+      "Agro-Atmospheric-Water-Research",
+      "Love-Money-AI-GPTs",
+      "AI-Social-Universe",
+      "Ketskaew-Chulamani-Research",
+      "Lokathibodi-Scriptural-Research",
+      "LiMeiHua-Money-Infrastructure-Research"
+    ],
+    "completion": "Each project-specific original research increment independently scoped and pinned; if absent held."
+  },
+  "special": {
+    "queue_id": "B-SPECIAL-5",
+    "track_ids": [
+      "SPECIAL:SCM",
+      "SPECIAL:AWG-AGRI",
+      "SPECIAL:AIR-N-FERTILIZER",
+      "SPECIAL:BIOMASS-FUEL",
+      "SPECIAL:PANGOLA-FOOD-FLOUR"
+    ],
+    "lanes": [
+      "SCM",
+      "AWG-AGRI",
+      "AIR-N-FERTILIZER",
+      "BIOMASS-FUEL",
+      "PANGOLA-FOOD-FLOUR"
+    ],
+    "completion": "Each additional workstream independently scoped and pinned; if absent held."
+  },
+  "rules": {
+    "independent_backlogs": true,
+    "independent_processing": true,
+    "independent_results": true,
+    "independent_status": true,
+    "independent_handoffs": true,
+    "shared_source_references_allowed": true,
+    "double_credit": false,
+    "commit_shared_allowed": true,
+    "same_artifact_credited_twice": false,
+    "hold_if_no_new_evidence": true,
+    "review_prs_unmerged": true
+  },
+  "examples": {
+    "CORE:UQPU-GPU-Replacement-Research": "Original CPU/GPU replacement software research; not special SCM",
+    "CORE:Pangola-Grass": "Grower business/agronomy/economics separate from food, fuel and AIR-N",
+    "CORE:Agro-Atmospheric-Water-Research": "Core AW mechanisms and verified water/energy/quality evidence",
+    "SPECIAL:AWG-AGRI": "Separate applied AW agricultural service and cost/demand question",
+    "SPECIAL:SCM": "Separate synthetic methodology, measurement-control question; not empirical spirit evidence"
+  },
+  "publication": "Filtered research directive, no raw chat."
+}
