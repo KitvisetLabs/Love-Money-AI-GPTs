@@ -1,0 +1,117 @@
+{
+  "round": "R200",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R200:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "6a185c58f0dfcf18359f52c4c5acbeee2f313b7c",
+          "path": "benchmarks/results/scm-gate002-group-count-ancestry-lineage-scope-2026-12-31.json",
+          "blob": "a7788e5e279fabda03f43a61e70b88a99b481806"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "6a185c58f0dfcf18359f52c4c5acbeee2f313b7c",
+          "path": "docs/SCM_GATE002_GROUP_COUNT_ANCESTRY_LINEAGE_SCOPE_2026-12-31.md",
+          "blob": "77e9dfa29d69eddb7ca20ec82d385188d66f0db4"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "1b7aa62180609805894e6ba6f0617ffb69d1ebd6",
+          "path": "research_tracks/QGR-008_G_PHASE110_SCM2_TOY_PATH_UNICODE_2026-12-31.md",
+          "blob": "7ef83d557afc72359227daeec9c91bf1f94ea625"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "1b7aa62180609805894e6ba6f0617ffb69d1ebd6",
+          "path": "research_tracks/QGR-008_G_PHASE110_SCM2_TOY_PATH_UNICODE_2026-12-31.json",
+          "blob": "877952abbe510011abac18ea5e7a76eba514ec61"
+        }
+      ],
+      "delta": "864 focused checks64 accepted800 held, new ancestry-lineage scope64,96 exact margins; prior R199 800 preserved; QGR literal Unicode path2/7, no actual sensing/communication.",
+      "next": "Next independent ancestry chain.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R200:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "bd768c01957fbbc8f4e4e162c82e44417cb3fa57",
+          "path": "docs/aw_g03ja_wang_awd_root_n_denominator.json",
+          "blob": "c3ed7302f4ed94a05051696aefda96f948292016"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "bd768c01957fbbc8f4e4e162c82e44417cb3fa57",
+          "path": "docs/aw_g03jb_wang_pangola_topdress_timing.json",
+          "blob": "93065d320ef0007fe069078866d9b858e2f59319"
+        }
+      ],
+      "delta": "Wang water/yield ratios .764/1.125 conditional WUE1.472513 vs reported1.311, denominator discrepancy held; Taiwan Wang Pangola primary two-year timing, PDF inaccessible, 7/21d synthetic only weather delay. No measured crop water.",
+      "next": "Actual qualified field water and crop service.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R200:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "c10db24553e9a03804b0e82e35059fa05b077732",
+          "path": "research/operations/PG_R200_AIR_N_RICE_ONLY_TRACER_MASS_2027-01-01.md",
+          "blob": "8318d24907b9516e93e4a4431b4162aff5939bed"
+        }
+      ],
+      "delta": "Zhang2021 primary rice-only pot: root1.091+shoot.851=1.942mg, soil4.229, fallow.599; 1.942/6.171=31.4698% vs31.48 prose1.943 residual.001mg; pot tracer not fertilizer product.",
+      "next": "Primary matched N fertilizer and field denominator.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R200:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "c10db24553e9a03804b0e82e35059fa05b077732",
+          "path": "research/operations/PG_R200_FUEL_GHG_CREDIT_RECONCILIATION_2027-01-01.md",
+          "blob": "f54d910349dc7b53f48f4eb40c3a00502507b51b"
+        }
+      ],
+      "delta": "CC BY4 preprint Table6 positives1020.31−435.56=584.75kg/1000L vs584.76 printed; credit42.689%, renewability5.94 vs5.49 and exact5.4914 previous. No physical fuel product.",
+      "next": "Independent high-level finished fuel lifecycle allocation.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R200:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "c10db24553e9a03804b0e82e35059fa05b077732",
+          "path": "research/operations/PG_R200_FOOD_TISSUE_LOCALIZATION_STARCH_2027-01-01.md",
+          "blob": "c55cc314b11feaf94f83de963c22a3d4a7aed07d"
+        }
+      ],
+      "delta": "Garrard/West1972 primary tissue-localized retention not whole ingredient mass, synthetic aggregation counterexample. Hunter1970 table and Kenya patent/cert held.",
+      "next": "Authenticated isolated starch quantitative table and Kenya food safety.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}
