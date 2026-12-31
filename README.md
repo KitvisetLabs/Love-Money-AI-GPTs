@@ -1,3 +1,5 @@
+- **LM CORE R264:** [สะพานรายได้-เงินคืนภาษี 2541–2543](research/LM-HIST-REL-R264.md) · [machine packet](research/datasets/LM-HIST-REL-R264.json).
+
 - **R186:** [16 สายหลักสองชุดและ LMH PEACE R36 + ACCESS R30](research/integration/CROSS_PROJECT_INTEGRATION_R186.md) · [A 11](research/integration/core_research_round_r186.json) · [B 5](research/integration/special_research_round_r186.json).
 
 - **LM CORE R263:** [รายได้เข้าคลังเทียบรัฐบาลกลาง 1998–2000](research/LM-HIST-REL-R263.md) · [machine packet](research/datasets/LM-HIST-REL-R263.json).

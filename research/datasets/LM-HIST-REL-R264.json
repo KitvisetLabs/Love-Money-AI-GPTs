@@ -1,0 +1,241 @@
+{
+  "packet": "LM-HIST-REL-R264",
+  "task": "CORE Love Money / historical actual revenue/refunds partial gross-to-net accounting bridge",
+  "input": "a92633f8497e43e05a4330a2c6c7299398f95d2d",
+  "access_date": "2026-12-31",
+  "local_date_ict": "2027-01-01",
+  "sources": [
+    {
+      "id": "FPO2017",
+      "creator": "Fiscal Policy Office, Ministry of Finance; source agencies as listed",
+      "url": "https://www.fpo.go.th/main/getattachment/Economic-report/Fiscal-Situation-Report/7891/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B9%8C%E0%B8%94%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B8%87-%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%88%E0%B8%B3%E0%B9%80%E0%B8%94%E0%B8%B7%E0%B8%AD%E0%B8%99%E0%B8%95%E0%B8%B8%E0%B8%A5%E0%B8%B2%E0%B8%84%E0%B8%A1-2560.pdf.aspx#page=38",
+      "locator": "October2560 annual historical database p38 original scan visually inspected, FY2541–2543 columns, million baht",
+      "rights": "Official historical factual values only; no source layout/full text reproduction",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "RD_HIST",
+      "creator": "Revenue Department",
+      "url": "https://www.rd.go.th/753.html",
+      "locator": "Historical FY2535–2544 table, original R262",
+      "rights": "Official historical factual values only; no source layout/full text reproduction",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "BOT2000",
+      "creator": "Bank of Thailand / Comptroller-General",
+      "url": "https://www.bot.or.th/content/dam/bot/documents/en/research-and-publications/reports/others-report/Annual-00.pdf#page=28",
+      "locator": "2000 Table14 p22 visually inspected R263, treasury revenue vs FPO net",
+      "rights": "Official historical factual values only; no source layout/full text reproduction",
+      "source_bytes_verified": false
+    }
+  ],
+  "prior_packets": [
+    "LM-HIST-REL-R262",
+    "LM-HIST-REL-R263"
+  ],
+  "model": {
+    "fpo": {
+      "years_be": [
+        2541,
+        2542,
+        2543
+      ],
+      "unit": "THB million",
+      "rd_total": [
+        498967,
+        452318,
+        461321
+      ],
+      "vat_gross": [
+        232388,
+        201976,
+        192510
+      ],
+      "vat_refunds": [
+        63858,
+        64655,
+        47358
+      ],
+      "other_rd_refunds": [
+        10802,
+        10670,
+        9679
+      ],
+      "rd_refunds_total": [
+        74660,
+        75325,
+        57037
+      ],
+      "local_vat": [
+        null,
+        2994,
+        3198
+      ],
+      "customs_refund": [
+        null,
+        null,
+        null
+      ],
+      "export_compensation": [
+        7559,
+        5916,
+        7278
+      ],
+      "gross_government_revenue": [
+        815682,
+        793348,
+        817597
+      ],
+      "deductions_total": [
+        82219,
+        84235,
+        67513
+      ],
+      "net_government_revenue": [
+        733463,
+        709113,
+        750084
+      ]
+    },
+    "bot": {
+      "treasury_revenue": [
+        727400,
+        709900,
+        748100
+      ],
+      "vat": [
+        162700,
+        132100,
+        137900
+      ]
+    },
+    "rd_old": {
+      "total": [
+        498964,
+        452317,
+        461322
+      ],
+      "vat": [
+        232388,
+        201976,
+        192510
+      ]
+    },
+    "derived": {
+      "rd_total_revision": [
+        3,
+        1,
+        -1
+      ],
+      "vat_gross_revision": [
+        0,
+        0,
+        0
+      ],
+      "rd_refund_sum": [
+        74660,
+        75325,
+        57037
+      ],
+      "gross_minus_deduction": [
+        733463,
+        709113,
+        750084
+      ],
+      "known_deduction_components": [
+        82219,
+        84235,
+        67513
+      ],
+      "conditional_vat_after_refund": [
+        168530,
+        137321,
+        145152
+      ],
+      "conditional_vat_after_refund_local": [
+        null,
+        134327,
+        141954
+      ],
+      "vat_after_refund_minus_bot": [
+        5830,
+        5221,
+        7252
+      ],
+      "vat_after_both_minus_bot": [
+        null,
+        2227,
+        4054
+      ],
+      "net_fpo_minus_bot": [
+        6063,
+        -787,
+        1984
+      ]
+    },
+    "limits": {
+      "actual_gross_net_full_bridge": null,
+      "customs_refund_unknown": true,
+      "local_2541_unknown": true,
+      "actual_current_tax_law": null,
+      "actual_causal_tax_effect": null,
+      "actual_peace_effect": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare FPO annual 2022 revised early series and GDP denominators; trace remaining source reconciliation."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Compare FPO annual 2022 revised early series and GDP denominators; trace remaining source reconciliation."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Compare FPO annual 2022 revised early series and GDP denominators; trace remaining source reconciliation."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Compare FPO annual 2022 revised early series and GDP denominators; trace remaining source reconciliation."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Compare FPO annual 2022 revised early series and GDP denominators; trace remaining source reconciliation."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Compare FPO annual 2022 revised early series and GDP denominators; trace remaining source reconciliation."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Compare FPO annual 2022 revised early series and GDP denominators; trace remaining source reconciliation."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Compare FPO annual 2022 revised early series and GDP denominators; trace remaining source reconciliation."
+    }
+  ],
+  "limits": [
+    "Known component arithmetic matches printed deduction totals; blank and dash not asserted actual zero, no zero imputation for after-local 2541.",
+    "FPO refund figures historical reported aggregate; no taxpayer-level transaction or matched treasury settlement. Conditional subtraction does not prove remaining residual origin.",
+    "No current law or fiscal causation."
+  ]
+}

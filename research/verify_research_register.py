@@ -6425,6 +6425,17 @@ def verify_r263():
     assert b["tax"][0]-b["prior_1998_report_tax"]==d["bot_1998_tax_revision"]==-74 and all(v is None for v in m["limits"].values())
     print("R263 separate fiscal coverage, actual source subtotal discrepancy, no causal/current law claim")
 
+def verify_r264():
+    m=json.loads((DATA/"LM-HIST-REL-R264.json").read_text(encoding="utf-8"))["model"]; f=m["fpo"]; b=m["bot"]; p=m["rd_old"]; d=m["derived"]
+    assert [a-b for a,b in zip(f["rd_total"],p["total"])]==d["rd_total_revision"]==[3,1,-1] and f["vat_gross"]==p["vat"]
+    assert [sum(x) for x in zip(f["vat_refunds"],f["other_rd_refunds"])]==d["rd_refund_sum"]==f["rd_refunds_total"]
+    assert [a-b for a,b in zip(f["gross_government_revenue"],f["deductions_total"])]==d["gross_minus_deduction"]==f["net_government_revenue"]
+    assert [f["rd_refunds_total"][i]+(f["local_vat"][i] or 0)+f["export_compensation"][i] for i in range(3)]==d["known_deduction_components"]==f["deductions_total"] and f["local_vat"][0] is None and all(v is None for v in f["customs_refund"])
+    v=[a-b for a,b in zip(f["vat_gross"],f["vat_refunds"])]; assert v==d["conditional_vat_after_refund"]==[168530,137321,145152] and [a-n if n is not None else None for a,n in zip(v,f["local_vat"])]==d["conditional_vat_after_refund_local"]==[None,134327,141954]
+    assert [a-n for a,n in zip(v,b["vat"])]==d["vat_after_refund_minus_bot"]==[5830,5221,7252] and [a-n if a is not None else None for a,n in zip(d["conditional_vat_after_refund_local"],b["vat"])]==d["vat_after_both_minus_bot"]==[None,2227,4054]
+    assert [a-n for a,n in zip(f["net_government_revenue"],b["treasury_revenue"])]==d["net_fpo_minus_bot"]==[6063,-787,1984] and m["limits"]["actual_gross_net_full_bridge"] is None
+    print("R264 official historical refund and net arithmetic, residual remains; blank not actual zero")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6687,3 +6698,4 @@ if __name__=="__main__":
     verify_r261()
     verify_r262()
     verify_r263()
+    verify_r264()
