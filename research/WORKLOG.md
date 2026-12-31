@@ -231,3 +231,5 @@ undefined
 
 ## 2026-12-31 ICT — R123
 - [Five priority lanes and all 11 repos](integration/CROSS_PROJECT_INTEGRATION_R123.md): 41 pinned artifacts, eight independent bounded arithmetic controls, 364 model refs, 67 screened directions, AW 2206 host checks; pending CI retained.
+
+- [R201 petition and documented hearing](LM-HIST-REL-R201.md): distinguish copy, claim, order, decision, title and execution; source rights preserved.

@@ -5064,6 +5064,34 @@ def verify_r200():
     assert len(p["lane_status"])==8
     print("R200: conditional expense accumulation, unresolved residual, receipt return not money payment")
 
+
+def verify_r201():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    from fractions import Fraction as F
+    import hashlib
+    p=json.loads((DATA / "LM-HIST-REL-R201.json").read_text(encoding="utf-8")); m=p["model"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+bytes([0])+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); a=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and all(t in txt for t in a["tokens"])
+    a,b=m["petition"],m["hearing"]
+    assert a["reported_prior_years"]==b["quoted_prior_years"]==[46,49] and a["duplicate_parenthetical_clause_not_second_order"] and a["actual_delivery"] is None
+    assert b["relative_year_differences"]==[49-46,51-49,51-46] and b["read_petition_copy"] and b["claimed_possession_years"]==35 and b["conditional_same_era_year51minus28"]==51-28==23 and b["chronological_era_identity"] is None
+    assert sum(map(F,b["claimed_cubit_parts"]))==F(b["conditional_parts_sum"])==10 and 4*F(b["separate_quarter_share_cubits"])==F(b["conditional_whole_if_same_denominator"])==F(40,3)
+    assert 3*F(1,7)==F(b["reported_horus_three_sevenths"]) and b["actual_additional_share"] is None
+    assert b["recorded_decision"]["hermias_not_claim"] and b["recorded_decision"]["horus_group_retain_as_before"] and all(b[k] is None for k in ("actual_execution","actual_modern_title","actual_price"))
+    assert len(p["lane_status"])==8 and a["actual_title"] is None
+    print("R201: repeated petition narrative vs actual documented hearing decision, title/execution held")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -5263,3 +5291,4 @@ if __name__=="__main__":
     verify_r198()
     verify_r199()
     verify_r200()
+    verify_r201()

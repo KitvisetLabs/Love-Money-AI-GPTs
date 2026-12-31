@@ -482,3 +482,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 [R199 Public works account and silver receipt](LM-HIST-REL-R199.md) · [register](datasets/LM-HIST-REL-R199.json): matched sums, 1 count residual, future work not completion.
 
 [R200 Expense account and receipt return](LM-HIST-REL-R200.md) · [register](datasets/LM-HIST-REL-R200.json): nine scoped daily amounts, erased entry and 1/4 obol unresolved residual, document return not payment.
+
+[R201 Historical property hearing](LM-HIST-REL-R201.md) · [register](datasets/LM-HIST-REL-R201.json): repeated petition vs explicit adjudicative decision, conditional shares and execution held.
