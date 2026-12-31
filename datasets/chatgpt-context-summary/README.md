@@ -187,3 +187,7 @@ The owner confirmed publication of screened research summaries only. [16 new rec
 ## v23 screened supplement
 
 72 combined records across 23 releases, 22 prior byte-pinned. [Manifest](research_directions_v23_manifest.json), [abstract integrated rice storage and drying research](research_directions_v23.jsonl), [verification](verify_research_directions_v23.py). No design specifications, raw history or full-account export.
+
+## v24 screened supplement
+
+73 records across 24 releases, 23 prior unchanged. [Manifest](research_directions_v24_manifest.json), [BitNet compatibility research question](research_directions_v24.jsonl), [verification](verify_research_directions_v24.py). No code, weights, raw chat, redistribution or training authorization.
