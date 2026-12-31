@@ -1,0 +1,117 @@
+{
+  "round": "R155",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R155:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "3b68d42d1c433b1d3b9f1c0dddfd0d53176a645b",
+          "path": "benchmarks/results/scm-gate002-grid-identity-manifest-2026-12-31.json",
+          "blob": "ed0296befd4d75b6d68749028540cf6826a6c95b"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "3b68d42d1c433b1d3b9f1c0dddfd0d53176a645b",
+          "path": "docs/SCM_GATE002_GRID_IDENTITY_MANIFEST_2026-12-31.md",
+          "blob": "28cd8fb930ffffbcf9dde705f669dd752a965b5e"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "e3239060d3bcd3b47dd5b9c5ca15ea08f9cb3765",
+          "path": "research_tracks/QGR-008_G_PHASE65_SCM2_TOY_COMPARATOR_CONFIG_PIN_2026-12-31.md",
+          "blob": "5d44053f2289a968db801bb011bd20bbca9c22a1"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "e3239060d3bcd3b47dd5b9c5ca15ea08f9cb3765",
+          "path": "research_tracks/QGR-008_G_PHASE65_SCM2_TOY_COMPARATOR_CONFIG_PIN_2026-12-31.json",
+          "blob": "e7ae0fba4fe1c101f74e4144e72700dd61d59b04"
+        }
+      ],
+      "delta": "224 frozen finite manifest cases,64 accepted/160 held; 32 each five negatives. Separate QGR config 2/7 toy pass. No empirical proof.",
+      "next": "Independent grid declaration origin and pin, config semantics.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R155:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "2a7bd92a468c7b7b25d7784c9722c8d62f79584c",
+          "path": "docs/aw_g03fo_rice_plot_water_vs_marginal_service.json",
+          "blob": "512dc84e7ab1744a2c542d4e7ce369066c281f77"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "2a7bd92a468c7b7b25d7784c9722c8d62f79584c",
+          "path": "docs/aw_g03fp_giant_pangola_moisture_confound.json",
+          "blob": "a03d5927c26bf41ffba650fb86e6dbf24140cd71"
+        }
+      ],
+      "delta": "Ubon AWD reported water reduction 27.83% and WUE+31.43%, conditional product not yield; giant Pangola historical 2443.04/rai, moisture confound independent from PG original economics.",
+      "next": "Matched marginal delivery and no irrigation inference.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R155:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "c489c04db192e2fb5fcd86f50fe50b09d3c92080",
+          "path": "research/operations/PG_R155_AIR_N_COMPOST_TOTAL_SCOPE_2026-12-31.md",
+          "blob": "0a7c24bb3edb6d03e5b0113261987e4bdfdbd65a"
+        }
+      ],
+      "delta": "Compost + mineral total159/161.1 vs165, not 60% total reduction or atmospheric N.",
+      "next": "Source of N mass and isotopes.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R155:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "c489c04db192e2fb5fcd86f50fe50b09d3c92080",
+          "path": "research/operations/PG_R155_FUEL_FEEDSTOCK_UNIT_SCOPE_2026-12-31.md",
+          "blob": "857485001b535ae473206c4b044a687011ab1001"
+        }
+      ],
+      "delta": "Open burn comparator 1.58 kgCO2e/kg dry straw, enzyme contribution span62pp across categories; not finished gasoline/diesel.",
+      "next": "Match finished product and LCA boundary.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R155:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "c489c04db192e2fb5fcd86f50fe50b09d3c92080",
+          "path": "research/operations/PG_R155_FOOD_CORRELATION_SCOPE_KENYA_2026-12-31.md",
+          "blob": "c5b24a139fc3d7df640ff3641e0c01a13c9ae901"
+        }
+      ],
+      "delta": "Cereal SRC correlations r0.841/0.842/0.357, r²0.707281/0.708964/0.127449; not functional safety for grass. Kenya native access failed/held.",
+      "next": "Seek direct species/plant part and safety evidence; source provenance.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}

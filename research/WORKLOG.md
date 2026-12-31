@@ -362,3 +362,5 @@ undefined
 - R154: [41 exact pins, independent A11/B5 and LMH PEACE R04](integration/CROSS_PROJECT_INTEGRATION_R154.md). Research-owner: Kanutsanan Pongpanna.
 
 - R232: Historical EPU gross/offset and accounting settlement, credit limits vs utilization. [Source analysis](LM-HIST-REL-R232.md). Research-owner: Kanutsanan Pongpanna.
+
+- R155: [independent A11/B5 and LMH PEACE R05](integration/CROSS_PROJECT_INTEGRATION_R155.md). Research-owner: Kanutsanan Pongpanna.

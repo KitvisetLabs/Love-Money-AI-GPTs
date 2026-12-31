@@ -1,3 +1,5 @@
+- **R155:** [16 สายหลักสองชุดและ LMH PEACE R05](research/integration/CROSS_PROJECT_INTEGRATION_R155.md) · [A 11](research/integration/core_research_round_r155.json) · [B 5](research/integration/special_research_round_r155.json).
+
 - **LM CORE R232:** [European Payments Union: การหักกลบและการชำระบัญชี](research/LM-HIST-REL-R232.md) · [machine packet](research/datasets/LM-HIST-REL-R232.json).
 
 - **R154:** [16 สายหลักสองชุดและ LMH PEACE R04](research/integration/CROSS_PROJECT_INTEGRATION_R154.md) · [A 11](research/integration/core_research_round_r154.json) · [B 5](research/integration/special_research_round_r154.json).
