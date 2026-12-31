@@ -544,3 +544,6 @@ undefined
 - [Cross-project research](integration/CROSS_PROJECT_INTEGRATION_R202.md) 113 exact source pins; independent A11/B5; corrected LMH parent pin and successful unchanged guard.
 
 - [R280 nine-month vintage](LM-HIST-REL-R280.md): matched prior and revised revenue/expense +12097, proxy unchanged; printed residuals retained.
+
+## R203 2027-01-01 ICT
+- [Cross-project research](integration/CROSS_PROJECT_INTEGRATION_R203.md) 117 exact source pins; 16 separate primary tracks; independent LMH revision controls.
