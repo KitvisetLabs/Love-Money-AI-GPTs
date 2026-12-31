@@ -1,0 +1,117 @@
+{
+  "round": "R181",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R181:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "f75a9a064bef3d6ad844058fe5aabc616563142e",
+          "path": "benchmarks/results/scm-gate002-group-count-expected-lineage-2026-12-31.json",
+          "blob": "3f14a03810230f2723578237014f7bbae57b9c9e"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "f75a9a064bef3d6ad844058fe5aabc616563142e",
+          "path": "docs/SCM_GATE002_GROUP_COUNT_EXPECTED_LINEAGE_2026-12-31.md",
+          "blob": "d4c4a9481c699a5e48f21d65a2241786b580ccba"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "f9c843a8bbee76f0306b50cd306f85aa83776d31",
+          "path": "research_tracks/QGR-008_G_PHASE91_SCM2_TOY_PREDECLARED_ALTERNATE_MAPPING_2026-12-31.md",
+          "blob": "da1cc50864f006a0efe379a6f7240708609762d9"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "f9c843a8bbee76f0306b50cd306f85aa83776d31",
+          "path": "research_tracks/QGR-008_G_PHASE91_SCM2_TOY_PREDECLARED_ALTERNATE_MAPPING_2026-12-31.json",
+          "blob": "4ab21d20ef770754c79c5ad8a056e52ade8839ec"
+        }
+      ],
+      "delta": "Focused group count expected lineage672 controls64 accepted608 held,64 new expected-lineage and64 prior expected;96 margins exact. Prior R1801056/R1701088 preserved. QGR2/7 predeclared r1→x,r2→y exact only, no empirical evidence.",
+      "next": "Separate explicit missing evidence and exact boundary scopes.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R181:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "af9088bfb63e063aed124267de701c0bf1c8357d",
+          "path": "docs/aw_g03ho_wijesundara_rice_depth_label_ambiguity.json",
+          "blob": "bdd037d314d6fefc9f4217046f8603c25979b083"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "af9088bfb63e063aed124267de701c0bf1c8357d",
+          "path": "docs/aw_g03hp_thomas_bodles_harvest_irrigation_scope.json",
+          "blob": "a5a4c184cb19d06fb3953c6e6a11a1a2ccde5cc3"
+        }
+      ],
+      "delta": "Wijesundara3.7/5.3 feet-per-acre ambiguous, conditional30.19% reduction and grain delta1000kg/ha; Thomas2in/fortnight conditional50.8mm/508m³/ha, CP2485 table vs2405 narrative residual80, no water service.",
+      "next": "Matched actual water service and cost.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R181:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "dc403b8e5efaa51927a3ee43d26cc383d516952d",
+          "path": "research/operations/PG_R181_AIR_N_BLACK_RICE_INDEX_SCOPE_2027-01-01.md",
+          "blob": "9abfef85f74dcba5d665f99311a232aa1f6be44e"
+        }
+      ],
+      "delta": "Puladas2024 black rice HI computed35.3905 vs reported35.74; net/cost1.4056 vs gross/cost2.4056, no tracer N.",
+      "next": "Mass provenance and safety constraints.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R181:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "dc403b8e5efaa51927a3ee43d26cc383d516952d",
+          "path": "research/operations/PG_R181_FUEL_TAIWAN_RESIDUE_DENOMINATOR_SCOPE_2027-01-01.md",
+          "blob": "578b0c39346611e25a62c2dce67276b2d2317319"
+        }
+      ],
+      "delta": "Shie2011 Taiwan9375×6=56250t vs printed563000/year factor10.0089; source lineage repeated, denominator unresolved, no actual fuel.",
+      "next": "High level LCA boundaries, no hazardous process.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R181:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "dc403b8e5efaa51927a3ee43d26cc383d516952d",
+          "path": "research/operations/PG_R181_FOOD_FONIO_CONTAMINATION_SCOPE_2027-01-01.md",
+          "blob": "e34e2ead5254f5b5b38517bf3d6529325ed80dc2"
+        }
+      ],
+      "delta": "Native fonio fungal16/16, sesame15/17=88.235 vs printed88.7, fonio aflatoxin13/16=81.25%, species distinct; no Pangola safety, R168/Kenya held.",
+      "next": "Direct species/part and safety evidence, no consumption.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}
