@@ -272,3 +272,5 @@ undefined
 - R132 — [five priorities and eleven repos](integration/CROSS_PROJECT_INTEGRATION_R132.md), Thai summary, 41 pins, eight independent checks. Owner Kanutsanan Pongpanna.
 
 - R210 — TM3595–3598 exact source, customary charge endorsements and reciprocal agreement complaint scope; no paid penalty inference. Owner Kanutsanan Pongpanna.
+
+- R133 — [five priorities and eleven repos](integration/CROSS_PROJECT_INTEGRATION_R133.md), 43 exact artifacts, nine independent checks, including supplemental marginal water. Owner Kanutsanan Pongpanna.

@@ -54,7 +54,11 @@
 
 [Petition, settlement and bank docket scope](research/LM-HIST-REL-R204.md) · [machine-readable evidence](research/datasets/LM-HIST-REL-R204.json). Distinguish copper/silver penalty and source-dependent tax records.
 
-## Latest R132 source publication (2026-12-31 ICT)
+## Latest R133 source publication (2026-12-31 ICT)
+
+[ห้าสายหลัก / Five priorities and eleven repositories](research/integration/CROSS_PROJECT_INTEGRATION_R133.md) · [43 exact artifacts](research/integration/cross_project_integration_r133.json). SCM minimum support, น้ำเสริมถึงแปลง 4/2/0 จาก 8 ลิตรจำลอง, N รากพืช, เชื้อเพลิงและเส้นใย. AW2360 checks, 74 screened records, 364 model refs; four review PRs unmerged.
+
+## Historical R132 source publication (2026-12-31 ICT)
 
 [ห้าสายหลัก / Five priority lanes and 11 repositories](research/integration/CROSS_PROJECT_INTEGRATION_R132.md) · [41 exact artifacts](research/integration/cross_project_integration_r132.json). SCM ตัวส่วนที่รับประกัน, น้ำเกษตรและต้นทุน, N รายช่วงวัย, สมบัติเชื้อเพลิง, หญ้าแห้งและอาหารปลอดภัย. 364 model refs, 73 screened directions, AW2341 checks, four PRs unmerged.
 
