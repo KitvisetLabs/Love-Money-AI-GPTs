@@ -5924,6 +5924,17 @@ def verify_r231():
     assert all(v is None for v in m["scope"].values()) and t["actual_world_peace"] is None and a["recipient_quota_actual_unrounded"] is None and len(p["lane_status"])==8
     print("R231: historic SDR quota eligibility, exact allocation-stock bridge and transfer scope; no current/peace claim")
 
+def verify_r232():
+    p=json.loads((Path(__file__).parent/"datasets/LM-HIST-REL-R232.json").read_text()); m=p["model"]; x=m["compensation"]; a=x["dec1952"]; b=x["mar1954"]; s=m["settlement"]; c=s["creditors"]; d=s["debtors"]; q=m["quota"]
+    assert a["gross"]-a["total_offset"]==a["net"] and b["total_offset"]-b["monthly_offset"]-b["cumulative_offset"]==x["component_residual"] and b["net"]-(b["gross"]-b["total_offset"])==x["net_residual"]
+    assert [b[k]-a[k] for k in ("gross","total_offset","net")]==[x["extra_gross"],x["extra_total_offset"],x["extra_net"]]
+    assert b["net"]+x["interest_uplift_reported"]==x["including_interest_debtors"] and x["including_interest_debtors"]-x["including_interest_creditors"]==1
+    assert c["net"]+c["ante_quota_adjustment"]+c["june1952_adjustment"]==c["accounting"] and d["net"]+d["ante_quota_adjustment"]==d["accounting"]
+    for row in (c,d): assert row["accounting"]-sum(row[k] for k in ("within_credit","within_gold","outside_credit","outside_gold"))==row["component_residual"]
+    assert c["accounting"]-d["accounting"]==s["accounting_gap"] and q["belgium_peak_used"]*100==q["belgium_previous_limit"]*4 and q["execution_of_full_limits"] is None and q["germany_limit_after_300_provisional_unspecified"]
+    assert all(v is None for v in m["limits"].values()) and len(p["lane_status"])==8
+    print("R232: historical EPU gross/offset/settlement residuals and extensions, no present authority or peace claim")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6154,3 +6165,4 @@ if __name__=="__main__":
     verify_r229()
     verify_r230()
     verify_r231()
+    verify_r232()
