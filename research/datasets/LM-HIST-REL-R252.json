@@ -1,0 +1,217 @@
+{
+  "packet": "LM-HIST-REL-R252",
+  "task": "CORE:Love-Money-AI-GPTs / commercial policy, state capacity and firm interests",
+  "input": "3368dab61d5ea7e14a1608c24cc0f77c3329c628",
+  "access_date": "2026-12-31",
+  "sources": [
+    {
+      "id": "1021",
+      "creator": "Cordell Hull",
+      "date": "1937-05-14",
+      "url": "https://history.state.gov/historicaldocuments/frus1937v04/d1021",
+      "locator": "pp890–891: firm reported purported draft, 4 proposed restrictions; March23 denial, April15 submission; enclosure unavailable",
+      "rights": "Public government archival facts and paraphrase only, no scan/text republication",
+      "source_bytes_verified": false,
+      "access_scope": "direct web archive text; unprinted enclosures not obtained"
+    },
+    {
+      "id": "1022",
+      "creator": "J. Holbrook Chapman",
+      "date": "1937-05-17",
+      "url": "https://history.state.gov/historicaldocuments/frus1937v04/d1022",
+      "locator": "p892: reported forwarded draft, British/US diplomatic assessment not enactment; enclosure unprinted",
+      "rights": "Public government archival facts and paraphrase only, no scan/text republication",
+      "source_bytes_verified": false,
+      "access_scope": "direct web archive text; unprinted enclosures not obtained"
+    },
+    {
+      "id": "1023",
+      "creator": "J. Holbrook Chapman",
+      "date": "1937-06-02",
+      "url": "https://history.state.gov/historicaldocuments/frus1937v04/d1023",
+      "locator": "p892: categorical June1 denial, diplomat's distinct impression of consideration",
+      "rights": "Public government archival facts and paraphrase only, no scan/text republication",
+      "source_bytes_verified": false,
+      "access_scope": "direct web archive text; unprinted enclosures not obtained"
+    },
+    {
+      "id": "1024",
+      "creator": "Cordell Hull",
+      "date": "1937-06-17",
+      "url": "https://history.state.gov/historicaldocuments/frus1937v04/d1024",
+      "locator": "pp893–894: informal consultation and inquiry; do not suggest business withdrawal at this time",
+      "rights": "Public government archival facts and paraphrase only, no scan/text republication",
+      "source_bytes_verified": false,
+      "access_scope": "direct web archive text; unprinted enclosures not obtained"
+    },
+    {
+      "id": "1025",
+      "creator": "J. Holbrook Chapman",
+      "date": "1937-06-25",
+      "url": "https://history.state.gov/historicaldocuments/frus1937v04/d1025",
+      "locator": "p894: June22 oral inquiry, minister denied monopoly, no specific marketing knowledge, no further representations absent evidence",
+      "rights": "Public government archival facts and paraphrase only, no scan/text republication",
+      "source_bytes_verified": false,
+      "access_scope": "direct web archive text; unprinted enclosures not obtained"
+    },
+    {
+      "id": "signed",
+      "creator": "United States and Siam",
+      "date": "1937-11-13",
+      "url": "https://tile.loc.gov/storage-services/service/ll/lltreaties/lltreaties-ustbv011/lltreaties-ustbv011.pdf#page=1036",
+      "locator": "printed pp1027–1028 monopoly notes: foreign acquisition fairness for duration of treaty; distinct from May–June oil dossier",
+      "rights": "Public government archival facts and paraphrase only, no scan/text republication",
+      "source_bytes_verified": false,
+      "access_scope": "direct web archive text; unprinted enclosures not obtained"
+    }
+  ],
+  "prior_packets": [
+    "LM-HIST-REL-R249",
+    "LM-HIST-REL-R250",
+    "LM-HIST-REL-R251"
+  ],
+  "model": {
+    "reported_draft": {
+      "firm_submission": "1937-04-15",
+      "prior_denial": "1937-03-23",
+      "reported_reserve_fraction": 0.5,
+      "reported_price_fixing": true,
+      "reported_optional_government_purchase": true,
+      "reported_authorization_for_exit_or_transfer": true,
+      "original_draft_obtained": false
+    },
+    "reported_events": {
+      "june1_denial": "1937-06-01",
+      "june22_inquiry": "1937-06-22",
+      "june25_denial_record": "1937-06-25",
+      "minister_disclaims_specific_marketing_knowledge": true,
+      "diplomat_impression_not_legislative_proof": true,
+      "us_instruction_not_to_suggest_exit": true,
+      "november_note_distinct": true
+    },
+    "cases": [
+      {
+        "id": "firm_copy",
+        "kind": "reported_draft",
+        "expected": "draft_claim_only"
+      },
+      {
+        "id": "forwarded_copy",
+        "kind": "unprinted_enclosure",
+        "expected": "hold_original_unknown"
+      },
+      {
+        "id": "diplomat_prediction",
+        "kind": "opinion",
+        "expected": "assessment_not_enactment"
+      },
+      {
+        "id": "minister_denial",
+        "kind": "official_denial",
+        "expected": "reported_denial_not_absence_proof"
+      },
+      {
+        "id": "minister_unknown",
+        "kind": "limited_knowledge",
+        "expected": "hold_marketing_unknown"
+      },
+      {
+        "id": "inquiry",
+        "kind": "oral_representation",
+        "expected": "diplomatic_action_not_legal_remedy"
+      },
+      {
+        "id": "signed_monopoly_note",
+        "kind": "later_signed_scope",
+        "expected": "conditional_treaty_scope_not_purchase"
+      },
+      {
+        "id": "toy_reserve",
+        "kind": "hypothetical_reserve",
+        "expected": "conditional_arithmetic_not_actual_stock"
+      }
+    ],
+    "derived": {
+      "correspondence_adjacent_days": [
+        3,
+        16,
+        15,
+        8
+      ],
+      "correspondence_span_days": 42,
+      "march23_to_april15": 23,
+      "april15_to_may14": 29,
+      "june17_to_inquiry": 5,
+      "inquiry_to_report": 3,
+      "june25_to_signed": 141,
+      "toy_annual_permitted_units": 100,
+      "toy_reported_minimum_units": 50
+    },
+    "limits": {
+      "actual_draft_text": null,
+      "actual_enactment": null,
+      "actual_stock": null,
+      "actual_price": null,
+      "actual_purchase": null,
+      "actual_monopoly": null,
+      "actual_legal_violation": null,
+      "actual_current_law": null,
+      "actual_peace_effect": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare 1937 negotiation of monopoly note d992/d993/d998/d1002/d1015 and signed words; source-grounded commerce rather than supposed implementation."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Compare 1937 negotiation of monopoly note d992/d993/d998/d1002/d1015 and signed words; source-grounded commerce rather than supposed implementation."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Compare 1937 negotiation of monopoly note d992/d993/d998/d1002/d1015 and signed words; source-grounded commerce rather than supposed implementation."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Compare 1937 negotiation of monopoly note d992/d993/d998/d1002/d1015 and signed words; source-grounded commerce rather than supposed implementation."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Compare 1937 negotiation of monopoly note d992/d993/d998/d1002/d1015 and signed words; source-grounded commerce rather than supposed implementation."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Compare 1937 negotiation of monopoly note d992/d993/d998/d1002/d1015 and signed words; source-grounded commerce rather than supposed implementation."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Compare 1937 negotiation of monopoly note d992/d993/d998/d1002/d1015 and signed words; source-grounded commerce rather than supposed implementation."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Compare 1937 negotiation of monopoly note d992/d993/d998/d1002/d1015 and signed words; source-grounded commerce rather than supposed implementation."
+    }
+  ],
+  "limits": [
+    "May–June diplomatic records precede Nov treaty; reported draft, competing official denials/opinions and later signed treaty cannot establish enacted statute, actual price or transaction.",
+    "Conditional reserve fraction relates to purported yearly permitted imports; no actual quantity or inventory. No contemporary operational petroleum recommendations.",
+    "Signed procurement fairness is not evidence a monopoly existed or government purchase occurred."
+  ]
+}

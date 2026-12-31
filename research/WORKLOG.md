@@ -428,3 +428,5 @@ undefined
 - R251: [1937 international-payment control, final protocol, monopoly note distinction](LM-HIST-REL-R251.md). R174 screened-only audit retains 74/25. Research-owner: Kanutsanan Pongpanna.
 
 - R174: [independent A11/B5 and LMH PEACE R24 + ACCESS R18](integration/CROSS_PROJECT_INTEGRATION_R174.md). Research-owner: Kanutsanan Pongpanna.
+
+- R252: [May–June oil-control dossier vs November signed monopoly procurement note](LM-HIST-REL-R252.md). R175 screened-only audit 74/25. Research-owner: Kanutsanan Pongpanna.

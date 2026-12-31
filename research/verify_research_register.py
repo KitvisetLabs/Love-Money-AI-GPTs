@@ -6286,6 +6286,20 @@ def verify_r251():
     assert sum(classify(x)=="toy_review_only" for x in q["cases"])==1 and all(v is None for v in q["limits"].values())
     print("R251 payment-control final protocol and draft placement: nine fictional controls, no actual transfer")
 
+def verify_r252():
+    from datetime import date
+    p=json.loads((DATA/"LM-HIST-REL-R252.json").read_text(encoding="utf-8"));m=p["model"];d=m["derived"]
+    ts=[date.fromisoformat(s["date"]) for s in p["sources"]]
+    assert [(b-a).days for a,b in zip(ts[:4],ts[1:5])]==d["correspondence_adjacent_days"]==[3,16,15,8]
+    assert (ts[4]-ts[0]).days==d["correspondence_span_days"]==42 and (ts[5]-ts[4]).days==d["june25_to_signed"]==141
+    x,y=map(date.fromisoformat,(m["reported_draft"]["prior_denial"],m["reported_draft"]["firm_submission"]));z=date.fromisoformat(m["reported_events"]["june22_inquiry"])
+    assert (y-x).days==d["march23_to_april15"]==23 and (ts[0]-y).days==d["april15_to_may14"]==29 and (z-ts[3]).days==d["june17_to_inquiry"]==5 and (ts[4]-z).days==d["inquiry_to_report"]==3
+    assert d["toy_annual_permitted_units"]*m["reported_draft"]["reported_reserve_fraction"]==d["toy_reported_minimum_units"]==50
+    assert not m["reported_draft"]["original_draft_obtained"] and m["reported_events"]["us_instruction_not_to_suggest_exit"]
+    expected={"reported_draft":"draft_claim_only","unprinted_enclosure":"hold_original_unknown","opinion":"assessment_not_enactment","official_denial":"reported_denial_not_absence_proof","limited_knowledge":"hold_marketing_unknown","oral_representation":"diplomatic_action_not_legal_remedy","later_signed_scope":"conditional_treaty_scope_not_purchase","hypothetical_reserve":"conditional_arithmetic_not_actual_stock"}
+    assert len(m["cases"])==8 and all(expected[x["kind"]]==x["expected"] for x in m["cases"]) and all(v is None for v in m["limits"].values())
+    print("R252 oil-control dossier: diplomatic claims vs signed procurement, no actual law or transaction")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6536,3 +6550,4 @@ if __name__=="__main__":
     verify_r249()
     verify_r250()
     verify_r251()
+    verify_r252()
