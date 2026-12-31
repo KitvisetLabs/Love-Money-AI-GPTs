@@ -1,0 +1,117 @@
+{
+  "round": "R163",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R163:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "bf5609119c8df43519f3ae0b00d3e6de9660fccf",
+          "path": "benchmarks/results/scm-gate002-margin-component-scope-2026-12-31.json",
+          "blob": "79ad605fe02570dde4500c646e678a82bc7d6439"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "bf5609119c8df43519f3ae0b00d3e6de9660fccf",
+          "path": "docs/SCM_GATE002_MARGIN_COMPONENT_SCOPE_2026-12-31.md",
+          "blob": "ef0bcf58c3334567350ed1a050c339b5761fea1e"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "8995ec33bbcf130026e655d763c40561a672a133",
+          "path": "research_tracks/QGR-008_G_PHASE73_SCM2_TOY_PARTIAL_EXPECTED_MASK_SCOPE_2026-12-31.md",
+          "blob": "10d4db3f0133a5625abf581991891b999d502e6b"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "8995ec33bbcf130026e655d763c40561a672a133",
+          "path": "research_tracks/QGR-008_G_PHASE73_SCM2_TOY_PARTIAL_EXPECTED_MASK_SCOPE_2026-12-31.json",
+          "blob": "c8f8c1634ba3594a826daa9a1a3cfde3626b0522"
+        }
+      ],
+      "delta": "416 synthetic exact named rational component controls64 accepted352 held; 96 frozen source pairs independently exact; missing/whole/partial/swap/rounding controls and QGR partial mask2/8 toy pass, no real sensing.",
+      "next": "Separate explicit missing evidence and exact boundary scopes.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R163:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "2fbd13a935c20cc7e68624521f5586669967c0ca",
+          "path": "docs/aw_g03ge_rice_biochar_awd_total_water_cost_bound.json",
+          "blob": "a9ac045766b58644353bc3b844c715dfcdf1a7c8"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "2fbd13a935c20cc7e68624521f5586669967c0ca",
+          "path": "docs/aw_g03gf_pangola_cut_height_rainfall_confound.json",
+          "blob": "b76f5e7ae18b152ab9922bd96a99c30853e083a1"
+        }
+      ],
+      "delta": "Rice total irrigation+rain −7.09%, electricity conditional.15 THB/m³, not actual irrigation; Pangola low/high cut green+55.65%, dry+46.94%, rainfall gap452.12mm.",
+      "next": "Matched actual water service and cost.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R163:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "ff5372e6ad2560363242d5435957122fc92b214f",
+          "path": "research/operations/PG_R163_AIR_N_REMOBILIZATION_SCOPE_2026-12-31.md",
+          "blob": "eec7a305c58dcdd10162b7838863fdc7e437b3ff"
+        }
+      ],
+      "delta": "Existing tracer capture64.6mg×.287=18.5402, conditional remobilized43.0167; later3.4641 unassigned not loss; no air N provenance.",
+      "next": "Mass provenance and safety constraints.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R163:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "ff5372e6ad2560363242d5435957122fc92b214f",
+          "path": "research/operations/PG_R163_FUEL_COUNTERFACTUAL_LCA_SCOPE_2026-12-31.md",
+          "blob": "0727fbbf9bbfc403a97724924b25e529fa1f6b62"
+        }
+      ],
+      "delta": "Avoided electricity CO2e1.79/1.05 conditional difference.74, absolute straw intensity unidentified; no liquid fuel LCA.",
+      "next": "High level LCA boundaries, no hazardous process.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R163:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "ff5372e6ad2560363242d5435957122fc92b214f",
+          "path": "research/operations/PG_R163_FOOD_FONIO_BIOACCESSIBILITY_KENYA_SCOPE_2026-12-31.md",
+          "blob": "3ec22ec5dce9e74306ae94188f4637d1172d330e"
+        }
+      ],
+      "delta": "Black fonio grain bioaccessibility contrasts23.51/4.84pp diff18.67pp, not total starch or Pangola. Kenya source held.",
+      "next": "Direct species/part and safety evidence, no consumption.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}

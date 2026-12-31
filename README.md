@@ -1,3 +1,5 @@
+- **R163:** [16 สายหลักสองชุดและ LMH PEACE R13 + ACCESS R07](research/integration/CROSS_PROJECT_INTEGRATION_R163.md) · [A 11](research/integration/core_research_round_r163.json) · [B 5](research/integration/special_research_round_r163.json).
+
 - **LM CORE R240:** [สนธิสัญญาสยาม–สหรัฐ: การเงิน การค้า ศาสนาและเขตอำนาจ](research/LM-HIST-REL-R240.md) · [machine packet](research/datasets/LM-HIST-REL-R240.json).
 
 - **R162:** [16 สายหลักสองชุดและ LMH PEACE R12 + ACCESS R06](research/integration/CROSS_PROJECT_INTEGRATION_R162.md) · [A 11](research/integration/core_research_round_r162.json) · [B 5](research/integration/special_research_round_r162.json).
