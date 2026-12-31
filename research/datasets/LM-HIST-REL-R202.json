@@ -1,0 +1,180 @@
+{
+  "packet": "LM-HIST-REL-R202",
+  "input": "c28be3050f9dc141204f76b3840142934c64bcb7",
+  "sources": [
+    {
+      "id": "laterHearing",
+      "tm": 3563,
+      "creator": "DDbDP contributors; UPZ 2 162, historical editions listed",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3563.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3563.xml",
+      "blob": "830374dc23d2fece77f1734d6fa3f5bd69ad8860",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3563"
+    },
+    {
+      "id": "transferTax",
+      "tm": 3564,
+      "creator": "DDbDP contributors; UPZ 2 163, historical editions listed",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3564.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3564.xml",
+      "blob": "58b9b08d6377132874ac839bce198f2fa9ecc191",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3564"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "laterHearing",
+      "tokens": [
+        "<num value=\"54\">νδ</num> Φαῶφι <num value=\"21\">κα</num>",
+        "<num value=\"20\">κ</num>",
+        "ἔτη τριάκοντα ἑπτά <num value=\"37\"/>",
+        "<num value=\"24\">κδ</num>",
+        "<num value=\"35\">λε</num>",
+        "<num value=\"25\">κε</num>",
+        "<num value=\"53\">νγ</num>",
+        "<num value=\"29\">κθ</num>",
+        "<num value=\"88\">πη</num>",
+        "ἐννέα <num value=\"9\"/>",
+        "δραχμὰς μυρίας <num value=\"10000\"/>",
+        "<num value=\"51\">να</num> <expan><ex>ἔτους</ex></expan> Παῦνι <num value=\"8\">η</num>",
+        "μὴ εἰσβιάζε<unclear>σθαι</unclear>",
+        "κρατεῖν καθὼς καὶ ἀπὸ"
+      ]
+    },
+    {
+      "source": "transferTax",
+      "tokens": [
+        "<num value=\"23\">κγ</num> Χοίαχ <num value=\"29\">κθ</num>",
+        "πέπτωκεν <expan><ex>εἰκοστῆς</ex></expan> ἐγκυκλίου",
+        "<reg>ἠγόρασεν</reg>"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "laterHearing",
+      "id": "UPZ 2 162",
+      "scope": "laterHearing",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "transferTax",
+      "id": "UPZ 2 163",
+      "scope": "transferTax",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "laterHearing": {
+      "year": 54,
+      "month": "Phaophi",
+      "day": 21,
+      "priorDecision": {
+        "year": 51,
+        "month": "Pauni",
+        "day": 8,
+        "exact_cross_ref": "UPZ2 161 / TM3562",
+        "same_prior_decision": true
+      },
+      "priorPossessionClaim": 35,
+      "laterPossessionClaim": 37,
+      "conditional_claim_delta": 2,
+      "conditional_year_label_delta": 3,
+      "chronology_basis": null,
+      "defense_regnal_segments": [
+        24,
+        35,
+        29
+      ],
+      "last_segment_year_labels": [
+        25,
+        53
+      ],
+      "conditional_inclusive_count": 29,
+      "printed_total_years": 88,
+      "actual_nonresidence_duration": null,
+      "first_reported_sellers": 7,
+      "broader_claimed_sellers": 9,
+      "actual_unique_sellers": null,
+      "other_dispute_area_aroura": 20,
+      "other_dispute_is_same_house": false,
+      "asserted_penalty_drachmas": 10000,
+      "actual_penalty_payment": null,
+      "recorded_decision": {
+        "hermias_no_forced_entry": true,
+        "horus_group_retain": true
+      },
+      "actual_execution": null,
+      "actual_title": null
+    },
+    "transferTax": {
+      "year": 23,
+      "month": "Choiak",
+      "day": 29,
+      "reported_tax_type": "twentieth transfer tax",
+      "documentary_deposit_verb": true,
+      "amount": null,
+      "assessed_base": null,
+      "actual_paid_amount": null,
+      "linked_to_Hermias_case": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare adjacent independent actual transfer-tax receipts and contract ownership; preserve multi-era chronology and unquantified tax base."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Compare adjacent independent actual transfer-tax receipts and contract ownership; preserve multi-era chronology and unquantified tax base."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Compare adjacent independent actual transfer-tax receipts and contract ownership; preserve multi-era chronology and unquantified tax base."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Compare adjacent independent actual transfer-tax receipts and contract ownership; preserve multi-era chronology and unquantified tax base."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Compare adjacent independent actual transfer-tax receipts and contract ownership; preserve multi-era chronology and unquantified tax base."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Compare adjacent independent actual transfer-tax receipts and contract ownership; preserve multi-era chronology and unquantified tax base."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Compare adjacent independent actual transfer-tax receipts and contract ownership; preserve multi-era chronology and unquantified tax base."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Compare adjacent independent actual transfer-tax receipts and contract ownership; preserve multi-era chronology and unquantified tax base."
+    }
+  ],
+  "limits": [
+    "Reported defense chronology and alleged inheritance penalties are not adjudicated paid amounts or independent historical dating. Earlier adjudication cited in later hearing is not a second earlier decision.",
+    "Separate 20-aroura land dispute and later transfer-tax fragment cannot be conflated with the disputed house; no title or modern authority."
+  ]
+}

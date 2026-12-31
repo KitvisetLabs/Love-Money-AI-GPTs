@@ -1,0 +1,14 @@
+# R202 — later hearing cites an earlier decision; distinct transfer-tax fragment
+
+Research owner Kanutsanan Pongpanna. Historical political economy, property/religious institutional roles and fiscal document scope.
+
+- [DDbDP contributors; UPZ 2 162, historical editions listed](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3563.xml), exact blob `830374dc23d2fece77f1734d6fa3f5bd69ad8860`, [metadata](https://papyri.info/current/3563), DDbDP TEI CC BY 3.0; original analysis, accessed 2026-12-31.
+- [DDbDP contributors; UPZ 2 163, historical editions listed](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3564.xml), exact blob `58b9b08d6377132874ac839bce198f2fa9ecc191`, [metadata](https://papyri.info/current/3564), DDbDP TEI CC BY 3.0; original analysis, accessed 2026-12-31.
+
+UPZ2 162 col3 l17 records year54 Phaophi21 hearing. Col7 ll33–35 and col8 l1 explicitly cite the year51 Pauni8 earlier decision (R201 [UPZ2 161 primary](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3562.xml)), including that Hermias failed in his case and the opponents should retain possession. Later col9 ll23–25 recites the prior response; do not count it again as an additional earlier act. Col10 ll1–5 records a new explicit decision against forced entry by Hermias, Horus group to retain as before. Actual enforcement/title unknown.
+
+Col5 ll5–21 repeats the earlier cubit portions and quarter share, but possession claim is 37 years versus 35 in UPZ2 161. Conditional difference2 vs nominal label gap54−51=3; no inferred actual elapsed years, calendar conversion or contradiction without regnal basis. Col5 ll30–32 defense uses three labelled reign segments24+35+29=88, with 25…53 inclusive labels29, explicitly multi-regnal calculation. This demonstrates why single-label subtraction (51−28) in R201 was conditional; 88 remains adversarial claimed duration, not independent date. Col5 has seven vendors within one cited contract, cols6/9 broader nine sellers: two extra relative to subset not proof of unique total or extra transaction.
+
+Col4 ll1–10 references separate twenty-aroura cereal land case, not the disputed house; defense col8 ll2–8 explicitly argues relevance is different. Col7 ll9–12 invokes alternative inheritance proof/registration and a 10000-drachma penalty; no evidence of paid penalty. Distinguish argued norm from operative ruling.
+
+UPZ2 163 (year23 Choiak29) records transfer-tax deposit vocabulary for a house purchase (twentieth levy), damaged endpoint no exact amount or tax base. No linkage to 162 or proof of price. LM028 scoped documentary acts and Abhidhamma-inspired distinction between observation, condition and interpretation; no modern legal or supernatural inference. Run `python research/verify_research_register.py`; eight lanes. Next independent fiscal receipts, case and era scope.

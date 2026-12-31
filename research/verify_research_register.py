@@ -5092,6 +5092,33 @@ def verify_r201():
     assert len(p["lane_status"])==8 and a["actual_title"] is None
     print("R201: repeated petition narrative vs actual documented hearing decision, title/execution held")
 
+
+def verify_r202():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    p=json.loads((DATA / "LM-HIST-REL-R202.json").read_text(encoding="utf-8")); m=p["model"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+bytes([0])+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); a=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and all(t in txt for t in a["tokens"])
+    h,t=m["laterHearing"],m["transferTax"]
+    assert h["year"]==54 and h["priorDecision"]["year"]==51 and h["priorDecision"]["day"]==8 and h["priorDecision"]["same_prior_decision"]
+    assert h["laterPossessionClaim"]-h["priorPossessionClaim"]==h["conditional_claim_delta"]==2 and h["year"]-h["priorDecision"]["year"]==h["conditional_year_label_delta"]==3 and h["chronology_basis"] is None
+    assert h["last_segment_year_labels"][1]-h["last_segment_year_labels"][0]+1==h["conditional_inclusive_count"]==29 and sum(h["defense_regnal_segments"])==h["printed_total_years"]==88
+    assert h["first_reported_sellers"]==7 and h["broader_claimed_sellers"]==9 and h["actual_unique_sellers"] is None and h["other_dispute_area_aroura"]==20 and not h["other_dispute_is_same_house"]
+    assert h["asserted_penalty_drachmas"]==10000 and h["actual_penalty_payment"] is None and h["recorded_decision"]["hermias_no_forced_entry"] and h["recorded_decision"]["horus_group_retain"] and h["actual_execution"] is None and h["actual_title"] is None
+    assert t["documentary_deposit_verb"] and all(t[k] is None for k in ("amount","assessed_base","actual_paid_amount","linked_to_Hermias_case")) and len(p["lane_status"])==8
+    print("R202: earlier decision citation, multi-regnal conditional arithmetic, new ruling and separate fragment")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -5292,3 +5319,4 @@ if __name__=="__main__":
     verify_r199()
     verify_r200()
     verify_r201()
+    verify_r202()

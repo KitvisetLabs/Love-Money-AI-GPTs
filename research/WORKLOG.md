@@ -236,3 +236,5 @@ undefined
 
 ## 2026-12-31 ICT — R124
 - [Five separate priority deltas and all 11 repos](integration/CROSS_PROJECT_INTEGRATION_R124.md): 41 exact pins, 11 independent bounded arithmetic comparisons, 68 screened, 364 model refs, AW 2221 actual host tests. Pending broad CI retained.
+
+- [R202 later property hearing](LM-HIST-REL-R202.md): multi-regnal conditional count and second actual ruling, no title or tax amount.

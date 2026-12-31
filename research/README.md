@@ -484,3 +484,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 [R200 Expense account and receipt return](LM-HIST-REL-R200.md) · [register](datasets/LM-HIST-REL-R200.json): nine scoped daily amounts, erased entry and 1/4 obol unresolved residual, document return not payment.
 
 [R201 Historical property hearing](LM-HIST-REL-R201.md) · [register](datasets/LM-HIST-REL-R201.json): repeated petition vs explicit adjudicative decision, conditional shares and execution held.
+
+[R202 Later hearing and tax fragment](LM-HIST-REL-R202.md) · [register](datasets/LM-HIST-REL-R202.json): prior decision explicitly cited, 24+35+29=88 conditional, later decision and unquantified tax separate.
