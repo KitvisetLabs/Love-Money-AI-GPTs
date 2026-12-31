@@ -474,3 +474,5 @@ undefined
 - R185: [independent A11/B5 and LMH PEACE R35 + ACCESS R29](integration/CROSS_PROJECT_INTEGRATION_R185.md). Research-owner: Kanutsanan Pongpanna.
 
 - LM CORE R263: [Thai fiscal scope and source subtotal discrepancies](LM-HIST-REL-R263.md). Research-owner: Kanutsanan Pongpanna.
+
+- R186: [independent A11/B5 and LMH PEACE R36 + ACCESS R30](integration/CROSS_PROJECT_INTEGRATION_R186.md). Research-owner: Kanutsanan Pongpanna.

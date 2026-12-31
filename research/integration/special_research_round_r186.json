@@ -1,0 +1,117 @@
+{
+  "round": "R186",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R186:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "5644b0d66c92b672dac683ac16ccf822e0c3803c",
+          "path": "benchmarks/results/scm-gate002-group-count-chain-scope-2026-12-31.json",
+          "blob": "25c301b973f148a86df0d64c42c85f7877b36aa4"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "5644b0d66c92b672dac683ac16ccf822e0c3803c",
+          "path": "docs/SCM_GATE002_GROUP_COUNT_CHAIN_SCOPE_2026-12-31.md",
+          "blob": "c071126542286bc339a15626cb7dcc01634f1077"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "ba7ba2a57b7a1b9a0f0e1ee079d37b6b9e236aae",
+          "path": "research_tracks/QGR-008_G_PHASE96_SCM2_TOY_STAGE_IDENTITY_2026-12-31.md",
+          "blob": "d9499efefa2a9b2b625487d4378c3e826e2490eb"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "ba7ba2a57b7a1b9a0f0e1ee079d37b6b9e236aae",
+          "path": "research_tracks/QGR-008_G_PHASE96_SCM2_TOY_STAGE_IDENTITY_2026-12-31.json",
+          "blob": "c89070b4c1fc10fcd8ab89424df88979a2200d8c"
+        }
+      ],
+      "delta": "992 focused controls64 accepted928 held including64 chain scope64 ancestry chain; exact96 margins; R1801056/R1701088 preserved. QGR stage identity2/7 toy, swapped/duplicate held even endpoint same.",
+      "next": "Independent chain scope next.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R186:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "56ae9db68907809b45302085909399b59db64ec3",
+          "path": "docs/aw_g03hy_paul_rice_salinity_yield_tradeoff.json",
+          "blob": "c118572550460244846cd20c269905e2c77c1f6e"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "56ae9db68907809b45302085909399b59db64ec3",
+          "path": "docs/aw_g03hz_kaeokliang_pangola_soil_depth_control.json",
+          "blob": "a030b0a602c55ebe76650116201766fd8f5d0863"
+        }
+      ],
+      "delta": "Paul low-salinity IWP+29.31/21.05% but medium yield−13.79%; DLD top bulk density+20.38%, mid−.05Mg/m³, carbon .075/.11875/.1125 MgC/ha not annual. No matched service.",
+      "next": "Matched qualified water delivery and salinity/cost.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R186:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "959d64c90c293b568de20e854ff88d097af2b443",
+          "path": "research/operations/PG_R186_AIR_N_ABSTRACT_TABLE_SCOPE_2027-01-01.md",
+          "blob": "e65c84af03dd949b71e17bc191e740274d68de63"
+        }
+      ],
+      "delta": "Yoshida original indexed flowering1.086mg/pot vs reproduced 103-day subset mean1.1365, delta+.0505 ratio1.0465; unmatched stage not contradiction; no original full table.",
+      "next": "Original table and stage identity; R176 held.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R186:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "959d64c90c293b568de20e854ff88d097af2b443",
+          "path": "research/operations/PG_R186_FUEL_LAND_USE_BOUNDARY_SCOPE_2027-01-01.md",
+          "blob": "ba5d4cd32b70eea1ff98ad1954f2d6e1797014a0"
+        }
+      ],
+      "delta": "Orikasa2015 original LCA Table5 fixed shares31.76/30.22/26.82%; forest LUC unpaired .575–.782kgCO2/L and23–49% yields conditional envelope1.173469–3.4 not scenario. Roy/Boro discrepancy held.",
+      "next": "Paired original emissions and high-level boundaries only.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R186:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "959d64c90c293b568de20e854ff88d097af2b443",
+          "path": "research/operations/PG_R186_FOOD_PANGOLA_STEM_POLYMER_SCOPE_2027-01-01.md",
+          "blob": "3a3655118e652d2f3f034a5da195fb7fe0f6bb27"
+        }
+      ],
+      "delta": "Ford/Elliott1987 actual Pangola mature stem hemicellulose glucose17% vs Setaria9%, ratio1.889; not whole stem starch; hypothetical20% fraction⇒3.4% only if same denominator. Kenya and R168 held; no consumption.",
+      "next": "Native starch/whole tissue assay, verified species part and safety.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}
