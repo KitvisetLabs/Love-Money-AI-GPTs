@@ -6328,6 +6328,13 @@ def verify_r255():
     assert all(expected[x["kind"]]==x["expected"] for x in m["cases"]) and all(m["scope"].values()) and all(v is None for v in m["limits"].values())
     print("R255 enterprise/property/tax historical scope, no license or real tax advice")
 
+def verify_r256():
+    m=json.loads((DATA/"LM-HIST-REL-R256.json").read_text(encoding="utf-8"))["model"];d=m["derived"]
+    assert d["party_selected_members"]+d["third_member"]==d["panel_members"]==m["scope"]["new_panel_members"]==3 and d["default_selection_calendar_months"]==1
+    expected={"status":"recognition_not_license","inactive_access":"court_access_not_registration","private_contract":"not_sole_denial_scope","award_qualified":"historical_enforcement_scope_not_collection","award_unknown":"held_final_enforceability_unknown","property":"due_process_compensation_scope_not_award","third_country_control":"status_courts_exception_not_all_benefits","interstate_pending":"consultation_stage","interstate_requested":"panel_scope_not_award","third_member":"one_month_designation_rule_not_appointment","claimed_collection":"held_actual_collection"}
+    assert len(m["cases"])==d["case_count"]==11 and all(expected[x["type"]]==x["expected"] for x in m["cases"]) and all(v is None for v in m["limits"].values())
+    print("R256 historical company, private arbitration and interstate panel scopes, no actual remedy")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6582,3 +6589,4 @@ if __name__=="__main__":
     verify_r253()
     verify_r254()
     verify_r255()
+    verify_r256()

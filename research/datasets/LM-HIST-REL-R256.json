@@ -1,0 +1,185 @@
+{
+  "packet": "LM-HIST-REL-R256",
+  "task": "CORE:Love-Money-AI-GPTs / historical dispute resolution, commercial legal institutions and peace",
+  "input": "fa3b4b6fdd23e280af3aa761e61ed51c4c032a1a",
+  "access_date": "2026-12-31",
+  "sources": [
+    {
+      "id": "UNTS9345",
+      "creator": "Kingdom of Thailand and United States of America",
+      "date": "1966-05-29",
+      "url": "https://treaties.un.org/doc/publication/unts/volume%20652/volume-652-i-9345-english.pdf#page=2",
+      "locator": "UNTS652 pp270–272 Arts II/III; pp286–288 Art XII.1(f), Art XIII",
+      "rights": "Official treaty factual paraphrase, no scan or extensive text copied",
+      "source_bytes_verified": false,
+      "access_scope": "English official UN publication; Thai text not inspected"
+    },
+    {
+      "id": "TS940",
+      "creator": "United States and Siam",
+      "date": "1937-11-13",
+      "url": "https://tile.loc.gov/storage-services/service/ll/lltreaties/lltreaties-ustbv011/lltreaties-ustbv011.pdf#page=1036",
+      "locator": "printed p1017 Art1.3 compensation; p1020 Arts4/5 status and access; p1027 protocol4",
+      "rights": "Government archival facts only",
+      "source_bytes_verified": false,
+      "access_scope": "direct archived publication"
+    }
+  ],
+  "prior_packets": [
+    "LM-HIST-REL-R250",
+    "LM-HIST-REL-R253",
+    "LM-HIST-REL-R254",
+    "LM-HIST-REL-R255"
+  ],
+  "model": {
+    "scope": {
+      "old_corporate_central_office_and_lawful_aims": true,
+      "old_court_access_local_law": true,
+      "old_branch_separate_consent": true,
+      "old_compensation_due_process_protocol": true,
+      "new_company_nationality_applicable_law": true,
+      "new_juridical_status_recognition": true,
+      "new_courts_admin_agencies_comparator": true,
+      "new_inactive_company_access_without_registration": true,
+      "new_arbitration_venue_nationality_not_sole_denial": true,
+      "new_award_final_enforceable_at_seat_condition": true,
+      "new_property_direct_indirect_due_process_compensation": true,
+      "new_third_country_control_benefit_exception_status_and_courts": true,
+      "new_interstate_consultation": true,
+      "new_interstate_panel_after_unresolved_request": true,
+      "new_panel_members": 3,
+      "new_default_third_member_one_month": true
+    },
+    "cases": [
+      {
+        "id": "company_status",
+        "type": "status",
+        "expected": "recognition_not_license"
+      },
+      {
+        "id": "inactive_company",
+        "type": "inactive_access",
+        "expected": "court_access_not_registration"
+      },
+      {
+        "id": "foreign_place_contract",
+        "type": "private_contract",
+        "expected": "not_sole_denial_scope"
+      },
+      {
+        "id": "award_final",
+        "type": "award_qualified",
+        "expected": "historical_enforcement_scope_not_collection"
+      },
+      {
+        "id": "award_unknown",
+        "type": "award_unknown",
+        "expected": "held_final_enforceability_unknown"
+      },
+      {
+        "id": "direct_indirect_property",
+        "type": "property",
+        "expected": "due_process_compensation_scope_not_award"
+      },
+      {
+        "id": "third_control",
+        "type": "third_country_control",
+        "expected": "status_courts_exception_not_all_benefits"
+      },
+      {
+        "id": "interstate_pending_diplomacy",
+        "type": "interstate_pending",
+        "expected": "consultation_stage"
+      },
+      {
+        "id": "interstate_requested",
+        "type": "interstate_requested",
+        "expected": "panel_scope_not_award"
+      },
+      {
+        "id": "third_member_unresolved",
+        "type": "third_member",
+        "expected": "one_month_designation_rule_not_appointment"
+      },
+      {
+        "id": "claimed_collection",
+        "type": "claimed_collection",
+        "expected": "held_actual_collection"
+      }
+    ],
+    "derived": {
+      "panel_members": 3,
+      "party_selected_members": 2,
+      "third_member": 1,
+      "default_selection_calendar_months": 1,
+      "case_count": 11
+    },
+    "limits": {
+      "actual_company_status_registration": null,
+      "actual_private_contract": null,
+      "actual_award": null,
+      "actual_collection": null,
+      "actual_expropriation": null,
+      "actual_compensation": null,
+      "actual_interstate_request": null,
+      "actual_panel": null,
+      "actual_current_legal_authority": null,
+      "actual_peace_effect": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Historical comparison of 1966 Articles VIII–X goods, quota allocation, shipping and currency restriction exceptions with 1937 Articles 3 and 6–11; no actual transaction."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Historical comparison of 1966 Articles VIII–X goods, quota allocation, shipping and currency restriction exceptions with 1937 Articles 3 and 6–11; no actual transaction."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Historical comparison of 1966 Articles VIII–X goods, quota allocation, shipping and currency restriction exceptions with 1937 Articles 3 and 6–11; no actual transaction."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Historical comparison of 1966 Articles VIII–X goods, quota allocation, shipping and currency restriction exceptions with 1937 Articles 3 and 6–11; no actual transaction."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Historical comparison of 1966 Articles VIII–X goods, quota allocation, shipping and currency restriction exceptions with 1937 Articles 3 and 6–11; no actual transaction."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Historical comparison of 1966 Articles VIII–X goods, quota allocation, shipping and currency restriction exceptions with 1937 Articles 3 and 6–11; no actual transaction."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Historical comparison of 1966 Articles VIII–X goods, quota allocation, shipping and currency restriction exceptions with 1937 Articles 3 and 6–11; no actual transaction."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Historical comparison of 1966 Articles VIII–X goods, quota allocation, shipping and currency restriction exceptions with 1937 Articles 3 and 6–11; no actual transaction."
+    }
+  ],
+  "limits": [
+    "National/company status and court access do not establish branch permission; private contract and award enforcement are separate from state-to-state dispute procedure.",
+    "Seat or arbitrator nationality alone cannot be sole denial on text scope; this is not unconditional enforcement or actual monetary recovery.",
+    "Panel formation requires unresolved inter-party dispute and request; one-month fallback is calendar month, not fixed 30 days. No current legal advice or peace efficacy."
+  ]
+}
