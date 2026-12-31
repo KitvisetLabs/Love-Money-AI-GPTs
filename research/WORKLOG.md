@@ -539,3 +539,6 @@ undefined
 - [Cross-project research](integration/CROSS_PROJECT_INTEGRATION_R201.md) 102 exact source pins; independent A11/B5 and additive LMH, verified and historical corrections explicit.
 
 - [R279 half-year proxy](LM-HIST-REL-R279.md): same vintage Q2/H1, Q1 revision +10027 revenue and +1 proxy; actual cash held.
+
+## R202 2027-01-01 ICT
+- [Cross-project research](integration/CROSS_PROJECT_INTEGRATION_R202.md) 113 exact source pins; independent A11/B5; corrected LMH parent pin and successful unchanged guard.

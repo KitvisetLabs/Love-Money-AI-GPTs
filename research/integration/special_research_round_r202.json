@@ -1,0 +1,117 @@
+{
+  "round": "R202",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R202:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "32a33c7ef03cf41ec9539e9c46efcb0a980ae63f",
+          "path": "benchmarks/results/scm-gate002-r202-next-ancestry-scope.json",
+          "blob": "18a3470052af0b88bb679416739861a5b4bff694"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "32a33c7ef03cf41ec9539e9c46efcb0a980ae63f",
+          "path": "docs/SCM_GATE002_R202_NEXT_ANCESTRY_SCOPE.md",
+          "blob": "ef8d9e3206ded1e520e69d3d41b09309eaab0bd7"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "cbdd9b41a54b216395e6002f4d9b0813718f0082",
+          "path": "research_tracks/QGR-008_G_PHASE112_SCM2_TOY_PATH_NFC_COLLISION_2026-12-31.md",
+          "blob": "3144ff47f9f4fc762ced3cb361a380eee041da4d"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "cbdd9b41a54b216395e6002f4d9b0813718f0082",
+          "path": "research_tracks/QGR-008_G_PHASE112_SCM2_TOY_PATH_NFC_COLLISION_2026-12-31.json",
+          "blob": "69f55721e28dea7b331fe578087ff6535ef4e0fe"
+        }
+      ],
+      "delta": "992 focused cases64 accepted928 held, new64,96 exact reconstructed margins; QGR NFC collision2/7 and normalization policy; no actual sensing.",
+      "next": "R203 independent next ancestry scope lineage and independent objective controls.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R202:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "6f1e72d54f478bee4e2fc0c4926dcdb898e5910a",
+          "path": "docs/aw_g03je_yang_ratoon_crop_stage_irrigation.json",
+          "blob": "d52348a72e5670d5d658645dcdb41abf950a5d82"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "6f1e72d54f478bee4e2fc0c4926dcdb898e5910a",
+          "path": "docs/aw_g03jf_taylor_pangola_irrigated_dryland.json",
+          "blob": "9fcf6579c5acd17c479e4b6f5e1d47dd43d8842a"
+        }
+      ],
+      "delta": "Rice main/ratoon irrigation residual23.9/15.4%, WDR reduction highlight23.1 vs conclusion22.6%; dry/irrigated Pangola23326/34800kgDM across3 warm seasons diff11474, year2+78.23%, no volume.",
+      "next": "Qualified field AWG service + distinct crop denominator.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R202:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "50816ed13de2e8ff3c2bad287073438b0bf7e9bc",
+          "path": "research/operations/PG_R202_AIR_N_DNA_CDNA_SCOPE_2027-01-01.md",
+          "blob": "57199fcb6018500dcef48420b188c9e4ef14d0de"
+        }
+      ],
+      "delta": "Primary Zhang2021 planted/fallow DNA1.7123× nonsignificant vs cDNA3.0965× significant, quotient1.80835 conditional; not fixed mass/product.",
+      "next": "Primary fixed N comparable scope and genuine field crop receipt.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R202:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "50816ed13de2e8ff3c2bad287073438b0bf7e9bc",
+          "path": "research/operations/PG_R202_FUEL_ENERGY_CREDIT_SCOPE_2027-01-01.md",
+          "blob": "485c54c06272982be4113adfb377eef6aabc3b55"
+        }
+      ],
+      "delta": "CC BY4 modeled ethanol product21200/46742.8=.453546 share vs .546454 co-credit; product-only conditional .544443 vs aggregate1.200414, no diesel/gasoline or physical fuels.",
+      "next": "Independent high-level modeled lifecycle credit, no operational production.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R202:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "50816ed13de2e8ff3c2bad287073438b0bf7e9bc",
+          "path": "research/operations/PG_R202_FOOD_ENZYME_IDENTITY_NOT_MASS_2027-01-01.md",
+          "blob": "1910337f4327cf4ee7d6a9e88a6348eaa1a1699e"
+        }
+      ],
+      "delta": "Carter/Garrard/West1973 seven bands even with activity difference; toy equal count1 vs signal2, not mass; Hunter and Kenya holds.",
+      "next": "Hunter1970 isolated starch numeric table and Kenya official food protection evidence.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}
