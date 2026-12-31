@@ -412,3 +412,5 @@ undefined
 - LM CORE R247: [Gambia independent evaluation/output targets and accounting closure](LM-HIST-REL-R247.md). Research-owner: Kanutsanan Pongpanna.
 
 - R170: [independent A11/B5 and LMH PEACE R20 + ACCESS R14](integration/CROSS_PROJECT_INTEGRATION_R170.md). Research-owner: Kanutsanan Pongpanna.
+
+- LM CORE R248: [Siam–US mission land signed notes vs negotiating proposal](LM-HIST-REL-R248.md). Research-owner: Kanutsanan Pongpanna.

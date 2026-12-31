@@ -6208,6 +6208,29 @@ def verify_r247():
     assert all(v is None for v in m["limits"].values())
     print("R247 Gambia accounting closure, output targets and dated outcome limits")
 
+
+def verify_r248():
+    from datetime import date
+    m=json.loads((DATA/"LM-HIST-REL-R248.json").read_text(encoding="utf-8"))["model"]
+    t=m["dates"]; c=m["clauses"]; d=m["derived"]
+    dt=lambda x:date.fromisoformat(t[x])
+    assert (dt("signed_1937")-dt("signed_1920")).days==d["signed_gap_days"]==6176
+    assert (dt("signed_1937")-dt("proposal_1937")).days==d["proposal_to_signed_days"]==9
+    assert (dt("treaty_1937_effective")-dt("signed_1937")).days==d["signed_to_treaty_effective_days"]==322
+    assert [len(c["signed_1920"]),len(c["signed_1937"])]==d["clause_counts"]==[5,4]
+    assert len(set(c["signed_1920"])&set(c["signed_1937"]))==d["shared_unchanged_roles"]==3
+    assert "ratburi_return_on_request" not in c["signed_1937"] and c["proposal_1937"]=="continuation_formula_not_final"
+    def assess(x,y):
+        if x.get("religious_claim"):return "no_intervention_assurance"
+        if x.get("ratburi_house") and x.get("return_requested"):
+            return "return_clause" if y==1920 else "not_repeated_no_disposition_inference"
+        if x["government_lease"]:return "conditional_possession_only" if x["mission_use"] else "lease_assurance_unestablished"
+        if y==1920:return "application_route" if x["mission"] and (x["papers"] is True or x["legal_occupation"] is True) else "application_basis_unverified"
+        return "application_route" if x["american_entity"] and x["rightful_owner"] is True else "ownership_unverified"
+    assert len(m["cases"])==7 and all(assess(x,y)==x["expected_"+str(y)] for x in m["cases"] for y in (1920,1937))
+    assert all(v is None for v in m["limits"].values())
+    print("R248 signed mission-land notes vs proposal, source-bound possession/title scope")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6454,3 +6477,4 @@ if __name__=="__main__":
     verify_r245()
     verify_r246()
     verify_r247()
+    verify_r248()

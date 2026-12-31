@@ -1,0 +1,242 @@
+{
+  "packet": "LM-HIST-REL-R248",
+  "task": "CORE:Love-Money-AI-GPTs / global monetary institutions and political economy",
+  "input": "dedd198dab9e3590e1e89d9f662a697012884f94",
+  "access_date": "2026-12-31",
+  "sources": [
+    {
+      "id": "FRUS-1920-845",
+      "creator": "Prabha Karavongse, Siamese Minister, 1920-12-16; US State Department FRUS 1921 vol II doc845",
+      "url": "https://history.state.gov/historicaldocuments/frus1921v02/d845",
+      "locator": "pp876–877 five clauses",
+      "rights": "Official historical diplomatic text, only facts and original paraphrase",
+      "access_scope": "direct HTML text",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "FRUS-1920-846",
+      "creator": "Norman H. Davis, Acting Secretary of State, 1920-12-16",
+      "url": "https://history.state.gov/historicaldocuments/frus1921v02/d846",
+      "locator": "reply; confirms same five clauses",
+      "rights": "Public historical factual paraphrase only",
+      "access_scope": "direct HTML text",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "TH-MFA-1920",
+      "creator": "Thailand Ministry of Foreign Affairs, archival exchange",
+      "url": "https://image.mfa.go.th/mfa/0/6p4M7ae5k9/ENG_%282%29_1.pdf#page=10",
+      "locator": "printed pp11–12, both notes",
+      "rights": "Facts only; no source reproduction",
+      "access_scope": "opened PDF text",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "FRUS-1937-1002",
+      "creator": "Edwin L. Neville, telegram 1937-11-04",
+      "url": "https://history.state.gov/historicaldocuments/frus1937v04/d1002",
+      "locator": "proposed continuation formula",
+      "rights": "Historical factual paraphrase only",
+      "access_scope": "direct HTML text",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "LOC-1937",
+      "creator": "Luang Pradist Manudharm and Edwin L. Neville, signed notes 1937-11-13; Charles I. Bevans compilation vol11 pp1029–1031",
+      "url": "https://tile.loc.gov/storage-services/service/ll/lltreaties/lltreaties-ustbv011/lltreaties-ustbv011.pdf#page=1047",
+      "locator": "outgoing and reply four clauses pp1029–1030; distinct foreign acquisition note pp1030–1031; treaty publication p1015",
+      "rights": "Official archival facts and independently written paraphrase; no scanned source reproduced",
+      "access_scope": "directly opened indexed PDF text (after initial URL failure), no scan bytes or signatures verified",
+      "source_bytes_verified": false
+    }
+  ],
+  "model": {
+    "dates": {
+      "signed_1920": "1920-12-16",
+      "proposal_1937": "1937-11-04",
+      "signed_1937": "1937-11-13",
+      "treaty_1937_effective": "1938-10-01"
+    },
+    "clauses": {
+      "signed_1920": [
+        "mission_papers_or_legal_occupation",
+        "government_lease_mission_use",
+        "ratburi_return_on_request",
+        "religious_claim_noninterference",
+        "eminent_domain"
+      ],
+      "signed_1937": [
+        "american_entity_rightful_ownership",
+        "government_lease_mission_use",
+        "religious_claim_noninterference",
+        "eminent_domain"
+      ],
+      "proposal_1937": "continuation_formula_not_final",
+      "separate_1937_note": "foreign acquisition specified purposes; public domain reserved, existing lawful rights caveat; not land conveyance"
+    },
+    "cases": [
+      {
+        "id": "occupation_only",
+        "mission": true,
+        "american_entity": true,
+        "papers": false,
+        "legal_occupation": true,
+        "rightful_owner": null,
+        "government_lease": false,
+        "mission_use": true,
+        "expected_1920": "application_route",
+        "expected_1937": "ownership_unverified"
+      },
+      {
+        "id": "rightful_owner_no_papers",
+        "mission": true,
+        "american_entity": true,
+        "papers": false,
+        "legal_occupation": false,
+        "rightful_owner": true,
+        "government_lease": false,
+        "mission_use": true,
+        "expected_1920": "application_basis_unverified",
+        "expected_1937": "application_route"
+      },
+      {
+        "id": "paper_only",
+        "mission": true,
+        "american_entity": true,
+        "papers": true,
+        "legal_occupation": null,
+        "rightful_owner": null,
+        "government_lease": false,
+        "mission_use": true,
+        "expected_1920": "application_route",
+        "expected_1937": "ownership_unverified"
+      },
+      {
+        "id": "lease_actual_mission_use",
+        "mission": true,
+        "american_entity": true,
+        "papers": null,
+        "legal_occupation": null,
+        "rightful_owner": null,
+        "government_lease": true,
+        "mission_use": true,
+        "expected_1920": "conditional_possession_only",
+        "expected_1937": "conditional_possession_only"
+      },
+      {
+        "id": "lease_use_ended",
+        "mission": true,
+        "american_entity": true,
+        "papers": null,
+        "legal_occupation": null,
+        "rightful_owner": null,
+        "government_lease": true,
+        "mission_use": false,
+        "expected_1920": "lease_assurance_unestablished",
+        "expected_1937": "lease_assurance_unestablished"
+      },
+      {
+        "id": "religious_claim",
+        "mission": true,
+        "american_entity": true,
+        "papers": null,
+        "legal_occupation": null,
+        "rightful_owner": null,
+        "government_lease": false,
+        "mission_use": true,
+        "religious_claim": true,
+        "expected_1920": "no_intervention_assurance",
+        "expected_1937": "no_intervention_assurance"
+      },
+      {
+        "id": "ratburi_return_request",
+        "mission": true,
+        "american_entity": true,
+        "papers": null,
+        "legal_occupation": null,
+        "rightful_owner": null,
+        "government_lease": false,
+        "mission_use": true,
+        "ratburi_house": true,
+        "return_requested": true,
+        "expected_1920": "return_clause",
+        "expected_1937": "not_repeated_no_disposition_inference"
+      }
+    ],
+    "derived": {
+      "signed_gap_days": 6176,
+      "proposal_to_signed_days": 9,
+      "signed_to_treaty_effective_days": 322,
+      "clause_counts": [
+        5,
+        4
+      ],
+      "shared_unchanged_roles": 3,
+      "distinct_1920_ratburi_clause_not_repeated": true
+    },
+    "limits": {
+      "actual_title_issued": null,
+      "actual_parcel_owner": null,
+      "actual_lease_status": null,
+      "actual_ratburi_disposition": null,
+      "actual_mortgage_record": null,
+      "actual_current_law": null,
+      "actual_peace_effect": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Study named parcel, mortgage or court outcome; FRUS 1922 dossier ch78 scope, no current legal advice."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Study named parcel, mortgage or court outcome; FRUS 1922 dossier ch78 scope, no current legal advice."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Study named parcel, mortgage or court outcome; FRUS 1922 dossier ch78 scope, no current legal advice."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Study named parcel, mortgage or court outcome; FRUS 1922 dossier ch78 scope, no current legal advice."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Study named parcel, mortgage or court outcome; FRUS 1922 dossier ch78 scope, no current legal advice."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Study named parcel, mortgage or court outcome; FRUS 1922 dossier ch78 scope, no current legal advice."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Study named parcel, mortgage or court outcome; FRUS 1922 dossier ch78 scope, no current legal advice."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Study named parcel, mortgage or court outcome; FRUS 1922 dossier ch78 scope, no current legal advice."
+    }
+  ],
+  "limits": [
+    "Two signed note pairs, not four separate property events. Draft continuation telegram is not the signed 1937 text.",
+    "1920 application basis for missions differs from 1937 rightful-owner clause, not automatic issuance. Conditional government lease, religious-claims boundary and eminent-domain reservation comparable. Ratburi return clause not repeated in 1937, no conveyance or discharge inference.",
+    "Historical narrow fictional predicates, not a current decision or actual title, eligibility, loan or peace outcome."
+  ]
+}
