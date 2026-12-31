@@ -1,0 +1,117 @@
+{
+  "round": "R169",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R169:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "a10e36f3bf8dfb539c4771fde0587b947ca34ff6",
+          "path": "benchmarks/results/scm-gate002-margin-scope-binding-2026-12-31.json",
+          "blob": "a829cf984569555cd194fb79f16ca5704567c038"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "a10e36f3bf8dfb539c4771fde0587b947ca34ff6",
+          "path": "docs/SCM_GATE002_MARGIN_SCOPE_BINDING_2026-12-31.md",
+          "blob": "41afc66ffb22d69fb8371afdb90d341311b86c0e"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "c8237b001eed3ef495e3e5aa500e12d1eaa776cb",
+          "path": "research_tracks/QGR-008_G_PHASE79_SCM2_TOY_COMPARATOR_DIRECTION_PIN_2026-12-31.md",
+          "blob": "4beb43b722261690aeed2d0aac6ebbacc72f1fce"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "c8237b001eed3ef495e3e5aa500e12d1eaa776cb",
+          "path": "research_tracks/QGR-008_G_PHASE79_SCM2_TOY_COMPARATOR_DIRECTION_PIN_2026-12-31.json",
+          "blob": "16c87dc2234c797b6c05a8fb0ec32cc3fec51328"
+        }
+      ],
+      "delta": "992 canonical rational controls64 accepted928 held, new96 wrong/missing/foreign payload scope digests; QGR four comparator modes matched, three held, no measured evidence.",
+      "next": "Separate explicit missing evidence and exact boundary scopes.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R169:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "4f5afe8eddc4f85658f7fe9dd6346da46fb7ba2f",
+          "path": "docs/aw_g03gq_rice_metered_irrigation_vs_rain_denominator.json",
+          "blob": "535eba67a8e88a1649f2b85baeef707b791ef55b"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "4f5afe8eddc4f85658f7fe9dd6346da46fb7ba2f",
+          "path": "docs/aw_g03gr_pangola_dry_season_irrigation_event_vs_rain_volume.json",
+          "blob": "add5e0c7caa0f27f15629b6ac0e8908c13ebd3b9"
+        }
+      ],
+      "delta": "Rice same seedling 7623 vs13390 metered m³/ha, 43.07% saving vs20.41% common rain; CF25 −2% printed vs +2.21 arithmetic, unresolved. Pangola 4480m³/0.4ha/y nominal rain, not metered irrigation.",
+      "next": "Matched actual water service and cost.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R169:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "cde3401f5f4c79f57dd8973fcd36542356a6d40b",
+          "path": "research/operations/PG_R169_AIR_N_FIELD_NEGATIVE_RESULT_SCOPE_2026-12-31.md",
+          "blob": "a4139991f1e17224596fcf5a1327baf179a932aa"
+        }
+      ],
+      "delta": "Japan field Azolla yield −37.5/−35.3% relative controls; midstage N2O multiplier7.459/9.162 not annual, no atmospheric attribution.",
+      "next": "Mass provenance and safety constraints.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R169:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "cde3401f5f4c79f57dd8973fcd36542356a6d40b",
+          "path": "research/operations/PG_R169_FUEL_WASTE_PRODUCT_LCA_SCOPE_2026-12-31.md",
+          "blob": "c09f7d9d7f3062df01b70bddb0332de8874cfad9"
+        }
+      ],
+      "delta": "Rice straw vs municipal waste ethanol GWP2.1/4.4=.477273, energy18.6/71.5=.26014, modeled ethanol not finished gasoline/diesel.",
+      "next": "High level LCA boundaries, no hazardous process.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R169:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "cde3401f5f4c79f57dd8973fcd36542356a6d40b",
+          "path": "research/operations/PG_R169_FOOD_FONIO_GRAIN_FLOUR_WRC_KENYA_SCOPE_2026-12-31.md",
+          "blob": "b2d9b72a80ace63ee9e5a664e2b4728dcfea4bbe"
+        }
+      ],
+      "delta": "Benin Iporawan grain/flour WRC1.87/.67=2.791, endpoint envelope2.391–3.215 not CI, no Pangola food, Kenya held.",
+      "next": "Direct species/part and safety evidence, no consumption.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}

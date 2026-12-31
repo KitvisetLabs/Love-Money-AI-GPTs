@@ -1,3 +1,5 @@
+- **R169:** [16 สายหลักสองชุดและ LMH PEACE R19 + ACCESS R13](research/integration/CROSS_PROJECT_INTEGRATION_R169.md) · [A 11](research/integration/core_research_round_r169.json) · [B 5](research/integration/special_research_round_r169.json).
+
 - **LM CORE R246:** [Liberia โครงสร้างเงินกองทุนและการปิดโครงการ](research/LM-HIST-REL-R246.md) · [machine packet](research/datasets/LM-HIST-REL-R246.json).
 
 - **R168:** [16 สายหลักสองชุดและ LMH PEACE R18 + ACCESS R12](research/integration/CROSS_PROJECT_INTEGRATION_R168.md) · [A 11](research/integration/core_research_round_r168.json) · [B 5](research/integration/special_research_round_r168.json).

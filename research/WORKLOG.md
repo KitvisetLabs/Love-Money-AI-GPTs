@@ -404,3 +404,5 @@ undefined
 - R168: [independent A11/B5 and LMH PEACE R18 + ACCESS R12](integration/CROSS_PROJECT_INTEGRATION_R168.md). Research-owner: Kanutsanan Pongpanna.
 
 - LM CORE R246: [Liberia PBF project-level close status vs funding](LM-HIST-REL-R246.md). Research-owner: Kanutsanan Pongpanna.
+
+- R169: [independent A11/B5 and LMH PEACE R19 + ACCESS R13](integration/CROSS_PROJECT_INTEGRATION_R169.md). Research-owner: Kanutsanan Pongpanna.
