@@ -62,7 +62,11 @@
 
 [Petition, settlement and bank docket scope](research/LM-HIST-REL-R204.md) · [machine-readable evidence](research/datasets/LM-HIST-REL-R204.json). Distinguish copper/silver penalty and source-dependent tax records.
 
-## Latest R134 source publication (2026-12-31 ICT)
+## Latest R135 source publication (2026-12-31 ICT)
+
+[ห้าสายหลักและ 11 โครงการ](research/integration/CROSS_PROJECT_INTEGRATION_R135.md) · [41 exact artifacts](research/integration/cross_project_integration_r135.json). SCM covariance, Thai rice water footprint, N uptake rank, modeled fuel economics, pooled Pangola starch/sugar; screened 74/25 unchanged.
+
+## Historical R134 source publication (2026-12-31 ICT)
 
 [ห้าสายหลักและ 11 โครงการ](research/integration/CROSS_PROJECT_INTEGRATION_R134.md) · [41 exact artifacts](research/integration/cross_project_integration_r134.json). SCM joint inclusion, Pangola water stress, grain yield attribution, modeled fuel table discrepancy, forage fraction closure. 74 screened entries/25 releases; no raw data.
 

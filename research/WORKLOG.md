@@ -280,3 +280,5 @@ undefined
 - R134 — [five priorities and eleven projects](integration/CROSS_PROJECT_INTEGRATION_R134.md), 41 exact artifacts, eight scope checks, screened duplicate hold, AW2375 pass. Owner Kanutsanan Pongpanna.
 
 - R212 — TM3603–3605; reported remaining copper balance160, conditional difference90 and weight/money scope; damaged ship order, no actual settlement. Owner Kanutsanan Pongpanna.
+
+- R135 — [five priorities and eleven projects](integration/CROSS_PROJECT_INTEGRATION_R135.md), 41 exact artifacts, eight independent checks, AW2390 pass, no duplicate screened dataset. Owner Kanutsanan Pongpanna.
