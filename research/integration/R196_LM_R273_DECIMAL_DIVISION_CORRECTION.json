@@ -1,0 +1,14 @@
+{
+  "owner": "Kanutsanan Pongpanna",
+  "round": "R196",
+  "initial_commit": "93827b922e10923fb4c068c31dcc983c6290a42f",
+  "initial_run": 53027298568,
+  "initial_job": 164194872509,
+  "also_failed_audit_run": 53027337271,
+  "path": "research/verify_lm_hist_rel_r273.py",
+  "old_blob": "e48daf99153b828156c6218e627ff625f7589ddc",
+  "reason": "JSON parse_float=Decimal leaves integral literals as int; Python int/int produced binary float then compared against Decimal exact cents, causing assertion failure at line5. Convert both operands to Decimal before division; retain expected ratios and all guards, unchanged dataset/document.",
+  "source_packet_blob": "e6ada32bf5ba7999843cb7f5015c7952ccae9169",
+  "source_doc_blob": "49e9cb38bec951b984701a4475e567abccd238b9",
+  "actual_cash": null
+}
