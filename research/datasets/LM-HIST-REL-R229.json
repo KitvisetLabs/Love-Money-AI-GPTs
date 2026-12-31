@@ -1,0 +1,140 @@
+{
+  "packet": "LM-HIST-REL-R229",
+  "task": "CORE:Love-Money-AI-GPTs / international monetary history and foreign relations",
+  "input": "2164718ea169fe0b85f8a5ecc367803b15054d57",
+  "access_date": "2026-12-31",
+  "sources": [
+    {
+      "id": "JP-US-1857",
+      "creator": "Japan and United States plenipotentiaries; Statutes at Large vol.11 pp723–724",
+      "url": "https://www.govinfo.gov/content/pkg/STATUTE-11/pdf/STATUTE-11-Pg723.pdf",
+      "locator": "Arts III V VIII, printed723–724",
+      "rights": "historical government treaty text; factual paraphrase only",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "JP-US-1858",
+      "creator": "Japan and United States plenipotentiaries; Public Treaties Statutes at Large vol.18 pp451–453",
+      "url": "https://www.govinfo.gov/content/pkg/STATUTE-18/pdf/STATUTE-18-PgT449.pdf#page=3",
+      "locator": "Arts IV V VI VIII",
+      "rights": "historical government treaty facts, no reproduced pages",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "BOJ-MUSEUM",
+      "creator": "Bank of Japan Institute for Monetary and Economic Studies Currency Museum",
+      "url": "https://www.imes.boj.or.jp/cm/english/history/content/index.html",
+      "locator": "Currency and the conclusion of Ansei five-power treaties; massive outflow of gold and Man'en recoinage",
+      "rights": "institutional historical explanation, independent factual paraphrase only",
+      "source_bytes_verified": false
+    }
+  ],
+  "model": {
+    "jp1857": {
+      "signed": "1857-06-17",
+      "same_metal_weight_exchange": true,
+      "checked_coin_weights_permitted": true,
+      "recoinage_allowance_pct": 6,
+      "goods_exchange_if_no_coin_for_supplies": true,
+      "dutch_version_interpretation": true,
+      "actual_exchange_volume": null,
+      "actual_cost": null
+    },
+    "jp1858": {
+      "signed": "1858-07-29",
+      "same_description_weight_rule": true,
+      "government_no_discount_period_years_per_harbor": 1,
+      "government_no_discount_pct": 0,
+      "copper_coin_export_exception": true,
+      "reciprocal_creditor_court_access": true,
+      "governments_not_guarantors_private_debt": true,
+      "religious_worship_and_no_insult_clause": true,
+      "dispute_customs_valuation_owner_offer_or_duty": true,
+      "actual_fee": null,
+      "actual_court_outcome": null,
+      "actual_peace_effect": null
+    },
+    "museum": {
+      "treaty_1854_mexican_dollar_ichibu": 1,
+      "later_exchange_mexican_dollar_ichibu": 3,
+      "domestic_silver_for_gram_gold_approx": 5,
+      "overseas_silver_for_gram_gold_approx": 15,
+      "manen_gold_fineness_relative_1860": "1/3",
+      "museum_illustration_initial_mexican": 4,
+      "museum_illustration_intermediate_ichibu": 12,
+      "museum_illustration_gold_koban": 3,
+      "museum_illustration_final_mexican": 12,
+      "institutional_reports_gold_outflow": true,
+      "actual_outflow_quantity": null,
+      "actual_profit_net": null
+    },
+    "arithmetic": {
+      "hypothetical_value_units": 100,
+      "old_recoinage_allowance_units": 6,
+      "new_transition_allowance_units": 0,
+      "nominal_fee_difference_pp": 6,
+      "exchange_label_ratio": 3,
+      "approx_parity_ratio": 3,
+      "museum_example_gross_ratio": 3,
+      "museum_example_gross_difference": 8,
+      "actual_comparable_net_fee": null,
+      "actual_current_opportunity": null,
+      "actual_causal_peace_effect": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Find source-specific merchant or treasury ledgers, actual volume, fineness specifications, net settlement costs and cross-country institutional records; separate law and actual implementation."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Find source-specific merchant or treasury ledgers, actual volume, fineness specifications, net settlement costs and cross-country institutional records; separate law and actual implementation."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Find source-specific merchant or treasury ledgers, actual volume, fineness specifications, net settlement costs and cross-country institutional records; separate law and actual implementation."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Find source-specific merchant or treasury ledgers, actual volume, fineness specifications, net settlement costs and cross-country institutional records; separate law and actual implementation."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Find source-specific merchant or treasury ledgers, actual volume, fineness specifications, net settlement costs and cross-country institutional records; separate law and actual implementation."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Find source-specific merchant or treasury ledgers, actual volume, fineness specifications, net settlement costs and cross-country institutional records; separate law and actual implementation."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Find source-specific merchant or treasury ledgers, actual volume, fineness specifications, net settlement costs and cross-country institutional records; separate law and actual implementation."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Find source-specific merchant or treasury ledgers, actual volume, fineness specifications, net settlement costs and cross-country institutional records; separate law and actual implementation."
+    }
+  ],
+  "limits": [
+    "Treaty articles and retrospective museum narrative are different evidence classes; full source bytes not captured.",
+    "Historical arithmetic illustration only, no present trade/finance strategy or arbitrage proposal.",
+    "Religious respect language and reciprocal court access specific to treaty, not proof of fairness or peace."
+  ]
+}

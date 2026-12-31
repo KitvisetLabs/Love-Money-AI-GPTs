@@ -5872,6 +5872,24 @@ def verify_r228():
     assert all(v is None for block in m.values() for k,v in block.items() if k.startswith("actual_")) and len(p["lane_status"])==8
     print("R228: historic trade, debt and religious scope, independent arithmetic only; no source-byte or peace efficacy claim")
 
+
+def verify_r229():
+    from pathlib import Path
+    from fractions import Fraction as F
+    import json
+    p=json.loads((Path(__file__).parent/"datasets/LM-HIST-REL-R229.json").read_text(encoding="utf-8")); m=p["model"]
+    assert p["task"].startswith("CORE:Love-Money-AI-GPTs") and len(p["sources"])==3 and all(s["url"].startswith("https://") and s["locator"] and s["rights"] and not s["source_bytes_verified"] for s in p["sources"])
+    a,b,c,d=(m[k] for k in ("jp1857","jp1858","museum","arithmetic"))
+    assert a["same_metal_weight_exchange"] and a["recoinage_allowance_pct"]==6 and b["government_no_discount_period_years_per_harbor"]==1 and b["government_no_discount_pct"]==0
+    assert F(d["hypothetical_value_units"]*a["recoinage_allowance_pct"],100)==d["old_recoinage_allowance_units"]==6 and F(d["hypothetical_value_units"]*b["government_no_discount_pct"],100)==d["new_transition_allowance_units"]==0
+    assert a["recoinage_allowance_pct"]-b["government_no_discount_pct"]==d["nominal_fee_difference_pp"]==6
+    assert F(c["later_exchange_mexican_dollar_ichibu"],c["treaty_1854_mexican_dollar_ichibu"])==d["exchange_label_ratio"]==3
+    assert F(c["overseas_silver_for_gram_gold_approx"],c["domestic_silver_for_gram_gold_approx"])==d["approx_parity_ratio"]==3 and F(c["manen_gold_fineness_relative_1860"])==F(1,3)
+    assert c["museum_illustration_initial_mexican"]*c["later_exchange_mexican_dollar_ichibu"]==c["museum_illustration_intermediate_ichibu"] and F(c["museum_illustration_final_mexican"],c["museum_illustration_initial_mexican"])==d["museum_example_gross_ratio"]==3 and c["museum_illustration_final_mexican"]-c["museum_illustration_initial_mexican"]==d["museum_example_gross_difference"]==8
+    assert b["reciprocal_creditor_court_access"] and b["governments_not_guarantors_private_debt"] and b["religious_worship_and_no_insult_clause"] and all(v is None for block in m.values() for k,v in block.items() if k.startswith("actual_"))
+    assert len(p["lane_status"])==8
+    print("R229: Japanese treaty weight, historical parity and source-local religious/court scope; no actual peace or finance claim")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6099,3 +6117,4 @@ if __name__=="__main__":
     verify_r226()
     verify_r227()
     verify_r228()
+    verify_r229()

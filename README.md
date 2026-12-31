@@ -1,3 +1,5 @@
+- **LM CORE R229:** [ญี่ปุ่น เงินตราและการค้าระหว่างประเทศ](research/LM-HIST-REL-R229.md) · [machine packet](research/datasets/LM-HIST-REL-R229.json).
+
 - **R151:** [16 สายหลักและสายย่อยการเงินโลกเพื่อสันติภาพ](research/integration/CROSS_PROJECT_INTEGRATION_R151.md) · [A 11](research/integration/core_research_round_r151.json) · [B 5](research/integration/special_research_round_r151.json).
 
 - **LM CORE R228:** [สยาม การเงินการค้าระหว่างประเทศและสันติภาพเชิงสถาบัน](research/LM-HIST-REL-R228.md) · [machine packet](research/datasets/LM-HIST-REL-R228.json).
