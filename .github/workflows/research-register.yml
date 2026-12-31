@@ -337,3 +337,5 @@ jobs:
       - run: python research/verify_lm_hist_rel_r278.py
 
       - run: python research/integration/verify_cross_project_integration_r201.py
+
+      - run: python research/verify_lm_hist_rel_r279.py
