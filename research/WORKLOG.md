@@ -330,3 +330,5 @@ undefined
 - R224 — TM3691/3693/3696–3698 receipt/request, release and register category scopes. Owner Kanutsanan Pongpanna.
 
 - R147 — [five priorities, coproduct evidence and 11 projects](integration/CROSS_PROJECT_INTEGRATION_R147.md), 41 exact artifacts, ten independent checks, actual AW2570 pass, long R129 broad job completed. Owner Kanutsanan Pongpanna.
+
+- 2026-12-31 R225: TM3699/3700/3702/3703 exact sources, seed/area/rent controls; actual settlement null. Research-owner: Kanutsanan Pongpanna.

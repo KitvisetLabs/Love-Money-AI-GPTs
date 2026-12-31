@@ -5745,6 +5745,44 @@ def verify_r224():
     assert f["same_label_34_3_32_not_title"] and f["actual_aggregate"] is None and len(p["lane_status"])==8
     print("R224: received versus requested goods and overlapping restored land-register categories")
 
+
+def verify_r225():
+    from fractions import Fraction as F
+    from urllib.request import urlopen
+    from urllib.error import HTTPError, URLError
+    from time import sleep
+    import hashlib, json
+    from pathlib import Path
+    p=json.loads((Path(__file__).parent/"datasets/LM-HIST-REL-R225.json").read_text(encoding="utf-8")); m=p["model"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+bytes([0])+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); a=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and all(t in txt for t in a["tokens"])
+    a,b,c,d,e=(m[k] for k in ("sacred_crop","sacred_split","rent_return","estimated_rent","cross_scope"))
+    assert sum(map(F,a["holder_components"]))==F(a["primary_sacred_arouras"])==F(283,2)
+    assert sum(a["dedicated_year_components"])==a["reported_dedicated_arouras"]==130
+    assert sum(a["seed_crop_labels"])==a["seed_sum"]==125 and a["printed_seed_sum"]-a["seed_sum"]==a["conditional_missing_difference"]==5
+    assert sum(a["other_seed_labels"])-a["other_printed_seed_sum"]==a["other_literal_difference"]==1
+    assert F(b["restored_total"])-b["restored_abandoned_vineyard"]-F(b["restored_rainfed_grain_area"])==F(b["literal_residual"])==F(1,4)
+    assert sum(map(F,c["added_area_components"]))==c["added_area"]==78 and sum(map(F,c["added_rent_components"]))==F(c["added_rent"])==F(813,4)
+    assert F(c["year49_area"])+c["added_area"]==F(c["printed_total_area"]) and F(c["year49_rent"])+F(c["added_rent"])==F(c["printed_total_rent"])
+    assert c["year50_deduction_repeats_added"] and c["reallocation_people"]*F(c["area_per_person"])==F(c["printed_allocated_area"])==F(91,2)
+    assert F(c["printed_allocated_area"])*F(c["rate_artabas_per_aroura"])==F(c["literal_rate_product"]) and F(c["literal_rate_product"])-F(c["printed_allocated_rent"])==F(c["literal_difference"])==F(1,24)
+    assert F(c["year49_area"])-F(c["printed_allocated_area"])==F(c["printed_remaining_area"]) and F(c["year49_rent"])-F(c["printed_allocated_rent"])==F(c["printed_remaining_rent"])
+    assert sum(d["seed_components"])==d["printed_seed"]==45 and d["estimated_surplus"]-d["printed_seed"]==d["remaining_rent_label"]==sum(map(F,d["offset_components"]))
+    fixed=sum(F(d[k]) for k in ("barley_wheat_equivalent","olyra_wheat_equivalent","copper_label"))
+    assert fixed+F(d["first_wheat_label"])==F(d["first_literal_sum"]) and fixed+F(d["second_wheat_label"])==F(d["second_literal_sum"])
+    assert F(d["first_literal_sum"])-F(d["repeated_total_label"])==d["first_difference"]==9 and F(d["second_literal_sum"])-F(d["repeated_total_label"])==d["second_difference"]==11
+    assert all(v is None for block in m.values() for k,v in block.items() if k.startswith("actual_")) and e["repeated_dedicated_130_prior_R224"] and len(p["lane_status"])==8
+    print("R225: sacred crop mismatches, repeated rent deductions and conditional unit controls")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -5968,3 +6006,4 @@ if __name__=="__main__":
     verify_r222()
     verify_r223()
     verify_r224()
+    verify_r225()

@@ -1,3 +1,5 @@
+- **LM-HIST R225:** [ทะเบียนที่ดินศาสนาและค่าเช่าคาดการณ์](research/LM-HIST-REL-R225.md) · [machine packet](research/datasets/LM-HIST-REL-R225.json); source-text discrepancies retained.
+
 - **R147:** [ห้าสายหลัก / 11 โครงการและแป้ง-โปรตีน](research/integration/CROSS_PROJECT_INTEGRATION_R147.md) · [Machine ledger](research/integration/cross_project_integration_r147.json) · SCM15 cases, AW2570 pass, 41 source pins; R129 long CI complete.
 
 - **R146:** [ห้าสายหลัก / 11 โครงการ และแหล่งแป้ง-โปรตีน](research/integration/CROSS_PROJECT_INTEGRATION_R146.md) · [Machine ledger](research/integration/cross_project_integration_r146.json) · SCM12 union cases & target permutation, AW2555 pass, 42 pins, 11 independent checks.

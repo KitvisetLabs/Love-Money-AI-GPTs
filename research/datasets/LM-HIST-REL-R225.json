@@ -1,0 +1,280 @@
+{
+  "packet": "LM-HIST-REL-R225",
+  "input": "f469c2aae5f8654f913d798a68052d22a869cd4b",
+  "sources": [
+    {
+      "id": "sacred_crop",
+      "tm": 3699,
+      "creator": "DDbDP contributors; P.Tebt. 1 63 Ro edition metadata",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3699.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3699.xml",
+      "blob": "b2071a48fad275ad25727470c27b1e931430749d",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3699"
+    },
+    {
+      "id": "sacred_split",
+      "tm": 3700,
+      "creator": "DDbDP contributors; P.Tebt. 1 64 edition metadata",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3700.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3700.xml",
+      "blob": "2d367348dbc7aaad628f73f74f77eb56dfc253d5",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3700"
+    },
+    {
+      "id": "rent_return",
+      "tm": 3702,
+      "creator": "DDbDP contributors; P.Tebt. 1 66 edition metadata",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3702.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3702.xml",
+      "blob": "33365e40fe966d3197d50eda8534ea3f70c61e59",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3702"
+    },
+    {
+      "id": "estimated_rent",
+      "tm": 3703,
+      "creator": "DDbDP contributors; P.Tebt. 1 67 edition metadata",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3703.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3703.xml",
+      "blob": "40671dce419995f2e622e1aa5863f8e912190c74",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3703"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "sacred_crop",
+      "tokens": [
+        "<num value=\"85\">πε</num>",
+        "<num value=\"9\">θ</num>",
+        "<num value=\"6\">ϛ</num>",
+        "<num value=\"25\">κε</num>",
+        "<num value=\"130\">ρλ</num>",
+        "<num value=\"13\">ιγ</num>"
+      ]
+    },
+    {
+      "source": "sacred_split",
+      "tokens": [
+        "<num value=\"141\">ρμα</num>",
+        "<num value=\"20\">κ</num>",
+        "<num value=\"121\">ρκα</num>"
+      ]
+    },
+    {
+      "source": "rent_return",
+      "tokens": [
+        "<num value=\"5274\">Εσοδ</num>",
+        "<num value=\"203\">σγ</num>",
+        "<num value=\"223\">σκγ</num>",
+        "<num value=\"4847\">Δωμζ</num>"
+      ]
+    },
+    {
+      "source": "estimated_rent",
+      "tokens": [
+        "<num value=\"809\">ωθ</num>",
+        "<num value=\"764\">ψξδ</num>",
+        "<num value=\"1642\">Αχμβ</num>",
+        "<num value=\"1644\">Αχμ"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "sacred_crop",
+      "id": "P.Tebt. 1 63 Ro",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "sacred_split",
+      "id": "P.Tebt. 1 64",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "rent_return",
+      "id": "P.Tebt. 1 66",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "estimated_rent",
+      "id": "P.Tebt. 1 67",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "sacred_crop": {
+      "primary_sacred_arouras": "283/2",
+      "holder_components": [
+        "25",
+        "15",
+        "50",
+        "30",
+        "10",
+        "6",
+        "3",
+        "5/2"
+      ],
+      "dedicated_year_components": [
+        100,
+        30
+      ],
+      "reported_dedicated_arouras": 130,
+      "seed_crop_labels": [
+        85,
+        9,
+        6,
+        25
+      ],
+      "seed_sum": 125,
+      "printed_seed_sum": 130,
+      "conditional_missing_difference": 5,
+      "other_seed_labels": [
+        6,
+        3,
+        5
+      ],
+      "other_printed_seed_sum": 13,
+      "other_literal_difference": 1,
+      "actual_crop_allocations": null,
+      "actual_sacred_title": null
+    },
+    "sacred_split": {
+      "restored_total": "283/2",
+      "restored_abandoned_vineyard": 20,
+      "restored_rainfed_grain_area": "485/4",
+      "literal_residual": "1/4",
+      "actual_plot_identity": null,
+      "actual_corrected_area": null
+    },
+    "rent_return": {
+      "year49_area": "4923/4",
+      "year49_rent": "15214/3",
+      "added_area_components": [
+        "57/4",
+        "59/4",
+        "10",
+        "39"
+      ],
+      "added_rent_components": [
+        "245/4",
+        "42",
+        "40",
+        "60"
+      ],
+      "added_area": 78,
+      "added_rent": "813/4",
+      "printed_total_area": "5235/4",
+      "printed_total_rent": "63295/12",
+      "year50_deduction_repeats_added": true,
+      "reallocation_people": 7,
+      "area_per_person": "13/2",
+      "printed_allocated_area": "91/2",
+      "rate_artabas_per_aroura": "59/12",
+      "printed_allocated_rent": "671/3",
+      "literal_rate_product": "5369/24",
+      "literal_difference": "1/24",
+      "printed_remaining_area": "4741/4",
+      "printed_remaining_rent": "14543/3",
+      "actual_rent_payment": null,
+      "actual_execution": null
+    },
+    "estimated_rent": {
+      "estimated_surplus": 809,
+      "seed_components": [
+        38,
+        7
+      ],
+      "printed_seed": 45,
+      "remaining_rent_label": 764,
+      "offset_components": [
+        "5189/12",
+        "1291/12",
+        "441/4",
+        "30",
+        "335/4"
+      ],
+      "first_wheat_label": "4928/3",
+      "second_wheat_label": "4934/3",
+      "barley_wheat_equivalent": "11509/4",
+      "olyra_wheat_equivalent": "367/4",
+      "copper_label": "473/12",
+      "repeated_total_label": "55705/12",
+      "first_literal_sum": "55813/12",
+      "second_literal_sum": "55837/12",
+      "first_difference": 9,
+      "second_difference": 11,
+      "actual_same_unit_conversion": null,
+      "actual_rent_collected": null
+    },
+    "cross_scope": {
+      "repeated_dedicated_130_prior_R224": true,
+      "actual_same_plot": null,
+      "actual_aggregate": null,
+      "deferred_tm": [
+        3701
+      ]
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Seek independently documented settlement and compare edition alternatives without correcting unreconciled amounts."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Seek independently documented settlement and compare edition alternatives without correcting unreconciled amounts."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Seek independently documented settlement and compare edition alternatives without correcting unreconciled amounts."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Seek independently documented settlement and compare edition alternatives without correcting unreconciled amounts."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Seek independently documented settlement and compare edition alternatives without correcting unreconciled amounts."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Seek independently documented settlement and compare edition alternatives without correcting unreconciled amounts."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Seek independently documented settlement and compare edition alternatives without correcting unreconciled amounts."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Seek independently documented settlement and compare edition alternatives without correcting unreconciled amounts."
+    }
+  ],
+  "limits": [
+    "Sacred register numbers and rent estimates are administrative labels, not realized payments or title.",
+    "Preserve printed-to-conditional discrepancies and restorations; no emendation or forced sum.",
+    "No modern monetary or supernatural efficacy claim."
+  ]
+}
