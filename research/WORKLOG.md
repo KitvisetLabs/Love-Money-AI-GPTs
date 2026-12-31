@@ -256,3 +256,5 @@ undefined
 - R128 — [five priorities and eleven repos](integration/CROSS_PROJECT_INTEGRATION_R128.md), 41 pins, eight independent calculations, actual source checks, broad UQ pending. Owner Kanutsanan Pongpanna.
 
 - R206 — TM3579–3582 exact source, repeated bank key, textual correction and different service-right stages, unknown actual transfers. Owner Kanutsanan Pongpanna.
+
+- R129 — [five priorities and eleven repos](integration/CROSS_PROJECT_INTEGRATION_R129.md), 41 pins, eight independent comparisons, source CI and remaining broad UQ status. Owner Kanutsanan Pongpanna.
