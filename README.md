@@ -1,3 +1,5 @@
+- **R149:** [ห้าสายหลัก / 11 โครงการและหลักฐานแป้งโมล](research/integration/CROSS_PROJECT_INTEGRATION_R149.md) · [Machine ledger](research/integration/cross_project_integration_r149.json) · SCM30 joint cases, AW2606 pass, 43 pinned artifacts.
+
 - **LM-HIST R226:** [ค่าเช่าคาดการณ์และการแก้รายการ](research/LM-HIST-REL-R226.md) · [machine packet](research/datasets/LM-HIST-REL-R226.json); restored and erased figures retained.
 
 - **R148:** [ห้าสายหลัก / 11 โครงการและโครงสร้างแป้ง](research/integration/CROSS_PROJECT_INTEGRATION_R148.md) · [Machine ledger](research/integration/cross_project_integration_r148.json) · SCM45 grid cases, AW2588 pass, 43 source pins.

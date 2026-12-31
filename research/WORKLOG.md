@@ -336,3 +336,5 @@ undefined
 - 2026-12-31 R148: 43 exact source pins/11 repos, ten independent checks, all five owner priorities, Kenya institutional corroboration and scope holds. Research-owner: Kanutsanan Pongpanna.
 
 - 2026-12-31 R226: TM3704–3706 exact scope, crop/rent arithmetic not actual settlement. Research-owner: Kanutsanan Pongpanna.
+
+- 2026-12-31 R149: 43 exact pins, all 11 projects, 10 independent checks; Kenya graduation source and molar denominator. Research-owner: Kanutsanan Pongpanna.
