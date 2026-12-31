@@ -5394,6 +5394,37 @@ def verify_r212():
     assert d["actual_linkage"] is None and d["actual_total_disbursement"] is None and len(p["lane_status"])==8
     print("R212: reported balance, weight/money unit boundaries, duplicate and damaged chronology controls")
 
+
+def verify_r213():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    from fractions import Fraction as F
+    import hashlib
+    p=json.loads((DATA / "LM-HIST-REL-R213.json").read_text(encoding="utf-8")); m=p["model"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+bytes([0])+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); a=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and all(t in txt for t in a["tokens"])
+    a,b,c=(m[k] for k in ("hill","shrine","land_pair"))
+    assert sum(a["claimed_cubit_labels"])==a["reported_combined_cubits"]==8 and a["reported_combined_cubits"]*a["initial_unit_drachmas"]==a["initial_order_drachmas"]==1600
+    assert a["later_bank_direction_drachmas"]-a["initial_order_drachmas"]==a["conditional_difference"]==400 and F(a["later_bank_direction_drachmas"],a["initial_order_drachmas"])==F(a["conditional_ratio"])==F(5,4)
+    assert all(a[k] is None for k in ("actual_receipt","actual_title","actual_unit_area"))
+    assert b["fragment_repeated_1000"] and F(b["verso_docket_drachmas"],b["claimed_value_copper_drachmas"])==F(b["nominal_ratio"])==F(1,4) and all(b[k] is None for k in ("actual_aggregate_price","actual_receipt","actual_title"))
+    assert sum(map(F,c["subparcel_221"]))==F(c["reported_others_area"])==F(71,8) and c["main_area"]+F(c["reported_others_area"])==F(c["overall_area"])==F(231,8)
+    assert F(c["subparcel_220_divergent_first"])+F(c["subparcel_221"][1])==F(c["conditional_divergent_sum"])==F(73,8) and F(c["conditional_divergent_sum"])-F(c["reported_others_area"])==F(c["conditional_discrepancy"])==F(1,4)
+    assert [c["claimed_copper_drachmas"],c["reported_appraisal_drachmas"],c["stipulated_talent_drachmas"]*c["second_appraisal_talents"]+c["second_appraisal_remainder"],c["stipulated_talent_drachmas"]*c["bank_order_talents"]+c["bank_order_remainder"]]==c["conditional_stage_values"]==[4000,5000,7000,8000]
+    assert F(c["conditional_stage_values"][-1],c["conditional_stage_values"][0])==c["conditional_order_claim_ratio"]==2 and [c["order_day"]-c["report_day"],c["endorsement_day_221"]-c["order_day"]]==c["conditional_day_gaps"]==[3,2]
+    assert c["same_claimant_and_nominal_area"] and all(c[k] is None for k in ("actual_aggregate_price","actual_same_transaction","actual_title","actual_receipt","actual_rent","actual_fee")) and len(p["lane_status"])==8
+    print("R213: land valuation stages, shrine docket, parallel property fraction discrepancy and title scope")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -5605,3 +5636,4 @@ if __name__=="__main__":
     verify_r210()
     verify_r211()
     verify_r212()
+    verify_r213()

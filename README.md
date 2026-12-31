@@ -26,7 +26,11 @@
 
 [69 curated research records / 20 preserved releases](datasets/chatgpt-context-summary/research_directions_v20_manifest.json). No raw transcript or full-account scope.
 
-## Latest historical-finance research R212
+## Latest historical-finance research R213
+
+[ขั้นประเมินและสิทธิที่ดิน / sacred site and land appraisal](research/LM-HIST-REL-R213.md) · [machine evidence](research/datasets/LM-HIST-REL-R213.json). Parallel reading and nominal valuation are not paid purchase or title.
+
+## Historical-finance research R212
 
 [ยอดคงเหลือและหน่วยน้ำหนักกับเงิน / temple bank scope](research/LM-HIST-REL-R212.md) · [machine evidence](research/datasets/LM-HIST-REL-R212.json). Nominal matches, duplicate fragments, and damaged year are not actual settlement.
 
