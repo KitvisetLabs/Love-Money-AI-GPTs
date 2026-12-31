@@ -183,3 +183,7 @@ The owner confirmed publication of screened research summaries only. [16 new rec
 ## v22 screened supplement
 
 71 combined records across 22 releases; 21 prior byte-pinned. [Manifest](research_directions_v22_manifest.json), [abstract institutional buyer-linked capacity research](research_directions_v22.jsonl), [verification](verify_research_directions_v22.py). No actual financial service, business details, raw chat or complete account export.
+
+## v23 screened supplement
+
+72 combined records across 23 releases, 22 prior byte-pinned. [Manifest](research_directions_v23_manifest.json), [abstract integrated rice storage and drying research](research_directions_v23.jsonl), [verification](verify_research_directions_v23.py). No design specifications, raw history or full-account export.

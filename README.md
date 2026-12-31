@@ -2,7 +2,11 @@
 
 [อ่านเจตนารมณ์และแผนต่อยอด](research/integration/FIVE_MANDATORY_LANES_2026-12-31.md) · [machine-readable JSON](research/integration/FIVE_MANDATORY_LANES_2026-12-31.json). SCM, น้ำจากอากาศเพื่อแพงโกล่า/ข้าว, ปุ๋ยจากอากาศ, เชื้อเพลิงชีวมวลฟาง/แพงโกล่า, แป้งแพงโกล่าสำหรับอาหาร. ทุกสายอื่นดำเนินการตามเดิม. Research-owner: Kanutsanan Pongpanna.
 
-## Screened research dataset v22
+## Screened research dataset v23
+
+[72 screened research abstractions / 23 releases](datasets/chatgpt-context-summary/research_directions_v23_manifest.json); no raw transcripts or training rights.
+
+## Historical screened research dataset v22
 
 [71 screened research abstractions / 22 releases](datasets/chatgpt-context-summary/research_directions_v22_manifest.json); no raw transcripts or training authorization.
 
