@@ -1,0 +1,207 @@
+{
+  "packet": "LM-HIST-REL-R258",
+  "task": "CORE:Love-Money-AI-GPTs / historical multilateral trade mechanisms and Thai accession",
+  "input": "0dd215aeb4807a42524215c0fdb913207bdf2b28",
+  "access_date": "2026-12-31",
+  "local_date_ict": "2027-01-01",
+  "sources": [
+    {
+      "id": "GATT1947_compilation",
+      "creator": "General Agreement contracting parties; WTO official compilation",
+      "url": "https://www.wto.org/english/Docs_e/legal_e/gatt47_01_e.htm",
+      "locator": "Part I Art I and Part II Arts XI, XIII; consolidated 1947 agreement as amended, not original 1947 page edition",
+      "rights": "Factual paraphrase; no copied text",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "L5403",
+      "creator": "GATT Secretariat / contracting parties",
+      "date": "1982-11-02",
+      "url": "https://www.wto.org/gatt_docs/English/SULPDF/91000160.pdf#page=1",
+      "locator": "L/5403 accession decision/date summary and protocol §§1–4,7–9; Schedule not printed",
+      "rights": "Publicly accessible official archive factual paraphrase only, historic original distribution marked restricted; no scan/text republication",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "UNTS9345",
+      "creator": "Thailand and United States",
+      "date": "1966-05-29",
+      "url": "https://treaties.un.org/doc/publication/unts/volume%20652/volume-652-i-9345-english.pdf#page=2",
+      "locator": "Art VIII.3/6 pp280–282, bilateral allocation and GATT savings clause",
+      "rights": "Official historical text factual paraphrase",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "WTO_thailand",
+      "creator": "WTO",
+      "url": "https://www.wto.org/english/thewto_e/countries_e/thailand_e.htm",
+      "locator": "Member profile historical entry dates GATT20 Nov1982/WTO1 Jan1995",
+      "rights": "Source factual paraphrase only",
+      "source_bytes_verified": false
+    }
+  ],
+  "prior_packets": [
+    "LM-HIST-REL-R254",
+    "LM-HIST-REL-R257"
+  ],
+  "model": {
+    "dates": {
+      "bilateral_signature": "1966-05-29",
+      "bilateral_entry": "1968-06-08",
+      "accession_text_approval": "1982-07-21",
+      "decision_signature": "1982-10-21",
+      "secretariat_notice": "1982-11-02",
+      "contracting_party": "1982-11-20",
+      "wto_membership": "1995-01-01"
+    },
+    "scope": {
+      "gatt_I_immediate_unconditional_like_product_mfn": true,
+      "gatt_XI_general_quantity_restriction_rule_exceptions": true,
+      "gatt_XIII_nondiscriminatory_allocation": true,
+      "gatt_XIII_agreement_substantial_suppliers_first_practicability": true,
+      "gatt_XIII_fallback_representative_quantity_value_special_factors": true,
+      "gatt_XIII_public_notice_and_consultation": true,
+      "gatt_XIII_en_route_not_excluded_subject_counting": true,
+      "bilateral_1966_gatt_reservation_not_membership": true,
+      "thailand_part_I_III_IV_provisional": true,
+      "thailand_part_II_existing_legislation_scope": true,
+      "accession_final_instrument_distinct_from_provisional_party": true,
+      "schedule_not_obtained": true
+    },
+    "toy": {
+      "total": 1000,
+      "representative_total": 800,
+      "supplier": 200,
+      "conditional_fallback": 250
+    },
+    "cases": [
+      {
+        "id": "agreement",
+        "interest": true,
+        "practicable": true,
+        "representative": "matched",
+        "special": "none",
+        "expected": "agreement_path_not_fallback"
+      },
+      {
+        "id": "fallback",
+        "interest": true,
+        "practicable": false,
+        "representative": "matched",
+        "special": "none",
+        "expected": "conditional_fallback_scope"
+      },
+      {
+        "id": "unknown_practicability",
+        "interest": true,
+        "practicable": null,
+        "representative": "matched",
+        "special": "none",
+        "expected": "hold_practicability"
+      },
+      {
+        "id": "unknown_rep",
+        "interest": true,
+        "practicable": false,
+        "representative": null,
+        "special": "none",
+        "expected": "hold_denominator"
+      },
+      {
+        "id": "special_unknown",
+        "interest": true,
+        "practicable": false,
+        "representative": "matched",
+        "special": null,
+        "expected": "hold_special_factor"
+      },
+      {
+        "id": "no_interest",
+        "interest": false,
+        "practicable": false,
+        "representative": "matched",
+        "special": "none",
+        "expected": "substantial_interest_trigger_absent"
+      },
+      {
+        "id": "interest_unknown",
+        "interest": null,
+        "practicable": false,
+        "representative": "matched",
+        "special": "none",
+        "expected": "hold_interest"
+      }
+    ],
+    "derived": {
+      "signature_to_contracting_party_days": 30,
+      "decision_to_notice_days": 12,
+      "notice_to_entry_days": 18,
+      "pre1982_bilateral_entry": true,
+      "case_count": 7
+    },
+    "limits": {
+      "actual_quota": null,
+      "actual_allocation": null,
+      "actual_supplier_interest": null,
+      "actual_final_accession_instrument": null,
+      "actual_schedule": null,
+      "actual_current_legal_authority": null,
+      "actual_peace_effect": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Thai accession protocol schedule context, tax-transition provisions and actual historical evidence; no current legal guidance."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Thai accession protocol schedule context, tax-transition provisions and actual historical evidence; no current legal guidance."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Thai accession protocol schedule context, tax-transition provisions and actual historical evidence; no current legal guidance."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Thai accession protocol schedule context, tax-transition provisions and actual historical evidence; no current legal guidance."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Thai accession protocol schedule context, tax-transition provisions and actual historical evidence; no current legal guidance."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Thai accession protocol schedule context, tax-transition provisions and actual historical evidence; no current legal guidance."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Thai accession protocol schedule context, tax-transition provisions and actual historical evidence; no current legal guidance."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Thai accession protocol schedule context, tax-transition provisions and actual historical evidence; no current legal guidance."
+    }
+  ],
+  "limits": [
+    "1966 bilateral reference to rights and obligations under GATT does not make Thailand a contracting party in 1966; recorded accession status in Nov1982.",
+    "WTO text is consolidated historical version, not verified verbatim original 1947 edition; 1982 protocol provisionally applies Part II subject to existing legislation and modified effective text.",
+    "No actual quota, shipment, tax, accession deposit or causal peace outcome."
+  ]
+}

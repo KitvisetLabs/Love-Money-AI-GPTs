@@ -6349,6 +6349,22 @@ def verify_r257():
     assert len(m["cases"])==8 and all(classify(x)==x["expected"] for x in m["cases"]) and all(m["scope"].values()) and all(v is None for v in m["limits"].values())
     print("R257 historical quota/customs/transport triggers, no actual allotment")
 
+def verify_r258():
+    from datetime import date
+    m=json.loads((DATA/"LM-HIST-REL-R258.json").read_text(encoding="utf-8"))["model"];d=m["derived"];t={k:date.fromisoformat(v) for k,v in m["dates"].items()}
+    assert (t["contracting_party"]-t["decision_signature"]).days==d["signature_to_contracting_party_days"]==30 and (t["secretariat_notice"]-t["decision_signature"]).days==12 and (t["contracting_party"]-t["secretariat_notice"]).days==18 and t["bilateral_entry"]<t["contracting_party"]
+    q=m["toy"];assert q["total"]*q["supplier"]/q["representative_total"]==q["conditional_fallback"]==250
+    def classify(x):
+        if x["interest"] is None:return "hold_interest"
+        if not x["interest"]:return "substantial_interest_trigger_absent"
+        if x["practicable"] is None:return "hold_practicability"
+        if x["practicable"]:return "agreement_path_not_fallback"
+        if x["representative"] is None:return "hold_denominator"
+        if x["special"] is None:return "hold_special_factor"
+        return "conditional_fallback_scope"
+    assert len(m["cases"])==d["case_count"]==7 and all(classify(x)==x["expected"] for x in m["cases"]) and all(v is None for v in m["limits"].values())
+    print("R258 GATT quota allocation and Thailand accession chronology, historical scope only")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6605,3 +6621,4 @@ if __name__=="__main__":
     verify_r255()
     verify_r256()
     verify_r257()
+    verify_r258()

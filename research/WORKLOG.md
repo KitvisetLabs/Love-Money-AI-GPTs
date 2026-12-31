@@ -452,3 +452,5 @@ undefined
 - R257: [historical quota/customs/shipping trigger comparison](LM-HIST-REL-R257.md). R180 screened audit74/25, local ICT Jan1 2027. Research-owner: Kanutsanan Pongpanna.
 
 - R180: [independent A11/B5 and LMH PEACE R30 + ACCESS R24](integration/CROSS_PROJECT_INTEGRATION_R180.md). Research-owner: Kanutsanan Pongpanna.
+
+- R258: [GATT historical quota rules and Thai accession protocol](LM-HIST-REL-R258.md). R181 screened audit74/25. Research-owner: Kanutsanan Pongpanna.

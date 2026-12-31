@@ -1,3 +1,5 @@
+- **LM CORE R258:** [GATT และไทย: โควตาและสถานะภาคี 1982](research/LM-HIST-REL-R258.md) · [machine packet](research/datasets/LM-HIST-REL-R258.json).
+
 - **R180:** [16 สายหลักสองชุดและ LMH PEACE R30 + ACCESS R24](research/integration/CROSS_PROJECT_INTEGRATION_R180.md) · [A 11](research/integration/core_research_round_r180.json) · [B 5](research/integration/special_research_round_r180.json).
 
 - **LM CORE R257:** [ไทย–สหรัฐฯ 1937/1966: โควตา ศุลกากร และการขนส่ง](research/LM-HIST-REL-R257.md) · [machine packet](research/datasets/LM-HIST-REL-R257.json).
