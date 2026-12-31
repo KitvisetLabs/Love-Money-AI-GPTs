@@ -82,7 +82,11 @@
 
 [Petition, settlement and bank docket scope](research/LM-HIST-REL-R204.md) · [machine-readable evidence](research/datasets/LM-HIST-REL-R204.json). Distinguish copper/silver penalty and source-dependent tax records.
 
-## Latest R139 source publication (2026-12-31 ICT)
+## Latest R140 source publication (2026-12-31 ICT)
+
+[ห้าสายหลักและ 11 โครงการ](research/integration/CROSS_PROJECT_INTEGRATION_R140.md) · [43 exact artifacts](research/integration/cross_project_integration_r140.json). SCM marginal-zero support bands, rice pot tradeoff, residual N recovery, socioeconomic fuel indicators, local starch; fixed LKL title source. 74 screened/25 preserved.
+
+## Historical R139 source publication (2026-12-31 ICT)
 
 [ห้าสายหลักและ 11 โครงการ](research/integration/CROSS_PROJECT_INTEGRATION_R139.md) · [41 exact artifacts](research/integration/cross_project_integration_r139.json). SCM marginal covariance, rice water productivity, Azolla alternative reference mass, old fuel price, starch partition. 74 screened/25 preserved.
 
