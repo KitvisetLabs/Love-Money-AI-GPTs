@@ -1,8 +1,8 @@
 {
   "owner": "Kanutsanan Pongpanna",
-  "round": "R133",
+  "round": "R134",
   "date": "2026-12-31 ICT",
-  "scope": "43 exact evidence artifacts across 11 repos, five separate priority deltas plus marginal water service supplement; source CI and pending broad checks; no empirical deployment or full account export.",
+  "scope": "41 exact evidence artifacts across 11 repos, five separate priority advances, current source CI snapshot with pending broad checks; no empirical deployment or full account export.",
   "canonical_direction_snapshot": {
     "path": "research/integration/owner_cross_disciplinary_handoff_2026-12-30.json",
     "blob": "751d69d84d596706c76b22c8bb8a29b6da1c374b",
@@ -99,22 +99,22 @@
     }
   ],
   "latest_integration": {
-    "commit": "4dfe23c4548a5e7fc9a337afb87d1cedeb30c400",
-    "path": "research/integration/cross_project_integration_r133.json",
-    "blob": "a6a28ccd8330c7ad909d09f344b9347d069aec91",
-    "source_pins": 43,
+    "commit": "53269f2871558f6b93169f70b56068fcf3066e73",
+    "path": "research/integration/cross_project_integration_r134.json",
+    "blob": "ea579a438526b2d9a11ba34fa06e8fac8c96df36",
+    "source_pins": 41,
     "repos": 11
   },
   "model_registries": [
     {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "fa3bdd2ce7b1ea761cc2e411ba6b3db101192770",
+      "commit": "f63e4ab24ce7889d0f76a5b4fcb01a1670f36eb1",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
       "blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b"
     },
     {
       "repo": "KitvisetLabs/Kitviset-AI-App",
-      "commit": "055dbfd2f7ed0ff9ea4112be13bd86a78e714400",
+      "commit": "1e60f85525fd41ea09374093d2e5e6dbf691c970",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
       "blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b"
     }
@@ -135,40 +135,47 @@
     "complete_account_export": false,
     "raw_publication": false,
     "training_rights": false,
-    "scope": "v25 abstract indoor Pangola drying research,24 prior releases unchanged, no machine spec or personal/raw data. One exact private cursor held."
+    "scope": "R134 no new distinct screened concepts. All 25 release blobs preserved, complete owner window overlaps existing prior abstracts; no raw or training rights.",
+    "coverage_audit": {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "commit": "c59574d9aad259544311b2db822b89874276d54f",
+      "path": "datasets/chatgpt-context-summary/coverage-audit-r134.json",
+      "blob": "6c174454ec727626042c525a7d34a102b9fc35e5",
+      "new_records": 0
+    }
   },
   "next": [
     {
       "project": "SCM",
-      "research": "Separate independent support restriction from jointly missingness-dependent selection; no actual sensing."
+      "research": "Partial independent joint-dependency information; distinguish ordinary nuisance and nonzero denominator; no actual sensing."
     },
     {
       "project": "AWG-AGRI",
-      "research": "Matched local crop stages, field-metered qualified delivered water against conventional baseline and lifetime cost; avoid station or gross volume substitution."
+      "research": "Matched field crop stage, quality-qualified delivered water, independent local baseline and actual lifecycle costs, not station."
     },
     {
       "project": "AIR-N-FERTILIZER",
-      "research": "Matched independent air-origin crop source partition and plant N/cost; no production."
+      "research": "Independent air-origin crop source partition and plant N/cost, no manufacturing."
     },
     {
       "project": "BIOMASS-FUEL",
-      "research": "Matched gasoline/diesel qualification and lifecycle/cost evidence, no hazardous process."
+      "research": "Reconcile primary table visual and independently qualified gasoline/diesel and lifecycle/cost, no production."
     },
     {
       "project": "PANGOLA-FOOD-FLOUR",
-      "research": "Direct starch and plant part identity, food-grade safety and qualified comparison, no tasting."
+      "research": "Matched fresh/dry direct starch and plant-part identity, independent food-safety qualification; no tasting."
     },
     {
       "project": "All other projects and model/data",
-      "research": "Continue all 11, Qwen3.8-2.4T exact API prior match and three holds, 364 model refs, no inference/weights. Continue one exact private cursor, no raw. Check broad CI."
+      "research": "Continue all 11, 364 exact model refs and 3 Qwen prior matches; Turbo held. Target different screened research topics, no raw; check archives and broad CI."
     }
   ],
   "independent_readback": {
-    "round": "R133",
-    "pins": 43,
+    "round": "R134",
+    "pins": 41,
     "repos": 11,
-    "root_arithmetic_checks": 9,
-    "actual_aw_tests": 2360,
+    "root_arithmetic_checks": 8,
+    "actual_aw_tests": 2375,
     "model_refs": 364,
     "dataset_records": 74,
     "source_ci_snapshot": {
@@ -176,19 +183,19 @@
       "in_progress": 2,
       "queued": 0,
       "unique_commit_checks": 16,
-      "scope": "Source snapshot; R132 source and central/handoff success, broad UQ pending; R129 long broad pending. R133 source and supplement CI passed, broader UQ pending; no empirical validation."
+      "scope": "Source CI snapshot. R133 central/handoff pass, broad UQ R129 and R133 pending; R134 broad and archives checked separately. No empirical claim."
     }
   },
   "instruction": "Start with current canonical project scope, latest integration and exact pins. Do not treat historical counts as current. Preserve owner trailer and evidence class; do not merge review PRs.",
   "root_exact_source_pin_readback": {
-    "round": "R133",
-    "pins": 43,
+    "round": "R134",
+    "pins": 41,
     "repos": 11,
-    "actual_model_ci": 52934714589,
-    "actual_aw_ci": 52934774872,
-    "actual_aw_tests": 2360,
-    "actual_uq_scm_ci": 52934720807,
-    "actual_lm_ci": 52934669206
+    "actual_model_ci": 52936236290,
+    "actual_aw_ci": 52936298733,
+    "actual_aw_tests": 2375,
+    "actual_uq_scm_ci": 52936249884,
+    "actual_lm_ci": 52936225116
   },
   "repository_inventory": {
     "checked": "2026-12-31 ICT R130",
@@ -256,10 +263,10 @@
   },
   "model_intake_audit": {
     "repo": "KitvisetLabs/Kitviset-AI-App",
-    "commit": "055dbfd2f7ed0ff9ea4112be13bd86a78e714400",
-    "path": "docs/model-registry/r133-publisher-watch.json",
-    "blob": "a8dfa37a1ebd9289a8102c7306f1cec602e55923",
-    "scope": "Five official lists, one exact Qwen match and three holds; no model execution or rights authority."
+    "commit": "1e60f85525fd41ea09374093d2e5e6dbf691c970",
+    "path": "docs/model-registry/r134-publisher-watch.json",
+    "blob": "960d576f7f0bbadbe61ab76a67257dd57c6c14f5",
+    "scope": "Five official lists reopened; three prior Qwen Image2.1 exact matches qwen-research card, Turbo hold; no weights or commercial authorization."
   },
   "scm": {
     "priority": "substantive research each cycle and morning report",
@@ -272,21 +279,21 @@
     "canonical_host": "KitvisetLabs/UQPU-GPU-Replacement-Research",
     "actual_synthetic_result": {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "c522b3d31776e00ebf39fb35ecf9d64856f9ff48",
-      "path": "benchmarks/results/scm-gate002-minimum-support-scope-2026-12-31.json",
-      "blob": "74dc7c2e08fb70877cf5de7f3a271c0f16375ac9"
+      "commit": "3fe1982621efeaf849f30a2ea6e8ffaf35f6264a",
+      "path": "benchmarks/results/scm-gate002-joint-inclusion-support-2026-12-31.json",
+      "blob": "6973de722deeba476ed5e9d5e9c7898f615b1429"
     },
     "research_note": {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "c522b3d31776e00ebf39fb35ecf9d64856f9ff48",
-      "path": "docs/SCM_GATE002_MINIMUM_SUPPORT_SCOPE_2026-12-31.md",
-      "blob": "8193df17cd7819501e98497d424c91b7ad0677d0"
+      "commit": "3fe1982621efeaf849f30a2ea6e8ffaf35f6264a",
+      "path": "docs/SCM_GATE002_JOINT_INCLUSION_SUPPORT_2026-12-31.md",
+      "blob": "fc87e1a7dbd4cb1251c3b7a16cd22c8666485e4b"
     },
     "qgr_crosswalk": {
       "repo": "KitvisetLabs/Quantum-Gravity-Research",
-      "commit": "eebe0f5bcc2a3cf0f93d37018d1d1450f04df4ee",
-      "path": "research_tracks/QGR-008_G_PHASE43_SCM2_TOY_WEIGHTED_CENSORING_2026-12-31.json",
-      "blob": "4b4c534e2d305545228886444ecba2630a406953"
+      "commit": "da2e308823bfe38610b61b112bd3fd681d13c1a7",
+      "path": "research_tracks/QGR-008_G_PHASE44_SCM2_TOY_CENSORING_INTERVAL_2026-12-31.json",
+      "blob": "5a9691922929c34c7e1f9edc52689e3aa73bd31c"
     },
     "lkl_crosswalk": {
       "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
@@ -294,9 +301,9 @@
       "path": "RESEARCH_METHOD/GHOST_CAMERA_COMMUNICATION_RESEARCH_CROSSWALK_2026-12-30.md",
       "blob": "21fdedc64cb0717542088fd7e0ff19e6d6767acf"
     },
-    "evidence": "Stipulated ordinary E0/E1 minimum support four defined bounds and one infeasible null; no actual probability, sensing, communication or identity.",
+    "evidence": "Actual host stipulated joint-score marginal bounds, three feasible and two infeasible null; no measurements or entity identification.",
     "method": "Abhidhamma and Lokathibodi philosophical/textual basis, mathematical definitions, scientific/physical testing",
-    "next": "Separate independent support restriction from jointly missingness-dependent selection; no actual sensing.",
+    "next": "Partial independent joint-dependency information; distinguish ordinary nuisance and nonzero denominator; no actual sensing.",
     "literature_matrix": {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
       "commit": "0a5c33b455c44489ee1edb8f80a112ee1ed425ab",
@@ -332,9 +339,9 @@
   },
   "model_host_validation": {
     "repo": "KitvisetLabs/Kitviset-AI-App",
-    "commit": "87602f88d3e0587a29da37b754f79370ae01b426",
-    "path": "docs/model-registry/structural-validation-result-364-r133.json",
-    "blob": "d7ecac5ffb9b7eabb1b3abd74e3454cdc7d849ba"
+    "commit": "60e45a8f0d35610abb733fb7c09e2f24a46f7450",
+    "path": "docs/model-registry/structural-validation-result-364-r134.json",
+    "blob": "b35543a44e86a727c1d0ebe0f6bedea15dc6b641"
   },
   "lkl_count_correction": {
     "failed_run": 52793348270,
@@ -373,9 +380,9 @@
     ],
     "scope": "Owner direction plus starting scoped source checks; not an assertion of full research-cycle completion. All other projects retained.",
     "latest_delta": {
-      "commit": "4dfe23c4548a5e7fc9a337afb87d1cedeb30c400",
-      "path": "research/integration/cross_project_integration_r133.json",
-      "blob": "a6a28ccd8330c7ad909d09f344b9347d069aec91",
+      "commit": "53269f2871558f6b93169f70b56068fcf3066e73",
+      "path": "research/integration/cross_project_integration_r134.json",
+      "blob": "ea579a438526b2d9a11ba34fa06e8fac8c96df36",
       "entries": [
         "SCM",
         "AWG-AGRI",
@@ -394,21 +401,21 @@
       "source_pins": 41,
       "repos": 11
     },
-    "scope": "Source and central/handoff CI passed, broad UQ pending at R133 snapshot."
+    "scope": "R132 all checks passed. R133 sources and central/handoff passed; broad UQ pending as observed."
   },
   "prior_screened_coverage_audit": {
     "repo": "KitvisetLabs/Love-Money-AI-GPTs",
-    "commit": "5cc51e68134f742d5b05b71e2c0d84860bb3b1d7",
-    "path": "datasets/chatgpt-context-summary/coverage-audit-r128.json",
-    "blob": "87e30ba0003514ce443c8392d09099cb840f548b",
+    "commit": "c59574d9aad259544311b2db822b89874276d54f",
+    "path": "datasets/chatgpt-context-summary/coverage-audit-r134.json",
+    "blob": "6c174454ec727626042c525a7d34a102b9fc35e5",
     "new_records": 0,
     "unconsumed_cursors": 0,
     "partial_queries": 0
   },
   "prior_round": {
-    "last_prior_complete": "R131",
+    "last_prior_complete": "R132",
     "r129": "Long broad UQ pending, sources and central/handoff passed.",
-    "r132": "Source and central/handoff passed, broad UQ pending."
+    "r133": "Source and central/handoff passed, broad UQ source/archive pending."
   },
   "aw_marginal_service_supplement": {
     "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
@@ -416,6 +423,6 @@
     "path": "docs/aw_g03ek_marginal_eligible_field_delivery.json",
     "blob": "944c06d053c3d0ef9fbc18b5403a4fff3b4fd376",
     "ci": 52934192795,
-    "scope": "All 24 synthetic daily rows independently matched. Same 8 L gross yields marginal 4/2/0 L and energy 2/4/null; no actual delivery/cost. Retained in 2360 AW checks."
+    "scope": "Historical R133 independent 24-row synthetic fixture; marginal4/2/0 L, energy2/4/null. Preserved in current 2375 AW tests; no actual delivery/cost."
   }
 }
