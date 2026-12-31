@@ -1,3 +1,5 @@
+- **LM CORE R250:** [สยาม–สหรัฐฯ 1937: เงื่อนไขอสังหาริมทรัพย์และการชำระเงิน](research/LM-HIST-REL-R250.md) · [machine packet](research/datasets/LM-HIST-REL-R250.json).
+
 - **R172:** [16 สายหลักสองชุดและ LMH PEACE R22 + ACCESS R16](research/integration/CROSS_PROJECT_INTEGRATION_R172.md) · [A 11](research/integration/core_research_round_r172.json) · [B 5](research/integration/special_research_round_r172.json).
 
 - **LM CORE R249:** [สยาม 1921–1922: การค้า จำนอง และกรรมสิทธิ์](research/LM-HIST-REL-R249.md) · [machine packet](research/datasets/LM-HIST-REL-R249.json).

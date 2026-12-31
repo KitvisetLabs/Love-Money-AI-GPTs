@@ -420,3 +420,5 @@ undefined
 - LM CORE R249: [Siam mortgage correspondence and title scope](LM-HIST-REL-R249.md). Research-owner: Kanutsanan Pongpanna.
 
 - R172: [independent A11/B5 and LMH PEACE R22 + ACCESS R16](integration/CROSS_PROJECT_INTEGRATION_R172.md). Research-owner: Kanutsanan Pongpanna.
+
+- R250: [1937 signed reciprocal property vs draft and payment](LM-HIST-REL-R250.md). Screened-only coverage audit R173 retains 74/25. Research-owner: Kanutsanan Pongpanna.

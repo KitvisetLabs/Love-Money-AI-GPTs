@@ -6250,6 +6250,24 @@ def verify_r249():
     assert all(v is None for v in m["limits"].values())
     print("R249 1922 mortgage inquiry vs actual title/registry and MFN historical scope")
 
+def verify_r250():
+    from datetime import date
+    from pathlib import Path
+    m=json.loads((Path(__file__).resolve().parent / "datasets/LM-HIST-REL-R250.json").read_text())["model"]
+    d=m["derived"]
+    a,b,c=map(date.fromisoformat,["1937-09-14","1937-11-06","1937-11-13"])
+    assert (b-a).days==d["sep14_to_nov6_days"]==53 and (c-b).days==d["nov6_to_nov13_days"]==7 and (c-a).days==d["sep14_to_nov13_days"]==60
+    def classify(row):
+        kind=row["kind"]
+        if kind!="immovable": return {"movable":"movable_local_law_national_treatment_scope","corporate":"status_not_title_or_branch_consent","payment":"payment_control_mfn_scope_not_property"}[kind]
+        if False in (row["us_link"],row["reciprocity"]): return "situs_rule_only_no_reciprocal_clause"
+        if None in (row["us_link"],row["reciprocity"]): return "hold_unknown_predicate"
+        return "conditional_nondiscrimination_scope_only"
+    assert len(m["cases"])==9 and all(classify(x)==x["expected"] for x in m["cases"])
+    assert sum(classify(x)=="conditional_nondiscrimination_scope_only" for x in m["cases"])==d["conditional_cases"]==2
+    assert all(m["signed"].values()) and all(m["draft"].values()) and all(v is None for v in m["limits"].values())
+    print("R250 treaty scope: 9 fictional predicate controls; no actual title or authority")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6498,3 +6516,4 @@ if __name__=="__main__":
     verify_r247()
     verify_r248()
     verify_r249()
+    verify_r250()

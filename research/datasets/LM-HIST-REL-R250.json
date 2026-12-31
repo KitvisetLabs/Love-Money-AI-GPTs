@@ -1,0 +1,194 @@
+{
+  "packet": "LM-HIST-REL-R250",
+  "task": "CORE:Love-Money-AI-GPTs / monetary history, trade, religion and political economy",
+  "input": "53cb5e25f4f796f1e094ef2f19a8a43de6c85cc8",
+  "access_date": "2026-12-31",
+  "sources": [
+    {
+      "id": "FRUS1937-980",
+      "creator": "US Secretary of State",
+      "date": "1937-09-14",
+      "url": "https://history.state.gov/historicaldocuments/frus1937v04/d980",
+      "locator": "pp828–829 and enclosures, Draft 1 and Draft 2; property counterproposal pending",
+      "rights": "Public government archival facts and paraphrase only; no scan/text republication",
+      "source_bytes_verified": false,
+      "access_scope": "direct web archival text, not certified original"
+    },
+    {
+      "id": "FRUS1937-1009",
+      "creator": "Edwin L. Neville, reporting Siamese counterproposals",
+      "date": "1937-11-06",
+      "url": "https://history.state.gov/historicaldocuments/frus1937v04/d1009",
+      "locator": "pp880–881, counterproposal 1 and 2",
+      "rights": "Public government archival facts and paraphrase only; no scan/text republication",
+      "source_bytes_verified": false,
+      "access_scope": "direct web archival text, not certified original"
+    },
+    {
+      "id": "Siam-US-1937-signed",
+      "creator": "United States and Siam",
+      "date": "1937-11-13",
+      "url": "https://tile.loc.gov/storage-services/service/ll/lltreaties/lltreaties-ustbv011/lltreaties-ustbv011.pdf#page=1036",
+      "locator": "printed pp1017–1018 Article 1; pp1019–1020 Article 3 and Article 5",
+      "rights": "Public government archival facts and paraphrase only; no scan/text republication",
+      "source_bytes_verified": false,
+      "access_scope": "direct web archival text, not certified original"
+    }
+  ],
+  "prior_packets": [
+    "LM-HIST-REL-R248",
+    "LM-HIST-REL-R249"
+  ],
+  "model": {
+    "signed": {
+      "local_situs_both_directions": true,
+      "movable_national_treatment_subject_local_law": true,
+      "US_state_territory_possession_reciprocity": true,
+      "conditional_third_country_treatment": true,
+      "corporate_juridical_status_distinct": true,
+      "branch_consent_distinct": true,
+      "international_payment_control_mfn_distinct": true
+    },
+    "draft": {
+      "sep14_unresolved": true,
+      "nov6_simple_acquisition_counterproposal": true,
+      "nov6_notes_proposed_not_signed": true,
+      "nov13_distinct_mission_notes_preserved": true
+    },
+    "cases": [
+      {
+        "id": "resident_reciprocal",
+        "kind": "immovable",
+        "us_link": true,
+        "reciprocity": true,
+        "expected": "conditional_nondiscrimination_scope_only"
+      },
+      {
+        "id": "organized_reciprocal",
+        "kind": "immovable",
+        "us_link": true,
+        "reciprocity": true,
+        "expected": "conditional_nondiscrimination_scope_only"
+      },
+      {
+        "id": "unknown_state_grant",
+        "kind": "immovable",
+        "us_link": true,
+        "reciprocity": null,
+        "expected": "hold_unknown_predicate"
+      },
+      {
+        "id": "no_state_grant",
+        "kind": "immovable",
+        "us_link": true,
+        "reciprocity": false,
+        "expected": "situs_rule_only_no_reciprocal_clause"
+      },
+      {
+        "id": "unknown_us_link",
+        "kind": "immovable",
+        "us_link": null,
+        "reciprocity": true,
+        "expected": "hold_unknown_predicate"
+      },
+      {
+        "id": "no_us_link",
+        "kind": "immovable",
+        "us_link": false,
+        "reciprocity": true,
+        "expected": "situs_rule_only_no_reciprocal_clause"
+      },
+      {
+        "id": "movable",
+        "kind": "movable",
+        "us_link": null,
+        "reciprocity": null,
+        "expected": "movable_local_law_national_treatment_scope"
+      },
+      {
+        "id": "recognized_corporation",
+        "kind": "corporate",
+        "us_link": true,
+        "reciprocity": true,
+        "expected": "status_not_title_or_branch_consent"
+      },
+      {
+        "id": "international_payment",
+        "kind": "payment",
+        "us_link": null,
+        "reciprocity": null,
+        "expected": "payment_control_mfn_scope_not_property"
+      }
+    ],
+    "derived": {
+      "sep14_to_nov6_days": 53,
+      "nov6_to_nov13_days": 7,
+      "sep14_to_nov13_days": 60,
+      "conditional_cases": 2
+    },
+    "limits": {
+      "actual_state_law": null,
+      "actual_title": null,
+      "actual_mortgage": null,
+      "actual_branch_consent": null,
+      "actual_payment_control": null,
+      "actual_current_law": null,
+      "actual_peace_effect": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Examine official primary historical Article 3 payment-control practice and actual bilateral exchange; do not infer current law."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Examine official primary historical Article 3 payment-control practice and actual bilateral exchange; do not infer current law."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Examine official primary historical Article 3 payment-control practice and actual bilateral exchange; do not infer current law."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Examine official primary historical Article 3 payment-control practice and actual bilateral exchange; do not infer current law."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Examine official primary historical Article 3 payment-control practice and actual bilateral exchange; do not infer current law."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Examine official primary historical Article 3 payment-control practice and actual bilateral exchange; do not infer current law."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Examine official primary historical Article 3 payment-control practice and actual bilateral exchange; do not infer current law."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Examine official primary historical Article 3 payment-control practice and actual bilateral exchange; do not infer current law."
+    }
+  ],
+  "limits": [
+    "Draft and counterproposal are not enacted terms; signed Article 1 does not establish title or collateral perfection.",
+    "Conditional reciprocal third-country nondiscrimination is not unconditional national treatment; movable property separately uses national treatment subject to local law.",
+    "Corporate status, branch permission, international payment treatment and immovable rights are separate. No current legal advice or causal peace result."
+  ]
+}
