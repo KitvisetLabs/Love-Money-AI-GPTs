@@ -4987,7 +4987,7 @@ def verify_r198():
             except (HTTPError, URLError, TimeoutError):
                 if i == 3: raise
                 sleep(2**i)
-        assert hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\\x00" + raw).hexdigest() == s["blob"]
+        assert hashlib.sha1(b"blob " + str(len(raw)).encode() + bytes([0]) + raw).hexdigest() == s["blob"]
         txt = raw.decode("utf-8"); a = next(x for x in p["source_anchors"] if x["source"] == s["id"])
         assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and all(t in txt for t in a["tokens"])
         assert all(txt.count(t) == n for t, n in a["counts"].items())

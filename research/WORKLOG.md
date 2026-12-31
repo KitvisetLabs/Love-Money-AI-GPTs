@@ -216,3 +216,5 @@ undefined
 - [R197 filing procedure and deposited contract](LM-HIST-REL-R197.md): UPZ150 conditional interest; pp596/603 actual registry procedure and deposit of contract not cash.
 
 - [R198 sacred-site administrative receipts](LM-HIST-REL-R198.md): source-scoped 490 naïve vs conditional 210, no independent settlement or title.
+
+- R198 CI 52918976143 failed at Git blob header hash: generated verifier encoded a literal backslash sequence instead of NUL separator. Corrected to bytes([0]) without altering source pins or lowering any assertion; rerun pending.

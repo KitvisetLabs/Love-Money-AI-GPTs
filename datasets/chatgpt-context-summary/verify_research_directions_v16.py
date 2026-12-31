@@ -5,7 +5,7 @@ m=json.loads((p/'research_directions_v16_manifest.json').read_text(encoding='utf
 r=[]
 for item in m['previous']:
     b=(p/item['path']).read_bytes()
-    assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\x00'+b).hexdigest()==item['blob']
+    assert hashlib.sha1(b'blob '+str(len(b)).encode()+bytes([0])+b).hexdigest()==item['blob']
     rows=[json.loads(s) for s in b.decode('utf-8').splitlines() if s]
     assert len(rows)==item['records']
     r.append(rows)
