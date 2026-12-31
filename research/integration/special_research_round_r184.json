@@ -1,0 +1,117 @@
+{
+  "round": "R184",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R184:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "9c956590db5079b96c67ee44c6ce25f8e7fcae90",
+          "path": "benchmarks/results/scm-gate002-group-count-ancestry-scope-2026-12-31.json",
+          "blob": "a231c461df06cb3e0091cea456e72d5658a66658"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "9c956590db5079b96c67ee44c6ce25f8e7fcae90",
+          "path": "docs/SCM_GATE002_GROUP_COUNT_ANCESTRY_SCOPE_2026-12-31.md",
+          "blob": "a42fe849dd9df03f01a35f9d281c413d218a8538"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "655d78b06d0aaf4aa1a15373510b95d54c1de011",
+          "path": "research_tracks/QGR-008_G_PHASE94_SCM2_TOY_COMPOSITION_CHAIN_SCOPE_2026-12-31.md",
+          "blob": "abf19c07e8d764f1d298e5440f36dab5d806f1dd"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "655d78b06d0aaf4aa1a15373510b95d54c1de011",
+          "path": "research_tracks/QGR-008_G_PHASE94_SCM2_TOY_COMPOSITION_CHAIN_SCOPE_2026-12-31.json",
+          "blob": "ec28fc7c3852c7ceb63dcda45e0ada8ef2826048"
+        }
+      ],
+      "delta": "864 focused synthetic64 accepted800 held incl64 ancestry-scope and64 expected ancestry, 96 exact margins; R1801056/R1701088 preserved; QGR toy stage chain2/7 exact, co-shift terminal alone fails.",
+      "next": "Independent scope and expected chain next.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R184:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "bfe6c7f55d656dee6e5d7d470513edf595894d45",
+          "path": "docs/aw_g03hu_bashir_rice_irrigation_rain_drainage_balance.json",
+          "blob": "a4e5259f2cb09e2407f7aefba1ac0006be13a912"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "bfe6c7f55d656dee6e5d7d470513edf595894d45",
+          "path": "docs/aw_g03hv_teissier_pangola_cut_fertilizer_scope.json",
+          "blob": "002e5afa17f6edf3ecf764c920343c2a2947a632"
+        }
+      ],
+      "delta": "Bashir I1 vs I2 irrigation reduction1806/2022mm=69.195/70.947%, rain-inclusive58.517/61.82%, balance exact, no equal yield. Teissier1700kg/ha/yr in six applications conditional283.333 vs6-week cuts8.667, not water demand.",
+      "next": "Matched field service/cost.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R184:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "0cb8c4244458851b989253acce99df740c113a6f",
+          "path": "research/operations/PG_R184_AIR_N_RHIZOSPHERE_TRACER_PARTITION_2027-01-01.md",
+          "blob": "9b58529d529f950a804db384a02b153fb3573c00"
+        }
+      ],
+      "delta": "Yoshida/Yoneyama atmospheric isotope first experiment whole plant261/1366µg19.1069%, ears57/1366=4.1728%, soil1105/1366=80.8931%; not field or device; R176 held.",
+      "next": "Original source and other experiment partition.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R184:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "0cb8c4244458851b989253acce99df740c113a6f",
+          "path": "research/operations/PG_R184_FUEL_NARO_UNIT_CORROBORATION_2027-01-01.md",
+          "blob": "7d728149b77b95010dc8eb83a4ade3046ed36777"
+        }
+      ],
+      "delta": "NARO same Roy lineage confirms anomalous1106.34–1144.94kg/L printed; distinct other study upper1.6kg/L ratio691.46–715.59 not matched, no unit correction/finished fuel.",
+      "next": "Original functional unit and emissions boundary; high-level only.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R184:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "0cb8c4244458851b989253acce99df740c113a6f",
+          "path": "research/operations/PG_R184_FOOD_FONIO_MASS_CLOSURE_SCOPE_2027-01-01.md",
+          "blob": "b01ef2adf3bc5ad58e95261712d066a4bbd5cc76"
+        }
+      ],
+      "delta": "Babarinde2020 D.iburua grain sum95.62%, residual4.38, conditional CHO78.48 vs printed74.10, basis uncertain, R168/Kenya held.",
+      "next": "Full table basis and independent starch/species/part safety evidence.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}
