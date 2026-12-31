@@ -1,0 +1,236 @@
+{
+  "packet": "LM-HIST-REL-R267",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "CORE Love Money / original amendment historical floor, grant floor and target revision scope",
+  "input": "d32f924c2cde0084716d56a4c3dcb3aea12a502c",
+  "access_date": "2026-12-31",
+  "local_date_ict": "2027-01-01",
+  "sources": [
+    {
+      "id": "GAZETTE2549",
+      "creator": "Royal Thai Government Gazette via Parliament official report appendix",
+      "url": "https://edoc.parliament.go.th/getfile.aspx?download=1&file=%E0%B8%9B%E0%B8%81%E0%B8%84%E0%B8%A3%E0%B8%AD%E0%B8%87%E0%B8%97%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%96%E0%B8%B4%E0%B9%88%E0%B8%99.pdf&id=655542#page=44",
+      "locator": "Vol124 issue2A pp1–3/PDF43–45 visually verified; original standalone inaccessible",
+      "rights": "Historical law facts and paraphrase only",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "DCP",
+      "creator": "Department of Cultural Promotion official compilation",
+      "url": "https://www.dcp.go.th/s/cust-001-dcp/documents/file/513#page=26",
+      "locator": "PDF25–27 extraction only; erroneous 30,2554 vs visual 35,2549",
+      "rights": "Factual differences only",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "FPO2552",
+      "creator": "Fiscal Policy Office",
+      "url": "https://www.fpo.go.th/main/getattachment/Economic-report/%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B8%A7%E0%B8%B0%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%97%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%96%E0%B8%B4%E0%B9%88%E0%B8%99/9290/local3.pdf.aspx#page=3",
+      "locator": "FY2552 Q4 p3 visually verified; p4 extracted; OCR floor35 instead of visual25",
+      "rights": "Factual values only",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "FPO2566",
+      "creator": "Fiscal Policy Office, Ministry of Finance",
+      "url": "https://www.fpo.go.th/main/getattachment/Economic-report/Fiscal-Situation-Report/17893/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B9%8C%E0%B8%94%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B8%87-%E0%B8%9B%E0%B8%B5%E0%B8%87%E0%B8%9A%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%B2%E0%B8%93-2566-%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88-5-%E0%B8%81%E0%B8%B8%E0%B8%A1%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%B1%E0%B8%99%E0%B8%98%E0%B9%8C-2566.pdf.aspx#page=141",
+      "locator": "February2566 printed139–140/PDF141–142 visually verified; target tables",
+      "rights": "Historical factual values only",
+      "source_bytes_verified": false
+    }
+  ],
+  "statute": {
+    "version": "BE2549 amendment §3 substitutes original §30(4)",
+    "signed": "2006-12-29",
+    "published": "2007-01-08",
+    "effective": "2007-01-09",
+    "floor_pct": 25,
+    "floor_from_be": 2550,
+    "goal_pct": 35,
+    "goal_deadline": null,
+    "denominator": "net governmental revenue",
+    "grant_baseline_be": 2549,
+    "transfer_increment_after_be": 2549,
+    "visual_confirmed": true,
+    "ocr_errors": {
+      "dcp_goal": 30,
+      "dcp_grant_year": 2554,
+      "parliament_date_extracted": 28,
+      "fpo2552_floor": 35
+    },
+    "actual_compliance": null
+  },
+  "table": {
+    "unit": "million THB",
+    "scope": "FPO target amount not actual cash receipt; FY2549 grant target 126013 comparator not proven actual grant baseline",
+    "columns": [
+      "BE",
+      "local_total",
+      "own",
+      "central_collected_shared",
+      "plan_VAT",
+      "grant",
+      "net_government",
+      "printed_pct"
+    ],
+    "rows": [
+      [
+        2550,
+        357424,
+        32021,
+        120729,
+        65300,
+        139374,
+        1420000,
+        25.17
+      ],
+      [
+        2551,
+        376740,
+        35224,
+        128676,
+        65000,
+        147840,
+        1495000,
+        25.2
+      ],
+      [
+        2552,
+        414382,
+        38746,
+        140679,
+        71900,
+        163057,
+        1604640,
+        25.82
+      ],
+      [
+        2553,
+        340995,
+        29110,
+        126590,
+        45400,
+        139895,
+        1350000,
+        25.26
+      ]
+    ],
+    "grant_baseline_target": 126013,
+    "derived": [
+      {
+        "year": 2550,
+        "component_residual": 0,
+        "net_ratio": 25.17070422535211,
+        "above_25_amount": 2424,
+        "below_35_aim_amount": 139575.99999999994,
+        "above_baseline_target_grant": 13361
+      },
+      {
+        "year": 2551,
+        "component_residual": 0,
+        "net_ratio": 25.2,
+        "above_25_amount": 2990,
+        "below_35_aim_amount": 146509.99999999994,
+        "above_baseline_target_grant": 21827
+      },
+      {
+        "year": 2552,
+        "component_residual": 0,
+        "net_ratio": 25.82398544221757,
+        "above_25_amount": 13222,
+        "below_35_aim_amount": 147242,
+        "above_baseline_target_grant": 37044
+      },
+      {
+        "year": 2553,
+        "component_residual": 0,
+        "net_ratio": 25.25888888888889,
+        "above_25_amount": 3495,
+        "below_35_aim_amount": 131504.99999999994,
+        "above_baseline_target_grant": 13882
+      }
+    ],
+    "fpo2552_forecast_2553": {
+      "total": 337800,
+      "own": 29110.41,
+      "shared": 126589.59,
+      "grant": 136700,
+      "printed_pct": 25.02,
+      "prior_grant": 163057,
+      "derived": {
+        "unlisted_residual": 45400,
+        "late_grant_change": 3195,
+        "late_total_change": 3195,
+        "conditional_ratio_same_denominator": 25.022222222222222,
+        "conditional_pct_point_delta": 0.23666666666666666,
+        "forecast_grant_drop": 26357,
+        "forecast_grant_drop_pct": 16.164286108538732
+      }
+    },
+    "limits": {
+      "actual_cash_receipts": null,
+      "actual_budget_baseline": null,
+      "actual_compliance": null,
+      "actual_causal_effect": null,
+      "actual_peace_effect": null,
+      "current_law": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Find historical actual receipts/expenses separate from budget allocations; compare FY2552 amended budget original vs revised net estimate and exact grant amount; do not claim legal compliance.",
+      "next": "Find historical actual receipts/expenses separate from budget allocations; compare FY2552 amended budget original vs revised net estimate and exact grant amount; do not claim legal compliance."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Find historical actual receipts/expenses separate from budget allocations; compare FY2552 amended budget original vs revised net estimate and exact grant amount; do not claim legal compliance.",
+      "next": "Find historical actual receipts/expenses separate from budget allocations; compare FY2552 amended budget original vs revised net estimate and exact grant amount; do not claim legal compliance."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Find historical actual receipts/expenses separate from budget allocations; compare FY2552 amended budget original vs revised net estimate and exact grant amount; do not claim legal compliance.",
+      "next": "Find historical actual receipts/expenses separate from budget allocations; compare FY2552 amended budget original vs revised net estimate and exact grant amount; do not claim legal compliance."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Find historical actual receipts/expenses separate from budget allocations; compare FY2552 amended budget original vs revised net estimate and exact grant amount; do not claim legal compliance.",
+      "next": "Find historical actual receipts/expenses separate from budget allocations; compare FY2552 amended budget original vs revised net estimate and exact grant amount; do not claim legal compliance."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Find historical actual receipts/expenses separate from budget allocations; compare FY2552 amended budget original vs revised net estimate and exact grant amount; do not claim legal compliance.",
+      "next": "Find historical actual receipts/expenses separate from budget allocations; compare FY2552 amended budget original vs revised net estimate and exact grant amount; do not claim legal compliance."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Find historical actual receipts/expenses separate from budget allocations; compare FY2552 amended budget original vs revised net estimate and exact grant amount; do not claim legal compliance.",
+      "next": "Find historical actual receipts/expenses separate from budget allocations; compare FY2552 amended budget original vs revised net estimate and exact grant amount; do not claim legal compliance."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Find historical actual receipts/expenses separate from budget allocations; compare FY2552 amended budget original vs revised net estimate and exact grant amount; do not claim legal compliance.",
+      "next": "Find historical actual receipts/expenses separate from budget allocations; compare FY2552 amended budget original vs revised net estimate and exact grant amount; do not claim legal compliance."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Find historical actual receipts/expenses separate from budget allocations; compare FY2552 amended budget original vs revised net estimate and exact grant amount; do not claim legal compliance.",
+      "next": "Find historical actual receipts/expenses separate from budget allocations; compare FY2552 amended budget original vs revised net estimate and exact grant amount; do not claim legal compliance."
+    }
+  ],
+  "limits": [
+    "DCP/FPO extracted target/date errors are OCR/readout differences, not alternate statutory rules.",
+    "Mandated floor 25 and aspirational goal35 have different status; grant comparison to budget target is conditional.",
+    "FY2553 Q4 forecast three named components leave 45,400, matching later labeled target VAT but not separately identified by forecast; scope inference only.",
+    "No current legal interpretation or real financial/peace claim."
+  ],
+  "next": "Find historical actual receipts/expenses separate from budget allocations; compare FY2552 amended budget original vs revised net estimate and exact grant amount; do not claim legal compliance."
+}

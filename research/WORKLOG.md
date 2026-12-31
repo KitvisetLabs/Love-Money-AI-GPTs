@@ -488,3 +488,5 @@ undefined
 - LM CORE R266: [historical decentralization targets and denominator](LM-HIST-REL-R266.md). Research-owner: Kanutsanan Pongpanna.
 
 - R189: [independent A11/B5 and LMH PEACE R39 + ACCESS R33](integration/CROSS_PROJECT_INTEGRATION_R189.md). Research-owner: Kanutsanan Pongpanna.
+
+- LM CORE R267: [historical amendment visual floor and budget targets](LM-HIST-REL-R267.md). Research-owner: Kanutsanan Pongpanna.
