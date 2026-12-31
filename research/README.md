@@ -476,3 +476,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 - [R196 temple registration endorsement scope](LM-HIST-REL-R196.md): seven Greek endorsements/four group keys; no actual transaction count or receipt.
 
 - [R197 filing procedure and deposited contract](LM-HIST-REL-R197.md): UPZ150 conditional interest; pp596/603 actual registry procedure and deposit of contract not cash.
+
+[R198 Sacred-site revenue, date groups vs annotations](LM-HIST-REL-R198.md) · [structured register](datasets/LM-HIST-REL-R198.json): 7 mentions of 70, 3 dated groups conditionally 210; independent cash events and title unknown.

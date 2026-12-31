@@ -1,0 +1,200 @@
+{
+  "packet": "LM-HIST-REL-R198",
+  "input": "b5a34ef24c09a5c7ead4e2eb9e88e8139dcf7d5e",
+  "sources": [
+    {
+      "id": "collector",
+      "tm": 3554,
+      "creator": "DDbDP contributors; UPZ 2 153 (1935), earlier editions as listed",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3554.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3554.xml",
+      "blob": "0bbebdcb54b551f759ce863c3b085cb96f31838a",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3554"
+    },
+    {
+      "id": "bank",
+      "tm": 3555,
+      "creator": "DDbDP contributors; UPZ 2 154 (1935), earlier editions as listed",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3555.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3555.xml",
+      "blob": "e1362445896d85e297d22328b63d8c4bdf20d8f2",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3555"
+    },
+    {
+      "id": "transfer",
+      "tm": 3556,
+      "creator": "DDbDP contributors; UPZ 2 155 (1935), earlier editions as listed",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3556.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3556.xml",
+      "blob": "d08a80001989a2fe20ba340b298a9909bca75edc",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3556"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "collector",
+      "tokens": [
+        "<num value=\"30\">λ</num> Τῦβι <num value=\"26\">κϛ</num>",
+        "ἰβιοταφείου καὶ τῆς προφη",
+        "τοῦ ἡμίσους <num value=\"1/2\"/>",
+        "<desc>Demotic</desc>"
+      ],
+      "counts": {
+        "<num value=\"70\"": 2,
+        "<num value=\"1/2\"": 4,
+        "<num value=\"210\"": 0
+      }
+    },
+    {
+      "source": "bank",
+      "tokens": [
+        "<num value=\"31\">λα</num> Παχὼνς <num value=\"15\">ιε</num>",
+        "Διὸς πόλει τῆι μεγάληι τράπεζαν",
+        "πέπτωκεν Θέωνι",
+        "Ἀπολλωνίου",
+        "<desc>Demotic</desc>"
+      ],
+      "counts": {
+        "<num value=\"70\"": 3,
+        "<num value=\"1/2\"": 1,
+        "<num value=\"210\"": 0
+      }
+    },
+    {
+      "source": "transfer",
+      "tokens": [
+        "<num value=\"31\">λα</num> Ἐπεὶφ <num value=\"18\">",
+        "εἰς ἀναπλήρωσιν",
+        "<num value=\"210\">",
+        "<add place=\"above\">Εὐδήμωι</add>",
+        "<desc>Demotic</desc>"
+      ],
+      "counts": {
+        "<num value=\"70\"": 2,
+        "<num value=\"1/2\"": 2,
+        "<num value=\"210\"": 1
+      }
+    }
+  ],
+  "rows": [
+    {
+      "source": "collector",
+      "id": "UPZ 2 153",
+      "scope": "collector",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "bank",
+      "id": "UPZ 2 154",
+      "scope": "bank",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "transfer",
+      "id": "UPZ 2 155",
+      "scope": "transfer",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "source_date_groups": [
+      {
+        "source": "collector",
+        "year": 30,
+        "month": "Tybi",
+        "day": 26,
+        "printedAmount": 70,
+        "numericMentions": 2,
+        "role": "same-day collector deposit entries, repeated"
+      },
+      {
+        "source": "bank",
+        "year": 31,
+        "month": "Pachons",
+        "day": 15,
+        "printedAmount": 70,
+        "numericMentions": 3,
+        "role": "bank instruction and collector/official annotations"
+      },
+      {
+        "source": "transfer",
+        "year": 31,
+        "month": "Epeiph",
+        "day": 18,
+        "printedAmount": 70,
+        "numericMentions": 2,
+        "role": "cession/completion term with same-date verso receipt note"
+      }
+    ],
+    "mention_count": 7,
+    "naive_mention_total": 490,
+    "conditional_date_group_total": 210,
+    "printed_completion_reference": 210,
+    "conditional_residual": 0,
+    "actual_unique_cash_events": null,
+    "actual_total_paid": null,
+    "actual_land_title": null,
+    "actual_underlying_demotic": null,
+    "role_ambiguity": "date-group total matches completion reference conditionally; correspondence not independent proof of cash settlement, ownership or exact number of transactions"
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare explicit next royal revenue records and Demotic counterpart if accessible; distinguish annotated amount from unique cash event; preserve product/land rights unknown."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Compare explicit next royal revenue records and Demotic counterpart if accessible; distinguish annotated amount from unique cash event; preserve product/land rights unknown."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Compare explicit next royal revenue records and Demotic counterpart if accessible; distinguish annotated amount from unique cash event; preserve product/land rights unknown."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Compare explicit next royal revenue records and Demotic counterpart if accessible; distinguish annotated amount from unique cash event; preserve product/land rights unknown."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Compare explicit next royal revenue records and Demotic counterpart if accessible; distinguish annotated amount from unique cash event; preserve product/land rights unknown."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Compare explicit next royal revenue records and Demotic counterpart if accessible; distinguish annotated amount from unique cash event; preserve product/land rights unknown."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Compare explicit next royal revenue records and Demotic counterpart if accessible; distinguish annotated amount from unique cash event; preserve product/land rights unknown."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Compare explicit next royal revenue records and Demotic counterpart if accessible; distinguish annotated amount from unique cash event; preserve product/land rights unknown."
+    }
+  ],
+  "limits": [
+    "Documentary dated amount and repeated annotations are not independently verified settlements. Half shares have distinct referents; do not add or multiply into a new entitlement.",
+    "No modern financial authority, spiritual efficacy or extrapolated price."
+  ]
+}

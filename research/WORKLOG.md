@@ -214,3 +214,5 @@ undefined
 - [R196 temple registration endorsement scope](LM-HIST-REL-R196.md): seven Greek endorsements/four group keys; no actual transaction count or receipt.
 
 - [R197 filing procedure and deposited contract](LM-HIST-REL-R197.md): UPZ150 conditional interest; pp596/603 actual registry procedure and deposit of contract not cash.
+
+- [R198 sacred-site administrative receipts](LM-HIST-REL-R198.md): source-scoped 490 naïve vs conditional 210, no independent settlement or title.

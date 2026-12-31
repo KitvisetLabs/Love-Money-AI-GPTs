@@ -4972,6 +4972,35 @@ def verify_r197():
     assert len(p["lane_status"])==8 and all(r["actual_independent_settlement"] is None for r in p["rows"])
     print("R197: conditional fragment arithmetic, distinct filing dates and actual contract deposit not cash receipt")
 
+
+def verify_r198():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError, URLError
+    from time import sleep
+    import hashlib
+    p = json.loads((DATA / "LM-HIST-REL-R198.json").read_text(encoding="utf-8")); m = p["model"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"], timeout=20) as response: raw = response.read()
+                break
+            except (HTTPError, URLError, TimeoutError):
+                if i == 3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\\x00" + raw).hexdigest() == s["blob"]
+        txt = raw.decode("utf-8"); a = next(x for x in p["source_anchors"] if x["source"] == s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and all(t in txt for t in a["tokens"])
+        assert all(txt.count(t) == n for t, n in a["counts"].items())
+    g=m["source_date_groups"]
+    assert len({(x["year"],x["month"],x["day"]) for x in g}) == 3
+    assert sum(x["numericMentions"] for x in g) == m["mention_count"] == 7
+    assert sum(x["printedAmount"]*x["numericMentions"] for x in g) == m["naive_mention_total"] == 490
+    assert sum(x["printedAmount"] for x in g) == m["conditional_date_group_total"] == m["printed_completion_reference"] == 210
+    assert m["printed_completion_reference"]-m["conditional_date_group_total"] == m["conditional_residual"] == 0
+    assert all(m[k] is None for k in ("actual_unique_cash_events","actual_total_paid","actual_land_title","actual_underlying_demotic"))
+    assert len(p["lane_status"]) == 8 and all(r["actual_independent_settlement"] is None for r in p["rows"])
+    print("R198: seven mentions vs three dated groups; equal conditional reference, cash uniqueness and title unknown")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -5168,3 +5197,4 @@ if __name__=="__main__":
     verify_r195()
     verify_r196()
     verify_r197()
+    verify_r198()
