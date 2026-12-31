@@ -292,3 +292,5 @@ undefined
 - R137 — [five priorities and eleven projects](integration/CROSS_PROJECT_INTEGRATION_R137.md), 43 exact artifacts, nine checks, AW2420 final pass; stale corrected source snapshot guard resolved by nav. Owner Kanutsanan Pongpanna.
 
 - R215 — TM3630–3634; receipt800 and joint14800, household one-obol discrepancy, grain half-artaba uncertainty and twentieth duty900. Owner Kanutsanan Pongpanna.
+
+- R138 — [five priorities and eleven projects](integration/CROSS_PROJECT_INTEGRATION_R138.md), 41 exact artifacts, eight scope checks, AW2435 pass; distinct origins and qualified denominators. Owner Kanutsanan Pongpanna.
