@@ -1,0 +1,12 @@
+# R200 — historical expense accumulation, erasure and return of a receipt
+
+Research owner Kanutsanan Pongpanna. Historical fiscal/social documentary arithmetic, not current financial advice.
+
+- [DDbDP contributors; UPZ 2 158 a (1935), earlier/later editions listed](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3559.xml), exact blob `860f9e9376efb6158b4f57eb936c0e301bd1dcfe`, [metadata](https://papyri.info/current/3559), DDbDP TEI CC BY 3.0, original analysis, accessed 2026-12-31.
+- [DDbDP contributors; UPZ 2 159 (1935), earlier/later editions listed](https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3560.xml), exact blob `04067ba862250ebdf94ffcbd98143741b4c4b104`, [metadata](https://papyri.info/current/3560), DDbDP TEI CC BY 3.0, original analysis, accessed 2026-12-31.
+
+UPZ2 158a recto ll7–86: use quarter-obols and conditional 6 obols/drachma (24 quarter-obols). Epeiph30 visible bread 3/4, food 1 1/2, wood 3/4 obols sum3, printed3; adjacent illegible-label 2 1/2 amount at l10 would produce 5 1/2 if additive, scope unknown. Mesore1–3 scoped day sums3 3/4,6,3 3/4 obols; accumulating from printed Epeiph subtotal yields 1dr3/4, 2dr3/4, 2dr4 1/2. Exclude erased bread (l29); adding it falsely inflates Mesore3 to4 3/4. Day4 visible total9 obols, separate two drachmas (ll40–42), cumulative6dr1 1/2. Day5 visible amounts total4 1/2 (l50). One conditional 10dr group linked to separate Sosibios annotation (ll51–53) plus this amount gives cumulative17dr, whereas adjacent 10dr4 1/4 vs calculated10dr4 1/2 has 1/4 obol residual; repeated ten is not independently 20. No invented missing item or settlement.
+
+Day6 ordinary subtotal8 1/2 obols, extra 7, totals15 1/2; cumulative19dr3 1/2 matches supplied reading (ll67), not independently verified. Days7,8,9 daily2 3/4,4 3/4,4 1/4, cumulative20dr1/4,20dr5,21dr3 1/4. Nine scoped daily checks and nine carried balances with source ambiguities; no current cost extrapolation.
+
+UPZ2 159 recto ll1–17 Timoxenos to Moschion: instruction to protect bearer from unfairness and return document/token for five drachmas (ll14–16). Distinguish requested document return from payment of five drachmas or completion; no demonstrated link to UPZ158a. Method LM028 event equations; Abhidhamma-informed separation of state, conditions and observed act; no supernatural causal claim. Repeat `python research/verify_research_register.py`; eight lanes. Next independent historical receipt or linked settlement and source-specific subtotal scope.

@@ -226,3 +226,5 @@ undefined
 
 ## 2026-12-31 ICT — R122
 - [Five required evidence deltas and all 11 repos](integration/CROSS_PROJECT_INTEGRATION_R122.md): 42 exact pins including concurrent SCM contribution; 364 models, 66 screened records, 2191 AW host checks; source CI and corrections recorded, pending checks retained.
+
+- [R200 expense accumulation](LM-HIST-REL-R200.md): 517 quarter-obols conditional cumulative; scope corrections and receipt return separated.

@@ -5033,6 +5033,37 @@ def verify_r199():
     assert all(w[k] is None for k in ("actual_future_completion","actual_labor_or_payment","naubia_to_m3")) and len(p["lane_status"])==8
     print("R199: public works conditional arithmetic and future work scope; fee/full payment unknown")
 
+
+def verify_r200():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    p=json.loads((DATA / "LM-HIST-REL-R200.json").read_text(encoding="utf-8")); m=p["model"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+bytes([0])+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); a=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and all(t in txt for t in a["tokens"])
+    h=m["household"]; cum=h["day0PrintedSubtotal"]
+    assert sum(h["day0Visible"])==cum==12 and cum+h["day0AmbiguousAdjacent"]==22
+    for row in h["day1to9"]:
+        assert sum(row["items"])==row["daily"]
+        cum+=row["daily"]+row.get("additional",0)+row.get("additionalCandidate",0)
+        assert cum==row["printedCumulative"]
+        if row["day"]==3: assert row["daily"]+row["erasedBread"]==19
+        if row["day"]==5: assert row["additionalCandidate"]+row["daily"]==row["conditionalCombinedGroup"] and row["conditionalCombinedGroup"]-row["printedAdjacentGroup"]==1
+    assert cum==517 and h["actualIndependentPayment"] is None and h["overallSettlement"] is None
+    a=m["receiptReturn"]; assert a["documentValueDrachmas"]==5 and a["requestedReturnOfDocument"] and a["actualReturnedDocument"] is None and a["actualPayment"] is None
+    assert len(p["lane_status"])==8
+    print("R200: conditional expense accumulation, unresolved residual, receipt return not money payment")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -5231,3 +5262,4 @@ if __name__=="__main__":
     verify_r197()
     verify_r198()
     verify_r199()
+    verify_r200()

@@ -480,3 +480,5 @@ Latest [LM-ABHIDHAMMA-R04](LM-ABHIDHAMMA-R04.md) · [register](datasets/LM-ABHID
 [R198 Sacred-site revenue, date groups vs annotations](LM-HIST-REL-R198.md) · [structured register](datasets/LM-HIST-REL-R198.json): 7 mentions of 70, 3 dated groups conditionally 210; independent cash events and title unknown.
 
 [R199 Public works account and silver receipt](LM-HIST-REL-R199.md) · [register](datasets/LM-HIST-REL-R199.json): matched sums, 1 count residual, future work not completion.
+
+[R200 Expense account and receipt return](LM-HIST-REL-R200.md) · [register](datasets/LM-HIST-REL-R200.json): nine scoped daily amounts, erased entry and 1/4 obol unresolved residual, document return not payment.
