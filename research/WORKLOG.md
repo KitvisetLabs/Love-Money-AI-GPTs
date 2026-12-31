@@ -478,3 +478,5 @@ undefined
 - R186: [independent A11/B5 and LMH PEACE R36 + ACCESS R30](integration/CROSS_PROJECT_INTEGRATION_R186.md). Research-owner: Kanutsanan Pongpanna.
 
 - LM CORE R264: [FPO revenue and refund partial reconciliation](LM-HIST-REL-R264.md), exact historical source. Research-owner: Kanutsanan Pongpanna.
+
+- R187: [independent A11/B5 and LMH PEACE R37 + ACCESS R31](integration/CROSS_PROJECT_INTEGRATION_R187.md). Research-owner: Kanutsanan Pongpanna.

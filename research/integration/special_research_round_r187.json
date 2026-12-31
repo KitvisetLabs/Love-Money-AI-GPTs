@@ -1,0 +1,117 @@
+{
+  "round": "R187",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R187:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "16b4931af13a2ef83e7df1461812c817ec82c812",
+          "path": "benchmarks/results/scm-gate002-group-count-chain-lineage-2026-12-31.json",
+          "blob": "346ce4894e0eb19275cad2a7b222346d4414187b"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "16b4931af13a2ef83e7df1461812c817ec82c812",
+          "path": "docs/SCM_GATE002_GROUP_COUNT_CHAIN_LINEAGE_2026-12-31.md",
+          "blob": "a018983bbbbb36ebfdd2d48e14f89fdd30c343b6"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "5866bad1659087980b2ed39148038f18581fd578",
+          "path": "research_tracks/QGR-008_G_PHASE97_SCM2_TOY_STAGE_LOCAL_BINDING_2026-12-31.md",
+          "blob": "b9287e74dbb72cb4c1e88d0dae48fde53439dc93"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "5866bad1659087980b2ed39148038f18581fd578",
+          "path": "research_tracks/QGR-008_G_PHASE97_SCM2_TOY_STAGE_LOCAL_BINDING_2026-12-31.json",
+          "blob": "197013ae5921ce059c89ea42e4152a3f752828fa"
+        }
+      ],
+      "delta": "1056 focused controls64 accepted992 held incl64 chain-lineage64 chain-scope; exact96 margins, distinct from broader R1801056 and R1701088 historical. QGR local stage binding2/7, wrong adjacent chain held; no sensing.",
+      "next": "Next independently chained revision scope.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R187:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "7f752239daeb0fb9731daff50bc664bad2244734",
+          "path": "docs/aw_g03ia_islam_boro_matched_grain_water_control.json",
+          "blob": "dfb732661e466e3d9c8e5d8c61205cd3829fd43d"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "7f752239daeb0fb9731daff50bc664bad2244734",
+          "path": "docs/aw_g03ib_antonio_medina_pangola_main_effect_unit_residual.json",
+          "blob": "a99a2e43b6f7f6390250a8cb8fd9d56e359517c0"
+        }
+      ],
+      "delta": "Islam water savings38.64/46.12% per area, equal-grain conditional ratios.66065/.69727 reverse rank. Antonio-Medina DM5693.3kg/ha=5.6933 vs printed5.6; main effects+23.15% and N208vs300+18%, not interaction or irrigation.",
+      "next": "Matched qualified service and reported denominator.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R187:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "bb2ce47a8cca9729f14f61934bc3ac3894787fcc",
+          "path": "research/operations/PG_R187_AIR_N_STAGE_POOLING_SCOPE_2027-01-01.md",
+          "blob": "82d0c24675f28fb6054083f39d8903022188f0f0"
+        }
+      ],
+      "delta": "Yoshida reproduced75-day342/1514=22.5892%,103-day451/2273=19.8416%, absolute ratio1.3187 share−2.74755pp distinct pots. Okamoto2025 direct isotope compartment rank per dry mass not whole plant; original table held.",
+      "next": "Original verified table/IDs and tracer scope.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R187:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "bb2ce47a8cca9729f14f61934bc3ac3894787fcc",
+          "path": "research/operations/PG_R187_FUEL_PAIRED_RELATIVE_EMISSIONS_SCOPE_2027-01-01.md",
+          "blob": "78faf611524c7f990d9e563da8b1813ec24a1403"
+        }
+      ],
+      "delta": "Orikasa2015 paired modeled relative CO2 reductions59/42/−3.5%→remaining .41/.58/1.035; cost ratios134/102,151/102, not actual kgCO2/L. Roy kg/L and Boro share holds.",
+      "next": "Original Fig6 paired quantities and functional unit, high-level only.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R187:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "bb2ce47a8cca9729f14f61934bc3ac3894787fcc",
+          "path": "research/operations/PG_R187_FOOD_NATIVE_LEAF_STARCH_RATE_SCOPE_2027-01-01.md",
+          "blob": "c11309897b51b63e2aacc7e0762a8c9d4101b014"
+        }
+      ],
+      "delta": "Britz1985 native Pangola leaf physiology and Carter1973 seven enzyme bands, synthetic normalized1→.5 full response half response .75 not .25; neither starch mass nor whole tissue. Kenya and R168 held.",
+      "next": "Native starch mass across authenticated fresh/dry leaf and stem; no consumption.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}
