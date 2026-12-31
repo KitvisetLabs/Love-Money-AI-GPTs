@@ -1,0 +1,104 @@
+{
+  "id": "OWNER-FIVE-LANES-EVERY-CYCLE-20261231",
+  "owner": "Kanutsanan Pongpanna",
+  "date": "2026-12-31 ICT",
+  "priority": "mandatory substantive delta in every research cycle, morning report individually",
+  "preserve_all_other_research": true,
+  "lanes": [
+    {
+      "id": "SCM",
+      "scope": "SCM-1 detector; SCM-2 camera; SCM-3 proposed communication; Abhidhamma and Lokathibodi as philosophical foundations, mathematics for falsifiable hypotheses and controls",
+      "repo": "UQPU-GPU-Replacement-Research",
+      "crosswalk": [
+        "Quantum-Gravity-Research",
+        "Lokathibodi-Scriptural-Research",
+        "Love-Money-AI-GPTs"
+      ],
+      "prior": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/bedbb707d62bd95ff0b111526d20b5d69b531435/research/integration/scm/2026-12-31-replay-vs-shared-noise-and-partial-duplicates.md",
+      "source": "https://doi.org/10.1167/jov.20.10.11",
+      "evidence": "new synthetic sensitivity arithmetic; no entity or source identification",
+      "next": "independently predeclared null controls and competing ordinary-source explanations",
+      "actual_detection": null,
+      "actual_channels": null,
+      "synthetic": {
+        "p": 0.05,
+        "q": [
+          0.1,
+          0.3
+        ],
+        "pair_false_positive": [
+          0.00725,
+          0.01675
+        ]
+      }
+    },
+    {
+      "id": "AWG-AGRI",
+      "repo": "Agro-Atmospheric-Water-Research",
+      "scope": "Atmospheric water generation specifically for Pangola and paddy/rice plots; farmer-accessible lifecycle cost per usable liter, not weather stations",
+      "source": "https://doi.org/10.1088/1755-1315/1238/1/012013",
+      "source_reference": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/9e21fd201eee8bcccd7c3231190d85812759387a/docs/aw_m01eu_hassan_mini_tec_field_window.json",
+      "evidence": "historical actual 12h maximum .3558 L; geometric hypothetical irrigation-depth comparator, no field performance transfer",
+      "synthetic": {
+        "area_m2": 1600,
+        "depth_mm": 1,
+        "required_l": 1600,
+        "reported_source_window_l": 0.3558,
+        "conditional_ratio": 4496.908375491849
+      },
+      "actual_plot_demand": null,
+      "actual_qualified_lcow": null,
+      "next": "compare measured crop water requirement, seasonal rain/soil water, total accepted water cost without presuming irrigated demand"
+    },
+    {
+      "id": "AIR-N-FERTILIZER",
+      "repo": "Pangola-Grass",
+      "scope": "Air-derived nitrogen nutrient, safe agronomic product and cost research; compare literature routes and energy per accepted nutrient, not device instructions",
+      "source": "https://doi.org/10.1038/s41467-026-70272-y",
+      "source_author": "Shuyan Guo, Yuan Wang, Yuntian Guo, Bryan R. Goldsmith, Hao Zhao (2026)",
+      "rights": "author paper indexed PMC; citation/facts only, no implementation copied",
+      "evidence": "published research reports nitrogen species generation; no field-qualified fertiliser, contamination or cost confirmed",
+      "reported_energy_kwh_mol_NOx_minus": 1.6,
+      "actual_qualified_nutrient": false,
+      "actual_crop_effect": null,
+      "next": "compare normalized nutrient-N energy/cost and separately verified soil/crop efficacy, operator safety and lifecycle"
+    },
+    {
+      "id": "BIOMASS-FUEL",
+      "repo": "Pangola-Grass",
+      "scope": "Gasoline/diesel-range blendstock from rice straw and dried Pangola, source-grounded research on feedstock, costs, emissions, fuel-property validation; no hazardous implementation",
+      "source": "https://doi.org/10.2172/993332",
+      "source_author": "Hsu, Daugaard, Wright, Satrio & Brown (2010), NREL",
+      "rights": "official public report metadata; factual numbers only",
+      "evidence": "corn-stover model not rice straw/Pangola or certified commercial gasoline/diesel",
+      "reported_modeled_usd_gal": [
+        3.09,
+        2.11
+      ],
+      "conditional_cost_difference_usd_gal": 0.98,
+      "actual_pangola_fuel_yield": null,
+      "actual_qualified_fuel": null,
+      "next": "review actual published rice straw/Pangola feedstock properties and net energy, independently scoped certified product route and cost"
+    },
+    {
+      "id": "PANGOLA-FOOD-FLOUR",
+      "repo": "Pangola-Grass",
+      "scope": "Fresh/dry Pangola processed into candidate flour/food ingredient for bread, savory and sweet foods; no consumption until food safety evidence and regulatory status",
+      "source": "https://nutrition.dld.go.th/images/research/research2549/R4907.pdf#page=2",
+      "source_author": "Sanaeh Kulna, Walaikarn Jeimjetcharoon, Ratchadawan Phunphiphat (DLD 2006), Table6",
+      "rights": "official source public, reuse rights unverified; factual values and arithmetic only",
+      "evidence": "historical animal-forage wet-basis dry matter and DM fibre measures; no starch directly measured; NDF remainder not starch",
+      "table6_selected_row": {
+        "dm_pct": 35.84,
+        "ndf_pct_dm": 67.67,
+        "adf_pct_dm": 36.07,
+        "cellulose_pct_dm": 32.32,
+        "cp_pct_dm": 6.71
+      },
+      "conditional_non_ndf_pct_dm": 32.33,
+      "actual_starch_pct": null,
+      "actual_human_food_safety": null,
+      "next": "search primary species/plant-part starch, proximate/food quality evidence; evaluate ingredient functionality without tasting, contamination and legal status"
+    }
+  ]
+}
