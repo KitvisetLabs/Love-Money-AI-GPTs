@@ -1,0 +1,196 @@
+{
+  "packet": "LM-HIST-REL-R277",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "CORE Love Money / later Q1 fiscal proxy composition and preliminary institutional coverage",
+  "input": "b610b2faa247323f69b3d212d0b5b07d3c741e4d",
+  "access_date": "2026-12-31",
+  "local_date_ict": "2027-01-01",
+  "sources": [
+    {
+      "creator": "Fiscal Policy Office, Bank of Thailand and Comptroller General's Department",
+      "url": "https://www.fpo.go.th/main/getattachment/Economic-report/Fiscal-Situation-Report/15868/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B9%8C%E0%B8%94%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B8%87-%E0%B8%9B%E0%B8%B5%E0%B8%87%E0%B8%9A%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%B2%E0%B8%93-2565-%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88-7-%E0%B9%80%E0%B8%A1%E0%B8%A9%E0%B8%B2%E0%B8%A2%E0%B8%99-2565.pdf.aspx#page=32",
+      "locator": "PDF32 printed30 Table2, preliminary as of16 March2565, 7850 local units, visual source checked prior turn",
+      "rights": "Historical factual values and original analysis only",
+      "source_bytes_verified": false
+    },
+    {
+      "creator": "Fiscal Policy Office",
+      "url": "https://www.fpo.go.th/main/getattachment/Economic-report/Fiscal-Situation-Report/15868/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%AA%E0%B8%96%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%93%E0%B9%8C%E0%B8%94%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%84%E0%B8%A5%E0%B8%B1%E0%B8%87-%E0%B8%9B%E0%B8%B5%E0%B8%87%E0%B8%9A%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%B2%E0%B8%93-2565-%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%97%E0%B8%B5%E0%B9%88-7-%E0%B9%80%E0%B8%A1%E0%B8%A9%E0%B8%B2%E0%B8%A2%E0%B8%99-2565.pdf.aspx#page=33",
+      "locator": "PDF33 printed31 Chart1 and Table4, visual bank and Treasury stocks",
+      "rights": "Historical numeric facts only",
+      "source_bytes_verified": false
+    }
+  ],
+  "table": {
+    "unit": "million THB",
+    "years": [
+      2564,
+      2565
+    ],
+    "status": "preliminary",
+    "local_entity_count": 7850,
+    "prior_2017_report_entity_count": 7853,
+    "matched_entity_ids": null,
+    "columns": [
+      "revenue",
+      "own_revenue",
+      "shared_tax",
+      "grant",
+      "estimated_expense",
+      "estimated_balance"
+    ],
+    "q1_2564": [
+      195537,
+      5339,
+      81269,
+      108929,
+      172447,
+      23090
+    ],
+    "q1_2565": [
+      194619,
+      6109,
+      85335,
+      103175,
+      162920,
+      31699
+    ],
+    "net_bank": [
+      616560,
+      653730,
+      646286,
+      629059
+    ],
+    "deposit": [
+      626006,
+      662959,
+      655532,
+      637703
+    ],
+    "loans": [
+      9446,
+      9229,
+      9246,
+      8644
+    ],
+    "treasury": [
+      493,
+      17181,
+      10275,
+      19693
+    ],
+    "bank_month": [
+      -7908,
+      37170,
+      -7444,
+      -17227
+    ],
+    "treasury_month": [
+      -7643,
+      16688,
+      -6906,
+      9418
+    ],
+    "combined": [
+      617053,
+      670911,
+      656561,
+      648752
+    ],
+    "category_offset": [
+      -16604,
+      -2548,
+      5198,
+      5092
+    ],
+    "derived": {
+      "delta": [
+        -918,
+        770,
+        4066,
+        -5754,
+        -9527,
+        8609
+      ],
+      "bank": 12499,
+      "treasury": 19200,
+      "gross": 11697,
+      "loan": -802,
+      "combined": 31699,
+      "treasury_share": 60.569734061011395,
+      "category_sum": -8862,
+      "category_residual": -665
+    },
+    "own_revenue_components_2565": [
+      973,
+      5136
+    ],
+    "grant_components_2565": [
+      94831,
+      8344
+    ],
+    "limits": {
+      "actual_cash_expense": null,
+      "actual_cash_balance": null,
+      "actual_category_scope": null,
+      "actual_financial_autonomy": null,
+      "actual_peace_effect": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare 2022 Q1 debt-source monthly observation coverage and 2023 source revision or matched quarterly dates; distinguish missing from zero and stock from cash.",
+      "next": "Compare 2022 Q1 debt-source monthly observation coverage and 2023 source revision or matched quarterly dates; distinguish missing from zero and stock from cash."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare 2022 Q1 debt-source monthly observation coverage and 2023 source revision or matched quarterly dates; distinguish missing from zero and stock from cash.",
+      "next": "Compare 2022 Q1 debt-source monthly observation coverage and 2023 source revision or matched quarterly dates; distinguish missing from zero and stock from cash."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare 2022 Q1 debt-source monthly observation coverage and 2023 source revision or matched quarterly dates; distinguish missing from zero and stock from cash.",
+      "next": "Compare 2022 Q1 debt-source monthly observation coverage and 2023 source revision or matched quarterly dates; distinguish missing from zero and stock from cash."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare 2022 Q1 debt-source monthly observation coverage and 2023 source revision or matched quarterly dates; distinguish missing from zero and stock from cash.",
+      "next": "Compare 2022 Q1 debt-source monthly observation coverage and 2023 source revision or matched quarterly dates; distinguish missing from zero and stock from cash."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare 2022 Q1 debt-source monthly observation coverage and 2023 source revision or matched quarterly dates; distinguish missing from zero and stock from cash.",
+      "next": "Compare 2022 Q1 debt-source monthly observation coverage and 2023 source revision or matched quarterly dates; distinguish missing from zero and stock from cash."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare 2022 Q1 debt-source monthly observation coverage and 2023 source revision or matched quarterly dates; distinguish missing from zero and stock from cash.",
+      "next": "Compare 2022 Q1 debt-source monthly observation coverage and 2023 source revision or matched quarterly dates; distinguish missing from zero and stock from cash."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare 2022 Q1 debt-source monthly observation coverage and 2023 source revision or matched quarterly dates; distinguish missing from zero and stock from cash.",
+      "next": "Compare 2022 Q1 debt-source monthly observation coverage and 2023 source revision or matched quarterly dates; distinguish missing from zero and stock from cash."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare 2022 Q1 debt-source monthly observation coverage and 2023 source revision or matched quarterly dates; distinguish missing from zero and stock from cash.",
+      "next": "Compare 2022 Q1 debt-source monthly observation coverage and 2023 source revision or matched quarterly dates; distinguish missing from zero and stock from cash."
+    }
+  ],
+  "limits": [
+    "Q1 preliminary data versus previous year's Q1; 7850 reported units vs 7853 in older 2017 report not a matched panel.",
+    "Bank and Treasury balance change defines proxy; expense computed from revenue minus proxy. Separate stock from flow and actual expense.",
+    "Narrative category movements conditional residual only; no actual matching expense ledger or causal effect."
+  ],
+  "next": "Compare 2022 Q1 debt-source monthly observation coverage and 2023 source revision or matched quarterly dates; distinguish missing from zero and stock from cash."
+}

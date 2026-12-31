@@ -1,3 +1,5 @@
+- **LM CORE R277:** [ดุลประมาณการไตรมาสแรกปี2565 และสัดส่วนเงินฝากคลัง](research/LM-HIST-REL-R277.md) · [machine packet](research/datasets/LM-HIST-REL-R277.json).
+
 - **R199:** [16 สายหลักสองชุด LMH PEACE R49 + ACCESS R43](research/integration/CROSS_PROJECT_INTEGRATION_R199.md) · [A11](research/integration/core_research_round_r199.json) · [B5](research/integration/special_research_round_r199.json).
 
 - **LM CORE R276:** [ดุลประมาณการธนาคารรวมเงินฝากคลัง](research/LM-HIST-REL-R276.md) · [machine packet](research/datasets/LM-HIST-REL-R276.json).
