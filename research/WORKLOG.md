@@ -284,3 +284,5 @@ undefined
 - R135 — [five priorities and eleven projects](integration/CROSS_PROJECT_INTEGRATION_R135.md), 41 exact artifacts, eight independent checks, AW2390 pass, no duplicate screened dataset. Owner Kanutsanan Pongpanna.
 
 - R213 — TM3620–3623; appraisals vs bank instructions, shared land area with 1/4 aroura textual discrepancy, no actual title or cash. Owner Kanutsanan Pongpanna.
+
+- R136 — [five priorities and eleven projects](integration/CROSS_PROJECT_INTEGRATION_R136.md), 41 exact artifacts, eight independent checks, AW2405 pass, pending Valentini locator correction. Owner Kanutsanan Pongpanna.
