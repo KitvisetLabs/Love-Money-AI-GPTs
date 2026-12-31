@@ -228,3 +228,6 @@ undefined
 - [Five required evidence deltas and all 11 repos](integration/CROSS_PROJECT_INTEGRATION_R122.md): 42 exact pins including concurrent SCM contribution; 364 models, 66 screened records, 2191 AW host checks; source CI and corrections recorded, pending checks retained.
 
 - [R200 expense accumulation](LM-HIST-REL-R200.md): 517 quarter-obols conditional cumulative; scope corrections and receipt return separated.
+
+## 2026-12-31 ICT — R123
+- [Five priority lanes and all 11 repos](integration/CROSS_PROJECT_INTEGRATION_R123.md): 41 pinned artifacts, eight independent bounded arithmetic controls, 364 model refs, 67 screened directions, AW 2206 host checks; pending CI retained.
