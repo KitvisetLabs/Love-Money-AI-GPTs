@@ -1,3 +1,5 @@
+- **LM CORE R231:** [SDR 1970–72 การกระจายเงินสำรองและบัญชี](research/LM-HIST-REL-R231.md) · [machine packet](research/datasets/LM-HIST-REL-R231.json).
+
 - **R153:** [16 สายหลัก การเงินโลก Bretton Woods และ LMH PEACE R03](research/integration/CROSS_PROJECT_INTEGRATION_R153.md) · [A 11](research/integration/core_research_round_r153.json) · [B 5](research/integration/special_research_round_r153.json).
 
 - **LM CORE R230:** [Bretton Woods โควตา สิทธิออกเสียง สถาบันการเงินโลก](research/LM-HIST-REL-R230.md) · [machine packet](research/datasets/LM-HIST-REL-R230.json).

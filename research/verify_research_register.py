@@ -5911,6 +5911,19 @@ def verify_r230():
     assert len(p["lane_status"])==8
     print("R230: original Bretton Woods quota, voting and cash boundaries, no current law/actual peace claim")
 
+def verify_r231():
+    from fractions import Fraction
+    p=json.loads((Path(__file__).parent/"datasets/LM-HIST-REL-R231.json").read_text()); m=p["model"]; a=m["allocation"]; b=m["adopted"]; t=m["transfers"]
+    assert b["base_rates_tenths_pct"]==[175,150,150] and a["actual_rates_tenths_pct"]==[168,107,106] and a["recipients"]==[104,109,112]
+    assert a["depositors_1969"]-a["recipients"][0]==1 and a["china_opt_out_1970"]
+    assert round(Fraction(175*20000,20872))==168
+    assert a["actual_annual_sdr"][0]+a["actual_annual_sdr"][1]==a["holdings_1971"] and sum(a["actual_annual_sdr"])==a["holdings_1972"]==a["total_annual_sdr"]==a["participants_1972"]+a["general_account_1972"]
+    assert b["approx_plan_sdr"]-a["total_annual_sdr"]==a["approx_plan_minus_actual"]
+    assert Fraction(a["depositing_quota_million"]*1000000*168,1000)==a["all_depositor_quota_times_rounded_rate_sdr"] and a["all_depositor_quota_times_rounded_rate_sdr"]-a["actual_annual_sdr"][0]==a["conditional_difference"]
+    assert Fraction(t["us_million"]+t["uk_million"],t["fy1971_72_million"])==Fraction(t["conditional_combined_share"]) and round(100*Fraction(t["conditional_combined_share"]))==t["reported_share_pct_approx"]
+    assert all(v is None for v in m["scope"].values()) and t["actual_world_peace"] is None and a["recipient_quota_actual_unrounded"] is None and len(p["lane_status"])==8
+    print("R231: historic SDR quota eligibility, exact allocation-stock bridge and transfer scope; no current/peace claim")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6140,3 +6153,4 @@ if __name__=="__main__":
     verify_r228()
     verify_r229()
     verify_r230()
+    verify_r231()

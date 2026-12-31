@@ -356,3 +356,5 @@ undefined
 - 2026-12-31 R230 core global monetary institutions, original 1944/45 quota/Voting/fee scope and Final Act VII, causal outcomes null. Research-owner: Kanutsanan Pongpanna.
 
 - 2026-12-31 R153: 40 pins, independent A11/B5, historical monetary institutions and LMH PEACE R03. Research-owner: Kanutsanan Pongpanna.
+
+- R231 (2026-12-31): IMF SDR historical quota eligibility and exact balance sheet bridge R1970–72; see [packet](LM-HIST-REL-R231.md). Research-owner: Kanutsanan Pongpanna.
