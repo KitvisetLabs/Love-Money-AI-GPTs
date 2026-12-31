@@ -1,0 +1,250 @@
+{
+  "packet": "LM-HIST-REL-R245",
+  "task": "CORE:Love-Money-AI-GPTs / global monetary institutions and political economy",
+  "input": "3e8c935315f89a55a8ea455c75d05cd7bae8c6e8",
+  "access_date": "2026-12-31",
+  "sources": [
+    {
+      "id": "PBF-SUOF-2025",
+      "creator": "UNDP Multi-Partner Trust Fund Office",
+      "url": "https://mptf.undp.org/sites/default/files/documents/2026-05/peacebuilding_fund_mptf_pb000_2025_suof.pdf#page=1",
+      "locator": "p1 certified statement and Annex 1 p3",
+      "rights": "Historical selected accounting facts and original computations; no source text/table copied; reuse rights unverified",
+      "source_bytes_verified": false,
+      "access_scope": "directly opened PDF text, no byte/signature verification"
+    },
+    {
+      "id": "PBF-2025-ANNUAL",
+      "creator": "UNDP Multi-Partner Trust Fund Office",
+      "url": "https://mptf.undp.org/sites/default/files/documents/2026-05/pbf_2025_annual_financial_report.pdf#page=5",
+      "locator": "Table 1 p5 and Table 2 pp6–8; section 5",
+      "rights": "Facts only; no reuse license claimed",
+      "source_bytes_verified": false,
+      "access_scope": "directly opened indexed PDF text"
+    },
+    {
+      "id": "PBF-SG-2025",
+      "creator": "UN Secretary-General, A/80/651",
+      "url": "https://digitallibrary.un.org/record/4106218/files/A_80_651-EN.pdf#page=1",
+      "locator": "Summary",
+      "rights": "Selected public facts, no full source reproduction",
+      "source_bytes_verified": false,
+      "access_scope": "indexed PDF excerpt"
+    }
+  ],
+  "model": {
+    "institution": {
+      "name": "UN Peacebuilding Fund",
+      "period": "2025-12-31",
+      "unit": "USD; cents for certified statement",
+      "contributors": 69,
+      "participating_organizations": 120
+    },
+    "columns": [
+      "through_2024",
+      "FY2025",
+      "through_2025"
+    ],
+    "statement_cents": {
+      "deposits": [
+        189785432801,
+        14256114265,
+        204041547066
+      ],
+      "agent_interest": [
+        3478351168,
+        203890334,
+        3682241502
+      ],
+      "org_interest": [
+        382239246,
+        37794294,
+        420033540
+      ],
+      "other_income": [
+        2126823,
+        403011,
+        2529834
+      ],
+      "source": [
+        193648150038,
+        14498201904,
+        208146351942
+      ],
+      "org_transfer": [
+        184121235492,
+        13910946571,
+        198032182063
+      ],
+      "mptf_transfer": [
+        7394956965,
+        474085300,
+        7869042265
+      ],
+      "direct_transfer": [
+        5021473637,
+        495011047,
+        5516484684
+      ],
+      "transfer": [
+        196537666094,
+        14880042918,
+        211417709012
+      ],
+      "org_refund": [
+        7640406708,
+        447131835,
+        8087538543
+      ],
+      "direct_refund": [
+        10667800,
+        0,
+        10667800
+      ],
+      "refund": [
+        7651074508,
+        447131835,
+        8098206343
+      ],
+      "fee": [
+        1889536501,
+        142561147,
+        2032097648
+      ],
+      "bank": [
+        3907864,
+        122928,
+        4030792
+      ],
+      "other_exp": [
+        8317824,
+        4030,
+        8321854
+      ],
+      "uses": [
+        190788353775,
+        14575599188,
+        205363952963
+      ],
+      "available": [
+        2859796263,
+        -77397284,
+        2782398979
+      ]
+    },
+    "annual_report_dollars": {
+      "commitments": 2060892807,
+      "deposits": 2040415471,
+      "un_commitment": 26266400,
+      "un_deposit": 6000000,
+      "net_funded": [
+        1888865916,
+        144329111,
+        2033195027
+      ],
+      "reported_org_spend": [
+        1729233421,
+        188360545,
+        1917593965
+      ],
+      "reported_org_balance": [
+        159632495,
+        -44031434,
+        115601061
+      ]
+    },
+    "sg_report": {
+      "approval_2025_cents": 12402726698,
+      "initiatives": 48,
+      "geographies": 28,
+      "voluntary_contributions_rounded_million": 132.3
+    },
+    "derived": {
+      "net_funded_cents": [
+        188886591586,
+        14432911083,
+        203319502669
+      ],
+      "commitment_gap_dollars": 20477336,
+      "un_gap_dollars": 20266400,
+      "non_un_gap_conditional_dollars": 210936,
+      "org_balance_calc": [
+        159632495,
+        -44031434,
+        115601062
+      ],
+      "org_balance_reported_minus_calc": [
+        0,
+        0,
+        -1
+      ],
+      "org_expenditure_sum_minus_cumulative": 1,
+      "delivery_ratio": 0.9431431513136393,
+      "prior_2024_cents_exact": true
+    },
+    "limits": {
+      "actual_current_cash": null,
+      "actual_end_user_receipt": null,
+      "actual_peace_effect": null,
+      "actual_cause_org_reporting_residual": null,
+      "actual_commitment_default": null,
+      "actual_project_cohort_delivery": null,
+      "actual_approval_source_linkage": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare project closure records or 2025 assessed/voluntary financing scope without conflating approvals, deposits, outcomes."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Compare project closure records or 2025 assessed/voluntary financing scope without conflating approvals, deposits, outcomes."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Compare project closure records or 2025 assessed/voluntary financing scope without conflating approvals, deposits, outcomes."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Compare project closure records or 2025 assessed/voluntary financing scope without conflating approvals, deposits, outcomes."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Compare project closure records or 2025 assessed/voluntary financing scope without conflating approvals, deposits, outcomes."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Compare project closure records or 2025 assessed/voluntary financing scope without conflating approvals, deposits, outcomes."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Compare project closure records or 2025 assessed/voluntary financing scope without conflating approvals, deposits, outcomes."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Compare project closure records or 2025 assessed/voluntary financing scope without conflating approvals, deposits, outcomes."
+    }
+  ],
+  "limits": [
+    "2025 certified statement carries 2024 exact cent values for all 17 scoped rows; all cross-period identities and 15 component checks exact.",
+    "United Nations commitment/deposit gap is included in total; residual other contributor gap conditional aggregate, not debt default; voluntary and total deposit scopes not interchangeable.",
+    "Organization-reported expense cents unavailable, whole-dollar residual preserved; approval counts and accounting delivery ratio are not household income or causal peace."
+  ]
+}

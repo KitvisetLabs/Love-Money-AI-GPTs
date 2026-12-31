@@ -398,3 +398,5 @@ undefined
 - LM CORE R244: [PBF 2024 certified cents reconciliation and R243 residual](LM-HIST-REL-R244.md). Research-owner: Kanutsanan Pongpanna.
 
 - R167: [independent A11/B5 and LMH PEACE R17 + ACCESS R11](integration/CROSS_PROJECT_INTEGRATION_R167.md). Research-owner: Kanutsanan Pongpanna.
+
+- LM CORE R245: [PBF 2025 certified carry, commitments and approvals](LM-HIST-REL-R245.md). Research-owner: Kanutsanan Pongpanna.

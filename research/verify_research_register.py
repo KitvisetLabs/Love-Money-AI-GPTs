@@ -6139,6 +6139,30 @@ def verify_r244():
     assert all(v is None for v in m["limits"].values())
     print("R244 certified cents reconcile; R243 whole-dollar residual reproduced, organization expenditure cents held")
 
+
+def verify_r245():
+    m=json.loads((DATA/"LM-HIST-REL-R245.json").read_text(encoding="utf-8"))["model"]
+    prior=json.loads((DATA/"LM-HIST-REL-R244.json").read_text(encoding="utf-8"))["model"]["statement_cents"]
+    r=m["statement_cents"]; a=m["annual_report_dollars"]; d=m["derived"]
+    assert len(r)==17 and all(v[0]+v[1]==v[2] and v[0]==prior[k][2] for k,v in r.items())
+    for i in range(3):
+        assert sum(r[k][i] for k in ("deposits","agent_interest","org_interest","other_income"))==r["source"][i]
+        assert sum(r[k][i] for k in ("org_transfer","mptf_transfer","direct_transfer"))==r["transfer"][i]
+        assert r["org_refund"][i]+r["direct_refund"][i]==r["refund"][i]
+        net=r["transfer"][i]-r["refund"][i]
+        assert net==d["net_funded_cents"][i] and (net+50)//100==a["net_funded"][i]
+        assert net+sum(r[k][i] for k in ("fee","bank","other_exp"))==r["uses"][i]
+        assert r["source"][i]-r["uses"][i]==r["available"][i]
+        assert a["net_funded"][i]-a["reported_org_spend"][i]==d["org_balance_calc"][i]
+        assert a["reported_org_balance"][i]-d["org_balance_calc"][i]==d["org_balance_reported_minus_calc"][i]
+    assert a["commitments"]-a["deposits"]==d["commitment_gap_dollars"]
+    assert a["un_commitment"]-a["un_deposit"]==d["un_gap_dollars"]
+    assert d["commitment_gap_dollars"]-d["un_gap_dollars"]==d["non_un_gap_conditional_dollars"]==210936
+    assert sum(a["reported_org_spend"][:2])-a["reported_org_spend"][2]==d["org_expenditure_sum_minus_cumulative"]==1
+    assert abs(a["reported_org_spend"][2]/a["net_funded"][2]-d["delivery_ratio"])<1e-14
+    assert all(v is None for v in m["limits"].values())
+    print("R245 exact certified 2024 carry and 2025 cents, commitment/deposit and approval scope separate")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6382,3 +6406,4 @@ if __name__=="__main__":
     verify_r242()
     verify_r243()
     verify_r244()
+    verify_r245()

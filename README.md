@@ -1,3 +1,5 @@
+- **LM CORE R245:** [PBF 2025 เงินสัญญา เงินรับ และยอดยกมา](research/LM-HIST-REL-R245.md) · [machine packet](research/datasets/LM-HIST-REL-R245.json).
+
 - **R167:** [16 สายหลักสองชุดและ LMH PEACE R17 + ACCESS R11](research/integration/CROSS_PROJECT_INTEGRATION_R167.md) · [A 11](research/integration/core_research_round_r167.json) · [B 5](research/integration/special_research_round_r167.json).
 
 - **LM CORE R244:** [UN กองทุนสันติภาพ 2024: กระทบยอดระดับเซนต์](research/LM-HIST-REL-R244.md) · [machine packet](research/datasets/LM-HIST-REL-R244.json).
