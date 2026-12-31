@@ -1,3 +1,5 @@
+- **R171:** [16 สายหลักสองชุดและ LMH PEACE R21 + ACCESS R15](research/integration/CROSS_PROJECT_INTEGRATION_R171.md) · [A 11](research/integration/core_research_round_r171.json) · [B 5](research/integration/special_research_round_r171.json).
+
 - **LM CORE R248:** [สยาม–สหรัฐฯ 1920/1937: สิทธิที่ดินศาสนาและกรรมสิทธิ์](research/LM-HIST-REL-R248.md) · [machine packet](research/datasets/LM-HIST-REL-R248.json).
 
 - **R170:** [16 สายหลักสองชุดและ LMH PEACE R20 + ACCESS R14](research/integration/CROSS_PROJECT_INTEGRATION_R170.md) · [A 11](research/integration/core_research_round_r170.json) · [B 5](research/integration/special_research_round_r170.json).

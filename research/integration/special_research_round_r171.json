@@ -1,0 +1,117 @@
+{
+  "round": "R171",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R171:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "d656b4fb7f5e00c63a5af2626d7ee6fe303b1918",
+          "path": "benchmarks/results/scm-gate002-group-context-declaration-2026-12-31.json",
+          "blob": "a0a66d2b201a86a89aabbd0e78116785565eb3f7"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "d656b4fb7f5e00c63a5af2626d7ee6fe303b1918",
+          "path": "docs/SCM_GATE002_GROUP_CONTEXT_DECLARATION_2026-12-31.md",
+          "blob": "67e83b9365224c3ec040baa92928ce5d85f197d0"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "0c8f9e0e8bc0266592f6a2e53c681ffb29069949",
+          "path": "research_tracks/QGR-008_G_PHASE81_SCM2_TOY_RATIONAL_BOUND_SCOPE_2026-12-31.md",
+          "blob": "c6485d854ec0c53d128f7eb01b041fa3620dbc62"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "0c8f9e0e8bc0266592f6a2e53c681ffb29069949",
+          "path": "research_tracks/QGR-008_G_PHASE81_SCM2_TOY_RATIONAL_BOUND_SCOPE_2026-12-31.json",
+          "blob": "430e573c79d1407f7f927ee80b5b9d78d738bc17"
+        }
+      ],
+      "delta": "New compact group declaration352 controls64 accepted288 held, 64 row-context holds; 96 exact source margins; prior1088 cumulative retained. QGR 2/8 toy rational bound pairs accepted, six held.",
+      "next": "Separate explicit missing evidence and exact boundary scopes.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R171:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "afdbf6e8adf14cb7a52d4e1506ed99bbc8580f96",
+          "path": "docs/aw_g03gu_rice_sandy_loam_water_yield_tradeoff.json",
+          "blob": "698aea49d81f34c6f3f09d008b3de41181be5321"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "afdbf6e8adf14cb7a52d4e1506ed99bbc8580f96",
+          "path": "docs/aw_g03gv_pangola_seasonal_fertilizer_source_conflict.json",
+          "blob": "68c9a9cf7c2c72756fb696d3640e610d56c7e97e"
+        }
+      ],
+      "delta": "Tarlac AWD20/30 saves38.41/53.44% irrigation vs yield+7.32/−38.01%; Ecuador Pangola Spanish urea100 vs English400 conditional N45/180, no water.",
+      "next": "Matched actual water service and cost.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R171:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "f0581678807f29372e8773a6d483c6378da91024",
+          "path": "research/operations/PG_R171_AIR_N_GHG_INTENSITY_SCOPE_2026-12-31.md",
+          "blob": "bc9c1e50048951a20e89dc7f8724587eb9df37ee"
+        }
+      ],
+      "delta": "India GHGI indices81.59/83.12/82.03 mean reduction17.7533% not pooled intensity or measured air N.",
+      "next": "Mass provenance and safety constraints.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R171:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "f0581678807f29372e8773a6d483c6378da91024",
+          "path": "research/operations/PG_R171_FUEL_VIETNAM_ECONOMIC_SCENARIO_SCOPE_2026-12-31.md",
+          "blob": "0169332cdefa4b755c345d7f73f7388a0706dc9b"
+        }
+      ],
+      "delta": "Vietnam historical rice-straw ethanol modeled1.19 vs future.45USD/L, gap.74 and62.18% modeled reduction; not actual finished fuel.",
+      "next": "High level LCA boundaries, no hazardous process.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R171:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "f0581678807f29372e8773a6d483c6378da91024",
+          "path": "research/operations/PG_R171_FOOD_NATIVE_FONIO_TWO_SETBACKS_KENYA_SCOPE_2026-12-31.md",
+          "blob": "239258fcb3749cdbc923b5ca5085a0eb963bb88a"
+        }
+      ],
+      "delta": "Native fonio starch explicitly separates final−trough772 and final−peak347 difference425=breakdown; R168 inferred trough170 held, no Pangola food; Kenya held.",
+      "next": "Direct species/part and safety evidence, no consumption.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}
