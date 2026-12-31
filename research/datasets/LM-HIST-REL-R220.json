@@ -1,0 +1,215 @@
+{
+  "packet": "LM-HIST-REL-R220",
+  "input": "2fe66f64b2bca8914737dceda08e520809c59af5",
+  "sources": [
+    {
+      "id": "additional_grain",
+      "tm": 3655,
+      "creator": "DDbDP contributors; P.Tebt. 1 19 edition metadata",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3655.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3655.xml",
+      "blob": "b8cffd6bf29f1a66b73fd3efe5ebd52d3f571428",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3655"
+    },
+    {
+      "id": "accounts_direction",
+      "tm": 3656,
+      "creator": "DDbDP contributors; P.Tebt. 1 20 edition metadata",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3656.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3656.xml",
+      "blob": "90cff763a29914c090b714c96958c310389afacc",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3656"
+    },
+    {
+      "id": "seed_dispute",
+      "tm": 3658,
+      "creator": "DDbDP contributors; P.Tebt. 1 22 edition metadata",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3658.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3658.xml",
+      "blob": "01c53df62e9e5499c2387fc7f3da79d7e1333686",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3658"
+    },
+    {
+      "id": "complaint",
+      "tm": 3659,
+      "creator": "DDbDP contributors; P.Tebt. 1 23 edition metadata",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3659.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3659.xml",
+      "blob": "e0b8c77e920167076bbc40b4ad7f00a04e935ddf",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3659"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "additional_grain",
+      "tokens": [
+        "ἄλλας <expan><ex>πυροῦ</ex></expan> <expan><ex>ἀρτάβας</ex></expan> <num value=\"1000\">Α</num>",
+        "χωρὶς ἀργυρίου",
+        "<num value=\"25\">κε</num>",
+        "Παχὼν <num value=\"19\">ιθ</num>"
+      ]
+    },
+    {
+      "source": "accounts_direction",
+      "tokens": [
+        "λογάρια",
+        "ἀπαιτῶνται",
+        "<num value=\"4\">δ</num>",
+        "<num value=\"12\">ιβ</num>"
+      ]
+    },
+    {
+      "source": "seed_dispute",
+      "tokens": [
+        "<num value=\"20\">κ</num>",
+        "<num value=\"21\">κα</num>",
+        "μὴ βεβουλημένου ἀποδοῦναι",
+        "τοὺς θεοὺς",
+        "<num value=\"6\">ϛ</num>"
+      ]
+    },
+    {
+      "source": "complaint",
+      "tokens": [
+        "ἀπέφαινεν ἠδικῆσθαι",
+        "προεδρίας",
+        "διορθώσηι",
+        "σύντυχε ἡμῖν"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "additional_grain",
+      "id": "P.Tebt. 1 19",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "accounts_direction",
+      "id": "P.Tebt. 1 20",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "seed_dispute",
+      "id": "P.Tebt. 1 22",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "complaint",
+      "id": "P.Tebt. 1 23",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "additional_grain": {
+      "year": 3,
+      "month": "Pachon",
+      "letter_day": 19,
+      "grain_additional_artabas": 1000,
+      "prior_grain_quantity": null,
+      "separate_silver_amount": null,
+      "reported_day_clerks": 25,
+      "conditional_day_gap": 6,
+      "actual_total_grain": null,
+      "actual_delivery": null,
+      "actual_silver_payment": null
+    },
+    "accounts_direction": {
+      "year": 4,
+      "month": "Phamenoth",
+      "day": 12,
+      "conditional_accounts_requested": true,
+      "reported_instruction": true,
+      "actual_accounts_amount": null,
+      "actual_submission": null
+    },
+    "seed_dispute": {
+      "year": 6,
+      "month": "Phaophi",
+      "prior_day": 20,
+      "current_day": 21,
+      "conditional_gap_days": 1,
+      "prior_refusal_reported": true,
+      "oath_reported": true,
+      "actual_quantity": null,
+      "actual_return": null,
+      "actual_religious_effect": null
+    },
+    "complaint": {
+      "reported_claim": true,
+      "remedial_direction": true,
+      "actual_wrongdoing": null,
+      "actual_value": null,
+      "actual_remedy": null
+    },
+    "cross_scope": {
+      "unavailable_tm": 3657,
+      "unavailable_is_not_absence": true,
+      "actual_grain_aggregate": null,
+      "actual_same_transaction": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Seek directly dated delivery/return, account amount and adjudication; do not confuse claim, oath, or instruction with actual settlement."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Seek directly dated delivery/return, account amount and adjudication; do not confuse claim, oath, or instruction with actual settlement."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Seek directly dated delivery/return, account amount and adjudication; do not confuse claim, oath, or instruction with actual settlement."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Seek directly dated delivery/return, account amount and adjudication; do not confuse claim, oath, or instruction with actual settlement."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Seek directly dated delivery/return, account amount and adjudication; do not confuse claim, oath, or instruction with actual settlement."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Seek directly dated delivery/return, account amount and adjudication; do not confuse claim, oath, or instruction with actual settlement."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Seek directly dated delivery/return, account amount and adjudication; do not confuse claim, oath, or instruction with actual settlement."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Seek directly dated delivery/return, account amount and adjudication; do not confuse claim, oath, or instruction with actual settlement."
+    }
+  ],
+  "limits": [
+    "Additional grain1000 is not total or collected, prior quantity unknown; money separately unquantified.",
+    "Seed refusal and oath are claims, not receipt or religious efficacy.",
+    "Missing TM path does not establish historical absence."
+  ]
+}

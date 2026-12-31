@@ -5607,6 +5607,31 @@ def verify_r219():
     assert f["same_named_administration_not_same_obligation"] and f["mixed_copper_silver_units_not_combined"] and f["actual_aggregate"] is None and f["actual_same_due_or_case"] is None and len(p["lane_status"])==8
     print("R219: property share and value alternatives, damaged silver label, dues instruction vs actual collection")
 
+def verify_r220():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    p=json.loads((DATA / "LM-HIST-REL-R220.json").read_text(encoding="utf-8")); m=p["model"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+bytes([0])+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); a=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and all(t in txt for t in a["tokens"])
+    a,b,c,d,e=(m[k] for k in ("additional_grain","accounts_direction","seed_dispute","complaint","cross_scope"))
+    assert a["grain_additional_artabas"]==1000 and a["reported_day_clerks"]-a["letter_day"]==a["conditional_day_gap"]==6 and all(a[k] is None for k in ("prior_grain_quantity","separate_silver_amount","actual_total_grain","actual_delivery","actual_silver_payment"))
+    assert b["conditional_accounts_requested"] and b["reported_instruction"] and b["actual_accounts_amount"] is None and b["actual_submission"] is None
+    assert c["current_day"]-c["prior_day"]==c["conditional_gap_days"]==1 and c["prior_refusal_reported"] and c["oath_reported"] and all(c[k] is None for k in ("actual_quantity","actual_return","actual_religious_effect"))
+    assert d["reported_claim"] and d["remedial_direction"] and all(d[k] is None for k in ("actual_wrongdoing","actual_value","actual_remedy"))
+    assert e["unavailable_tm"]==3657 and e["unavailable_is_not_absence"] and e["actual_grain_aggregate"] is None and e["actual_same_transaction"] is None and len(p["lane_status"])==8
+    print("R220: additional grain and separate money, accounts direction and seed complaint scope")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -5825,3 +5850,4 @@ if __name__=="__main__":
     verify_r217()
     verify_r218()
     verify_r219()
+    verify_r220()
