@@ -1,0 +1,212 @@
+{
+  "packet": "LM-HIST-REL-R209",
+  "input": "85d1664fa850bf21aa35029d3d6fa35c726ef326",
+  "sources": [
+    {
+      "id": "inheritance",
+      "tm": 3591,
+      "creator": "DDbDP contributors; UPZ 2 189 (1937 and other editions listed)",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3591.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3591.xml",
+      "blob": "11f4b262e509486a81d133b57d3e20ff5cedb6de",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3591"
+    },
+    {
+      "id": "loan",
+      "tm": 3592,
+      "creator": "DDbDP contributors; UPZ 2 190 (1937 and other editions listed)",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3592.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3592.xml",
+      "blob": "737a9d8e0fd83eebd9f2c41463a63d65e9fc292c",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3592"
+    },
+    {
+      "id": "endorsed",
+      "tm": 3593,
+      "creator": "DDbDP contributors; UPZ 2 191 (1937 and other editions listed)",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3593.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3593.xml",
+      "blob": "4d3f76233bcff1dec2a84efec5a82a769b435290",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3593"
+    },
+    {
+      "id": "copy",
+      "tm": 3594,
+      "creator": "DDbDP contributors; UPZ 2 192 (1937 and other editions listed)",
+      "url": "https://github.com/papyri/idp.data/blob/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3594.xml",
+      "raw_url": "https://raw.githubusercontent.com/papyri/idp.data/39a766f1c269cda5046e4e59bcce16f5a5774abe/DDbDP/3/3594.xml",
+      "blob": "642dfa7cbb1e4d27ec79b14ce0e89ea0b4acee74",
+      "version": "39a766f1c269cda5046e4e59bcce16f5a5774abe",
+      "rights": "DDbDP TEI CC BY 3.0; original analysis",
+      "metadata_url": "https://papyri.info/current/3594"
+    }
+  ],
+  "source_anchors": [
+    {
+      "source": "inheritance",
+      "tokens": [
+        "<num value=\"6\">ϛ</num>",
+        "οἰκιῶν δύο <num value=\"2\"/>",
+        "μιᾶς <num value=\"1\"/>",
+        "ἐπίπλων"
+      ]
+    },
+    {
+      "source": "loan",
+      "tokens": [
+        "<num value=\"16\">ιϛ</num> Φαμενὼθ <num value=\"29\">κθ</num>",
+        "<num value=\"22\"/><num value=\"1/2\"/> ἀτόκους",
+        "Παχὼν <num value=\"30\">λ</num>",
+        "παραχρῆμα ἡμιόλιον",
+        "<num value=\"14\">ιδ</num>"
+      ]
+    },
+    {
+      "source": "endorsed",
+      "tokens": [
+        "Ὀσοροήριος",
+        "Ἰσιδώρου",
+        "<num value=\"6\">ϛ</num> Παῦνι <num value=\"11\">ια</num>",
+        "ἐξ ἀρχῆς ἐθι"
+      ]
+    },
+    {
+      "source": "copy",
+      "tokens": [
+        "Ἰσιδώ",
+        "ἀργυρικῶ",
+        "μηθὲν και",
+        "ἀντίγρα<ex>φον</ex>"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "source": "inheritance",
+      "id": "UPZ 2 189",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "loan",
+      "id": "UPZ 2 190",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "endorsed",
+      "id": "UPZ 2 191",
+      "actual_independent_settlement": null
+    },
+    {
+      "source": "copy",
+      "id": "UPZ 2 192",
+      "actual_independent_settlement": null
+    }
+  ],
+  "model": {
+    "inheritance": {
+      "year_of_reported_death": 6,
+      "reported_houses": 2,
+      "explicit_first": 1,
+      "conditional_second": 1,
+      "other_assets_unquantified": true,
+      "actual_inheritance_title": null,
+      "actual_value": null
+    },
+    "loan": {
+      "year": 16,
+      "contract_month": "Phamenoth",
+      "contract_day": 29,
+      "due_month": "Pachon",
+      "due_day": 30,
+      "conditional_month_steps": 2,
+      "conditional_month_days": 30,
+      "conditional_elapsed_days": 61,
+      "wheat_principal_artabas": "45/2",
+      "interest_free_written": true,
+      "prior_father_wheat_debt_artabas": 14,
+      "conditional_difference_artabas": "17/2",
+      "conditional_prior_ratio": "45/28",
+      "actual_increment_reason": null,
+      "conditional_default_market_price_factor": "3/2",
+      "conditional_default_price_multiplier_artaba_equivalent": "135/4",
+      "actual_market_price": null,
+      "actual_paid_amount": null,
+      "actual_repayment": null,
+      "annual_interest_rate": null
+    },
+    "petition_pair": {
+      "two_distinct_TM_ids": true,
+      "shared_petition_roles": true,
+      "copy_mark": true,
+      "added_financial_scope_in_copy": true,
+      "endorsement_year": 6,
+      "endorsement_month": "Pauni",
+      "endorsement_day": 11,
+      "recorded_direction_against_new_charges": true,
+      "actual_distinct_petition_events": null,
+      "actual_collection": null,
+      "actual_execution": null
+    },
+    "aggregate_money": null
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare subsequent grain debt receipts and exact source petition variants, distinguishing acknowledgment, conditional default and collection."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Compare subsequent grain debt receipts and exact source petition variants, distinguishing acknowledgment, conditional default and collection."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Compare subsequent grain debt receipts and exact source petition variants, distinguishing acknowledgment, conditional default and collection."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Compare subsequent grain debt receipts and exact source petition variants, distinguishing acknowledgment, conditional default and collection."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Compare subsequent grain debt receipts and exact source petition variants, distinguishing acknowledgment, conditional default and collection."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Compare subsequent grain debt receipts and exact source petition variants, distinguishing acknowledgment, conditional default and collection."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Compare subsequent grain debt receipts and exact source petition variants, distinguishing acknowledgment, conditional default and collection."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Compare subsequent grain debt receipts and exact source petition variants, distinguishing acknowledgment, conditional default and collection."
+    }
+  ],
+  "limits": [
+    "Two houses reported, one each in two places; no valuation/title. Grain loan acknowledged in lieu of prior family debt; difference is arithmetic, not an interest rate or genuine new issue.",
+    "Default clause conditional 1.5 times future market price per artaba, not grain delivery or actual payment. Petition/copy share roles, distinct endorsement, no verified separate event/remedy."
+  ]
+}

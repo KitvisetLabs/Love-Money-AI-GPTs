@@ -18,7 +18,11 @@
 
 [69 curated research records / 20 preserved releases](datasets/chatgpt-context-summary/research_directions_v20_manifest.json). No raw transcript or full-account scope.
 
-## Latest historical-finance research R208
+## Latest historical-finance research R209
+
+[Grain debt, conditional default and petition copy scope](research/LM-HIST-REL-R209.md) · [machine evidence](research/datasets/LM-HIST-REL-R209.json). Distinguish prior debt, written obligation and actual payment.
+
+## Historical-finance research R208
 
 [Customary claims, seed oath and settlement docket](research/LM-HIST-REL-R208.md) · [machine evidence](research/datasets/LM-HIST-REL-R208.json). Separate claim, allocation, physical area and monetary evidence.
 

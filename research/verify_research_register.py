@@ -5285,6 +5285,33 @@ def verify_r208():
     assert F(d["reported_duty"],d["reported_copper_base"])==F(d["conditional_ratio"])==F(1,10) and d["base_occurrences"]==d["duty_occurrences"]==2 and d["actual_paid_amount"] is None and d["actual_title"] is None and m["aggregate_money"] is None and len(p["lane_status"])==8
     print("R208: customary claim, seed-area oath, property-loss allegation and nonduplicated bank docket")
 
+
+def verify_r209():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    from fractions import Fraction as F
+    import hashlib
+    p=json.loads((DATA / "LM-HIST-REL-R209.json").read_text(encoding="utf-8")); m=p["model"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+bytes([0])+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); a=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and all(t in txt for t in a["tokens"])
+    a,b,c=(m[k] for k in ("inheritance","loan","petition_pair"))
+    assert a["explicit_first"]+a["conditional_second"]==a["reported_houses"]==2 and a["actual_inheritance_title"] is None and a["actual_value"] is None
+    assert F(b["wheat_principal_artabas"])-b["prior_father_wheat_debt_artabas"]==F(b["conditional_difference_artabas"])==F(17,2) and F(b["wheat_principal_artabas"])/b["prior_father_wheat_debt_artabas"]==F(b["conditional_prior_ratio"])==F(45,28)
+    assert F(b["wheat_principal_artabas"])*F(b["conditional_default_market_price_factor"])==F(b["conditional_default_price_multiplier_artaba_equivalent"])==F(135,4) and b["interest_free_written"]
+    assert b["conditional_month_steps"]*b["conditional_month_days"]-b["contract_day"]+b["due_day"]==b["conditional_elapsed_days"]==61 and all(b[k] is None for k in ("actual_increment_reason","actual_market_price","actual_paid_amount","actual_repayment","annual_interest_rate"))
+    assert c["copy_mark"] and c["recorded_direction_against_new_charges"] and c["actual_distinct_petition_events"] is None and c["actual_collection"] is None and c["actual_execution"] is None and m["aggregate_money"] is None and len(p["lane_status"])==8
+    print("R209: inheritance claim, interest-free grain obligation, conditional default and petition copy scope")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -5492,3 +5519,4 @@ if __name__=="__main__":
     verify_r206()
     verify_r207()
     verify_r208()
+    verify_r209()
