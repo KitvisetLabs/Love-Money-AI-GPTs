@@ -32,7 +32,11 @@
 
 [69 curated research records / 20 preserved releases](datasets/chatgpt-context-summary/research_directions_v20_manifest.json). No raw transcript or full-account scope.
 
-## Latest historical-finance research R220
+## Latest historical-finance research R221
+
+- [R221 land register copy chain and oil concession claims](research/LM-HIST-REL-R221.md): repeated area24 vs distinct date, fractions34 3/32, separate claimed15/10 not paid.
+
+## Historical-finance research R220
 
 - [R220 additional grain, accounts and seed dispute](research/LM-HIST-REL-R220.md): additional1000 not total or delivery, separate money, oath/claim not settlement.
 

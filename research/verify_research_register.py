@@ -5632,6 +5632,34 @@ def verify_r220():
     assert e["unavailable_tm"]==3657 and e["unavailable_is_not_absence"] and e["actual_grain_aggregate"] is None and e["actual_same_transaction"] is None and len(p["lane_status"])==8
     print("R220: additional grain and separate money, accounts direction and seed complaint scope")
 
+def verify_r221():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    from fractions import Fraction as F
+    import hashlib
+    p=json.loads((DATA / "LM-HIST-REL-R221.json").read_text(encoding="utf-8")); m=p["model"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+bytes([0])+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); a=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and all(t in txt for t in a["tokens"])
+        if s["id"]=="land24": assert txt.split("<text>",1)[1].count('<num value="24"')==10
+        if s["id"]=="land_fraction": assert txt.split("<text>",1)[1].count('<num value="34"')==3
+    a,b,c,d,e,f=(m[k] for k in ("fiscal_staff","land24","land_fraction","oil_claim15","oil_claim10","cross_scope"))
+    assert sum(map(F,a["erased_number_components"]))==F(a["conditional_erased_number"])==F(1937,12) and a["erased_not_active"] and a["staff_conflict_reported"] and a["actual_erased_quantity_scope"] is None and a["actual_revenue"] is None and a["actual_execution"] is None
+    assert b["reported_area"]==24 and b["area_tokens"]+b["date_token24"]==10 and max(b["year2_tybis"])-min(b["year2_tybis"])==b["conditional_copy_chain_span_days"]==5 and b["reported_registry_lag"] and all(b[k] is None for k in ("actual_distinct_transfers","actual_title","actual_price"))
+    assert sum(map(F,c["reported_components"]))==F(c["conditional_area"])==F(1091,32) and c["repeated_printed_amount"]==3 and c["reported_registry_lag"] and all(c[k] is None for k in ("actual_distinct_transfers","actual_title","actual_price"))
+    assert d["forwarding_day"]-d["complaint_event_day"]==d["conditional_lag_days"]==3 and d["copper_talents_claimed"]-e["copper_talents_claimed"]==f["conditional_claim_label_difference"]==5 and all(x[k] is None for x in (d,e) for k in ("actual_damage","actual_payment"))
+    assert f["separate_claims_same_lessee"] and f["actual_aggregate_paid"] is None and f["actual_linked_claims"] is None and len(f["unavailable_pinned_tm"])==11 and f["absence_not_established"] and len(p["lane_status"])==8
+    print("R221: copy chain repeated area, erased numeral, separate oil claims")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -5851,3 +5879,4 @@ if __name__=="__main__":
     verify_r218()
     verify_r219()
     verify_r220()
+    verify_r221()

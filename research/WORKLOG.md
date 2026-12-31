@@ -314,3 +314,5 @@ undefined
 - R220 — TM3655/3656/3658/3659 separate additional grain and silver, account request, seed refusal and complaint. Owner Kanutsanan Pongpanna.
 
 - R143 — [five priorities, owner Kenya grass-flour lead, eleven projects](integration/CROSS_PROJECT_INTEGRATION_R143.md), 41 exact artifacts, ten checks, actual AW2510 pass, source follow-up. Owner Kanutsanan Pongpanna.
+
+- R221 — TM3660/3666/3667/3674/3675 erased label, land register copy chains and separate oil concession claims. Owner Kanutsanan Pongpanna.
