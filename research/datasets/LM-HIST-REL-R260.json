@@ -1,0 +1,189 @@
+{
+  "packet": "LM-HIST-REL-R260",
+  "task": "CORE Love Money / historical Thai VAT enactment and transitional contractual claims",
+  "input": "740500e0bd5ce968cc9eae8cd7799ee998a35024",
+  "access_date": "2026-12-31",
+  "local_date_ict": "2027-01-01",
+  "sources": [
+    {
+      "id": "ACT30",
+      "creator": "Thai Royal Gazette / Revenue Department",
+      "url": "https://www.rd.go.th/fileadmin/user_upload/kormor/newlaw/p30.pdf#page=1",
+      "locator": "Vol108 issue201, 21 Nov2534; actual scans p1–2 visually inspected, OCR heading year and p2 date/section digits differ; use image",
+      "rights": "Official public record, factual paraphrase only; no scan or full text republication",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "ACT30_P124",
+      "creator": "Thai Royal Gazette / Revenue Department",
+      "url": "https://www.rd.go.th/fileadmin/user_upload/kormor/newlaw/p30.pdf#page=124",
+      "locator": "Actual p124 scan visually inspected, §24 completed sale/service before 1 Jan2535, payment on/after not change scope",
+      "rights": "Official public record, factual paraphrase only; no scan or full text republication",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "RD_RULING",
+      "creator": "Thai Revenue Department",
+      "url": "https://www.rd.go.th/23773.html",
+      "locator": "8 Nov2542, กค0811/11483, reported contract, judgment2960/2540, ruling; original underlying judgment and remittance not retrieved",
+      "rights": "Official public record, factual paraphrase only; no scan or full text republication",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "RD_HISTORY",
+      "creator": "Thai Revenue Department",
+      "url": "https://www.rd.go.th/english/6043.html",
+      "locator": "Historical VAT implemented since1992 statement, not current rates or guidance",
+      "rights": "Official public record, factual paraphrase only; no scan or full text republication",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "RD_ANNUAL59",
+      "creator": "Thai Revenue Department",
+      "url": "https://www.rd.go.th/fileadmin/download/annual_report/annual_report59.pdf#page=71",
+      "locator": "2016 report says introduced1991; distinguish law preparation from operational cutover; not harmonize as same dates",
+      "rights": "Official public record, factual paraphrase only; no scan or full text republication",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "GATT_INDEX",
+      "creator": "GATT Secretariat",
+      "url": "https://gatt-disputes.wto.org/sites/default/files/books/GATT%20Analytical%20Index.pdf#page=203",
+      "locator": "Earlier R259 historical extension end 31 Dec1991, not evidence of compliance",
+      "rights": "Official public record, factual paraphrase only; no scan or full text republication",
+      "source_bytes_verified": false
+    }
+  ],
+  "prior_packets": [
+    "LM-HIST-REL-R259"
+  ],
+  "model": {
+    "dates": {
+      "assent": "1991-11-20",
+      "gazette": "1991-11-21",
+      "general_effect": "1991-11-22",
+      "gatt_end": "1991-12-31",
+      "vat_main": "1992-01-01",
+      "contract": "1990-02-23",
+      "reported_judgment": "1997-06-06",
+      "tax_ruling": "1999-11-08"
+    },
+    "derived": {
+      "assent_to_gazette": 1,
+      "gazette_to_general": 1,
+      "general_to_vat": 40,
+      "gatt_end_to_vat": 1
+    },
+    "sections": {
+      "general_day_after_gazette": true,
+      "main_1992": true,
+      "early_registration_sections": [
+        "81/1",
+        "81/3",
+        "85/1",
+        "85/3",
+        "86/2"
+      ],
+      "section24_completed_before_cutover_old_tax_even_later_payment": true
+    },
+    "reported_case": {
+      "contract_thb": 170000000,
+      "instalments": 18,
+      "vat_satang": 376770252,
+      "interest_satang": 128699474,
+      "total_satang": 505469726,
+      "conditional_historical_withholding_percent": 1,
+      "actual_payment": null,
+      "actual_withholding": null,
+      "judgment_original_not_retrieved": true
+    },
+    "cases": [
+      {
+        "completed": "1991-12-31",
+        "pay": "1992-01-15",
+        "registered": true,
+        "expected": "section24_old_scope"
+      },
+      {
+        "completed": "1992-01-01",
+        "pay": "1992-01-15",
+        "registered": true,
+        "expected": "section24_not_established"
+      },
+      {
+        "completed": null,
+        "pay": "1992-01-15",
+        "registered": true,
+        "expected": "hold_completion"
+      },
+      {
+        "completed": "1991-12-31",
+        "pay": "1992-01-15",
+        "registered": null,
+        "expected": "hold_registration"
+      }
+    ],
+    "limits": {
+      "actual_tax_incidence": null,
+      "actual_payment": null,
+      "actual_compliance": null,
+      "current_law": null,
+      "actual_peace_effect": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Trace original reported Supreme Court decision 2960/2540 and separate transitional decree249 scope; historic only."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Trace original reported Supreme Court decision 2960/2540 and separate transitional decree249 scope; historic only."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Trace original reported Supreme Court decision 2960/2540 and separate transitional decree249 scope; historic only."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Trace original reported Supreme Court decision 2960/2540 and separate transitional decree249 scope; historic only."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Trace original reported Supreme Court decision 2960/2540 and separate transitional decree249 scope; historic only."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Trace original reported Supreme Court decision 2960/2540 and separate transitional decree249 scope; historic only."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Trace original reported Supreme Court decision 2960/2540 and separate transitional decree249 scope; historic only."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Trace original reported Supreme Court decision 2960/2540 and separate transitional decree249 scope; historic only."
+    }
+  ],
+  "limits": [
+    "Actual scanned statute p1–2/p124 visually inspected; OCR corrupt headings not source date.",
+    "Reported judicial award and tax-department ruling are documentary statements, not proof of collection/payment; no original judgment.",
+    "Timing compatibility not proof of GATT causal compliance; no current legal advice."
+  ]
+}

@@ -460,3 +460,5 @@ undefined
 - LM CORE R259: [Thai GATT tax transition](LM-HIST-REL-R259.md). Distinguish request/adoption/enactment; conflicting date preserved. Research-owner: Kanutsanan Pongpanna.
 
 - R182: [independent A11/B5 and LMH PEACE R32 + ACCESS R26](integration/CROSS_PROJECT_INTEGRATION_R182.md). Research-owner: Kanutsanan Pongpanna.
+
+- LM CORE R260: [Thai VAT enactment and transitional claim](LM-HIST-REL-R260.md), statute scans and historical Revenue Department ruling. Research-owner: Kanutsanan Pongpanna.

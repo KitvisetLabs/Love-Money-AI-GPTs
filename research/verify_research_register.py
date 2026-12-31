@@ -6375,6 +6375,19 @@ def verify_r259():
     assert [e["kind"] for e in m["events"]]==["protocol_review","council_first_extension","government_request","contracting_party_decision"] and all(e["actual_tax_change"] is None for e in m["events"]) and all(v is None for v in m["limits"].values()) and all(m["scope"].values())
     print("R259 historical Thai tax transitions, request versus decision, implementation unknown")
 
+def verify_r260():
+    from datetime import date
+    m=json.loads((DATA/"LM-HIST-REL-R260.json").read_text(encoding="utf-8"))["model"]; t={k:date.fromisoformat(v) for k,v in m["dates"].items()}; d=m["derived"]
+    assert (t["gazette"]-t["assent"]).days==d["assent_to_gazette"]==1 and (t["general_effect"]-t["gazette"]).days==d["gazette_to_general"]==1
+    assert (t["vat_main"]-t["general_effect"]).days==d["general_to_vat"]==40 and (t["vat_main"]-t["gatt_end"]).days==d["gatt_end_to_vat"]==1
+    c=m["reported_case"]; assert c["vat_satang"]+c["interest_satang"]==c["total_satang"]==505469726 and c["actual_payment"] is None and c["actual_withholding"] is None
+    def classify(x):
+        if x["registered"] is None:return "hold_registration"
+        if x["completed"] is None:return "hold_completion"
+        return "section24_old_scope" if x["registered"] and date.fromisoformat(x["completed"])<t["vat_main"] else "section24_not_established"
+    assert all(classify(x)==x["expected"] for x in m["cases"]) and all(v is None for v in m["limits"].values())
+    print("R260 visually checked enactment, transitional scope and reported award; no actual settlement or current legal claim")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6633,3 +6646,4 @@ if __name__=="__main__":
     verify_r257()
     verify_r258()
     verify_r259()
+    verify_r260()
