@@ -328,3 +328,5 @@ undefined
 - R146 — [five priorities, source attribution, eleven projects](integration/CROSS_PROJECT_INTEGRATION_R146.md), 42 exact artifacts, eleven independent checks, actual AW2555 pass, SCM3 separate commit preserved. Owner Kanutsanan Pongpanna.
 
 - R224 — TM3691/3693/3696–3698 receipt/request, release and register category scopes. Owner Kanutsanan Pongpanna.
+
+- R147 — [five priorities, coproduct evidence and 11 projects](integration/CROSS_PROJECT_INTEGRATION_R147.md), 41 exact artifacts, ten independent checks, actual AW2570 pass, long R129 broad job completed. Owner Kanutsanan Pongpanna.

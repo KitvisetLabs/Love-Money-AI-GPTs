@@ -1,3 +1,5 @@
+- **R147:** [ห้าสายหลัก / 11 โครงการและแป้ง-โปรตีน](research/integration/CROSS_PROJECT_INTEGRATION_R147.md) · [Machine ledger](research/integration/cross_project_integration_r147.json) · SCM15 cases, AW2570 pass, 41 source pins; R129 long CI complete.
+
 - **R146:** [ห้าสายหลัก / 11 โครงการ และแหล่งแป้ง-โปรตีน](research/integration/CROSS_PROJECT_INTEGRATION_R146.md) · [Machine ledger](research/integration/cross_project_integration_r146.json) · SCM12 union cases & target permutation, AW2555 pass, 42 pins, 11 independent checks.
 
 - **R145:** [ห้าสายหลัก / 11 โครงการและแหล่งที่มาของอะไมโลส](research/integration/CROSS_PROJECT_INTEGRATION_R145.md) · [Machine ledger](research/integration/cross_project_integration_r145.json) · SCM20 cases, AW2540 pass, 41 source pins, ten independent checks.
