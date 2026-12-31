@@ -6,7 +6,11 @@
 
 [69 curated research records / 20 preserved releases](datasets/chatgpt-context-summary/research_directions_v20_manifest.json). No raw transcript or full-account scope.
 
-## Latest historical-finance research R205
+## Latest historical-finance research R206
+
+[Repeated bank key and service-right stages](research/LM-HIST-REL-R206.md) · [machine evidence](research/datasets/LM-HIST-REL-R206.json). Separate archival evidence and actual payment.
+
+## Historical-finance research R205
 
 [Service-right fractions and price acknowledgment](research/LM-HIST-REL-R205.md) · [machine evidence](research/datasets/LM-HIST-REL-R205.json). Historical tax records separate from explicit receipt and actual payment.
 

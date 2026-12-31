@@ -5205,6 +5205,33 @@ def verify_r205():
     assert len(p["lane_status"])==8
     print("R205: service-right fraction, witness count, separate bank assessment and full price acknowledgment scope")
 
+
+def verify_r206():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    from fractions import Fraction as F
+    import hashlib
+    p=json.loads((DATA / "LM-HIST-REL-R206.json").read_text(encoding="utf-8")); m=p["model"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+bytes([0])+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); a=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and all(t in txt for t in a["tokens"])
+    a,b=m["bank_dockets"]; keys=["year","month","day","bank","banker","tax_farmer","reviewer","payer_role","talents","copper_duty"]
+    assert len(keys)==m["document_identity"]["shared_bank_fields"] and tuple(a[k] for k in keys)==tuple(b[k] for k in keys)
+    for r in (a,b): assert r["talents"]*6000==r["conditional_base_drachmas"] and F(r["copper_duty"],r["conditional_base_drachmas"])==F(r["ratio"])==F(1,10)
+    i=m["document_identity"]; assert i["documentary_bank_key_count"]==1 and i["separate_TM_ids"] and all(i[k] is None for k in ("distinct_transactions","actual_aggregate_duty","actual_paid_amount"))
+    c=m["agreement"]; assert c["conditional_month_length"]-c["day"]+c["bank_day"]==c["conditional_elapsed_days"]==49 and c["copy_age_original"]==60 and c["copy_age_normalized"]==c["full_age"]==69 and c["actual_title"] is None
+    assert m["fragment"]["amount"] is None and m["unavailable"]["absence_of_transaction"] is None and m["stage"]["different_condition"] and m["stage"]["aggregate_fraction"] is None and len(p["lane_status"])==8
+    print("R206: repeated bank key, editorial age correction, stage-specific rights and unavailable source controls")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -5409,3 +5436,4 @@ if __name__=="__main__":
     verify_r203()
     verify_r204()
     verify_r205()
+    verify_r206()

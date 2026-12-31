@@ -254,3 +254,5 @@ undefined
 - R205 — TM3575–3578 exact source, conditional three twentieth levies, service-right fraction and witness count, explicit acknowledgment without asserted cash transfer. Owner Kanutsanan Pongpanna.
 
 - R128 — [five priorities and eleven repos](integration/CROSS_PROJECT_INTEGRATION_R128.md), 41 pins, eight independent calculations, actual source checks, broad UQ pending. Owner Kanutsanan Pongpanna.
+
+- R206 — TM3579–3582 exact source, repeated bank key, textual correction and different service-right stages, unknown actual transfers. Owner Kanutsanan Pongpanna.
