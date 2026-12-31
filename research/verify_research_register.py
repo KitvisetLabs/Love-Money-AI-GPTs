@@ -6010,6 +6010,29 @@ def verify_r238():
     assert all(v is None for v in d["limits"].values())
     print("R238 historical reported audited funds versus cash, no current or beneficiary claim")
 
+def verify_r239():
+    from decimal import Decimal as D
+    m=json.loads((DATA/"LM-HIST-REL-R239.json").read_text(encoding="utf-8"),parse_float=D)["model"]
+    a,b=m["years"]; d=m["derived"]
+    for y in (a,b):
+        assert y["opening_funds"]+y["fund_change"]==y["closing_funds"]
+        assert y["endowment_balance_sheet"]+y["pension_reserve"]==y["endowment_after_pension"]==y["base_endowment"]+y["unapplied_return"]
+        assert y["endowment_after_pension"]+y["restricted"]==y["closing_funds"]
+        assert y["investment_return"]+y["other_movements"]==y["fund_change"]
+        assert y["operating_before_pensions"]-y["pension_cash_paid"]==y["net_operating"]
+        assert y["net_operating"]+y["net_investing"]==y["cash_flow_change"]
+        assert y["opening_cash"]+y["cash_flow_change"]+y["exchange"]==y["closing_cash"]==y["cash_at_bank"]+y["money_market_funds"]
+        assert y["non_pension_charitable_spend"]+y["pension_accounting_charge"]==y["including_pension_charitable_spend"]
+        assert y["others_deposits"]+y["others_trust_funds"]==y["held_for_others_excluded"]
+    assert a["closing_funds"]==b["opening_funds"] and a["closing_cash"]==b["opening_cash"]
+    assert b["closing_cash"]-b["opening_cash"]==d["cash_balance_change_2024"]
+    assert b["non_pension_charitable_spend"]-a["non_pension_charitable_spend"]==d["non_pension_charitable_increase"]
+    assert b["pension_accounting_charge"]-a["pension_accounting_charge"]==d["accounting_pension_charge_change"]
+    assert b["pension_cash_paid"]-a["pension_cash_paid"]==d["actual_cash_pension_payment_change"]
+    assert b["closing_funds"]+b["held_for_others_excluded"]==d["conditional_2024_others_if_incorrectly_added"]
+    assert all(v is None for v in m["limits"].values())
+    print("R239 dated audited endowment, cash, pension and outside-balance monies; no actual recipient claim")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6247,3 +6270,4 @@ if __name__=="__main__":
     verify_r236()
     verify_r237()
     verify_r238()
+    verify_r239()

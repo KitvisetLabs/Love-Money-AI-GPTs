@@ -1,0 +1,161 @@
+{
+  "packet": "LM-HIST-REL-R239",
+  "task": "CORE:Love-Money-AI-GPTs / global monetary institutions and political economy",
+  "input": "9c92eb099ad017d43de42946c840adb90bfc3655",
+  "access_date": "2026-12-31",
+  "sources": [
+    {
+      "id": "CCE-ANNUAL-2024",
+      "creator": "Church Commissioners for England, Annual Report and Financial Statements for year ended 31 December 2024",
+      "url": "https://www.churchofengland.org/sites/default/files/2026-09/CCE-Annual-Report-2024.pdf",
+      "locator": "printed pp46–47 review; 72–73 independent audit opinion; 86–88 consolidated balance and cash; notes18 and22 p~130–139 funds and money held for others",
+      "rights": "Factual selected aggregates, independent arithmetic only; no copied tables or images, exact reuse license not verified",
+      "source_bytes_verified": false
+    }
+  ],
+  "model": {
+    "institution": {
+      "name": "Church Commissioners for England and consolidated group",
+      "year_end": "2024-12-31",
+      "prior_year_end": "2023-12-31",
+      "audit_opinion_reported": true,
+      "consolidated": true,
+      "currency_unit": "million GBP, one decimal printed arithmetic"
+    },
+    "years": [
+      {
+        "year": 2023,
+        "opening_funds": 9056.8,
+        "fund_change": 42.5,
+        "closing_funds": 9099.3,
+        "endowment_balance_sheet": 9179.7,
+        "pension_reserve": -81.1,
+        "restricted": 0.7,
+        "base_endowment": 2596,
+        "unapplied_return": 6502.6,
+        "endowment_after_pension": 9098.6,
+        "investment_return": 430.7,
+        "other_movements": -388.2,
+        "operating_before_pensions": -35.2,
+        "pension_cash_paid": 120.6,
+        "net_operating": -155.8,
+        "net_investing": 435.8,
+        "cash_flow_change": 280,
+        "exchange": -34.9,
+        "opening_cash": 422.2,
+        "closing_cash": 667.3,
+        "cash_at_bank": 71.2,
+        "money_market_funds": 596.1,
+        "non_pension_charitable_spend": 223,
+        "including_pension_charitable_spend": 387.1,
+        "pension_accounting_charge": 164.1,
+        "others_deposits": 14.6,
+        "others_trust_funds": 11.3,
+        "held_for_others_excluded": 25.9
+      },
+      {
+        "year": 2024,
+        "opening_funds": 9099.3,
+        "fund_change": 794.3,
+        "closing_funds": 9893.6,
+        "endowment_balance_sheet": 9966.2,
+        "pension_reserve": -73.4,
+        "restricted": 0.8,
+        "base_endowment": 2568.5,
+        "unapplied_return": 7324.3,
+        "endowment_after_pension": 9892.8,
+        "investment_return": 1058.5,
+        "other_movements": -264.2,
+        "operating_before_pensions": 342.1,
+        "pension_cash_paid": 124.1,
+        "net_operating": 218,
+        "net_investing": -213.4,
+        "cash_flow_change": 4.6,
+        "exchange": 15.3,
+        "opening_cash": 667.3,
+        "closing_cash": 687.2,
+        "cash_at_bank": 57.5,
+        "money_market_funds": 629.7,
+        "non_pension_charitable_spend": 283.2,
+        "including_pension_charitable_spend": 269.9,
+        "pension_accounting_charge": -13.3,
+        "others_deposits": 13.7,
+        "others_trust_funds": 11.6,
+        "held_for_others_excluded": 25.3
+      }
+    ],
+    "derived": {
+      "net_fund_increase_2024": 794.3,
+      "cash_balance_change_2024": 19.9,
+      "non_pension_charitable_increase": 60.2,
+      "accounting_pension_charge_change": -177.4,
+      "actual_cash_pension_payment_change": 3.5,
+      "change_cash_at_bank": -13.7,
+      "change_money_market": 33.6,
+      "conditional_2024_others_if_incorrectly_added": 9918.9
+    },
+    "limits": {
+      "actual_current_value": null,
+      "actual_current_free_cash": null,
+      "actual_recipient_access": null,
+      "actual_title": null,
+      "actual_transfers_by_beneficiary": null,
+      "actual_causal_peace_effect": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare source-specific audited endowment, restricted resources, cash and actual recipient access; do not infer religious rank or financial rights."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Compare source-specific audited endowment, restricted resources, cash and actual recipient access; do not infer religious rank or financial rights."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Compare source-specific audited endowment, restricted resources, cash and actual recipient access; do not infer religious rank or financial rights."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Compare source-specific audited endowment, restricted resources, cash and actual recipient access; do not infer religious rank or financial rights."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Compare source-specific audited endowment, restricted resources, cash and actual recipient access; do not infer religious rank or financial rights."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Compare source-specific audited endowment, restricted resources, cash and actual recipient access; do not infer religious rank or financial rights."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Compare source-specific audited endowment, restricted resources, cash and actual recipient access; do not infer religious rank or financial rights."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Compare source-specific audited endowment, restricted resources, cash and actual recipient access; do not infer religious rank or financial rights."
+    }
+  ],
+  "limits": [
+    "Dated consolidated reports disclose unmodified audit opinion, not independent re-audit or transaction-level receipt verification. Amounts rounded to million GBP one decimal.",
+    "Note18 endowment after pension reserve and balance-sheet endowment before reserve are distinct. Cash equivalents include money market funds; non-pension expenditure and accounting pension charge are not cash distribution.",
+    "Amounts held for others explicitly outside balance sheets. No current valuation, beneficiary delivery, legal conclusion, investment guidance, group ranking, supernatural or peace efficacy."
+  ]
+}
