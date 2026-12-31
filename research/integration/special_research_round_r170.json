@@ -1,0 +1,117 @@
+{
+  "round": "R170",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R170:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "b4a3cfc0d5b896c667b340a39ec8462f7ce72618",
+          "path": "benchmarks/results/scm-gate002-margin-context-binding-2026-12-31.json",
+          "blob": "4db1d1bed78913fb490cc98814b26a4357bab605"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "b4a3cfc0d5b896c667b340a39ec8462f7ce72618",
+          "path": "docs/SCM_GATE002_MARGIN_CONTEXT_BINDING_2026-12-31.md",
+          "blob": "1738f1017120b180208fe5abba6f6a21bd5ac975"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "df088d79e343bdd420d3d340f4412b1bb435a1b0",
+          "path": "research_tracks/QGR-008_G_PHASE80_SCM2_TOY_RATIONAL_CUT_PIN_2026-12-31.md",
+          "blob": "19d1d147b1a1cdcda3677e14cbb8a7340b9c9d68"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "df088d79e343bdd420d3d340f4412b1bb435a1b0",
+          "path": "research_tracks/QGR-008_G_PHASE80_SCM2_TOY_RATIONAL_CUT_PIN_2026-12-31.json",
+          "blob": "85ae926327a43643ca8b3a6aac3413bf8a1c5696"
+        }
+      ],
+      "delta": "1088 canonical rational controls64 accepted1024 held; new96 wrong/missing/foreign context binding. QGR exact25/6 and equivalent50/12 accepted toy only, six held.",
+      "next": "Separate explicit missing evidence and exact boundary scopes.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R170:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "2bd5142c9188079d34594a3d670bbdd7befdfe51",
+          "path": "docs/aw_g03gs_riceberry_water_productivity_table_scope.json",
+          "blob": "b6e8897baea6161b878978d608c229e4ac995ca6"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "2bd5142c9188079d34594a3d670bbdd7befdfe51",
+          "path": "docs/aw_g03gt_digit_grass_analogue_rainwater_mixture_scope.json",
+          "blob": "ae808d77d180a871f181bca672284c1067ef2bbf"
+        }
+      ],
+      "delta": "Riceberry ratio-of-means WP .678825 vs printed .80; irrigation savings36.73% vs total31.73%; Australian digit analogue1.46kg/m³ rain, mixed lucerne>67%, not Pangola evidence.",
+      "next": "Matched actual water service and cost.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R170:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "f1d3df9bd3a570d9b65ef45496779816d68475f9",
+          "path": "research/operations/PG_R170_AIR_N_MULTIYEAR_YIELD_SCOPE_2026-12-31.md",
+          "blob": "51fe4f591727e1e4679d5910f10513173525fd7e"
+        }
+      ],
+      "delta": "Japan three-year Azolla yield3929–7459kg/ha, same authors as adverse earlier study, no air-N provenance.",
+      "next": "Mass provenance and safety constraints.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R170:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "f1d3df9bd3a570d9b65ef45496779816d68475f9",
+          "path": "research/operations/PG_R170_FUEL_THAI_RESIDUE_ALLOCATION_SCOPE_2026-12-31.md",
+          "blob": "8a09fc9595a8d494bafaf12502e4d273e20d1248"
+        }
+      ],
+      "delta": "Thai rice/sugarcane/palm allocation .051/.036/.243; hypothetical gross1000 yields51/36/243, rank reversal if base differs; no finished fuel.",
+      "next": "High level LCA boundaries, no hazardous process.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R170:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "f1d3df9bd3a570d9b65ef45496779816d68475f9",
+          "path": "research/operations/PG_R170_FOOD_FONIO_SETBACK_DEFINITION_KENYA_SCOPE_2026-12-31.md",
+          "blob": "0b520a0bc7614e82f46af572e3fe79db417c980c"
+        }
+      ],
+      "delta": "Benin two fonio landraces equal peak2668.5cP; printed setback518/1042.5 matches final−peak not final−trough1817/2119.5, R168 assumed definition conditional only; Kenya certificate number unknown, no Pangola food.",
+      "next": "Direct species/part and safety evidence, no consumption.",
+      "sublanes": [],
+      "accepted_endpoint": null
+    }
+  ]
+}

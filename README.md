@@ -1,3 +1,5 @@
+- **R170:** [16 สายหลักสองชุดและ LMH PEACE R20 + ACCESS R14](research/integration/CROSS_PROJECT_INTEGRATION_R170.md) · [A 11](research/integration/core_research_round_r170.json) · [B 5](research/integration/special_research_round_r170.json).
+
 - **LM CORE R247:** [Gambia ปิดบัญชีกับผลการประเมินโครงการ](research/LM-HIST-REL-R247.md) · [machine packet](research/datasets/LM-HIST-REL-R247.json).
 
 - **R169:** [16 สายหลักสองชุดและ LMH PEACE R19 + ACCESS R13](research/integration/CROSS_PROJECT_INTEGRATION_R169.md) · [A 11](research/integration/core_research_round_r169.json) · [B 5](research/integration/special_research_round_r169.json).
