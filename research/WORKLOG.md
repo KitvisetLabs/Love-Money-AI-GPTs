@@ -302,3 +302,5 @@ undefined
 - R217 — TM3640/3642–3644; house fragment, temple revenue protection, jurisdiction referral, fiscal category/period distinctions, no actual payment. Owner Kanutsanan Pongpanna.
 
 - R140 — [five priorities and eleven projects](integration/CROSS_PROJECT_INTEGRATION_R140.md), 43 exact artifacts, nine scope checks, AW2465 pass and LKL title-source correction with prior failure retained. Owner Kanutsanan Pongpanna.
+
+- R218 — year51 pledges and measured acknowledgment; conditional difference one, future annual obligation and missing text controls. Owner Kanutsanan Pongpanna.

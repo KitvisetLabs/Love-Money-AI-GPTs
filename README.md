@@ -26,7 +26,11 @@
 
 [69 curated research records / 20 preserved releases](datasets/chatgpt-context-summary/research_directions_v20_manifest.json). No raw transcript or full-account scope.
 
-## Latest historical-finance research R217
+## Latest historical-finance research R218
+
+- [R218 grain roles, promises vs measured acknowledgment](research/LM-HIST-REL-R218.md): conditional wheat100/pulse60 versus acknowledged wheat100/pulse61; restored terms and unmatched roles; no aggregate.
+
+## Historical-finance research R217
 
 [รายได้วัดและอำนาจพิจารณา / institutional revenue and jurisdiction](research/LM-HIST-REL-R217.md) · [machine evidence](research/datasets/LM-HIST-REL-R217.json). Documentary instructions and fiscal categories not receipts or current authority.
 

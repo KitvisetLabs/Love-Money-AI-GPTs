@@ -5546,6 +5546,38 @@ def verify_r217():
     assert all(d[k] is None for k in ("actual_first_relationship","actual_collection","actual_cross_category_total","actual_realized_lease_receipts")) and e["royal_orders_distinct_from_actual_enforcement"] and e["actual_aggregate_money"] is None and len(p["lane_status"])==8
     print("R217: property fragment and revenue instructions, jurisdiction and non-combinable fiscal categories")
 
+def verify_r218():
+    from urllib.request import urlopen
+    from urllib.error import HTTPError,URLError
+    from time import sleep
+    import hashlib
+    p=json.loads((DATA / "LM-HIST-REL-R218.json").read_text(encoding="utf-8")); m=p["model"]
+    for s in p["sources"]:
+        for i in range(4):
+            try:
+                with urlopen(s["raw_url"],timeout=20) as response: raw=response.read()
+                break
+            except (HTTPError,URLError,TimeoutError):
+                if i==3: raise
+                sleep(2**i)
+        assert hashlib.sha1(b"blob "+str(len(raw)).encode()+bytes([0])+raw).hexdigest()==s["blob"]
+        txt=raw.decode("utf-8"); a=next(x for x in p["source_anchors"] if x["source"]==s["id"])
+        assert "Creative Commons Attribution 3.0 License" in " ".join(txt.split()) and all(t in txt for t in a["tokens"])
+    a,b,c,d,e=(m[k] for k in ("pledges","royal_direction","measured_ack","cross_scope","missing_text_control"))
+    assert sum(a["menches_pulse_parts"])==a["menches_pulse_total"]==50 and sum(a["dorion_pulse_parts"])==a["dorion_pulse_total"]==10
+    assert a["menches_wheat"]+a["menches_pulse_total"]==a["menches_total"]==100 and a["dorion_wheat"]+a["dorion_pulse_total"]==a["dorion_total"]==60
+    assert a["menches_wheat"]+a["dorion_wheat"]==a["conditional_pledge_wheat_sum"]==100 and 50+10==a["conditional_pledge_pulse_sum"]==60 and a["dorion_omitted_numeral_restored"] and a["actual_delivery"] is None
+    assert b["annual_wheat_artabas"]/b["arouras"]==b["conditional_artabas_per_aroura"]==5 and b["private_shortfall_obligation"] and b["actual_yield"] is None and b["actual_royal_delivery"] is None
+    assert sum(c["documentary_pulse_parts"])==c["documentary_pulse_total"]==61 and c["documentary_wheat"]+61==c["documentary_grain_sum"]==161 and c["restored_pulse_entries"]
+    assert 2*c["future_annual_wheat"]==c["conditional_default_double"]==100 and c["future_annual_wheat"]*c["conditional_copper_per_artaba"]==c["conditional_full50_price_copper"]==100000
+    assert c["actual_future_delivery"] is None and c["actual_collection"] is None
+    prior=[x+y for x,y in zip(a["menches_pulse_parts"],[0,3,3,3,1,0])]
+    assert [x-y for x,y in zip(c["documentary_pulse_parts"],prior)]==d["conditional_part_differences"]==[0,0,0,1,0,0]
+    assert c["documentary_wheat"]-a["conditional_pledge_wheat_sum"]==d["conditional_wheat_difference"]==0 and 61-60==d["conditional_pulse_difference"]==1
+    assert d["different_roles_and_restoration"] and all(d[k] is None for k in ("actual_same_transaction","actual_explanation_of_difference","actual_aggregate_grain"))
+    assert e["exact_metadata_records"]==2 and e["edition_text_available"]==0 and e["actual_absence_of_historical_documents"] is None and len(p["lane_status"])==8
+    print("R218: distinct pledges, measured acknowledgment, nominal future obligation and text-absent metadata")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -5762,3 +5794,4 @@ if __name__=="__main__":
     verify_r215()
     verify_r216()
     verify_r217()
+    verify_r218()
