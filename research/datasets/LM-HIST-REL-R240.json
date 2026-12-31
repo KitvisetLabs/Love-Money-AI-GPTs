@@ -1,0 +1,176 @@
+{
+  "packet": "LM-HIST-REL-R240",
+  "task": "CORE:Love-Money-AI-GPTs / global monetary institutions and political economy",
+  "input": "75b88dbbfb371fa631733eb657500e27a1370209",
+  "access_date": "2026-12-31",
+  "sources": [
+    {
+      "id": "FRUS-1921-D844",
+      "creator": "US Department of State Office of the Historian, FRUS 1921 vol. II treaty series 655",
+      "url": "https://history.state.gov/historicaldocuments/frus1921v02/d844",
+      "locator": "pp867–876, treaty arts I, IV, VII, XIV, XVI–XVIII and annex protocol I–IV; editorial footnote 4",
+      "rights": "US government historical facts and original analytic paraphrase; no copied treaty text",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "LNTS-1921-V6",
+      "creator": "League of Nations Treaty Series volume6 (1921), reproduced by UN Treaty Collection",
+      "url": "https://treaties.un.org/doc/publication/unts/lon/volume%206/v6.pdf#page=292",
+      "locator": "printed293–305, protocol 2 and 4; exchange note",
+      "rights": "Selected historical facts, no reproduced pages, exact edition reuse rights not verified",
+      "source_bytes_verified": false
+    },
+    {
+      "id": "TH-MFA-FACSIMILE",
+      "creator": "Thai Ministry of Foreign Affairs historical facsimile",
+      "url": "https://image.mfa.go.th/mfa/0/6p4M7ae5k9/ENG_%282%29.pdf#page=1",
+      "locator": "facsimile 12 pages; current text extraction not independently readable",
+      "rights": "Reference only; no reproduced scan, no byte claim",
+      "source_bytes_verified": false
+    }
+  ],
+  "model": {
+    "dates": {
+      "signed": "1920-12-16",
+      "senate_advice": "1921-04-27",
+      "siam_ratification": "1921-04-29",
+      "us_ratification": "1921-05-06",
+      "exchange": "1921-09-01",
+      "effective": "1921-09-01",
+      "proclaimed": "1921-10-12",
+      "signature_exchange_days": 259,
+      "exchange_proclamation_days": 41,
+      "nominal_initial_years": 10,
+      "notice_months": 12
+    },
+    "predicates": {
+      "article_i_trade_and_religion_subject_to_local_law": true,
+      "article_i_ordinary_internal_tax_nondiscrimination": true,
+      "article_i_forced_loan_exemption_distinct": true,
+      "article_iv_court_access_documentary": true,
+      "article_vii_tariff_autonomy_assent_conditional": true,
+      "article_xiv_temporary_consular_custody_pending_administration": true,
+      "article_xiv_beneficial_ownership_consul": false,
+      "article_xvi_replacement_at_exchange": true,
+      "protocol_ii_non_dika_pending_case_and_covered_defendant_written_requisition": true,
+      "protocol_ii_temporal_condition_code_effective_plus_five_years": true,
+      "actual_code_effective_dates": null
+    },
+    "synthetic_cases": [
+      {
+        "id": "A",
+        "claim": "1921-08-01",
+        "first_action": "1921-08-15",
+        "pending_us_official_on_exchange": true,
+        "transfer_claim": false,
+        "expected": "IV-b_continuation",
+        "actual_final_forum": null
+      },
+      {
+        "id": "B",
+        "claim": "1921-08-01",
+        "first_action": "1921-09-02",
+        "pending_us_official_on_exchange": false,
+        "transfer_claim": false,
+        "expected": "IV-a_siamese_default",
+        "actual_final_forum": null
+      },
+      {
+        "id": "C",
+        "claim": "1921-08-01",
+        "first_action": null,
+        "pending_us_official_on_exchange": null,
+        "transfer_claim": false,
+        "expected": "unknown_filing_scope",
+        "actual_final_forum": null
+      },
+      {
+        "id": "D",
+        "claim": "1921-08-01",
+        "first_action": "1921-09-02",
+        "pending_us_official_on_exchange": false,
+        "transfer_claim": true,
+        "transfer_written_requisition": null,
+        "transfer_eligible_defendant": null,
+        "transfer_code_window": null,
+        "transfer_non_dika": null,
+        "expected": "II_transfer_unverified",
+        "actual_final_forum": null
+      },
+      {
+        "id": "E",
+        "claim": "1921-08-01",
+        "first_action": "1921-09-01",
+        "pending_us_official_on_exchange": null,
+        "transfer_claim": false,
+        "expected": "unknown_filing_scope",
+        "actual_final_forum": null
+      }
+    ],
+    "limits": {
+      "actual_current_law": null,
+      "actual_docket": null,
+      "actual_tariff_rate": null,
+      "actual_trade_volume": null,
+      "actual_tax_collected": null,
+      "actual_custody_transfer": null,
+      "actual_recipient_benefits": null,
+      "actual_peace_effect": null
+    }
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Inspect plates CLV–CLVIII and edition context.",
+      "next": "Compare actual historical implementation/docket or tariff records; distinguish treaty text, effective dates, action/entry and outcomes."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Seek explicit church/public tax transaction.",
+      "next": "Compare actual historical implementation/docket or tariff records; distinguish treaty text, effective dates, action/entry and outcomes."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Do not infer enslaved status from children mention; compare explicit contracts.",
+      "next": "Compare actual historical implementation/docket or tariff records; distinguish treaty text, effective dates, action/entry and outcomes."
+    },
+    {
+      "id": "LM-REL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Compare church account roles, not personal faith.",
+      "next": "Compare actual historical implementation/docket or tariff records; distinguish treaty text, effective dates, action/entry and outcomes."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Preserve uncertain denominators and missing subtotal.",
+      "next": "Compare actual historical implementation/docket or tariff records; distinguish treaty text, effective dates, action/entry and outcomes."
+    },
+    {
+      "id": "LM-AI",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Distinguish manuscript side and metadata entities; LM027 held.",
+      "next": "Compare actual historical implementation/docket or tariff records; distinguish treaty text, effective dates, action/entry and outcomes."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "No spiritual inference from financial fragment.",
+      "next": "Compare actual historical implementation/docket or tariff records; distinguish treaty text, effective dates, action/entry and outcomes."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "Use independently dated accounting/receipt data.",
+      "next": "Compare actual historical implementation/docket or tariff records; distinguish treaty text, effective dates, action/entry and outcomes."
+    }
+  ],
+  "limits": [
+    "Historical documentary text, not current law; signing, ratification, exchange, proclamation and actual implementation distinct.",
+    "Equal internal charges are not tax exemption. Forced loan exemption, commercial/religious freedom, ordinary taxes, and tariff conditions are separate scopes. Temporary custody not beneficial ownership.",
+    "Protocol IV default/continuation and separate II exception are not actual case history. Same-day case without timing details held. No code effective dates verified or actual docket/peace proof."
+  ]
+}

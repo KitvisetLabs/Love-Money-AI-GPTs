@@ -6033,6 +6033,23 @@ def verify_r239():
     assert all(v is None for v in m["limits"].values())
     print("R239 dated audited endowment, cash, pension and outside-balance monies; no actual recipient claim")
 
+def verify_r240():
+    from datetime import date
+    m=json.loads((DATA/"LM-HIST-REL-R240.json").read_text(encoding="utf-8"))["model"]
+    d=m["dates"]; e=date.fromisoformat(d["exchange"])
+    assert (e-date.fromisoformat(d["signed"])).days==d["signature_exchange_days"] and d["effective"]==d["exchange"]
+    assert (date.fromisoformat(d["proclaimed"])-e).days==d["exchange_proclamation_days"]
+    p=m["predicates"]; assert p["article_i_ordinary_internal_tax_nondiscrimination"] and p["article_i_forced_loan_exemption_distinct"] and p["article_xiv_beneficial_ownership_consul"] is False and p["actual_code_effective_dates"] is None
+    def route(c):
+        if c["transfer_claim"]:return "II_transfer_unverified"
+        if c["pending_us_official_on_exchange"] is True:return "IV-b_continuation"
+        if c["first_action"] is not None and date.fromisoformat(c["first_action"])>e and c["pending_us_official_on_exchange"] is False:return "IV-a_siamese_default"
+        return "unknown_filing_scope"
+    assert len({c["claim"] for c in m["synthetic_cases"]})==1
+    assert all(route(c)==c["expected"] and c["actual_final_forum"] is None for c in m["synthetic_cases"])
+    assert all(v is None for v in m["limits"].values())
+    print("R240 historical treaty dates, conditional scopes and fictional case routes; no actual result or current law")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6271,3 +6288,4 @@ if __name__=="__main__":
     verify_r237()
     verify_r238()
     verify_r239()
+    verify_r240()
