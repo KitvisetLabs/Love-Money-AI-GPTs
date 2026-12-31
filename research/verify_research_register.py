@@ -6163,6 +6163,31 @@ def verify_r245():
     assert all(v is None for v in m["limits"].values())
     print("R245 exact certified 2024 carry and 2025 cents, commitment/deposit and approval scope separate")
 
+
+def verify_r246():
+    m=json.loads((DATA/"LM-HIST-REL-R246.json").read_text(encoding="utf-8"))["model"]
+    p=m["project"]; d=m["derived"]; rows=m["historical_annex_rows"]
+    assert sum(p["allocation_cents"])==d["total_alloc_cents"]==150000000
+    assert sum(p["proposed_first_cents"])==d["first_cents"]==105000000
+    assert sum(p["proposed_second_cents"])==d["second_cents"]==45000000
+    assert [a-b-c for a,b,c in zip(p["allocation_cents"],p["proposed_first_cents"],p["proposed_second_cents"])]==d["recipient_residual_cents"]==[0,0,0]
+    assert p["allocation_cents"][0]-p["terminal_fao_display_dollars"]*100==d["terminal_fao_display_delta_cents"]==60
+    a,b,c,e,f=rows
+    assert a["project"]==b["project"] and a["agency"]==b["agency"] and a["status"]!=b["status"]
+    assert [b[k]-a[k] for k in ("approved","net","spent")]==d["same_lbr_project_year_delta"]==[0,0,0]
+    assert b["net"]-b["spent"]==d["net_minus_spend"]==79966
+    assert abs(b["spent"]/b["net"]-d["delivery_ratio"])<1e-14
+    assert b["approved"]*p["terminal_implementation_approx_pct"]//100==d["conditional_98pct_times_budget"]
+    assert d["conditional_98pct_times_budget"]-b["spent"]==d["conditional_difference_vs_annex"]==49966
+    assert p["terminal_report_gender_spend_dollars"]/p["gender_budget_dollars"]==d["gender_budget_ratio"]
+    assert p["terminal_initial_enrolled"]*p["terminal_approx_access_pct"]//100==d["conditional_enrolled_times_approx_pct"]
+    assert c["net"]==c["spent"] and c["status"]=="Operationally Closed"
+    assert e["project"]==f["project"] and e["agency"]!=f["agency"]
+    assert e["approved"]+f["approved"]==d["gambia_two_org_approved"] and e["net"]+f["net"]==d["gambia_two_org_net"]
+    assert d["gambia_two_org_approved"]-d["gambia_two_org_net"]==d["gambia_approved_minus_net"]==5324
+    assert all(v is None for v in m["limits"].values())
+    print("R246 Liberia project date state and planned suballocations, approximate outcomes held")
+
 if __name__=="__main__":
     main()
     verify_r02()
@@ -6407,3 +6432,4 @@ if __name__=="__main__":
     verify_r243()
     verify_r244()
     verify_r245()
+    verify_r246()

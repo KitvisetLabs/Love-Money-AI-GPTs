@@ -402,3 +402,5 @@ undefined
 - LM CORE R245: [PBF 2025 certified carry, commitments and approvals](LM-HIST-REL-R245.md). Research-owner: Kanutsanan Pongpanna.
 
 - R168: [independent A11/B5 and LMH PEACE R18 + ACCESS R12](integration/CROSS_PROJECT_INTEGRATION_R168.md). Research-owner: Kanutsanan Pongpanna.
+
+- LM CORE R246: [Liberia PBF project-level close status vs funding](LM-HIST-REL-R246.md). Research-owner: Kanutsanan Pongpanna.
