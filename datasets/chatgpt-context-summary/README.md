@@ -163,3 +163,6 @@ The owner confirmed publication of screened research summaries only. [16 new rec
 
 ## Screened v19 (31 Dec 2026)
 [Screened nutrient/water delivery question](research_directions_v19.jsonl) · [manifest](research_directions_v19_manifest.json) · [validator](verify_research_directions_v19.py): 68 across 19 releases; prior 18 exact blobs preserved. Qualify nutrient and water endpoints separately, no procedures or actual use. Incomplete coverage; no raw data or training rights.
+
+## R125 coverage audit (31 Dec 2026)
+[Coverage audit](coverage-audit-r125.json): both R124 targeted search continuation cursors exhausted, duplicate concepts held. 68 screened directions/19 releases remain, no new record or full-account export.
