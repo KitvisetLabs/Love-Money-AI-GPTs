@@ -407,3 +407,5 @@ jobs:
       - run: python research/integration/verify_cross_project_integration_r214.py
 
       - run: python research/verify_lm_hist_rel_r292.py
+
+      - run: python research/integration/scm/verify_r215_context_conditional_information.py

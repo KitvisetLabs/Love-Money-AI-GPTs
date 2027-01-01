@@ -1,4 +1,7 @@
 
+## SCM R215 | 2027-01-01
+Pure context-conditioned information 0/1 bits; no actual source or contact. Research-owner: Kanutsanan Pongpanna.
+
 ## R292 | 2027-01-01
 SAO annual/pooled denominators and provincial scope. Research-owner: Kanutsanan Pongpanna.
 
