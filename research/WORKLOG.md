@@ -742,3 +742,5 @@ undefined
 - [R212 integration](integration/CROSS_PROJECT_INTEGRATION_R212.md): 46 current/46 prior exact, reporting weights and theory energy flux; source CI passed.
 
 - 2027-01-01 R226: R303 historical composition, distinct SCM joint audit weighting; exact machine packets and tests; no actual causal or spiritual claims. Research-owner: Kanutsanan Pongpanna.
+
+- R233: LM R310 equal organization bounds compared with weighted R309; B SCM finite stipulated budget 90% feasibility 0/3/5 of six. No actual unrounded cash or sensing claims.

@@ -973,3 +973,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - R95 [screened coverage](datasets/chatgpt-context-summary/coverage-audit-r95.json), [matched measurement](research/datasets/LM-MEASUREMENT-COMPARABILITY-R95.json); 60/15 unchanged.
 - R94 [screened coverage](datasets/chatgpt-context-summary/coverage-audit-r94.json), [eligible denominator](research/datasets/LM-ELIGIBLE-DENOMINATOR-R94.json); 60/15 unchanged.
 - R93 [screened coverage](datasets/chatgpt-context-summary/coverage-audit-r93.json), [classification / evidence](research/datasets/LM-CLASSIFICATION-AND-EVIDENCE-R93.md); 60/15 unchanged.
+
+- R233: [LM equal-organization shares](research/LM-HIST-REL-R310.md) · [SCM finite audit budget](research/integration/scm/2027-01-01-r233-finite-audit-budget.md).

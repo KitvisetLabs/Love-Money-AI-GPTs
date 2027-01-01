@@ -1,0 +1,377 @@
+{
+  "packet": "LM-HIST-REL-R310",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "Unweighted mean of organization component shares, conditional separate row rounding",
+  "input_pins": [
+    {
+      "commit": "0bbf338aa51d290d80c12770639f63f86a24868b",
+      "path": "research/datasets/LM-HIST-REL-R309.json"
+    }
+  ],
+  "sources": [
+    {
+      "creator": "Department of Local Administration, Thailand",
+      "title": "ข้อมูลรายได้ขององค์กรปกครองส่วนท้องถิ่น ประจำปีงบประมาณ พ.ศ. 2568",
+      "url": "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=114",
+      "locator": "PDF p114 printed109 municipality row24 and p116 printed111 SAO rows110–114; exact source bytes visually inspected R224; six district-label matches across Buriram listing.",
+      "sha256": "eaec11b535af8632c81b01e14be46379fdf2c8e7b15ef87c4b01f6d04125c408",
+      "bytes": 7335306,
+      "pages": 228,
+      "rights": "public factual numeric transcription and original analysis only; exact license version unknown; no PDF redistributed",
+      "paired_pages": [
+        "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=116"
+      ]
+    },
+    {
+      "creator": "DLA",
+      "url": "https://opendata.dla.go.th/en/dataset/localincome/resource/23cecb0f-5bad-44a6-be48-656c58cd915c",
+      "locator": "catalog Open Data Common displayed; resource range FY2563–68",
+      "rights": "citation only"
+    }
+  ],
+  "access_date": "2027-01-01",
+  "year": 2568,
+  "population_reference": "2024-09-30 (30 Sep 2567 in report)",
+  "units": {
+    "revenue": "0.01 million THB displayed, not unrounded",
+    "area": "0.01 km2",
+    "population": "people in report",
+    "n": "organizations in report"
+  },
+  "rows": [
+    {
+      "scope": "fiveSAO",
+      "n": 5,
+      "range": [
+        {
+          "min": 0.008444712317194576,
+          "max": 0.00865642942579296,
+          "loTerms": [
+            [
+              151,
+              11097
+            ],
+            [
+              45,
+              8051
+            ],
+            [
+              101,
+              10147
+            ],
+            [
+              53,
+              8703
+            ],
+            [
+              71,
+              10167
+            ]
+          ],
+          "hiTerms": [
+            [
+              153,
+              11097
+            ],
+            [
+              47,
+              8049
+            ],
+            [
+              103,
+              10145
+            ],
+            [
+              55,
+              8701
+            ],
+            [
+              73,
+              10165
+            ]
+          ]
+        },
+        {
+          "min": 0.44802511960629215,
+          "max": 0.4483135114393194,
+          "loTerms": [
+            [
+              5133,
+              11097
+            ],
+            [
+              3705,
+              8051
+            ],
+            [
+              4653,
+              10147
+            ],
+            [
+              4147,
+              8703
+            ],
+            [
+              3887,
+              10167
+            ]
+          ],
+          "hiTerms": [
+            [
+              5135,
+              11097
+            ],
+            [
+              3707,
+              8049
+            ],
+            [
+              4655,
+              10145
+            ],
+            [
+              4149,
+              8701
+            ],
+            [
+              3889,
+              10165
+            ]
+          ]
+        },
+        {
+          "min": 0.5431453064529393,
+          "max": 0.5434510433807228,
+          "loTerms": [
+            [
+              5811,
+              11097
+            ],
+            [
+              4297,
+              8051
+            ],
+            [
+              5389,
+              10147
+            ],
+            [
+              4499,
+              8703
+            ],
+            [
+              6205,
+              10167
+            ]
+          ],
+          "hiTerms": [
+            [
+              5813,
+              11097
+            ],
+            [
+              4299,
+              8049
+            ],
+            [
+              5391,
+              10145
+            ],
+            [
+              4501,
+              8701
+            ],
+            [
+              6207,
+              10165
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "six",
+      "n": 6,
+      "range": [
+        {
+          "min": 0.01841334627925913,
+          "max": 0.018616998784420007,
+          "loTerms": [
+            [
+              893,
+              13083
+            ],
+            [
+              151,
+              11097
+            ],
+            [
+              45,
+              8051
+            ],
+            [
+              101,
+              10147
+            ],
+            [
+              53,
+              8703
+            ],
+            [
+              71,
+              10167
+            ]
+          ],
+          "hiTerms": [
+            [
+              895,
+              13081
+            ],
+            [
+              153,
+              11097
+            ],
+            [
+              47,
+              8049
+            ],
+            [
+              103,
+              10145
+            ],
+            [
+              55,
+              8701
+            ],
+            [
+              73,
+              10165
+            ]
+          ]
+        },
+        {
+          "min": 0.43428575503892586,
+          "max": 0.43456087984721714,
+          "loTerms": [
+            [
+              4783,
+              13083
+            ],
+            [
+              5133,
+              11097
+            ],
+            [
+              3705,
+              8051
+            ],
+            [
+              4653,
+              10147
+            ],
+            [
+              4147,
+              8703
+            ],
+            [
+              3887,
+              10167
+            ]
+          ],
+          "hiTerms": [
+            [
+              4785,
+              13081
+            ],
+            [
+              5135,
+              11097
+            ],
+            [
+              3707,
+              8049
+            ],
+            [
+              4655,
+              10145
+            ],
+            [
+              4149,
+              8701
+            ],
+            [
+              3889,
+              10165
+            ]
+          ]
+        },
+        {
+          "min": 0.5469292239498971,
+          "max": 0.5472239060764489,
+          "loTerms": [
+            [
+              7403,
+              13083
+            ],
+            [
+              5811,
+              11097
+            ],
+            [
+              4297,
+              8051
+            ],
+            [
+              5389,
+              10147
+            ],
+            [
+              4499,
+              8703
+            ],
+            [
+              6205,
+              10167
+            ]
+          ],
+          "hiTerms": [
+            [
+              7405,
+              13081
+            ],
+            [
+              5813,
+              11097
+            ],
+            [
+              4299,
+              8049
+            ],
+            [
+              5391,
+              10145
+            ],
+            [
+              4501,
+              8701
+            ],
+            [
+              6207,
+              10165
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "assumption": "Closed half-unit rounding outer envelope conditional; actual tie convention/unrounded values unknown. For selected component error x and total error t, r=0 rows allow square [-.5,.5]^2, r=1 row requires t>=x. Ratios are below 1, extremal feasible corners as documented.",
+  "limits": {
+    "person_receipt": null,
+    "site_funding": null,
+    "actual_unrounded": null,
+    "causal_policy_effect": null,
+    "entitlement": null,
+    "total_district_economic_budget": null
+  },
+  "handoff": "R311 compare between-organization share spread under same hypothetical bounds."
+}
