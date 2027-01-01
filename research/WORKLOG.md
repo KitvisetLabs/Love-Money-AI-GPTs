@@ -88,3 +88,5 @@ undefined
 - R261 all16,46 exact current/prior, SCM280 epsilon minima exact117 feasible163 held; AW1545 indexed archive CI pending snapshot.
 
 - R262 exact descriptive mean and residual magnitude sum; SCM 25 exact pairwise mean-axis intersection lengths; no money/sensing.
+
+- R262 all16,46 exact current/prior, SCM280 witnesses229 exact51 brackets; AW4640 tests actual source/archive passed.

@@ -1091,3 +1091,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - [R261 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R261.md) · [A11](research/integration/core_research_round_r261.json) · [B5](research/integration/special_research_round_r261.json).
 
 - R262: [LM descriptive mean/residual](research/LM-HIST-REL-R339.md) · [SCM pairwise reachability intersection](research/integration/scm/2027-01-01-r262-visibility-hinge-pairwise-intersection.md).
+
+- [R262 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R262.md) · [A11](research/integration/core_research_round_r262.json) · [B5](research/integration/special_research_round_r262.json).
