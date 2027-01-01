@@ -186,3 +186,5 @@ undefined
 - R285 all16,46 current/prior exact pins; 587 inverse SCM threshold regions,572 feasible15 held in box; AW5054 actual tests each; treaty historic FX/payment scope.
 
 - R286 visual primary BoP report vintage reconciliation and stipulated SCM deficit recovery; no transaction/treaty causality.
+
+- R286 all16,46 current/prior exact pins,842 formal λ support witnesses; AW5072 actual checks each; 1968 BOT historical vintage reconciliation.

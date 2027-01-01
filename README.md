@@ -1189,3 +1189,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - [R285 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R285.md) · [A11](research/integration/core_research_round_r285.json) · [B5](research/integration/special_research_round_r285.json).
 
 - R286: [Thailand 1968 BoP vintage reconciliation](research/LM-HIST-REL-R363.md) · [SCM recovered complement deficit](research/integration/scm/2027-01-02-r286-visibility-hinge-recovered-complement-deficit.md).
+
+- [R286 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R286.md) · [A11](research/integration/core_research_round_r286.json) · [B5](research/integration/special_research_round_r286.json).
