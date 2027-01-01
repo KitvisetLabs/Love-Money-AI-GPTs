@@ -718,3 +718,5 @@ jobs:
       - run: python research/verify_lm_hist_rel_r343.py
 
       - run: python research/integration/scm/verify_r266_visibility_hinge_centered_row_sums.py
+
+      - run: python research/integration/verify_cross_project_integration_r266.py
