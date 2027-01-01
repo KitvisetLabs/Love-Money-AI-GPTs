@@ -640,3 +640,5 @@ jobs:
       - run: python research/verify_lm_hist_rel_r330.py
 
       - run: python research/integration/scm/verify_r253_visibility_subinterval_area.py
+
+      - run: python research/integration/verify_cross_project_integration_r253.py
