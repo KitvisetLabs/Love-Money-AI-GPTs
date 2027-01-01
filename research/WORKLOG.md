@@ -1,3 +1,6 @@
+## R228 | 2027-01-01
+A11/B5 distinct 46/46, SCM336 supports/144 prior, AW4028, source denominator weighting, three owner ethics sets retained. Research-owner: Kanutsanan Pongpanna.
+
 ## R228 type-weighted scope and synthetic threshold
 Distinct historical source ratios and stipulated thresholds; no real effects. Research-owner: Kanutsanan Pongpanna.
 
