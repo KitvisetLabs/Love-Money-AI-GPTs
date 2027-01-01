@@ -140,3 +140,5 @@ undefined
 - R274 all16,46 exact current/prior; SCM minimum common denominator16 and distinct interval numerators; AW1623 indexed, archive model CI pending snapshot.
 
 - R275 exact descriptive complement gap-share and stipulated SCM deficit odds; no actual money/sensing.
+
+- R275 all16,46 exact current/prior; SCM eventual threshold40 last failure39; AW1629 indexed and4874 tests passed.
