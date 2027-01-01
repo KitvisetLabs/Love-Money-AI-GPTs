@@ -1,0 +1,93 @@
+{
+  "round": "R210",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "SPECIAL:SCM",
+  "basis": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/10b31be8628d91ce7a463b8da9459ae9488d4b81/research/integration/scm/2027-01-01-r209-charge-carrier-identification.md",
+  "sources": [
+    {
+      "creator": "OpenStax University Physics vol2",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/6-2-explaining-gausss-law",
+      "locator": "§6.2 Gauss law and zero net flux",
+      "rights": "citation only; original toy calculation"
+    },
+    {
+      "creator": "OpenStax University Physics vol2",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/5-4-electric-field",
+      "locator": "§5.4 superposition",
+      "rights": "citation only"
+    },
+    {
+      "creator": "OpenStax University Physics vol2",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/5-7-electric-dipoles",
+      "locator": "§5.7 dipole field vector convention",
+      "rights": "citation only"
+    },
+    {
+      "creator": "SuttaCentral Mahāsaṅgīti Tipiṭaka Buddhavasse 2500",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "locator": "27.1–29.1 direct prior pin",
+      "rights": "citation only"
+    }
+  ],
+  "toy": {
+    "units": "normalized coordinates x/a, charge/q, E/(kq/a²), potential/(kq/a); no real apparatus or numbers",
+    "field_point": 0,
+    "configs": [
+      {
+        "id": "empty",
+        "charges": [],
+        "Q": 0,
+        "flux_scaled": 0,
+        "V": 0,
+        "E": 0,
+        "I": 0
+      },
+      {
+        "id": "dipole_forward",
+        "charges": [
+          [
+            -1,
+            1
+          ],
+          [
+            1,
+            -1
+          ]
+        ],
+        "Q": 0,
+        "flux_scaled": 0,
+        "V": 0,
+        "E": 2,
+        "I": 0
+      },
+      {
+        "id": "dipole_reverse",
+        "charges": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "Q": 0,
+        "flux_scaled": 0,
+        "V": 0,
+        "E": -2,
+        "I": 0
+      }
+    ],
+    "stationary_sources": true
+  },
+  "limits": {
+    "field_measured": null,
+    "charge_distribution_identified": null,
+    "actual_owner_event": null,
+    "actual_electrical_cause": null,
+    "actual_spiritual_cause": null
+  },
+  "next": "Charge conservation and field energy/transport vs signal meaning, with separately sourced textbook and no real device trial."
+}
