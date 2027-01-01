@@ -532,3 +532,7 @@ jobs:
       - run: python research/integration/scm/verify_r235_pooled_budget.py
 
       - run: python research/integration/verify_cross_project_integration_r235.py
+
+      - run: python research/verify_lm_hist_rel_r313.py
+
+      - run: python research/integration/scm/verify_r236_unequal_pooled_cost.py

@@ -754,3 +754,5 @@ undefined
 - R235: LM R312 paired spread common extreme cancels; SCM pooled budget B5/B10 at90% passes3/5 vs equal0/2, toy only. No actual cash or sensing.
 
 - R235 all16 source scoped;46 current/prior pins; SCM 100 synthetic policy comparisons and11 tradeoffs, no physical outcomes.
+
+- R236: LM R313 paired mean shift with common rows; SCM exact toy unequal price subset minima, no actual cash/sensing.

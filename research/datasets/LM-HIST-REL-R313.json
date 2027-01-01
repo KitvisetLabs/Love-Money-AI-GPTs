@@ -1,0 +1,337 @@
+{
+  "packet": "LM-HIST-REL-R313",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "Paired change in unweighted organization share mean on adding municipality",
+  "input_pins": [
+    {
+      "commit": "be98026b2ef43a832d70ae8c64be7b4c25f8adcf",
+      "path": "research/datasets/LM-HIST-REL-R312.json"
+    }
+  ],
+  "sources": [
+    {
+      "creator": "Department of Local Administration, Thailand",
+      "title": "ข้อมูลรายได้ขององค์กรปกครองส่วนท้องถิ่น ประจำปีงบประมาณ พ.ศ. 2568",
+      "url": "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=114",
+      "locator": "PDF p114 printed109 municipality row24 and p116 printed111 SAO rows110–114; exact source bytes visually inspected R224; six district-label matches across Buriram listing.",
+      "sha256": "eaec11b535af8632c81b01e14be46379fdf2c8e7b15ef87c4b01f6d04125c408",
+      "bytes": 7335306,
+      "pages": 228,
+      "rights": "public factual numeric transcription and original analysis only; exact license version unknown; no PDF redistributed",
+      "paired_pages": [
+        "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=116"
+      ]
+    },
+    {
+      "creator": "DLA",
+      "url": "https://opendata.dla.go.th/en/dataset/localincome/resource/23cecb0f-5bad-44a6-be48-656c58cd915c",
+      "locator": "catalog Open Data Common displayed; resource range FY2563–68",
+      "rights": "citation only"
+    }
+  ],
+  "access_date": "2027-01-01",
+  "year": 2568,
+  "population_reference": "2024-09-30 (30 Sep 2567 in report)",
+  "units": {
+    "revenue": "0.01 million THB displayed, not unrounded",
+    "area": "0.01 km2",
+    "population": "people in report",
+    "n": "organizations in report"
+  },
+  "rows": [
+    {
+      "scope": "fiveSAO",
+      "n": 5,
+      "range": [
+        {
+          "low_id": 111,
+          "high_id": 110,
+          "stable_extremes": true,
+          "min": "231280/29773251",
+          "max": "81382/9926883",
+          "percent_points": [
+            0.7768046559645099,
+            0.819814235747515
+          ],
+          "rows": [
+            {
+              "id": 110,
+              "L": "151/11097",
+              "U": "17/1233"
+            },
+            {
+              "id": 111,
+              "L": "45/8051",
+              "U": "47/8049"
+            },
+            {
+              "id": 112,
+              "L": "101/10147",
+              "U": "103/10145"
+            },
+            {
+              "id": 113,
+              "L": "53/8703",
+              "U": "5/791"
+            },
+            {
+              "id": 114,
+              "L": "71/10167",
+              "U": "73/10165"
+            }
+          ]
+        },
+        {
+          "low_id": 114,
+          "high_id": 113,
+          "stable_extremes": true,
+          "min": "8308288/88465995",
+          "max": "8362096/88463067",
+          "percent_points": [
+            9.391504611461162,
+            9.452640840499008
+          ],
+          "rows": [
+            {
+              "id": 110,
+              "L": "1711/3699",
+              "U": "5135/11097"
+            },
+            {
+              "id": 111,
+              "L": "3705/8051",
+              "U": "3707/8049"
+            },
+            {
+              "id": 112,
+              "L": "4653/10147",
+              "U": "931/2029"
+            },
+            {
+              "id": 113,
+              "L": "4147/8703",
+              "U": "4149/8701"
+            },
+            {
+              "id": 114,
+              "L": "3887/10167",
+              "U": "3889/10165"
+            }
+          ]
+        },
+        {
+          "low_id": 113,
+          "high_id": 114,
+          "stable_extremes": true,
+          "min": "1175434/12637581",
+          "max": "8287186/88465995",
+          "percent_points": [
+            9.301099632912344,
+            9.36765137836295
+          ],
+          "rows": [
+            {
+              "id": 110,
+              "L": "1937/3699",
+              "U": "5813/11097"
+            },
+            {
+              "id": 111,
+              "L": "4297/8051",
+              "U": "1433/2683"
+            },
+            {
+              "id": 112,
+              "L": "5389/10147",
+              "U": "5391/10145"
+            },
+            {
+              "id": 113,
+              "L": "4499/8703",
+              "U": "643/1243"
+            },
+            {
+              "id": 114,
+              "L": "6205/10167",
+              "U": "6207/10165"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "six",
+      "n": 6,
+      "range": [
+        {
+          "low_id": 111,
+          "high_id": 24,
+          "stable_extremes": true,
+          "min": "2190952/35101689",
+          "max": "6617000/105315131",
+          "percent_points": [
+            6.241728140204308,
+            6.283047779715528
+          ],
+          "rows": [
+            {
+              "id": 24,
+              "L": "893/13083",
+              "U": "895/13081"
+            },
+            {
+              "id": 110,
+              "L": "151/11097",
+              "U": "17/1233"
+            },
+            {
+              "id": 111,
+              "L": "45/8051",
+              "U": "47/8049"
+            },
+            {
+              "id": 112,
+              "L": "101/10147",
+              "U": "103/10145"
+            },
+            {
+              "id": 113,
+              "L": "53/8703",
+              "U": "5/791"
+            },
+            {
+              "id": 114,
+              "L": "71/10167",
+              "U": "73/10165"
+            }
+          ]
+        },
+        {
+          "low_id": 24,
+          "high_id": 113,
+          "stable_extremes": true,
+          "min": "12603052/113843943",
+          "max": "1809212/16262169",
+          "percent_points": [
+            11.070463362288848,
+            11.125281012637366
+          ],
+          "rows": [
+            {
+              "id": 24,
+              "L": "4783/13083",
+              "U": "4785/13081"
+            },
+            {
+              "id": 110,
+              "L": "1711/3699",
+              "U": "5135/11097"
+            },
+            {
+              "id": 111,
+              "L": "3705/8051",
+              "U": "3707/8049"
+            },
+            {
+              "id": 112,
+              "L": "4653/10147",
+              "U": "931/2029"
+            },
+            {
+              "id": 113,
+              "L": "4147/8703",
+              "U": "4149/8701"
+            },
+            {
+              "id": 114,
+              "L": "3887/10167",
+              "U": "3889/10165"
+            }
+          ]
+        },
+        {
+          "low_id": 113,
+          "high_id": 114,
+          "stable_extremes": true,
+          "min": "1175434/12637581",
+          "max": "8287186/88465995",
+          "percent_points": [
+            9.301099632912344,
+            9.36765137836295
+          ],
+          "rows": [
+            {
+              "id": 24,
+              "L": "7403/13083",
+              "U": "7405/13081"
+            },
+            {
+              "id": 110,
+              "L": "1937/3699",
+              "U": "5813/11097"
+            },
+            {
+              "id": 111,
+              "L": "4297/8051",
+              "U": "1433/2683"
+            },
+            {
+              "id": 112,
+              "L": "5389/10147",
+              "U": "5391/10145"
+            },
+            {
+              "id": 113,
+              "L": "4499/8703",
+              "U": "643/1243"
+            },
+            {
+              "id": 114,
+              "L": "6205/10167",
+              "U": "6207/10165"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "assumption": "Closed half-unit rounding outer envelope conditional; actual tie convention/unrounded values unknown. For selected component error x and total error t, r=0 rows allow square [-.5,.5]^2, r=1 row requires t>=x. Ratios are below 1, extremal feasible corners as documented.",
+  "limits": {
+    "person_receipt": null,
+    "site_funding": null,
+    "actual_unrounded": null,
+    "causal_policy_effect": null,
+    "entitlement": null,
+    "total_district_economic_budget": null
+  },
+  "handoff": "R314 contrast paired change in weighted and unweighted estimates with explicit common-row dependence.",
+  "mean_delta": [
+    {
+      "component": 0,
+      "min": "5009848690748013614/504346450267009442925",
+      "max": "1165395367939773859295/116587856125033561114281",
+      "pp": [
+        0.9933347777298156,
+        0.9995855543393443
+      ]
+    },
+    {
+      "component": 1,
+      "min": "-688410490154085897059/49930298576433934849575",
+      "max": "-2662976670796395891776/194313093541722601857135",
+      "pp": [
+        -1.3787429872870844,
+        -1.3704566286597697
+      ]
+    },
+    {
+      "component": 2,
+      "min": "186387874396685408641/49930298576433934849575",
+      "max": "148603613991195293002/38862618708344520371427",
+      "pp": [
+        0.3732961342327254,
+        0.3823818850356766
+      ]
+    }
+  ]
+}

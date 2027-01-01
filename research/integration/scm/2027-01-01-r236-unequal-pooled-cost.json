@@ -1,0 +1,917 @@
+{
+  "round": "R236",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "SPECIAL:SCM",
+  "basis": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/be98026b2ef43a832d70ae8c64be7b4c25f8adcf/research/integration/scm/2027-01-01-r235-pooled-budget.md",
+  "sources": [
+    {
+      "creator": "Hernán, Hernández-Díaz, Robins (2004)",
+      "url": "https://doi.org/10.1097/01.ede.0000135174.63482.43",
+      "locator": "selection bias common effects, indexed primary abstract",
+      "rights": "citation only"
+    },
+    {
+      "creator": "Claude E. Shannon",
+      "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+      "locator": "information theory",
+      "rights": "citation only"
+    },
+    {
+      "creator": "SuttaCentral Mahāsaṅgīti Tipiṭaka Buddhavasse 2500",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "locator": "27.1–29.1 doctrinal only",
+      "rights": "citation only"
+    }
+  ],
+  "toy": {
+    "original_n": 16,
+    "retained_n": 8,
+    "retained": [
+      [
+        3,
+        1,
+        1,
+        3
+      ],
+      [
+        1,
+        3,
+        3,
+        1
+      ]
+    ],
+    "missing_row": [
+      4,
+      4
+    ],
+    "table_weights": "one per feasible cell-count table",
+    "assignment_weights": "stipulated independent Bernoulli column probabilities p=1/4,1/2,3/4; integer numerator weights C(4,u)C(4,c-u)*a^c*b^(8-c) with (a,b)=(1,3),(1,1),(3,1)",
+    "cases": [
+      {
+        "max": 4,
+        "i": 0,
+        "p": "1/4",
+        "C": 10773,
+        "D": 15471,
+        "thresholds": [
+          {
+            "coverage": "3/4",
+            "lambdaCoverage": "0",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "4/5",
+            "lambdaCoverage": "51/191",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "9/10",
+            "lambdaCoverage": "401/191",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "19/20",
+            "lambdaCoverage": "1101/191",
+            "allMajorityAtCoverage": true
+          }
+        ],
+        "jointAllMajorityPossible": true
+      },
+      {
+        "max": 4,
+        "i": 0,
+        "p": "1/2",
+        "C": 13,
+        "D": 87,
+        "thresholds": [
+          {
+            "coverage": "3/4",
+            "lambdaCoverage": "7/29",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "4/5",
+            "lambdaCoverage": "43/87",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "9/10",
+            "lambdaCoverage": "51/29",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "19/20",
+            "lambdaCoverage": "373/87",
+            "allMajorityAtCoverage": true
+          }
+        ],
+        "jointAllMajorityPossible": true
+      },
+      {
+        "max": 4,
+        "i": 0,
+        "p": "3/4",
+        "C": -747,
+        "D": 5103,
+        "thresholds": [
+          {
+            "coverage": "3/4",
+            "lambdaCoverage": "341/567",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "4/5",
+            "lambdaCoverage": "491/567",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "9/10",
+            "lambdaCoverage": "1241/567",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "19/20",
+            "lambdaCoverage": "2741/567",
+            "allMajorityAtCoverage": true
+          }
+        ],
+        "jointAllMajorityPossible": true
+      },
+      {
+        "max": 4,
+        "i": 1,
+        "p": "1/4",
+        "C": -13365,
+        "D": -24219,
+        "thresholds": [
+          {
+            "coverage": "3/4",
+            "lambdaCoverage": "89/299",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "4/5",
+            "lambdaCoverage": "159/299",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "9/10",
+            "lambdaCoverage": "509/299",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "19/20",
+            "lambdaCoverage": "93/23",
+            "allMajorityAtCoverage": false
+          }
+        ],
+        "jointAllMajorityPossible": false
+      },
+      {
+        "max": 4,
+        "i": 1,
+        "p": "1/2",
+        "C": -77,
+        "D": -67,
+        "thresholds": [
+          {
+            "coverage": "3/4",
+            "lambdaCoverage": "1/67",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "4/5",
+            "lambdaCoverage": "23/67",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "9/10",
+            "lambdaCoverage": "133/67",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "19/20",
+            "lambdaCoverage": "353/67",
+            "allMajorityAtCoverage": false
+          }
+        ],
+        "jointAllMajorityPossible": false
+      },
+      {
+        "max": 4,
+        "i": 1,
+        "p": "3/4",
+        "C": -4725,
+        "D": -2331,
+        "thresholds": [
+          {
+            "coverage": "3/4",
+            "lambdaCoverage": "33/259",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "4/5",
+            "lambdaCoverage": "183/259",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "9/10",
+            "lambdaCoverage": "933/259",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "19/20",
+            "lambdaCoverage": "2433/259",
+            "allMajorityAtCoverage": false
+          }
+        ],
+        "jointAllMajorityPossible": false
+      },
+      {
+        "max": 6,
+        "i": 0,
+        "p": "1/4",
+        "C": 24381,
+        "D": 3303,
+        "thresholds": [
+          {
+            "coverage": "3/4",
+            "lambdaCoverage": "0",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "4/5",
+            "lambdaCoverage": "0",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "9/10",
+            "lambdaCoverage": "2121/367",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "19/20",
+            "lambdaCoverage": "8481/367",
+            "allMajorityAtCoverage": true
+          }
+        ],
+        "jointAllMajorityPossible": true
+      },
+      {
+        "max": 6,
+        "i": 0,
+        "p": "1/2",
+        "C": 93,
+        "D": 71,
+        "thresholds": [
+          {
+            "coverage": "3/4",
+            "lambdaCoverage": "0",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "4/5",
+            "lambdaCoverage": "0",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "9/10",
+            "lambdaCoverage": "113/71",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "19/20",
+            "lambdaCoverage": "393/71",
+            "allMajorityAtCoverage": true
+          }
+        ],
+        "jointAllMajorityPossible": true
+      },
+      {
+        "max": 6,
+        "i": 0,
+        "p": "3/4",
+        "C": 3357,
+        "D": 24327,
+        "thresholds": [
+          {
+            "coverage": "3/4",
+            "lambdaCoverage": "641/2703",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "4/5",
+            "lambdaCoverage": "1277/2703",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "9/10",
+            "lambdaCoverage": "4457/2703",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "19/20",
+            "lambdaCoverage": "10817/2703",
+            "allMajorityAtCoverage": true
+          }
+        ],
+        "jointAllMajorityPossible": true
+      },
+      {
+        "max": 6,
+        "i": 1,
+        "p": "1/4",
+        "C": -14805,
+        "D": -24327,
+        "thresholds": [
+          {
+            "coverage": "3/4",
+            "lambdaCoverage": "641/2703",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "4/5",
+            "lambdaCoverage": "1277/2703",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "9/10",
+            "lambdaCoverage": "4457/2703",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "19/20",
+            "lambdaCoverage": "10817/2703",
+            "allMajorityAtCoverage": false
+          }
+        ],
+        "jointAllMajorityPossible": false
+      },
+      {
+        "max": 6,
+        "i": 1,
+        "p": "1/2",
+        "C": -149,
+        "D": -71,
+        "thresholds": [
+          {
+            "coverage": "3/4",
+            "lambdaCoverage": "0",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "4/5",
+            "lambdaCoverage": "0",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "9/10",
+            "lambdaCoverage": "113/71",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "19/20",
+            "lambdaCoverage": "393/71",
+            "allMajorityAtCoverage": false
+          }
+        ],
+        "jointAllMajorityPossible": false
+      },
+      {
+        "max": 6,
+        "i": 1,
+        "p": "3/4",
+        "C": -35829,
+        "D": -3303,
+        "thresholds": [
+          {
+            "coverage": "3/4",
+            "lambdaCoverage": "0",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "4/5",
+            "lambdaCoverage": "0",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "9/10",
+            "lambdaCoverage": "2121/367",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "19/20",
+            "lambdaCoverage": "8481/367",
+            "allMajorityAtCoverage": false
+          }
+        ],
+        "jointAllMajorityPossible": false
+      }
+    ]
+  },
+  "limits": {
+    "actual_retention": null,
+    "actual_unretained_agreement": null,
+    "actual_causal_relation": null,
+    "actual_field": null,
+    "actual_source": null,
+    "actual_device_effect": null,
+    "actual_interrealm_communication": null
+  },
+  "next": "R233 compare finite upper budget for audit weights against simultaneous stipulated coverage and all-row majority",
+  "owner_ethics": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md",
+  "budgets": [
+    {
+      "budget": 1,
+      "counts": [
+        {
+          "coverage": "3/4",
+          "feasible": 6
+        },
+        {
+          "coverage": "4/5",
+          "feasible": 6
+        },
+        {
+          "coverage": "9/10",
+          "feasible": 0
+        },
+        {
+          "coverage": "19/20",
+          "feasible": 0
+        }
+      ]
+    },
+    {
+      "budget": 2,
+      "counts": [
+        {
+          "coverage": "3/4",
+          "feasible": 6
+        },
+        {
+          "coverage": "4/5",
+          "feasible": 6
+        },
+        {
+          "coverage": "9/10",
+          "feasible": 3
+        },
+        {
+          "coverage": "19/20",
+          "feasible": 0
+        }
+      ]
+    },
+    {
+      "budget": 4,
+      "counts": [
+        {
+          "coverage": "3/4",
+          "feasible": 6
+        },
+        {
+          "coverage": "4/5",
+          "feasible": 6
+        },
+        {
+          "coverage": "9/10",
+          "feasible": 5
+        },
+        {
+          "coverage": "19/20",
+          "feasible": 0
+        }
+      ]
+    }
+  ],
+  "assumption": "Independently allocated toy multiplier, cost 2 for max4 and 1 for max6. Sort exact cost×threshold, sum k smallest. O impossible. Not shared cap/corridor nor actual resource cost.",
+  "handoff": "R237 vary max4/max6 relative unit price and exact ordering breakpoints.",
+  "minimum_budget_order": [
+    {
+      "coverage": "3/4",
+      "order": [
+        {
+          "max": 4,
+          "p": "1/4",
+          "L": "0"
+        },
+        {
+          "max": 6,
+          "p": "1/4",
+          "L": "0"
+        },
+        {
+          "max": 6,
+          "p": "1/2",
+          "L": "0"
+        },
+        {
+          "max": 6,
+          "p": "3/4",
+          "L": "641/2703"
+        },
+        {
+          "max": 4,
+          "p": "1/2",
+          "L": "7/29"
+        },
+        {
+          "max": 4,
+          "p": "3/4",
+          "L": "341/567"
+        }
+      ]
+    },
+    {
+      "coverage": "4/5",
+      "order": [
+        {
+          "max": 6,
+          "p": "1/4",
+          "L": "0"
+        },
+        {
+          "max": 6,
+          "p": "1/2",
+          "L": "0"
+        },
+        {
+          "max": 4,
+          "p": "1/4",
+          "L": "51/191"
+        },
+        {
+          "max": 6,
+          "p": "3/4",
+          "L": "1277/2703"
+        },
+        {
+          "max": 4,
+          "p": "1/2",
+          "L": "43/87"
+        },
+        {
+          "max": 4,
+          "p": "3/4",
+          "L": "491/567"
+        }
+      ]
+    },
+    {
+      "coverage": "9/10",
+      "order": [
+        {
+          "max": 6,
+          "p": "1/2",
+          "L": "113/71"
+        },
+        {
+          "max": 6,
+          "p": "3/4",
+          "L": "4457/2703"
+        },
+        {
+          "max": 4,
+          "p": "1/2",
+          "L": "51/29"
+        },
+        {
+          "max": 4,
+          "p": "1/4",
+          "L": "401/191"
+        },
+        {
+          "max": 4,
+          "p": "3/4",
+          "L": "1241/567"
+        },
+        {
+          "max": 6,
+          "p": "1/4",
+          "L": "2121/367"
+        }
+      ]
+    },
+    {
+      "coverage": "19/20",
+      "order": [
+        {
+          "max": 6,
+          "p": "3/4",
+          "L": "10817/2703"
+        },
+        {
+          "max": 4,
+          "p": "1/2",
+          "L": "373/87"
+        },
+        {
+          "max": 4,
+          "p": "3/4",
+          "L": "2741/567"
+        },
+        {
+          "max": 6,
+          "p": "1/2",
+          "L": "393/71"
+        },
+        {
+          "max": 4,
+          "p": "1/4",
+          "L": "1101/191"
+        },
+        {
+          "max": 6,
+          "p": "1/4",
+          "L": "8481/367"
+        }
+      ]
+    }
+  ],
+  "pooled_minimum": [
+    {
+      "coverage": "3/4",
+      "cumulative": [
+        "0/1",
+        "0/1",
+        "0/1",
+        "641/2703",
+        "37510/78387",
+        "15999379/14815143"
+      ]
+    },
+    {
+      "coverage": "4/5",
+      "cumulative": [
+        "0/1",
+        "0/1",
+        "51/191",
+        "381760/516273",
+        "18470953/14971917",
+        "5941413866/2829692313"
+      ]
+    },
+    {
+      "coverage": "9/10",
+      "cumulative": [
+        "113/71",
+        "621886/191913",
+        "27822257/5565477",
+        "7545807364/1063006107",
+        "1865887784725/200908154223",
+        "1110907012101058/73733292599841"
+      ]
+    },
+    {
+      "coverage": "19/20",
+      "cumulative": [
+        "10817/2703",
+        "649766/78387",
+        "194425363/14815143",
+        "19626551972/1051875153",
+        "4906785970105/200908154223",
+        "3504692506993798/73733292599841"
+      ]
+    }
+  ],
+  "equal_comparison_90": [
+    {
+      "budget": 5,
+      "independent": 3,
+      "equal": 0
+    },
+    {
+      "budget": 10,
+      "independent": 5,
+      "equal": 2
+    }
+  ],
+  "unequal_cost": [
+    {
+      "coverage": "3/4",
+      "cost_rule": "cost=2 for max4; cost=1 for max6",
+      "ordered": [
+        {
+          "max": 4,
+          "p": "1/4",
+          "L": "0",
+          "cost": 2,
+          "priced": "0/1"
+        },
+        {
+          "max": 6,
+          "p": "1/4",
+          "L": "0",
+          "cost": 1,
+          "priced": "0/1"
+        },
+        {
+          "max": 6,
+          "p": "1/2",
+          "L": "0",
+          "cost": 1,
+          "priced": "0/1"
+        },
+        {
+          "max": 6,
+          "p": "3/4",
+          "L": "641/2703",
+          "cost": 1,
+          "priced": "641/2703"
+        },
+        {
+          "max": 4,
+          "p": "1/2",
+          "L": "7/29",
+          "cost": 2,
+          "priced": "14/29"
+        },
+        {
+          "max": 4,
+          "p": "3/4",
+          "L": "341/567",
+          "cost": 2,
+          "priced": "682/567"
+        }
+      ],
+      "cumulative": [
+        "0/1",
+        "0/1",
+        "0/1",
+        "641/2703",
+        "56431/78387",
+        "28485437/14815143"
+      ]
+    },
+    {
+      "coverage": "4/5",
+      "cost_rule": "cost=2 for max4; cost=1 for max6",
+      "ordered": [
+        {
+          "max": 6,
+          "p": "1/4",
+          "L": "0",
+          "cost": 1,
+          "priced": "0/1"
+        },
+        {
+          "max": 6,
+          "p": "1/2",
+          "L": "0",
+          "cost": 1,
+          "priced": "0/1"
+        },
+        {
+          "max": 6,
+          "p": "3/4",
+          "L": "1277/2703",
+          "cost": 1,
+          "priced": "1277/2703"
+        },
+        {
+          "max": 4,
+          "p": "1/4",
+          "L": "51/191",
+          "cost": 2,
+          "priced": "102/191"
+        },
+        {
+          "max": 4,
+          "p": "1/2",
+          "L": "43/87",
+          "cost": 2,
+          "priced": "86/87"
+        },
+        {
+          "max": 4,
+          "p": "3/4",
+          "L": "491/567",
+          "cost": 2,
+          "priced": "982/567"
+        }
+      ],
+      "cumulative": [
+        "0/1",
+        "0/1",
+        "1277/2703",
+        "519613/516273",
+        "9956201/4990639",
+        "10545973465/2829692313"
+      ]
+    },
+    {
+      "coverage": "9/10",
+      "cost_rule": "cost=2 for max4; cost=1 for max6",
+      "ordered": [
+        {
+          "max": 6,
+          "p": "1/2",
+          "L": "113/71",
+          "cost": 1,
+          "priced": "113/71"
+        },
+        {
+          "max": 6,
+          "p": "3/4",
+          "L": "4457/2703",
+          "cost": 1,
+          "priced": "4457/2703"
+        },
+        {
+          "max": 4,
+          "p": "1/2",
+          "L": "51/29",
+          "cost": 2,
+          "priced": "102/29"
+        },
+        {
+          "max": 4,
+          "p": "1/4",
+          "L": "401/191",
+          "cost": 2,
+          "priced": "802/191"
+        },
+        {
+          "max": 4,
+          "p": "3/4",
+          "L": "1241/567",
+          "cost": 2,
+          "priced": "2482/567"
+        },
+        {
+          "max": 6,
+          "p": "1/4",
+          "L": "2121/367",
+          "cost": 1,
+          "priced": "2121/367"
+        }
+      ],
+      "cumulative": [
+        "113/71",
+        "621886/191913",
+        "37609820/5565477",
+        "11646988174/1063006107",
+        "3080741150744/200908154223",
+        "1556758197430031/73733292599841"
+      ]
+    },
+    {
+      "coverage": "19/20",
+      "cost_rule": "cost=2 for max4; cost=1 for max6",
+      "ordered": [
+        {
+          "max": 6,
+          "p": "3/4",
+          "L": "10817/2703",
+          "cost": 1,
+          "priced": "10817/2703"
+        },
+        {
+          "max": 6,
+          "p": "1/2",
+          "L": "393/71",
+          "cost": 1,
+          "priced": "393/71"
+        },
+        {
+          "max": 4,
+          "p": "1/2",
+          "L": "373/87",
+          "cost": 2,
+          "priced": "746/87"
+        },
+        {
+          "max": 4,
+          "p": "3/4",
+          "L": "2741/567",
+          "cost": 2,
+          "priced": "5482/567"
+        },
+        {
+          "max": 4,
+          "p": "1/4",
+          "L": "1101/191",
+          "cost": 2,
+          "priced": "2202/191"
+        },
+        {
+          "max": 6,
+          "p": "1/4",
+          "L": "8481/367",
+          "cost": 1,
+          "priced": "8481/367"
+        }
+      ],
+      "cumulative": [
+        "10817/2703",
+        "1830286/191913",
+        "33600220/1855159",
+        "29221306378/1051875153",
+        "7897498605104/200908154223",
+        "4602284044038431/73733292599841"
+      ]
+    }
+  ]
+}
