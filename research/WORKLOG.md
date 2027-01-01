@@ -768,3 +768,5 @@ undefined
 - R238 all16 independently sourced,46 current/prior exact pins; SCM compact105 unbalanced denominator bands/30 gaps synthetic.
 
 - R239 LM R316 tighter conservative difference, SCM exact 27 regions/138 continuity checks, no actual cash or sensing.
+
+- R239 all16 separate,46 current/prior exact pins; compact SCM105 equal-move comparisons,11 possible differences,0 robust.
