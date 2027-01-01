@@ -802,3 +802,5 @@ jobs:
       - run: python research/verify_lm_hist_rel_r357.py
 
       - run: python research/integration/scm/verify_r280_visibility_hinge_complementary_fraction_product.py
+
+      - run: python research/integration/verify_cross_project_integration_r280.py

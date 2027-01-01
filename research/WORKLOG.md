@@ -160,3 +160,5 @@ undefined
 - R279 all16,46 exact current/prior; SCM eventual three-weight grid40 and91390 finite checks; AW1653 indexed, log count pending; Pangola 31.5 vs28.2%NSC model inputs distinct.
 
 - R280 exact descriptive normalized product ratio and stipulated SCM complementary fraction product; no actual money/sensing.
+
+- R280 all16,46 exact current/prior; SCM120 profiles102050 checks18 points; AW1659 indexed log count pending; Pangola original B1 starch+pectin supersedes model-label interpretation.
