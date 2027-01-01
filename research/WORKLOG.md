@@ -1,4 +1,7 @@
 
+## R214 | 2027-01-01
+A11 and B5 independent; 46/46 evidence pins, SCM abstract channel and ordinary mass-ratio bounds, source scoped audit. Research-owner: Kanutsanan Pongpanna.
+
 ## SCM R214 | 2027-01-01
 Abstract binary channel flip probability 0 and 1 preserve one bit while unlabelled marginals identical; semantic mapping held. Research-owner: Kanutsanan Pongpanna.
 
