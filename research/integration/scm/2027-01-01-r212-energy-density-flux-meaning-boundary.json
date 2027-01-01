@@ -1,0 +1,106 @@
+{
+  "round": "R212",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "SPECIAL:SCM",
+  "basis": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/aa7678aab26cc11f4555657ec11cb09b301a3c4d/research/integration/scm/2027-01-01-r211-field-local-derivative-identification.md",
+  "sources": [
+    {
+      "creator": "OpenStax University Physics Volume 2",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/16-3-energy-carried-by-electromagnetic-waves",
+      "locator": "§16.3 energy density, Poynting vector, vacuum wave",
+      "rights": "citation only; independent normalized educational calculation"
+    },
+    {
+      "creator": "OpenStax University Physics Volume 2",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/16-key-equations",
+      "locator": "Chapter16 equations, E/B and Poynting flux",
+      "rights": "citation only"
+    },
+    {
+      "creator": "SuttaCentral Mahāsaṅgīti Tipiṭaka Buddhavasse 2500",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "locator": "27.1–29.1 prior direct pin; doctrinal classification only",
+      "rights": "citation only"
+    }
+  ],
+  "toy": {
+    "units": "E' = E/Eref, B' = cB/Eref, u' = u/(epsilon0 Eref^2), S' = S/(epsilon0 c Eref^2), no numerical apparatus",
+    "rows": [
+      {
+        "id": "vacuum_plane_wave_plus_x",
+        "E": [
+          0,
+          1,
+          0
+        ],
+        "B_scaled": [
+          0,
+          0,
+          1
+        ],
+        "u": [
+          1,
+          1
+        ],
+        "S": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "vacuum_plane_wave_minus_x",
+        "E": [
+          0,
+          1,
+          0
+        ],
+        "B_scaled": [
+          0,
+          0,
+          -1
+        ],
+        "u": [
+          1,
+          1
+        ],
+        "S": [
+          -1,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "ideal_static_no_B",
+        "E": [
+          0,
+          1,
+          0
+        ],
+        "B_scaled": [
+          0,
+          0,
+          0
+        ],
+        "u": [
+          1,
+          2
+        ],
+        "S": [
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "limits": {
+    "actual_field": null,
+    "actual_energy_transfer": null,
+    "actual_message": null,
+    "actual_device_effect": null,
+    "actual_interrealm_communication": null
+  },
+  "next": "Distinguish physical energy carrier, timestamped modulation, and information content in mathematical examples; no device tests."
+}

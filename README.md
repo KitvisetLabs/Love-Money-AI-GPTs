@@ -1,3 +1,5 @@
+- **SCM R212:** [พลังงานสนามและทิศการส่งผ่าน](research/integration/scm/2027-01-01-r212-energy-density-flux-meaning-boundary.md) · [machine packet](research/integration/scm/2027-01-01-r212-energy-density-flux-meaning-boundary.json)
+
 - **LM CORE R289:** [FY69 เก้าเดือนและ stock gap](research/LM-HIST-REL-R289.md) · [machine packet](research/datasets/LM-HIST-REL-R289.json).
 
 - **R211:** [16 สายวิจัยและ SCM ทฤษฎีสนาม](research/integration/CROSS_PROJECT_INTEGRATION_R211.md) · [GitHub-first](research/integration/GITHUB_FIRST_RESEARCH_PUBLICATION_2027-01-01.md).
