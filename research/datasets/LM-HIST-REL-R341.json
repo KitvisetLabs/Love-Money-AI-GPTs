@@ -1,0 +1,77 @@
+{
+  "packet": "LM-HIST-REL-R341",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "Exact widths of descriptive complement and marginal attenuation intervals",
+  "sources": [
+    {
+      "creator": "Department of Local Administration, Thailand",
+      "title": "ข้อมูลรายได้ขององค์กรปกครองส่วนท้องถิ่น ประจำปีงบประมาณ พ.ศ. 2568",
+      "url": "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=114",
+      "locator": "PDF p114 printed109 municipality row24 and p116 printed111 SAO rows110–114; exact source bytes visually inspected R224; six district-label matches across Buriram listing.",
+      "sha256": "eaec11b535af8632c81b01e14be46379fdf2c8e7b15ef87c4b01f6d04125c408",
+      "bytes": 7335306,
+      "pages": 228,
+      "rights": "public factual numeric transcription and original analysis only; exact license version unknown; no PDF redistributed",
+      "paired_pages": [
+        "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=116"
+      ]
+    },
+    {
+      "creator": "DLA",
+      "url": "https://opendata.dla.go.th/en/dataset/localincome/resource/23cecb0f-5bad-44a6-be48-656c58cd915c",
+      "locator": "catalog Open Data Common displayed; resource range FY2563–68",
+      "rights": "citation only"
+    }
+  ],
+  "input_pins": [
+    {
+      "commit": "8aef1ab03183677469e927ef8657c515634fa7b2",
+      "path": "research/datasets/LM-HIST-REL-R340.json"
+    },
+    {
+      "path": "research/datasets/LM-HIST-REL-R336.json"
+    }
+  ],
+  "component_order": [
+    "own",
+    "allocated",
+    "subsidy",
+    "total"
+  ],
+  "individual_widths": [
+    {
+      "component": 1,
+      "width": "1061068785641314827084847848/3314475001503023743995803425925"
+    },
+    {
+      "component": 2,
+      "width": "6187417711280752416132377664/9911244111956578944258083757115"
+    },
+    {
+      "component": 3,
+      "width": "24459448855030754230112705616385103686375033109955497308/85435199361989747863618917426773581810599713248087406714175"
+    }
+  ],
+  "individual_width_rank": [
+    3,
+    1,
+    2
+  ],
+  "mean_width": "358867089357319534590144783663336242642294966270431685839699612712229118749905134836320400281290184305779359952428/874782878685543208520620911692533150983013405127703662863208672473648261129162404948050194138208176287185842404339075",
+  "full_width_rank": [
+    "total",
+    "allocated",
+    "descriptive_mean",
+    "subsidy"
+  ],
+  "scope": "Complement interval width equals original descriptive mean width. Conservative unweighted mean width equals arithmetic mean of three marginal widths; no shared joint extrema or actual money, weights, or aggregate welfare.",
+  "limits": {
+    "person_receipt": null,
+    "site_funding": null,
+    "actual_unrounded": null,
+    "causal_policy_effect": null,
+    "entitlement": null,
+    "total_district_economic_budget": null
+  },
+  "next": "Compute exact component width shares of sum and compare concentration of interval uncertainty; not actual uncertainty distribution."
+}

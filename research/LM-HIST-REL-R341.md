@@ -1,0 +1,4 @@
+# LM-HIST-REL-R341 — Exact descriptive interval widths
+Research-owner: Kanutsanan Pongpanna · A-core historical finance. [DLA FY2568 p114](https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=114) and [p116](https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=116), citation-only historical arithmetic. Conservative unweighted mean width is arithmetic mean of marginal widths, and complement preserves width. Exact width ordering total < allocated < descriptive mean < subsidy. These are outer conditional interval widths, not real money or actual probabilistic uncertainty.
+
+[Packet](datasets/LM-HIST-REL-R341.json) · `python research/verify_lm_hist_rel_r341.py`.

@@ -1097,3 +1097,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - R263: [LM complementary residual mean](research/LM-HIST-REL-R340.md) · [SCM centered overlap and variance](research/integration/scm/2027-01-01-r263-visibility-hinge-centered-overlap-variance.md).
 
 - [R263 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R263.md) · [A11](research/integration/core_research_round_r263.json) · [B5](research/integration/special_research_round_r263.json).
+
+- R264: [LM exact descriptive interval widths](research/LM-HIST-REL-R341.md) · [SCM independent variance reference](research/integration/scm/2027-01-01-r264-visibility-hinge-independent-variance-reference.md).

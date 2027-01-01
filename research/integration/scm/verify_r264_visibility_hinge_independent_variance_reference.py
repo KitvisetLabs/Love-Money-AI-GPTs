@@ -1,0 +1,4 @@
+import json
+from pathlib import Path
+from fractions import Fraction as F
+p=Path(__file__).parent;r=json.loads((p/'2027-01-01-r263-visibility-hinge-centered-overlap-variance.json').read_text());x=json.loads((p/'2027-01-01-r264-visibility-hinge-independent-variance-reference.json').read_text());v=F(r['active_count_variance']);ref=5*F(1,2)*F(1,2);assert ref==F(x['reference_independent_variance']) and v-ref==F(x['variance_excess'])>0 and v/ref==F(x['variance_ratio'])>1;m=[list(map(F,t)) for t in r['centered_overlap_matrix']];a=[m[i][j] for i in range(5) for j in range(i+1,5)];assert x['offdiagonal_sign_counts']=={'positive':sum(t>0 for t in a),'negative':sum(t<0 for t in a),'zero':sum(t==0 for t in a)}=={'positive':8,'negative':2,'zero':0};assert 2*sum(a)==v-ref;assert all(t is None for t in x['limits'].values());print('R264 exact independent reference variance and pair signs')

@@ -94,3 +94,5 @@ undefined
 - R263 exact descriptive residual mean, SCM centered overlap variance cross-check, no actual money/sensing.
 
 - R263 all16,46 current/prior pins; SCM80 exact scan rows closes51 bounds atN1080 all280 minima; AW1557 indexed archive CI pending snapshot.
+
+- R264 interval-width comparison and SCM independent reference variance, no actual cash/sensing.
