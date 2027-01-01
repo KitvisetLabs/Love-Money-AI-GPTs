@@ -1,0 +1,184 @@
+{
+  "packet": "LM-HIST-REL-R297",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "Thai local government revenue composition FY2563–68, verified numeric source and rounding",
+  "input": "b89ceaf6b11b0983d568ad2fdb6ff69cda65b090",
+  "access_date": "2027-01-01",
+  "sources": [
+    {
+      "creator": "Department of Local Administration, Thailand",
+      "title": "ข้อมูลรายได้ขององค์กรปกครองส่วนท้องถิ่น ประจำปีงบประมาณ พ.ศ. 2568",
+      "url": "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=33",
+      "locator": "PDF p33 printed p28; PDF p9 printed p4; visually cross-checked after direct retrieval",
+      "sha256": "eaec11b535af8632c81b01e14be46379fdf2c8e7b15ef87c4b01f6d04125c408",
+      "bytes": 7335306,
+      "pages": 228,
+      "rights": "public factual numeric transcription and original analysis only; exact license version unknown; no PDF redistributed"
+    },
+    {
+      "creator": "DLA",
+      "url": "https://opendata.dla.go.th/en/dataset/localincome/resource/23cecb0f-5bad-44a6-be48-656c58cd915c",
+      "locator": "catalog Open Data Common displayed; resource range FY2563–68",
+      "rights": "citation only"
+    }
+  ],
+  "years": [
+    2563,
+    2564,
+    2565,
+    2566,
+    2567,
+    2568
+  ],
+  "scope": [
+    "provincial administrative organizations",
+    "municipalities",
+    "subdistrict administrative organizations",
+    "Pattaya",
+    "Bangkok"
+  ],
+  "unit": "0.01 million THB (integer scaled displayed figures, not unrounded underlying amounts)",
+  "categories": [
+    "own revenue",
+    "state allocation",
+    "subsidies",
+    "total"
+  ],
+  "rows": [
+    [
+      3507942,
+      3167124,
+      6531528,
+      6985182,
+      8495989,
+      8631472
+    ],
+    [
+      30097639,
+      31464322,
+      34192751,
+      36217280,
+      36690727,
+      37169879
+    ],
+    [
+      29297092,
+      31175857,
+      28912246,
+      30065196,
+      29996038,
+      34615930
+    ],
+    [
+      62902673,
+      65807303,
+      69636524,
+      73267658,
+      75182754,
+      80417280
+    ]
+  ],
+  "own_land_building_tax": [
+    309798,
+    410541,
+    3518694,
+    3711808,
+    4753525,
+    4706523
+  ],
+  "derived": {
+    "component_minus_total": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "change_67_68": [
+      135483,
+      479152,
+      4619892,
+      5234526
+    ],
+    "share_percent_67_68": [
+      [
+        11.300449,
+        48.802052,
+        39.897498
+      ],
+      [
+        10.733355,
+        46.221259,
+        43.045388
+      ]
+    ],
+    "change_contribution_percent": [
+      2.588257,
+      9.153685,
+      88.258077
+    ],
+    "rounding_compatibility": "if each printed amount nearest 0.01m, residual bound 0.02m, compatible not proved",
+    "own_land_building_tax_share_67_68": [
+      55.950225,
+      54.527466
+    ]
+  },
+  "limits": {
+    "actual_cash_timing": null,
+    "cause_of_changes": null,
+    "actual_unrounded_value": null,
+    "matched_FPO_cash_proxy": null,
+    "individual_unit_panel": null
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_SOURCE_TABLE_AND_COMPOSITION",
+      "next": "R298 compare same PDF institution-scope table and province-level subset before causal or inter-source comparisons",
+      "next_action": "R298 compare same PDF institution-scope table and province-level subset before causal or inter-source comparisons"
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_SOURCE_TABLE_AND_COMPOSITION",
+      "next": "R298 compare same PDF institution-scope table and province-level subset before causal or inter-source comparisons",
+      "next_action": "R298 compare same PDF institution-scope table and province-level subset before causal or inter-source comparisons"
+    },
+    {
+      "id": "LM-SOC",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R298 compare same PDF institution-scope table and province-level subset before causal or inter-source comparisons",
+      "next_action": "R298 compare same PDF institution-scope table and province-level subset before causal or inter-source comparisons"
+    },
+    {
+      "id": "LM-REL",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R298 compare same PDF institution-scope table and province-level subset before causal or inter-source comparisons",
+      "next_action": "R298 compare same PDF institution-scope table and province-level subset before causal or inter-source comparisons"
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_SOURCE_TABLE_AND_COMPOSITION",
+      "next": "R298 compare same PDF institution-scope table and province-level subset before causal or inter-source comparisons",
+      "next_action": "R298 compare same PDF institution-scope table and province-level subset before causal or inter-source comparisons"
+    },
+    {
+      "id": "LM-AI",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R298 compare same PDF institution-scope table and province-level subset before causal or inter-source comparisons",
+      "next_action": "R298 compare same PDF institution-scope table and province-level subset before causal or inter-source comparisons"
+    },
+    {
+      "id": "LM-ATH",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R298 compare same PDF institution-scope table and province-level subset before causal or inter-source comparisons",
+      "next_action": "R298 compare same PDF institution-scope table and province-level subset before causal or inter-source comparisons"
+    },
+    {
+      "id": "LM-FUT",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R298 compare same PDF institution-scope table and province-level subset before causal or inter-source comparisons",
+      "next_action": "R298 compare same PDF institution-scope table and province-level subset before causal or inter-source comparisons"
+    }
+  ]
+}

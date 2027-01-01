@@ -1,4 +1,7 @@
 
+## R297 | 2027-01-01
+DLA verified six-year revenue composition; FY65/68 displayed residual +0.01m; no cash causality. Research-owner: Kanutsanan Pongpanna.
+
 ## R219 | 2027-01-01
 Independent A11/B5; 46/46 pins, finite ratio-grid and retained agreement bounds, DLA metadata source. Research-owner: Kanutsanan Pongpanna.
 
