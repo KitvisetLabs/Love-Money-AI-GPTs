@@ -1,0 +1,135 @@
+{
+  "round": "R240",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R240:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+          "path": "research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md",
+          "blob": "7679c183f1d0e0b64f5328287359b9cc7fa08f36"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "b3f80b63c7e668e618292d1468630287cab149be",
+          "path": "research_tracks/QGR-008_G_PHASE150_SCM2_TOY_CONTEXT_PARTITION_CANONICAL_2026-12-31.md",
+          "blob": "996e1c4f2aa37e361b9b0e640058f78191471107"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "f7e0a97fd910ef1dbf39a84ff1a07bbf15618fce",
+          "path": "benchmarks/results/scm-gate002-r240-next-scope-anchor-controls.json",
+          "blob": "f1d407c6f5d07dd292ec887dfab064140fe7cfcc"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "f7e0a97fd910ef1dbf39a84ff1a07bbf15618fce",
+          "path": "benchmarks/results/scm-gate002-r240-next-scope-anchor-bands.json",
+          "blob": "ed5ed0bb2de14425bd07f5690d8a0cbde04e3a13"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+          "path": "research/integration/SCM_EVERY_CYCLE_2026-12-31.md",
+          "blob": "611fe49bcc23b0327723d969721294dd8a0dc810"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "f707c63590ff996d8b0a0b37f1682cccc45bd60f",
+          "path": "research/integration/scm/2027-01-01-r240-slope-and-timing.md",
+          "blob": "1937d4bf756b7cd5c078b94666f768be8c83f752"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "f707c63590ff996d8b0a0b37f1682cccc45bd60f",
+          "path": "research/integration/scm/2027-01-01-r240-slope-and-timing.json",
+          "blob": "111ac3eaa54cdc726192a0739d580de41acc4d30"
+        }
+      ],
+      "delta": "SCM3424/64/96,315 nested denominator cap policies,210 endpoint matches,11 strict possible drops,0 robust rises. Root138 slope checks23 drops, timing fixed452/71 vs adaptive51/29; no actual sensing.",
+      "next": "Asymmetric denominator caps; root k-specific price information timing.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R240:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "8cfe85e5f78dea35aa4cbacab68e440582fc2111",
+          "path": "docs/aw_g03mc_rice_transpiration_denominator_rallos.json",
+          "blob": "cbb219c97a2303844cc7b85e76f2a2f57c5fd730"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "8cfe85e5f78dea35aa4cbacab68e440582fc2111",
+          "path": "docs/aw_g03md_pangola_conrad_seasonal_model_service.json",
+          "blob": "ba1d3a05b3decf6bc7c792142a764b0a2b8b4d92"
+        }
+      ],
+      "delta": "Rallos rice irrigation savings274/90/419mm vs total475/89/419;2014 DS residual208/7mm mismatch, WUET decreases. Conrad 1978 model 122days*.6→1464/2562/4026kgDM/ha; low dry CP195 printed vs117.12 arithmetic, no observed crop water.",
+      "next": "Two applied crop studies.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R240:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "a4fdc7ca6f30039e511469b62cf491421bd3e8d8",
+          "path": "research/operations/PG_R240_AIR_N_TRACER_COVARIANCE_LIMIT_2027-01-01.md",
+          "blob": "31a95998df8374214470776b43e190ffd2c8b5ef"
+        }
+      ],
+      "delta": "Ma Table1–2 n3 SD .010/.004/.021 conditional covariance bounds plant SD .006–.014, system .007–.035mg/pot, covariance/area unresolved.",
+      "next": "Next direct replicate or area denominator.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R240:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "a4fdc7ca6f30039e511469b62cf491421bd3e8d8",
+          "path": "research/operations/PG_R240_FUEL_LCA_VARIANCE_SCOPE_2027-01-01.md",
+          "blob": "1d62d6c3bbaef9723ca3618222dc7ed49546008f"
+        }
+      ],
+      "delta": "Shang2020 Fig11 variance shares58.3/41.7 sum100, scenario1 62.9 and2 45% reconcile text; variance not emissions/fuel output, prior index hold.",
+      "next": "Primary high-level source only.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R240:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "a4fdc7ca6f30039e511469b62cf491421bd3e8d8",
+          "path": "research/operations/PG_R240_FOOD_HAY_STARCH_REPORTING_PATTERN_2027-01-01.md",
+          "blob": "635c4bce59615f10814f13606c7181016ca18f5f"
+        }
+      ],
+      "delta": "Huyen2024 CC BY4 Table1 fresh11/11 starch dash, preserved4/6 dash incl Pangola, 2 numeric maize/rice;15/17 missing not zero/imputation. No paired Pangola native mass or safety.",
+      "next": "Authenticated paired native mass/permit, no consumption/outreach.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    }
+  ]
+}

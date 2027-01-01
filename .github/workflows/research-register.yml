@@ -560,3 +560,5 @@ jobs:
       - run: python research/verify_lm_hist_rel_r317.py
 
       - run: python research/integration/scm/verify_r240_slope_and_timing.py
+
+      - run: python research/integration/verify_cross_project_integration_r240.py
