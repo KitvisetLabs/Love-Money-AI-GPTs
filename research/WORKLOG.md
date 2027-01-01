@@ -134,3 +134,5 @@ undefined
 - R273 exact descriptive adjacent gap ratio and stipulated SCM normalized excess/deficit relationship; no actual money/sensing.
 
 - R273 all16,46 exact current/prior; SCM15 strict finite denominator minima max16; AW1617 indexed, archive model CI pending snapshot; LKL correction-trigger independent run pending.
+
+- R274 exact descriptive inverse gap-share identity and stipulated SCM excess-deficit ratio; no actual money/sensing.
