@@ -1005,3 +1005,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - R240: [LM zero-sum interval identity](research/LM-HIST-REL-R317.md) · [SCM concavity/timing](research/integration/scm/2027-01-01-r240-slope-and-timing.md).
 
 - [R240 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R240.md) · [A11](research/integration/core_research_round_r240.json) · [B5](research/integration/special_research_round_r240.json).
+
+- R241: [LM displayed reporting composition](research/LM-HIST-REL-R318.md) · [SCM exact all-k timing](research/integration/scm/2027-01-01-r241-all-k-price-timing.md).

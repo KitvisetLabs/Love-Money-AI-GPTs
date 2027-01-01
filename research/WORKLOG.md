@@ -2,3 +2,5 @@ undefined
 - R240 LM zero-sum constraint preserves marginal outer intervals and excludes simultaneous all-low/high corners; SCM 138 nonincreasing slopes/23 drops and timing toy. No actual cash/sensing.
 
 - R240 all16 independently sourced,46 current/prior exact pins; SCM315 nested denominator caps/210 endpoint matches synthetic. ARCH36 FX direction, not rate loss.
+
+- R241: LM HHI displayed organization composition; SCM fixed/adaptive exact k1..6, strict gap k1–5, no actual cash/sensing.
