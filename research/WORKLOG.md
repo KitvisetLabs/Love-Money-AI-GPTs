@@ -1,3 +1,6 @@
+## R231 conditional aggregate rounding and stipulated multi-threshold coverage
+Distinct arithmetic and synthetic cases, no actual receipt/signal. Research-owner: Kanutsanan Pongpanna.
+
 ## R230 | 2027-01-01
 A11/B5 exact 46/46, SCM96 paths with exact coupled extrema, AW4064, ethical reviewer/intake R02 separate. R229 initial error preserved/corrected. Research-owner: Kanutsanan Pongpanna.
 

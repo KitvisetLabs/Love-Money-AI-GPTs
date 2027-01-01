@@ -1,0 +1,132 @@
+{
+  "packet": "LM-HIST-REL-R308",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "Conditional aggregate rounding uncertainty envelope",
+  "input_pins": [
+    {
+      "commit": "fc185df4ed7d83ce39c47d012cdf47ddb2ccab4c",
+      "path": "research/datasets/LM-HIST-REL-R307.json"
+    }
+  ],
+  "access_date": "2027-01-01",
+  "sources": [
+    {
+      "creator": "Department of Local Administration, Thailand",
+      "title": "ข้อมูลรายได้ขององค์กรปกครองส่วนท้องถิ่น ประจำปีงบประมาณ พ.ศ. 2568",
+      "url": "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=114",
+      "locator": "PDF p114 printed109 municipality row24 and p116 printed111 SAO rows110–114; exact source bytes visually inspected R224; six district-label matches across Buriram listing.",
+      "sha256": "eaec11b535af8632c81b01e14be46379fdf2c8e7b15ef87c4b01f6d04125c408",
+      "bytes": 7335306,
+      "pages": 228,
+      "rights": "public factual numeric transcription and original analysis only; exact license version unknown; no PDF redistributed",
+      "paired_pages": [
+        "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=116"
+      ]
+    },
+    {
+      "creator": "DLA",
+      "url": "https://opendata.dla.go.th/en/dataset/localincome/resource/23cecb0f-5bad-44a6-be48-656c58cd915c",
+      "locator": "catalog Open Data Common displayed; resource range FY2563–68",
+      "rights": "citation only"
+    }
+  ],
+  "year": 2568,
+  "population_reference": "2024-09-30 (30 Sep 2567 in report)",
+  "units": {
+    "revenue": "0.01 million THB displayed, not unrounded",
+    "area": "0.01 km2",
+    "population": "people in report",
+    "n": "organizations in report"
+  },
+  "assumption": "Each displayed row component and displayed row total has error at most half a display unit; actual tie convention unknown; exact row component sum=total assumed only for conditional model.",
+  "aggregate": {
+    "rows": 6,
+    "printed_sum": [
+      660,
+      13157,
+      16805,
+      30621
+    ],
+    "residual": 1,
+    "conditional_component_errors_range": [
+      -3,
+      3
+    ],
+    "conditional_total_error_range": [
+      -3,
+      3
+    ],
+    "compatible_total_error_interval": [
+      -3,
+      3
+    ],
+    "scope": "Conditional closed half-unit bounds only; each row t in [-.5,.5], choose component errors (t−r)/3, including possible boundary ties, actual convention unknown. Sum total errors [-3,3]; aggregate component sum error T−1 in [-4,2]. No actual unrounded receipt.",
+    "aggregate_component_sum_error_interval": [
+      -4,
+      2
+    ],
+    "aggregate_display_total_interval_hundredth_m": [
+      30618,
+      30624
+    ]
+  },
+  "limits": {
+    "person_receipt": null,
+    "site_funding": null,
+    "actual_unrounded": null,
+    "causal_policy_effect": null,
+    "entitlement": null,
+    "total_district_economic_budget": null
+  },
+  "handoff": "R309 compare conditional errors for own-revenue component share and ratio intervals under row constraints",
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_SOURCE_TABLE_AND_COMPOSITION",
+      "next": "R309 component ratio bounds conditional",
+      "next_action": "R309 component ratio bounds conditional"
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_SOURCE_TABLE_AND_COMPOSITION",
+      "next": "R309 component ratio bounds conditional",
+      "next_action": "R309 component ratio bounds conditional"
+    },
+    {
+      "id": "LM-SOC",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R309 component ratio bounds conditional",
+      "next_action": "R309 component ratio bounds conditional"
+    },
+    {
+      "id": "LM-REL",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R309 component ratio bounds conditional",
+      "next_action": "R309 component ratio bounds conditional"
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_SOURCE_TABLE_AND_COMPOSITION",
+      "next": "R309 component ratio bounds conditional",
+      "next_action": "R309 component ratio bounds conditional"
+    },
+    {
+      "id": "LM-AI",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R309 component ratio bounds conditional",
+      "next_action": "R309 component ratio bounds conditional"
+    },
+    {
+      "id": "LM-ATH",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R309 component ratio bounds conditional",
+      "next_action": "R309 component ratio bounds conditional"
+    },
+    {
+      "id": "LM-FUT",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R309 component ratio bounds conditional",
+      "next_action": "R309 component ratio bounds conditional"
+    }
+  ]
+}
