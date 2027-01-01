@@ -1,0 +1,4 @@
+import json
+from pathlib import Path
+from fractions import Fraction as F
+p=Path(__file__).parent;r=json.loads((p/'2027-01-01-r263-visibility-hinge-centered-overlap-variance.json').read_text());v=json.loads((p/'2027-01-01-r264-visibility-hinge-independent-variance-reference.json').read_text());x=json.loads((p/'2027-01-01-r265-visibility-hinge-centered-pair-extrema.json').read_text());m=[list(map(F,t)) for t in r['centered_overlap_matrix']];a=sorted((m[i][j],i+1,j+1) for i in range(5) for j in range(i+1,5));b=[(F(t['val']),t['i'],t['j']) for t in x['ordered_offdiagonal']];assert a==b and len(a)==10;assert x['minimum_pair']==x['ordered_offdiagonal'][0] and x['maximum_pair']==x['ordered_offdiagonal'][-1];assert (a[0][1],a[0][2],a[-1][1],a[-1][2])==(3,5,1,3);assert sum(t[0] for t in a)==F(x['centered_sum'])==F(v['variance_excess'])/2;assert all(t is None for t in x['limits'].values());print('R265 exact pair extrema and total centered overlap')

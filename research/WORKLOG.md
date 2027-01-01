@@ -98,3 +98,5 @@ undefined
 - R264 interval-width comparison and SCM independent reference variance, no actual cash/sensing.
 
 - R264 all16,46 exact current/prior, SCM280 threshold slack tests 107 joint preserve exact min; AW1563 indexed model CI success.
+
+- R265 conditional width shares sum1; SCM centered overlap pair extrema, no actual money or sensing.

@@ -1,0 +1,82 @@
+{
+  "packet": "LM-HIST-REL-R342",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "Relative shares of summed conditional marginal interval widths",
+  "sources": [
+    {
+      "creator": "Department of Local Administration, Thailand",
+      "title": "ข้อมูลรายได้ขององค์กรปกครองส่วนท้องถิ่น ประจำปีงบประมาณ พ.ศ. 2568",
+      "url": "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=114",
+      "locator": "PDF p114 printed109 municipality row24 and p116 printed111 SAO rows110–114; exact source bytes visually inspected R224; six district-label matches across Buriram listing.",
+      "sha256": "eaec11b535af8632c81b01e14be46379fdf2c8e7b15ef87c4b01f6d04125c408",
+      "bytes": 7335306,
+      "pages": 228,
+      "rights": "public factual numeric transcription and original analysis only; exact license version unknown; no PDF redistributed",
+      "paired_pages": [
+        "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=116"
+      ]
+    },
+    {
+      "creator": "DLA",
+      "url": "https://opendata.dla.go.th/en/dataset/localincome/resource/23cecb0f-5bad-44a6-be48-656c58cd915c",
+      "locator": "catalog Open Data Common displayed; resource range FY2563–68",
+      "rights": "citation only"
+    }
+  ],
+  "input_pins": [
+    {
+      "commit": "1fcbad98d19d8932237245954251185397fd4cff",
+      "path": "research/datasets/LM-HIST-REL-R341.json"
+    }
+  ],
+  "component_order": [
+    "own",
+    "allocated",
+    "subsidy",
+    "total"
+  ],
+  "individual_widths": [
+    {
+      "component": 1,
+      "width": "1061068785641314827084847848/3314475001503023743995803425925"
+    },
+    {
+      "component": 2,
+      "width": "6187417711280752416132377664/9911244111956578944258083757115"
+    },
+    {
+      "component": 3,
+      "width": "24459448855030754230112705616385103686375033109955497308/85435199361989747863618917426773581810599713248087406714175"
+    }
+  ],
+  "total_width": "358867089357319534590144783663336242642294966270431685839699612712229118749905134836320400281290184305779359952428/291594292895181069506873637230844383661004468375901220954402890824549420376387468316016731379402725429061947468113025",
+  "shares": [
+    {
+      "component": 1,
+      "share": "23337150085754341978694256262803284506642980038443917358321469832081237944511982077219530235452530289380440354546/89716772339329883647536195915834060660573741567607921459924903178057279687476283709080100070322546076444839988107"
+    },
+    {
+      "component": 2,
+      "share": "45509314269423749316037490061606807589063072329357511883632367711353766441163936017621361515228065706013600602160/89716772339329883647536195915834060660573741567607921459924903178057279687476283709080100070322546076444839988107"
+    },
+    {
+      "component": 3,
+      "share": "20870307984151792352804449591423968564867689199806492217971065634622275301800365614239208319641950081050799031401/89716772339329883647536195915834060660573741567607921459924903178057279687476283709080100070322546076444839988107"
+    }
+  ],
+  "rank": [
+    3,
+    1,
+    2
+  ],
+  "scope": "Dimensionless descriptive shares of sum of three conditional marginal widths, positive sum1, not probabilistic uncertainty allocation, financial budget, cash or simultaneous endpoint. Own amplification excluded.",
+  "limits": {
+    "person_receipt": null,
+    "site_funding": null,
+    "actual_unrounded": null,
+    "causal_policy_effect": null,
+    "entitlement": null,
+    "total_district_economic_budget": null
+  },
+  "next": "Calculate exact concentration index sum squares of three width shares and compare equal-share reference1/3, descriptive not finance."
+}
