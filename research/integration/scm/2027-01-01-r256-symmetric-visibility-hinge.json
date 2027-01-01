@@ -1,0 +1,77 @@
+{
+  "round": "R256",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "SPECIAL:SCM",
+  "basis": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/eb6c5fd2987493f3baad56ffdf3546949756dfa1/research/integration/scm/2027-01-01-r255-symmetric-visibility-spread.md",
+  "sources": [
+    {
+      "creator": "Hernán, Hernández-Díaz, Robins (2004)",
+      "url": "https://doi.org/10.1097/01.ede.0000135174.63482.43",
+      "locator": "selection bias common effects, indexed primary abstract",
+      "rights": "citation only"
+    },
+    {
+      "creator": "Claude E. Shannon",
+      "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+      "locator": "information theory",
+      "rights": "citation only"
+    },
+    {
+      "creator": "SuttaCentral Mahāsaṅgīti Tipiṭaka Buddhavasse 2500",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "locator": "27.1–29.1 doctrinal only",
+      "rights": "citation only"
+    }
+  ],
+  "owner_ethics": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md",
+  "scope": "V(r)=affine minus positive hinge at breakpoint c (k1–5) or constant zero (k6). In symmetric two-point regime spread d∈[0,1/2] around 1/2, Jensen gap exactly half the slope drop times max(0,d−|c−1/2|). No actual visibility distributions or observer.",
+  "limits": {
+    "actual_retention": null,
+    "actual_unretained_agreement": null,
+    "actual_causal_relation": null,
+    "actual_field": null,
+    "actual_source": null,
+    "actual_device_effect": null,
+    "actual_interrealm_communication": null
+  },
+  "next": "Compare exact first positive threshold order and tie-free slopes across k; extend to arbitrary fixed mean.",
+  "hinges": [
+    {
+      "k": 1,
+      "breakpoint": "9487/11207",
+      "threshold": "7767/22414",
+      "slope_half": "106320809/85217892"
+    },
+    {
+      "k": 2,
+      "breakpoint": "5724898199/9677325406",
+      "threshold": "443117748/4838662703",
+      "slope_half": "411060983555595884/825095727489174399"
+    },
+    {
+      "k": 3,
+      "breakpoint": "497625780813525/546986854790981",
+      "threshold": "448264706836069/1093973709581962",
+      "slope_half": "154335328935735831391542376529/122270786159482911593323904580"
+    },
+    {
+      "k": 4,
+      "breakpoint": "157812951047/348238712446",
+      "threshold": "8153202588/174119356223",
+      "slope_half": "5575278900708755473772/7381895958001101281913"
+    },
+    {
+      "k": 5,
+      "breakpoint": "619181/4354981",
+      "threshold": "3116619/8709962",
+      "slope_half": "2696521490561/2070136792836"
+    },
+    {
+      "k": 6,
+      "breakpoint": null,
+      "threshold": null,
+      "gap": "0"
+    }
+  ]
+}

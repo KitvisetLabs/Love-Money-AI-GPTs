@@ -1065,3 +1065,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - R255: [LM conditional normalization shift rank](research/LM-HIST-REL-R332.md) · [SCM symmetric visibility spread](research/integration/scm/2027-01-01-r255-symmetric-visibility-spread.md).
 
 - [R255 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R255.md) · [A11](research/integration/core_research_round_r255.json) · [B5](research/integration/special_research_round_r255.json).
+
+- R256: [LM shift/raw difference ratios](research/LM-HIST-REL-R333.md) · [SCM exact visibility hinge](research/integration/scm/2027-01-01-r256-symmetric-visibility-hinge.md).

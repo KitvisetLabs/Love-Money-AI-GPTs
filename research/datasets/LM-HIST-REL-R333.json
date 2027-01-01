@@ -1,0 +1,120 @@
+{
+  "packet": "LM-HIST-REL-R333",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "Conditional ratio of joint normalization shift to raw HHI difference",
+  "sources": [
+    {
+      "creator": "Department of Local Administration, Thailand",
+      "title": "ข้อมูลรายได้ขององค์กรปกครองส่วนท้องถิ่น ประจำปีงบประมาณ พ.ศ. 2568",
+      "url": "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=114",
+      "locator": "PDF p114 printed109 municipality row24 and p116 printed111 SAO rows110–114; exact source bytes visually inspected R224; six district-label matches across Buriram listing.",
+      "sha256": "eaec11b535af8632c81b01e14be46379fdf2c8e7b15ef87c4b01f6d04125c408",
+      "bytes": 7335306,
+      "pages": 228,
+      "rights": "public factual numeric transcription and original analysis only; exact license version unknown; no PDF redistributed",
+      "paired_pages": [
+        "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=116"
+      ]
+    },
+    {
+      "creator": "DLA",
+      "url": "https://opendata.dla.go.th/en/dataset/localincome/resource/23cecb0f-5bad-44a6-be48-656c58cd915c",
+      "locator": "catalog Open Data Common displayed; resource range FY2563–68",
+      "rights": "citation only"
+    }
+  ],
+  "input_pins": [
+    {
+      "commit": "9ea48977ad04cc6844ad1b4def5b02a046f01ab0",
+      "path": "research/datasets/LM-HIST-REL-R327.json"
+    },
+    {
+      "commit": "eb6c5fd2987493f3baad56ffdf3546949756dfa1",
+      "path": "research/datasets/LM-HIST-REL-R332.json"
+    }
+  ],
+  "component_order": [
+    "own",
+    "allocated",
+    "subsidy",
+    "total"
+  ],
+  "ratio_bounds": [
+    {
+      "component": 0,
+      "raw": [
+        "39133455887/162817287368",
+        "37658622335/153477944648"
+      ],
+      "shift": [
+        "13664985067/158845024800",
+        "108446164623056171451973145749275075589989889759/1246259917191926718335440195926941280636281094400"
+      ],
+      "ratio": [
+        "5350188320736664723/15259910200859461500",
+        "2207113793673696508212723685259833457501913253138217908039/6096307186645817143064577872004199210077399187429310341600"
+      ]
+    },
+    {
+      "component": 1,
+      "raw": [
+        "-5461047494546305/160444724111109152",
+        "-606930264718085/17835925606842312"
+      ],
+      "shift": [
+        "26509243418741279/802223620555545760",
+        "2947157571072931/89179628034211560"
+      ],
+      "ratio": [
+        "-2947157571072931/3034651323590425",
+        "-26509243418741279/27305237472731525"
+      ]
+    },
+    {
+      "component": 2,
+      "raw": [
+        "-12196767178945459/387919531565126450",
+        "-162522477744197/5171471003833350"
+      ],
+      "shift": [
+        "65002423266826291/1939597657825632250",
+        "866667548156549/25857355019166750"
+      ],
+      "ratio": [
+        "-866667548156549/812612388720985",
+        "-65002423266826291/60983835894727295"
+      ]
+    },
+    {
+      "component": 3,
+      "raw": [
+        "-137859304680444865/4350349623982065992",
+        "-137776977658304733/4348697680389351200"
+      ],
+      "shift": [
+        "81028483819555927/2416502347337729290",
+        "16205209151445871/483260329899483138"
+      ],
+      "ratio": [
+        "-395907614871443514003627593308400/374057009414079005955533651680293",
+        "-176251117058121022697186830724367292/166568666681321113183109238070297925"
+      ]
+    }
+  ],
+  "rank": [
+    2,
+    3,
+    1,
+    0
+  ],
+  "scope": "All four raw difference intervals exclude zero. Four independent marginal endpoint divisions give conservative bounds, not sharp simultaneous attainment. Own positive; allocated between -1 and0; subsidy and total below -1, hence conditional reversal of raw sign only for those two. No actual money or unrounded observations.",
+  "limits": {
+    "person_receipt": null,
+    "site_funding": null,
+    "actual_unrounded": null,
+    "causal_policy_effect": null,
+    "entitlement": null,
+    "total_district_economic_budget": null
+  },
+  "next": "Compute conservative gaps and residual normalized/raw factors (1+shift/raw) with exact ratio bounds."
+}

@@ -62,3 +62,5 @@ undefined
 - R255 LM strict conditional normalization shift order; SCM 30 exact symmetric visibility comparisons, no actual cash or sensing.
 
 - R255 all16,46 exact current/prior primary pins plus2 band partitions; SCM2940 continuous segments/8820 prior comparisons; AW1509 indexed, model CI pending snapshot.
+
+- R256 exact conditional shift/raw ratios; SCM exact symmetric visibility hinge, no actual cash or sensing.
