@@ -1,0 +1,125 @@
+{
+  "packet": "LM-HIST-REL-R309",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "Conditional component share ratio bounds under independent displayed rounding and exact row sums",
+  "input_pins": [
+    {
+      "commit": "03a25ecb608d396d910522a3d9025ddc0b084fa2",
+      "path": "research/datasets/LM-HIST-REL-R308.json"
+    }
+  ],
+  "sources": [
+    {
+      "creator": "Department of Local Administration, Thailand",
+      "title": "ข้อมูลรายได้ขององค์กรปกครองส่วนท้องถิ่น ประจำปีงบประมาณ พ.ศ. 2568",
+      "url": "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=114",
+      "locator": "PDF p114 printed109 municipality row24 and p116 printed111 SAO rows110–114; exact source bytes visually inspected R224; six district-label matches across Buriram listing.",
+      "sha256": "eaec11b535af8632c81b01e14be46379fdf2c8e7b15ef87c4b01f6d04125c408",
+      "bytes": 7335306,
+      "pages": 228,
+      "rights": "public factual numeric transcription and original analysis only; exact license version unknown; no PDF redistributed",
+      "paired_pages": [
+        "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=116"
+      ]
+    },
+    {
+      "creator": "DLA",
+      "url": "https://opendata.dla.go.th/en/dataset/localincome/resource/23cecb0f-5bad-44a6-be48-656c58cd915c",
+      "locator": "catalog Open Data Common displayed; resource range FY2563–68",
+      "rights": "citation only"
+    }
+  ],
+  "access_date": "2027-01-01",
+  "year": 2568,
+  "population_reference": "2024-09-30 (30 Sep 2567 in report)",
+  "units": {
+    "revenue": "0.01 million THB displayed, not unrounded",
+    "area": "0.01 km2",
+    "population": "people in report",
+    "n": "organizations in report"
+  },
+  "rows": [
+    {
+      "scope": "fiveSAO",
+      "n": 5,
+      "displayed": [
+        213,
+        10765,
+        13103,
+        24080
+      ],
+      "range": [
+        {
+          "min": "421/48165",
+          "max": "431/48157",
+          "percent": [
+            0.87407868784387,
+            0.8949893058122391
+          ]
+        },
+        {
+          "min": "1435/3211",
+          "max": "21535/48157",
+          "percent": [
+            44.6901276860791,
+            44.718317170920116
+          ]
+        },
+        {
+          "min": "1379/2535",
+          "max": "26211/48157",
+          "percent": [
+            54.39842209072978,
+            54.42822434952343
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "six",
+      "n": 6,
+      "displayed": [
+        660,
+        13157,
+        16805,
+        30621
+      ],
+      "range": [
+        {
+          "min": "219/10208",
+          "max": "663/30619",
+          "percent": [
+            2.145376175548589,
+            2.1653221855710507
+          ]
+        },
+        {
+          "min": "6577/15312",
+          "max": "13160/30619",
+          "percent": [
+            42.95323928944619,
+            42.979849113295664
+          ]
+        },
+        {
+          "min": "8401/15312",
+          "max": "16808/30619",
+          "percent": [
+            54.86546499477534,
+            54.894020052908324
+          ]
+        }
+      ]
+    }
+  ],
+  "assumption": "Closed half-unit rounding outer envelope conditional; actual tie convention/unrounded values unknown. For selected component error x and total error t, r=0 rows allow square [-.5,.5]^2, r=1 row requires t>=x. Ratios are below 1, extremal feasible corners as documented.",
+  "limits": {
+    "person_receipt": null,
+    "site_funding": null,
+    "actual_unrounded": null,
+    "causal_policy_effect": null,
+    "entitlement": null,
+    "total_district_economic_budget": null
+  },
+  "handoff": "R310 conditional ratio bounds compare simple mean of per-row shares vs weighted shares; no actual unrounded values."
+}

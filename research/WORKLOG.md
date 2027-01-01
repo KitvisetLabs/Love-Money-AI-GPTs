@@ -1,3 +1,6 @@
+## R232 conditional share ratios and synthetic joint coverage
+Source scope and stipulated toy only. Research-owner: Kanutsanan Pongpanna.
+
 ## R231 | 2027-01-01
 A11/B5 exact46/46, SCM192 clipped corridors, AW4082, additive ethical R03 fixtures. Research-owner: Kanutsanan Pongpanna.
 
