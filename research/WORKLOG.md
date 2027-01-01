@@ -152,3 +152,5 @@ undefined
 - R277 all16,46 exact current/prior; SCM exact min3 weights; AW1641 indexed, actual hosted test log pending; native Pangola NSC not starch.
 
 - R278 exact descriptive gap product deficit and stipulated SCM recovered deficit fraction; no actual money/sensing.
+
+- R278 all16,46 exact current/prior; SCM minimum grid22 unique three weights7315 checks; AW1647 indexed archive model pending snapshot; Pangola model starch lead not isolated assay.
