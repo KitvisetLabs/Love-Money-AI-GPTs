@@ -544,3 +544,7 @@ jobs:
       - run: python research/integration/scm/verify_r237_relative_price_crossings.py
 
       - run: python research/integration/verify_cross_project_integration_r237.py
+
+      - run: python research/verify_lm_hist_rel_r315.py
+
+      - run: python research/integration/scm/verify_r238_price_order_regions.py

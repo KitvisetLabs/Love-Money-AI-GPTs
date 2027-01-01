@@ -1,0 +1,3433 @@
+{
+  "round": "R238",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "SPECIAL:SCM",
+  "basis": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/976df0bbd7b86e6f2055ba91e88cca95ff3899f3/research/integration/scm/2027-01-01-r237-relative-price-crossings.md",
+  "sources": [
+    {
+      "creator": "Hernán, Hernández-Díaz, Robins (2004)",
+      "url": "https://doi.org/10.1097/01.ede.0000135174.63482.43",
+      "locator": "selection bias common effects, indexed primary abstract",
+      "rights": "citation only"
+    },
+    {
+      "creator": "Claude E. Shannon",
+      "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+      "locator": "information theory",
+      "rights": "citation only"
+    },
+    {
+      "creator": "SuttaCentral Mahāsaṅgīti Tipiṭaka Buddhavasse 2500",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "locator": "27.1–29.1 doctrinal only",
+      "rights": "citation only"
+    }
+  ],
+  "toy": {
+    "original_n": 16,
+    "retained_n": 8,
+    "retained": [
+      [
+        3,
+        1,
+        1,
+        3
+      ],
+      [
+        1,
+        3,
+        3,
+        1
+      ]
+    ],
+    "missing_row": [
+      4,
+      4
+    ],
+    "table_weights": "one per feasible cell-count table",
+    "assignment_weights": "stipulated independent Bernoulli column probabilities p=1/4,1/2,3/4; integer numerator weights C(4,u)C(4,c-u)*a^c*b^(8-c) with (a,b)=(1,3),(1,1),(3,1)",
+    "cases": [
+      {
+        "max": 4,
+        "i": 0,
+        "p": "1/4",
+        "C": 10773,
+        "D": 15471,
+        "thresholds": [
+          {
+            "coverage": "3/4",
+            "lambdaCoverage": "0",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "4/5",
+            "lambdaCoverage": "51/191",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "9/10",
+            "lambdaCoverage": "401/191",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "19/20",
+            "lambdaCoverage": "1101/191",
+            "allMajorityAtCoverage": true
+          }
+        ],
+        "jointAllMajorityPossible": true
+      },
+      {
+        "max": 4,
+        "i": 0,
+        "p": "1/2",
+        "C": 13,
+        "D": 87,
+        "thresholds": [
+          {
+            "coverage": "3/4",
+            "lambdaCoverage": "7/29",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "4/5",
+            "lambdaCoverage": "43/87",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "9/10",
+            "lambdaCoverage": "51/29",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "19/20",
+            "lambdaCoverage": "373/87",
+            "allMajorityAtCoverage": true
+          }
+        ],
+        "jointAllMajorityPossible": true
+      },
+      {
+        "max": 4,
+        "i": 0,
+        "p": "3/4",
+        "C": -747,
+        "D": 5103,
+        "thresholds": [
+          {
+            "coverage": "3/4",
+            "lambdaCoverage": "341/567",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "4/5",
+            "lambdaCoverage": "491/567",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "9/10",
+            "lambdaCoverage": "1241/567",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "19/20",
+            "lambdaCoverage": "2741/567",
+            "allMajorityAtCoverage": true
+          }
+        ],
+        "jointAllMajorityPossible": true
+      },
+      {
+        "max": 4,
+        "i": 1,
+        "p": "1/4",
+        "C": -13365,
+        "D": -24219,
+        "thresholds": [
+          {
+            "coverage": "3/4",
+            "lambdaCoverage": "89/299",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "4/5",
+            "lambdaCoverage": "159/299",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "9/10",
+            "lambdaCoverage": "509/299",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "19/20",
+            "lambdaCoverage": "93/23",
+            "allMajorityAtCoverage": false
+          }
+        ],
+        "jointAllMajorityPossible": false
+      },
+      {
+        "max": 4,
+        "i": 1,
+        "p": "1/2",
+        "C": -77,
+        "D": -67,
+        "thresholds": [
+          {
+            "coverage": "3/4",
+            "lambdaCoverage": "1/67",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "4/5",
+            "lambdaCoverage": "23/67",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "9/10",
+            "lambdaCoverage": "133/67",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "19/20",
+            "lambdaCoverage": "353/67",
+            "allMajorityAtCoverage": false
+          }
+        ],
+        "jointAllMajorityPossible": false
+      },
+      {
+        "max": 4,
+        "i": 1,
+        "p": "3/4",
+        "C": -4725,
+        "D": -2331,
+        "thresholds": [
+          {
+            "coverage": "3/4",
+            "lambdaCoverage": "33/259",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "4/5",
+            "lambdaCoverage": "183/259",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "9/10",
+            "lambdaCoverage": "933/259",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "19/20",
+            "lambdaCoverage": "2433/259",
+            "allMajorityAtCoverage": false
+          }
+        ],
+        "jointAllMajorityPossible": false
+      },
+      {
+        "max": 6,
+        "i": 0,
+        "p": "1/4",
+        "C": 24381,
+        "D": 3303,
+        "thresholds": [
+          {
+            "coverage": "3/4",
+            "lambdaCoverage": "0",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "4/5",
+            "lambdaCoverage": "0",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "9/10",
+            "lambdaCoverage": "2121/367",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "19/20",
+            "lambdaCoverage": "8481/367",
+            "allMajorityAtCoverage": true
+          }
+        ],
+        "jointAllMajorityPossible": true
+      },
+      {
+        "max": 6,
+        "i": 0,
+        "p": "1/2",
+        "C": 93,
+        "D": 71,
+        "thresholds": [
+          {
+            "coverage": "3/4",
+            "lambdaCoverage": "0",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "4/5",
+            "lambdaCoverage": "0",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "9/10",
+            "lambdaCoverage": "113/71",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "19/20",
+            "lambdaCoverage": "393/71",
+            "allMajorityAtCoverage": true
+          }
+        ],
+        "jointAllMajorityPossible": true
+      },
+      {
+        "max": 6,
+        "i": 0,
+        "p": "3/4",
+        "C": 3357,
+        "D": 24327,
+        "thresholds": [
+          {
+            "coverage": "3/4",
+            "lambdaCoverage": "641/2703",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "4/5",
+            "lambdaCoverage": "1277/2703",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "9/10",
+            "lambdaCoverage": "4457/2703",
+            "allMajorityAtCoverage": true
+          },
+          {
+            "coverage": "19/20",
+            "lambdaCoverage": "10817/2703",
+            "allMajorityAtCoverage": true
+          }
+        ],
+        "jointAllMajorityPossible": true
+      },
+      {
+        "max": 6,
+        "i": 1,
+        "p": "1/4",
+        "C": -14805,
+        "D": -24327,
+        "thresholds": [
+          {
+            "coverage": "3/4",
+            "lambdaCoverage": "641/2703",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "4/5",
+            "lambdaCoverage": "1277/2703",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "9/10",
+            "lambdaCoverage": "4457/2703",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "19/20",
+            "lambdaCoverage": "10817/2703",
+            "allMajorityAtCoverage": false
+          }
+        ],
+        "jointAllMajorityPossible": false
+      },
+      {
+        "max": 6,
+        "i": 1,
+        "p": "1/2",
+        "C": -149,
+        "D": -71,
+        "thresholds": [
+          {
+            "coverage": "3/4",
+            "lambdaCoverage": "0",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "4/5",
+            "lambdaCoverage": "0",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "9/10",
+            "lambdaCoverage": "113/71",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "19/20",
+            "lambdaCoverage": "393/71",
+            "allMajorityAtCoverage": false
+          }
+        ],
+        "jointAllMajorityPossible": false
+      },
+      {
+        "max": 6,
+        "i": 1,
+        "p": "3/4",
+        "C": -35829,
+        "D": -3303,
+        "thresholds": [
+          {
+            "coverage": "3/4",
+            "lambdaCoverage": "0",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "4/5",
+            "lambdaCoverage": "0",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "9/10",
+            "lambdaCoverage": "2121/367",
+            "allMajorityAtCoverage": false
+          },
+          {
+            "coverage": "19/20",
+            "lambdaCoverage": "8481/367",
+            "allMajorityAtCoverage": false
+          }
+        ],
+        "jointAllMajorityPossible": false
+      }
+    ]
+  },
+  "limits": {
+    "actual_retention": null,
+    "actual_unretained_agreement": null,
+    "actual_causal_relation": null,
+    "actual_field": null,
+    "actual_source": null,
+    "actual_device_effect": null,
+    "actual_interrealm_communication": null
+  },
+  "next": "R233 compare finite upper budget for audit weights against simultaneous stipulated coverage and all-row majority",
+  "owner_ethics": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md",
+  "budgets": [
+    {
+      "budget": 1,
+      "counts": [
+        {
+          "coverage": "3/4",
+          "feasible": 6
+        },
+        {
+          "coverage": "4/5",
+          "feasible": 6
+        },
+        {
+          "coverage": "9/10",
+          "feasible": 0
+        },
+        {
+          "coverage": "19/20",
+          "feasible": 0
+        }
+      ]
+    },
+    {
+      "budget": 2,
+      "counts": [
+        {
+          "coverage": "3/4",
+          "feasible": 6
+        },
+        {
+          "coverage": "4/5",
+          "feasible": 6
+        },
+        {
+          "coverage": "9/10",
+          "feasible": 3
+        },
+        {
+          "coverage": "19/20",
+          "feasible": 0
+        }
+      ]
+    },
+    {
+      "budget": 4,
+      "counts": [
+        {
+          "coverage": "3/4",
+          "feasible": 6
+        },
+        {
+          "coverage": "4/5",
+          "feasible": 6
+        },
+        {
+          "coverage": "9/10",
+          "feasible": 5
+        },
+        {
+          "coverage": "19/20",
+          "feasible": 0
+        }
+      ]
+    }
+  ],
+  "assumption": "Positive alpha price relative to max6=1; every positive crossing induces order boundary; exact representative points and boundary equal-price tie groups. Zero prices tied at all alpha; no real budget cost.",
+  "handoff": "R239 kth-minimum sum piecewise affine and tie continuity at boundary; synthetic only.",
+  "minimum_budget_order": [
+    {
+      "coverage": "3/4",
+      "order": [
+        {
+          "max": 4,
+          "p": "1/4",
+          "L": "0"
+        },
+        {
+          "max": 6,
+          "p": "1/4",
+          "L": "0"
+        },
+        {
+          "max": 6,
+          "p": "1/2",
+          "L": "0"
+        },
+        {
+          "max": 6,
+          "p": "3/4",
+          "L": "641/2703"
+        },
+        {
+          "max": 4,
+          "p": "1/2",
+          "L": "7/29"
+        },
+        {
+          "max": 4,
+          "p": "3/4",
+          "L": "341/567"
+        }
+      ]
+    },
+    {
+      "coverage": "4/5",
+      "order": [
+        {
+          "max": 6,
+          "p": "1/4",
+          "L": "0"
+        },
+        {
+          "max": 6,
+          "p": "1/2",
+          "L": "0"
+        },
+        {
+          "max": 4,
+          "p": "1/4",
+          "L": "51/191"
+        },
+        {
+          "max": 6,
+          "p": "3/4",
+          "L": "1277/2703"
+        },
+        {
+          "max": 4,
+          "p": "1/2",
+          "L": "43/87"
+        },
+        {
+          "max": 4,
+          "p": "3/4",
+          "L": "491/567"
+        }
+      ]
+    },
+    {
+      "coverage": "9/10",
+      "order": [
+        {
+          "max": 6,
+          "p": "1/2",
+          "L": "113/71"
+        },
+        {
+          "max": 6,
+          "p": "3/4",
+          "L": "4457/2703"
+        },
+        {
+          "max": 4,
+          "p": "1/2",
+          "L": "51/29"
+        },
+        {
+          "max": 4,
+          "p": "1/4",
+          "L": "401/191"
+        },
+        {
+          "max": 4,
+          "p": "3/4",
+          "L": "1241/567"
+        },
+        {
+          "max": 6,
+          "p": "1/4",
+          "L": "2121/367"
+        }
+      ]
+    },
+    {
+      "coverage": "19/20",
+      "order": [
+        {
+          "max": 6,
+          "p": "3/4",
+          "L": "10817/2703"
+        },
+        {
+          "max": 4,
+          "p": "1/2",
+          "L": "373/87"
+        },
+        {
+          "max": 4,
+          "p": "3/4",
+          "L": "2741/567"
+        },
+        {
+          "max": 6,
+          "p": "1/2",
+          "L": "393/71"
+        },
+        {
+          "max": 4,
+          "p": "1/4",
+          "L": "1101/191"
+        },
+        {
+          "max": 6,
+          "p": "1/4",
+          "L": "8481/367"
+        }
+      ]
+    }
+  ],
+  "pooled_minimum": [
+    {
+      "coverage": "3/4",
+      "cumulative": [
+        "0/1",
+        "0/1",
+        "0/1",
+        "641/2703",
+        "37510/78387",
+        "15999379/14815143"
+      ]
+    },
+    {
+      "coverage": "4/5",
+      "cumulative": [
+        "0/1",
+        "0/1",
+        "51/191",
+        "381760/516273",
+        "18470953/14971917",
+        "5941413866/2829692313"
+      ]
+    },
+    {
+      "coverage": "9/10",
+      "cumulative": [
+        "113/71",
+        "621886/191913",
+        "27822257/5565477",
+        "7545807364/1063006107",
+        "1865887784725/200908154223",
+        "1110907012101058/73733292599841"
+      ]
+    },
+    {
+      "coverage": "19/20",
+      "cumulative": [
+        "10817/2703",
+        "649766/78387",
+        "194425363/14815143",
+        "19626551972/1051875153",
+        "4906785970105/200908154223",
+        "3504692506993798/73733292599841"
+      ]
+    }
+  ],
+  "equal_comparison_90": [
+    {
+      "budget": 5,
+      "independent": 3,
+      "equal": 0
+    },
+    {
+      "budget": 10,
+      "independent": 5,
+      "equal": 2
+    }
+  ],
+  "unequal_cost": [
+    {
+      "coverage": "3/4",
+      "cost_rule": "cost=2 for max4; cost=1 for max6",
+      "ordered": [
+        {
+          "max": 4,
+          "p": "1/4",
+          "L": "0",
+          "cost": 2,
+          "priced": "0/1"
+        },
+        {
+          "max": 6,
+          "p": "1/4",
+          "L": "0",
+          "cost": 1,
+          "priced": "0/1"
+        },
+        {
+          "max": 6,
+          "p": "1/2",
+          "L": "0",
+          "cost": 1,
+          "priced": "0/1"
+        },
+        {
+          "max": 6,
+          "p": "3/4",
+          "L": "641/2703",
+          "cost": 1,
+          "priced": "641/2703"
+        },
+        {
+          "max": 4,
+          "p": "1/2",
+          "L": "7/29",
+          "cost": 2,
+          "priced": "14/29"
+        },
+        {
+          "max": 4,
+          "p": "3/4",
+          "L": "341/567",
+          "cost": 2,
+          "priced": "682/567"
+        }
+      ],
+      "cumulative": [
+        "0/1",
+        "0/1",
+        "0/1",
+        "641/2703",
+        "56431/78387",
+        "28485437/14815143"
+      ]
+    },
+    {
+      "coverage": "4/5",
+      "cost_rule": "cost=2 for max4; cost=1 for max6",
+      "ordered": [
+        {
+          "max": 6,
+          "p": "1/4",
+          "L": "0",
+          "cost": 1,
+          "priced": "0/1"
+        },
+        {
+          "max": 6,
+          "p": "1/2",
+          "L": "0",
+          "cost": 1,
+          "priced": "0/1"
+        },
+        {
+          "max": 6,
+          "p": "3/4",
+          "L": "1277/2703",
+          "cost": 1,
+          "priced": "1277/2703"
+        },
+        {
+          "max": 4,
+          "p": "1/4",
+          "L": "51/191",
+          "cost": 2,
+          "priced": "102/191"
+        },
+        {
+          "max": 4,
+          "p": "1/2",
+          "L": "43/87",
+          "cost": 2,
+          "priced": "86/87"
+        },
+        {
+          "max": 4,
+          "p": "3/4",
+          "L": "491/567",
+          "cost": 2,
+          "priced": "982/567"
+        }
+      ],
+      "cumulative": [
+        "0/1",
+        "0/1",
+        "1277/2703",
+        "519613/516273",
+        "9956201/4990639",
+        "10545973465/2829692313"
+      ]
+    },
+    {
+      "coverage": "9/10",
+      "cost_rule": "cost=2 for max4; cost=1 for max6",
+      "ordered": [
+        {
+          "max": 6,
+          "p": "1/2",
+          "L": "113/71",
+          "cost": 1,
+          "priced": "113/71"
+        },
+        {
+          "max": 6,
+          "p": "3/4",
+          "L": "4457/2703",
+          "cost": 1,
+          "priced": "4457/2703"
+        },
+        {
+          "max": 4,
+          "p": "1/2",
+          "L": "51/29",
+          "cost": 2,
+          "priced": "102/29"
+        },
+        {
+          "max": 4,
+          "p": "1/4",
+          "L": "401/191",
+          "cost": 2,
+          "priced": "802/191"
+        },
+        {
+          "max": 4,
+          "p": "3/4",
+          "L": "1241/567",
+          "cost": 2,
+          "priced": "2482/567"
+        },
+        {
+          "max": 6,
+          "p": "1/4",
+          "L": "2121/367",
+          "cost": 1,
+          "priced": "2121/367"
+        }
+      ],
+      "cumulative": [
+        "113/71",
+        "621886/191913",
+        "37609820/5565477",
+        "11646988174/1063006107",
+        "3080741150744/200908154223",
+        "1556758197430031/73733292599841"
+      ]
+    },
+    {
+      "coverage": "19/20",
+      "cost_rule": "cost=2 for max4; cost=1 for max6",
+      "ordered": [
+        {
+          "max": 6,
+          "p": "3/4",
+          "L": "10817/2703",
+          "cost": 1,
+          "priced": "10817/2703"
+        },
+        {
+          "max": 6,
+          "p": "1/2",
+          "L": "393/71",
+          "cost": 1,
+          "priced": "393/71"
+        },
+        {
+          "max": 4,
+          "p": "1/2",
+          "L": "373/87",
+          "cost": 2,
+          "priced": "746/87"
+        },
+        {
+          "max": 4,
+          "p": "3/4",
+          "L": "2741/567",
+          "cost": 2,
+          "priced": "5482/567"
+        },
+        {
+          "max": 4,
+          "p": "1/4",
+          "L": "1101/191",
+          "cost": 2,
+          "priced": "2202/191"
+        },
+        {
+          "max": 6,
+          "p": "1/4",
+          "L": "8481/367",
+          "cost": 1,
+          "priced": "8481/367"
+        }
+      ],
+      "cumulative": [
+        "10817/2703",
+        "1830286/191913",
+        "33600220/1855159",
+        "29221306378/1051875153",
+        "7897498605104/200908154223",
+        "4602284044038431/73733292599841"
+      ]
+    }
+  ],
+  "relative_crossings": [
+    {
+      "coverage": "3/4",
+      "positive_crossing_count": 2,
+      "values": [
+        {
+          "a": "1/2",
+          "b": "3/4",
+          "threshold": "18589/18921"
+        },
+        {
+          "a": "3/4",
+          "b": "3/4",
+          "threshold": "121149/307241"
+        }
+      ]
+    },
+    {
+      "coverage": "4/5",
+      "positive_crossing_count": 3,
+      "values": [
+        {
+          "a": "1/4",
+          "b": "3/4",
+          "threshold": "243907/137853"
+        },
+        {
+          "a": "1/2",
+          "b": "3/4",
+          "threshold": "37033/38743"
+        },
+        {
+          "a": "3/4",
+          "b": "3/4",
+          "threshold": "241353/442391"
+        }
+      ]
+    },
+    {
+      "coverage": "9/10",
+      "positive_crossing_count": 9,
+      "values": [
+        {
+          "a": "1/2",
+          "b": "1/2",
+          "threshold": "3277/3621"
+        },
+        {
+          "a": "1/2",
+          "b": "3/4",
+          "threshold": "129253/137853"
+        },
+        {
+          "a": "1/2",
+          "b": "1/4",
+          "threshold": "20503/6239"
+        },
+        {
+          "a": "1/4",
+          "b": "1/2",
+          "threshold": "21583/28471"
+        },
+        {
+          "a": "1/4",
+          "b": "3/4",
+          "threshold": "851287/1083903"
+        },
+        {
+          "a": "1/4",
+          "b": "1/4",
+          "threshold": "405111/147167"
+        },
+        {
+          "a": "3/4",
+          "b": "1/2",
+          "threshold": "64071/88111"
+        },
+        {
+          "a": "3/4",
+          "b": "3/4",
+          "threshold": "842373/1118141"
+        },
+        {
+          "a": "3/4",
+          "b": "1/4",
+          "threshold": "1202607/455447"
+        }
+      ]
+    },
+    {
+      "coverage": "19/20",
+      "positive_crossing_count": 9,
+      "values": [
+        {
+          "a": "1/2",
+          "b": "3/4",
+          "threshold": "841/901"
+        },
+        {
+          "a": "1/2",
+          "b": "1/2",
+          "threshold": "34191/26483"
+        },
+        {
+          "a": "1/2",
+          "b": "1/4",
+          "threshold": "737847/136891"
+        },
+        {
+          "a": "3/4",
+          "b": "3/4",
+          "threshold": "2044413/2469641"
+        },
+        {
+          "a": "3/4",
+          "b": "1/2",
+          "threshold": "222831/194611"
+        },
+        {
+          "a": "3/4",
+          "b": "1/4",
+          "threshold": "4808727/1005947"
+        },
+        {
+          "a": "1/4",
+          "b": "3/4",
+          "threshold": "2066047/2976003"
+        },
+        {
+          "a": "1/4",
+          "b": "1/2",
+          "threshold": "25021/26057"
+        },
+        {
+          "a": "1/4",
+          "b": "1/4",
+          "threshold": "539957/134689"
+        }
+      ]
+    }
+  ],
+  "order_regions": [
+    {
+      "coverage": "3/4",
+      "cuts": [
+        "121149/307241",
+        "18589/18921"
+      ],
+      "representatives": [
+        {
+          "alpha": "121149/614482",
+          "order": [
+            {
+              "max": 4,
+              "p": "1/4",
+              "L": "0",
+              "priced": "0/1"
+            },
+            {
+              "max": 6,
+              "p": "1/2",
+              "L": "0",
+              "priced": "0/1"
+            },
+            {
+              "max": 6,
+              "p": "1/4",
+              "L": "0",
+              "priced": "0/1"
+            },
+            {
+              "max": 4,
+              "p": "1/2",
+              "L": "7/29",
+              "priced": "848043/17819978"
+            },
+            {
+              "max": 4,
+              "p": "3/4",
+              "L": "341/567",
+              "priced": "641/5406"
+            },
+            {
+              "max": 6,
+              "p": "3/4",
+              "L": "641/2703",
+              "priced": "641/2703"
+            }
+          ]
+        },
+        {
+          "alpha": "4441489/6452061",
+          "order": [
+            {
+              "max": 4,
+              "p": "1/4",
+              "L": "0",
+              "priced": "0/1"
+            },
+            {
+              "max": 6,
+              "p": "1/2",
+              "L": "0",
+              "priced": "0/1"
+            },
+            {
+              "max": 6,
+              "p": "1/4",
+              "L": "0",
+              "priced": "0/1"
+            },
+            {
+              "max": 4,
+              "p": "1/2",
+              "L": "7/29",
+              "priced": "4441489/26729967"
+            },
+            {
+              "max": 6,
+              "p": "3/4",
+              "L": "641/2703",
+              "priced": "641/2703"
+            },
+            {
+              "max": 4,
+              "p": "3/4",
+              "L": "341/567",
+              "priced": "4441489/10728207"
+            }
+          ]
+        },
+        {
+          "alpha": "37510/18921",
+          "order": [
+            {
+              "max": 4,
+              "p": "1/4",
+              "L": "0",
+              "priced": "0/1"
+            },
+            {
+              "max": 6,
+              "p": "1/2",
+              "L": "0",
+              "priced": "0/1"
+            },
+            {
+              "max": 6,
+              "p": "1/4",
+              "L": "0",
+              "priced": "0/1"
+            },
+            {
+              "max": 6,
+              "p": "3/4",
+              "L": "641/2703",
+              "priced": "641/2703"
+            },
+            {
+              "max": 4,
+              "p": "1/2",
+              "L": "7/29",
+              "priced": "37510/78387"
+            },
+            {
+              "max": 4,
+              "p": "3/4",
+              "L": "341/567",
+              "priced": "12790910/10728207"
+            }
+          ]
+        }
+      ],
+      "boundaries": [
+        {
+          "alpha": "121149/307241",
+          "groups": [
+            {
+              "price": "0/1",
+              "cases": [
+                [
+                  4,
+                  "1/4"
+                ],
+                [
+                  6,
+                  "1/2"
+                ],
+                [
+                  6,
+                  "1/4"
+                ]
+              ]
+            },
+            {
+              "price": "848043/8909989",
+              "cases": [
+                [
+                  4,
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "price": "641/2703",
+              "cases": [
+                [
+                  4,
+                  "3/4"
+                ],
+                [
+                  6,
+                  "3/4"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "alpha": "18589/18921",
+          "groups": [
+            {
+              "price": "0/1",
+              "cases": [
+                [
+                  4,
+                  "1/4"
+                ],
+                [
+                  6,
+                  "1/2"
+                ],
+                [
+                  6,
+                  "1/4"
+                ]
+              ]
+            },
+            {
+              "price": "641/2703",
+              "cases": [
+                [
+                  4,
+                  "1/2"
+                ],
+                [
+                  6,
+                  "3/4"
+                ]
+              ]
+            },
+            {
+              "price": "6338849/10728207",
+              "cases": [
+                [
+                  4,
+                  "3/4"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "coverage": "4/5",
+      "cuts": [
+        "241353/442391",
+        "37033/38743",
+        "243907/137853"
+      ],
+      "representatives": [
+        {
+          "alpha": "241353/884782",
+          "order": [
+            {
+              "max": 6,
+              "p": "1/2",
+              "L": "0",
+              "priced": "0/1"
+            },
+            {
+              "max": 6,
+              "p": "1/4",
+              "L": "0",
+              "priced": "0/1"
+            },
+            {
+              "max": 4,
+              "p": "1/4",
+              "L": "51/191",
+              "priced": "724059/9940786"
+            },
+            {
+              "max": 4,
+              "p": "1/2",
+              "L": "43/87",
+              "priced": "3459393/25658678"
+            },
+            {
+              "max": 4,
+              "p": "3/4",
+              "L": "491/567",
+              "priced": "1277/5406"
+            },
+            {
+              "max": 6,
+              "p": "3/4",
+              "L": "1277/2703",
+              "priced": "1277/2703"
+            }
+          ]
+        },
+        {
+          "alpha": "269447/358921",
+          "order": [
+            {
+              "max": 6,
+              "p": "1/2",
+              "L": "0",
+              "priced": "0/1"
+            },
+            {
+              "max": 6,
+              "p": "1/4",
+              "L": "0",
+              "priced": "0/1"
+            },
+            {
+              "max": 4,
+              "p": "1/4",
+              "L": "51/191",
+              "priced": "808341/4032583"
+            },
+            {
+              "max": 4,
+              "p": "1/2",
+              "L": "43/87",
+              "priced": "269447/726189"
+            },
+            {
+              "max": 6,
+              "p": "3/4",
+              "L": "1277/2703",
+              "priced": "1277/2703"
+            },
+            {
+              "max": 4,
+              "p": "3/4",
+              "L": "491/567",
+              "priced": "269447/414477"
+            }
+          ]
+        },
+        {
+          "alpha": "8077025/5927679",
+          "order": [
+            {
+              "max": 6,
+              "p": "1/2",
+              "L": "0",
+              "priced": "0/1"
+            },
+            {
+              "max": 6,
+              "p": "1/4",
+              "L": "0",
+              "priced": "0/1"
+            },
+            {
+              "max": 4,
+              "p": "1/4",
+              "L": "51/191",
+              "priced": "8077025/22199739"
+            },
+            {
+              "max": 6,
+              "p": "3/4",
+              "L": "1277/2703",
+              "priced": "1277/2703"
+            },
+            {
+              "max": 4,
+              "p": "1/2",
+              "L": "43/87",
+              "priced": "8077025/11993211"
+            },
+            {
+              "max": 4,
+              "p": "3/4",
+              "L": "491/567",
+              "priced": "3965819275/3360993993"
+            }
+          ]
+        },
+        {
+          "alpha": "381760/137853",
+          "order": [
+            {
+              "max": 6,
+              "p": "1/2",
+              "L": "0",
+              "priced": "0/1"
+            },
+            {
+              "max": 6,
+              "p": "1/4",
+              "L": "0",
+              "priced": "0/1"
+            },
+            {
+              "max": 6,
+              "p": "3/4",
+              "L": "1277/2703",
+              "priced": "1277/2703"
+            },
+            {
+              "max": 4,
+              "p": "1/4",
+              "L": "51/191",
+              "priced": "381760/516273"
+            },
+            {
+              "max": 4,
+              "p": "1/2",
+              "L": "43/87",
+              "priced": "16415680/11993211"
+            },
+            {
+              "max": 4,
+              "p": "3/4",
+              "L": "491/567",
+              "priced": "187444160/78162651"
+            }
+          ]
+        }
+      ],
+      "boundaries": [
+        {
+          "alpha": "241353/442391",
+          "groups": [
+            {
+              "price": "0/1",
+              "cases": [
+                [
+                  6,
+                  "1/2"
+                ],
+                [
+                  6,
+                  "1/4"
+                ]
+              ]
+            },
+            {
+              "price": "724059/4970393",
+              "cases": [
+                [
+                  4,
+                  "1/4"
+                ]
+              ]
+            },
+            {
+              "price": "3459393/12829339",
+              "cases": [
+                [
+                  4,
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "price": "1277/2703",
+              "cases": [
+                [
+                  4,
+                  "3/4"
+                ],
+                [
+                  6,
+                  "3/4"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "alpha": "37033/38743",
+          "groups": [
+            {
+              "price": "0/1",
+              "cases": [
+                [
+                  6,
+                  "1/2"
+                ],
+                [
+                  6,
+                  "1/4"
+                ]
+              ]
+            },
+            {
+              "price": "111099/435289",
+              "cases": [
+                [
+                  4,
+                  "1/4"
+                ]
+              ]
+            },
+            {
+              "price": "1277/2703",
+              "cases": [
+                [
+                  4,
+                  "1/2"
+                ],
+                [
+                  6,
+                  "3/4"
+                ]
+              ]
+            },
+            {
+              "price": "18183203/21967281",
+              "cases": [
+                [
+                  4,
+                  "3/4"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "alpha": "243907/137853",
+          "groups": [
+            {
+              "price": "0/1",
+              "cases": [
+                [
+                  6,
+                  "1/2"
+                ],
+                [
+                  6,
+                  "1/4"
+                ]
+              ]
+            },
+            {
+              "price": "1277/2703",
+              "cases": [
+                [
+                  4,
+                  "1/4"
+                ],
+                [
+                  6,
+                  "3/4"
+                ]
+              ]
+            },
+            {
+              "price": "10488001/11993211",
+              "cases": [
+                [
+                  4,
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "price": "119758337/78162651",
+              "cases": [
+                [
+                  4,
+                  "3/4"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "coverage": "9/10",
+      "cuts": [
+        "64071/88111",
+        "842373/1118141",
+        "21583/28471",
+        "851287/1083903",
+        "3277/3621",
+        "129253/137853",
+        "1202607/455447",
+        "405111/147167",
+        "20503/6239"
+      ],
+      "representatives": [
+        {
+          "alpha": "64071/176222",
+          "order": [
+            {
+              "max": 4,
+              "p": "1/2",
+              "L": "51/29",
+              "priced": "192213/300614"
+            },
+            {
+              "max": 4,
+              "p": "1/4",
+              "L": "401/191",
+              "priced": "25692471/33658402"
+            },
+            {
+              "max": 4,
+              "p": "3/4",
+              "L": "1241/567",
+              "priced": "113/142"
+            },
+            {
+              "max": 6,
+              "p": "1/2",
+              "L": "113/71",
+              "priced": "113/71"
+            },
+            {
+              "max": 6,
+              "p": "3/4",
+              "L": "4457/2703",
+              "priced": "4457/2703"
+            },
+            {
+              "max": 6,
+              "p": "1/4",
+              "L": "2121/367",
+              "priced": "2121/367"
+            }
+          ]
+        },
+        {
+          "alpha": "58768227/79388011",
+          "order": [
+            {
+              "max": 4,
+              "p": "1/2",
+              "L": "51/29",
+              "priced": "176304681/135426607"
+            },
+            {
+              "max": 4,
+              "p": "1/4",
+              "L": "401/191",
+              "priced": "23566059027/15163110101"
+            },
+            {
+              "max": 6,
+              "p": "1/2",
+              "L": "113/71",
+              "priced": "113/71"
+            },
+            {
+              "max": 4,
+              "p": "3/4",
+              "L": "1241/567",
+              "priced": "310943/191913"
+            },
+            {
+              "max": 6,
+              "p": "3/4",
+              "L": "4457/2703",
+              "priced": "4457/2703"
+            },
+            {
+              "max": 6,
+              "p": "1/4",
+              "L": "2121/367",
+              "priced": "2121/367"
+            }
+          ]
+        },
+        {
+          "alpha": "24058019443/31834592411",
+          "order": [
+            {
+              "max": 4,
+              "p": "1/2",
+              "L": "51/29",
+              "priced": "72174058329/54306069407"
+            },
+            {
+              "max": 4,
+              "p": "1/4",
+              "L": "401/191",
+              "priced": "24058019443/15163110101"
+            },
+            {
+              "max": 6,
+              "p": "1/2",
+              "L": "113/71",
+              "priced": "113/71"
+            },
+            {
+              "max": 6,
+              "p": "3/4",
+              "L": "4457/2703",
+              "priced": "4457/2703"
+            },
+            {
+              "max": 4,
+              "p": "3/4",
+              "L": "1241/567",
+              "priced": "24058019443/14544894357"
+            },
+            {
+              "max": 6,
+              "p": "1/4",
+              "L": "2121/367",
+              "priced": "2121/367"
+            }
+          ]
+        },
+        {
+          "alpha": "59390113/76957113",
+          "order": [
+            {
+              "max": 4,
+              "p": "1/2",
+              "L": "51/29",
+              "priced": "59390113/43759927"
+            },
+            {
+              "max": 6,
+              "p": "1/2",
+              "L": "113/71",
+              "priced": "113/71"
+            },
+            {
+              "max": 4,
+              "p": "1/4",
+              "L": "401/191",
+              "priced": "310943/191913"
+            },
+            {
+              "max": 6,
+              "p": "3/4",
+              "L": "4457/2703",
+              "priced": "4457/2703"
+            },
+            {
+              "max": 4,
+              "p": "3/4",
+              "L": "1241/567",
+              "priced": "4335478249/2566746063"
+            },
+            {
+              "max": 6,
+              "p": "1/4",
+              "L": "2121/367",
+              "priced": "2121/367"
+            }
+          ]
+        },
+        {
+          "alpha": "21681243/25652371",
+          "order": [
+            {
+              "max": 4,
+              "p": "1/2",
+              "L": "51/29",
+              "priced": "65043729/43759927"
+            },
+            {
+              "max": 6,
+              "p": "1/2",
+              "L": "113/71",
+              "priced": "113/71"
+            },
+            {
+              "max": 6,
+              "p": "3/4",
+              "L": "4457/2703",
+              "priced": "4457/2703"
+            },
+            {
+              "max": 4,
+              "p": "1/4",
+              "L": "401/191",
+              "priced": "21681243/12218461"
+            },
+            {
+              "max": 4,
+              "p": "3/4",
+              "L": "1241/567",
+              "priced": "58619657/31688223"
+            },
+            {
+              "max": 6,
+              "p": "1/4",
+              "L": "2121/367",
+              "priced": "2121/367"
+            }
+          ]
+        },
+        {
+          "alpha": "9017347/9787563",
+          "order": [
+            {
+              "max": 6,
+              "p": "1/2",
+              "L": "113/71",
+              "priced": "113/71"
+            },
+            {
+              "max": 4,
+              "p": "1/2",
+              "L": "51/29",
+              "priced": "310943/191913"
+            },
+            {
+              "max": 6,
+              "p": "3/4",
+              "L": "4457/2703",
+              "priced": "4457/2703"
+            },
+            {
+              "max": 4,
+              "p": "1/4",
+              "L": "401/191",
+              "priced": "3615956147/1869424533"
+            },
+            {
+              "max": 4,
+              "p": "3/4",
+              "L": "1241/567",
+              "priced": "658266331/326444013"
+            },
+            {
+              "max": 6,
+              "p": "1/4",
+              "L": "2121/367",
+              "priced": "2121/367"
+            }
+          ]
+        },
+        {
+          "alpha": "6607378643/3693219723",
+          "order": [
+            {
+              "max": 6,
+              "p": "1/2",
+              "L": "113/71",
+              "priced": "113/71"
+            },
+            {
+              "max": 6,
+              "p": "3/4",
+              "L": "4457/2703",
+              "priced": "4457/2703"
+            },
+            {
+              "max": 4,
+              "p": "1/2",
+              "L": "51/29",
+              "priced": "6607378643/2100066117"
+            },
+            {
+              "max": 4,
+              "p": "1/4",
+              "L": "401/191",
+              "priced": "2649558835843/705404967093"
+            },
+            {
+              "max": 4,
+              "p": "3/4",
+              "L": "1241/567",
+              "priced": "6607378643/1687393701"
+            },
+            {
+              "max": 6,
+              "p": "1/4",
+              "L": "2121/367",
+              "priced": "2121/367"
+            }
+          ]
+        },
+        {
+          "alpha": "492494079/182634247",
+          "order": [
+            {
+              "max": 6,
+              "p": "1/2",
+              "L": "113/71",
+              "priced": "113/71"
+            },
+            {
+              "max": 6,
+              "p": "3/4",
+              "L": "4457/2703",
+              "priced": "4457/2703"
+            },
+            {
+              "max": 4,
+              "p": "1/2",
+              "L": "51/29",
+              "priced": "1477482237/311552539"
+            },
+            {
+              "max": 4,
+              "p": "1/4",
+              "L": "401/191",
+              "priced": "492494079/86990377"
+            },
+            {
+              "max": 6,
+              "p": "1/4",
+              "L": "2121/367",
+              "priced": "2121/367"
+            },
+            {
+              "max": 4,
+              "p": "3/4",
+              "L": "1241/567",
+              "priced": "23452099/3973509"
+            }
+          ]
+        },
+        {
+          "alpha": "7554295/2501839",
+          "order": [
+            {
+              "max": 6,
+              "p": "1/2",
+              "L": "113/71",
+              "priced": "113/71"
+            },
+            {
+              "max": 6,
+              "p": "3/4",
+              "L": "4457/2703",
+              "priced": "4457/2703"
+            },
+            {
+              "max": 4,
+              "p": "1/2",
+              "L": "51/29",
+              "priced": "22662885/4267843"
+            },
+            {
+              "max": 6,
+              "p": "1/4",
+              "L": "2121/367",
+              "priced": "2121/367"
+            },
+            {
+              "max": 4,
+              "p": "1/4",
+              "L": "401/191",
+              "priced": "7554295/1191649"
+            },
+            {
+              "max": 4,
+              "p": "3/4",
+              "L": "1241/567",
+              "priced": "78780505/11920527"
+            }
+          ]
+        },
+        {
+          "alpha": "26742/6239",
+          "order": [
+            {
+              "max": 6,
+              "p": "1/2",
+              "L": "113/71",
+              "priced": "113/71"
+            },
+            {
+              "max": 6,
+              "p": "3/4",
+              "L": "4457/2703",
+              "priced": "4457/2703"
+            },
+            {
+              "max": 6,
+              "p": "1/4",
+              "L": "2121/367",
+              "priced": "2121/367"
+            },
+            {
+              "max": 4,
+              "p": "1/2",
+              "L": "51/29",
+              "priced": "80226/10643"
+            },
+            {
+              "max": 4,
+              "p": "1/4",
+              "L": "401/191",
+              "priced": "10723542/1191649"
+            },
+            {
+              "max": 4,
+              "p": "3/4",
+              "L": "1241/567",
+              "priced": "650722/69363"
+            }
+          ]
+        }
+      ],
+      "boundaries": [
+        {
+          "alpha": "64071/88111",
+          "groups": [
+            {
+              "price": "192213/150307",
+              "cases": [
+                [
+                  4,
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "price": "25692471/16829201",
+              "cases": [
+                [
+                  4,
+                  "1/4"
+                ]
+              ]
+            },
+            {
+              "price": "113/71",
+              "cases": [
+                [
+                  4,
+                  "3/4"
+                ],
+                [
+                  6,
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "price": "4457/2703",
+              "cases": [
+                [
+                  6,
+                  "3/4"
+                ]
+              ]
+            },
+            {
+              "price": "2121/367",
+              "cases": [
+                [
+                  6,
+                  "1/4"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "alpha": "842373/1118141",
+          "groups": [
+            {
+              "price": "2527119/1907417",
+              "cases": [
+                [
+                  4,
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "price": "337791573/213564931",
+              "cases": [
+                [
+                  4,
+                  "1/4"
+                ]
+              ]
+            },
+            {
+              "price": "113/71",
+              "cases": [
+                [
+                  6,
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "price": "4457/2703",
+              "cases": [
+                [
+                  4,
+                  "3/4"
+                ],
+                [
+                  6,
+                  "3/4"
+                ]
+              ]
+            },
+            {
+              "price": "2121/367",
+              "cases": [
+                [
+                  6,
+                  "1/4"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "alpha": "21583/28471",
+          "groups": [
+            {
+              "price": "1100733/825659",
+              "cases": [
+                [
+                  4,
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "price": "113/71",
+              "cases": [
+                [
+                  4,
+                  "1/4"
+                ],
+                [
+                  6,
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "price": "4457/2703",
+              "cases": [
+                [
+                  6,
+                  "3/4"
+                ]
+              ]
+            },
+            {
+              "price": "26784503/16143057",
+              "cases": [
+                [
+                  4,
+                  "3/4"
+                ]
+              ]
+            },
+            {
+              "price": "2121/367",
+              "cases": [
+                [
+                  6,
+                  "1/4"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "alpha": "851287/1083903",
+          "groups": [
+            {
+              "price": "851287/616337",
+              "cases": [
+                [
+                  4,
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "price": "113/71",
+              "cases": [
+                [
+                  6,
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "price": "4457/2703",
+              "cases": [
+                [
+                  4,
+                  "1/4"
+                ],
+                [
+                  6,
+                  "3/4"
+                ]
+              ]
+            },
+            {
+              "price": "62143951/36151353",
+              "cases": [
+                [
+                  4,
+                  "3/4"
+                ]
+              ]
+            },
+            {
+              "price": "2121/367",
+              "cases": [
+                [
+                  6,
+                  "1/4"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "alpha": "3277/3621",
+          "groups": [
+            {
+              "price": "113/71",
+              "cases": [
+                [
+                  4,
+                  "1/2"
+                ],
+                [
+                  6,
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "price": "4457/2703",
+              "cases": [
+                [
+                  6,
+                  "3/4"
+                ]
+              ]
+            },
+            {
+              "price": "1314077/691611",
+              "cases": [
+                [
+                  4,
+                  "1/4"
+                ]
+              ]
+            },
+            {
+              "price": "239221/120771",
+              "cases": [
+                [
+                  4,
+                  "3/4"
+                ]
+              ]
+            },
+            {
+              "price": "2121/367",
+              "cases": [
+                [
+                  6,
+                  "1/4"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "alpha": "129253/137853",
+          "groups": [
+            {
+              "price": "113/71",
+              "cases": [
+                [
+                  6,
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "price": "4457/2703",
+              "cases": [
+                [
+                  4,
+                  "1/2"
+                ],
+                [
+                  6,
+                  "3/4"
+                ]
+              ]
+            },
+            {
+              "price": "51830453/26329923",
+              "cases": [
+                [
+                  4,
+                  "1/4"
+                ]
+              ]
+            },
+            {
+              "price": "9435469/4597803",
+              "cases": [
+                [
+                  4,
+                  "3/4"
+                ]
+              ]
+            },
+            {
+              "price": "2121/367",
+              "cases": [
+                [
+                  6,
+                  "1/4"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "alpha": "1202607/455447",
+          "groups": [
+            {
+              "price": "113/71",
+              "cases": [
+                [
+                  6,
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "price": "4457/2703",
+              "cases": [
+                [
+                  6,
+                  "3/4"
+                ]
+              ]
+            },
+            {
+              "price": "3607821/776939",
+              "cases": [
+                [
+                  4,
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "price": "482245407/86990377",
+              "cases": [
+                [
+                  4,
+                  "1/4"
+                ]
+              ]
+            },
+            {
+              "price": "2121/367",
+              "cases": [
+                [
+                  4,
+                  "3/4"
+                ],
+                [
+                  6,
+                  "1/4"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "alpha": "405111/147167",
+          "groups": [
+            {
+              "price": "113/71",
+              "cases": [
+                [
+                  6,
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "price": "4457/2703",
+              "cases": [
+                [
+                  6,
+                  "3/4"
+                ]
+              ]
+            },
+            {
+              "price": "20660661/4267843",
+              "cases": [
+                [
+                  4,
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "price": "2121/367",
+              "cases": [
+                [
+                  4,
+                  "1/4"
+                ],
+                [
+                  6,
+                  "1/4"
+                ]
+              ]
+            },
+            {
+              "price": "23940131/3973509",
+              "cases": [
+                [
+                  4,
+                  "3/4"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "alpha": "20503/6239",
+          "groups": [
+            {
+              "price": "113/71",
+              "cases": [
+                [
+                  6,
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "price": "4457/2703",
+              "cases": [
+                [
+                  6,
+                  "3/4"
+                ]
+              ]
+            },
+            {
+              "price": "2121/367",
+              "cases": [
+                [
+                  4,
+                  "1/2"
+                ],
+                [
+                  6,
+                  "1/4"
+                ]
+              ]
+            },
+            {
+              "price": "8221703/1191649",
+              "cases": [
+                [
+                  4,
+                  "1/4"
+                ]
+              ]
+            },
+            {
+              "price": "213817/29727",
+              "cases": [
+                [
+                  4,
+                  "3/4"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "coverage": "19/20",
+      "cuts": [
+        "2066047/2976003",
+        "2044413/2469641",
+        "841/901",
+        "25021/26057",
+        "222831/194611",
+        "34191/26483",
+        "539957/134689",
+        "4808727/1005947",
+        "737847/136891"
+      ],
+      "representatives": [
+        {
+          "alpha": "2066047/5952006",
+          "order": [
+            {
+              "max": 4,
+              "p": "1/2",
+              "L": "373/87",
+              "priced": "26573639/17856018"
+            },
+            {
+              "max": 4,
+              "p": "3/4",
+              "L": "2741/567",
+              "priced": "5663034827/3374787402"
+            },
+            {
+              "max": 4,
+              "p": "1/4",
+              "L": "1101/191",
+              "priced": "10817/5406"
+            },
+            {
+              "max": 6,
+              "p": "3/4",
+              "L": "10817/2703",
+              "priced": "10817/2703"
+            },
+            {
+              "max": 6,
+              "p": "1/2",
+              "L": "393/71",
+              "priced": "393/71"
+            },
+            {
+              "max": 6,
+              "p": "1/4",
+              "L": "8481/367",
+              "priced": "8481/367"
+            }
+          ]
+        },
+        {
+          "alpha": "6207865483/8157224223",
+          "order": [
+            {
+              "max": 4,
+              "p": "1/2",
+              "L": "373/87",
+              "priced": "79845993971/24471672669"
+            },
+            {
+              "max": 4,
+              "p": "3/4",
+              "L": "2741/567",
+              "priced": "6207865483/1687393701"
+            },
+            {
+              "max": 6,
+              "p": "3/4",
+              "L": "10817/2703",
+              "priced": "10817/2703"
+            },
+            {
+              "max": 4,
+              "p": "1/4",
+              "L": "1101/191",
+              "priced": "6207865483/1415104293"
+            },
+            {
+              "max": 6,
+              "p": "1/2",
+              "L": "393/71",
+              "priced": "393/71"
+            },
+            {
+              "max": 6,
+              "p": "1/4",
+              "L": "8481/367",
+              "priced": "8481/367"
+            }
+          ]
+        },
+        {
+          "alpha": "2174797/2469641",
+          "order": [
+            {
+              "max": 4,
+              "p": "1/2",
+              "L": "373/87",
+              "priced": "27972389/7408923"
+            },
+            {
+              "max": 6,
+              "p": "3/4",
+              "L": "10817/2703",
+              "priced": "10817/2703"
+            },
+            {
+              "max": 4,
+              "p": "3/4",
+              "L": "2741/567",
+              "priced": "2174797/510867"
+            },
+            {
+              "max": 4,
+              "p": "1/4",
+              "L": "1101/191",
+              "priced": "2394451497/471701431"
+            },
+            {
+              "max": 6,
+              "p": "1/2",
+              "L": "393/71",
+              "priced": "393/71"
+            },
+            {
+              "max": 6,
+              "p": "1/4",
+              "L": "8481/367",
+              "priced": "8481/367"
+            }
+          ]
+        },
+        {
+          "alpha": "22228929/23477357",
+          "order": [
+            {
+              "max": 6,
+              "p": "3/4",
+              "L": "10817/2703",
+              "priced": "10817/2703"
+            },
+            {
+              "max": 4,
+              "p": "1/2",
+              "L": "373/87",
+              "priced": "2763796839/680843353"
+            },
+            {
+              "max": 4,
+              "p": "3/4",
+              "L": "2741/567",
+              "priced": "6769943821/1479073491"
+            },
+            {
+              "max": 4,
+              "p": "1/4",
+              "L": "1101/191",
+              "priced": "66686787/12218461"
+            },
+            {
+              "max": 6,
+              "p": "1/2",
+              "L": "393/71",
+              "priced": "393/71"
+            },
+            {
+              "max": 6,
+              "p": "1/4",
+              "L": "8481/367",
+              "priced": "8481/367"
+            }
+          ]
+        },
+        {
+          "alpha": "75180769/71422237",
+          "order": [
+            {
+              "max": 6,
+              "p": "3/4",
+              "L": "10817/2703",
+              "priced": "10817/2703"
+            },
+            {
+              "max": 4,
+              "p": "1/2",
+              "L": "373/87",
+              "priced": "28042426837/6213734619"
+            },
+            {
+              "max": 4,
+              "p": "3/4",
+              "L": "2741/567",
+              "priced": "75180769/14774319"
+            },
+            {
+              "max": 6,
+              "p": "1/2",
+              "L": "393/71",
+              "priced": "393/71"
+            },
+            {
+              "max": 4,
+              "p": "1/4",
+              "L": "1101/191",
+              "priced": "225542307/37170701"
+            },
+            {
+              "max": 6,
+              "p": "1/4",
+              "L": "8481/367",
+              "priced": "8481/367"
+            }
+          ]
+        },
+        {
+          "alpha": "88416747/72589903",
+          "order": [
+            {
+              "max": 6,
+              "p": "3/4",
+              "L": "10817/2703",
+              "priced": "10817/2703"
+            },
+            {
+              "max": 4,
+              "p": "1/2",
+              "L": "373/87",
+              "priced": "29472249/5643719"
+            },
+            {
+              "max": 6,
+              "p": "1/2",
+              "L": "393/71",
+              "priced": "393/71"
+            },
+            {
+              "max": 4,
+              "p": "3/4",
+              "L": "2741/567",
+              "priced": "9824083/1668429"
+            },
+            {
+              "max": 4,
+              "p": "1/4",
+              "L": "1101/191",
+              "priced": "97346838447/13864671473"
+            },
+            {
+              "max": 6,
+              "p": "1/4",
+              "L": "8481/367",
+              "priced": "8481/367"
+            }
+          ]
+        },
+        {
+          "alpha": "9452416415/3566968787",
+          "order": [
+            {
+              "max": 6,
+              "p": "3/4",
+              "L": "10817/2703",
+              "priced": "10817/2703"
+            },
+            {
+              "max": 6,
+              "p": "1/2",
+              "L": "393/71",
+              "priced": "393/71"
+            },
+            {
+              "max": 4,
+              "p": "1/2",
+              "L": "373/87",
+              "priced": "9452416415/831973953"
+            },
+            {
+              "max": 4,
+              "p": "3/4",
+              "L": "2741/567",
+              "priced": "25909073393515/2022471302229"
+            },
+            {
+              "max": 4,
+              "p": "1/4",
+              "L": "1101/191",
+              "priced": "28357249245/1856378851"
+            },
+            {
+              "max": 6,
+              "p": "1/4",
+              "L": "8481/367",
+              "priced": "8481/367"
+            }
+          ]
+        },
+        {
+          "alpha": "1622412473/369182549",
+          "order": [
+            {
+              "max": 6,
+              "p": "3/4",
+              "L": "10817/2703",
+              "priced": "10817/2703"
+            },
+            {
+              "max": 6,
+              "p": "1/2",
+              "L": "393/71",
+              "priced": "393/71"
+            },
+            {
+              "max": 4,
+              "p": "1/2",
+              "L": "373/87",
+              "priced": "605159852429/32118881763"
+            },
+            {
+              "max": 4,
+              "p": "3/4",
+              "L": "2741/567",
+              "priced": "1622412473/76368663"
+            },
+            {
+              "max": 6,
+              "p": "1/4",
+              "L": "8481/367",
+              "priced": "8481/367"
+            },
+            {
+              "max": 4,
+              "p": "1/4",
+              "L": "1101/191",
+              "priced": "4867237419/192135877"
+            }
+          ]
+        },
+        {
+          "alpha": "1908046899/375218231",
+          "order": [
+            {
+              "max": 6,
+              "p": "3/4",
+              "L": "10817/2703",
+              "priced": "10817/2703"
+            },
+            {
+              "max": 6,
+              "p": "1/2",
+              "L": "393/71",
+              "priced": "393/71"
+            },
+            {
+              "max": 4,
+              "p": "1/2",
+              "L": "373/87",
+              "priced": "636015633/29172463"
+            },
+            {
+              "max": 6,
+              "p": "1/4",
+              "L": "8481/367",
+              "priced": "8481/367"
+            },
+            {
+              "max": 4,
+              "p": "3/4",
+              "L": "2741/567",
+              "priced": "212005211/8624133"
+            },
+            {
+              "max": 4,
+              "p": "1/4",
+              "L": "1101/191",
+              "priced": "5724140697/195277063"
+            }
+          ]
+        },
+        {
+          "alpha": "874738/136891",
+          "order": [
+            {
+              "max": 6,
+              "p": "3/4",
+              "L": "10817/2703",
+              "priced": "10817/2703"
+            },
+            {
+              "max": 6,
+              "p": "1/2",
+              "L": "393/71",
+              "priced": "393/71"
+            },
+            {
+              "max": 6,
+              "p": "1/4",
+              "L": "8481/367",
+              "priced": "8481/367"
+            },
+            {
+              "max": 4,
+              "p": "1/2",
+              "L": "373/87",
+              "priced": "874738/31929"
+            },
+            {
+              "max": 4,
+              "p": "3/4",
+              "L": "2741/567",
+              "priced": "2397656858/77617197"
+            },
+            {
+              "max": 4,
+              "p": "1/4",
+              "L": "1101/191",
+              "priced": "2624214/71243"
+            }
+          ]
+        }
+      ],
+      "boundaries": [
+        {
+          "alpha": "2066047/2976003",
+          "groups": [
+            {
+              "price": "26573639/8928009",
+              "cases": [
+                [
+                  4,
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "price": "5663034827/1687393701",
+              "cases": [
+                [
+                  4,
+                  "3/4"
+                ]
+              ]
+            },
+            {
+              "price": "10817/2703",
+              "cases": [
+                [
+                  4,
+                  "1/4"
+                ],
+                [
+                  6,
+                  "3/4"
+                ]
+              ]
+            },
+            {
+              "price": "393/71",
+              "cases": [
+                [
+                  6,
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "price": "8481/367",
+              "cases": [
+                [
+                  6,
+                  "1/4"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "alpha": "2044413/2469641",
+          "groups": [
+            {
+              "price": "8765127/2469641",
+              "cases": [
+                [
+                  4,
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "price": "10817/2703",
+              "cases": [
+                [
+                  4,
+                  "3/4"
+                ],
+                [
+                  6,
+                  "3/4"
+                ]
+              ]
+            },
+            {
+              "price": "2250898713/471701431",
+              "cases": [
+                [
+                  4,
+                  "1/4"
+                ]
+              ]
+            },
+            {
+              "price": "393/71",
+              "cases": [
+                [
+                  6,
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "price": "8481/367",
+              "cases": [
+                [
+                  6,
+                  "1/4"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "alpha": "841/901",
+          "groups": [
+            {
+              "price": "10817/2703",
+              "cases": [
+                [
+                  4,
+                  "1/2"
+                ],
+                [
+                  6,
+                  "3/4"
+                ]
+              ]
+            },
+            {
+              "price": "2305181/510867",
+              "cases": [
+                [
+                  4,
+                  "3/4"
+                ]
+              ]
+            },
+            {
+              "price": "925941/172091",
+              "cases": [
+                [
+                  4,
+                  "1/4"
+                ]
+              ]
+            },
+            {
+              "price": "393/71",
+              "cases": [
+                [
+                  6,
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "price": "8481/367",
+              "cases": [
+                [
+                  6,
+                  "1/4"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "alpha": "25021/26057",
+          "groups": [
+            {
+              "price": "10817/2703",
+              "cases": [
+                [
+                  6,
+                  "3/4"
+                ]
+              ]
+            },
+            {
+              "price": "9332833/2266959",
+              "cases": [
+                [
+                  4,
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "price": "68582561/14774319",
+              "cases": [
+                [
+                  4,
+                  "3/4"
+                ]
+              ]
+            },
+            {
+              "price": "393/71",
+              "cases": [
+                [
+                  4,
+                  "1/4"
+                ],
+                [
+                  6,
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "price": "8481/367",
+              "cases": [
+                [
+                  6,
+                  "1/4"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "alpha": "222831/194611",
+          "groups": [
+            {
+              "price": "10817/2703",
+              "cases": [
+                [
+                  6,
+                  "3/4"
+                ]
+              ]
+            },
+            {
+              "price": "27705321/5643719",
+              "cases": [
+                [
+                  4,
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "price": "393/71",
+              "cases": [
+                [
+                  4,
+                  "3/4"
+                ],
+                [
+                  6,
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "price": "245336931/37170701",
+              "cases": [
+                [
+                  4,
+                  "1/4"
+                ]
+              ]
+            },
+            {
+              "price": "8481/367",
+              "cases": [
+                [
+                  6,
+                  "1/4"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "alpha": "34191/26483",
+          "groups": [
+            {
+              "price": "10817/2703",
+              "cases": [
+                [
+                  6,
+                  "3/4"
+                ]
+              ]
+            },
+            {
+              "price": "393/71",
+              "cases": [
+                [
+                  4,
+                  "1/2"
+                ],
+                [
+                  6,
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "price": "10413059/1668429",
+              "cases": [
+                [
+                  4,
+                  "3/4"
+                ]
+              ]
+            },
+            {
+              "price": "37644291/5058253",
+              "cases": [
+                [
+                  4,
+                  "1/4"
+                ]
+              ]
+            },
+            {
+              "price": "8481/367",
+              "cases": [
+                [
+                  6,
+                  "1/4"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "alpha": "539957/134689",
+          "groups": [
+            {
+              "price": "10817/2703",
+              "cases": [
+                [
+                  6,
+                  "3/4"
+                ]
+              ]
+            },
+            {
+              "price": "393/71",
+              "cases": [
+                [
+                  6,
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "price": "201403961/11717943",
+              "cases": [
+                [
+                  4,
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "price": "1480022137/76368663",
+              "cases": [
+                [
+                  4,
+                  "3/4"
+                ]
+              ]
+            },
+            {
+              "price": "8481/367",
+              "cases": [
+                [
+                  4,
+                  "1/4"
+                ],
+                [
+                  6,
+                  "1/4"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "alpha": "4808727/1005947",
+          "groups": [
+            {
+              "price": "10817/2703",
+              "cases": [
+                [
+                  6,
+                  "3/4"
+                ]
+              ]
+            },
+            {
+              "price": "393/71",
+              "cases": [
+                [
+                  6,
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "price": "597885057/29172463",
+              "cases": [
+                [
+                  4,
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "price": "8481/367",
+              "cases": [
+                [
+                  4,
+                  "3/4"
+                ],
+                [
+                  6,
+                  "1/4"
+                ]
+              ]
+            },
+            {
+              "price": "14426181/523531",
+              "cases": [
+                [
+                  4,
+                  "1/4"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "alpha": "737847/136891",
+          "groups": [
+            {
+              "price": "10817/2703",
+              "cases": [
+                [
+                  6,
+                  "3/4"
+                ]
+              ]
+            },
+            {
+              "price": "393/71",
+              "cases": [
+                [
+                  6,
+                  "1/2"
+                ]
+              ]
+            },
+            {
+              "price": "8481/367",
+              "cases": [
+                [
+                  4,
+                  "1/2"
+                ],
+                [
+                  6,
+                  "1/4"
+                ]
+              ]
+            },
+            {
+              "price": "224715403/8624133",
+              "cases": [
+                [
+                  4,
+                  "3/4"
+                ]
+              ]
+            },
+            {
+              "price": "2213541/71243",
+              "cases": [
+                [
+                  4,
+                  "1/4"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

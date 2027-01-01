@@ -762,3 +762,5 @@ undefined
 - R237: LM R314 conservative outer weighted/equal difference; SCM exact toy α crossing pair counts2/3/9/9, no actual cash or signals.
 
 - R237 all16 independently sourced,46 current/prior exact pins; compact SCM 105 bands/30 strict gaps synthetic. Full stdout unavailable, compact jobs verified.
+
+- R238: LM exact conditional weighted shift polygon; SCM exact price order regions3/4/10/10 and boundary ties, no actual cash/sensing.
