@@ -1,4 +1,7 @@
 
+## R292 | 2027-01-01
+SAO annual/pooled denominators and provincial scope. Research-owner: Kanutsanan Pongpanna.
+
 ## R214 | 2027-01-01
 A11 and B5 independent; 46/46 evidence pins, SCM abstract channel and ordinary mass-ratio bounds, source scoped audit. Research-owner: Kanutsanan Pongpanna.
 

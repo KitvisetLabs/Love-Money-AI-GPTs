@@ -1,3 +1,5 @@
+- **LM CORE R292:** [ตัวหารและค่าเฉลี่ยสี่ปี](research/LM-HIST-REL-R292.md) · [machine packet](research/datasets/LM-HIST-REL-R292.json).
+
 - **R214:** [16 สายวิจัยและความกำกวมข้อมูล SCM](research/integration/CROSS_PROJECT_INTEGRATION_R214.md) · [GitHub-first](research/integration/GITHUB_FIRST_RESEARCH_PUBLICATION_2027-01-01.md).
 
 - **SCM R214:** [ความกำกวมช่องข้อมูล](research/integration/scm/2027-01-01-r214-discrete-channel-ambiguity-boundary.md) · [machine packet](research/integration/scm/2027-01-01-r214-discrete-channel-ambiguity-boundary.json)

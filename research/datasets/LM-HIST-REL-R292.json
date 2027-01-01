@@ -1,0 +1,198 @@
+{
+  "packet": "LM-HIST-REL-R292",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "CORE national fiscal audit annual vs four-year scope, provincial counts",
+  "input": "9dbccd35e5b6b78dd749afebfd6611431b783b85",
+  "access_date": "2027-01-01",
+  "sources": [
+    {
+      "creator": "State Audit Office of Thailand",
+      "url": "https://www.audit.go.th/sites/default/files/files/article/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%B0%E0%B8%AB%E0%B9%8C%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%A1%E0%B8%B4%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%A9%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%99%E0%B8%B1%E0%B8%A2%E0%B8%AF.pdf#page=16",
+      "locator": "PDF16 printed9 table1 visual; executive summary four-year means and appendix infographic",
+      "rights": "numerical facts and original analysis only",
+      "source_bytes_verified": false
+    },
+    {
+      "creator": "Chaiyaphum Provincial Audit Office",
+      "url": "https://cpm.audit.go.th/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%9C%E0%B8%A2%E0%B9%81%E0%B8%9E%E0%B8%A3%E0%B9%88%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%87%E0%B8%B4/",
+      "locator": "20 Aug 2026, 145 fiscal reports",
+      "rights": "facts only",
+      "source_bytes_verified": false
+    },
+    {
+      "creator": "Ranong Provincial Audit Office",
+      "url": "https://rng.audit.go.th/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%9C%E0%B8%A2%E0%B9%81%E0%B8%9E%E0%B8%A3%E0%B9%88%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%87%E0%B8%B4/",
+      "locator": "20 Aug 2026, updated 19 Oct, 32 reports",
+      "rights": "facts only",
+      "source_bytes_verified": false
+    }
+  ],
+  "table": {
+    "years": [
+      2565,
+      2566,
+      2567,
+      2568
+    ],
+    "universe": [
+      8074,
+      8074,
+      8075,
+      8224
+    ],
+    "timely": [
+      8016,
+      8057,
+      8026,
+      8174
+    ],
+    "unmodified": [
+      7550,
+      7728,
+      7714,
+      7843
+    ],
+    "revision": [
+      5032,
+      5016,
+      5355,
+      5918
+    ],
+    "modified": [
+      524,
+      346,
+      361,
+      375
+    ],
+    "missing": [
+      "dash",
+      "dash",
+      "dash",
+      6
+    ],
+    "recommendation_universe": [
+      233,
+      233,
+      234,
+      8224
+    ],
+    "recommendation_yes": [
+      94,
+      101,
+      103,
+      593
+    ],
+    "local_universe": 7843,
+    "local_opinion": 7837
+  },
+  "derived": {
+    "mean_stats": [
+      {
+        "mean": 8068.25,
+        "meanRate": 99.46407614903394,
+        "pooled": 99.46374086972601
+      },
+      {
+        "mean": 7708.75,
+        "meanRate": 95.03032536237957,
+        "pooled": 95.03189817240423
+      },
+      {
+        "mean": 5330.25,
+        "meanRate": 65.68118858994299,
+        "pooled": 65.71023515271057
+      },
+      {
+        "mean": 401.5,
+        "meanRate": 4.951435338009542,
+        "pooled": 4.949610133448393
+      }
+    ],
+    "printed_summary": [
+      8068,
+      7709,
+      5330,
+      401
+    ],
+    "printed_rate": [
+      99.46,
+      95.03,
+      65.68,
+      4.95
+    ],
+    "added_coverage": [
+      98,
+      50,
+      1
+    ],
+    "national_local_residual": 381,
+    "province": {
+      "Chaiyaphum": [
+        145,
+        143,
+        2
+      ],
+      "Ranong": [
+        32,
+        31,
+        1
+      ]
+    }
+  },
+  "limits": {
+    "actual_matched_panel": null,
+    "actual_fraud": null,
+    "actual_cause_of_fpo_gap": null,
+    "actual_individual_outcome": null
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "R293 isolate comparable categories and provincial audit publication",
+      "next": "R293 isolate comparable categories and provincial audit publication"
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "R293 isolate comparable categories and provincial audit publication",
+      "next": "R293 isolate comparable categories and provincial audit publication"
+    },
+    {
+      "id": "LM-SOC",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next_action": "R293 isolate comparable categories and provincial audit publication",
+      "next": "R293 isolate comparable categories and provincial audit publication"
+    },
+    {
+      "id": "LM-REL",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next_action": "R293 isolate comparable categories and provincial audit publication",
+      "next": "R293 isolate comparable categories and provincial audit publication"
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "R293 isolate comparable categories and provincial audit publication",
+      "next": "R293 isolate comparable categories and provincial audit publication"
+    },
+    {
+      "id": "LM-AI",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next_action": "R293 isolate comparable categories and provincial audit publication",
+      "next": "R293 isolate comparable categories and provincial audit publication"
+    },
+    {
+      "id": "LM-ATH",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next_action": "R293 isolate comparable categories and provincial audit publication",
+      "next": "R293 isolate comparable categories and provincial audit publication"
+    },
+    {
+      "id": "LM-FUT",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next_action": "R293 isolate comparable categories and provincial audit publication",
+      "next": "R293 isolate comparable categories and provincial audit publication"
+    }
+  ]
+}
