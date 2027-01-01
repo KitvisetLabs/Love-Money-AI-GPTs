@@ -1,0 +1,342 @@
+{
+  "round": "R220",
+  "queue": "A-CORE-11",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "CORE:UQPU-GPU-Replacement-Research",
+      "task_id": "R220:CORE:UQPU-GPU-Replacement-Research",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "b7007639758af627990a7e293ca5ba0decc615ff",
+          "path": "benchmarks/results/qgr-exp05-w70-r220-next-anchor-lineage.json",
+          "blob": "9b48446d05663d545065d7153ce9ebc720e33b22"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "b7007639758af627990a7e293ca5ba0decc615ff",
+          "path": "benchmarks/results/r220-host-evidence-provenance.json",
+          "blob": "dce54f2e89bccf0f6b0b4996b08ea1d83232033b"
+        }
+      ],
+      "delta": "W70 525 accepted/840 stipulated/117 adverse; outputs259/430 and −269/293, CPU-only scope.",
+      "next": "W71 independent lineage anchor and CPU scope.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "CORE:Kitviset-AI-App",
+      "task_id": "R220:CORE:Kitviset-AI-App",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Kitviset-AI-App",
+          "sha": "3b41e90635c3b0bde6e419069c5d60cfdb244c81",
+          "path": "research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r220-next-anchor-lineage-v1/validation-result.json",
+          "blob": "043e3890e975977d4df022f773960ac2643e4ef1"
+        },
+        {
+          "repo": "KitvisetLabs/Kitviset-AI-App",
+          "sha": "3b41e90635c3b0bde6e419069c5d60cfdb244c81",
+          "path": "docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r220-next-anchor-lineage-v1/validation-result.json",
+          "blob": "2c7664a01f314b03e116324099ae7b992039a8b8"
+        },
+        {
+          "repo": "KitvisetLabs/Kitviset-AI-App",
+          "sha": "3b41e90635c3b0bde6e419069c5d60cfdb244c81",
+          "path": "docs/model-registry/r220-publisher-watch.json",
+          "blob": "0f4e3603667fe7ad88183885ebd37ad4a56f2fbc"
+        },
+        {
+          "repo": "KitvisetLabs/Kitviset-AI-App",
+          "sha": "3b41e90635c3b0bde6e419069c5d60cfdb244c81",
+          "path": "docs/r220-host-evidence-provenance.json",
+          "blob": "9fbd8847ddf5a5d1ff270cd82b4c05cfc8f39afa"
+        },
+        {
+          "repo": "KitvisetLabs/Kitviset-AI-App",
+          "sha": "3b41e90635c3b0bde6e419069c5d60cfdb244c81",
+          "path": "docs/model-registry/structural-validation-result-364-r220.json",
+          "blob": "f1d29c6b1b2bf656f2c7fcd39d74f0e6b90ffaf0"
+        },
+        {
+          "repo": "KitvisetLabs/Kitviset-AI-App",
+          "sha": "3b41e90635c3b0bde6e419069c5d60cfdb244c81",
+          "path": "docs/model-registry/r220-structural-validation-provenance.json",
+          "blob": "ecf270a440d3cb6013dccbd91e3dfe549c161944"
+        }
+      ],
+      "delta": "Kit quant/mobile 68 each, one accepted each; official model metadata four exact; NVIDIA catalog unavailable, Alibaba exact held. No actual inference/devices.",
+      "next": "69 distinct quant/mobile controls and official publisher watch.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "CORE:Pangola-Grass",
+      "task_id": "R220:CORE:Pangola-Grass",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "6cd9562fb127097efc383c8662fc72bfd833c677",
+          "path": "research/operations/PG_CORE_R220_DPO_AWARDED_PRICE_2027-01-01.md",
+          "blob": "176767b988e857c90732c824c0ae4efeadd4a6c6"
+        },
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "6cd9562fb127097efc383c8662fc72bfd833c677",
+          "path": "datasets/pg-core-r220-dpo-award.json",
+          "blob": "1d6713d8a58a497c48363487b0f3ff6e8d0a47f7"
+        }
+      ],
+      "delta": "DPO official Jan25 FY2566 award 48,000kg ×5.65 THB/kg=271,200 THB including transport and fees, VAT exempt; no payment or farmgate price. FY67 other contract held.",
+      "next": "Recover accepted delivery/payment and distinct FY2567 contract.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "CORE:Quantum-Gravity-Research",
+      "task_id": "R220:CORE:Quantum-Gravity-Research",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "1497f4c66a3c35be8d0bfc5b4440d00343cbb345",
+          "path": "research_tracks/QGR-008_PHASE306_VITAKKATTIKA_PANHA_INVERSE_EXTRACTION_2026-12-31.md",
+          "blob": "0fb0778ce49714a46d10d935c96e7b87f20787a4"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "1497f4c66a3c35be8d0bfc5b4440d00343cbb345",
+          "path": "research_tracks/QGR-009_PHASE299_PARITY_TWO_MARKED_FORMULA_2026-12-31.md",
+          "blob": "24aa287c96400114b720636815f3802484ecdb03"
+        }
+      ],
+      "delta": "Canonical596–602 counts object4/conascence7/decisive5/postnascence1/kamma5/bare ellipsis15; pure b2 normalized parity rational formula 133 exact.",
+      "next": "Next source context and pure mathematical zero criterion k square.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "CORE:Contactless-Propulsion-Research",
+      "task_id": "R220:CORE:Contactless-Propulsion-Research",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Contactless-Propulsion-Research",
+          "sha": "27582871ba16ccb430d7be5d13eb9759b301c3cf",
+          "path": "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_FOUR_PIECE_WIDTH_INTEGRAL_2026-12-31.md",
+          "blob": "aa0a4676116658671f962eaf719774cade911046"
+        }
+      ],
+      "delta": "Historical civilian aggregate four-piece integrated width ~97.87% previous, lower excess unchanged. No vehicle engineering.",
+      "next": "Refine left segment upper knot; civilian historical aggregate only.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "CORE:Agro-Atmospheric-Water-Research",
+      "task_id": "R220:CORE:Agro-Atmospheric-Water-Research",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "54f80fcfa2e4bfa5196377bb205390bc9ff2d4f8",
+          "path": "docs/aw_m01iq_jing_fog_areal_rate.json",
+          "blob": "a04bb3a396b615312eb19f5f02a9dca4b9b5c8fb"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "54f80fcfa2e4bfa5196377bb205390bc9ff2d4f8",
+          "path": "docs/aw_m02is_sanaye_tec_model_economics.json",
+          "blob": "be8dabec3dd5be0d8d51eb000c401cfbd33e4488"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "54f80fcfa2e4bfa5196377bb205390bc9ff2d4f8",
+          "path": "docs/aw_m03iw_zhang_hydrogel_scope.json",
+          "blob": "48b83f6ef9bfdad8abc3f549562fb4cc3fc38f9c"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "54f80fcfa2e4bfa5196377bb205390bc9ff2d4f8",
+          "path": "docs/aw_m04id_bridges_cloud_chemistry_windows.json",
+          "blob": "83d483339bea9aaa744a0324954138cd4bfc907f"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "9d17df1988410fabd7c9efa47c681bbd76f9d8de",
+          "path": "docs/AW_RESEARCH_NAVIGATION_2026-12-29.json",
+          "blob": "cddf730bba331effab728bec6af473d9f51f7885"
+        }
+      ],
+      "delta": "Jing fog lab 1707.25mg/cm²/h=17.0725kg/m²/h, no scale; Sanaye model112.6mL/h×6570h=739.782L/y, model $.24/L not measured; Zhang hydrogel .25g/g/6h=.041667, outdoor1.51L/m²/day vs evaporation2.89kg/m²/h unmatched; Bridges distinct cloud chemistry windows, no sampling frequency.",
+      "next": "Four primary machine source packets distinct.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "CORE:Love-Money-AI-GPTs",
+      "task_id": "R220:CORE:Love-Money-AI-GPTs",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "64a161ae79bc5d3acff6ee6145db2fa6ca227828",
+          "path": "research/datasets/LM-HIST-REL-R297.json",
+          "blob": "41ab1ca6f97140f0dac05b8e50d8749406b44e55"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "64a161ae79bc5d3acff6ee6145db2fa6ca227828",
+          "path": "research/LM-HIST-REL-R297.md",
+          "blob": "929781320b93b8bed4749d7cd982e7efc94e4327"
+        }
+      ],
+      "delta": "Verified DLA PDF FY63–68 (five types); FY68 total804,172.80m THB, subsidy share43.045388%, FY65/68 displayed rounding compatible residual +.01m. No cash causality.",
+      "next": "R298 compare organization composition in same visually verified table then province scope.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "CORE:AI-Social-Universe",
+      "task_id": "R220:CORE:AI-Social-Universe",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/AI-Social-Universe",
+          "sha": "1a000ca7289a617d6f159c33801d61604ed05649",
+          "path": "research/architecture/aisu_review_utf8_policy_context_witness_fixture.json",
+          "blob": "0d9c572470ffd7aafc35d405b7151ccbc92b86d5"
+        }
+      ],
+      "delta": "Synthetic typed policy5/8, exact context5/8, strict2/8 vs loose6/8; no actual authority.",
+      "next": "Independent declaration key schema, typed missing vs explicit null.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "CORE:Ketskaew-Chulamani-Research",
+      "task_id": "R220:CORE:Ketskaew-Chulamani-Research",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+          "sha": "a679b9b023b0fb05e8654d9dc7c014c6b52a0ce0",
+          "path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_br4034_role_quantity_history_fixture.json",
+          "blob": "ee22c6ea771eb994263c7ba164f8cbd4be4df71d"
+        }
+      ],
+      "delta": "BR4034 FY65 geometry15m/1 and shoulder30m/1, FY66 bridge21m/4; planned distinct role counts only. POI intact.",
+      "next": "BR4032 planned roles FY64/65/66 source-specific; no actual works, cost or rights.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "CORE:Lokathibodi-Scriptural-Research",
+      "task_id": "R220:CORE:Lokathibodi-Scriptural-Research",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+          "sha": "84167ec359b510527d7caabd0799b486427b4ad6",
+          "path": "RESEARCH_METHOD/LKL_WP05_R303_T23_SANIDASSANASAPPATIGHATTIKA_COUNT_REVERSE_CST.md",
+          "blob": "63d9c593299a5b29afd3f3226ddfccbd8d8b6127"
+        },
+        {
+          "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+          "sha": "84167ec359b510527d7caabd0799b486427b4ad6",
+          "path": "RESEARCH_METHOD/LKL_WP05_R303_T23_SANIDASSANASAPPATIGHATTIKA_COUNT_REVERSE_CST.json",
+          "blob": "e03305be94863da7c2445763a957b9d5a0335593"
+        }
+      ],
+      "delta": "R303 correction: 12 exact source comparisons, two explicit edition differences (CST4188 20 exact edit operations, CST4189 23 with substantive sequence difference); no equivalence assertion or broad normalization. Corrected verifier CI53118878512 success; final doc CI pending at snapshot. Printed 24 labels sum191 not unique events.",
+      "next": "After final corrected head CI, T23:145; retain both edition readings.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "CORE:LiMeiHua-Money-Infrastructure-Research",
+      "task_id": "R220:CORE:LiMeiHua-Money-Infrastructure-Research",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+          "sha": "e3d7574c810c7a1d7e699c223baf7058bd604622",
+          "path": "research/financial-concepts/CORE_R384_WALLET_GTE_OBSERVATION_STAT_DECLARATION_METADATA_2027-01-01.md",
+          "blob": "5dc713a5bec0dc0e8d95a4376f0e30dcd3f35735"
+        },
+        {
+          "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+          "sha": "e3d7574c810c7a1d7e699c223baf7058bd604622",
+          "path": "research/peace-finance/R70_INDEPENDENT_DECLARATION_REVISION_RECEIPT_2027-01-01.md",
+          "blob": "477f1cb1c9349740ef88408a4b698032c33d4b6f"
+        },
+        {
+          "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+          "sha": "e3d7574c810c7a1d7e699c223baf7058bd604622",
+          "path": "research/peace-finance/access/R64_INDEPENDENT_DECLARATION_REVISION_RECEIPT_2027-01-01.md",
+          "blob": "1ae00746b39ab3f8ed8262decb96904f0979188d"
+        },
+        {
+          "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+          "sha": "e3d7574c810c7a1d7e699c223baf7058bd604622",
+          "path": "research/peace-finance/ARCH_R16_IRAQ_JORDAN_DURATION_TYPES_2027-01-01.md",
+          "blob": "f262aac5c3fd5876e4b67d62e8f39a521937d15e"
+        }
+      ],
+      "delta": "R384 independent pre/post stat metadata, PEACE70/ACCESS64 receipt witness six adverse held; ARCH16 Iraq n4 incompatible duration types, >42/mean>10.5 only under equivalence assumption; Jordan header2 deferred, 4/6 coverage not outcomes.",
+      "next": "R385 PEACE71 ACCESS65 ARCH17 country-scope independent receipt evidence.",
+      "accepted_endpoint": null,
+      "sublanes": [
+        {
+          "id": "LMH-CORE-R384",
+          "source_pins": [
+            {
+              "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+              "sha": "e3d7574c810c7a1d7e699c223baf7058bd604622",
+              "path": "research/financial-concepts/CORE_R384_WALLET_GTE_OBSERVATION_STAT_DECLARATION_METADATA_2027-01-01.md",
+              "blob": "5dc713a5bec0dc0e8d95a4376f0e30dcd3f35735"
+            }
+          ]
+        },
+        {
+          "id": "LMH-PEACE-R70",
+          "source_pins": [
+            {
+              "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+              "sha": "e3d7574c810c7a1d7e699c223baf7058bd604622",
+              "path": "research/peace-finance/R70_INDEPENDENT_DECLARATION_REVISION_RECEIPT_2027-01-01.md",
+              "blob": "477f1cb1c9349740ef88408a4b698032c33d4b6f"
+            }
+          ]
+        },
+        {
+          "id": "LMH-ACCESS-R64",
+          "source_pins": [
+            {
+              "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+              "sha": "e3d7574c810c7a1d7e699c223baf7058bd604622",
+              "path": "research/peace-finance/access/R64_INDEPENDENT_DECLARATION_REVISION_RECEIPT_2027-01-01.md",
+              "blob": "1ae00746b39ab3f8ed8262decb96904f0979188d"
+            }
+          ]
+        },
+        {
+          "id": "LMH-ARCH-R16",
+          "source_pins": [
+            {
+              "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+              "sha": "e3d7574c810c7a1d7e699c223baf7058bd604622",
+              "path": "research/peace-finance/ARCH_R16_IRAQ_JORDAN_DURATION_TYPES_2027-01-01.md",
+              "blob": "f262aac5c3fd5876e4b67d62e8f39a521937d15e"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

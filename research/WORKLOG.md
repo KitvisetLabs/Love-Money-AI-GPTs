@@ -1,4 +1,7 @@
 
+## R220 | 2027-01-01
+A11/B5 independent 46/46 exact. DLA real fiscal table, DPO award not payment, SCM rational synthetic bounds and balanced margins. Research-owner: Kanutsanan Pongpanna.
+
 ## SCM R220 | 2027-01-01
 10 synthetic balanced-margin completions, null and reversal possible, no actual sensing. Research-owner: Kanutsanan Pongpanna.
 

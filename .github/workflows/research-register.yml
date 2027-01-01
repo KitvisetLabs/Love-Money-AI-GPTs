@@ -439,3 +439,5 @@ jobs:
       - run: python research/verify_lm_hist_rel_r297.py
 
       - run: python research/integration/scm/verify_r220_balanced_marginal_identification.py
+
+      - run: python research/integration/verify_cross_project_integration_r220.py
