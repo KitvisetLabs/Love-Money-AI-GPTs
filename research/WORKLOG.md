@@ -162,3 +162,5 @@ undefined
 - R280 exact descriptive normalized product ratio and stipulated SCM complementary fraction product; no actual money/sensing.
 
 - R280 all16,46 exact current/prior; SCM120 profiles102050 checks18 points; AW1659 indexed log count pending; Pangola original B1 starch+pectin supersedes model-label interpretation.
+
+- R281 exact descriptive normalized product recovery and stipulated normalized SCM complement; no actual money/sensing.
