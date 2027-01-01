@@ -1,4 +1,7 @@
 
+## R213 | 2027-01-01
+A11 and B5 independent, 46/46 pins, new source-scoped research and abstract SCM information. Research-owner: Kanutsanan Pongpanna.
+
 ## SCM R213 | 2027-01-01
 Equal square sum / distinct ordered symbols: abstract mutual information 0 vs 1 bit, semantics and actual source unknown. Research-owner: Kanutsanan Pongpanna.
 
