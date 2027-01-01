@@ -518,3 +518,5 @@ jobs:
       - run: python research/verify_lm_hist_rel_r310.py
 
       - run: python research/integration/scm/verify_r233_finite_audit_budget.py
+
+      - run: python research/integration/verify_cross_project_integration_r233.py

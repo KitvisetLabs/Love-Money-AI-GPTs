@@ -744,3 +744,5 @@ undefined
 - 2027-01-01 R226: R303 historical composition, distinct SCM joint audit weighting; exact machine packets and tests; no actual causal or spiritual claims. Research-owner: Kanutsanan Pongpanna.
 
 - R233: LM R310 equal organization bounds compared with weighted R309; B SCM finite stipulated budget 90% feasibility 0/3/5 of six. No actual unrounded cash or sensing claims.
+
+- R233 all 16 source-scoped deltas separate, 46 current pins and prior exact reread; SCM asymmetric 96 profiles and 56 width savings solely synthetic.
