@@ -556,3 +556,7 @@ jobs:
       - run: python research/integration/scm/verify_r239_affine_pooled_minimum.py
 
       - run: python research/integration/verify_cross_project_integration_r239.py
+
+      - run: python research/verify_lm_hist_rel_r317.py
+
+      - run: python research/integration/scm/verify_r240_slope_and_timing.py
