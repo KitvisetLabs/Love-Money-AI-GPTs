@@ -421,3 +421,5 @@ jobs:
       - run: python research/verify_lm_hist_rel_r294.py
 
       - run: python research/integration/scm/verify_r217_selection_only_information_boundary.py
+
+      - run: python research/integration/verify_cross_project_integration_r217.py

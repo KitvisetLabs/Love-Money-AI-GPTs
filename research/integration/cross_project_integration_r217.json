@@ -1,0 +1,3730 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "schema_version": 2,
+  "round": "R217",
+  "date": "2027-01-01",
+  "scope": "Independent A11/B5; LMH additive; theory-first SCM selection-only information and aggregate report mass affine slices.",
+  "prior": {
+    "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+    "sha": "a4274dbcf08e31987837bbad5f1d46d37172f13f",
+    "path": "research/integration/cross_project_integration_r216.json",
+    "blob": "0b7c19da79c8d63d4b7921f74b8cae11ddf62873",
+    "historical_pins_reread": 46,
+    "mismatch": 0
+  },
+  "pins": [
+    {
+      "lane": "LM",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "375c75049919864a661920383a315e064eae9f93",
+      "path": "research/datasets/LM-HIST-REL-R294.json",
+      "blob": "0f2c5421117ef4ddfb279b85b6bfc2b5bbb06b8f",
+      "ci": [
+        {
+          "id": 53115597734,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53115597702,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Love Money research register"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "LM",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "375c75049919864a661920383a315e064eae9f93",
+      "path": "research/LM-HIST-REL-R294.md",
+      "blob": "d55a36ace9dcd8fdf83d1600c42f5f15c426d18d",
+      "ci": [
+        {
+          "id": 53115597734,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53115597702,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Love Money research register"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "Policy",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "05f1e7542386bc2f7ced0011eb837b0d730a1d28",
+      "path": "research/integration/GITHUB_FIRST_RESEARCH_PUBLICATION_2027-01-01.md",
+      "blob": "2ad8707a0b72a89c874f67e221a03200bb3ae9ad",
+      "ci": [
+        {
+          "id": 53102928413,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53102928408,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Love Money research register"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "SCM",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+      "path": "research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md",
+      "blob": "7679c183f1d0e0b64f5328287359b9cc7fa08f36",
+      "ci": [
+        {
+          "id": 53073233206,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53073233147,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Love Money research register"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AISU",
+      "repo": "KitvisetLabs/AI-Social-Universe",
+      "sha": "73fd5498a9082a194892f88242ae178f4ddc613b",
+      "path": "research/architecture/aisu_review_utf8_nested_duplicate_fields_fixture.json",
+      "blob": "ca57139e797e77b87793dac4e80aefd2c404a293",
+      "ci": [
+        {
+          "id": 53115616717,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        }
+      ],
+      "review": "review unmerged",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "KC",
+      "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+      "sha": "3e72195bf77dc12b0b3857388eaf89747c831b51",
+      "path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_bridge_widening_complete_history_fixture.json",
+      "blob": "67d253fd1e7dcb34a2ada4613dbee35582efd37f",
+      "ci": [
+        {
+          "id": 53115622704,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        }
+      ],
+      "review": "review unmerged",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "QGR",
+      "repo": "KitvisetLabs/Quantum-Gravity-Research",
+      "sha": "90c8630ddca1a06363e2c7057294f6faf66e0031",
+      "path": "research_tracks/QGR-008_PHASE303_VITAKKATTIKA_PANHA_PRESENCE_COMBINED_2026-12-31.md",
+      "blob": "115ddf644fc44cab0f6f0a8f3014f0c110f9a9c3",
+      "ci": [
+        {
+          "id": 53115623530,
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "review unmerged",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "QGR",
+      "repo": "KitvisetLabs/Quantum-Gravity-Research",
+      "sha": "90c8630ddca1a06363e2c7057294f6faf66e0031",
+      "path": "research_tracks/QGR-009_PHASE296_PARITY_FINITE_MAX_INTERIOR_2026-12-31.md",
+      "blob": "b908dbd9ea900b35f3785e4955c7c0362801e3cd",
+      "ci": [
+        {
+          "id": 53115623530,
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "review unmerged",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "SCM",
+      "repo": "KitvisetLabs/Quantum-Gravity-Research",
+      "sha": "90c8630ddca1a06363e2c7057294f6faf66e0031",
+      "path": "research_tracks/QGR-008_G_PHASE127_SCM2_TOY_PASS_EVIDENCE_SEPARATION_2026-12-31.md",
+      "blob": "1fd89f108e3979573087f741134d0a8182f0a99c",
+      "ci": [
+        {
+          "id": 53115623530,
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "review unmerged",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "CP",
+      "repo": "KitvisetLabs/Contactless-Propulsion-Research",
+      "sha": "3bf55c129903c5f6425fb2016e91c75383fb6792",
+      "path": "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_FOURTH_UPPER_KNOT_2026-12-31.md",
+      "blob": "697aff732c7d5e33dbe26a1981380920b8672b4f",
+      "ci": [
+        {
+          "id": 53115615126,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        }
+      ],
+      "review": "review unmerged",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "PG",
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "6135279928d3d31a28a1fa854bf9d712288f5b90",
+      "path": "research/operations/PG_CORE_R217_REPORTED_BALE_TRANSFERS_2027-01-01.md",
+      "blob": "e92e5a3283f33aaa67b4f0c5730ed3ab4a9d2f86",
+      "ci": [
+        {
+          "id": 53115643824,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AIR",
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "6135279928d3d31a28a1fa854bf9d712288f5b90",
+      "path": "research/operations/PG_R217_AIR_N_ISOTOPE_FRACTIONATION_2027-01-01.md",
+      "blob": "bf6db24635a1e14557f7ff44257d7abbbc2e54ee",
+      "ci": [
+        {
+          "id": 53115643824,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "FUEL",
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "6135279928d3d31a28a1fa854bf9d712288f5b90",
+      "path": "research/operations/PG_R217_FUEL_ECONOMIC_ALLOCATION_2027-01-01.md",
+      "blob": "5bc21a2d23e31e2ca1bc51377a3be473616cc9e8",
+      "ci": [
+        {
+          "id": 53115643824,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "FOOD",
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "6135279928d3d31a28a1fa854bf9d712288f5b90",
+      "path": "research/operations/PG_R217_FOOD_KABARAK_INSTITUTIONAL_ROUTE_2027-01-01.md",
+      "blob": "4a598c8c0f05d1ce6504b3ef1a2b1ca5d0b76411",
+      "ci": [
+        {
+          "id": 53115643824,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "PG",
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "6135279928d3d31a28a1fa854bf9d712288f5b90",
+      "path": "datasets/pg-core-r217-bale-transfers.json",
+      "blob": "487e5c091cef6119f3b4da544d91a1675a91796a",
+      "ci": [
+        {
+          "id": 53115643824,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "B",
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "6135279928d3d31a28a1fa854bf9d712288f5b90",
+      "path": "datasets/pg-r217-mandatory-lane-evidence.json",
+      "blob": "cf557d612e7d81348ae561aee58f335d43e3ee0a",
+      "ci": [
+        {
+          "id": 53115643824,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AW",
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "231ef1e9c367c3e685a82d58e67af9802ce950c7",
+      "path": "docs/aw_m01in_wang_droplet_jumping_relative_bound.json",
+      "blob": "2f8425039f5642804c3d3f20df00b28971b99fcb",
+      "ci": [
+        {
+          "id": 53115663078,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53115663069,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "AW-M02 comparison model"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AW",
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "231ef1e9c367c3e685a82d58e67af9802ce950c7",
+      "path": "docs/aw_m02ip_chavez_peltier_energy_unit_ambiguity.json",
+      "blob": "6c0dae973c7f493d198e984741e9a4338d0885a2",
+      "ci": [
+        {
+          "id": 53115663078,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53115663069,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "AW-M02 comparison model"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AW",
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "231ef1e9c367c3e685a82d58e67af9802ce950c7",
+      "path": "docs/aw_m03it_wang_multicycle_areal_mass_crosscheck.json",
+      "blob": "17d2015af06dc72a85b5fb42194f4ffd2b9d48f7",
+      "ci": [
+        {
+          "id": 53115663078,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53115663069,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "AW-M02 comparison model"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AW",
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "231ef1e9c367c3e685a82d58e67af9802ce950c7",
+      "path": "docs/aw_m04ia_breuer_fog_aliquot_time_heterogeneity.json",
+      "blob": "a3c23699aaf651d9bbb9915ebdcbdf30de331752",
+      "ci": [
+        {
+          "id": 53115663078,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53115663069,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "AW-M02 comparison model"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AWG",
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "231ef1e9c367c3e685a82d58e67af9802ce950c7",
+      "path": "docs/aw_g03ki_boling_rice_yield_gap_model_scope.json",
+      "blob": "16093c96f9bc792508f1ed532e0c6dbaf26e89cc",
+      "ci": [
+        {
+          "id": 53115663078,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53115663069,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "AW-M02 comparison model"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AWG",
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "231ef1e9c367c3e685a82d58e67af9802ce950c7",
+      "path": "docs/aw_g03kj_varela_pangola_establishment_density_confound.json",
+      "blob": "f2b09564a4c1889600fb895ecc2690ed8a4a156b",
+      "ci": [
+        {
+          "id": 53115663078,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53115663069,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "AW-M02 comparison model"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "LKL",
+      "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+      "sha": "b4308c0ef76ca8b5ff732f183979c17e960fa382",
+      "path": "RESEARCH_METHOD/LKL_WP05_R302_T23_SANIDASSANASAPPATIGHATTIKA_PRESENCE_CST.md",
+      "blob": "7c4a2a6a1aa523eee8154fa644009266049a2305",
+      "ci": [
+        {
+          "id": 53115635700,
+          "status": "in_progress",
+          "conclusion": null,
+          "name": "Research textual verification"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "LKL",
+      "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+      "sha": "b4308c0ef76ca8b5ff732f183979c17e960fa382",
+      "path": "RESEARCH_METHOD/LKL_WP05_R302_T23_SANIDASSANASAPPATIGHATTIKA_PRESENCE_CST.json",
+      "blob": "9b487f86d06340e7c25c0bb577347a98275ecb8e",
+      "ci": [
+        {
+          "id": 53115635700,
+          "status": "in_progress",
+          "conclusion": null,
+          "name": "Research textual verification"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "LMH",
+      "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+      "sha": "53e134c9839301af7340800cd6fd907da060e64c",
+      "path": "research/financial-concepts/CORE_R381_WALLET_GTE_OBSERVATION_DECLARATION_FILE_META_2027-01-01.md",
+      "blob": "2bfc55be8d82362fbf631891c58ff6a6f468e395",
+      "ci": [
+        {
+          "id": 53115631169,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "CI"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "PEACE",
+      "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+      "sha": "53e134c9839301af7340800cd6fd907da060e64c",
+      "path": "research/peace-finance/R67_INDEPENDENT_REVISION_RECEIPT_EVIDENCE_2027-01-01.md",
+      "blob": "a0bb9304d232b121116ac1b152c24f2215825c7c",
+      "ci": [
+        {
+          "id": 53115631169,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "CI"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "ACCESS",
+      "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+      "sha": "53e134c9839301af7340800cd6fd907da060e64c",
+      "path": "research/peace-finance/access/R61_INDEPENDENT_REVISION_RECEIPT_EVIDENCE_2027-01-01.md",
+      "blob": "18c3ce7e6f6d86dab2705eb17afbf337a25e4cd8",
+      "ci": [
+        {
+          "id": 53115631169,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "CI"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "ARCH",
+      "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+      "sha": "53e134c9839301af7340800cd6fd907da060e64c",
+      "path": "research/peace-finance/ARCH_R13_COUNTRY_HEADER_OVERLAP_AND_MONTHS_2027-01-01.md",
+      "blob": "7f51476693ce6715657530aed386bc4d268bc367",
+      "ci": [
+        {
+          "id": 53115631169,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "CI"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "UQ",
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "748a05266a1e0401823b9075eb3bf424acab8012",
+      "path": "benchmarks/results/qgr-exp05-w67-r217-next-chain-lineage.json",
+      "blob": "c8dbbc214929e31357c8423dc52c950a89226401",
+      "ci": [
+        {
+          "id": 53115736121,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53115736119,
+          "status": "in_progress",
+          "conclusion": null,
+          "name": "UQPU Prototype and Project Invariants"
+        },
+        {
+          "id": 53115736138,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Autonomous Cold-Start Handoff Audit"
+        },
+        {
+          "id": 53115613637,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "source scoped"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "SCM",
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "748a05266a1e0401823b9075eb3bf424acab8012",
+      "path": "benchmarks/results/scm-gate002-r217-next-chain-lineage.json",
+      "blob": "77f3e44e498b15297341ff5ee86a04754faa49ab",
+      "ci": [
+        {
+          "id": 53115736121,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53115736119,
+          "status": "in_progress",
+          "conclusion": null,
+          "name": "UQPU Prototype and Project Invariants"
+        },
+        {
+          "id": 53115736138,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Autonomous Cold-Start Handoff Audit"
+        },
+        {
+          "id": 53115613637,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "source scoped"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "SCM",
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "748a05266a1e0401823b9075eb3bf424acab8012",
+      "path": "docs/SCM_GATE002_R217_NEXT_CHAIN_LINEAGE.md",
+      "blob": "ef96b27ddbc7e2c3224ad70b88e4bd940e2dd11e",
+      "ci": [
+        {
+          "id": 53115736121,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53115736119,
+          "status": "in_progress",
+          "conclusion": null,
+          "name": "UQPU Prototype and Project Invariants"
+        },
+        {
+          "id": 53115736138,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Autonomous Cold-Start Handoff Audit"
+        },
+        {
+          "id": 53115613637,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "source scoped"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "UQ",
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "748a05266a1e0401823b9075eb3bf424acab8012",
+      "path": "benchmarks/results/r217-host-evidence-provenance.json",
+      "blob": "8ea6f268ab8313a98579271712a3d8c32e5811e0",
+      "ci": [
+        {
+          "id": 53115736121,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53115736119,
+          "status": "in_progress",
+          "conclusion": null,
+          "name": "UQPU Prototype and Project Invariants"
+        },
+        {
+          "id": 53115736138,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Autonomous Cold-Start Handoff Audit"
+        },
+        {
+          "id": 53115613637,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "source scoped"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "KIT",
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "371448e4059c1f08577ecdb8f82332d48e40408d",
+      "path": "research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r217-next-chain-lineage-v1/validation-result.json",
+      "blob": "f36bb9287c606446e56efa58a4ef5a3ef92930c6",
+      "ci": [
+        {
+          "id": 53115719581,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53115719597,
+          "status": "in_progress",
+          "conclusion": null,
+          "name": "Mobile host prototype contracts"
+        },
+        {
+          "id": 53115604298,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "source scoped"
+        },
+        {
+          "id": 53115604287,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "source registry"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "KIT",
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "371448e4059c1f08577ecdb8f82332d48e40408d",
+      "path": "docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r217-next-chain-lineage-v1/validation-result.json",
+      "blob": "f32c8b02da4b64509bd39e9cabf603945498aeec",
+      "ci": [
+        {
+          "id": 53115719581,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53115719597,
+          "status": "in_progress",
+          "conclusion": null,
+          "name": "Mobile host prototype contracts"
+        },
+        {
+          "id": 53115604298,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "source scoped"
+        },
+        {
+          "id": 53115604287,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "source registry"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "KIT",
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "371448e4059c1f08577ecdb8f82332d48e40408d",
+      "path": "docs/model-registry/r217-publisher-watch.json",
+      "blob": "2e4604864bea9777093b24277dfd86a4a2a4413c",
+      "ci": [
+        {
+          "id": 53115719581,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53115719597,
+          "status": "in_progress",
+          "conclusion": null,
+          "name": "Mobile host prototype contracts"
+        },
+        {
+          "id": 53115604298,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "source scoped"
+        },
+        {
+          "id": 53115604287,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "source registry"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "KIT",
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "371448e4059c1f08577ecdb8f82332d48e40408d",
+      "path": "docs/r217-host-evidence-provenance.json",
+      "blob": "48a873be472070e3a03ce2d943430c8ee7144326",
+      "ci": [
+        {
+          "id": 53115719581,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53115719597,
+          "status": "in_progress",
+          "conclusion": null,
+          "name": "Mobile host prototype contracts"
+        },
+        {
+          "id": 53115604298,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "source scoped"
+        },
+        {
+          "id": 53115604287,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "source registry"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AW",
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "684e2652d96036029a8e08d4dcc1a7e4a7e6e061",
+      "path": "docs/AW_RESEARCH_NAVIGATION_2026-12-29.json",
+      "blob": "6ffeff6e903b982a6487d620fafca6d8fc09468a",
+      "ci": [
+        {
+          "id": 53115731993,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53115731954,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "AW-M02 comparison model"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "Registry",
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "19369d71fbd624ea3b01978020511d1815347bdf",
+      "path": "docs/model-registry/open-model-registry-2026-12-30.json",
+      "blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
+      "ci": [
+        {
+          "id": 53104354922,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53104354906,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "R206 scoped host evidence"
+        },
+        {
+          "id": 53104354909,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "QGR EXP05 pinned SDK block control"
+        },
+        {
+          "id": 53104354901,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Autonomous Cold-Start Handoff Audit"
+        },
+        {
+          "id": 53104354964,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "QGR EXP05 shared host CPU scalar diagnostic"
+        },
+        {
+          "id": 53104354887,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "UQPU Prototype and Project Invariants"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "Registry",
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "073250413f8026128fa31f4fcfa07dfb6a44b80e",
+      "path": "docs/model-registry/open-model-registry-2026-12-30.json",
+      "blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
+      "ci": [
+        {
+          "id": 53104343292,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "R206 scoped Kit host evidence"
+        },
+        {
+          "id": 53104343260,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53104343232,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Mobile host prototype contracts"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "Dataset",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "344ab59fa5d9d2530c0d1e13cbf4aabc2f9dccbc",
+      "path": "datasets/chatgpt-context-summary/research_directions_v25_manifest.json",
+      "blob": "9c67718ea4dbf093e88965911b0f07952b934afb",
+      "ci": [
+        {
+          "id": 52934772953,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 52934772660,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Love Money research register"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "Dataset",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "f43c3d9c56e88b92899828c60b4b162912a9d486",
+      "path": "datasets/chatgpt-context-summary/coverage-audit-r204.json",
+      "blob": "aa58a8b6fb8264c2889c9a5ad6e4438cc980d3bd",
+      "ci": [
+        {
+          "id": 53039068778,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Love Money research register"
+        },
+        {
+          "id": 53039068796,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "SCM",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+      "path": "research/integration/SCM_EVERY_CYCLE_2026-12-31.md",
+      "blob": "611fe49bcc23b0327723d969721294dd8a0dc810",
+      "ci": [
+        {
+          "id": 53073233206,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53073233147,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Love Money research register"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "KIT",
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "371448e4059c1f08577ecdb8f82332d48e40408d",
+      "path": "docs/model-registry/structural-validation-result-364-r217.json",
+      "blob": "f1d29c6b1b2bf656f2c7fcd39d74f0e6b90ffaf0",
+      "ci": [
+        {
+          "id": 53115719581,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53115719597,
+          "status": "in_progress",
+          "conclusion": null,
+          "name": "Mobile host prototype contracts"
+        },
+        {
+          "id": 53115604298,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "source scoped"
+        },
+        {
+          "id": 53115604287,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "source registry"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "KIT",
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "371448e4059c1f08577ecdb8f82332d48e40408d",
+      "path": "docs/model-registry/r217-structural-validation-provenance.json",
+      "blob": "57beecebb768512588c5a1d6dce9f6e49ed172b6",
+      "ci": [
+        {
+          "id": 53115719581,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53115719597,
+          "status": "in_progress",
+          "conclusion": null,
+          "name": "Mobile host prototype contracts"
+        },
+        {
+          "id": 53115604298,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "source scoped"
+        },
+        {
+          "id": 53115604287,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "source registry"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "SCM",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "8b8cea246f5b67e64602c326df0851ca696f3ad3",
+      "path": "research/integration/scm/2027-01-01-r217-selection-only-information-boundary.md",
+      "blob": "be095ca73796d2a4ba9838be6a9f2ef14428374a",
+      "ci": [
+        {
+          "id": 53115657042,
+          "status": "in_progress",
+          "conclusion": null,
+          "name": "Love Money research register"
+        },
+        {
+          "id": 53115657077,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "SCM",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "8b8cea246f5b67e64602c326df0851ca696f3ad3",
+      "path": "research/integration/scm/2027-01-01-r217-selection-only-information-boundary.json",
+      "blob": "6e637871c2881102464c1a271561099753ac3a85",
+      "ci": [
+        {
+          "id": 53115657042,
+          "status": "in_progress",
+          "conclusion": null,
+          "name": "Love Money research register"
+        },
+        {
+          "id": 53115657077,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    }
+  ],
+  "core_queue": {
+    "round": "R217",
+    "queue": "A-CORE-11",
+    "owner": "Kanutsanan Pongpanna",
+    "all_primary": true,
+    "tracks": [
+      {
+        "id": "CORE:UQPU-GPU-Replacement-Research",
+        "task_id": "R217:CORE:UQPU-GPU-Replacement-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+            "sha": "748a05266a1e0401823b9075eb3bf424acab8012",
+            "path": "benchmarks/results/qgr-exp05-w67-r217-next-chain-lineage.json",
+            "blob": "c8dbbc214929e31357c8423dc52c950a89226401"
+          },
+          {
+            "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+            "sha": "748a05266a1e0401823b9075eb3bf424acab8012",
+            "path": "benchmarks/results/r217-host-evidence-provenance.json",
+            "blob": "8ea6f268ab8313a98579271712a3d8c32e5811e0"
+          }
+        ],
+        "delta": "W67 525 accepted/840 stipulated/111 adverse; scoped CPU-only.",
+        "next": "W68 independent scope.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Kitviset-AI-App",
+        "task_id": "R217:CORE:Kitviset-AI-App",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "371448e4059c1f08577ecdb8f82332d48e40408d",
+            "path": "research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r217-next-chain-lineage-v1/validation-result.json",
+            "blob": "f36bb9287c606446e56efa58a4ef5a3ef92930c6"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "371448e4059c1f08577ecdb8f82332d48e40408d",
+            "path": "docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r217-next-chain-lineage-v1/validation-result.json",
+            "blob": "f32c8b02da4b64509bd39e9cabf603945498aeec"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "371448e4059c1f08577ecdb8f82332d48e40408d",
+            "path": "docs/model-registry/r217-publisher-watch.json",
+            "blob": "2e4604864bea9777093b24277dfd86a4a2a4413c"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "371448e4059c1f08577ecdb8f82332d48e40408d",
+            "path": "docs/r217-host-evidence-provenance.json",
+            "blob": "48a873be472070e3a03ce2d943430c8ee7144326"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "371448e4059c1f08577ecdb8f82332d48e40408d",
+            "path": "docs/model-registry/structural-validation-result-364-r217.json",
+            "blob": "f1d29c6b1b2bf656f2c7fcd39d74f0e6b90ffaf0"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "371448e4059c1f08577ecdb8f82332d48e40408d",
+            "path": "docs/model-registry/r217-structural-validation-provenance.json",
+            "blob": "57beecebb768512588c5a1d6dce9f6e49ed172b6"
+          }
+        ],
+        "delta": "65 quant/mobile separate controls each/one accepted; five model catalog watches four exact/Alibaba held; registry364/16/2 no weights or device.",
+        "next": "66 separate controls and publisher watch.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Pangola-Grass",
+        "task_id": "R217:CORE:Pangola-Grass",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "6135279928d3d31a28a1fa854bf9d712288f5b90",
+            "path": "research/operations/PG_CORE_R217_REPORTED_BALE_TRANSFERS_2027-01-01.md",
+            "blob": "e92e5a3283f33aaa67b4f0c5730ed3ab4a9d2f86"
+          },
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "6135279928d3d31a28a1fa854bf9d712288f5b90",
+            "path": "datasets/pg-core-r217-bale-transfers.json",
+            "blob": "487e5c091cef6119f3b4da544d91a1675a91796a"
+          }
+        ],
+        "delta": "DLD three distinct reported aid transfers 5000/250,2000/100,3000/150 kg/bales; total10000/500=20kg/bale nominal, no actual individual scale or paid sales.",
+        "next": "Actual paid lot and individual measured provenance.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Quantum-Gravity-Research",
+        "task_id": "R217:CORE:Quantum-Gravity-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Quantum-Gravity-Research",
+            "sha": "90c8630ddca1a06363e2c7057294f6faf66e0031",
+            "path": "research_tracks/QGR-008_PHASE303_VITAKKATTIKA_PANHA_PRESENCE_COMBINED_2026-12-31.md",
+            "blob": "115ddf644fc44cab0f6f0a8f3014f0c110f9a9c3"
+          },
+          {
+            "repo": "KitvisetLabs/Quantum-Gravity-Research",
+            "sha": "90c8630ddca1a06363e2c7057294f6faf66e0031",
+            "path": "research_tracks/QGR-009_PHASE296_PARITY_FINITE_MAX_INTERIOR_2026-12-31.md",
+            "blob": "b908dbd9ea900b35f3785e4955c7c0362801e3cd"
+          }
+        ],
+        "delta": "Canonical579–585 presence33/rebirth11/ellipsis15; pure finite interior parity max (k−2)/k verified1015 coordinates k≤15, not general proof.",
+        "next": "Next canonical and pure math.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Contactless-Propulsion-Research",
+        "task_id": "R217:CORE:Contactless-Propulsion-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Contactless-Propulsion-Research",
+            "sha": "3bf55c129903c5f6425fb2016e91c75383fb6792",
+            "path": "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_FOURTH_UPPER_KNOT_2026-12-31.md",
+            "blob": "697aff732c7d5e33dbe26a1981380920b8672b4f"
+          }
+        ],
+        "delta": "Historical civilian aggregate fourth upper knot .99 threshold162685/211449, area reduction2348488889/3151312346349300; docs only.",
+        "next": "Historical civilian aggregate only.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Agro-Atmospheric-Water-Research",
+        "task_id": "R217:CORE:Agro-Atmospheric-Water-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "231ef1e9c367c3e685a82d58e67af9802ce950c7",
+            "path": "docs/aw_m01in_wang_droplet_jumping_relative_bound.json",
+            "blob": "2f8425039f5642804c3d3f20df00b28971b99fcb"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "231ef1e9c367c3e685a82d58e67af9802ce950c7",
+            "path": "docs/aw_m02ip_chavez_peltier_energy_unit_ambiguity.json",
+            "blob": "6c0dae973c7f493d198e984741e9a4338d0885a2"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "231ef1e9c367c3e685a82d58e67af9802ce950c7",
+            "path": "docs/aw_m03it_wang_multicycle_areal_mass_crosscheck.json",
+            "blob": "17d2015af06dc72a85b5fb42194f4ffd2b9d48f7"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "231ef1e9c367c3e685a82d58e67af9802ce950c7",
+            "path": "docs/aw_m04ia_breuer_fog_aliquot_time_heterogeneity.json",
+            "blob": "a3c23699aaf651d9bbb9915ebdcbdf30de331752"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "684e2652d96036029a8e08d4dcc1a7e4a7e6e061",
+            "path": "docs/AW_RESEARCH_NAVIGATION_2026-12-29.json",
+            "blob": "6ffeff6e903b982a6487d620fafca6d8fc09468a"
+          }
+        ],
+        "delta": "Wang relative >11× no absolute; Chavez Wh/W ambiguity 1.8328 vs21.9936kWh/L etc conditional; Wang multi-cycle areal mass1.0687kg/m² not tank; Breuer sample160mL/h not output.",
+        "next": "Four primary machine packets.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Love-Money-AI-GPTs",
+        "task_id": "R217:CORE:Love-Money-AI-GPTs",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "375c75049919864a661920383a315e064eae9f93",
+            "path": "research/datasets/LM-HIST-REL-R294.json",
+            "blob": "0f2c5421117ef4ddfb279b85b6bfc2b5bbb06b8f"
+          },
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "375c75049919864a661920383a315e064eae9f93",
+            "path": "research/LM-HIST-REL-R294.md",
+            "blob": "d55a36ace9dcd8fdf83d1600c42f5f15c426d18d"
+          }
+        ],
+        "delta": "SAO modified375 national/267 local, conditional category residual95/8/5; recurrence138/17/5 three-year groups separate event-years; recommendation593/8218 vs593/8224 explains figure7.22 table7.21.",
+        "next": "R295 fiscal recommendations category denominators and coverage.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:AI-Social-Universe",
+        "task_id": "R217:CORE:AI-Social-Universe",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/AI-Social-Universe",
+            "sha": "73fd5498a9082a194892f88242ae178f4ddc613b",
+            "path": "research/architecture/aisu_review_utf8_nested_duplicate_fields_fixture.json",
+            "blob": "ca57139e797e77b87793dac4e80aefd2c404a293"
+          }
+        ],
+        "delta": "Nested duplicate raw field toy last-wins6/7 uniqueness2/7 strict1/7; no actual authority.",
+        "next": "Next declared canonical nested field types and duplicate gates.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Ketskaew-Chulamani-Research",
+        "task_id": "R217:CORE:Ketskaew-Chulamani-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+            "sha": "3e72195bf77dc12b0b3857388eaf89747c831b51",
+            "path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_bridge_widening_complete_history_fixture.json",
+            "blob": "67d253fd1e7dcb34a2ada4613dbee35582efd37f"
+          }
+        ],
+        "delta": "Historical full bridge widening FY64 24m/5 rows/5 units; FY65 11m/2/2, FY66 37m/3/7; selected prior27m/5, residual10m/2, no actual work/site right.",
+        "next": "Next historical bridge role separate planned document scope.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Lokathibodi-Scriptural-Research",
+        "task_id": "R217:CORE:Lokathibodi-Scriptural-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+            "sha": "b4308c0ef76ca8b5ff732f183979c17e960fa382",
+            "path": "RESEARCH_METHOD/LKL_WP05_R302_T23_SANIDASSANASAPPATIGHATTIKA_PRESENCE_CST.md",
+            "blob": "7c4a2a6a1aa523eee8154fa644009266049a2305"
+          },
+          {
+            "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+            "sha": "b4308c0ef76ca8b5ff732f183979c17e960fa382",
+            "path": "RESEARCH_METHOD/LKL_WP05_R302_T23_SANIDASSANASAPPATIGHATTIKA_PRESENCE_CST.json",
+            "blob": "9b487f86d06340e7c25c0bb577347a98275ecb8e"
+          }
+        ],
+        "delta": "R302 T23 presence118–131 15 prospective ordered comparisons, five modes124, textual divine-eye118 not empirical.",
+        "next": "Next132 after CI.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:LiMeiHua-Money-Infrastructure-Research",
+        "task_id": "R217:CORE:LiMeiHua-Money-Infrastructure-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+            "sha": "53e134c9839301af7340800cd6fd907da060e64c",
+            "path": "research/financial-concepts/CORE_R381_WALLET_GTE_OBSERVATION_DECLARATION_FILE_META_2027-01-01.md",
+            "blob": "2bfc55be8d82362fbf631891c58ff6a6f468e395"
+          },
+          {
+            "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+            "sha": "53e134c9839301af7340800cd6fd907da060e64c",
+            "path": "research/peace-finance/R67_INDEPENDENT_REVISION_RECEIPT_EVIDENCE_2027-01-01.md",
+            "blob": "a0bb9304d232b121116ac1b152c24f2215825c7c"
+          },
+          {
+            "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+            "sha": "53e134c9839301af7340800cd6fd907da060e64c",
+            "path": "research/peace-finance/access/R61_INDEPENDENT_REVISION_RECEIPT_EVIDENCE_2027-01-01.md",
+            "blob": "18c3ce7e6f6d86dab2705eb17afbf337a25e4cd8"
+          },
+          {
+            "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+            "sha": "53e134c9839301af7340800cd6fd907da060e64c",
+            "path": "research/peace-finance/ARCH_R13_COUNTRY_HEADER_OVERLAP_AND_MONTHS_2027-01-01.md",
+            "blob": "7f51476693ce6715657530aed386bc4d268bc367"
+          }
+        ],
+        "delta": "R381 six metadata negatives; PEACE67 ACCESS61 six each; ARCH13 WPHF2022 CSOs61/260 months/8.1 average, conditional n32, country list overlaps11 of union27 Jaccard40.74% not outcome.",
+        "next": "R382 PEACE68 ACCESS62 ARCH14 matched denominators.",
+        "accepted_endpoint": null,
+        "sublanes": [
+          {
+            "id": "LMH-CORE-R381",
+            "source_pins": [
+              {
+                "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+                "sha": "53e134c9839301af7340800cd6fd907da060e64c",
+                "path": "research/financial-concepts/CORE_R381_WALLET_GTE_OBSERVATION_DECLARATION_FILE_META_2027-01-01.md",
+                "blob": "2bfc55be8d82362fbf631891c58ff6a6f468e395"
+              }
+            ]
+          },
+          {
+            "id": "LMH-PEACE-R67",
+            "source_pins": [
+              {
+                "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+                "sha": "53e134c9839301af7340800cd6fd907da060e64c",
+                "path": "research/peace-finance/R67_INDEPENDENT_REVISION_RECEIPT_EVIDENCE_2027-01-01.md",
+                "blob": "a0bb9304d232b121116ac1b152c24f2215825c7c"
+              }
+            ]
+          },
+          {
+            "id": "LMH-ACCESS-R61",
+            "source_pins": [
+              {
+                "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+                "sha": "53e134c9839301af7340800cd6fd907da060e64c",
+                "path": "research/peace-finance/access/R61_INDEPENDENT_REVISION_RECEIPT_EVIDENCE_2027-01-01.md",
+                "blob": "18c3ce7e6f6d86dab2705eb17afbf337a25e4cd8"
+              }
+            ]
+          },
+          {
+            "id": "LMH-ARCH-R13",
+            "source_pins": [
+              {
+                "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+                "sha": "53e134c9839301af7340800cd6fd907da060e64c",
+                "path": "research/peace-finance/ARCH_R13_COUNTRY_HEADER_OVERLAP_AND_MONTHS_2027-01-01.md",
+                "blob": "7f51476693ce6715657530aed386bc4d268bc367"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "special_queue": {
+    "round": "R217",
+    "queue": "B-SPECIAL-5",
+    "owner": "Kanutsanan Pongpanna",
+    "all_primary": true,
+    "tracks": [
+      {
+        "id": "SPECIAL:SCM",
+        "task_id": "R217:SPECIAL:SCM",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+            "path": "research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md",
+            "blob": "7679c183f1d0e0b64f5328287359b9cc7fa08f36"
+          },
+          {
+            "repo": "KitvisetLabs/Quantum-Gravity-Research",
+            "sha": "90c8630ddca1a06363e2c7057294f6faf66e0031",
+            "path": "research_tracks/QGR-008_G_PHASE127_SCM2_TOY_PASS_EVIDENCE_SEPARATION_2026-12-31.md",
+            "blob": "1fd89f108e3979573087f741134d0a8182f0a99c"
+          },
+          {
+            "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+            "sha": "748a05266a1e0401823b9075eb3bf424acab8012",
+            "path": "benchmarks/results/scm-gate002-r217-next-chain-lineage.json",
+            "blob": "77f3e44e498b15297341ff5ee86a04754faa49ab"
+          },
+          {
+            "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+            "sha": "748a05266a1e0401823b9075eb3bf424acab8012",
+            "path": "docs/SCM_GATE002_R217_NEXT_CHAIN_LINEAGE.md",
+            "blob": "ef96b27ddbc7e2c3224ad70b88e4bd940e2dd11e"
+          },
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+            "path": "research/integration/SCM_EVERY_CYCLE_2026-12-31.md",
+            "blob": "611fe49bcc23b0327723d969721294dd8a0dc810"
+          },
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "8b8cea246f5b67e64602c326df0851ca696f3ad3",
+            "path": "research/integration/scm/2027-01-01-r217-selection-only-information-boundary.md",
+            "blob": "be095ca73796d2a4ba9838be6a9f2ef14428374a"
+          },
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "8b8cea246f5b67e64602c326df0851ca696f3ad3",
+            "path": "research/integration/scm/2027-01-01-r217-selection-only-information-boundary.json",
+            "blob": "6e637871c2881102464c1a271561099753ac3a85"
+          }
+        ],
+        "delta": "SCM1952/64/1888/96 ordinary synthetic; 18 exact aggregate report mass affine slices independent arithmetic; prior population bound outer only. Root selection-only toy retained balanced marginal and 1/2 coverage yet agreement .75, MI .18872 not prior relation; no observation.",
+        "next": "SCM2016 ordinary synthetic next aggregate mass interval and selection-only controls; no actual tests.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "SPECIAL:AWG-AGRI",
+        "task_id": "R217:SPECIAL:AWG-AGRI",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "231ef1e9c367c3e685a82d58e67af9802ce950c7",
+            "path": "docs/aw_g03ki_boling_rice_yield_gap_model_scope.json",
+            "blob": "16093c96f9bc792508f1ed532e0c6dbaf26e89cc"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "231ef1e9c367c3e685a82d58e67af9802ce950c7",
+            "path": "docs/aw_g03kj_varela_pangola_establishment_density_confound.json",
+            "blob": "f2b09564a4c1889600fb895ecc2690ed8a4a156b"
+          }
+        ],
+        "delta": "Boling historical modeled Thai rice water gap3.2kg/rai vs total281.6, N236.8; no water deficit or AWG causal. Varela nominal Pangola plant positions25600/6400/1600 per rai, density not water response.",
+        "next": "Two separate matched crop-water references.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "SPECIAL:AIR-N-FERTILIZER",
+        "task_id": "R217:SPECIAL:AIR-N-FERTILIZER",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "6135279928d3d31a28a1fa854bf9d712288f5b90",
+            "path": "research/operations/PG_R217_AIR_N_ISOTOPE_FRACTIONATION_2027-01-01.md",
+            "blob": "bf6db24635a1e14557f7ff44257d7abbbc2e54ee"
+          }
+        ],
+        "delta": "Yoneyama isotope fractionation −6.1/−12 and −13.4/−28.9‰ mineral categories, contrast5.9/15.5‰ not atmospheric mass.",
+        "next": "Biological N provenance.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "SPECIAL:BIOMASS-FUEL",
+        "task_id": "R217:SPECIAL:BIOMASS-FUEL",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "6135279928d3d31a28a1fa854bf9d712288f5b90",
+            "path": "research/operations/PG_R217_FUEL_ECONOMIC_ALLOCATION_2027-01-01.md",
+            "blob": "5bc21a2d23e31e2ca1bc51377a3be473616cc9e8"
+          }
+        ],
+        "delta": "Soam allocation Eq1 printed .29 vs rounded inputs .2783505, discrepancy1.16495pp high-level LCA only, no finished fuel.",
+        "next": "High-level LCA only.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+        "task_id": "R217:SPECIAL:PANGOLA-FOOD-FLOUR",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "6135279928d3d31a28a1fa854bf9d712288f5b90",
+            "path": "research/operations/PG_R217_FOOD_KABARAK_INSTITUTIONAL_ROUTE_2027-01-01.md",
+            "blob": "4a598c8c0f05d1ce6504b3ef1a2b1ca5d0b76411"
+          }
+        ],
+        "delta": "Kabarak institutional route and selected title directories10+9 none target, media species unresolved; grass pad/bioplastic separate, Hunter/KEBS held; no outreach, edible claim or clearance.",
+        "next": "Public source and permit inquiry pending owner approval; no consumption.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      }
+    ]
+  },
+  "mandatory": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R217:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+          "path": "research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md",
+          "blob": "7679c183f1d0e0b64f5328287359b9cc7fa08f36"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "90c8630ddca1a06363e2c7057294f6faf66e0031",
+          "path": "research_tracks/QGR-008_G_PHASE127_SCM2_TOY_PASS_EVIDENCE_SEPARATION_2026-12-31.md",
+          "blob": "1fd89f108e3979573087f741134d0a8182f0a99c"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "748a05266a1e0401823b9075eb3bf424acab8012",
+          "path": "benchmarks/results/scm-gate002-r217-next-chain-lineage.json",
+          "blob": "77f3e44e498b15297341ff5ee86a04754faa49ab"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "748a05266a1e0401823b9075eb3bf424acab8012",
+          "path": "docs/SCM_GATE002_R217_NEXT_CHAIN_LINEAGE.md",
+          "blob": "ef96b27ddbc7e2c3224ad70b88e4bd940e2dd11e"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+          "path": "research/integration/SCM_EVERY_CYCLE_2026-12-31.md",
+          "blob": "611fe49bcc23b0327723d969721294dd8a0dc810"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "8b8cea246f5b67e64602c326df0851ca696f3ad3",
+          "path": "research/integration/scm/2027-01-01-r217-selection-only-information-boundary.md",
+          "blob": "be095ca73796d2a4ba9838be6a9f2ef14428374a"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "8b8cea246f5b67e64602c326df0851ca696f3ad3",
+          "path": "research/integration/scm/2027-01-01-r217-selection-only-information-boundary.json",
+          "blob": "6e637871c2881102464c1a271561099753ac3a85"
+        }
+      ],
+      "delta": "SCM1952/64/1888/96 ordinary synthetic; 18 exact aggregate report mass affine slices independent arithmetic; prior population bound outer only. Root selection-only toy retained balanced marginal and 1/2 coverage yet agreement .75, MI .18872 not prior relation; no observation.",
+      "next": "SCM2016 ordinary synthetic next aggregate mass interval and selection-only controls; no actual tests.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R217:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "231ef1e9c367c3e685a82d58e67af9802ce950c7",
+          "path": "docs/aw_g03ki_boling_rice_yield_gap_model_scope.json",
+          "blob": "16093c96f9bc792508f1ed532e0c6dbaf26e89cc"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "231ef1e9c367c3e685a82d58e67af9802ce950c7",
+          "path": "docs/aw_g03kj_varela_pangola_establishment_density_confound.json",
+          "blob": "f2b09564a4c1889600fb895ecc2690ed8a4a156b"
+        }
+      ],
+      "delta": "Boling historical modeled Thai rice water gap3.2kg/rai vs total281.6, N236.8; no water deficit or AWG causal. Varela nominal Pangola plant positions25600/6400/1600 per rai, density not water response.",
+      "next": "Two separate matched crop-water references.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R217:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "6135279928d3d31a28a1fa854bf9d712288f5b90",
+          "path": "research/operations/PG_R217_AIR_N_ISOTOPE_FRACTIONATION_2027-01-01.md",
+          "blob": "bf6db24635a1e14557f7ff44257d7abbbc2e54ee"
+        }
+      ],
+      "delta": "Yoneyama isotope fractionation −6.1/−12 and −13.4/−28.9‰ mineral categories, contrast5.9/15.5‰ not atmospheric mass.",
+      "next": "Biological N provenance.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R217:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "6135279928d3d31a28a1fa854bf9d712288f5b90",
+          "path": "research/operations/PG_R217_FUEL_ECONOMIC_ALLOCATION_2027-01-01.md",
+          "blob": "5bc21a2d23e31e2ca1bc51377a3be473616cc9e8"
+        }
+      ],
+      "delta": "Soam allocation Eq1 printed .29 vs rounded inputs .2783505, discrepancy1.16495pp high-level LCA only, no finished fuel.",
+      "next": "High-level LCA only.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R217:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "6135279928d3d31a28a1fa854bf9d712288f5b90",
+          "path": "research/operations/PG_R217_FOOD_KABARAK_INSTITUTIONAL_ROUTE_2027-01-01.md",
+          "blob": "4a598c8c0f05d1ce6504b3ef1a2b1ca5d0b76411"
+        }
+      ],
+      "delta": "Kabarak institutional route and selected title directories10+9 none target, media species unresolved; grass pad/bioplastic separate, Hunter/KEBS held; no outreach, edible claim or clearance.",
+      "next": "Public source and permit inquiry pending owner approval; no consumption.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    }
+  ],
+  "next": [
+    {
+      "project": "CORE:UQPU-GPU-Replacement-Research",
+      "research": "W68 independent scope."
+    },
+    {
+      "project": "CORE:Kitviset-AI-App",
+      "research": "66 separate controls and publisher watch."
+    },
+    {
+      "project": "CORE:Pangola-Grass",
+      "research": "Actual paid lot and individual measured provenance."
+    },
+    {
+      "project": "CORE:Quantum-Gravity-Research",
+      "research": "Next canonical and pure math."
+    },
+    {
+      "project": "CORE:Contactless-Propulsion-Research",
+      "research": "Historical civilian aggregate only."
+    },
+    {
+      "project": "CORE:Agro-Atmospheric-Water-Research",
+      "research": "Four primary machine packets."
+    },
+    {
+      "project": "CORE:Love-Money-AI-GPTs",
+      "research": "R295 fiscal recommendations category denominators and coverage."
+    },
+    {
+      "project": "CORE:AI-Social-Universe",
+      "research": "Next declared canonical nested field types and duplicate gates."
+    },
+    {
+      "project": "CORE:Ketskaew-Chulamani-Research",
+      "research": "Next historical bridge role separate planned document scope."
+    },
+    {
+      "project": "CORE:Lokathibodi-Scriptural-Research",
+      "research": "Next132 after CI."
+    },
+    {
+      "project": "CORE:LiMeiHua-Money-Infrastructure-Research",
+      "research": "R382 PEACE68 ACCESS62 ARCH14 matched denominators."
+    },
+    {
+      "project": "SPECIAL:SCM",
+      "research": "SCM2016 ordinary synthetic next aggregate mass interval and selection-only controls; no actual tests."
+    },
+    {
+      "project": "SPECIAL:AWG-AGRI",
+      "research": "Two separate matched crop-water references."
+    },
+    {
+      "project": "SPECIAL:AIR-N-FERTILIZER",
+      "research": "Biological N provenance."
+    },
+    {
+      "project": "SPECIAL:BIOMASS-FUEL",
+      "research": "High-level LCA only."
+    },
+    {
+      "project": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "research": "Public source and permit inquiry pending owner approval; no consumption."
+    }
+  ],
+  "independent_checks": {
+    "prior_pins_exact": 46,
+    "scm_aggregate_slice_rows": [
+      {
+        "pair": [
+          0,
+          15
+        ],
+        "population_weight": "1/4",
+        "aggregate_report_mass": "1",
+        "feasible_m1": [
+          "1",
+          "1"
+        ],
+        "feasible_m2": [
+          "1",
+          "1"
+        ],
+        "reported_weight": [
+          "1/4",
+          "1/4"
+        ],
+        "reported_tail": [
+          "1073/35840",
+          "1073/35840"
+        ],
+        "prior_reported_weight": [
+          "1/7",
+          "2/5"
+        ],
+        "prior_reported_tail": [
+          "1201/44800",
+          "1009/31360"
+        ],
+        "population_tail_outer_only": [
+          "1073/71680",
+          "2254/20659"
+        ],
+        "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling",
+        "q": [
+          "1/70",
+          "9/256"
+        ],
+        "mass": [
+          "1",
+          "1"
+        ],
+        "rectangle": [
+          [
+            "1/2",
+            "1"
+          ],
+          [
+            "1/2",
+            "1"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          0,
+          15
+        ],
+        "population_weight": "1/2",
+        "aggregate_report_mass": "1",
+        "feasible_m1": [
+          "1",
+          "1"
+        ],
+        "feasible_m2": [
+          "1",
+          "1"
+        ],
+        "reported_weight": [
+          "1/2",
+          "1/2"
+        ],
+        "reported_tail": [
+          "443/17920",
+          "443/17920"
+        ],
+        "prior_reported_weight": [
+          "1/3",
+          "2/3"
+        ],
+        "prior_reported_tail": [
+          "571/26880",
+          "379/13440"
+        ],
+        "population_tail_outer_only": [
+          "443/35840",
+          "1880/20659"
+        ],
+        "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling",
+        "q": [
+          "1/70",
+          "9/256"
+        ],
+        "mass": [
+          "1",
+          "1"
+        ],
+        "rectangle": [
+          [
+            "1/2",
+            "1"
+          ],
+          [
+            "1/2",
+            "1"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          0,
+          15
+        ],
+        "population_weight": "3/4",
+        "aggregate_report_mass": "1",
+        "feasible_m1": [
+          "1",
+          "1"
+        ],
+        "feasible_m2": [
+          "1",
+          "1"
+        ],
+        "reported_weight": [
+          "3/4",
+          "3/4"
+        ],
+        "reported_tail": [
+          "699/35840",
+          "699/35840"
+        ],
+        "prior_reported_weight": [
+          "3/5",
+          "6/7"
+        ],
+        "prior_reported_tail": [
+          "1083/62720",
+          "507/22400"
+        ],
+        "population_tail_outer_only": [
+          "699/71680",
+          "1506/20659"
+        ],
+        "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling",
+        "q": [
+          "1/70",
+          "9/256"
+        ],
+        "mass": [
+          "1",
+          "1"
+        ],
+        "rectangle": [
+          [
+            "1/2",
+            "1"
+          ],
+          [
+            "1/2",
+            "1"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          1,
+          16
+        ],
+        "population_weight": "1/4",
+        "aggregate_report_mass": "39059/143360",
+        "feasible_m1": [
+          "73/560",
+          "219/560"
+        ],
+        "feasible_m2": [
+          "25043/107520",
+          "34387/107520"
+        ],
+        "reported_weight": [
+          "4672/39059",
+          "14016/39059"
+        ],
+        "reported_tail": [
+          "1118892/11053697",
+          "1310380/11053697"
+        ],
+        "prior_reported_weight": [
+          "9344/98489",
+          "9344/19249"
+        ],
+        "prior_reported_tail": [
+          "1772/19249",
+          "11852/98489"
+        ],
+        "population_tail_outer_only": [
+          "1073/35840",
+          "632/1955"
+        ],
+        "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling",
+        "q": [
+          "4/73",
+          "36/283"
+        ],
+        "mass": [
+          "73/280",
+          "283/1024"
+        ],
+        "rectangle": [
+          [
+            "73/560",
+            "219/560"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          1,
+          16
+        ],
+        "population_weight": "1/2",
+        "aggregate_report_mass": "19249/71680",
+        "feasible_m1": [
+          "73/560",
+          "219/560"
+        ],
+        "feasible_m2": [
+          "5233/35840",
+          "14577/35840"
+        ],
+        "reported_weight": [
+          "4672/19249",
+          "14016/19249"
+        ],
+        "reported_tail": [
+          "405732/5447467",
+          "597220/5447467"
+        ],
+        "prior_reported_weight": [
+          "9344/39059",
+          "28032/37937"
+        ],
+        "prior_reported_tail": [
+          "2796/37937",
+          "4292/39059"
+        ],
+        "population_tail_outer_only": [
+          "443/17920",
+          "32/115"
+        ],
+        "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling",
+        "q": [
+          "4/73",
+          "36/283"
+        ],
+        "mass": [
+          "73/280",
+          "283/1024"
+        ],
+        "rectangle": [
+          [
+            "73/560",
+            "219/560"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          1,
+          16
+        ],
+        "population_weight": "3/4",
+        "aggregate_report_mass": "37937/143360",
+        "feasible_m1": [
+          "46159/215040",
+          "65969/215040"
+        ],
+        "feasible_m2": [
+          "283/2048",
+          "849/2048"
+        ],
+        "reported_weight": [
+          "46159/75874",
+          "65969/75874"
+        ],
+        "reported_tail": [
+          "177928/2769401",
+          "230288/2769401"
+        ],
+        "prior_reported_weight": [
+          "9344/19249",
+          "84096/94001"
+        ],
+        "prior_reported_tail": [
+          "5868/94001",
+          "1772/19249"
+        ],
+        "population_tail_outer_only": [
+          "699/35840",
+          "456/1955"
+        ],
+        "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling",
+        "q": [
+          "4/73",
+          "36/283"
+        ],
+        "mass": [
+          "73/280",
+          "283/1024"
+        ],
+        "rectangle": [
+          [
+            "73/560",
+            "219/560"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          1,
+          17
+        ],
+        "population_weight": "1/4",
+        "aggregate_report_mass": "114029/143360",
+        "feasible_m1": [
+          "6509/35840",
+          "219/560"
+        ],
+        "feasible_m2": [
+          "100013/107520",
+          "1"
+        ],
+        "reported_weight": [
+          "6509/114029",
+          "14016/114029"
+        ],
+        "reported_tail": [
+          "96598532/8299144649",
+          "1665813/113686913"
+        ],
+        "prior_reported_weight": [
+          "73/1753",
+          "9344/44239"
+        ],
+        "prior_reported_tail": [
+          "19108/1747741",
+          "827/44239"
+        ],
+        "population_tail_outer_only": [
+          "2393/140840",
+          "2429/72704"
+        ],
+        "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling",
+        "q": [
+          "4/73",
+          "9/997"
+        ],
+        "mass": [
+          "73/280",
+          "997/1024"
+        ],
+        "rectangle": [
+          [
+            "73/560",
+            "219/560"
+          ],
+          [
+            "997/2048",
+            "1"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          1,
+          17
+        ],
+        "population_weight": "1/2",
+        "aggregate_report_mass": "44239/71680",
+        "feasible_m1": [
+          "8399/35840",
+          "219/560"
+        ],
+        "feasible_m2": [
+          "30223/35840",
+          "1"
+        ],
+        "reported_weight": [
+          "8399/44239",
+          "14016/44239"
+        ],
+        "reported_tail": [
+          "57042092/3219758659",
+          "1037703/44106283"
+        ],
+        "prior_reported_weight": [
+          "73/633",
+          "28032/62927"
+        ],
+        "prior_reported_tail": [
+          "9028/631101",
+          "1851/62927"
+        ],
+        "population_tail_outer_only": [
+          "1133/70420",
+          "1151/36352"
+        ],
+        "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling",
+        "q": [
+          "4/73",
+          "9/997"
+        ],
+        "mass": [
+          "73/280",
+          "997/1024"
+        ],
+        "rectangle": [
+          [
+            "73/560",
+            "219/560"
+          ],
+          [
+            "997/2048",
+            "1"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          1,
+          17
+        ],
+        "population_weight": "3/4",
+        "aggregate_report_mass": "62927/143360",
+        "feasible_m1": [
+          "9029/35840",
+          "219/560"
+        ],
+        "feasible_m2": [
+          "20879/35840",
+          "1"
+        ],
+        "reported_weight": [
+          "27087/62927",
+          "42048/62927"
+        ],
+        "reported_tail": [
+          "131569836/4579889987",
+          "2484999/62738219"
+        ],
+        "prior_reported_weight": [
+          "219/779",
+          "84096/118991"
+        ],
+        "prior_reported_tail": [
+          "17004/776663",
+          "4923/118991"
+        ],
+        "population_tail_outer_only": [
+          "2139/140840",
+          "2175/72704"
+        ],
+        "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling",
+        "q": [
+          "4/73",
+          "9/997"
+        ],
+        "mass": [
+          "73/280",
+          "997/1024"
+        ],
+        "rectangle": [
+          [
+            "73/560",
+            "219/560"
+          ],
+          [
+            "997/2048",
+            "1"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          2,
+          16
+        ],
+        "population_weight": "1/4",
+        "aggregate_report_mass": "65171/143360",
+        "feasible_m1": [
+          "41197/71680",
+          "1"
+        ],
+        "feasible_m2": [
+          "9777/35840",
+          "849/2048"
+        ],
+        "reported_weight": [
+          "41197/130342",
+          "35840/65171"
+        ],
+        "reported_tail": [
+          "302631452/5108819861",
+          "3182377/36104734"
+        ],
+        "prior_reported_weight": [
+          "35456/124601",
+          "2048/2897"
+        ],
+        "prior_reported_tail": [
+          "31964/802469",
+          "11468/124601"
+        ],
+        "population_tail_outer_only": [
+          "961/35840",
+          "30631/109480"
+        ],
+        "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling",
+        "q": [
+          "1/277",
+          "36/283"
+        ],
+        "mass": [
+          "277/280",
+          "283/1024"
+        ],
+        "rectangle": [
+          [
+            "277/560",
+            "1"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          2,
+          16
+        ],
+        "population_weight": "1/2",
+        "aggregate_report_mass": "45361/71680",
+        "feasible_m1": [
+          "61007/71680",
+          "1"
+        ],
+        "feasible_m2": [
+          "9521/35840",
+          "849/2048"
+        ],
+        "reported_weight": [
+          "61007/90722",
+          "35840/45361"
+        ],
+        "reported_tail": [
+          "105086132/3555894151",
+          "1108067/25129994"
+        ],
+        "prior_reported_weight": [
+          "35456/65171",
+          "2048/2331"
+        ],
+        "prior_reported_tail": [
+          "12020/645687",
+          "3908/65171"
+        ],
+        "population_tail_outer_only": [
+          "331/17920",
+          "10471/54740"
+        ],
+        "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling",
+        "q": [
+          "1/277",
+          "36/283"
+        ],
+        "mass": [
+          "277/280",
+          "283/1024"
+        ],
+        "rectangle": [
+          [
+            "277/560",
+            "1"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          2,
+          16
+        ],
+        "population_weight": "3/4",
+        "aggregate_report_mass": "116273/143360",
+        "feasible_m1": [
+          "202831/215040",
+          "1"
+        ],
+        "feasible_m2": [
+          "8753/35840",
+          "849/2048"
+        ],
+        "reported_weight": [
+          "202831/232546",
+          "107520/116273"
+        ],
+        "reported_tail": [
+          "117713076/9114756743",
+          "1249891/64415242"
+        ],
+        "prior_reported_weight": [
+          "35456/45361",
+          "6144/6427"
+        ],
+        "prior_reported_tail": [
+          "16116/1780279",
+          "1388/45361"
+        ],
+        "population_tail_outer_only": [
+          "363/35840",
+          "11253/109480"
+        ],
+        "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling",
+        "q": [
+          "1/277",
+          "36/283"
+        ],
+        "mass": [
+          "277/280",
+          "283/1024"
+        ],
+        "rectangle": [
+          [
+            "277/560",
+            "1"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          2,
+          17
+        ],
+        "population_weight": "1/4",
+        "aggregate_report_mass": "140141/143360",
+        "feasible_m1": [
+          "32621/35840",
+          "1"
+        ],
+        "feasible_m2": [
+          "34767/35840",
+          "1"
+        ],
+        "reported_weight": [
+          "32621/140141",
+          "35840/140141"
+        ],
+        "reported_tail": [
+          "295754873/38702599829",
+          "300570497/38702599829"
+        ],
+        "prior_reported_weight": [
+          "277/1957",
+          "2048/5039"
+        ],
+        "prior_reported_tail": [
+          "9527/1395803",
+          "16117/1951129"
+        ],
+        "population_tail_outer_only": [
+          "1073/286720",
+          "1073/35840"
+        ],
+        "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling",
+        "q": [
+          "1/277",
+          "9/997"
+        ],
+        "mass": [
+          "277/280",
+          "997/1024"
+        ],
+        "rectangle": [
+          [
+            "277/560",
+            "1"
+          ],
+          [
+            "997/2048",
+            "1"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          2,
+          17
+        ],
+        "population_weight": "1/2",
+        "aggregate_report_mass": "70351/71680",
+        "feasible_m1": [
+          "34511/35840",
+          "1"
+        ],
+        "feasible_m2": [
+          "34511/35840",
+          "1"
+        ],
+        "reported_weight": [
+          "34511/70351",
+          "35840/70351"
+        ],
+        "reported_tail": [
+          "121768403/19428765319",
+          "123756587/19428765319"
+        ],
+        "prior_reported_weight": [
+          "277/837",
+          "2048/3045"
+        ],
+        "prior_reported_tail": [
+          "4541/843465",
+          "6037/834489"
+        ],
+        "population_tail_outer_only": [
+          "443/143360",
+          "443/17920"
+        ],
+        "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling",
+        "q": [
+          "1/277",
+          "9/997"
+        ],
+        "mass": [
+          "277/280",
+          "997/1024"
+        ],
+        "rectangle": [
+          [
+            "277/560",
+            "1"
+          ],
+          [
+            "997/2048",
+            "1"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          2,
+          17
+        ],
+        "population_weight": "3/4",
+        "aggregate_report_mass": "141263/143360",
+        "feasible_m1": [
+          "35141/35840",
+          "1"
+        ],
+        "feasible_m2": [
+          "33743/35840",
+          "1"
+        ],
+        "reported_weight": [
+          "105423/141263",
+          "107520/141263"
+        ],
+        "reported_tail": [
+          "191318739/39012461447",
+          "194455851/39012461447"
+        ],
+        "prior_reported_weight": [
+          "831/1391",
+          "6144/7141"
+        ],
+        "prior_reported_tail": [
+          "8637/1978057",
+          "8031/1386827"
+        ],
+        "population_tail_outer_only": [
+          "699/286720",
+          "699/35840"
+        ],
+        "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling",
+        "q": [
+          "1/277",
+          "9/997"
+        ],
+        "mass": [
+          "277/280",
+          "997/1024"
+        ],
+        "rectangle": [
+          [
+            "277/560",
+            "1"
+          ],
+          [
+            "997/2048",
+            "1"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          0,
+          16
+        ],
+        "population_weight": "1/4",
+        "aggregate_report_mass": "1873/4096",
+        "feasible_m1": [
+          "1199/2048",
+          "1"
+        ],
+        "feasible_m2": [
+          "283/1024",
+          "849/2048"
+        ],
+        "reported_weight": [
+          "1199/3746",
+          "1024/1873"
+        ],
+        "reported_tail": [
+          "4292/65555",
+          "23879/262220"
+        ],
+        "prior_reported_weight": [
+          "1024/3571",
+          "2048/2897"
+        ],
+        "prior_reported_tail": [
+          "4804/101395",
+          "11852/124985"
+        ],
+        "population_tail_outer_only": [
+          "1009/35840",
+          "8275/28543"
+        ],
+        "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling",
+        "q": [
+          "1/70",
+          "36/283"
+        ],
+        "mass": [
+          "1",
+          "283/1024"
+        ],
+        "rectangle": [
+          [
+            "1/2",
+            "1"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          0,
+          16
+        ],
+        "population_weight": "1/2",
+        "aggregate_report_mass": "1307/2048",
+        "feasible_m1": [
+          "1765/2048",
+          "1"
+        ],
+        "feasible_m2": [
+          "283/1024",
+          "849/2048"
+        ],
+        "reported_weight": [
+          "1765/2614",
+          "1024/1307"
+        ],
+        "reported_tail": [
+          "1772/45745",
+          "1865/36596"
+        ],
+        "prior_reported_weight": [
+          "1024/1873",
+          "2048/2331"
+        ],
+        "prior_reported_tail": [
+          "2284/81585",
+          "4292/65555"
+        ],
+        "population_tail_outer_only": [
+          "379/17920",
+          "6038/28543"
+        ],
+        "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling",
+        "q": [
+          "1/70",
+          "36/283"
+        ],
+        "mass": [
+          "1",
+          "283/1024"
+        ],
+        "rectangle": [
+          [
+            "1/2",
+            "1"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          0,
+          16
+        ],
+        "population_weight": "3/4",
+        "aggregate_report_mass": "3355/4096",
+        "feasible_m1": [
+          "5861/6144",
+          "1"
+        ],
+        "feasible_m2": [
+          "283/1024",
+          "849/2048"
+        ],
+        "reported_weight": [
+          "5861/6710",
+          "3072/3355"
+        ],
+        "reported_tail": [
+          "2796/117425",
+          "13421/469700"
+        ],
+        "prior_reported_weight": [
+          "1024/1307",
+          "6144/6427"
+        ],
+        "prior_reported_tail": [
+          "4332/224945",
+          "1772/45745"
+        ],
+        "population_tail_outer_only": [
+          "507/35840",
+          "3801/28543"
+        ],
+        "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling",
+        "q": [
+          "1/70",
+          "36/283"
+        ],
+        "mass": [
+          "1",
+          "283/1024"
+        ],
+        "rectangle": [
+          [
+            "1/2",
+            "1"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "match": true
+      }
+    ],
+    "scm_slice_match": true,
+    "scm_frozen_margins_exact": true,
+    "scm_exact_host_log": 53115613637,
+    "kit_exact_host_log": 53115604298,
+    "model_exact_host_log": 53115604287,
+    "scm_theory_all_retained": [
+      0,
+      0.18872187554086717
+    ],
+    "lm_recurrence_events": [
+      414,
+      51,
+      15
+    ],
+    "lm_modified_residue": [
+      95,
+      8,
+      5
+    ]
+  },
+  "navigation": {
+    "actual_ci_tests": 3830,
+    "previous_verified_tests": 3812,
+    "packets": 1281,
+    "json_records": 1283,
+    "blob_paths": 3852,
+    "source_run": 53115663069,
+    "final_run": 53115731954,
+    "status": "source and final exact logs success"
+  },
+  "scm": {
+    "actual_host": {
+      "focused": 1952,
+      "accepted": 64,
+      "held": 1888,
+      "source_margins": 96,
+      "aggregate_mass_slice": {
+        "rows": [
+          {
+            "pair": [
+              0,
+              15
+            ],
+            "population_weight": "1/4",
+            "aggregate_report_mass": "1",
+            "feasible_m1": [
+              "1",
+              "1"
+            ],
+            "feasible_m2": [
+              "1",
+              "1"
+            ],
+            "reported_weight": [
+              "1/4",
+              "1/4"
+            ],
+            "reported_tail": [
+              "1073/35840",
+              "1073/35840"
+            ],
+            "prior_reported_weight": [
+              "1/7",
+              "2/5"
+            ],
+            "prior_reported_tail": [
+              "1201/44800",
+              "1009/31360"
+            ],
+            "population_tail_outer_only": [
+              "1073/71680",
+              "2254/20659"
+            ],
+            "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling"
+          },
+          {
+            "pair": [
+              0,
+              15
+            ],
+            "population_weight": "1/2",
+            "aggregate_report_mass": "1",
+            "feasible_m1": [
+              "1",
+              "1"
+            ],
+            "feasible_m2": [
+              "1",
+              "1"
+            ],
+            "reported_weight": [
+              "1/2",
+              "1/2"
+            ],
+            "reported_tail": [
+              "443/17920",
+              "443/17920"
+            ],
+            "prior_reported_weight": [
+              "1/3",
+              "2/3"
+            ],
+            "prior_reported_tail": [
+              "571/26880",
+              "379/13440"
+            ],
+            "population_tail_outer_only": [
+              "443/35840",
+              "1880/20659"
+            ],
+            "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling"
+          },
+          {
+            "pair": [
+              0,
+              15
+            ],
+            "population_weight": "3/4",
+            "aggregate_report_mass": "1",
+            "feasible_m1": [
+              "1",
+              "1"
+            ],
+            "feasible_m2": [
+              "1",
+              "1"
+            ],
+            "reported_weight": [
+              "3/4",
+              "3/4"
+            ],
+            "reported_tail": [
+              "699/35840",
+              "699/35840"
+            ],
+            "prior_reported_weight": [
+              "3/5",
+              "6/7"
+            ],
+            "prior_reported_tail": [
+              "1083/62720",
+              "507/22400"
+            ],
+            "population_tail_outer_only": [
+              "699/71680",
+              "1506/20659"
+            ],
+            "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling"
+          },
+          {
+            "pair": [
+              1,
+              16
+            ],
+            "population_weight": "1/4",
+            "aggregate_report_mass": "39059/143360",
+            "feasible_m1": [
+              "73/560",
+              "219/560"
+            ],
+            "feasible_m2": [
+              "25043/107520",
+              "34387/107520"
+            ],
+            "reported_weight": [
+              "4672/39059",
+              "14016/39059"
+            ],
+            "reported_tail": [
+              "1118892/11053697",
+              "1310380/11053697"
+            ],
+            "prior_reported_weight": [
+              "9344/98489",
+              "9344/19249"
+            ],
+            "prior_reported_tail": [
+              "1772/19249",
+              "11852/98489"
+            ],
+            "population_tail_outer_only": [
+              "1073/35840",
+              "632/1955"
+            ],
+            "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling"
+          },
+          {
+            "pair": [
+              1,
+              16
+            ],
+            "population_weight": "1/2",
+            "aggregate_report_mass": "19249/71680",
+            "feasible_m1": [
+              "73/560",
+              "219/560"
+            ],
+            "feasible_m2": [
+              "5233/35840",
+              "14577/35840"
+            ],
+            "reported_weight": [
+              "4672/19249",
+              "14016/19249"
+            ],
+            "reported_tail": [
+              "405732/5447467",
+              "597220/5447467"
+            ],
+            "prior_reported_weight": [
+              "9344/39059",
+              "28032/37937"
+            ],
+            "prior_reported_tail": [
+              "2796/37937",
+              "4292/39059"
+            ],
+            "population_tail_outer_only": [
+              "443/17920",
+              "32/115"
+            ],
+            "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling"
+          },
+          {
+            "pair": [
+              1,
+              16
+            ],
+            "population_weight": "3/4",
+            "aggregate_report_mass": "37937/143360",
+            "feasible_m1": [
+              "46159/215040",
+              "65969/215040"
+            ],
+            "feasible_m2": [
+              "283/2048",
+              "849/2048"
+            ],
+            "reported_weight": [
+              "46159/75874",
+              "65969/75874"
+            ],
+            "reported_tail": [
+              "177928/2769401",
+              "230288/2769401"
+            ],
+            "prior_reported_weight": [
+              "9344/19249",
+              "84096/94001"
+            ],
+            "prior_reported_tail": [
+              "5868/94001",
+              "1772/19249"
+            ],
+            "population_tail_outer_only": [
+              "699/35840",
+              "456/1955"
+            ],
+            "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling"
+          },
+          {
+            "pair": [
+              1,
+              17
+            ],
+            "population_weight": "1/4",
+            "aggregate_report_mass": "114029/143360",
+            "feasible_m1": [
+              "6509/35840",
+              "219/560"
+            ],
+            "feasible_m2": [
+              "100013/107520",
+              "1"
+            ],
+            "reported_weight": [
+              "6509/114029",
+              "14016/114029"
+            ],
+            "reported_tail": [
+              "96598532/8299144649",
+              "1665813/113686913"
+            ],
+            "prior_reported_weight": [
+              "73/1753",
+              "9344/44239"
+            ],
+            "prior_reported_tail": [
+              "19108/1747741",
+              "827/44239"
+            ],
+            "population_tail_outer_only": [
+              "2393/140840",
+              "2429/72704"
+            ],
+            "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling"
+          },
+          {
+            "pair": [
+              1,
+              17
+            ],
+            "population_weight": "1/2",
+            "aggregate_report_mass": "44239/71680",
+            "feasible_m1": [
+              "8399/35840",
+              "219/560"
+            ],
+            "feasible_m2": [
+              "30223/35840",
+              "1"
+            ],
+            "reported_weight": [
+              "8399/44239",
+              "14016/44239"
+            ],
+            "reported_tail": [
+              "57042092/3219758659",
+              "1037703/44106283"
+            ],
+            "prior_reported_weight": [
+              "73/633",
+              "28032/62927"
+            ],
+            "prior_reported_tail": [
+              "9028/631101",
+              "1851/62927"
+            ],
+            "population_tail_outer_only": [
+              "1133/70420",
+              "1151/36352"
+            ],
+            "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling"
+          },
+          {
+            "pair": [
+              1,
+              17
+            ],
+            "population_weight": "3/4",
+            "aggregate_report_mass": "62927/143360",
+            "feasible_m1": [
+              "9029/35840",
+              "219/560"
+            ],
+            "feasible_m2": [
+              "20879/35840",
+              "1"
+            ],
+            "reported_weight": [
+              "27087/62927",
+              "42048/62927"
+            ],
+            "reported_tail": [
+              "131569836/4579889987",
+              "2484999/62738219"
+            ],
+            "prior_reported_weight": [
+              "219/779",
+              "84096/118991"
+            ],
+            "prior_reported_tail": [
+              "17004/776663",
+              "4923/118991"
+            ],
+            "population_tail_outer_only": [
+              "2139/140840",
+              "2175/72704"
+            ],
+            "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling"
+          },
+          {
+            "pair": [
+              2,
+              16
+            ],
+            "population_weight": "1/4",
+            "aggregate_report_mass": "65171/143360",
+            "feasible_m1": [
+              "41197/71680",
+              "1"
+            ],
+            "feasible_m2": [
+              "9777/35840",
+              "849/2048"
+            ],
+            "reported_weight": [
+              "41197/130342",
+              "35840/65171"
+            ],
+            "reported_tail": [
+              "302631452/5108819861",
+              "3182377/36104734"
+            ],
+            "prior_reported_weight": [
+              "35456/124601",
+              "2048/2897"
+            ],
+            "prior_reported_tail": [
+              "31964/802469",
+              "11468/124601"
+            ],
+            "population_tail_outer_only": [
+              "961/35840",
+              "30631/109480"
+            ],
+            "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling"
+          },
+          {
+            "pair": [
+              2,
+              16
+            ],
+            "population_weight": "1/2",
+            "aggregate_report_mass": "45361/71680",
+            "feasible_m1": [
+              "61007/71680",
+              "1"
+            ],
+            "feasible_m2": [
+              "9521/35840",
+              "849/2048"
+            ],
+            "reported_weight": [
+              "61007/90722",
+              "35840/45361"
+            ],
+            "reported_tail": [
+              "105086132/3555894151",
+              "1108067/25129994"
+            ],
+            "prior_reported_weight": [
+              "35456/65171",
+              "2048/2331"
+            ],
+            "prior_reported_tail": [
+              "12020/645687",
+              "3908/65171"
+            ],
+            "population_tail_outer_only": [
+              "331/17920",
+              "10471/54740"
+            ],
+            "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling"
+          },
+          {
+            "pair": [
+              2,
+              16
+            ],
+            "population_weight": "3/4",
+            "aggregate_report_mass": "116273/143360",
+            "feasible_m1": [
+              "202831/215040",
+              "1"
+            ],
+            "feasible_m2": [
+              "8753/35840",
+              "849/2048"
+            ],
+            "reported_weight": [
+              "202831/232546",
+              "107520/116273"
+            ],
+            "reported_tail": [
+              "117713076/9114756743",
+              "1249891/64415242"
+            ],
+            "prior_reported_weight": [
+              "35456/45361",
+              "6144/6427"
+            ],
+            "prior_reported_tail": [
+              "16116/1780279",
+              "1388/45361"
+            ],
+            "population_tail_outer_only": [
+              "363/35840",
+              "11253/109480"
+            ],
+            "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling"
+          },
+          {
+            "pair": [
+              2,
+              17
+            ],
+            "population_weight": "1/4",
+            "aggregate_report_mass": "140141/143360",
+            "feasible_m1": [
+              "32621/35840",
+              "1"
+            ],
+            "feasible_m2": [
+              "34767/35840",
+              "1"
+            ],
+            "reported_weight": [
+              "32621/140141",
+              "35840/140141"
+            ],
+            "reported_tail": [
+              "295754873/38702599829",
+              "300570497/38702599829"
+            ],
+            "prior_reported_weight": [
+              "277/1957",
+              "2048/5039"
+            ],
+            "prior_reported_tail": [
+              "9527/1395803",
+              "16117/1951129"
+            ],
+            "population_tail_outer_only": [
+              "1073/286720",
+              "1073/35840"
+            ],
+            "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling"
+          },
+          {
+            "pair": [
+              2,
+              17
+            ],
+            "population_weight": "1/2",
+            "aggregate_report_mass": "70351/71680",
+            "feasible_m1": [
+              "34511/35840",
+              "1"
+            ],
+            "feasible_m2": [
+              "34511/35840",
+              "1"
+            ],
+            "reported_weight": [
+              "34511/70351",
+              "35840/70351"
+            ],
+            "reported_tail": [
+              "121768403/19428765319",
+              "123756587/19428765319"
+            ],
+            "prior_reported_weight": [
+              "277/837",
+              "2048/3045"
+            ],
+            "prior_reported_tail": [
+              "4541/843465",
+              "6037/834489"
+            ],
+            "population_tail_outer_only": [
+              "443/143360",
+              "443/17920"
+            ],
+            "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling"
+          },
+          {
+            "pair": [
+              2,
+              17
+            ],
+            "population_weight": "3/4",
+            "aggregate_report_mass": "141263/143360",
+            "feasible_m1": [
+              "35141/35840",
+              "1"
+            ],
+            "feasible_m2": [
+              "33743/35840",
+              "1"
+            ],
+            "reported_weight": [
+              "105423/141263",
+              "107520/141263"
+            ],
+            "reported_tail": [
+              "191318739/39012461447",
+              "194455851/39012461447"
+            ],
+            "prior_reported_weight": [
+              "831/1391",
+              "6144/7141"
+            ],
+            "prior_reported_tail": [
+              "8637/1978057",
+              "8031/1386827"
+            ],
+            "population_tail_outer_only": [
+              "699/286720",
+              "699/35840"
+            ],
+            "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling"
+          },
+          {
+            "pair": [
+              0,
+              16
+            ],
+            "population_weight": "1/4",
+            "aggregate_report_mass": "1873/4096",
+            "feasible_m1": [
+              "1199/2048",
+              "1"
+            ],
+            "feasible_m2": [
+              "283/1024",
+              "849/2048"
+            ],
+            "reported_weight": [
+              "1199/3746",
+              "1024/1873"
+            ],
+            "reported_tail": [
+              "4292/65555",
+              "23879/262220"
+            ],
+            "prior_reported_weight": [
+              "1024/3571",
+              "2048/2897"
+            ],
+            "prior_reported_tail": [
+              "4804/101395",
+              "11852/124985"
+            ],
+            "population_tail_outer_only": [
+              "1009/35840",
+              "8275/28543"
+            ],
+            "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling"
+          },
+          {
+            "pair": [
+              0,
+              16
+            ],
+            "population_weight": "1/2",
+            "aggregate_report_mass": "1307/2048",
+            "feasible_m1": [
+              "1765/2048",
+              "1"
+            ],
+            "feasible_m2": [
+              "283/1024",
+              "849/2048"
+            ],
+            "reported_weight": [
+              "1765/2614",
+              "1024/1307"
+            ],
+            "reported_tail": [
+              "1772/45745",
+              "1865/36596"
+            ],
+            "prior_reported_weight": [
+              "1024/1873",
+              "2048/2331"
+            ],
+            "prior_reported_tail": [
+              "2284/81585",
+              "4292/65555"
+            ],
+            "population_tail_outer_only": [
+              "379/17920",
+              "6038/28543"
+            ],
+            "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling"
+          },
+          {
+            "pair": [
+              0,
+              16
+            ],
+            "population_weight": "3/4",
+            "aggregate_report_mass": "3355/4096",
+            "feasible_m1": [
+              "5861/6144",
+              "1"
+            ],
+            "feasible_m2": [
+              "283/1024",
+              "849/2048"
+            ],
+            "reported_weight": [
+              "5861/6710",
+              "3072/3355"
+            ],
+            "reported_tail": [
+              "2796/117425",
+              "13421/469700"
+            ],
+            "prior_reported_weight": [
+              "1024/1307",
+              "6144/6427"
+            ],
+            "prior_reported_tail": [
+              "4332/224945",
+              "1772/45745"
+            ],
+            "population_tail_outer_only": [
+              "507/35840",
+              "3801/28543"
+            ],
+            "scope": "exact report-mixture slice; population-tail envelope is previous outer bound, not claimed sharp under new coupling"
+          }
+        ],
+        "phone_observed": false,
+        "causality_established": false,
+        "scope": "ordinary synthetic aggregate report mass stipulated, exact affine slice; no empirical measurement"
+      },
+      "actual_sensing": false,
+      "actual_communication": false,
+      "entity_identified": false,
+      "measured_false_positive_rate": null
+    },
+    "source_run": 53115613637,
+    "raw": {
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "748a05266a1e0401823b9075eb3bf424acab8012",
+      "path": "benchmarks/results/scm-gate002-r217-next-chain-lineage.json",
+      "blob": "77f3e44e498b15297341ff5ee86a04754faa49ab"
+    },
+    "theory": {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "8b8cea246f5b67e64602c326df0851ca696f3ad3",
+      "path": "research/integration/scm/2027-01-01-r217-selection-only-information-boundary.json",
+      "blob": "6e637871c2881102464c1a271561099753ac3a85"
+    },
+    "scope": "Ordinary mathematical and synthetic only."
+  },
+  "model": {
+    "observed": {
+      "models": 364,
+      "full": 364,
+      "abbreviated": 0,
+      "code": 16,
+      "code_license_unknown": 2
+    },
+    "watch": {
+      "round": 217,
+      "catalogs": [
+        {
+          "url": "https://huggingface.co/Qwen/models",
+          "response_obtained": true
+        },
+        {
+          "url": "https://huggingface.co/deepseek-ai/models",
+          "response_obtained": true
+        },
+        {
+          "url": "https://huggingface.co/nvidia/models",
+          "response_obtained": true
+        },
+        {
+          "url": "https://huggingface.co/Wan-AI/models",
+          "response_obtained": true
+        },
+        {
+          "url": "https://huggingface.co/Alibaba-NLP/models",
+          "response_obtained": true
+        }
+      ],
+      "metadata": [
+        {
+          "requested": "Qwen/Qwen3.8-Flash-Next",
+          "id": "Qwen/Qwen3.8-Flash-Next",
+          "sha": "812d96e10a0dd82b69d749e68693698cf6c36daa",
+          "license": "other",
+          "name": "qwen-community-1.0",
+          "tag": "other",
+          "match": true,
+          "prior": "812d96e10a0dd82b69d749e68693698cf6c36daa",
+          "prior_license": "qwen-community-1.0",
+          "error": false
+        },
+        {
+          "requested": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sha": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+          "tag": "mit",
+          "match": true,
+          "prior": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+          "prior_license": "mit",
+          "error": false
+        },
+        {
+          "requested": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+          "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+          "sha": "ce8aed8438f7c3a6987c39e6fe1f75744dbc2d36",
+          "license": "other",
+          "name": "openmdw-1.1",
+          "tag": "other",
+          "match": true,
+          "prior": "ce8aed8438f7c3a6987c39e6fe1f75744dbc2d36",
+          "prior_license": "openmdw-1.1",
+          "error": false
+        },
+        {
+          "requested": "Wan-AI/Wan2.2-TI2V-5B",
+          "id": "Wan-AI/Wan2.2-TI2V-5B",
+          "sha": "921dbaf3f1674a56f47e83fb80a34bac8a8f203e",
+          "license": "apache-2.0",
+          "tag": "apache-2.0",
+          "match": true,
+          "prior": "921dbaf3f1674a56f47e83fb80a34bac8a8f203e",
+          "prior_license": "apache-2.0",
+          "error": false
+        },
+        {
+          "requested": "Alibaba-NLP/gte-large-en-v1.5",
+          "match": false,
+          "error": true
+        }
+      ],
+      "registry_blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
+      "model_refs": 364,
+      "scope": "reference metadata only; no weights, inference, deployment or rights enlargement; uncertain changes held"
+    },
+    "actual_native_devices": 0,
+    "authorization": false
+  },
+  "dataset": {
+    "records": 74,
+    "unique": 74,
+    "release_blobs_exact": true,
+    "releases": 25,
+    "raw_publication": false,
+    "complete_account_export": false,
+    "screened": 74
+  },
+  "owner_site_designation": {
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "site_name_th": "สวนสาระธรรมวาสนาบารมี",
+    "scope": "owner-designated first terrestrial site, public POI only",
+    "land_rights": null,
+    "build_permission": null,
+    "peace_efficacy": null
+  },
+  "review": [
+    {
+      "id": "CORE:Quantum-Gravity-Research",
+      "unmerged": true,
+      "sha": "90c8630ddca1a06363e2c7057294f6faf66e0031"
+    },
+    {
+      "id": "CORE:Contactless-Propulsion-Research",
+      "unmerged": true,
+      "sha": "3bf55c129903c5f6425fb2016e91c75383fb6792"
+    },
+    {
+      "id": "CORE:AI-Social-Universe",
+      "unmerged": true,
+      "sha": "73fd5498a9082a194892f88242ae178f4ddc613b"
+    },
+    {
+      "id": "CORE:Ketskaew-Chulamani-Research",
+      "unmerged": true,
+      "sha": "3e72195bf77dc12b0b3857388eaf89747c831b51"
+    }
+  ],
+  "publication": {
+    "policy": {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "05f1e7542386bc2f7ced0011eb837b0d730a1d28",
+      "path": "research/integration/GITHUB_FIRST_RESEARCH_PUBLICATION_2027-01-01.md",
+      "blob": "2ad8707a0b72a89c874f67e221a03200bb3ae9ad"
+    },
+    "examples": [
+      {
+        "lane": "SCM",
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "commit": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+        "path": "research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md",
+        "blob": "7679c183f1d0e0b64f5328287359b9cc7fa08f36",
+        "link": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/fc8ffa34342879c87d2c394c9f5028f03919e7d6/research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md"
+      },
+      {
+        "lane": "AWG",
+        "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+        "commit": "3013cc971eceff6867ee3bdeda3b4fb24ff475d7",
+        "path": "docs/aw_g03ji_rao_rice_matched_water_productivity.json",
+        "blob": "93a0c6acb7f83ccc0b511e874e545a7c33123354",
+        "link": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/3013cc971eceff6867ee3bdeda3b4fb24ff475d7/docs/aw_g03ji_rao_rice_matched_water_productivity.json"
+      },
+      {
+        "lane": "AIR",
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "commit": "8bf2436fc2dc8c46746881b7e06311bf7b01eaed",
+        "path": "research/external-sources/2027-01-01-air-nitrogen.md",
+        "blob": "76ccc2575543434ae403a852f8566b3c5844d020",
+        "link": "https://github.com/KitvisetLabs/Pangola-Grass/blob/8bf2436fc2dc8c46746881b7e06311bf7b01eaed/research/external-sources/2027-01-01-air-nitrogen.md"
+      },
+      {
+        "lane": "FUEL",
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "commit": "c4ca0cda06a864b04d0c8051fb326be182942fb8",
+        "path": "research/external-sources/2027-01-01-biomass-fuels.md",
+        "blob": "50d3cef4ba9add5ecd6a5ab9ddb85bdbb4b1f469",
+        "link": "https://github.com/KitvisetLabs/Pangola-Grass/blob/c4ca0cda06a864b04d0c8051fb326be182942fb8/research/external-sources/2027-01-01-biomass-fuels.md"
+      },
+      {
+        "lane": "FOOD",
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "commit": "7490935b601781965bc1e6713c07c1cdabd76237",
+        "path": "research/operations/PG_R204_FOOD_KEBS_PRODUCT_SITE_GATE_2027-01-01.md",
+        "blob": "107f9616d6b04d2290902c92615315ce26e8aabc",
+        "link": "https://github.com/KitvisetLabs/Pangola-Grass/blob/7490935b601781965bc1e6713c07c1cdabd76237/research/operations/PG_R204_FOOD_KEBS_PRODUCT_SITE_GATE_2027-01-01.md"
+      }
+    ],
+    "all_16_internal_required": true,
+    "external_credit_required": true,
+    "queue_repair": {
+      "scheduled_captions_checked": 16,
+      "exact_internal_after_repair": 16,
+      "posts_created": 0,
+      "schedule_changed": false,
+      "already_sent_scm_not_duplicated": true,
+      "scope": "Scheduled posts readback only; sent delivery not asserted."
+    },
+    "queue_repair_followup": {
+      "first_sent_pair_verified": 2,
+      "exact_internal_link": 2,
+      "scope": "Pangola pair first scheduled after repair sent with exact internal artifact; no duplicate."
+    }
+  },
+  "prior_ci": {
+    "central": 53114926673,
+    "handoff": 53114966361,
+    "lkl": 53114587182,
+    "success": true
+  },
+  "ci_summary": "R216 all scoped, central and handoff passed. R217 scoped UQ/Kit/model, PG, Love, QGR/CP, AISU/KC, LMH, AW3830 tests passed; LKL and SCM theory pending at snapshot; broad UQ pending."
+}
