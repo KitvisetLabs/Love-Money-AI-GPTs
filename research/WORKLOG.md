@@ -1,4 +1,7 @@
 
+## SCM R213 | 2027-01-01
+Equal square sum / distinct ordered symbols: abstract mutual information 0 vs 1 bit, semantics and actual source unknown. Research-owner: Kanutsanan Pongpanna.
+
 ## R290 | 2027-01-01
 New e-LAAS migration provenance, 17-day planned window, distinct closure and indexed correction; no matched agency panel. Research-owner: Kanutsanan Pongpanna.
 undefined
