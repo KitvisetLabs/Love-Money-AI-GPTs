@@ -60,3 +60,5 @@ undefined
 - R254 all16,46 exact current/prior primary pins plus2 weighted SCM partitions; 8820 profiles/12730 crossings; AW4496 tests; Buu pF/pressure discrepancy held; R253 corrected CI pass.
 
 - R255 LM strict conditional normalization shift order; SCM 30 exact symmetric visibility comparisons, no actual cash or sensing.
+
+- R255 all16,46 exact current/prior primary pins plus2 band partitions; SCM2940 continuous segments/8820 prior comparisons; AW1509 indexed, model CI pending snapshot.

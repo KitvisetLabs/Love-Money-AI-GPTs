@@ -652,3 +652,5 @@ jobs:
       - run: python research/verify_lm_hist_rel_r332.py
 
       - run: python research/integration/scm/verify_r255_symmetric_visibility_spread.py
+
+      - run: python research/integration/verify_cross_project_integration_r255.py
