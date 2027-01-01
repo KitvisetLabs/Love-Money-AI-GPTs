@@ -459,3 +459,7 @@ jobs:
       - run: python research/integration/scm/verify_r223_minimum_missing_cell_sign_audit.py
 
       - run: python research/integration/verify_cross_project_integration_r223.py
+
+      - run: python research/verify_lm_hist_rel_r301.py
+
+      - run: python research/integration/scm/verify_r224_table_versus_assignment_weighting.py

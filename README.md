@@ -1,3 +1,6 @@
+- **LM CORE R301:** [สามจังหวัดและตัวหารรายได้](research/LM-HIST-REL-R301.md) · [machine](research/datasets/LM-HIST-REL-R301.json).
+- **SCM R224:** [น้ำหนักตารางเทียบ assignment](research/integration/scm/2027-01-01-r224-table-versus-assignment-weighting.md) · [machine](research/integration/scm/2027-01-01-r224-table-versus-assignment-weighting.json).
+
 - **R223:** [16 สายและการประสานตารางรายได้](research/integration/CROSS_PROJECT_INTEGRATION_R223.md) · [caption gate](research/integration/PUBLICATION_CAPTION_GATE_R222.md).
 
 - **LM CORE R300:** [ยอดรายได้ห้าประเภท×สามแหล่ง](research/LM-HIST-REL-R300.md) · [machine](research/datasets/LM-HIST-REL-R300.json).

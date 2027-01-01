@@ -1,0 +1,200 @@
+{
+  "packet": "LM-HIST-REL-R301",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "DLA FY2568 geography revenue denominators; three province rows vs table national",
+  "input": "6f593434a4f9d81742748eafd82578ad47a393ed",
+  "access_date": "2027-01-01",
+  "sources": [
+    {
+      "creator": "Department of Local Administration, Thailand",
+      "title": "ข้อมูลรายได้ขององค์กรปกครองส่วนท้องถิ่น ประจำปีงบประมาณ พ.ศ. 2568",
+      "url": "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=38",
+      "locator": "PDF p38 printed33 rows 29/44, p39 printed34 row49 and total; visual verified R223 on identical bytes.",
+      "sha256": "eaec11b535af8632c81b01e14be46379fdf2c8e7b15ef87c4b01f6d04125c408",
+      "bytes": 7335306,
+      "pages": 228,
+      "rights": "public factual numeric transcription and original analysis only; exact license version unknown; no PDF redistributed",
+      "paired_pages": [
+        "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=39"
+      ]
+    },
+    {
+      "creator": "DLA",
+      "url": "https://opendata.dla.go.th/en/dataset/localincome/resource/23cecb0f-5bad-44a6-be48-656c58cd915c",
+      "locator": "catalog Open Data Common displayed; resource range FY2563–68",
+      "rights": "citation only"
+    }
+  ],
+  "year": 2568,
+  "population_reference": "2024-09-30 (30 Sep 2567 in report)",
+  "units": {
+    "revenue": "0.01 million THB displayed, not unrounded",
+    "area": "0.01 km2",
+    "population": "people in report",
+    "n": "organizations in report"
+  },
+  "categories": [
+    "own revenue",
+    "state allocation",
+    "subsidies",
+    "printed total"
+  ],
+  "province_rows": [
+    {
+      "name": "Buriram",
+      "id": 29,
+      "n": 206,
+      "area": 1037798,
+      "pop": 1565285,
+      "rev": [
+        50195,
+        609659,
+        758831,
+        1418685
+      ]
+    },
+    {
+      "name": "Maha Sarakham",
+      "id": 44,
+      "n": 143,
+      "area": 544629,
+      "pop": 930101,
+      "rev": [
+        34908,
+        392705,
+        535094,
+        962707
+      ]
+    },
+    {
+      "name": "Roi Et",
+      "id": 49,
+      "n": 203,
+      "area": 779316,
+      "pop": 1274156,
+      "rev": [
+        49630,
+        538991,
+        791893,
+        1380514
+      ]
+    }
+  ],
+  "three_province_sum": {
+    "n": 552,
+    "area": 2361743,
+    "pop": 3769542,
+    "rev": [
+      134733,
+      1541355,
+      2085818,
+      3761906
+    ]
+  },
+  "national_reported": {
+    "n": 7842,
+    "area": 50930143,
+    "pop": 65621725,
+    "rev": [
+      8631472,
+      37169879,
+      34615930,
+      80417280
+    ]
+  },
+  "derived_metrics": [
+    {
+      "per_capita_THB": 9063.429344,
+      "per_org_m": 68.868204,
+      "own_pct": 3.538136,
+      "subsidy_pct": 53.488336,
+      "residual": 0
+    },
+    {
+      "per_capita_THB": 10350.564079,
+      "per_org_m": 67.322168,
+      "own_pct": 3.626025,
+      "subsidy_pct": 55.582228,
+      "residual": 0
+    },
+    {
+      "per_capita_THB": 10834.732953,
+      "per_org_m": 68.005616,
+      "own_pct": 3.595038,
+      "subsidy_pct": 57.362185,
+      "residual": 0
+    },
+    {
+      "per_capita_THB": 9979.742897,
+      "per_org_m": 68.150471,
+      "own_pct": 3.581509,
+      "subsidy_pct": 55.445777,
+      "residual": 0
+    },
+    {
+      "per_capita_THB": 12254.673281,
+      "per_org_m": 102.546901,
+      "own_pct": 10.733355,
+      "subsidy_pct": 43.045388,
+      "residual": 1
+    }
+  ],
+  "limits": {
+    "actual_cash_receipt_person": null,
+    "household_distribution": null,
+    "causal_policy_effect": null,
+    "geographic_overlap_pattaya_chonburi": null,
+    "current_population": null,
+    "actual_unrounded_value": null
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_SOURCE_TABLE_AND_COMPOSITION",
+      "next": "R302 compare geographic rows with distinct organization scope or local district only if source supports",
+      "next_action": "R302 compare geographic rows with distinct organization scope or local district only if source supports"
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_SOURCE_TABLE_AND_COMPOSITION",
+      "next": "R302 compare geographic rows with distinct organization scope or local district only if source supports",
+      "next_action": "R302 compare geographic rows with distinct organization scope or local district only if source supports"
+    },
+    {
+      "id": "LM-SOC",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R302 compare geographic rows with distinct organization scope or local district only if source supports",
+      "next_action": "R302 compare geographic rows with distinct organization scope or local district only if source supports"
+    },
+    {
+      "id": "LM-REL",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R302 compare geographic rows with distinct organization scope or local district only if source supports",
+      "next_action": "R302 compare geographic rows with distinct organization scope or local district only if source supports"
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_SOURCE_TABLE_AND_COMPOSITION",
+      "next": "R302 compare geographic rows with distinct organization scope or local district only if source supports",
+      "next_action": "R302 compare geographic rows with distinct organization scope or local district only if source supports"
+    },
+    {
+      "id": "LM-AI",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R302 compare geographic rows with distinct organization scope or local district only if source supports",
+      "next_action": "R302 compare geographic rows with distinct organization scope or local district only if source supports"
+    },
+    {
+      "id": "LM-ATH",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R302 compare geographic rows with distinct organization scope or local district only if source supports",
+      "next_action": "R302 compare geographic rows with distinct organization scope or local district only if source supports"
+    },
+    {
+      "id": "LM-FUT",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R302 compare geographic rows with distinct organization scope or local district only if source supports",
+      "next_action": "R302 compare geographic rows with distinct organization scope or local district only if source supports"
+    }
+  ]
+}

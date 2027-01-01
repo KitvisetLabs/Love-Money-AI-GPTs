@@ -1,4 +1,7 @@
 
+## R301 / SCM R224 | 2027-01-01
+Independent DLA geographic denominator and B-SCM hypothetical assignment weights. Research-owner: Kanutsanan Pongpanna.
+
 ## R223 | 2027-01-01
 A11/B5 independent46/46, exact 4D SCM and finite audit, full DLA cross-tab, corrected LKL closure. Research-owner: Kanutsanan Pongpanna.
 
