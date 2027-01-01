@@ -506,3 +506,5 @@ jobs:
       - run: python research/verify_lm_hist_rel_r308.py
 
       - run: python research/integration/scm/verify_r231_coverage_threshold_grid.py
+
+      - run: python research/integration/verify_cross_project_integration_r231.py

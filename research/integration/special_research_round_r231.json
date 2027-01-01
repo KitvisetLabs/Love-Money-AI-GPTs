@@ -1,0 +1,135 @@
+{
+  "round": "R231",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R231:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+          "path": "research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md",
+          "blob": "7679c183f1d0e0b64f5328287359b9cc7fa08f36"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "48c64fbbf77efd1ca4d2a0eacde4f5a770baf08c",
+          "path": "research_tracks/QGR-008_G_PHASE141_SCM2_TOY_CONTEXT_DESCRIPTOR_2026-12-31.md",
+          "blob": "8ea7aba40df0159b48ddc89aa4345e874b5cd92f"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "ec1c6275594c6678a01899b2acec854e05a61eb7",
+          "path": "benchmarks/results/scm-gate002-r231-next-scope-chain.json",
+          "blob": "1b457938c0cde518d9f79017562bd9679d7a21ac"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "ec1c6275594c6678a01899b2acec854e05a61eb7",
+          "path": "docs/SCM_GATE002_R231_NEXT_SCOPE_CHAIN.md",
+          "blob": "7c9c6ca5f64631c9e1d6720b16ff5e394cbb91c8"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+          "path": "research/integration/SCM_EVERY_CYCLE_2026-12-31.md",
+          "blob": "611fe49bcc23b0327723d969721294dd8a0dc810"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "03a25ecb608d396d910522a3d9025ddc0b084fa2",
+          "path": "research/integration/scm/2027-01-01-r231-coverage-threshold-grid.md",
+          "blob": "06b2e4d1b94833a332cc5642f39ac6e08d85b1a4"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "03a25ecb608d396d910522a3d9025ddc0b084fa2",
+          "path": "research/integration/scm/2027-01-01-r231-coverage-threshold-grid.json",
+          "blob": "dff9020405671533867937135d80e5109337a036"
+        }
+      ],
+      "delta": "SCM2848/64 accepted/2784 held/96 frozen; 192 corridor cases ε1/20,1/10;148 expansions of coupled path,148 contractions of independent rectangle,2184 quadratic pieces/26 stationary candidates. Root coverage grid 75/80/90/95. QGR B descriptor2/7 no getter invocation. No actual sensing.",
+      "next": "SCM2912 threshold corridor width to recover rectangle extrema, root joint all-row and coverage thresholds.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R231:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "cc70af3daee4bdf360693582c02279f2ca3386ca",
+          "path": "docs/aw_g03lk_ku_rice_catch_can_scope.json",
+          "blob": "943a8514548093f0ddd4f2578b6fcd0d909ef9de"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "cc70af3daee4bdf360693582c02279f2ca3386ca",
+          "path": "docs/aw_g03ll_jones_pangola_flood_irrigation_yield_scope.json",
+          "blob": "6a1b368338d60dd946734c60c3702b9e30800044"
+        }
+      ],
+      "delta": "KU rice catch-can10cm diameter, synthetic10mL=1.273mm→2037L/rai uniform not actual. Jones Pangola flood study12×17×10 quadrat events2040,1020m²-events; DM6300/754 ratio8.355 varied stocking/N, not measured water response.",
+      "next": "Two fresh separate crop sources.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R231:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "76e8cc452e47e6a89272251649c5815c90d9b062",
+          "path": "research/operations/PG_R231_AIR_N_RESIDUAL_SOURCE_CONTROL_2027-01-01.md",
+          "blob": "bd203472086562b8df6fe49db004820ee8340061"
+        }
+      ],
+      "delta": "Wang Oct22 2026 residual labeled fertilizer uptake +31.5% index131.5, not atmospheric N; negative source control.",
+      "next": "Next primary paired soil/plant biological N attribution.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R231:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "76e8cc452e47e6a89272251649c5815c90d9b062",
+          "path": "research/operations/PG_R231_FUEL_PADDY_IMPACT_UNIT_SCOPE_2027-01-01.md",
+          "blob": "abeaa9df6c9afe853630af316f0ec62c66ebf872"
+        }
+      ],
+      "delta": "Yodkhum2018 Chiang Mai per tonne paddy640kgCO2e/1800MJ/0.42kgPM10eq, agricultural input energy not fuel product. No finished fuel.",
+      "next": "Safe lifecycle normalized comparative boundaries.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R231:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "76e8cc452e47e6a89272251649c5815c90d9b062",
+          "path": "research/operations/PG_R231_FOOD_CHLOROPLAST_STARCH_IDENTITY_2027-01-01.md",
+          "blob": "06085478db4a53b7a74dc3361a8339c11e1d2f4f"
+        }
+      ],
+      "delta": "Garrard/West1972 direct Pangola Digitaria decumbens leaf/chloroplast starch localized immobilization, sugar/sucrose/starch distinct; no quantitative mass or food safety.",
+      "next": "Next exact Pangola starch source/table/part, no food clearance or recipe.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    }
+  ]
+}
