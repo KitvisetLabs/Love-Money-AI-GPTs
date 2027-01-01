@@ -476,3 +476,5 @@ jobs:
         run: |
           python research/verify_lm_hist_rel_r303.py
           python research/integration/scm/verify_r226_sign_audit_joint.py
+
+      - run: python research/integration/verify_cross_project_integration_r226.py
