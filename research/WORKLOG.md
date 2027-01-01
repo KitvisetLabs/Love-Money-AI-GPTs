@@ -36,3 +36,5 @@ undefined
 - R248 all16,46 exact current/prior pins; SCM2940 ratio regret rows and10488 checks; AW4388 tests. No actual sensing or cash.
 
 - R249 LM raw vs normalized two sign reversals, same rank; SCM exact dual plateau onset; no actual cash or sensing.
+
+- R249 all16,46 exact current/prior pins; SCM2940 zero-regret radii; AW4406 tests. No actual sensing/cash.
