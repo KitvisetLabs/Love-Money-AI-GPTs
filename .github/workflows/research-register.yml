@@ -429,3 +429,5 @@ jobs:
       - run: python research/integration/scm/verify_r218_selection_direction_boundary.py
 
       - run: python research/integration/verify_cross_project_integration_r218.py
+
+      - run: python research/verify_lm_hist_rel_r296.py

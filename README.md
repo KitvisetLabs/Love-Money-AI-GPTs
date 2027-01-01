@@ -1,3 +1,5 @@
+- **LM CORE R296:** [นิยามและรุ่นข้อมูล FPO/DLA](research/LM-HIST-REL-R296.md) · [machine packet](research/datasets/LM-HIST-REL-R296.json).
+
 - **R218:** [16 สายวิจัยและทิศทางอคติ SCM](research/integration/CROSS_PROJECT_INTEGRATION_R218.md) · [GitHub-first](research/integration/GITHUB_FIRST_RESEARCH_PUBLICATION_2027-01-01.md).
 
 - **SCM R218:** [อคติการคัดเลือกคนละทิศ](research/integration/scm/2027-01-01-r218-selection-direction-boundary.md) · [machine packet](research/integration/scm/2027-01-01-r218-selection-direction-boundary.json)

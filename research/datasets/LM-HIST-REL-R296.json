@@ -1,0 +1,169 @@
+{
+  "packet": "LM-HIST-REL-R296",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "CORE fiscal data source metadata and publication version boundary",
+  "input": "b6b2f65d5b0649be988357c9c4967cb853a1e164",
+  "access_date": "2027-01-01",
+  "sources": [
+    {
+      "creator": "Fiscal Policy Office",
+      "url": "https://www.fpo.go.th/main/getattachment/45f3640d-2bd4-41b1-b74b-72e0fcbdf0c9/4928.aspx#page=1",
+      "locator": "FIT_D118 official metadata, p1 direct text",
+      "rights": "facts and original analysis only",
+      "source_bytes_verified": false
+    },
+    {
+      "creator": "DGA public catalog",
+      "url": "https://data.go.th/organization/dla?groups=government",
+      "locator": "directory titles FY60–68, update 21 Oct/20 July 2026",
+      "rights": "citation only"
+    },
+    {
+      "creator": "DGA historic income record",
+      "url": "https://data.go.th/dataset/256511",
+      "locator": "dataset e865f164-6484-47e2-a3b4-62d17eb6f8e3, FY65, metadata 9 Jan 2024, license unspecified",
+      "rights": "citation only"
+    },
+    {
+      "creator": "DGA historic own-income analysis record",
+      "url": "https://data.go.th/dataset/2560-2565",
+      "locator": "dataset8e40398b-e381-46d1-9d00-1a67acbaf955, FY60–65, metadata 9 Jan 2024, no listed license",
+      "rights": "citation only"
+    },
+    {
+      "creator": "DLA direct income catalog",
+      "url": "https://opendata.dla.go.th/en/dataset/localincome",
+      "locator": "direct catalog FY60–68, 8 XLS annual resources FY60–67 +1 PDF FY68; source survey; Open Data Common displayed; updated21 Oct2026",
+      "rights": "citation only; exact license version not established"
+    },
+    {
+      "creator": "DLA direct own-income catalog",
+      "url": "https://opendata.dla.go.th/en/dataset/revenue",
+      "locator": "direct catalog FY60–68, two XLSX windows60–65 and61–66, PDF63–68; Open Data Common displayed",
+      "rights": "citation only"
+    },
+    {
+      "creator": "DLA FY68 income PDF resource metadata",
+      "url": "https://opendata.dla.go.th/en/dataset/localincome/resource/23cecb0f-5bad-44a6-be48-656c58cd915c",
+      "locator": "Open Data Common, metadata years63–68, dates2026-06-01,2026-07-01 release calendar,2026-08-13 created/updated; no monetary unit specified",
+      "rights": "citation only; PDF bytes blocked"
+    }
+  ],
+  "metadata": {
+    "fpo_id": "FIT_D118",
+    "frequency": "annual",
+    "release_calendar": "last business day of following quarter",
+    "revision": "with source revision and current publication",
+    "concepts": [
+      "net claims on banking system change proxy",
+      "income-expense net balance"
+    ],
+    "old_dga_income_years": [
+      2565,
+      2565
+    ],
+    "old_dga_own_income_years": [
+      2560,
+      2565
+    ],
+    "current_dla_income_years": [
+      2560,
+      2568
+    ],
+    "income_annual_spreadsheet_count": 8,
+    "income_pdf_title_year": 2568,
+    "income_pdf_declared_years": [
+      2563,
+      2568
+    ],
+    "direct_own_income_windows": [
+      [
+        2560,
+        2565
+      ],
+      [
+        2561,
+        2566
+      ],
+      [
+        2563,
+        2568
+      ]
+    ],
+    "pdf_dates": [
+      "2026-06-01",
+      "2026-07-01",
+      "2026-08-13"
+    ],
+    "catalog_updated": "2026-10-21",
+    "pdf_download": "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf",
+    "own_pdf_download": "https://opendata.dla.go.th/dataset/a206b3c4-e669-47eb-93a4-7b869855c970/resource/554f2fab-3091-45a3-a596-35dd5a502919/download/untitled.pdf"
+  },
+  "derived": {
+    "catalog_span_inclusive": 9,
+    "pdf_declared_span_inclusive": 6,
+    "old_own_span_inclusive": 6,
+    "date_gaps_calendar": [
+      30,
+      43,
+      69
+    ]
+  },
+  "limits": {
+    "actual_pdf_rows": null,
+    "actual_monetary_unit": null,
+    "actual_source_cohort_match": null,
+    "actual_cash_reconciliation": null,
+    "actual_revision_reason": null
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "R297 recover direct FY68 PDFs and verify table units and matched coverage",
+      "next": "R297 recover direct FY68 PDFs and verify table units and matched coverage"
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "R297 recover direct FY68 PDFs and verify table units and matched coverage",
+      "next": "R297 recover direct FY68 PDFs and verify table units and matched coverage"
+    },
+    {
+      "id": "LM-SOC",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next_action": "R297 recover direct FY68 PDFs and verify table units and matched coverage",
+      "next": "R297 recover direct FY68 PDFs and verify table units and matched coverage"
+    },
+    {
+      "id": "LM-REL",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next_action": "R297 recover direct FY68 PDFs and verify table units and matched coverage",
+      "next": "R297 recover direct FY68 PDFs and verify table units and matched coverage"
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "R297 recover direct FY68 PDFs and verify table units and matched coverage",
+      "next": "R297 recover direct FY68 PDFs and verify table units and matched coverage"
+    },
+    {
+      "id": "LM-AI",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next_action": "R297 recover direct FY68 PDFs and verify table units and matched coverage",
+      "next": "R297 recover direct FY68 PDFs and verify table units and matched coverage"
+    },
+    {
+      "id": "LM-ATH",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next_action": "R297 recover direct FY68 PDFs and verify table units and matched coverage",
+      "next": "R297 recover direct FY68 PDFs and verify table units and matched coverage"
+    },
+    {
+      "id": "LM-FUT",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next_action": "R297 recover direct FY68 PDFs and verify table units and matched coverage",
+      "next": "R297 recover direct FY68 PDFs and verify table units and matched coverage"
+    }
+  ]
+}

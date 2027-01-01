@@ -1,4 +1,7 @@
 
+## R296 | 2027-01-01
+FPO FIT_D118 definition, old DGA vs direct DLA metadata, PDF resource scope held. Research-owner: Kanutsanan Pongpanna.
+
 ## R218 | 2027-01-01
 Independent A11/B5, 46/46 exact pins, mass-strip and opposite selection direction, LKL original failure retained and correction pending. Research-owner: Kanutsanan Pongpanna.
 
