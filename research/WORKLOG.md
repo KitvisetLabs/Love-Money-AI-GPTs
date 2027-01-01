@@ -150,3 +150,5 @@ undefined
 - R277 exact descriptive squared difference/product identity and stipulated SCM effective fraction recovery; no actual money/sensing.
 
 - R277 all16,46 exact current/prior; SCM exact min3 weights; AW1641 indexed, actual hosted test log pending; native Pangola NSC not starch.
+
+- R278 exact descriptive gap product deficit and stipulated SCM recovered deficit fraction; no actual money/sensing.

@@ -1153,3 +1153,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - R277: [LM squared gap difference and product](research/LM-HIST-REL-R354.md) · [SCM recovered effective fraction](research/integration/scm/2027-01-01-r277-visibility-hinge-recovered-effective-fraction.md).
 
 - [R277 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R277.md) · [A11](research/integration/core_research_round_r277.json) · [B5](research/integration/special_research_round_r277.json).
+
+- R278: [LM exact gap product deficit](research/LM-HIST-REL-R355.md) · [SCM recovered deficit fraction](research/integration/scm/2027-01-01-r278-visibility-hinge-recovered-deficit-fraction.md).
