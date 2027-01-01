@@ -1,0 +1,80 @@
+{
+  "packet": "LM-HIST-REL-R336",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "Conditional attenuation and separate amplification factors",
+  "sources": [
+    {
+      "creator": "Department of Local Administration, Thailand",
+      "title": "ข้อมูลรายได้ขององค์กรปกครองส่วนท้องถิ่น ประจำปีงบประมาณ พ.ศ. 2568",
+      "url": "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=114",
+      "locator": "PDF p114 printed109 municipality row24 and p116 printed111 SAO rows110–114; exact source bytes visually inspected R224; six district-label matches across Buriram listing.",
+      "sha256": "eaec11b535af8632c81b01e14be46379fdf2c8e7b15ef87c4b01f6d04125c408",
+      "bytes": 7335306,
+      "pages": 228,
+      "rights": "public factual numeric transcription and original analysis only; exact license version unknown; no PDF redistributed",
+      "paired_pages": [
+        "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=116"
+      ]
+    },
+    {
+      "creator": "DLA",
+      "url": "https://opendata.dla.go.th/en/dataset/localincome/resource/23cecb0f-5bad-44a6-be48-656c58cd915c",
+      "locator": "catalog Open Data Common displayed; resource range FY2563–68",
+      "rights": "citation only"
+    }
+  ],
+  "input_pins": [
+    {
+      "commit": "1fce5649a470b91262d50a9fd7fa1f1ac63e0616",
+      "path": "research/datasets/LM-HIST-REL-R335.json"
+    }
+  ],
+  "component_order": [
+    "own",
+    "allocated",
+    "subsidy",
+    "total"
+  ],
+  "attenuated": [
+    {
+      "component": 1,
+      "bounds": [
+        "26509243418741279/27305237472731525",
+        "2947157571072931/3034651323590425"
+      ]
+    },
+    {
+      "component": 2,
+      "bounds": [
+        "758557229285421/812612388720985",
+        "56965248522628299/60983835894727295"
+      ]
+    },
+    {
+      "component": 3,
+      "bounds": [
+        "352206403956714497907439710052186/374057009414079005955533651680293",
+        "156886216304521203669031645416228558/166568666681321113183109238070297925"
+      ]
+    }
+  ],
+  "amplification_own": [
+    "5350188320736664723/15259910200859461500",
+    "2207113793673696508212723685259833457501913253138217908039/6096307186645817143064577872004199210077399187429310341600"
+  ],
+  "attenuation_rank": [
+    2,
+    3,
+    1
+  ],
+  "scope": "Attenuation 1−|normalized/raw| for three factors below unity, own amplification |normalized/raw|−1. Strict attenuation order subsidy < total < allocated; own different quantity, no comparison as attenuation. Conditional marginal intervals, not actual unrounded money or simultaneous sharp endpoints.",
+  "limits": {
+    "person_receipt": null,
+    "site_funding": null,
+    "actual_unrounded": null,
+    "causal_policy_effect": null,
+    "entitlement": null,
+    "total_district_economic_budget": null
+  },
+  "next": "Compare attenuation conservative pairwise gaps and total conditional variation, preserve separate own amplification."
+}

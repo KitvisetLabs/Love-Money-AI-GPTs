@@ -74,3 +74,5 @@ undefined
 - R258 exact magnitude rank; SCM arbitrary fixed mean visibility hinge, 18 checks, no actual cash/sensing.
 
 - R258 all16,46 exact current/prior plus2 band partitions; SCM8820 denominator profiles70560 modular checks; AW4568 actual CI tests passed.
+
+- R259 exact attenuation and separate own amplification; SCM mean reachability, no actual cash/sensing.
