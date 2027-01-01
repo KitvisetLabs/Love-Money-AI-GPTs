@@ -126,3 +126,5 @@ undefined
 - R271 exact descriptive width-share asymmetry and stipulated SCM effective variance fraction; no actual money/sensing.
 
 - R271 all16,46 exact current/prior; SCM359 scalarization bounds344 supported15 unsupported1 tie; AW1605 indexed, model CI pending snapshot.
+
+- R272 exact descriptive adjacent gap shares and stipulated SCM normalized concentration reciprocal; no actual money/sensing.
