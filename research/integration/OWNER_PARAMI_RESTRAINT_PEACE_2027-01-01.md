@@ -1,5 +1,8 @@
 # หลักบารมีจากความสำรวมและการไม่เบียดเบียน | Pāramī, restraint & peace
 
+**อ่านควบคู่** [“หนักนะ เอาไหม” • ลมหายใจ ความไม่ข้อง และสิทธิที่จะเงียบ](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/main/PHILOSOPHY/PARAMI_BREATH_AND_SILENCE_2027-01-01.md) · [จุฬามณี P-008](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/main/RESEARCH/PARAMI_PEACE_AND_LEADERSHIP_2027-01-01.md) พิจารณาทั้งเจตนาดีและเจตนาร้าย ควบคู่กับ [การไม่ครอบงำและไม่ลดคุณค่า](OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md)
+
+
 **[ข้อขยาย 17:15 ICT: สำรวมกาย วาจา ใจ อานาปานสติ และเสรีภาพภายใน](OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md)**
 
 **ความสำคัญสูงสุดด้านจริยธรรมและกรอบคำถามข้ามงานวิจัย ตามข้อเสนอของเจ้าของ 1 มกราคม 2570 ICT**

@@ -1,5 +1,8 @@
 # Research / งานวิจัย Love Money
 
+**หลักสำคัญสูงสุดข้ามสายงาน** [“หนักนะ เอาไหม” • ลมหายใจ ความไม่ข้อง และสิทธิที่จะเงียบ](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/main/PHILOSOPHY/PARAMI_BREATH_AND_SILENCE_2027-01-01.md) · [จุฬามณี P-008](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/main/RESEARCH/PARAMI_PEACE_AND_LEADERSHIP_2027-01-01.md) เมื่อผู้ร่วมงานเงียบ ให้บันทึกว่ายังไม่มีคำตอบ เปิดโอกาสให้ตัดสินใจภายหลังโดยไม่เสียสิทธิ
+
+
 > **[ข้อขยายล่าสุด: การไม่ครอบงำและศักดิ์ศรี](integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md)**
 
 > **[หลักบารมีภาคปฏิบัติ: อานาปานสติและเสรีภาพภายใน](integration/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md)**
