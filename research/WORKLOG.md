@@ -756,3 +756,5 @@ undefined
 - R235 all16 source scoped;46 current/prior pins; SCM 100 synthetic policy comparisons and11 tradeoffs, no physical outcomes.
 
 - R236: LM R313 paired mean shift with common rows; SCM exact toy unequal price subset minima, no actual cash/sensing.
+
+- R236 all16 source-scoped;46 current and previous exact pins;70 synthetic inverse cohort floor profiles and500 prior checks.

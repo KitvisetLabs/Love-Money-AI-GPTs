@@ -987,3 +987,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - [R235 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R235.md) · [A11](research/integration/core_research_round_r235.json) · [B5](research/integration/special_research_round_r235.json).
 
 - R236: [LM paired mean shift](research/LM-HIST-REL-R313.md) · [SCM unequal pooled cost](research/integration/scm/2027-01-01-r236-unequal-pooled-cost.md).
+
+- [R236 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R236.md) · [A11](research/integration/core_research_round_r236.json) · [B5](research/integration/special_research_round_r236.json).
