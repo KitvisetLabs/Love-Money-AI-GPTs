@@ -550,3 +550,7 @@ jobs:
       - run: python research/integration/scm/verify_r238_price_order_regions.py
 
       - run: python research/integration/verify_cross_project_integration_r238.py
+
+      - run: python research/verify_lm_hist_rel_r316.py
+
+      - run: python research/integration/scm/verify_r239_affine_pooled_minimum.py

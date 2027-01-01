@@ -766,3 +766,5 @@ undefined
 - R238: LM exact conditional weighted shift polygon; SCM exact price order regions3/4/10/10 and boundary ties, no actual cash/sensing.
 
 - R238 all16 independently sourced,46 current/prior exact pins; SCM compact105 unbalanced denominator bands/30 gaps synthetic.
+
+- R239 LM R316 tighter conservative difference, SCM exact 27 regions/138 continuity checks, no actual cash or sensing.

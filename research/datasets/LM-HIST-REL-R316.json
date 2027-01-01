@@ -1,0 +1,632 @@
+{
+  "packet": "LM-HIST-REL-R316",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "Tighter conservative weighted-minus-equal paired shift envelope using exact individual shift bounds",
+  "input_pins": [
+    {
+      "commit": "0e19022d8f557655d2880822dacf523f9c621bcd",
+      "path": "research/datasets/LM-HIST-REL-R315.json"
+    },
+    {
+      "commit": "4245f097761326a1e29a346014a26eff93fe2553",
+      "path": "research/datasets/LM-HIST-REL-R313.json"
+    }
+  ],
+  "sources": [
+    {
+      "creator": "Department of Local Administration, Thailand",
+      "title": "ข้อมูลรายได้ขององค์กรปกครองส่วนท้องถิ่น ประจำปีงบประมาณ พ.ศ. 2568",
+      "url": "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=114",
+      "locator": "PDF p114 printed109 municipality row24 and p116 printed111 SAO rows110–114; exact source bytes visually inspected R224; six district-label matches across Buriram listing.",
+      "sha256": "eaec11b535af8632c81b01e14be46379fdf2c8e7b15ef87c4b01f6d04125c408",
+      "bytes": 7335306,
+      "pages": 228,
+      "rights": "public factual numeric transcription and original analysis only; exact license version unknown; no PDF redistributed",
+      "paired_pages": [
+        "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=116"
+      ]
+    },
+    {
+      "creator": "DLA",
+      "url": "https://opendata.dla.go.th/en/dataset/localincome/resource/23cecb0f-5bad-44a6-be48-656c58cd915c",
+      "locator": "catalog Open Data Common displayed; resource range FY2563–68",
+      "rights": "citation only"
+    }
+  ],
+  "access_date": "2027-01-01",
+  "year": 2568,
+  "population_reference": "2024-09-30 (30 Sep 2567 in report)",
+  "units": {
+    "revenue": "0.01 million THB displayed, not unrounded",
+    "area": "0.01 km2",
+    "population": "people in report",
+    "n": "organizations in report"
+  },
+  "rows": [
+    {
+      "scope": "fiveSAO",
+      "n": 5,
+      "range": [
+        {
+          "low_id": 111,
+          "high_id": 110,
+          "stable_extremes": true,
+          "min": "231280/29773251",
+          "max": "81382/9926883",
+          "percent_points": [
+            0.7768046559645099,
+            0.819814235747515
+          ],
+          "rows": [
+            {
+              "id": 110,
+              "L": "151/11097",
+              "U": "17/1233"
+            },
+            {
+              "id": 111,
+              "L": "45/8051",
+              "U": "47/8049"
+            },
+            {
+              "id": 112,
+              "L": "101/10147",
+              "U": "103/10145"
+            },
+            {
+              "id": 113,
+              "L": "53/8703",
+              "U": "5/791"
+            },
+            {
+              "id": 114,
+              "L": "71/10167",
+              "U": "73/10165"
+            }
+          ]
+        },
+        {
+          "low_id": 114,
+          "high_id": 113,
+          "stable_extremes": true,
+          "min": "8308288/88465995",
+          "max": "8362096/88463067",
+          "percent_points": [
+            9.391504611461162,
+            9.452640840499008
+          ],
+          "rows": [
+            {
+              "id": 110,
+              "L": "1711/3699",
+              "U": "5135/11097"
+            },
+            {
+              "id": 111,
+              "L": "3705/8051",
+              "U": "3707/8049"
+            },
+            {
+              "id": 112,
+              "L": "4653/10147",
+              "U": "931/2029"
+            },
+            {
+              "id": 113,
+              "L": "4147/8703",
+              "U": "4149/8701"
+            },
+            {
+              "id": 114,
+              "L": "3887/10167",
+              "U": "3889/10165"
+            }
+          ]
+        },
+        {
+          "low_id": 113,
+          "high_id": 114,
+          "stable_extremes": true,
+          "min": "1175434/12637581",
+          "max": "8287186/88465995",
+          "percent_points": [
+            9.301099632912344,
+            9.36765137836295
+          ],
+          "rows": [
+            {
+              "id": 110,
+              "L": "1937/3699",
+              "U": "5813/11097"
+            },
+            {
+              "id": 111,
+              "L": "4297/8051",
+              "U": "1433/2683"
+            },
+            {
+              "id": 112,
+              "L": "5389/10147",
+              "U": "5391/10145"
+            },
+            {
+              "id": 113,
+              "L": "4499/8703",
+              "U": "643/1243"
+            },
+            {
+              "id": 114,
+              "L": "6205/10167",
+              "U": "6207/10165"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scope": "six",
+      "n": 6,
+      "range": [
+        {
+          "low_id": 111,
+          "high_id": 24,
+          "stable_extremes": true,
+          "min": "2190952/35101689",
+          "max": "6617000/105315131",
+          "percent_points": [
+            6.241728140204308,
+            6.283047779715528
+          ],
+          "rows": [
+            {
+              "id": 24,
+              "L": "893/13083",
+              "U": "895/13081"
+            },
+            {
+              "id": 110,
+              "L": "151/11097",
+              "U": "17/1233"
+            },
+            {
+              "id": 111,
+              "L": "45/8051",
+              "U": "47/8049"
+            },
+            {
+              "id": 112,
+              "L": "101/10147",
+              "U": "103/10145"
+            },
+            {
+              "id": 113,
+              "L": "53/8703",
+              "U": "5/791"
+            },
+            {
+              "id": 114,
+              "L": "71/10167",
+              "U": "73/10165"
+            }
+          ]
+        },
+        {
+          "low_id": 24,
+          "high_id": 113,
+          "stable_extremes": true,
+          "min": "12603052/113843943",
+          "max": "1809212/16262169",
+          "percent_points": [
+            11.070463362288848,
+            11.125281012637366
+          ],
+          "rows": [
+            {
+              "id": 24,
+              "L": "4783/13083",
+              "U": "4785/13081"
+            },
+            {
+              "id": 110,
+              "L": "1711/3699",
+              "U": "5135/11097"
+            },
+            {
+              "id": 111,
+              "L": "3705/8051",
+              "U": "3707/8049"
+            },
+            {
+              "id": 112,
+              "L": "4653/10147",
+              "U": "931/2029"
+            },
+            {
+              "id": 113,
+              "L": "4147/8703",
+              "U": "4149/8701"
+            },
+            {
+              "id": 114,
+              "L": "3887/10167",
+              "U": "3889/10165"
+            }
+          ]
+        },
+        {
+          "low_id": 113,
+          "high_id": 114,
+          "stable_extremes": true,
+          "min": "1175434/12637581",
+          "max": "8287186/88465995",
+          "percent_points": [
+            9.301099632912344,
+            9.36765137836295
+          ],
+          "rows": [
+            {
+              "id": 24,
+              "L": "7403/13083",
+              "U": "7405/13081"
+            },
+            {
+              "id": 110,
+              "L": "1937/3699",
+              "U": "5813/11097"
+            },
+            {
+              "id": 111,
+              "L": "4297/8051",
+              "U": "1433/2683"
+            },
+            {
+              "id": 112,
+              "L": "5389/10147",
+              "U": "5391/10145"
+            },
+            {
+              "id": 113,
+              "L": "4499/8703",
+              "U": "643/1243"
+            },
+            {
+              "id": 114,
+              "L": "6205/10167",
+              "U": "6207/10165"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "assumption": "Closed half-unit rounding outer envelope conditional; actual tie convention/unrounded values unknown. For selected component error x and total error t, r=0 rows allow square [-.5,.5]^2, r=1 row requires t>=x. Ratios are below 1, extremal feasible corners as documented.",
+  "limits": {
+    "person_receipt": null,
+    "site_funding": null,
+    "actual_unrounded": null,
+    "causal_policy_effect": null,
+    "entitlement": null,
+    "total_district_economic_budget": null
+  },
+  "handoff": "R317 exact paired difference optimization only if shared error dependence can be proved; otherwise source comparison.",
+  "mean_delta": [
+    {
+      "component": 0,
+      "min": "5009848690748013614/504346450267009442925",
+      "max": "1165395367939773859295/116587856125033561114281",
+      "pp": [
+        0.9933347777298156,
+        0.9995855543393443
+      ]
+    },
+    {
+      "component": 1,
+      "min": "-688410490154085897059/49930298576433934849575",
+      "max": "-2662976670796395891776/194313093541722601857135",
+      "pp": [
+        -1.3787429872870844,
+        -1.3704566286597697
+      ]
+    },
+    {
+      "component": 2,
+      "min": "186387874396685408641/49930298576433934849575",
+      "max": "148603613991195293002/38862618708344520371427",
+      "pp": [
+        0.3732961342327254,
+        0.3823818850356766
+      ]
+    }
+  ],
+  "outer": [
+    {
+      "component": 0,
+      "municipal_share": [
+        "893/13083",
+        "895/13081"
+      ],
+      "five_weighted_share": [
+        "421/48165",
+        "431/48157"
+      ],
+      "municipality_weight": [
+        "13081/61246",
+        "13083/61238"
+      ],
+      "weighted_shift_outer": [
+        "244388581834/19293654623313",
+        "81988051607/6430463216645"
+      ],
+      "weighted_shift_pp": [
+        1.266678535536234,
+        1.2749944886517222
+      ],
+      "equal_shift": [
+        "5009848690748013614/504346450267009442925",
+        "1165395367939773859295/116587856125033561114281"
+      ],
+      "difference_outer": [
+        "2002668362941536643415741635275673/749801943116301543796612050533277651",
+        "96155105952490691164889785531/34138750493552432226064053026175"
+      ],
+      "difference_pp": [
+        0.2670929811968897,
+        0.28165971092190645
+      ]
+    },
+    {
+      "component": 1,
+      "municipal_share": [
+        "4783/13083",
+        "4785/13081"
+      ],
+      "five_weighted_share": [
+        "1435/3211",
+        "21535/48157"
+      ],
+      "municipality_weight": [
+        "13081/61246",
+        "13083/61238"
+      ],
+      "weighted_shift_outer": [
+        "-25703737/1474519183",
+        "-1703300/98330453"
+      ],
+      "weighted_shift_pp": [
+        -1.7431944796882306,
+        -1.7322202308983565
+      ],
+      "equal_shift": [
+        "-688410490154085897059/49930298576433934849575",
+        "-2662976670796395891776/194313093541722601857135"
+      ],
+      "difference_outer": [
+        "-1067962467082074655405405674487/286518383935343387303016982920705",
+        "-8083168243333309348187359/2286757744502097782175685425"
+      ],
+      "difference_pp": [
+        -0.3727378510284612,
+        -0.35347724361127203
+      ]
+    },
+    {
+      "component": 2,
+      "municipal_share": [
+        "7403/13083",
+        "7405/13081"
+      ],
+      "five_weighted_share": [
+        "1379/2535",
+        "26211/48157"
+      ],
+      "municipality_weight": [
+        "13081/61246",
+        "13083/61238"
+      ],
+      "weighted_shift_outer": [
+        "88870731199/19293654623313",
+        "1598254168/338445432455"
+      ],
+      "weighted_shift_pp": [
+        0.46062155114778147,
+        0.4722339304172779
+      ],
+      "equal_shift": [
+        "186387874396685408641/49930298576433934849575",
+        "148603613991195293002/38862618708344520371427"
+      ],
+      "difference_outer": [
+        "195547512265422990303515860698449/249933981038767181265537350177759217",
+        "3343836610943117520776411586989/3379736298861690790380341249591325"
+      ],
+      "difference_pp": [
+        0.0782396661121049,
+        0.09893779618455249
+      ]
+    }
+  ],
+  "exact": [
+    {
+      "component": 0,
+      "min": "1038127/81944720",
+      "max": "1342558/105314985",
+      "pp": [
+        1.266862587363774,
+        1.2748024414569303
+      ],
+      "min_at": [
+        5,
+        5
+      ],
+      "max_at": [
+        -5,
+        -5
+      ],
+      "max_derivative_signs": [
+        -1,
+        -1
+      ],
+      "min_segments": [
+        {
+          "l": -5,
+          "h": -3,
+          "slope": 1,
+          "signs": [
+            -1,
+            -1
+          ]
+        },
+        {
+          "l": -3,
+          "h": 5,
+          "slope": 0,
+          "signs": [
+            -1,
+            -1
+          ]
+        }
+      ]
+    },
+    {
+      "component": 1,
+      "min": "-25703737/1474567340",
+      "max": "-1703300/98330453",
+      "pp": [
+        -1.7431375497574766,
+        -1.7322202308983565
+      ],
+      "min_at": [
+        5,
+        -3
+      ],
+      "max_at": [
+        -5,
+        5
+      ],
+      "max_derivative_signs": [
+        1,
+        1
+      ],
+      "min_segments": [
+        {
+          "l": -5,
+          "h": -3,
+          "slope": 1,
+          "signs": [
+            -1,
+            -1
+          ]
+        },
+        {
+          "l": -3,
+          "h": 5,
+          "slope": 0,
+          "signs": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "component": 2,
+      "min": "6793879/1474567340",
+      "max": "366488/77629305",
+      "pp": [
+        0.4607371135725819,
+        0.4721000658192161
+      ],
+      "min_at": [
+        5,
+        -3
+      ],
+      "max_at": [
+        -5,
+        5
+      ],
+      "max_derivative_signs": [
+        1,
+        1
+      ],
+      "min_segments": [
+        {
+          "l": -5,
+          "h": -3,
+          "slope": 1,
+          "signs": [
+            -1,
+            -1
+          ]
+        },
+        {
+          "l": -3,
+          "h": 5,
+          "slope": 0,
+          "signs": [
+            1,
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "polygon": {
+    "units": "doubled displayed half units",
+    "vertices": [
+      [
+        -5,
+        -5
+      ],
+      [
+        3,
+        -5
+      ],
+      [
+        5,
+        -3
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        -5,
+        5
+      ]
+    ],
+    "inequality": "-5<=x,t<=5 and x-t<=8",
+    "proof": "Four square rows sum to [-4,4]^2; residual-one row is triangle x<=t in [-1,1]^2. All five vertices are feasible sums and necessary inequalities are convex."
+  },
+  "difference": [
+    {
+      "component": 0,
+      "min": "25535004200390969935637019287/9553759225566160156112644546320",
+      "max": "1107423865623547934342936/393446213664247003529664675",
+      "pp": [
+        0.26727703302442973,
+        0.2814676637271147
+      ],
+      "scope": "conservative outer; operands share underlying rows"
+    },
+    {
+      "component": 1,
+      "min": "-213566845222907822673689083531/57305548294197815207670923394180",
+      "max": "-8083168243333309348187359/2286757744502097782175685425",
+      "pp": [
+        -0.3726809210977072,
+        -0.35347724361127203
+      ],
+      "scope": "conservative outer; operands share underlying rows"
+    },
+    {
+      "component": 2,
+      "min": "44901893330245335094030340653/57305548294197815207670923394180",
+      "max": "2259406557426629698353521/2286757744502097782175685425",
+      "pp": [
+        0.07835522853690531,
+        0.09880393158649066
+      ],
+      "scope": "conservative outer; operands share underlying rows"
+    }
+  ]
+}
