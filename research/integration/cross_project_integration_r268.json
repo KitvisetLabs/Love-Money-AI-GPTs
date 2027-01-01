@@ -1,0 +1,5444 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "schema_version": 2,
+  "round": "R268",
+  "date": "2027-01-01",
+  "scope": "A11/B5 independent; source-pinned historical and exact synthetic analysis; no actual qualification.",
+  "prior": {
+    "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+    "sha": "c2c976a9e3759e0a3eb7eee59862804fd5a8c750",
+    "path": "research/integration/cross_project_integration_r267.json",
+    "blob": "fdd9e50734b789265dfaba6b9a850bd04dd7412b",
+    "historical_pins_reread": 46,
+    "mismatch": 0,
+    "extra_band_reread": 0
+  },
+  "pins": [
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "9fd778efa089ed4fbe9f62a184026ddd6e7b4dd8",
+      "path": "research/datasets/LM-HIST-REL-R345.json",
+      "lane": "LM",
+      "review": "main or immutable source",
+      "blob": "234fd264de171bad28eee7c634874ef4aa938ba6",
+      "ci": [
+        {
+          "id": 53178440281,
+          "name": "Love Money research register",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53178440278,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "9fd778efa089ed4fbe9f62a184026ddd6e7b4dd8",
+      "path": "research/LM-HIST-REL-R345.md",
+      "lane": "LM",
+      "review": "main or immutable source",
+      "blob": "b77ccd74f48ba4d5c08dee0cbe60e71eeb989287",
+      "ci": [
+        {
+          "id": 53178440281,
+          "name": "Love Money research register",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53178440278,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "05f1e7542386bc2f7ced0011eb837b0d730a1d28",
+      "path": "research/integration/GITHUB_FIRST_RESEARCH_PUBLICATION_2027-01-01.md",
+      "lane": "Policy",
+      "review": "main or immutable source",
+      "blob": "2ad8707a0b72a89c874f67e221a03200bb3ae9ad",
+      "ci": [
+        {
+          "id": 53102928413,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53102928408,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+      "path": "research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md",
+      "lane": "SCM",
+      "review": "main or immutable source",
+      "blob": "7679c183f1d0e0b64f5328287359b9cc7fa08f36",
+      "ci": [
+        {
+          "id": 53073233206,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53073233147,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/AI-Social-Universe",
+      "sha": "d8e28a6733c67d0af4afa4c84784e19674db5646",
+      "path": "research/architecture/aisu_review_independent_row_frame_length_fixture.json",
+      "lane": "AISU",
+      "review": "review PR unmerged",
+      "blob": "ae1cc68703ec54e1b7f43331cab387f3a2db7c24",
+      "ci": [
+        {
+          "id": 53178522047,
+          "name": "Open-source records check",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+      "sha": "6a903ff8d603997b05eac3b64d5fd387b1668979",
+      "path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_br2022_role_year_scope_fixture.json",
+      "lane": "KC",
+      "review": "review PR unmerged",
+      "blob": "760d799c22fb5e1fdb11e1c3cdc44f872c0eab41",
+      "ci": [],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Quantum-Gravity-Research",
+      "sha": "3ba3366120ecfb16ccb900afe5aefae429aef8b0",
+      "path": "research_tracks/QGR-008_PHASE354_DASSANENA_PACCAYA_POSITIVE_COUNT_2026-12-31.md",
+      "lane": "QGR",
+      "review": "review PR unmerged",
+      "blob": "f9f6e275b5b81176661ab9b90df4928227943a7d",
+      "ci": [],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Quantum-Gravity-Research",
+      "sha": "3ba3366120ecfb16ccb900afe5aefae429aef8b0",
+      "path": "research_tracks/QGR-009_PHASE347_PARITY_FIFTEENTH_ORDER_CORRECTION_2026-12-31.md",
+      "lane": "QGR",
+      "review": "review PR unmerged",
+      "blob": "224d6ffb7ed21a8d1a81561d13deb1525e55b6b3",
+      "ci": [],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Quantum-Gravity-Research",
+      "sha": "3ba3366120ecfb16ccb900afe5aefae429aef8b0",
+      "path": "research_tracks/QGR-008_G_PHASE178_SCM2_TOY_CONTEXT_TAG_ENCODING_2026-12-31.md",
+      "lane": "SCM",
+      "review": "review PR unmerged",
+      "blob": "f0ac3b11585dab3cfe44e17e667a9d19c40cc8b6",
+      "ci": [],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Contactless-Propulsion-Research",
+      "sha": "023b12a92f536831b902b2d6e30647596310fcf0",
+      "path": "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_REFINED_ATANH_RATIO_2026-12-31.md",
+      "lane": "CP",
+      "review": "review PR unmerged",
+      "blob": "d9a1f2259bbc711a5b1183ddb984db0275a09f24",
+      "ci": [
+        {
+          "id": 53178528064,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "714df730a39a98e04fed952afef523e27392fa3f",
+      "path": "research/operations/PG_CORE_R268_TARGET_REVISION_SCOPE_2027-01-01.md",
+      "lane": "PG",
+      "review": "main or immutable source",
+      "blob": "1b6ed7970fa2f2ed8f3e9f25d459ae25e2e76aeb",
+      "ci": [
+        {
+          "id": 53178524816,
+          "name": "Open-source records check",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "714df730a39a98e04fed952afef523e27392fa3f",
+      "path": "research/operations/PG_R268_AIR_N_TABLE9_MODEL_SCOPE_2027-01-01.md",
+      "lane": "AIR",
+      "review": "main or immutable source",
+      "blob": "6e5447578e26ee91cc0223a113d082bc31925fad",
+      "ci": [
+        {
+          "id": 53178524816,
+          "name": "Open-source records check",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "714df730a39a98e04fed952afef523e27392fa3f",
+      "path": "research/operations/PG_R268_FUEL_TABLE3_REFERENCE_SCOPE_2027-01-01.md",
+      "lane": "FUEL",
+      "review": "main or immutable source",
+      "blob": "c45e1f03babbe7e1a9f3dcb319127b5866d6f6d7",
+      "ci": [
+        {
+          "id": 53178524816,
+          "name": "Open-source records check",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "714df730a39a98e04fed952afef523e27392fa3f",
+      "path": "research/operations/PG_R268_FOOD_MINIMUM_MIXTURE_RESIDUAL_2027-01-01.md",
+      "lane": "FOOD",
+      "review": "main or immutable source",
+      "blob": "5af3064c99ab56aa0fac6d61d857aee0c11724e6",
+      "ci": [
+        {
+          "id": 53178524816,
+          "name": "Open-source records check",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "714df730a39a98e04fed952afef523e27392fa3f",
+      "path": "datasets/pg-core-r268-target-revision-scope.json",
+      "lane": "PG",
+      "review": "main or immutable source",
+      "blob": "677d204cddc0a34c5770c23795964dc33de82438",
+      "ci": [
+        {
+          "id": 53178524816,
+          "name": "Open-source records check",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "714df730a39a98e04fed952afef523e27392fa3f",
+      "path": "datasets/pg-r268-mandatory-lane-evidence.json",
+      "lane": "B",
+      "review": "main or immutable source",
+      "blob": "6567a872be6f1f2a5e0399a245dff79fc4952510",
+      "ci": [
+        {
+          "id": 53178524816,
+          "name": "Open-source records check",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "81b69c2affd69c380b05a3794dc145573c74d838",
+      "path": "docs/aw_m01km_tojquia_maintenance_fund_not_lcow.json",
+      "lane": "AW",
+      "review": "main or immutable source",
+      "blob": "a01f2723bb7b56142f665e2566f3838039685033",
+      "ci": [
+        {
+          "id": 53178559942,
+          "name": "AW-M02 comparison model",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53178559944,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "81b69c2affd69c380b05a3794dc145573c74d838",
+      "path": "docs/aw_m02ko_smith_wind_battery_energy_scope.json",
+      "lane": "AW",
+      "review": "main or immutable source",
+      "blob": "c7a212bb45cfef22ab58702b81dea02d06918824",
+      "ci": [
+        {
+          "id": 53178559942,
+          "name": "AW-M02 comparison model",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53178559944,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "81b69c2affd69c380b05a3794dc145573c74d838",
+      "path": "docs/aw_m03ks_bennett_vapor_pressure_example_denominator.json",
+      "lane": "AW",
+      "review": "main or immutable source",
+      "blob": "2713451de2d62366b23a073a7d07b4f929e2d301",
+      "ci": [
+        {
+          "id": 53178559942,
+          "name": "AW-M02 comparison model",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53178559944,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "81b69c2affd69c380b05a3794dc145573c74d838",
+      "path": "docs/aw_m04jz_nam_sobaek_fog_volume_weighted_ph.json",
+      "lane": "AW",
+      "review": "main or immutable source",
+      "blob": "fc778c80d3967a447f0b54aed55a61db0fed987b",
+      "ci": [
+        {
+          "id": 53178559942,
+          "name": "AW-M02 comparison model",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53178559944,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "81b69c2affd69c380b05a3794dc145573c74d838",
+      "path": "docs/aw_g03og_islam_rice_genotype_as_yield_range.json",
+      "lane": "AWG",
+      "review": "main or immutable source",
+      "blob": "10f5d5f8141842106f3a4110229f9a48f91f6f1a",
+      "ci": [
+        {
+          "id": 53178559942,
+          "name": "AW-M02 comparison model",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53178559944,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "81b69c2affd69c380b05a3794dc145573c74d838",
+      "path": "docs/aw_g03oh_jamaica_appraisal_pangola_irrigation_context.json",
+      "lane": "AWG",
+      "review": "main or immutable source",
+      "blob": "d9191363b726362cc307c5049d8625b66774f7fd",
+      "ci": [
+        {
+          "id": 53178559942,
+          "name": "AW-M02 comparison model",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53178559944,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+      "sha": "954727fa966bb21b878219852081e23513e45c9f",
+      "path": "RESEARCH_METHOD/LKL_WP05_R350_DUKA2_SANKHATA_ANIDASSANA_CST.md",
+      "lane": "LKL",
+      "review": "main or immutable source",
+      "blob": "da440f891d4d88efd595720f1189f58a3e193220",
+      "ci": [
+        {
+          "id": 53178577603,
+          "name": "Research textual verification",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+      "sha": "954727fa966bb21b878219852081e23513e45c9f",
+      "path": "RESEARCH_METHOD/LKL_WP05_R350_DUKA2_SANKHATA_ANIDASSANA_CST.json",
+      "lane": "LKL",
+      "review": "main or immutable source",
+      "blob": "47c9d1cb0d4d9c5af93680ad1876bf7540bd1253",
+      "ci": [
+        {
+          "id": 53178577603,
+          "name": "Research textual verification",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+      "sha": "afca1fb7615ad25b989f61078a3e36e6fe10ae83",
+      "path": "research/financial-concepts/core-r04/wallet_gte_r432_capsule_stat_decl.py",
+      "lane": "LMH",
+      "review": "main or immutable source",
+      "blob": "b5435f2e25df7b20eb32f288fa527617df9cec14",
+      "ci": [
+        {
+          "id": 53178560789,
+          "name": "CI",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+      "sha": "afca1fb7615ad25b989f61078a3e36e6fe10ae83",
+      "path": "research/peace-finance/r118_decl_revision_receipt.json",
+      "lane": "PEACE",
+      "review": "main or immutable source",
+      "blob": "9f7366bc0fb5245aa297fd5fc5e5500d000a8426",
+      "ci": [
+        {
+          "id": 53178560789,
+          "name": "CI",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+      "sha": "afca1fb7615ad25b989f61078a3e36e6fe10ae83",
+      "path": "research/peace-finance/access/r112_decl_revision_receipt.json",
+      "lane": "ACCESS",
+      "review": "main or immutable source",
+      "blob": "c0e608cc74e16fc99fdb299aad956650d2691102",
+      "ci": [
+        {
+          "id": 53178560789,
+          "name": "CI",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+      "sha": "afca1fb7615ad25b989f61078a3e36e6fe10ae83",
+      "path": "research/peace-finance/ARCH_R64_WPHF_LHUB_GLOBAL_COUNTRY_SCOPE_2027-01-01.md",
+      "lane": "ARCH",
+      "review": "main or immutable source",
+      "blob": "cc5e7459d60d43ecc447413710206027a9e71a2b",
+      "ci": [
+        {
+          "id": 53178560789,
+          "name": "CI",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "dc33ef3d557ee352ae044354d4d5720e3514534b",
+      "path": "benchmarks/results/qgr-exp05-w118-r268-next-lineage-scope.json",
+      "lane": "UQ",
+      "review": "main or immutable source",
+      "blob": "fbc47485130b757e59b8379348d2fd9117025b3e",
+      "ci": [
+        {
+          "id": 53178710723,
+          "name": "Autonomous Cold-Start Handoff Audit",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53178710740,
+          "name": "UQPU Prototype and Project Invariants",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53178710778,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "dc33ef3d557ee352ae044354d4d5720e3514534b",
+      "path": "benchmarks/results/scm-gate002-r268-next-lineage-scope-controls.json",
+      "lane": "SCM",
+      "review": "main or immutable source",
+      "blob": "7890d67f0b234e4f31771020fac6212d275d2a37",
+      "ci": [
+        {
+          "id": 53178710723,
+          "name": "Autonomous Cold-Start Handoff Audit",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53178710740,
+          "name": "UQPU Prototype and Project Invariants",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53178710778,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "dc33ef3d557ee352ae044354d4d5720e3514534b",
+      "path": "benchmarks/results/scm-gate002-r268-next-lineage-scope-bands.json",
+      "lane": "SCM",
+      "review": "main or immutable source",
+      "blob": "335980c906f3f8efcaf6f00efab172195ad641bf",
+      "ci": [
+        {
+          "id": 53178710723,
+          "name": "Autonomous Cold-Start Handoff Audit",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53178710740,
+          "name": "UQPU Prototype and Project Invariants",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53178710778,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "dc33ef3d557ee352ae044354d4d5720e3514534b",
+      "path": "benchmarks/results/r268-host-evidence-provenance.json",
+      "lane": "UQ",
+      "review": "main or immutable source",
+      "blob": "92da9a1ff478cf227c9373ef533f49162f9eaafd",
+      "ci": [
+        {
+          "id": 53178710723,
+          "name": "Autonomous Cold-Start Handoff Audit",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53178710740,
+          "name": "UQPU Prototype and Project Invariants",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53178710778,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "12bb8584069470f35794b3ea63808d787e520dba",
+      "path": "research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r268-next-lineage-scope-v1/validation-result.json",
+      "lane": "KIT",
+      "review": "main or immutable source",
+      "blob": "3fc3b529591a49f24e533eeedc430f2913452321",
+      "ci": [
+        {
+          "id": 53178635035,
+          "name": "Mobile host prototype contracts",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53178635047,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "12bb8584069470f35794b3ea63808d787e520dba",
+      "path": "docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r268-next-lineage-scope-v1/validation-result.json",
+      "lane": "KIT",
+      "review": "main or immutable source",
+      "blob": "36aee8d8bc6788c16b8b84125ece3499cda30d66",
+      "ci": [
+        {
+          "id": 53178635035,
+          "name": "Mobile host prototype contracts",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53178635047,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "12bb8584069470f35794b3ea63808d787e520dba",
+      "path": "docs/model-registry/r268-publisher-watch.json",
+      "lane": "KIT",
+      "review": "main or immutable source",
+      "blob": "d9bf9d6b286147e5dbce36382d8bc432a3d8ddc6",
+      "ci": [
+        {
+          "id": 53178635035,
+          "name": "Mobile host prototype contracts",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53178635047,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "12bb8584069470f35794b3ea63808d787e520dba",
+      "path": "docs/r268-host-evidence-provenance.json",
+      "lane": "KIT",
+      "review": "main or immutable source",
+      "blob": "b309401f75f0c2b6f3d3c7571592833a3c8c9aac",
+      "ci": [
+        {
+          "id": 53178635035,
+          "name": "Mobile host prototype contracts",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53178635047,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "6e23a583c6e052a45c86ee2655e2c99388118cf9",
+      "path": "docs/AW_RESEARCH_NAVIGATION_2026-12-29.json",
+      "lane": "AW",
+      "review": "main or immutable source",
+      "blob": "1a71d421dfced10fd1af5f2ae6378f79fda99c03",
+      "ci": [
+        {
+          "id": 53178636093,
+          "name": "AW-M02 comparison model",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53178636027,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "19369d71fbd624ea3b01978020511d1815347bdf",
+      "path": "docs/model-registry/open-model-registry-2026-12-30.json",
+      "lane": "Registry",
+      "review": "main or immutable source",
+      "blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
+      "ci": [
+        {
+          "id": 53104354887,
+          "name": "UQPU Prototype and Project Invariants",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104354922,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104354906,
+          "name": "R206 scoped host evidence",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104354909,
+          "name": "QGR EXP05 pinned SDK block control",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104354901,
+          "name": "Autonomous Cold-Start Handoff Audit",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104354964,
+          "name": "QGR EXP05 shared host CPU scalar diagnostic",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "073250413f8026128fa31f4fcfa07dfb6a44b80e",
+      "path": "docs/model-registry/open-model-registry-2026-12-30.json",
+      "lane": "Registry",
+      "review": "main or immutable source",
+      "blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
+      "ci": [
+        {
+          "id": 53104343292,
+          "name": "R206 scoped Kit host evidence",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104343260,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104343232,
+          "name": "Mobile host prototype contracts",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "344ab59fa5d9d2530c0d1e13cbf4aabc2f9dccbc",
+      "path": "datasets/chatgpt-context-summary/research_directions_v25_manifest.json",
+      "lane": "Dataset",
+      "review": "main or immutable source",
+      "blob": "9c67718ea4dbf093e88965911b0f07952b934afb",
+      "ci": [
+        {
+          "id": 52934772953,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52934772660,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "f43c3d9c56e88b92899828c60b4b162912a9d486",
+      "path": "datasets/chatgpt-context-summary/coverage-audit-r204.json",
+      "lane": "Dataset",
+      "review": "main or immutable source",
+      "blob": "aa58a8b6fb8264c2889c9a5ad6e4438cc980d3bd",
+      "ci": [
+        {
+          "id": 53039068778,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53039068796,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+      "path": "research/integration/SCM_EVERY_CYCLE_2026-12-31.md",
+      "lane": "SCM",
+      "review": "main or immutable source",
+      "blob": "611fe49bcc23b0327723d969721294dd8a0dc810",
+      "ci": [
+        {
+          "id": 53073233206,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53073233147,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "12bb8584069470f35794b3ea63808d787e520dba",
+      "path": "docs/model-registry/structural-validation-result-364-r268.json",
+      "lane": "KIT",
+      "review": "main or immutable source",
+      "blob": "f1d29c6b1b2bf656f2c7fcd39d74f0e6b90ffaf0",
+      "ci": [
+        {
+          "id": 53178635035,
+          "name": "Mobile host prototype contracts",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53178635047,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "12bb8584069470f35794b3ea63808d787e520dba",
+      "path": "docs/model-registry/r268-structural-validation-provenance.json",
+      "lane": "KIT",
+      "review": "main or immutable source",
+      "blob": "ba1d07debf1df5283009e8a1874e40d70c304830",
+      "ci": [
+        {
+          "id": 53178635035,
+          "name": "Mobile host prototype contracts",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53178635047,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "9fd778efa089ed4fbe9f62a184026ddd6e7b4dd8",
+      "path": "research/integration/scm/2027-01-01-r268-visibility-hinge-normalized-variance-contributions.md",
+      "lane": "SCM",
+      "review": "main or immutable source",
+      "blob": "d2cf1d29d96b980a09ef2cb8e0dcfbef0b10884e",
+      "ci": [
+        {
+          "id": 53178440281,
+          "name": "Love Money research register",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53178440278,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "9fd778efa089ed4fbe9f62a184026ddd6e7b4dd8",
+      "path": "research/integration/scm/2027-01-01-r268-visibility-hinge-normalized-variance-contributions.json",
+      "lane": "SCM",
+      "review": "main or immutable source",
+      "blob": "5e092805312b357aa33d063973299e14d924d51d",
+      "ci": [
+        {
+          "id": 53178440281,
+          "name": "Love Money research register",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53178440278,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    }
+  ],
+  "core_queue": {
+    "round": "R268",
+    "queue": "A-CORE-11",
+    "owner": "Kanutsanan Pongpanna",
+    "all_primary": true,
+    "tracks": [
+      {
+        "id": "CORE:UQPU-GPU-Replacement-Research",
+        "task_id": "R268:CORE:UQPU-GPU-Replacement-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+            "sha": "dc33ef3d557ee352ae044354d4d5720e3514534b",
+            "path": "benchmarks/results/qgr-exp05-w118-r268-next-lineage-scope.json",
+            "blob": "fbc47485130b757e59b8379348d2fd9117025b3e"
+          },
+          {
+            "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+            "sha": "dc33ef3d557ee352ae044354d4d5720e3514534b",
+            "path": "benchmarks/results/r268-host-evidence-provenance.json",
+            "blob": "92da9a1ff478cf227c9373ef533f49162f9eaafd"
+          }
+        ],
+        "delta": "W118 actual host stipulated525/840/213 adverse, no GPU/QPU.",
+        "next": "W119 original stipulated CPU.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Kitviset-AI-App",
+        "task_id": "R268:CORE:Kitviset-AI-App",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "12bb8584069470f35794b3ea63808d787e520dba",
+            "path": "research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r268-next-lineage-scope-v1/validation-result.json",
+            "blob": "3fc3b529591a49f24e533eeedc430f2913452321"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "12bb8584069470f35794b3ea63808d787e520dba",
+            "path": "docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r268-next-lineage-scope-v1/validation-result.json",
+            "blob": "36aee8d8bc6788c16b8b84125ece3499cda30d66"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "12bb8584069470f35794b3ea63808d787e520dba",
+            "path": "docs/model-registry/r268-publisher-watch.json",
+            "blob": "d9bf9d6b286147e5dbce36382d8bc432a3d8ddc6"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "12bb8584069470f35794b3ea63808d787e520dba",
+            "path": "docs/r268-host-evidence-provenance.json",
+            "blob": "b309401f75f0c2b6f3d3c7571592833a3c8c9aac"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "12bb8584069470f35794b3ea63808d787e520dba",
+            "path": "docs/model-registry/structural-validation-result-364-r268.json",
+            "blob": "f1d29c6b1b2bf656f2c7fcd39d74f0e6b90ffaf0"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "12bb8584069470f35794b3ea63808d787e520dba",
+            "path": "docs/model-registry/r268-structural-validation-provenance.json",
+            "blob": "ba1d07debf1df5283009e8a1874e40d70c304830"
+          }
+        ],
+        "delta": "Kit116 each quant/mobile independent actual host synthetic; official five catalogs four exact, Alibaba held; actual registry364/16/2, no weights devices inference or orders.",
+        "next": "Kit117 dual independent and official model watch.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Pangola-Grass",
+        "task_id": "R268:CORE:Pangola-Grass",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "714df730a39a98e04fed952afef523e27392fa3f",
+            "path": "research/operations/PG_CORE_R268_TARGET_REVISION_SCOPE_2027-01-01.md",
+            "blob": "1b6ed7970fa2f2ed8f3e9f25d459ae25e2e76aeb"
+          },
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "714df730a39a98e04fed952afef523e27392fa3f",
+            "path": "datasets/pg-core-r268-target-revision-scope.json",
+            "blob": "677d204cddc0a34c5770c23795964dc33de82438"
+          }
+        ],
+        "delta": "DLD Apr22 BE2562 selected24725/48000→51.5104% vs printed51.65; May 31384.5 and heading44000, +6659.5rai not same cohort or paid receipts.",
+        "next": "Actual paid lot public source no outreach.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Quantum-Gravity-Research",
+        "task_id": "R268:CORE:Quantum-Gravity-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Quantum-Gravity-Research",
+            "sha": "3ba3366120ecfb16ccb900afe5aefae429aef8b0",
+            "path": "research_tracks/QGR-008_PHASE354_DASSANENA_PACCAYA_POSITIVE_COUNT_2026-12-31.md",
+            "blob": "f9f6e275b5b81176661ab9b90df4928227943a7d"
+          },
+          {
+            "repo": "KitvisetLabs/Quantum-Gravity-Research",
+            "sha": "3ba3366120ecfb16ccb900afe5aefae429aef8b0",
+            "path": "research_tracks/QGR-009_PHASE347_PARITY_FIFTEENTH_ORDER_CORRECTION_2026-12-31.md",
+            "blob": "224d6ffb7ed21a8d1a81561d13deb1525e55b6b3"
+          }
+        ],
+        "delta": "Text95 sequence;96 positive23 labels 12×17+10×7+1=275; fifteenth exact correction residual positive10000 checks.",
+        "next": "QGR98 onward, sixteenth limit; B tag length.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Contactless-Propulsion-Research",
+        "task_id": "R268:CORE:Contactless-Propulsion-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Contactless-Propulsion-Research",
+            "sha": "023b12a92f536831b902b2d6e30647596310fcf0",
+            "path": "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_REFINED_ATANH_RATIO_2026-12-31.md",
+            "blob": "d9a1f2259bbc711a5b1183ddb984db0275a09f24"
+          }
+        ],
+        "delta": "Historical civilian refined 10^-15 radical through80-term atanh and tail ratio below1; no welfare or engineering.",
+        "next": "Historical civilian ratio bracket widths only.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Agro-Atmospheric-Water-Research",
+        "task_id": "R268:CORE:Agro-Atmospheric-Water-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "81b69c2affd69c380b05a3794dc145573c74d838",
+            "path": "docs/aw_m01km_tojquia_maintenance_fund_not_lcow.json",
+            "blob": "a01f2723bb7b56142f665e2566f3838039685033"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "81b69c2affd69c380b05a3794dc145573c74d838",
+            "path": "docs/aw_m02ko_smith_wind_battery_energy_scope.json",
+            "blob": "c7a212bb45cfef22ab58702b81dea02d06918824"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "81b69c2affd69c380b05a3794dc145573c74d838",
+            "path": "docs/aw_m03ks_bennett_vapor_pressure_example_denominator.json",
+            "blob": "2713451de2d62366b23a073a7d07b4f929e2d301"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "81b69c2affd69c380b05a3794dc145573c74d838",
+            "path": "docs/aw_m04jz_nam_sobaek_fog_volume_weighted_ph.json",
+            "blob": "fc778c80d3967a447f0b54aed55a61db0fed987b"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "6e23a583c6e052a45c86ee2655e2c99388118cf9",
+            "path": "docs/AW_RESEARCH_NAVIGATION_2026-12-29.json",
+            "blob": "1a71d421dfced10fd1af5f2ae6378f79fda99c03"
+          }
+        ],
+        "delta": "Tojquia maintenance10–20GTQ/2mo→60–120/year hypothetical not LCOW; Smith wind battery carry; Bennett rounded gradient .8492 vs exact .85428psi; Nam historical fog pH4.39 distinct from rain.",
+        "next": "Four distinct machine-first source packets.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Love-Money-AI-GPTs",
+        "task_id": "R268:CORE:Love-Money-AI-GPTs",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "9fd778efa089ed4fbe9f62a184026ddd6e7b4dd8",
+            "path": "research/datasets/LM-HIST-REL-R345.json",
+            "blob": "234fd264de171bad28eee7c634874ef4aa938ba6"
+          },
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "9fd778efa089ed4fbe9f62a184026ddd6e7b4dd8",
+            "path": "research/LM-HIST-REL-R345.md",
+            "blob": "b77ccd74f48ba4d5c08dee0cbe60e71eeb989287"
+          }
+        ],
+        "delta": "Exact max/min normalized width share ratio ∼2.18, allocated vs subsidy, not actual finance.",
+        "next": "R346 exact max/min width share range and midpoint.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:AI-Social-Universe",
+        "task_id": "R268:CORE:AI-Social-Universe",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/AI-Social-Universe",
+            "sha": "d8e28a6733c67d0af4afa4c84784e19674db5646",
+            "path": "research/architecture/aisu_review_independent_row_frame_length_fixture.json",
+            "blob": "ae1cc68703ec54e1b7f43331cab387f3a2db7c24"
+          }
+        ],
+        "delta": "Independent frame length expected typed5/10 pinned3/10 actual2/10 digest4/10 strict1/10 stipulated.",
+        "next": "Independent frame length/version comparator.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Ketskaew-Chulamani-Research",
+        "task_id": "R268:CORE:Ketskaew-Chulamani-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+            "sha": "6a903ff8d603997b05eac3b64d5fd387b1668979",
+            "path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_br2022_role_year_scope_fixture.json",
+            "blob": "760d799c22fb5e1fdb11e1c3cdc44f872c0eab41"
+          }
+        ],
+        "delta": "BR2022 FY64 junction8m safety1.5m, FY65 maintenance13m, FY66 maintenance8m safety1.9m; five planned place rows, 3 district and3 OCR terminal labels not identity. R40 strict1/10 no new consent protected10/10.",
+        "next": "Public role-year sources and fictional R41.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Lokathibodi-Scriptural-Research",
+        "task_id": "R268:CORE:Lokathibodi-Scriptural-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+            "sha": "954727fa966bb21b878219852081e23513e45c9f",
+            "path": "RESEARCH_METHOD/LKL_WP05_R350_DUKA2_SANKHATA_ANIDASSANA_CST.md",
+            "blob": "da440f891d4d88efd595720f1189f58a3e193220"
+          },
+          {
+            "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+            "sha": "954727fa966bb21b878219852081e23513e45c9f",
+            "path": "RESEARCH_METHOD/LKL_WP05_R350_DUKA2_SANKHATA_ANIDASSANA_CST.json",
+            "blob": "47c9d1cb0d4d9c5af93680ad1876bf7540bd1253"
+          }
+        ],
+        "delta": "Nine exact Duka2:32–40 Saṅkhata closure/Anidassana opening; next41 literal3/nasal variant held. DN33 six monastic concord factors, no forced conformity or peace guarantee.",
+        "next": "Duka2:41 exact literal+nasal held and independent textual ethics.",
+        "accepted_endpoint": null,
+        "sublanes": [
+          {
+            "task": "DN33 six communal concord factors",
+            "sources": [
+              {
+                "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+                "sha": "954727fa966bb21b878219852081e23513e45c9f",
+                "path": "PHILOSOPHY/PARAMI_COMMUNAL_CONCORD_TEXTUAL_R24.md",
+                "blob": "3a84f55826cde702ecf396c1f85962fe9f550ad2"
+              },
+              {
+                "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+                "sha": "954727fa966bb21b878219852081e23513e45c9f",
+                "path": "PHILOSOPHY/PARAMI_COMMUNAL_CONCORD_TEXTUAL_R24.json",
+                "blob": "de576b59b76cdc9a4e23da407030df3ea12d46b2"
+              }
+            ],
+            "scope": "Textual noncoercion, no forced conformity or peace guarantee."
+          }
+        ]
+      },
+      {
+        "id": "CORE:LiMeiHua-Money-Infrastructure-Research",
+        "task_id": "R268:CORE:LiMeiHua-Money-Infrastructure-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+            "sha": "afca1fb7615ad25b989f61078a3e36e6fe10ae83",
+            "path": "research/financial-concepts/core-r04/wallet_gte_r432_capsule_stat_decl.py",
+            "blob": "b5435f2e25df7b20eb32f288fa527617df9cec14"
+          },
+          {
+            "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+            "sha": "afca1fb7615ad25b989f61078a3e36e6fe10ae83",
+            "path": "research/peace-finance/r118_decl_revision_receipt.json",
+            "blob": "9f7366bc0fb5245aa297fd5fc5e5500d000a8426"
+          },
+          {
+            "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+            "sha": "afca1fb7615ad25b989f61078a3e36e6fe10ae83",
+            "path": "research/peace-finance/access/r112_decl_revision_receipt.json",
+            "blob": "c0e608cc74e16fc99fdb299aad956650d2691102"
+          },
+          {
+            "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+            "sha": "afca1fb7615ad25b989f61078a3e36e6fe10ae83",
+            "path": "research/peace-finance/ARCH_R64_WPHF_LHUB_GLOBAL_COUNTRY_SCOPE_2027-01-01.md",
+            "blob": "cc5e7459d60d43ecc447413710206027a9e71a2b"
+          }
+        ],
+        "delta": "R432 stat declaration, PEACE118 ACCESS112 revision receipts; ARCH64 L-Hub00131748 global/interregional confirmed p75/window p72; local narrative19260 vs global2916045 distinct, no allocation ratio. R40 fictional.",
+        "next": "433/119/113/65/41 distinct.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      }
+    ]
+  },
+  "special_queue": {
+    "round": "R268",
+    "queue": "B-SPECIAL-5",
+    "owner": "Kanutsanan Pongpanna",
+    "all_primary": true,
+    "tracks": [
+      {
+        "id": "SPECIAL:SCM",
+        "task_id": "R268:SPECIAL:SCM",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+            "path": "research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md",
+            "blob": "7679c183f1d0e0b64f5328287359b9cc7fa08f36"
+          },
+          {
+            "repo": "KitvisetLabs/Quantum-Gravity-Research",
+            "sha": "3ba3366120ecfb16ccb900afe5aefae429aef8b0",
+            "path": "research_tracks/QGR-008_G_PHASE178_SCM2_TOY_CONTEXT_TAG_ENCODING_2026-12-31.md",
+            "blob": "f0ac3b11585dab3cfe44e17e667a9d19c40cc8b6"
+          },
+          {
+            "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+            "sha": "dc33ef3d557ee352ae044354d4d5720e3514534b",
+            "path": "benchmarks/results/scm-gate002-r268-next-lineage-scope-controls.json",
+            "blob": "7890d67f0b234e4f31771020fac6212d275d2a37"
+          },
+          {
+            "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+            "sha": "dc33ef3d557ee352ae044354d4d5720e3514534b",
+            "path": "benchmarks/results/scm-gate002-r268-next-lineage-scope-bands.json",
+            "blob": "335980c906f3f8efcaf6f00efab172195ad641bf"
+          },
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+            "path": "research/integration/SCM_EVERY_CYCLE_2026-12-31.md",
+            "blob": "611fe49bcc23b0327723d969721294dd8a0dc810"
+          },
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "9fd778efa089ed4fbe9f62a184026ddd6e7b4dd8",
+            "path": "research/integration/scm/2027-01-01-r268-visibility-hinge-normalized-variance-contributions.md",
+            "blob": "d2cf1d29d96b980a09ef2cb8e0dcfbef0b10884e"
+          },
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "9fd778efa089ed4fbe9f62a184026ddd6e7b4dd8",
+            "path": "research/integration/scm/2027-01-01-r268-visibility-hinge-normalized-variance-contributions.json",
+            "blob": "5e092805312b357aa33d063973299e14d924d51d"
+          }
+        ],
+        "delta": "SCM5216/64/96; 245 joint minima195 extra,34 distinct ratios incl1,38 distinct extra-N incl0, max ratio31734469163517120 max extra285610222471654071. Caps1..1024 admit50..168; normalized root variance shares sum1. No actual sensing.",
+        "next": "Invert ratio cap to exact minima; root normalized variance concentration and excess over1/5.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "SPECIAL:AWG-AGRI",
+        "task_id": "R268:SPECIAL:AWG-AGRI",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "81b69c2affd69c380b05a3794dc145573c74d838",
+            "path": "docs/aw_g03og_islam_rice_genotype_as_yield_range.json",
+            "blob": "10f5d5f8141842106f3a4110229f9a48f91f6f1a"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "81b69c2affd69c380b05a3794dc145573c74d838",
+            "path": "docs/aw_g03oh_jamaica_appraisal_pangola_irrigation_context.json",
+            "blob": "d9191363b726362cc307c5049d8625b66774f7fd"
+          }
+        ],
+        "delta": "Islam rice abstract As−17–35% yield+7–38%, endpoints not paired cultivar/plot. Jamaica historic dry-season commercial Pangola capacity1.3–1.4 AU/ac→.514–.554 AU/rai, not local demand or grass yield.",
+        "next": "Two independent crop primary sources.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "SPECIAL:AIR-N-FERTILIZER",
+        "task_id": "R268:SPECIAL:AIR-N-FERTILIZER",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "714df730a39a98e04fed952afef523e27392fa3f",
+            "path": "research/operations/PG_R268_AIR_N_TABLE9_MODEL_SCOPE_2027-01-01.md",
+            "blob": "6e5447578e26ee91cc0223a113d082bc31925fad"
+          }
+        ],
+        "delta": "Fumoto Table9 2024 matched88-day modeled BNF58.7/62.6 difference3.9 vs2023 5.4; not observed uptake.",
+        "next": "Matched biological crop denominator.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "SPECIAL:BIOMASS-FUEL",
+        "task_id": "R268:SPECIAL:BIOMASS-FUEL",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "714df730a39a98e04fed952afef523e27392fa3f",
+            "path": "research/operations/PG_R268_FUEL_TABLE3_REFERENCE_SCOPE_2027-01-01.md",
+            "blob": "c45e1f03babbe7e1a9f3dcb319127b5866d6f6d7"
+          }
+        ],
+        "delta": "Yang Table3 actual source gasoline1197MJ/GJ,78.4kgCO2/GJ vs ethanol728.03/38.66; computed39.1788/50.6888% vs table39/50 and synopsis39/51; not finished fuel.",
+        "next": "High-level lifecycle evidence only.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+        "task_id": "R268:SPECIAL:PANGOLA-FOOD-FLOUR",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "714df730a39a98e04fed952afef523e27392fa3f",
+            "path": "research/operations/PG_R268_FOOD_MINIMUM_MIXTURE_RESIDUAL_2027-01-01.md",
+            "blob": "5af3064c99ab56aa0fac6d61d857aee0c11724e6"
+          }
+        ],
+        "delta": "Forde common weights minimax residual0.08430025pp at x=0,z=.21882952,y=.78117048; algebraic not native tissue starch or food qualification.",
+        "next": "Native paired tissue data and KEBS gate, no consumption.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      }
+    ]
+  },
+  "mandatory": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R268:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+          "path": "research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md",
+          "blob": "7679c183f1d0e0b64f5328287359b9cc7fa08f36"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "3ba3366120ecfb16ccb900afe5aefae429aef8b0",
+          "path": "research_tracks/QGR-008_G_PHASE178_SCM2_TOY_CONTEXT_TAG_ENCODING_2026-12-31.md",
+          "blob": "f0ac3b11585dab3cfe44e17e667a9d19c40cc8b6"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "dc33ef3d557ee352ae044354d4d5720e3514534b",
+          "path": "benchmarks/results/scm-gate002-r268-next-lineage-scope-controls.json",
+          "blob": "7890d67f0b234e4f31771020fac6212d275d2a37"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "dc33ef3d557ee352ae044354d4d5720e3514534b",
+          "path": "benchmarks/results/scm-gate002-r268-next-lineage-scope-bands.json",
+          "blob": "335980c906f3f8efcaf6f00efab172195ad641bf"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+          "path": "research/integration/SCM_EVERY_CYCLE_2026-12-31.md",
+          "blob": "611fe49bcc23b0327723d969721294dd8a0dc810"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "9fd778efa089ed4fbe9f62a184026ddd6e7b4dd8",
+          "path": "research/integration/scm/2027-01-01-r268-visibility-hinge-normalized-variance-contributions.md",
+          "blob": "d2cf1d29d96b980a09ef2cb8e0dcfbef0b10884e"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "9fd778efa089ed4fbe9f62a184026ddd6e7b4dd8",
+          "path": "research/integration/scm/2027-01-01-r268-visibility-hinge-normalized-variance-contributions.json",
+          "blob": "5e092805312b357aa33d063973299e14d924d51d"
+        }
+      ],
+      "delta": "SCM5216/64/96; 245 joint minima195 extra,34 distinct ratios incl1,38 distinct extra-N incl0, max ratio31734469163517120 max extra285610222471654071. Caps1..1024 admit50..168; normalized root variance shares sum1. No actual sensing.",
+      "next": "Invert ratio cap to exact minima; root normalized variance concentration and excess over1/5.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R268:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "81b69c2affd69c380b05a3794dc145573c74d838",
+          "path": "docs/aw_g03og_islam_rice_genotype_as_yield_range.json",
+          "blob": "10f5d5f8141842106f3a4110229f9a48f91f6f1a"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "81b69c2affd69c380b05a3794dc145573c74d838",
+          "path": "docs/aw_g03oh_jamaica_appraisal_pangola_irrigation_context.json",
+          "blob": "d9191363b726362cc307c5049d8625b66774f7fd"
+        }
+      ],
+      "delta": "Islam rice abstract As−17–35% yield+7–38%, endpoints not paired cultivar/plot. Jamaica historic dry-season commercial Pangola capacity1.3–1.4 AU/ac→.514–.554 AU/rai, not local demand or grass yield.",
+      "next": "Two independent crop primary sources.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R268:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "714df730a39a98e04fed952afef523e27392fa3f",
+          "path": "research/operations/PG_R268_AIR_N_TABLE9_MODEL_SCOPE_2027-01-01.md",
+          "blob": "6e5447578e26ee91cc0223a113d082bc31925fad"
+        }
+      ],
+      "delta": "Fumoto Table9 2024 matched88-day modeled BNF58.7/62.6 difference3.9 vs2023 5.4; not observed uptake.",
+      "next": "Matched biological crop denominator.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R268:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "714df730a39a98e04fed952afef523e27392fa3f",
+          "path": "research/operations/PG_R268_FUEL_TABLE3_REFERENCE_SCOPE_2027-01-01.md",
+          "blob": "c45e1f03babbe7e1a9f3dcb319127b5866d6f6d7"
+        }
+      ],
+      "delta": "Yang Table3 actual source gasoline1197MJ/GJ,78.4kgCO2/GJ vs ethanol728.03/38.66; computed39.1788/50.6888% vs table39/50 and synopsis39/51; not finished fuel.",
+      "next": "High-level lifecycle evidence only.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R268:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "714df730a39a98e04fed952afef523e27392fa3f",
+          "path": "research/operations/PG_R268_FOOD_MINIMUM_MIXTURE_RESIDUAL_2027-01-01.md",
+          "blob": "5af3064c99ab56aa0fac6d61d857aee0c11724e6"
+        }
+      ],
+      "delta": "Forde common weights minimax residual0.08430025pp at x=0,z=.21882952,y=.78117048; algebraic not native tissue starch or food qualification.",
+      "next": "Native paired tissue data and KEBS gate, no consumption.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    }
+  ],
+  "next": [
+    {
+      "project": "CORE:UQPU-GPU-Replacement-Research",
+      "research": "W119 original stipulated CPU."
+    },
+    {
+      "project": "CORE:Kitviset-AI-App",
+      "research": "Kit117 dual independent and official model watch."
+    },
+    {
+      "project": "CORE:Pangola-Grass",
+      "research": "Actual paid lot public source no outreach."
+    },
+    {
+      "project": "CORE:Quantum-Gravity-Research",
+      "research": "QGR98 onward, sixteenth limit; B tag length."
+    },
+    {
+      "project": "CORE:Contactless-Propulsion-Research",
+      "research": "Historical civilian ratio bracket widths only."
+    },
+    {
+      "project": "CORE:Agro-Atmospheric-Water-Research",
+      "research": "Four distinct machine-first source packets."
+    },
+    {
+      "project": "CORE:Love-Money-AI-GPTs",
+      "research": "R346 exact max/min width share range and midpoint."
+    },
+    {
+      "project": "CORE:AI-Social-Universe",
+      "research": "Independent frame length/version comparator."
+    },
+    {
+      "project": "CORE:Ketskaew-Chulamani-Research",
+      "research": "Public role-year sources and fictional R41."
+    },
+    {
+      "project": "CORE:Lokathibodi-Scriptural-Research",
+      "research": "Duka2:41 exact literal+nasal held and independent textual ethics."
+    },
+    {
+      "project": "CORE:LiMeiHua-Money-Infrastructure-Research",
+      "research": "433/119/113/65/41 distinct."
+    },
+    {
+      "project": "SPECIAL:SCM",
+      "research": "Invert ratio cap to exact minima; root normalized variance concentration and excess over1/5."
+    },
+    {
+      "project": "SPECIAL:AWG-AGRI",
+      "research": "Two independent crop primary sources."
+    },
+    {
+      "project": "SPECIAL:AIR-N-FERTILIZER",
+      "research": "Matched biological crop denominator."
+    },
+    {
+      "project": "SPECIAL:BIOMASS-FUEL",
+      "research": "High-level lifecycle evidence only."
+    },
+    {
+      "project": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "research": "Native paired tissue data and KEBS gate, no consumption."
+    }
+  ],
+  "independent_checks": {
+    "rows": [
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "9",
+        "joint_N": "12",
+        "extra_N": "3",
+        "joint_over_coverage": "4/3",
+        "relative_extra_N": "1/3"
+      },
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "9",
+        "joint_N": "45",
+        "extra_N": "36",
+        "joint_over_coverage": "5",
+        "relative_extra_N": "4"
+      },
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "9",
+        "joint_N": "324",
+        "extra_N": "315",
+        "joint_over_coverage": "36",
+        "relative_extra_N": "35"
+      },
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "9",
+        "joint_N": "1080",
+        "extra_N": "1071",
+        "joint_over_coverage": "120",
+        "relative_extra_N": "119"
+      },
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "0",
+        "coverage_only_N": "9",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471654071",
+        "joint_over_coverage": "31734469163517120",
+        "relative_extra_N": "31734469163517119"
+      },
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "9",
+        "joint_N": "40",
+        "extra_N": "31",
+        "joint_over_coverage": "40/9",
+        "relative_extra_N": "31/9"
+      },
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "9",
+        "joint_N": "45",
+        "extra_N": "36",
+        "joint_over_coverage": "5",
+        "relative_extra_N": "4"
+      },
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "9",
+        "joint_N": "324",
+        "extra_N": "315",
+        "joint_over_coverage": "36",
+        "relative_extra_N": "35"
+      },
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "9",
+        "joint_N": "1080",
+        "extra_N": "1071",
+        "joint_over_coverage": "120",
+        "relative_extra_N": "119"
+      },
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "0",
+        "coverage_only_N": "9",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471654071",
+        "joint_over_coverage": "31734469163517120",
+        "relative_extra_N": "31734469163517119"
+      },
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "9",
+        "joint_N": "81",
+        "extra_N": "72",
+        "joint_over_coverage": "9",
+        "relative_extra_N": "8"
+      },
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "9",
+        "joint_N": "81",
+        "extra_N": "72",
+        "joint_over_coverage": "9",
+        "relative_extra_N": "8"
+      },
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "9",
+        "joint_N": "324",
+        "extra_N": "315",
+        "joint_over_coverage": "36",
+        "relative_extra_N": "35"
+      },
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "9",
+        "joint_N": "1080",
+        "extra_N": "1071",
+        "joint_over_coverage": "120",
+        "relative_extra_N": "119"
+      },
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "0",
+        "coverage_only_N": "9",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471654071",
+        "joint_over_coverage": "31734469163517120",
+        "relative_extra_N": "31734469163517119"
+      },
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "9",
+        "joint_N": "324",
+        "extra_N": "315",
+        "joint_over_coverage": "36",
+        "relative_extra_N": "35"
+      },
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "9",
+        "joint_N": "324",
+        "extra_N": "315",
+        "joint_over_coverage": "36",
+        "relative_extra_N": "35"
+      },
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "9",
+        "joint_N": "324",
+        "extra_N": "315",
+        "joint_over_coverage": "36",
+        "relative_extra_N": "35"
+      },
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "9",
+        "joint_N": "1080",
+        "extra_N": "1071",
+        "joint_over_coverage": "120",
+        "relative_extra_N": "119"
+      },
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "0",
+        "coverage_only_N": "9",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471654071",
+        "joint_over_coverage": "31734469163517120",
+        "relative_extra_N": "31734469163517119"
+      },
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "9",
+        "joint_N": "459",
+        "extra_N": "450",
+        "joint_over_coverage": "51",
+        "relative_extra_N": "50"
+      },
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "9",
+        "joint_N": "459",
+        "extra_N": "450",
+        "joint_over_coverage": "51",
+        "relative_extra_N": "50"
+      },
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "9",
+        "joint_N": "459",
+        "extra_N": "450",
+        "joint_over_coverage": "51",
+        "relative_extra_N": "50"
+      },
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "9",
+        "joint_N": "1080",
+        "extra_N": "1071",
+        "joint_over_coverage": "120",
+        "relative_extra_N": "119"
+      },
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "0",
+        "coverage_only_N": "9",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471654071",
+        "joint_over_coverage": "31734469163517120",
+        "relative_extra_N": "31734469163517119"
+      },
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "9",
+        "joint_N": "1809",
+        "extra_N": "1800",
+        "joint_over_coverage": "201",
+        "relative_extra_N": "200"
+      },
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "9",
+        "joint_N": "1809",
+        "extra_N": "1800",
+        "joint_over_coverage": "201",
+        "relative_extra_N": "200"
+      },
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "9",
+        "joint_N": "1809",
+        "extra_N": "1800",
+        "joint_over_coverage": "201",
+        "relative_extra_N": "200"
+      },
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "9",
+        "joint_N": "2160",
+        "extra_N": "2151",
+        "joint_over_coverage": "240",
+        "relative_extra_N": "239"
+      },
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "0",
+        "coverage_only_N": "9",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471654071",
+        "joint_over_coverage": "31734469163517120",
+        "relative_extra_N": "31734469163517119"
+      },
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "0",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "9",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471654071",
+        "joint_over_coverage": "31734469163517120",
+        "relative_extra_N": "31734469163517119"
+      },
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "0",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "9",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471654071",
+        "joint_over_coverage": "31734469163517120",
+        "relative_extra_N": "31734469163517119"
+      },
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "0",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "9",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471654071",
+        "joint_over_coverage": "31734469163517120",
+        "relative_extra_N": "31734469163517119"
+      },
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "0",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "9",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471654071",
+        "joint_over_coverage": "31734469163517120",
+        "relative_extra_N": "31734469163517119"
+      },
+      {
+        "coverage_floor": 6802,
+        "worst_ceiling": "0",
+        "mean_ceiling": "0",
+        "coverage_only_N": "9",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471654071",
+        "joint_over_coverage": "31734469163517120",
+        "relative_extra_N": "31734469163517119"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "18",
+        "joint_N": "18",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "18",
+        "joint_N": "45",
+        "extra_N": "27",
+        "joint_over_coverage": "5/2",
+        "relative_extra_N": "3/2"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "18",
+        "joint_N": "324",
+        "extra_N": "306",
+        "joint_over_coverage": "18",
+        "relative_extra_N": "17"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "18",
+        "joint_N": "1080",
+        "extra_N": "1062",
+        "joint_over_coverage": "60",
+        "relative_extra_N": "59"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "0",
+        "coverage_only_N": "18",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471654062",
+        "joint_over_coverage": "15867234581758560",
+        "relative_extra_N": "15867234581758559"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "18",
+        "joint_N": "45",
+        "extra_N": "27",
+        "joint_over_coverage": "5/2",
+        "relative_extra_N": "3/2"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "18",
+        "joint_N": "45",
+        "extra_N": "27",
+        "joint_over_coverage": "5/2",
+        "relative_extra_N": "3/2"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "18",
+        "joint_N": "324",
+        "extra_N": "306",
+        "joint_over_coverage": "18",
+        "relative_extra_N": "17"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "18",
+        "joint_N": "1080",
+        "extra_N": "1062",
+        "joint_over_coverage": "60",
+        "relative_extra_N": "59"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "0",
+        "coverage_only_N": "18",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471654062",
+        "joint_over_coverage": "15867234581758560",
+        "relative_extra_N": "15867234581758559"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "18",
+        "joint_N": "81",
+        "extra_N": "63",
+        "joint_over_coverage": "9/2",
+        "relative_extra_N": "7/2"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "18",
+        "joint_N": "81",
+        "extra_N": "63",
+        "joint_over_coverage": "9/2",
+        "relative_extra_N": "7/2"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "18",
+        "joint_N": "324",
+        "extra_N": "306",
+        "joint_over_coverage": "18",
+        "relative_extra_N": "17"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "18",
+        "joint_N": "1080",
+        "extra_N": "1062",
+        "joint_over_coverage": "60",
+        "relative_extra_N": "59"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "0",
+        "coverage_only_N": "18",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471654062",
+        "joint_over_coverage": "15867234581758560",
+        "relative_extra_N": "15867234581758559"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "18",
+        "joint_N": "324",
+        "extra_N": "306",
+        "joint_over_coverage": "18",
+        "relative_extra_N": "17"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "18",
+        "joint_N": "324",
+        "extra_N": "306",
+        "joint_over_coverage": "18",
+        "relative_extra_N": "17"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "18",
+        "joint_N": "324",
+        "extra_N": "306",
+        "joint_over_coverage": "18",
+        "relative_extra_N": "17"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "18",
+        "joint_N": "1080",
+        "extra_N": "1062",
+        "joint_over_coverage": "60",
+        "relative_extra_N": "59"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "0",
+        "coverage_only_N": "18",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471654062",
+        "joint_over_coverage": "15867234581758560",
+        "relative_extra_N": "15867234581758559"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "18",
+        "joint_N": "459",
+        "extra_N": "441",
+        "joint_over_coverage": "51/2",
+        "relative_extra_N": "49/2"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "18",
+        "joint_N": "459",
+        "extra_N": "441",
+        "joint_over_coverage": "51/2",
+        "relative_extra_N": "49/2"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "18",
+        "joint_N": "459",
+        "extra_N": "441",
+        "joint_over_coverage": "51/2",
+        "relative_extra_N": "49/2"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "18",
+        "joint_N": "1080",
+        "extra_N": "1062",
+        "joint_over_coverage": "60",
+        "relative_extra_N": "59"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "0",
+        "coverage_only_N": "18",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471654062",
+        "joint_over_coverage": "15867234581758560",
+        "relative_extra_N": "15867234581758559"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "18",
+        "joint_N": "1809",
+        "extra_N": "1791",
+        "joint_over_coverage": "201/2",
+        "relative_extra_N": "199/2"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "18",
+        "joint_N": "1809",
+        "extra_N": "1791",
+        "joint_over_coverage": "201/2",
+        "relative_extra_N": "199/2"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "18",
+        "joint_N": "1809",
+        "extra_N": "1791",
+        "joint_over_coverage": "201/2",
+        "relative_extra_N": "199/2"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "18",
+        "joint_N": "2160",
+        "extra_N": "2142",
+        "joint_over_coverage": "120",
+        "relative_extra_N": "119"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "0",
+        "coverage_only_N": "18",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471654062",
+        "joint_over_coverage": "15867234581758560",
+        "relative_extra_N": "15867234581758559"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "0",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "18",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471654062",
+        "joint_over_coverage": "15867234581758560",
+        "relative_extra_N": "15867234581758559"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "0",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "18",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471654062",
+        "joint_over_coverage": "15867234581758560",
+        "relative_extra_N": "15867234581758559"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "0",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "18",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471654062",
+        "joint_over_coverage": "15867234581758560",
+        "relative_extra_N": "15867234581758559"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "0",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "18",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471654062",
+        "joint_over_coverage": "15867234581758560",
+        "relative_extra_N": "15867234581758559"
+      },
+      {
+        "coverage_floor": 7023,
+        "worst_ceiling": "0",
+        "mean_ceiling": "0",
+        "coverage_only_N": "18",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471654062",
+        "joint_over_coverage": "15867234581758560",
+        "relative_extra_N": "15867234581758559"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "36",
+        "joint_N": "36",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "36",
+        "joint_N": "54",
+        "extra_N": "18",
+        "joint_over_coverage": "3/2",
+        "relative_extra_N": "1/2"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "36",
+        "joint_N": "324",
+        "extra_N": "288",
+        "joint_over_coverage": "9",
+        "relative_extra_N": "8"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "36",
+        "joint_N": "1080",
+        "extra_N": "1044",
+        "joint_over_coverage": "30",
+        "relative_extra_N": "29"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "0",
+        "coverage_only_N": "36",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471654044",
+        "joint_over_coverage": "7933617290879280",
+        "relative_extra_N": "7933617290879279"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "36",
+        "joint_N": "54",
+        "extra_N": "18",
+        "joint_over_coverage": "3/2",
+        "relative_extra_N": "1/2"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "36",
+        "joint_N": "54",
+        "extra_N": "18",
+        "joint_over_coverage": "3/2",
+        "relative_extra_N": "1/2"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "36",
+        "joint_N": "324",
+        "extra_N": "288",
+        "joint_over_coverage": "9",
+        "relative_extra_N": "8"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "36",
+        "joint_N": "1080",
+        "extra_N": "1044",
+        "joint_over_coverage": "30",
+        "relative_extra_N": "29"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "0",
+        "coverage_only_N": "36",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471654044",
+        "joint_over_coverage": "7933617290879280",
+        "relative_extra_N": "7933617290879279"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "36",
+        "joint_N": "108",
+        "extra_N": "72",
+        "joint_over_coverage": "3",
+        "relative_extra_N": "2"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "36",
+        "joint_N": "108",
+        "extra_N": "72",
+        "joint_over_coverage": "3",
+        "relative_extra_N": "2"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "36",
+        "joint_N": "324",
+        "extra_N": "288",
+        "joint_over_coverage": "9",
+        "relative_extra_N": "8"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "36",
+        "joint_N": "1080",
+        "extra_N": "1044",
+        "joint_over_coverage": "30",
+        "relative_extra_N": "29"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "0",
+        "coverage_only_N": "36",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471654044",
+        "joint_over_coverage": "7933617290879280",
+        "relative_extra_N": "7933617290879279"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "36",
+        "joint_N": "324",
+        "extra_N": "288",
+        "joint_over_coverage": "9",
+        "relative_extra_N": "8"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "36",
+        "joint_N": "324",
+        "extra_N": "288",
+        "joint_over_coverage": "9",
+        "relative_extra_N": "8"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "36",
+        "joint_N": "324",
+        "extra_N": "288",
+        "joint_over_coverage": "9",
+        "relative_extra_N": "8"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "36",
+        "joint_N": "1080",
+        "extra_N": "1044",
+        "joint_over_coverage": "30",
+        "relative_extra_N": "29"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "0",
+        "coverage_only_N": "36",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471654044",
+        "joint_over_coverage": "7933617290879280",
+        "relative_extra_N": "7933617290879279"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "36",
+        "joint_N": "675",
+        "extra_N": "639",
+        "joint_over_coverage": "75/4",
+        "relative_extra_N": "71/4"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "36",
+        "joint_N": "675",
+        "extra_N": "639",
+        "joint_over_coverage": "75/4",
+        "relative_extra_N": "71/4"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "36",
+        "joint_N": "675",
+        "extra_N": "639",
+        "joint_over_coverage": "75/4",
+        "relative_extra_N": "71/4"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "36",
+        "joint_N": "1080",
+        "extra_N": "1044",
+        "joint_over_coverage": "30",
+        "relative_extra_N": "29"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "0",
+        "coverage_only_N": "36",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471654044",
+        "joint_over_coverage": "7933617290879280",
+        "relative_extra_N": "7933617290879279"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "36",
+        "joint_N": "2160",
+        "extra_N": "2124",
+        "joint_over_coverage": "60",
+        "relative_extra_N": "59"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "36",
+        "joint_N": "2160",
+        "extra_N": "2124",
+        "joint_over_coverage": "60",
+        "relative_extra_N": "59"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "36",
+        "joint_N": "2160",
+        "extra_N": "2124",
+        "joint_over_coverage": "60",
+        "relative_extra_N": "59"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "36",
+        "joint_N": "2160",
+        "extra_N": "2124",
+        "joint_over_coverage": "60",
+        "relative_extra_N": "59"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "0",
+        "coverage_only_N": "36",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471654044",
+        "joint_over_coverage": "7933617290879280",
+        "relative_extra_N": "7933617290879279"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "0",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "36",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471654044",
+        "joint_over_coverage": "7933617290879280",
+        "relative_extra_N": "7933617290879279"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "0",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "36",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471654044",
+        "joint_over_coverage": "7933617290879280",
+        "relative_extra_N": "7933617290879279"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "0",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "36",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471654044",
+        "joint_over_coverage": "7933617290879280",
+        "relative_extra_N": "7933617290879279"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "0",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "36",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471654044",
+        "joint_over_coverage": "7933617290879280",
+        "relative_extra_N": "7933617290879279"
+      },
+      {
+        "coverage_floor": 7244,
+        "worst_ceiling": "0",
+        "mean_ceiling": "0",
+        "coverage_only_N": "36",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471654044",
+        "joint_over_coverage": "7933617290879280",
+        "relative_extra_N": "7933617290879279"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "108",
+        "joint_N": "108",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "108",
+        "joint_N": "108",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "108",
+        "joint_N": "324",
+        "extra_N": "216",
+        "joint_over_coverage": "3",
+        "relative_extra_N": "2"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "108",
+        "joint_N": "1080",
+        "extra_N": "972",
+        "joint_over_coverage": "10",
+        "relative_extra_N": "9"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "0",
+        "coverage_only_N": "108",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471653972",
+        "joint_over_coverage": "2644539096959760",
+        "relative_extra_N": "2644539096959759"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "108",
+        "joint_N": "108",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "108",
+        "joint_N": "108",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "108",
+        "joint_N": "324",
+        "extra_N": "216",
+        "joint_over_coverage": "3",
+        "relative_extra_N": "2"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "108",
+        "joint_N": "1080",
+        "extra_N": "972",
+        "joint_over_coverage": "10",
+        "relative_extra_N": "9"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "0",
+        "coverage_only_N": "108",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471653972",
+        "joint_over_coverage": "2644539096959760",
+        "relative_extra_N": "2644539096959759"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "108",
+        "joint_N": "108",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "108",
+        "joint_N": "108",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "108",
+        "joint_N": "324",
+        "extra_N": "216",
+        "joint_over_coverage": "3",
+        "relative_extra_N": "2"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "108",
+        "joint_N": "1080",
+        "extra_N": "972",
+        "joint_over_coverage": "10",
+        "relative_extra_N": "9"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "0",
+        "coverage_only_N": "108",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471653972",
+        "joint_over_coverage": "2644539096959760",
+        "relative_extra_N": "2644539096959759"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "108",
+        "joint_N": "324",
+        "extra_N": "216",
+        "joint_over_coverage": "3",
+        "relative_extra_N": "2"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "108",
+        "joint_N": "324",
+        "extra_N": "216",
+        "joint_over_coverage": "3",
+        "relative_extra_N": "2"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "108",
+        "joint_N": "324",
+        "extra_N": "216",
+        "joint_over_coverage": "3",
+        "relative_extra_N": "2"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "108",
+        "joint_N": "1080",
+        "extra_N": "972",
+        "joint_over_coverage": "10",
+        "relative_extra_N": "9"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "0",
+        "coverage_only_N": "108",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471653972",
+        "joint_over_coverage": "2644539096959760",
+        "relative_extra_N": "2644539096959759"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "108",
+        "joint_N": "720",
+        "extra_N": "612",
+        "joint_over_coverage": "20/3",
+        "relative_extra_N": "17/3"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "108",
+        "joint_N": "720",
+        "extra_N": "612",
+        "joint_over_coverage": "20/3",
+        "relative_extra_N": "17/3"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "108",
+        "joint_N": "720",
+        "extra_N": "612",
+        "joint_over_coverage": "20/3",
+        "relative_extra_N": "17/3"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "108",
+        "joint_N": "1080",
+        "extra_N": "972",
+        "joint_over_coverage": "10",
+        "relative_extra_N": "9"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "0",
+        "coverage_only_N": "108",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471653972",
+        "joint_over_coverage": "2644539096959760",
+        "relative_extra_N": "2644539096959759"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "108",
+        "joint_N": "2160",
+        "extra_N": "2052",
+        "joint_over_coverage": "20",
+        "relative_extra_N": "19"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "108",
+        "joint_N": "2160",
+        "extra_N": "2052",
+        "joint_over_coverage": "20",
+        "relative_extra_N": "19"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "108",
+        "joint_N": "2160",
+        "extra_N": "2052",
+        "joint_over_coverage": "20",
+        "relative_extra_N": "19"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "108",
+        "joint_N": "2160",
+        "extra_N": "2052",
+        "joint_over_coverage": "20",
+        "relative_extra_N": "19"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "0",
+        "coverage_only_N": "108",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471653972",
+        "joint_over_coverage": "2644539096959760",
+        "relative_extra_N": "2644539096959759"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "0",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "108",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471653972",
+        "joint_over_coverage": "2644539096959760",
+        "relative_extra_N": "2644539096959759"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "0",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "108",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471653972",
+        "joint_over_coverage": "2644539096959760",
+        "relative_extra_N": "2644539096959759"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "0",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "108",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471653972",
+        "joint_over_coverage": "2644539096959760",
+        "relative_extra_N": "2644539096959759"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "0",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "108",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471653972",
+        "joint_over_coverage": "2644539096959760",
+        "relative_extra_N": "2644539096959759"
+      },
+      {
+        "coverage_floor": 7465,
+        "worst_ceiling": "0",
+        "mean_ceiling": "0",
+        "coverage_only_N": "108",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471653972",
+        "joint_over_coverage": "2644539096959760",
+        "relative_extra_N": "2644539096959759"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "180",
+        "joint_N": "180",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "180",
+        "joint_N": "180",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "180",
+        "joint_N": "540",
+        "extra_N": "360",
+        "joint_over_coverage": "3",
+        "relative_extra_N": "2"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "180",
+        "joint_N": "1080",
+        "extra_N": "900",
+        "joint_over_coverage": "6",
+        "relative_extra_N": "5"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "0",
+        "coverage_only_N": "180",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471653900",
+        "joint_over_coverage": "1586723458175856",
+        "relative_extra_N": "1586723458175855"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "180",
+        "joint_N": "180",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "180",
+        "joint_N": "180",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "180",
+        "joint_N": "540",
+        "extra_N": "360",
+        "joint_over_coverage": "3",
+        "relative_extra_N": "2"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "180",
+        "joint_N": "1080",
+        "extra_N": "900",
+        "joint_over_coverage": "6",
+        "relative_extra_N": "5"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "0",
+        "coverage_only_N": "180",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471653900",
+        "joint_over_coverage": "1586723458175856",
+        "relative_extra_N": "1586723458175855"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "180",
+        "joint_N": "180",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "180",
+        "joint_N": "180",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "180",
+        "joint_N": "540",
+        "extra_N": "360",
+        "joint_over_coverage": "3",
+        "relative_extra_N": "2"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "180",
+        "joint_N": "1080",
+        "extra_N": "900",
+        "joint_over_coverage": "6",
+        "relative_extra_N": "5"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "0",
+        "coverage_only_N": "180",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471653900",
+        "joint_over_coverage": "1586723458175856",
+        "relative_extra_N": "1586723458175855"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "180",
+        "joint_N": "540",
+        "extra_N": "360",
+        "joint_over_coverage": "3",
+        "relative_extra_N": "2"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "180",
+        "joint_N": "540",
+        "extra_N": "360",
+        "joint_over_coverage": "3",
+        "relative_extra_N": "2"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "180",
+        "joint_N": "540",
+        "extra_N": "360",
+        "joint_over_coverage": "3",
+        "relative_extra_N": "2"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "180",
+        "joint_N": "1080",
+        "extra_N": "900",
+        "joint_over_coverage": "6",
+        "relative_extra_N": "5"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "0",
+        "coverage_only_N": "180",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471653900",
+        "joint_over_coverage": "1586723458175856",
+        "relative_extra_N": "1586723458175855"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "180",
+        "joint_N": "720",
+        "extra_N": "540",
+        "joint_over_coverage": "4",
+        "relative_extra_N": "3"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "180",
+        "joint_N": "720",
+        "extra_N": "540",
+        "joint_over_coverage": "4",
+        "relative_extra_N": "3"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "180",
+        "joint_N": "720",
+        "extra_N": "540",
+        "joint_over_coverage": "4",
+        "relative_extra_N": "3"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "180",
+        "joint_N": "1080",
+        "extra_N": "900",
+        "joint_over_coverage": "6",
+        "relative_extra_N": "5"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "0",
+        "coverage_only_N": "180",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471653900",
+        "joint_over_coverage": "1586723458175856",
+        "relative_extra_N": "1586723458175855"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "180",
+        "joint_N": "2160",
+        "extra_N": "1980",
+        "joint_over_coverage": "12",
+        "relative_extra_N": "11"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "180",
+        "joint_N": "2160",
+        "extra_N": "1980",
+        "joint_over_coverage": "12",
+        "relative_extra_N": "11"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "180",
+        "joint_N": "2160",
+        "extra_N": "1980",
+        "joint_over_coverage": "12",
+        "relative_extra_N": "11"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "180",
+        "joint_N": "2160",
+        "extra_N": "1980",
+        "joint_over_coverage": "12",
+        "relative_extra_N": "11"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "0",
+        "coverage_only_N": "180",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471653900",
+        "joint_over_coverage": "1586723458175856",
+        "relative_extra_N": "1586723458175855"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "0",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "180",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471653900",
+        "joint_over_coverage": "1586723458175856",
+        "relative_extra_N": "1586723458175855"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "0",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "180",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471653900",
+        "joint_over_coverage": "1586723458175856",
+        "relative_extra_N": "1586723458175855"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "0",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "180",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471653900",
+        "joint_over_coverage": "1586723458175856",
+        "relative_extra_N": "1586723458175855"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "0",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "180",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471653900",
+        "joint_over_coverage": "1586723458175856",
+        "relative_extra_N": "1586723458175855"
+      },
+      {
+        "coverage_floor": 7686,
+        "worst_ceiling": "0",
+        "mean_ceiling": "0",
+        "coverage_only_N": "180",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471653900",
+        "joint_over_coverage": "1586723458175856",
+        "relative_extra_N": "1586723458175855"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "540",
+        "joint_N": "540",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "540",
+        "joint_N": "540",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "540",
+        "joint_N": "540",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "540",
+        "joint_N": "1080",
+        "extra_N": "540",
+        "joint_over_coverage": "2",
+        "relative_extra_N": "1"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "0",
+        "coverage_only_N": "540",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471653540",
+        "joint_over_coverage": "528907819391952",
+        "relative_extra_N": "528907819391951"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "540",
+        "joint_N": "540",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "540",
+        "joint_N": "540",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "540",
+        "joint_N": "540",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "540",
+        "joint_N": "1080",
+        "extra_N": "540",
+        "joint_over_coverage": "2",
+        "relative_extra_N": "1"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "0",
+        "coverage_only_N": "540",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471653540",
+        "joint_over_coverage": "528907819391952",
+        "relative_extra_N": "528907819391951"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "540",
+        "joint_N": "540",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "540",
+        "joint_N": "540",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "540",
+        "joint_N": "540",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "540",
+        "joint_N": "1080",
+        "extra_N": "540",
+        "joint_over_coverage": "2",
+        "relative_extra_N": "1"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "0",
+        "coverage_only_N": "540",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471653540",
+        "joint_over_coverage": "528907819391952",
+        "relative_extra_N": "528907819391951"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "540",
+        "joint_N": "540",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "540",
+        "joint_N": "540",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "540",
+        "joint_N": "540",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "540",
+        "joint_N": "1080",
+        "extra_N": "540",
+        "joint_over_coverage": "2",
+        "relative_extra_N": "1"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "0",
+        "coverage_only_N": "540",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471653540",
+        "joint_over_coverage": "528907819391952",
+        "relative_extra_N": "528907819391951"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "540",
+        "joint_N": "1080",
+        "extra_N": "540",
+        "joint_over_coverage": "2",
+        "relative_extra_N": "1"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "540",
+        "joint_N": "1080",
+        "extra_N": "540",
+        "joint_over_coverage": "2",
+        "relative_extra_N": "1"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "540",
+        "joint_N": "1080",
+        "extra_N": "540",
+        "joint_over_coverage": "2",
+        "relative_extra_N": "1"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "540",
+        "joint_N": "1080",
+        "extra_N": "540",
+        "joint_over_coverage": "2",
+        "relative_extra_N": "1"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "0",
+        "coverage_only_N": "540",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471653540",
+        "joint_over_coverage": "528907819391952",
+        "relative_extra_N": "528907819391951"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "540",
+        "joint_N": "2160",
+        "extra_N": "1620",
+        "joint_over_coverage": "4",
+        "relative_extra_N": "3"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "540",
+        "joint_N": "2160",
+        "extra_N": "1620",
+        "joint_over_coverage": "4",
+        "relative_extra_N": "3"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "540",
+        "joint_N": "2160",
+        "extra_N": "1620",
+        "joint_over_coverage": "4",
+        "relative_extra_N": "3"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "540",
+        "joint_N": "2160",
+        "extra_N": "1620",
+        "joint_over_coverage": "4",
+        "relative_extra_N": "3"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "0",
+        "coverage_only_N": "540",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471653540",
+        "joint_over_coverage": "528907819391952",
+        "relative_extra_N": "528907819391951"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "0",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "540",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471653540",
+        "joint_over_coverage": "528907819391952",
+        "relative_extra_N": "528907819391951"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "0",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "540",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471653540",
+        "joint_over_coverage": "528907819391952",
+        "relative_extra_N": "528907819391951"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "0",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "540",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471653540",
+        "joint_over_coverage": "528907819391952",
+        "relative_extra_N": "528907819391951"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "0",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "540",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471653540",
+        "joint_over_coverage": "528907819391952",
+        "relative_extra_N": "528907819391951"
+      },
+      {
+        "coverage_floor": 7907,
+        "worst_ceiling": "0",
+        "mean_ceiling": "0",
+        "coverage_only_N": "540",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471653540",
+        "joint_over_coverage": "528907819391952",
+        "relative_extra_N": "528907819391951"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "8640",
+        "joint_N": "8640",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "8640",
+        "joint_N": "8640",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "8640",
+        "joint_N": "8640",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "8640",
+        "joint_N": "8640",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "1/20",
+        "mean_ceiling": "0",
+        "coverage_only_N": "8640",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471645440",
+        "joint_over_coverage": "33056738711997",
+        "relative_extra_N": "33056738711996"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "8640",
+        "joint_N": "8640",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "8640",
+        "joint_N": "8640",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "8640",
+        "joint_N": "8640",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "8640",
+        "joint_N": "8640",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "1/100",
+        "mean_ceiling": "0",
+        "coverage_only_N": "8640",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471645440",
+        "joint_over_coverage": "33056738711997",
+        "relative_extra_N": "33056738711996"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "8640",
+        "joint_N": "8640",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "8640",
+        "joint_N": "8640",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "8640",
+        "joint_N": "8640",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "8640",
+        "joint_N": "8640",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "1/200",
+        "mean_ceiling": "0",
+        "coverage_only_N": "8640",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471645440",
+        "joint_over_coverage": "33056738711997",
+        "relative_extra_N": "33056738711996"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "8640",
+        "joint_N": "8640",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "8640",
+        "joint_N": "8640",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "8640",
+        "joint_N": "8640",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "8640",
+        "joint_N": "8640",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "1/1000",
+        "mean_ceiling": "0",
+        "coverage_only_N": "8640",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471645440",
+        "joint_over_coverage": "33056738711997",
+        "relative_extra_N": "33056738711996"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "8640",
+        "joint_N": "8640",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "8640",
+        "joint_N": "8640",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "8640",
+        "joint_N": "8640",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "8640",
+        "joint_N": "8640",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "1/2000",
+        "mean_ceiling": "0",
+        "coverage_only_N": "8640",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471645440",
+        "joint_over_coverage": "33056738711997",
+        "relative_extra_N": "33056738711996"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "8640",
+        "joint_N": "8640",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "8640",
+        "joint_N": "8640",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "8640",
+        "joint_N": "8640",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "8640",
+        "joint_N": "8640",
+        "extra_N": "0",
+        "joint_over_coverage": "1",
+        "relative_extra_N": "0"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "1/10000",
+        "mean_ceiling": "0",
+        "coverage_only_N": "8640",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471645440",
+        "joint_over_coverage": "33056738711997",
+        "relative_extra_N": "33056738711996"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "0",
+        "mean_ceiling": "1/200",
+        "coverage_only_N": "8640",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471645440",
+        "joint_over_coverage": "33056738711997",
+        "relative_extra_N": "33056738711996"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "0",
+        "mean_ceiling": "1/2000",
+        "coverage_only_N": "8640",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471645440",
+        "joint_over_coverage": "33056738711997",
+        "relative_extra_N": "33056738711996"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "0",
+        "mean_ceiling": "1/20000",
+        "coverage_only_N": "8640",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471645440",
+        "joint_over_coverage": "33056738711997",
+        "relative_extra_N": "33056738711996"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "0",
+        "mean_ceiling": "1/200000",
+        "coverage_only_N": "8640",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471645440",
+        "joint_over_coverage": "33056738711997",
+        "relative_extra_N": "33056738711996"
+      },
+      {
+        "coverage_floor": 8128,
+        "worst_ceiling": "0",
+        "mean_ceiling": "0",
+        "coverage_only_N": "8640",
+        "joint_N": "285610222471654080",
+        "extra_N": "285610222471645440",
+        "joint_over_coverage": "33056738711997",
+        "relative_extra_N": "33056738711996"
+      }
+    ],
+    "ratio_histogram": [
+      [
+        "1",
+        50
+      ],
+      [
+        "4/3",
+        1
+      ],
+      [
+        "3/2",
+        3
+      ],
+      [
+        "2",
+        8
+      ],
+      [
+        "5/2",
+        3
+      ],
+      [
+        "3",
+        14
+      ],
+      [
+        "4",
+        7
+      ],
+      [
+        "40/9",
+        1
+      ],
+      [
+        "9/2",
+        2
+      ],
+      [
+        "5",
+        2
+      ],
+      [
+        "6",
+        5
+      ],
+      [
+        "20/3",
+        3
+      ],
+      [
+        "9",
+        8
+      ],
+      [
+        "10",
+        5
+      ],
+      [
+        "12",
+        4
+      ],
+      [
+        "18",
+        6
+      ],
+      [
+        "75/4",
+        3
+      ],
+      [
+        "20",
+        4
+      ],
+      [
+        "51/2",
+        3
+      ],
+      [
+        "30",
+        5
+      ],
+      [
+        "36",
+        6
+      ],
+      [
+        "51",
+        3
+      ],
+      [
+        "60",
+        9
+      ],
+      [
+        "201/2",
+        3
+      ],
+      [
+        "120",
+        6
+      ],
+      [
+        "201",
+        3
+      ],
+      [
+        "240",
+        1
+      ],
+      [
+        "33056738711997",
+        11
+      ],
+      [
+        "528907819391952",
+        11
+      ],
+      [
+        "1586723458175856",
+        11
+      ],
+      [
+        "2644539096959760",
+        11
+      ],
+      [
+        "7933617290879280",
+        11
+      ],
+      [
+        "15867234581758560",
+        11
+      ],
+      [
+        "31734469163517120",
+        11
+      ]
+    ],
+    "extra_histogram": [
+      [
+        "0",
+        50
+      ],
+      [
+        "3",
+        1
+      ],
+      [
+        "18",
+        3
+      ],
+      [
+        "27",
+        3
+      ],
+      [
+        "31",
+        1
+      ],
+      [
+        "36",
+        2
+      ],
+      [
+        "63",
+        2
+      ],
+      [
+        "72",
+        4
+      ],
+      [
+        "216",
+        6
+      ],
+      [
+        "288",
+        6
+      ],
+      [
+        "306",
+        6
+      ],
+      [
+        "315",
+        6
+      ],
+      [
+        "360",
+        6
+      ],
+      [
+        "441",
+        3
+      ],
+      [
+        "450",
+        3
+      ],
+      [
+        "540",
+        11
+      ],
+      [
+        "612",
+        3
+      ],
+      [
+        "639",
+        3
+      ],
+      [
+        "900",
+        5
+      ],
+      [
+        "972",
+        5
+      ],
+      [
+        "1044",
+        5
+      ],
+      [
+        "1062",
+        5
+      ],
+      [
+        "1071",
+        5
+      ],
+      [
+        "1620",
+        4
+      ],
+      [
+        "1791",
+        3
+      ],
+      [
+        "1800",
+        3
+      ],
+      [
+        "1980",
+        4
+      ],
+      [
+        "2052",
+        4
+      ],
+      [
+        "2124",
+        4
+      ],
+      [
+        "2142",
+        1
+      ],
+      [
+        "2151",
+        1
+      ],
+      [
+        "285610222471645440",
+        11
+      ],
+      [
+        "285610222471653540",
+        11
+      ],
+      [
+        "285610222471653900",
+        11
+      ],
+      [
+        "285610222471653972",
+        11
+      ],
+      [
+        "285610222471654044",
+        11
+      ],
+      [
+        "285610222471654062",
+        11
+      ],
+      [
+        "285610222471654071",
+        11
+      ]
+    ],
+    "ratio_caps": [
+      {
+        "cap": "1",
+        "feasible_count": 50,
+        "held_by_cap": 195
+      },
+      {
+        "cap": "3/2",
+        "feasible_count": 54,
+        "held_by_cap": 191
+      },
+      {
+        "cap": "2",
+        "feasible_count": 62,
+        "held_by_cap": 183
+      },
+      {
+        "cap": "4",
+        "feasible_count": 86,
+        "held_by_cap": 159
+      },
+      {
+        "cap": "8",
+        "feasible_count": 99,
+        "held_by_cap": 146
+      },
+      {
+        "cap": "16",
+        "feasible_count": 116,
+        "held_by_cap": 129
+      },
+      {
+        "cap": "32",
+        "feasible_count": 137,
+        "held_by_cap": 108
+      },
+      {
+        "cap": "64",
+        "feasible_count": 155,
+        "held_by_cap": 90
+      },
+      {
+        "cap": "128",
+        "feasible_count": 164,
+        "held_by_cap": 81
+      },
+      {
+        "cap": "256",
+        "feasible_count": 168,
+        "held_by_cap": 77
+      },
+      {
+        "cap": "1024",
+        "feasible_count": 168,
+        "held_by_cap": 77
+      }
+    ],
+    "positive_count": 195,
+    "max_ratio": "31734469163517120",
+    "max_extra_N": "285610222471654071",
+    "prior_impossible": 35,
+    "scope": "ordinary synthetic exact denominator size as abstract resource count, not measured money, energy, runtime, or physical performance",
+    "exact": true,
+    "mismatch": 0,
+    "band_pins": [
+      {
+        "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+        "sha": "dc33ef3d557ee352ae044354d4d5720e3514534b",
+        "path": "benchmarks/results/scm-gate002-r268-next-lineage-scope-bands.json",
+        "blob": "335980c906f3f8efcaf6f00efab172195ad641bf"
+      }
+    ],
+    "prior_band_pins": [
+      {
+        "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+        "sha": "70f8f48089f4dd830a9f1e51c6ae58b95b349095",
+        "path": "benchmarks/results/scm-gate002-r267-next-chain-lineage-bands.json",
+        "blob": "7b5225be96ae74e6503b7a351cd83cfeb7efa6e6"
+      }
+    ],
+    "summary": "245 exact extra-denominator rows;34 ratio/38 extra-count unique,195 positive, cap counts matched; abstract stipulated count, not cost measured."
+  },
+  "navigation": {
+    "packets": 1587,
+    "json_records": 1589,
+    "blob_paths": 4770,
+    "source_run": 53178559942,
+    "final_run": 53178636093,
+    "source_job": 164676771218,
+    "final_job": 164677010997,
+    "actual_ci_tests": 4748,
+    "final_ci_passed": true,
+    "scope": "Both source and archive CI actual4748 passes,0 failures; no actual qualified water."
+  },
+  "scm": {
+    "actual_host": {
+      "focused": 5216,
+      "accepted": 64,
+      "held": 5152,
+      "source_margins": 96,
+      "actual_sensing": false,
+      "actual_communication": false,
+      "entity_identified": false,
+      "measured_false_positive_rate": null,
+      "regions": 17,
+      "cumulative_exact": 245,
+      "coverage_endpoint_sufficient": 50,
+      "extra_N_required": 195,
+      "impossible": 35,
+      "unique_ratios": 34,
+      "unique_extra_counts": 38
+    },
+    "source_run": 53178535473,
+    "source_job": 164676688896,
+    "raw": {
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "dc33ef3d557ee352ae044354d4d5720e3514534b",
+      "path": "benchmarks/results/scm-gate002-r268-next-lineage-scope-controls.json",
+      "blob": "7890d67f0b234e4f31771020fac6212d275d2a37"
+    },
+    "theory": {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "9fd778efa089ed4fbe9f62a184026ddd6e7b4dd8",
+      "path": "research/integration/scm/2027-01-01-r268-visibility-hinge-normalized-variance-contributions.json",
+      "blob": "5e092805312b357aa33d063973299e14d924d51d"
+    },
+    "scope": "Exact extra denominator and ratio sensitivity, not monetary/runtime/physical cost.",
+    "prior_failure": {
+      "source": "f761efd17ca0910d06b38f0f23b78eda312f6c3b",
+      "run": 53126245400,
+      "jobs": [
+        164512414353,
+        164512414104
+      ],
+      "original_fixture_blobs": [
+        "406620f5cae4928c427caec6f075fb5079e6260d",
+        "7bca04950c12af866509dbdab60a37b3d7d54d85"
+      ],
+      "archive": {
+        "commit": "c50c62a137037a6addfcdd3e36f2b8a08af67676",
+        "path": "benchmarks/results/r227-initial-scoped-failure.json",
+        "blob": "95a31ddd774badbf60414c81f6e96b1400ff84b9"
+      },
+      "correction": "Distinct changed-value fixture and variable shadowing fixed; gate unchanged.",
+      "corrected_scope": 53126342608
+    },
+    "bands": {
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "dc33ef3d557ee352ae044354d4d5720e3514534b",
+      "path": "benchmarks/results/scm-gate002-r268-next-lineage-scope-bands.json",
+      "blob": "335980c906f3f8efcaf6f00efab172195ad641bf"
+    },
+    "bands_job": 164676688943,
+    "initial_result": {
+      "source": "5c5316a7c183ca52f05fc5afe0e0c52c3821743a",
+      "run": 53136737831,
+      "job": 164545183418,
+      "status": "success",
+      "stdout": "Transport closed; full stdout unavailable, no archived full packet claim",
+      "compact_source": "525dbcba96ef7b51fec4c0e6bc2f9636b964683a",
+      "compact_run": 53136909077,
+      "compact_jobs": [
+        164545735239,
+        164545735481
+      ],
+      "unchanged_experiment_blob": "d67b47a6304136cf91ab077b5556b277d2dfd130"
+    },
+    "band_partitions": [
+      {
+        "band": "all",
+        "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+        "sha": "dc33ef3d557ee352ae044354d4d5720e3514534b",
+        "path": "benchmarks/results/scm-gate002-r268-next-lineage-scope-bands.json",
+        "blob": "335980c906f3f8efcaf6f00efab172195ad641bf"
+      }
+    ]
+  },
+  "model": {
+    "observed": {
+      "models": 364,
+      "full": 364,
+      "abbreviated": 0,
+      "code": 16,
+      "code_license_unknown": 2
+    },
+    "watch": {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "12bb8584069470f35794b3ea63808d787e520dba",
+      "path": "docs/model-registry/r268-publisher-watch.json",
+      "blob": "d9bf9d6b286147e5dbce36382d8bc432a3d8ddc6"
+    },
+    "actual_native_devices": 0,
+    "authorization": false,
+    "actual_structural": {
+      "pin": {
+        "repo": "KitvisetLabs/Kitviset-AI-App",
+        "sha": "12bb8584069470f35794b3ea63808d787e520dba",
+        "path": "docs/model-registry/structural-validation-result-364-r268.json",
+        "blob": "f1d29c6b1b2bf656f2c7fcd39d74f0e6b90ffaf0"
+      },
+      "source": "1d2b30192346609863308446c84f07f13f68e479",
+      "run": 53178535211,
+      "job": 164676688181,
+      "full": 364,
+      "code": 16,
+      "unknown_license": 2
+    }
+  },
+  "dataset": {
+    "records": 74,
+    "unique": 74,
+    "release_blobs_exact": true,
+    "releases": 25,
+    "raw_publication": false,
+    "complete_account_export": false,
+    "screened": 74
+  },
+  "owner_site_designation": {
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "site_name_th": "สวนสาระธรรมวาสนาบารมี",
+    "scope": "owner-designated first terrestrial site, public POI only",
+    "land_rights": null,
+    "build_permission": null,
+    "peace_efficacy": null
+  },
+  "review": [
+    {
+      "id": "CORE:AI-Social-Universe",
+      "name": "AI-Social-Universe",
+      "pr": 3,
+      "sha": "d8e28a6733c67d0af4afa4c84784e19674db5646",
+      "unmerged": true,
+      "state": "open",
+      "mergeable": true,
+      "base": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+      "verification": "R268 exact unmerged review heads; QGR/KC conflict held."
+    },
+    {
+      "id": "CORE:Ketskaew-Chulamani-Research",
+      "name": "Ketskaew-Chulamani-Research",
+      "pr": 2,
+      "sha": "6a903ff8d603997b05eac3b64d5fd387b1668979",
+      "unmerged": true,
+      "state": "open",
+      "mergeable": false,
+      "base": "37e538e49c98311352248033b781d75cb5cc104b",
+      "verification": "R268 exact unmerged review heads; QGR/KC conflict held."
+    },
+    {
+      "id": "CORE:Quantum-Gravity-Research",
+      "name": "Quantum-Gravity-Research",
+      "pr": 4,
+      "sha": "3ba3366120ecfb16ccb900afe5aefae429aef8b0",
+      "unmerged": true,
+      "state": "open",
+      "mergeable": false,
+      "base": "8b48bc91642d8029715ce7a93edfce38394ec336",
+      "verification": "R268 exact unmerged review heads; QGR/KC conflict held."
+    },
+    {
+      "id": "CORE:Contactless-Propulsion-Research",
+      "name": "Contactless-Propulsion-Research",
+      "pr": 5,
+      "sha": "023b12a92f536831b902b2d6e30647596310fcf0",
+      "unmerged": true,
+      "state": "open",
+      "mergeable": true,
+      "base": "56aa2ec1d196daafad2f62fb302c8e1a161b2f1a",
+      "verification": "R268 exact unmerged review heads; QGR/KC conflict held."
+    }
+  ],
+  "publication": {
+    "policy": {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "05f1e7542386bc2f7ced0011eb837b0d730a1d28",
+      "path": "research/integration/GITHUB_FIRST_RESEARCH_PUBLICATION_2027-01-01.md",
+      "blob": "2ad8707a0b72a89c874f67e221a03200bb3ae9ad"
+    },
+    "examples": [
+      {
+        "lane": "SCM",
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "commit": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+        "path": "research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md",
+        "blob": "7679c183f1d0e0b64f5328287359b9cc7fa08f36",
+        "link": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/fc8ffa34342879c87d2c394c9f5028f03919e7d6/research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md"
+      },
+      {
+        "lane": "AWG",
+        "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+        "commit": "3013cc971eceff6867ee3bdeda3b4fb24ff475d7",
+        "path": "docs/aw_g03ji_rao_rice_matched_water_productivity.json",
+        "blob": "93a0c6acb7f83ccc0b511e874e545a7c33123354",
+        "link": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/3013cc971eceff6867ee3bdeda3b4fb24ff475d7/docs/aw_g03ji_rao_rice_matched_water_productivity.json"
+      },
+      {
+        "lane": "AIR",
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "commit": "8bf2436fc2dc8c46746881b7e06311bf7b01eaed",
+        "path": "research/external-sources/2027-01-01-air-nitrogen.md",
+        "blob": "76ccc2575543434ae403a852f8566b3c5844d020",
+        "link": "https://github.com/KitvisetLabs/Pangola-Grass/blob/8bf2436fc2dc8c46746881b7e06311bf7b01eaed/research/external-sources/2027-01-01-air-nitrogen.md"
+      },
+      {
+        "lane": "FUEL",
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "commit": "c4ca0cda06a864b04d0c8051fb326be182942fb8",
+        "path": "research/external-sources/2027-01-01-biomass-fuels.md",
+        "blob": "50d3cef4ba9add5ecd6a5ab9ddb85bdbb4b1f469",
+        "link": "https://github.com/KitvisetLabs/Pangola-Grass/blob/c4ca0cda06a864b04d0c8051fb326be182942fb8/research/external-sources/2027-01-01-biomass-fuels.md"
+      },
+      {
+        "lane": "FOOD",
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "commit": "7490935b601781965bc1e6713c07c1cdabd76237",
+        "path": "research/operations/PG_R204_FOOD_KEBS_PRODUCT_SITE_GATE_2027-01-01.md",
+        "blob": "107f9616d6b04d2290902c92615315ce26e8aabc",
+        "link": "https://github.com/KitvisetLabs/Pangola-Grass/blob/7490935b601781965bc1e6713c07c1cdabd76237/research/operations/PG_R204_FOOD_KEBS_PRODUCT_SITE_GATE_2027-01-01.md"
+      }
+    ],
+    "all_16_internal_required": true,
+    "external_credit_required": true,
+    "queue_repair": {
+      "scheduled_captions_checked": 16,
+      "exact_internal_after_repair": 16,
+      "posts_created": 0,
+      "schedule_changed": false,
+      "already_sent_scm_not_duplicated": true,
+      "scope": "Scheduled posts readback only; sent delivery not asserted."
+    },
+    "queue_repair_followup": {
+      "sent_pairs_verified": 8,
+      "sent_captions_exact": 16,
+      "scope": "All eight repaired core pairs confirmed actual sent and exact internal artifact links; known caption external credit omission historical, future six prompt gates verified; no duplicates."
+    },
+    "caption_gate": {
+      "core_aw": {
+        "post_ids": [
+          "6b3761737dc5efb2731d0672",
+          "6b376170bb0f54f22d512d34"
+        ],
+        "artifact": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/2db20f39db9d4deabd4811677177cfa032601cd4/docs/aw_m01il_liu_soy_film_flux_vs_efficiency.json",
+        "creator": "Liu et al. (2019)",
+        "external_citation": "https://doi.org/10.1016/j.cej.2019.03.152",
+        "receipt": "sent exact artifact; caption-level external citation absent",
+        "next": "future normal slot check both creator and DOI plus immutable link"
+      },
+      "special_awg": {
+        "post_ids": [
+          "6b3772671ce30ac4b7f081c4",
+          "6b3772647dc5efb27323c723"
+        ],
+        "artifact": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/78b56a8808c4c3ddca41c48191a1917698230f83/docs/AW_G03EK_MARGINAL_ELIGIBLE_FIELD_DELIVERY.md",
+        "blob": "8d30e06a3633c1c50e89fd805622a9fa3f8e2080",
+        "receipt": "sent both correct file on mutable main; exact historical version verified; original synthetic arithmetic",
+        "next": "future normal slot use immutable file; no unrelated DOI"
+      },
+      "repost": false,
+      "edit_sent": false,
+      "updated_automation_prompts": [
+        {
+          "id": "Automation_a2c51006919c819191c3730e683368e7",
+          "success": true
+        },
+        {
+          "id": "Automation_e49f4924082c8191a7a17ef1e471b317",
+          "success": true
+        },
+        {
+          "id": "Automation_dfcf1351f2d481918574b3f3ba2c06cc",
+          "success": true,
+          "schedule_unchanged": true
+        },
+        {
+          "id": "Automation_2bb65e8a0de48191808111b1214c169f",
+          "success": true,
+          "schedule_unchanged": true
+        },
+        {
+          "id": "Automation_9d4e6602872081918c1a5b9dc2487fba",
+          "success": true,
+          "schedule_unchanged": true
+        },
+        {
+          "id": "Automation_24d6e77b1e7081918a450e016eca6dde",
+          "success": true,
+          "schedule_unchanged": true
+        }
+      ],
+      "all_six_verified": true,
+      "unchanged_schedules": true,
+      "scope": "Prompt-only forward corrections core and all5 special, no edits or new posts; next normal slots will verify."
+    },
+    "ref_gate_r247": {
+      "pin": {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "sha": "946b050a903b25f33e574ded2d4d7f038649a6be",
+        "path": "research/integration/PUBLICATION_REF_GATE_R247.md",
+        "blob": "9b36b05663d2fbd3fc3d85cb192dc46204458eb7"
+      },
+      "live_checks": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "ref": "50d3cef4ba9add5ecd6a5ab9ddb85bdbb4b1f469",
+          "path": "research/external-sources/2027-01-01-biomass-fuels.md",
+          "blob": null,
+          "success": false
+        },
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "ref": "c4ca0cda06a864b04d0c8051fb326be182942fb8",
+          "path": "research/external-sources/2027-01-01-biomass-fuels.md",
+          "blob": "50d3cef4ba9add5ecd6a5ab9ddb85bdbb4b1f469",
+          "success": true
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "ref": "78b56a8808c4c3ddca41c48191a1917698230f83",
+          "path": "docs/AW_G03EK_MARGINAL_ELIGIBLE_FIELD_DELIVERY.md",
+          "blob": "8d30e06a3633c1c50e89fd805622a9fa3f8e2080",
+          "success": true
+        }
+      ],
+      "six_prompt_updates": true,
+      "schedule_unchanged": true,
+      "repost": false,
+      "scope": "Wrong blob-as-ref rejected, expected correct commit file readback. Future preflight both channels."
+    }
+  },
+  "prior_ci": {
+    "success": true,
+    "source_runs": [
+      53177461514,
+      53177961113,
+      53178038772
+    ],
+    "scope": "R267 root/central/handoff full CI passed."
+  },
+  "ci_summary": "R268 scoped UQ and Kit passed, AW source/archive model and policy passed 4748 tests; other broad checks snapshot pending; QGR/KC conflict held.",
+  "lkl_correction": {
+    "initial_commit": "c59a9937bb16fb8caef16550ba3e6982d8fc1ade",
+    "initial_run": 53120887620,
+    "initial_job": 164495658670,
+    "diagnostic_commit": "f0e0bf07e0aa1e870e0eafcf347d11865f169b4f",
+    "diagnostic_run": 53121429730,
+    "diagnostic_job": 164497354866,
+    "corrected_commit": "7385ba13e7235090d77e3c1a995343135cea6ada",
+    "corrected_run": 53121771635,
+    "corrected_job": 164498434526,
+    "conclusion": "success",
+    "exact": 11,
+    "edition_difference_rows": [
+      {
+        "row": "167.1",
+        "cst": 4231,
+        "operations": 5
+      },
+      {
+        "row": "168.1",
+        "cst": 4232,
+        "operations": 5
+      }
+    ],
+    "cst_paragraphs": 4241,
+    "matched_last": 4240,
+    "separate_tail": 4241,
+    "normalize_global": false,
+    "prior_r303": {
+      "initial_commit": "00b5b00fc479e4197249216835c547bbce521c2a",
+      "initial_run": 53117628092,
+      "initial_job": 164485414841,
+      "diagnostic_commit": "f35a5c8bb215ca5bbef4ddf338edba780457686d",
+      "diagnostic_run": 53118672496,
+      "diagnostic_job": 164488698733,
+      "corrected_commit": "6678556713274b813a95b7e82f67efcef5267cfd",
+      "corrected_run": 53118878512,
+      "corrected_job": 164489364924,
+      "conclusion": "success",
+      "final_commit": "84167ec359b510527d7caabd0799b486427b4ad6",
+      "final_run": 53118918366,
+      "exact": 12,
+      "edition_difference_rows": [
+        {
+          "row": "134.1",
+          "cst": 4188,
+          "operations": 20
+        },
+        {
+          "row": "135.1",
+          "cst": 4189,
+          "operations": 23,
+          "equivalent": false
+        }
+      ],
+      "normalize_global": false,
+      "final_conclusion": null
+    }
+  },
+  "owner_parami": {
+    "priority": "highest_crosscutting_research_ethics",
+    "path": "research/integration/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md",
+    "scope": "Owner philosophical/literary interpretation; non-harm, restraint and reduced self-importance; no empirical guarantee of retaliation or social rank; separate textual and measurable social research.",
+    "next": "All 11 exact owner docs crosslinked; maintain prominently in future research; no retaliation/ranking/efficacy claims.",
+    "repo_crosslinks": [
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "commit": "c836823e9d6772368793f6f49d9f98dc301a221c",
+        "path": "research/integration/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md",
+        "blob": "1050cfd514e9846739067da3f7781290b5cef99d",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123487435,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53123487419,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review": null
+      },
+      {
+        "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+        "commit": "dbe24054e01cb6401f6f045dad046b6b1cb440c5",
+        "path": "PHILOSOPHY/PARAMI_RESTRAINT_MANA_NONHARM_2027-01-01.md",
+        "blob": "e976bc7488a11b84987adbf32e23511dfedb09d7",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123408666,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review": null
+      },
+      {
+        "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+        "commit": "3cad83e2c03a34ab1b02fd682dec92cca0341372",
+        "path": "RESEARCH/PARAMI_RESTRAINT_NONCOERCIVE_PEACE.md",
+        "blob": "c4237a1eea1be1fc9d06540bc0e101a1c71f1dfa",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123472577,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review": 2
+      },
+      {
+        "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+        "commit": "0be640e02b8b1257242df7cf202598b8e23bc8e9",
+        "path": "research/peace-finance/OWNER_ETHICS_CROSSWALK_PARAMI_2027-01-01.md",
+        "blob": "dfd68422fd5064ddb4cf3dcaf6e0bf2e3030c857",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123473421,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review": null
+      },
+      {
+        "repo": "KitvisetLabs/AI-Social-Universe",
+        "commit": "268acdbb9050539d9d7adbeb5aa7e446030b6418",
+        "path": "docs/ai-agents/OWNER_PARAMI_RESTRAINT_NONCOERCION.md",
+        "blob": "75fe8a3f68c2741067f76dec3ec4a453390b267f",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123866547,
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "review": 3
+      },
+      {
+        "repo": "KitvisetLabs/Quantum-Gravity-Research",
+        "commit": "204fae9345bd9ed872dc84f768b6cab8b7c8b3c8",
+        "path": "research_tracks/ETHICAL_METHODOLOGY_CIVILIAN_RESEARCH_2027-01-01.md",
+        "blob": "69581bf34152ea9537e748482310a2ad1f5ab8d2",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123917644,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review": 4
+      },
+      {
+        "repo": "KitvisetLabs/Contactless-Propulsion-Research",
+        "commit": "9195b71b1449d6ac5d8116e3c65e871019fd03c2",
+        "path": "docs/ETHICAL_METHODOLOGY_CIVILIAN_RESEARCH_2027-01-01.md",
+        "blob": "03ab8635789ff03eee93bf3e32e790d10826c467",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123913245,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review": 5
+      },
+      {
+        "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+        "commit": "ad95bf027d1803c785c515b5cee24bec117c972f",
+        "path": "docs/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md",
+        "blob": "173ac2e6a3ffb24d32359b6c9a93f8a1ac1a332e",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123931422,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53123931340,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review": null
+      },
+      {
+        "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+        "commit": "fccfc623230d9614a60cd297c9ca50b60f333bf1",
+        "path": "docs/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md",
+        "blob": "7c7949ce7f6bdf565d2ae1d9f153136d4f6cb346",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123911688,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53123911729,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53123911744,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53123911783,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53123911696,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53123911807,
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "review": null
+      },
+      {
+        "repo": "KitvisetLabs/Kitviset-AI-App",
+        "commit": "07ba695ff58e1e0b3b250628686286828db59194",
+        "path": "docs/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md",
+        "blob": "7c7949ce7f6bdf565d2ae1d9f153136d4f6cb346",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123922494,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53123922477,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53123922486,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review": null
+      },
+      {
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "commit": "b7f9d526717aa675f6275c281d9d8a86c542b283",
+        "path": "research/operations/OWNER_PARAMI_RESTRAINT_PEACE_PG_2027-01-01.md",
+        "blob": "14a08d805c76719bcd5d59d2406e712d13a09e7a",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123931697,
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "review": null
+      }
+    ]
+  },
+  "owner_practice_supplement": {
+    "priority": "highest_crosscutting_research_ethics",
+    "central": {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "commit": "6ec8b03a1b4c277658fea4e40bb7bc42df782090",
+      "path": "research/integration/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md",
+      "blob": "c684992023fa280b29cbef277fa3568acf5f894c",
+      "exact": true,
+      "owner": true
+    },
+    "repo_crosslinks": [
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "commit": "6ec8b03a1b4c277658fea4e40bb7bc42df782090",
+        "path": "research/integration/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md",
+        "blob": "c684992023fa280b29cbef277fa3568acf5f894c",
+        "exact": true,
+        "owner": true
+      },
+      {
+        "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+        "commit": "e2909f502f147ed04171e34eb9c4603fdea51556",
+        "path": "PHILOSOPHY/PARAMI_BODY_SPEECH_MIND_PRACTICE_2027-01-01.md",
+        "blob": "5ad9966ed0a7e37ec38d369c27e23ce48fe8bd7c",
+        "exact": true,
+        "owner": true
+      },
+      {
+        "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+        "commit": "af9432d6c5cb965e190e4cfb5d5a164647d31325",
+        "path": "research/peace-finance/OWNER_ETHICS_CROSSWALK_PARAMI_2027-01-01.md",
+        "blob": "05649a6c01c29a4b470bd5c97ab2fbf76c069909",
+        "exact": true,
+        "owner": true
+      },
+      {
+        "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+        "commit": "6819be80131cab906393475a6a31240edfd3cac8",
+        "path": "RESEARCH/PARAMI_RESTRAINT_NONCOERCIVE_PEACE.md",
+        "blob": "8ec33ee146daa568c32e7df2a3dd362c5eef08aa",
+        "exact": true,
+        "owner": true,
+        "review": 2,
+        "unmerged": true
+      },
+      {
+        "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+        "commit": "ed382be90bdefe6abe72bfe1a36035c0ca57dcf4",
+        "path": "docs/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md",
+        "blob": "3b4d5aa1d8bb05c5e91587276fc3483ab41db192",
+        "exact": true,
+        "owner": true,
+        "central_link": true
+      },
+      {
+        "repo": "KitvisetLabs/Kitviset-AI-App",
+        "commit": "d968911106b41979d7191d7e79b692d3bc8c4be8",
+        "path": "docs/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md",
+        "blob": "3b4d5aa1d8bb05c5e91587276fc3483ab41db192",
+        "exact": true,
+        "owner": true,
+        "central_link": true
+      },
+      {
+        "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+        "commit": "c0e0186df06ca4ab2d535e5263a8a7b21caf8ab4",
+        "path": "docs/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md",
+        "blob": "442781ee9d08c7b2322e139a215733bb75d1290f",
+        "exact": true,
+        "owner": true,
+        "central_link": true
+      },
+      {
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "commit": "a831bac594ebbebf435ac77ac26ea3b3569774f9",
+        "path": "research/operations/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_PG_2027-01-01.md",
+        "blob": "f693b0565dd9d4eb16698b9d50b86be6e54c3cea",
+        "exact": true,
+        "owner": true,
+        "central_link": true
+      },
+      {
+        "repo": "KitvisetLabs/Quantum-Gravity-Research",
+        "commit": "5d65ce841eab1920f763e112b448e45818fa0f3c",
+        "path": "research_tracks/ETHICAL_METHODOLOGY_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md",
+        "blob": "2e0175d0858ea0f5649aa63315c34c562e779c35",
+        "exact": true,
+        "owner": true,
+        "central_link": true,
+        "review": 4,
+        "unmerged": true
+      },
+      {
+        "repo": "KitvisetLabs/Contactless-Propulsion-Research",
+        "commit": "2ea73d59ec7b478c717ddf362e038dd49069ae87",
+        "path": "docs/ETHICAL_METHODOLOGY_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md",
+        "blob": "8e4a833494e7b7309c84dea4190d15d94eec7b74",
+        "exact": true,
+        "owner": true,
+        "central_link": true,
+        "review": 5,
+        "unmerged": true
+      },
+      {
+        "repo": "KitvisetLabs/AI-Social-Universe",
+        "commit": "dc78890cac7f20cd61c90134e4ee46adbc2f4668",
+        "path": "docs/ai-agents/OWNER_PARAMI_BREATH_AUTONOMY_SUPPLEMENT.md",
+        "blob": "59f9a667ff489662cd1ff8647f10995de5dbaa28",
+        "review": 3,
+        "exact": true,
+        "owner": true,
+        "central_link": true,
+        "unmerged": true
+      }
+    ],
+    "next": "Maintain eleven exact links in future research; no supernatural reward/rank or person classification; user notified completion.",
+    "status": "complete_11_exact"
+  },
+  "owner_dignity_clarification": {
+    "priority": "highest_crosscutting_research_ethics",
+    "central": {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "commit": "d07787b011623dc0c023ef5d077d63b0963b283f",
+      "path": "research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md",
+      "blob": "6f6b9339f39668272cf5b9a08bd70e0466ba65b1",
+      "exact": true,
+      "owner": true,
+      "central_link": true
+    },
+    "repo_crosslinks": [
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "commit": "d07787b011623dc0c023ef5d077d63b0963b283f",
+        "path": "research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md",
+        "blob": "6f6b9339f39668272cf5b9a08bd70e0466ba65b1",
+        "exact": true,
+        "owner": true,
+        "central_link": true
+      },
+      {
+        "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+        "commit": "79d8ba051077555a803fec874596591a36cc1fc8",
+        "path": "docs/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md",
+        "blob": "6682a18c2045d60104b549229706437f490b5efb",
+        "exact": true,
+        "owner": true,
+        "central_link": true
+      },
+      {
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "commit": "415b4e59f55e11eaaae7c6de55f074ca07550a81",
+        "path": "research/operations/OWNER_PARAMI_NONCOERCION_DIGNITY_PG_2027-01-01.md",
+        "blob": "a982f1217b74d659b725b839c88a80d0c3b4b0ad",
+        "exact": true,
+        "owner": true,
+        "central_link": true
+      },
+      {
+        "repo": "KitvisetLabs/Quantum-Gravity-Research",
+        "commit": "c93b11b1d62293239d9b9671e2b4697a5b0e942c",
+        "path": "research_tracks/ETHICAL_METHODOLOGY_NONCOERCION_DIGNITY_2027-01-01.md",
+        "blob": "72b5c454390bbda51983552614408a69014ef2d3",
+        "review": 4,
+        "exact": true,
+        "owner": true,
+        "central_link": true,
+        "unmerged": true
+      },
+      {
+        "repo": "KitvisetLabs/Contactless-Propulsion-Research",
+        "commit": "5c4d966244a014c9266bb41f501bbb1cdb05c666",
+        "path": "docs/ETHICAL_METHODOLOGY_NONCOERCION_DIGNITY_2027-01-01.md",
+        "blob": "01fa3d145652cb495df52752362b6a232971c1e2",
+        "review": 5,
+        "exact": true,
+        "owner": true,
+        "central_link": true,
+        "unmerged": true
+      },
+      {
+        "repo": "KitvisetLabs/AI-Social-Universe",
+        "commit": "7341def5f4f81b24230103b128a8a923e3c1bfe8",
+        "path": "docs/ai-agents/OWNER_PARAMI_NONCOERCION_DIGNITY_SUPPLEMENT.md",
+        "blob": "7fee4cd4495ad7b5c32f5ad92a47957ba51805a0",
+        "review": 3,
+        "exact": true,
+        "owner": true,
+        "central_link": true,
+        "unmerged": true
+      },
+      {
+        "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+        "commit": "361a75ed4177339dafb59a0a796af75d4202a3ab",
+        "path": "RESEARCH/PARAMI_RESTRAINT_NONCOERCIVE_PEACE.md",
+        "blob": "6a0b2be7f1ad149be071709268eeabc64f43447d",
+        "review": 2,
+        "exact": true,
+        "owner": true,
+        "central_link": true,
+        "unmerged": true
+      },
+      {
+        "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+        "commit": "c50c62a137037a6addfcdd3e36f2b8a08af67676",
+        "path": "docs/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md",
+        "blob": "7d978e2b3921d66ba31e92399feabe8f0954f1c9",
+        "exact": true,
+        "owner": true,
+        "central_link": true
+      },
+      {
+        "repo": "KitvisetLabs/Kitviset-AI-App",
+        "commit": "289e83f30d45ef2d5b00a49a4397375ca2fa977a",
+        "path": "docs/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md",
+        "blob": "7d978e2b3921d66ba31e92399feabe8f0954f1c9",
+        "exact": true,
+        "owner": true,
+        "central_link": true
+      },
+      {
+        "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+        "commit": "b25c4951775a1305e728d8c996e96c96d27237e9",
+        "path": "PHILOSOPHY/OWNER_NONCOERCION_DIGNITY_2027-01-01.md",
+        "blob": "28a10eba7e1cc50aab0fd2c536ac5d7c9cee8209",
+        "exact": true,
+        "owner": true,
+        "central_link": true
+      },
+      {
+        "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+        "commit": "c23144d9107539bf5fe983178fe40fa00285957c",
+        "path": "research/peace-finance/OWNER_ETHICS_CROSSWALK_PARAMI_2027-01-01.md",
+        "blob": "52f7d382b17bf8668950d568d7dce749d4cb5d14",
+        "exact": true,
+        "owner": true,
+        "central_link": true
+      }
+    ],
+    "status": "complete_11_exact",
+    "next": "Maintain all three ethics sets without repeating commits, research evidence independent; owner notified."
+  },
+  "noncoercion_additive": {
+    "scope": "Fictional frame length and revision receipt; no actual consent, authority or efficacy.",
+    "KC": {
+      "pin": {
+        "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+        "sha": "6a903ff8d603997b05eac3b64d5fd387b1668979",
+        "path": "RESEARCH/kc_peace_noncoercion_replay_row_frame_length_r40_fixture.json",
+        "blob": "6bf60f12e05945d0690bc8ce794061aa64a0b52c"
+      },
+      "expected": {
+        "cases": 10,
+        "strict": 1,
+        "held": 9,
+        "new_consent": 0,
+        "protected_service": 10,
+        "protected_appeal": 10
+      },
+      "actual_people": null,
+      "actual_authority": null,
+      "peace_efficacy": null,
+      "ci": "PR2 held"
+    },
+    "LMH": {
+      "pin": {
+        "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+        "sha": "afca1fb7615ad25b989f61078a3e36e6fe10ae83",
+        "path": "research/peace-finance/noncoercion/r40_fixture.json",
+        "blob": "fa4e19f77b4c8fc0d5220341d37038d7d9f52839"
+      },
+      "actual_people": 0,
+      "actual_funds": null,
+      "actual_authority": null,
+      "empirical_peace": null,
+      "adverse_holds": 12,
+      "ci": 53178560789
+    }
+  },
+  "scoped_sources": [
+    {
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "c": "acdbe5dc980d4aedfe608702f54140258d4d73d2",
+      "runs": [
+        {
+          "id": 53178535473,
+          "status": "completed",
+          "conclusion": "success",
+          "jobs": [
+            164676688660,
+            164676688943,
+            164676688896
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "c": "1d2b30192346609863308446c84f07f13f68e479",
+      "runs": [
+        {
+          "id": 53178535251,
+          "status": "completed",
+          "conclusion": "success",
+          "job": 164676712829
+        },
+        {
+          "id": 53178535211,
+          "status": "completed",
+          "conclusion": "success",
+          "job": 164676688181
+        }
+      ]
+    }
+  ],
+  "textual_ethics_additive": {
+    "pins": [
+      {
+        "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+        "sha": "954727fa966bb21b878219852081e23513e45c9f",
+        "path": "PHILOSOPHY/PARAMI_COMMUNAL_CONCORD_TEXTUAL_R24.md",
+        "blob": "3a84f55826cde702ecf396c1f85962fe9f550ad2"
+      },
+      {
+        "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+        "sha": "954727fa966bb21b878219852081e23513e45c9f",
+        "path": "PHILOSOPHY/PARAMI_COMMUNAL_CONCORD_TEXTUAL_R24.json",
+        "blob": "de576b59b76cdc9a4e23da407030df3ea12d46b2"
+      }
+    ],
+    "summary": "DN33 six communal concord factors; textual, no forced conformity or causal guarantee."
+  }
+}

@@ -112,3 +112,5 @@ undefined
 - R267 all16,46 exact current/prior, SCM17 regions and245 comparisons 50 coverage-only sufficient,195 extra N; AW1581 indexed; archive CI pending at snapshot.
 
 - R268 exact descriptive max/min width ratio and stipulated SCM normalized variance contributions; no actual money/sensing.
+
+- R268 all16,46 exact current/prior; SCM245 exact ratio rows,34 ratio/38 extra unique,195 positive,11 caps; AW1587 indexed and4748 actual tests passed.
