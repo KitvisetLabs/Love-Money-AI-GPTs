@@ -1183,3 +1183,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - R284: [Siam–US fiscal autonomy and treaty chronology](research/LM-HIST-REL-R361.md) · [SCM reciprocal normalized product odds](research/integration/scm/2027-01-02-r284-visibility-hinge-reciprocal-product-odds.md).
 
 - [R284 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R284.md) · [A11](research/integration/core_research_round_r284.json) · [B5](research/integration/special_research_round_r284.json).
+
+- R285: [Historical payment and customs clauses](research/LM-HIST-REL-R362.md) · [SCM complement deficit odds](research/integration/scm/2027-01-02-r285-visibility-hinge-complement-deficit-odds.md).

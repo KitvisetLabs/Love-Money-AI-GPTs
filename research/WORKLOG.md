@@ -180,3 +180,5 @@ undefined
 - R284 primary treaty negotiation/final records from FRUS and Bevans; SCM reciprocal stipulated product odds, no actual sensing.
 
 - R284 all16,46 current/prior exact readbacks,160 bounded SCM resource profiles126 Pareto/760058 combinations; AW5036 actual tests each; final historical treaty records.
+
+- R285 UNTS historical treaty payment, FX, MFN and custom procedures, no actual flows; stipulated SCM complement deficit odds.

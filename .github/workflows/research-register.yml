@@ -830,3 +830,7 @@ jobs:
       - run: python research/integration/scm/verify_r284_visibility_hinge_reciprocal_product_odds.py
 
       - run: python research/integration/verify_cross_project_integration_r284.py
+
+      - run: python research/verify_lm_hist_rel_r362.py
+
+      - run: python research/integration/scm/verify_r285_visibility_hinge_complement_deficit_odds.py

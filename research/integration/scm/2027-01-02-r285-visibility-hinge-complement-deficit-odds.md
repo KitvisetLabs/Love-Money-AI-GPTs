@@ -1,0 +1,4 @@
+# SCM R285 — Complement deficit odds
+Research-owner: Kanutsanan Pongpanna · B-special SCM. [R284](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/74b310d7680b2029320a6237381cddfd546ad8cf/research/integration/scm/2027-01-02-r284-visibility-hinge-reciprocal-product-odds.md), [Hernán et al.](https://doi.org/10.1097/01.ede.0000135174.63482.43), [Paṭṭhāna](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json) textual only. q/(1-q)=q/p exact under stipulated normalization; not physical measurement or entity communication.
+
+[Packet](2027-01-02-r285-visibility-hinge-complement-deficit-odds.json) · `python research/integration/scm/verify_r285_visibility_hinge_complement_deficit_odds.py`.
