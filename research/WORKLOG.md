@@ -114,3 +114,5 @@ undefined
 - R268 exact descriptive max/min width ratio and stipulated SCM normalized variance contributions; no actual money/sensing.
 
 - R268 all16,46 exact current/prior; SCM245 exact ratio rows,34 ratio/38 extra unique,195 positive,11 caps; AW1587 indexed and4748 actual tests passed.
+
+- R269 exact descriptive extreme width range/midpoint and stipulated SCM variance-share concentration; no actual money/sensing.

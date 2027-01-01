@@ -1117,3 +1117,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - R268: [LM maximum/minimum width ratio](research/LM-HIST-REL-R345.md) · [SCM normalized count variance shares](research/integration/scm/2027-01-01-r268-visibility-hinge-normalized-variance-contributions.md).
 
 - [R268 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R268.md) · [A11](research/integration/core_research_round_r268.json) · [B5](research/integration/special_research_round_r268.json).
+
+- R269: [LM width-share range and midpoint](research/LM-HIST-REL-R346.md) · [SCM variance-share concentration](research/integration/scm/2027-01-01-r269-visibility-hinge-variance-share-concentration.md).

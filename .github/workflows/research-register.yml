@@ -732,3 +732,7 @@ jobs:
       - run: python research/integration/scm/verify_r268_visibility_hinge_normalized_variance_contributions.py
 
       - run: python research/integration/verify_cross_project_integration_r268.py
+
+      - run: python research/verify_lm_hist_rel_r346.py
+
+      - run: python research/integration/scm/verify_r269_visibility_hinge_variance_share_concentration.py

@@ -1,0 +1,4 @@
+# SCM R269 — Exact variance-share concentration
+Research-owner: Kanutsanan Pongpanna · B-SPECIAL SCM. [R268 normalized shares](2027-01-01-r268-visibility-hinge-normalized-variance-contributions.md), [Hernán et al.](https://doi.org/10.1097/01.ede.0000135174.63482.43), [Paṭṭhāna](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json) textual only. Sum of squared normalized variance shares exceeds 1/5; exact index and excess in packet. Stipulated reference measure, not actual sensing, communication, or physical causality.
+
+[Packet](2027-01-01-r269-visibility-hinge-variance-share-concentration.json) · `python research/integration/scm/verify_r269_visibility_hinge_variance_share_concentration.py`.
