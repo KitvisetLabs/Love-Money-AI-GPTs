@@ -1,4 +1,7 @@
 
+## R221 | 2027-01-01
+A11/B5 independent, exact46/46, DLA organization mix, DPO historical contract status, SCM conditional slices. Research-owner: Kanutsanan Pongpanna.
+
 ## R298 / SCM R221 | 2027-01-01
 Independent core DLA institution composition and B SCM asymmetric toy integer tables. Research-owner: Kanutsanan Pongpanna.
 

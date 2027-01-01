@@ -1,3 +1,5 @@
+- **R221:** [16 สายและข้อมูลรายได้/สัญญาต้นฉบับ](research/integration/CROSS_PROJECT_INTEGRATION_R221.md) · [GitHub-first](research/integration/GITHUB_FIRST_RESEARCH_PUBLICATION_2027-01-01.md).
+
 - **LM CORE R298:** [รายได้แยกประเภทองค์กร](research/LM-HIST-REL-R298.md) · [machine](research/datasets/LM-HIST-REL-R298.json).
 - **SCM R221:** [ผลรวมคอลัมน์ไม่สมดุล](research/integration/scm/2027-01-01-r221-asymmetric-marginal-identification.md) · [machine](research/integration/scm/2027-01-01-r221-asymmetric-marginal-identification.json).
 

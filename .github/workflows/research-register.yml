@@ -445,3 +445,5 @@ jobs:
       - run: python research/verify_lm_hist_rel_r298.py
 
       - run: python research/integration/scm/verify_r221_asymmetric_marginal_identification.py
+
+      - run: python research/integration/verify_cross_project_integration_r221.py
