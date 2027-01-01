@@ -570,3 +570,5 @@ undefined
 - [R285](LM-HIST-REL-R285.md): matched FY68 Q1 proxy +8068, FY67 revision+10585; 21 repeated other debt cells, causal origin held.
 
 - [SCM R208 causal identification](integration/scm/2027-01-01-r208-patthana-causal-identification.md): observationally equal synthetic models with different intervention contrasts; text and physical interpretations kept distinct.
+
+- [R208 integration](integration/CROSS_PROJECT_INTEGRATION_R208.md): 48 current pins and 46 prior exact; direct Pali clause, causal null, LKL exact correction held.

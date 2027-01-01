@@ -1,3 +1,5 @@
+- **R208:** [16 สายวิจัยและปัจจัย SCM](research/integration/CROSS_PROJECT_INTEGRATION_R208.md) · [GitHub-first](research/integration/GITHUB_FIRST_RESEARCH_PUBLICATION_2027-01-01.md).
+
 - **SCM R208:** [ปัฏฐานและการระบุเหตุเชิงคณิตศาสตร์](research/integration/scm/2027-01-01-r208-patthana-causal-identification.md) · [machine packet](research/integration/scm/2027-01-01-r208-patthana-causal-identification.json)
 
 - **LM CORE R285:** [FY68 Q1 ดุลและตัวเลขหนี้ซ้ำ](research/LM-HIST-REL-R285.md) · [machine packet](research/datasets/LM-HIST-REL-R285.json).
