@@ -76,3 +76,5 @@ undefined
 - R258 all16,46 exact current/prior plus2 band partitions; SCM8820 denominator profiles70560 modular checks; AW4568 actual CI tests passed.
 
 - R259 exact attenuation and separate own amplification; SCM mean reachability, no actual cash/sensing.
+
+- R259 all16,46 exact current/prior, prior2 extra bands; SCM33 frontier points and28 caps independent, AW1533 indexed archive model pending at snapshot.

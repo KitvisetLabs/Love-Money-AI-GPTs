@@ -1079,3 +1079,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - [R258 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R258.md) · [A11](research/integration/core_research_round_r258.json) · [B5](research/integration/special_research_round_r258.json).
 
 - R259: [LM attenuation and amplification](research/LM-HIST-REL-R336.md) · [SCM hinge mean reachability](research/integration/scm/2027-01-01-r259-visibility-hinge-mean-reachability.md).
+
+- [R259 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R259.md) · [A11](research/integration/core_research_round_r259.json) · [B5](research/integration/special_research_round_r259.json).
