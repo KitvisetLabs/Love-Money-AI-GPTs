@@ -566,3 +566,5 @@ undefined
 - [SCM R207 distinct observables](integration/scm/2027-01-01-r207-hair-perception-piloerection-evidence.md): paired-data gate, 2021/2026 primary source comparison, no physical causal claim.
 
 - [R207 integration](integration/CROSS_PROJECT_INTEGRATION_R207.md): 46 current pins, 44 prior exact, SCM theory evidence & post-selection null.
+
+- [R285](LM-HIST-REL-R285.md): matched FY68 Q1 proxy +8068, FY67 revision+10585; 21 repeated other debt cells, causal origin held.

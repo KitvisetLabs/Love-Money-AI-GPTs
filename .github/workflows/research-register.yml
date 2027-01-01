@@ -363,3 +363,5 @@ jobs:
       - run: python research/integration/scm/verify_r207_hair_perception_piloerection_evidence.py
 
       - run: python research/integration/verify_cross_project_integration_r207.py
+
+      - run: python research/verify_lm_hist_rel_r285.py
