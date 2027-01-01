@@ -84,3 +84,5 @@ undefined
 - R260 all16,46 exact current/prior, SCM all1000 modular rows and92 Pareto points independently matched; AW1539 indexed, model CI pending snapshot.
 
 - R261 exact descriptive factor sum and active hinge count length measure, no actual cash/sensing.
+
+- R261 all16,46 exact current/prior, SCM280 epsilon minima exact117 feasible163 held; AW1545 indexed archive CI pending snapshot.
