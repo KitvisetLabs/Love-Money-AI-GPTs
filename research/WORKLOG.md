@@ -138,3 +138,5 @@ undefined
 - R274 exact descriptive inverse gap-share identity and stipulated SCM excess-deficit ratio; no actual money/sensing.
 
 - R274 all16,46 exact current/prior; SCM minimum common denominator16 and distinct interval numerators; AW1623 indexed, archive model CI pending snapshot.
+
+- R275 exact descriptive complement gap-share and stipulated SCM deficit odds; no actual money/sensing.

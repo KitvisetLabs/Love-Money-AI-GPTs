@@ -1141,3 +1141,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - R274: [LM inverse gap-share identity](research/LM-HIST-REL-R351.md) · [SCM normalized excess/deficit ratio](research/integration/scm/2027-01-01-r274-visibility-hinge-excess-deficit-ratio.md).
 
 - [R274 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R274.md) · [A11](research/integration/core_research_round_r274.json) · [B5](research/integration/special_research_round_r274.json).
+
+- R275: [LM complement gap-share identity](research/LM-HIST-REL-R352.md) · [SCM exact deficit odds](research/integration/scm/2027-01-01-r275-visibility-hinge-deficit-odds.md).
