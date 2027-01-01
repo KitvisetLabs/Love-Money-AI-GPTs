@@ -1,4 +1,7 @@
 
+## SCM R214 | 2027-01-01
+Abstract binary channel flip probability 0 and 1 preserve one bit while unlabelled marginals identical; semantic mapping held. Research-owner: Kanutsanan Pongpanna.
+
 ## R291 | 2027-01-01
 SAO audited denominators 7843/7837; conditional overlap 5442–5709, no matched IDs; DLA 7842 distinct. Research-owner: Kanutsanan Pongpanna.
 

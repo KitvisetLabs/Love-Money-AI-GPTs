@@ -1,3 +1,5 @@
+- **SCM R214:** [ความกำกวมช่องข้อมูล](research/integration/scm/2027-01-01-r214-discrete-channel-ambiguity-boundary.md) · [machine packet](research/integration/scm/2027-01-01-r214-discrete-channel-ambiguity-boundary.json)
+
 - **LM CORE R291:** [ฐานการตรวจบัญชีและตัวหาร](research/LM-HIST-REL-R291.md) · [machine packet](research/datasets/LM-HIST-REL-R291.json).
 
 - **R213:** [16 สายวิจัยและ SCM ลำดับข้อมูล](research/integration/CROSS_PROJECT_INTEGRATION_R213.md) · [GitHub-first](research/integration/GITHUB_FIRST_RESEARCH_PUBLICATION_2027-01-01.md).

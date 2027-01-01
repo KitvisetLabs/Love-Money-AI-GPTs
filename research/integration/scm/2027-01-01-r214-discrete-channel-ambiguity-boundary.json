@@ -1,0 +1,108 @@
+{
+  "round": "R214",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "SPECIAL:SCM",
+  "basis": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/44712572aad7a380d047ce9aec535c714cafe29a/research/integration/scm/2027-01-01-r213-information-order-semantics-boundary.md",
+  "sources": [
+    {
+      "creator": "Claude E. Shannon, 1948",
+      "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+      "author_reprint": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf#page=1",
+      "locator": "Part I discrete noisy channel and conditional entropy; citation only, independent computation",
+      "rights": "citation only"
+    },
+    {
+      "creator": "SuttaCentral Mahāsaṅgīti Tipiṭaka Buddhavasse 2500",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "locator": "27.1–29.1 previous exact scripture pin; doctrinal only",
+      "rights": "citation only"
+    }
+  ],
+  "toy": {
+    "scope": "stipulated binary symbols and artificial probabilities only, not physiology or physical apparatus",
+    "labels_fair": true,
+    "rows": [
+      {
+        "flip": [
+          0,
+          1
+        ],
+        "conditional_entropy_bits": 0,
+        "mutual_information_bits": 1,
+        "identity_mapping_accuracy": 1,
+        "known_optimal_mapping_accuracy": 1
+      },
+      {
+        "flip": [
+          1,
+          4
+        ],
+        "conditional_entropy_bits": 0.8112781244591328,
+        "mutual_information_bits": 0.18872187554086717,
+        "identity_mapping_accuracy": 0.75,
+        "known_optimal_mapping_accuracy": 0.75
+      },
+      {
+        "flip": [
+          1,
+          2
+        ],
+        "conditional_entropy_bits": 1,
+        "mutual_information_bits": 0,
+        "identity_mapping_accuracy": 0.5,
+        "known_optimal_mapping_accuracy": 0.5
+      },
+      {
+        "flip": [
+          3,
+          4
+        ],
+        "conditional_entropy_bits": 0.8112781244591328,
+        "mutual_information_bits": 0.18872187554086717,
+        "identity_mapping_accuracy": 0.25,
+        "known_optimal_mapping_accuracy": 0.75
+      },
+      {
+        "flip": [
+          1,
+          1
+        ],
+        "conditional_entropy_bits": 0,
+        "mutual_information_bits": 1,
+        "identity_mapping_accuracy": 0,
+        "known_optimal_mapping_accuracy": 1
+      }
+    ],
+    "unknown_orientation_pair": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "unlabeled_received_marginals": [
+      [
+        "1/2",
+        "1/2"
+      ],
+      [
+        "1/2",
+        "1/2"
+      ]
+    ]
+  },
+  "limits": {
+    "actual_noise_rate": null,
+    "actual_field": null,
+    "actual_message": null,
+    "actual_source_identity": null,
+    "actual_semantic_mapping": null,
+    "actual_device_effect": null,
+    "actual_interrealm_communication": null
+  },
+  "next": "Pure mathematical unknown label mapping and independent source joint distributions; no actual sensing or contact."
+}
