@@ -584,3 +584,5 @@ undefined
 - [SCM R210 electrostatic scope](integration/scm/2027-01-01-r210-field-flux-potential-identification.md): identical charge/flux/potential, distinct normalized fields, no actual observed event.
 
 - [R210 integration](integration/CROSS_PROJECT_INTEGRATION_R210.md): 46 current/46 prior exact, missing/tie null and field theory; source endpoints held.
+
+- [R288](LM-HIST-REL-R288.md): Q1 New e-LAAS reported proxy20798 vs stock5547, difference15251 held.
