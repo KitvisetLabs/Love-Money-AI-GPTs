@@ -1,5 +1,7 @@
 # Research / งานวิจัย Love Money
 
+> **[หลักบารมีภาคปฏิบัติ: อานาปานสติและเสรีภาพภายใน](integration/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md)**
+
 > **แกนบารมีและอาถรรพ์คอนโทรล** • [คำถามเรื่องความสำรวม การใช้อำนาจ และความไว้วางใจ](integration/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md) · [โลกาธิบดี • บททดสอบสามระดับ](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/main/PHILOSOPHY/PARAMI_RESTRAINT_MANA_NONHARM_2027-01-01.md) · [จุฬามณี • P-008](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/main/RESEARCH/PARAMI_PEACE_AND_LEADERSHIP_2027-01-01.md)
 
 

@@ -1,3 +1,6 @@
+## Owner ethics 17:15 ICT | 2027-01-01
+Screened breathing/restraint/autonomy extension; canonical citations and philosophy/empirical separation. Research-owner: Kanutsanan Pongpanna.
+
 ## R225 | 2027-01-01
 A11/B5 distinct 46/46, exact SCM fixed-mass extrema, DLA Na Pho, owner ethics eleven exact repository links separate. Research-owner: Kanutsanan Pongpanna.
 
