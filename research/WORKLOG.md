@@ -44,3 +44,5 @@ undefined
 - R250 all16,46 exact current/prior pins; SCM2940 multiplicative widths,8820 comparisons; AW4424 tests. No actual sensing/cash.
 
 - R251 raw versus normalized width reductions and exact uniform visibility area, no actual money/sensing.
+
+- R251 all16,46 exact current/prior pins; SCM2940 randomized expected-regret profiles and2940 dual certificates; AW4442 tests.
