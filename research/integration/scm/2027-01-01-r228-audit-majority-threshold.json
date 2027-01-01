@@ -1,0 +1,172 @@
+{
+  "round": "R228",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "SPECIAL:SCM",
+  "basis": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/18290bd972cf079ddf307ac6c8bc07925433b595/research/integration/scm/2027-01-01-r227-audit-reweighting.md",
+  "sources": [
+    {
+      "creator": "Hernán, Hernández-Díaz, Robins (2004)",
+      "url": "https://doi.org/10.1097/01.ede.0000135174.63482.43",
+      "locator": "selection bias common effects, indexed primary abstract",
+      "rights": "citation only"
+    },
+    {
+      "creator": "Claude E. Shannon",
+      "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+      "locator": "information theory",
+      "rights": "citation only"
+    },
+    {
+      "creator": "SuttaCentral Mahāsaṅgīti Tipiṭaka Buddhavasse 2500",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "locator": "27.1–29.1 doctrinal only",
+      "rights": "citation only"
+    }
+  ],
+  "toy": {
+    "original_n": 16,
+    "retained_n": 8,
+    "retained": [
+      [
+        3,
+        1,
+        1,
+        3
+      ],
+      [
+        1,
+        3,
+        3,
+        1
+      ]
+    ],
+    "missing_row": [
+      4,
+      4
+    ],
+    "table_weights": "one per feasible cell-count table",
+    "assignment_weights": "stipulated independent Bernoulli column probabilities p=1/4,1/2,3/4; integer numerator weights C(4,u)C(4,c-u)*a^c*b^(8-c) with (a,b)=(1,3),(1,1),(3,1)",
+    "cases": [
+      {
+        "max": 4,
+        "i": 0,
+        "p": "1/4",
+        "C": 10773,
+        "D": 15471,
+        "break_even": "-133/191",
+        "scope": "all lambda≥0 strict"
+      },
+      {
+        "max": 4,
+        "i": 0,
+        "p": "1/2",
+        "C": 13,
+        "D": 87,
+        "break_even": "-13/87",
+        "scope": "all lambda≥0 strict"
+      },
+      {
+        "max": 4,
+        "i": 0,
+        "p": "3/4",
+        "C": -747,
+        "D": 5103,
+        "break_even": "83/567",
+        "scope": "lambda>threshold"
+      },
+      {
+        "max": 4,
+        "i": 1,
+        "p": "1/4",
+        "C": -13365,
+        "D": -24219,
+        "break_even": "-165/299",
+        "scope": "none strict"
+      },
+      {
+        "max": 4,
+        "i": 1,
+        "p": "1/2",
+        "C": -77,
+        "D": -67,
+        "break_even": "-77/67",
+        "scope": "none strict"
+      },
+      {
+        "max": 4,
+        "i": 1,
+        "p": "3/4",
+        "C": -4725,
+        "D": -2331,
+        "break_even": "-75/37",
+        "scope": "none strict"
+      },
+      {
+        "max": 6,
+        "i": 0,
+        "p": "1/4",
+        "C": 24381,
+        "D": 3303,
+        "break_even": "-2709/367",
+        "scope": "all lambda≥0 strict"
+      },
+      {
+        "max": 6,
+        "i": 0,
+        "p": "1/2",
+        "C": 93,
+        "D": 71,
+        "break_even": "-93/71",
+        "scope": "all lambda≥0 strict"
+      },
+      {
+        "max": 6,
+        "i": 0,
+        "p": "3/4",
+        "C": 3357,
+        "D": 24327,
+        "break_even": "-373/2703",
+        "scope": "all lambda≥0 strict"
+      },
+      {
+        "max": 6,
+        "i": 1,
+        "p": "1/4",
+        "C": -14805,
+        "D": -24327,
+        "break_even": "-1645/2703",
+        "scope": "none strict"
+      },
+      {
+        "max": 6,
+        "i": 1,
+        "p": "1/2",
+        "C": -149,
+        "D": -71,
+        "break_even": "-149/71",
+        "scope": "none strict"
+      },
+      {
+        "max": 6,
+        "i": 1,
+        "p": "3/4",
+        "C": -35829,
+        "D": -3303,
+        "break_even": "-3981/367",
+        "scope": "none strict"
+      }
+    ]
+  },
+  "limits": {
+    "actual_retention": null,
+    "actual_unretained_agreement": null,
+    "actual_causal_relation": null,
+    "actual_field": null,
+    "actual_source": null,
+    "actual_device_effect": null,
+    "actual_interrealm_communication": null
+  },
+  "next": "R229 examine exact threshold under alternative signed acceptance region, toy only",
+  "owner_ethics": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md"
+}

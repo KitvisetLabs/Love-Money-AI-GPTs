@@ -1,0 +1,120 @@
+{
+  "packet": "LM-HIST-REL-R305",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "Unweighted versus denominator-weighted descriptive fiscal comparison for selected Na Pho labels",
+  "input_pins": [
+    {
+      "commit": "18290bd972cf079ddf307ac6c8bc07925433b595",
+      "path": "research/datasets/LM-HIST-REL-R304.json"
+    },
+    {
+      "commit": "2a876914bf9b2c2dbc848ab730ce8a900e8e9dce",
+      "path": "research/datasets/LM-HIST-REL-R303.json"
+    }
+  ],
+  "access_date": "2027-01-01",
+  "sources": [
+    {
+      "creator": "Department of Local Administration, Thailand",
+      "title": "ข้อมูลรายได้ขององค์กรปกครองส่วนท้องถิ่น ประจำปีงบประมาณ พ.ศ. 2568",
+      "url": "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=114",
+      "locator": "PDF p114 printed109 municipality row24 and p116 printed111 SAO rows110–114; exact source bytes visually inspected R224; six district-label matches across Buriram listing.",
+      "sha256": "eaec11b535af8632c81b01e14be46379fdf2c8e7b15ef87c4b01f6d04125c408",
+      "bytes": 7335306,
+      "pages": 228,
+      "rights": "public factual numeric transcription and original analysis only; exact license version unknown; no PDF redistributed",
+      "paired_pages": [
+        "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=116"
+      ]
+    },
+    {
+      "creator": "DLA",
+      "url": "https://opendata.dla.go.th/en/dataset/localincome/resource/23cecb0f-5bad-44a6-be48-656c58cd915c",
+      "locator": "catalog Open Data Common displayed; resource range FY2563–68",
+      "rights": "citation only"
+    }
+  ],
+  "year": 2568,
+  "population_reference": "2024-09-30 (30 Sep 2567 in report)",
+  "units": {
+    "revenue": "0.01 million THB displayed, not unrounded",
+    "area": "0.01 km2",
+    "population": "people in report",
+    "n": "organizations in report"
+  },
+  "categories": [
+    "own revenue",
+    "state allocation",
+    "subsidies",
+    "printed total"
+  ],
+  "metrics": {
+    "fiveSAO_simple_mean_own": 0.8550808087606248,
+    "fiveSAO_weighted_own": 0.8845514950166113,
+    "fiveSAO_simple_mean_percap": 9093.62381215142,
+    "fiveSAO_weighted_percap": 8693.45463735153,
+    "six_simple_mean_own": 1.8515369171512062,
+    "six_weighted_own": 2.1553835603017535,
+    "six_simple_mean_percap": 10597.035813181663,
+    "six_weighted_percap": 9779.94251038007
+  },
+  "limits": {
+    "person_receipt": null,
+    "site_funding": null,
+    "actual_unrounded": null,
+    "causal_policy_effect": null,
+    "entitlement": null,
+    "total_district_economic_budget": null
+  },
+  "handoff": "R306 decompose displayed-rate difference by own-revenue and subsidy across matched units, keep denominator boundaries.",
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_SOURCE_TABLE_AND_COMPOSITION",
+      "next": "R306 component-weighted compared with organization means",
+      "next_action": "R306 component-weighted compared with organization means"
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_SOURCE_TABLE_AND_COMPOSITION",
+      "next": "R306 component-weighted compared with organization means",
+      "next_action": "R306 component-weighted compared with organization means"
+    },
+    {
+      "id": "LM-SOC",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R306 component-weighted compared with organization means",
+      "next_action": "R306 component-weighted compared with organization means"
+    },
+    {
+      "id": "LM-REL",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R306 component-weighted compared with organization means",
+      "next_action": "R306 component-weighted compared with organization means"
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_SOURCE_TABLE_AND_COMPOSITION",
+      "next": "R306 component-weighted compared with organization means",
+      "next_action": "R306 component-weighted compared with organization means"
+    },
+    {
+      "id": "LM-AI",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R306 component-weighted compared with organization means",
+      "next_action": "R306 component-weighted compared with organization means"
+    },
+    {
+      "id": "LM-ATH",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R306 component-weighted compared with organization means",
+      "next_action": "R306 component-weighted compared with organization means"
+    },
+    {
+      "id": "LM-FUT",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R306 component-weighted compared with organization means",
+      "next_action": "R306 component-weighted compared with organization means"
+    }
+  ]
+}

@@ -1,3 +1,6 @@
+## R228 type-weighted scope and synthetic threshold
+Distinct historical source ratios and stipulated thresholds; no real effects. Research-owner: Kanutsanan Pongpanna.
+
 ## R227 | 2027-01-01
 A11/B5 exact 46/46, 84/66 upper frontier, prior180 checks, AW4010, owner dignity11/11; initial UQ errors preserved/corrected. Research-owner: Kanutsanan Pongpanna.
 

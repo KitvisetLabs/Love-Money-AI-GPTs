@@ -484,3 +484,7 @@ jobs:
       - run: python research/integration/scm/verify_r227_audit_reweighting.py
 
       - run: python research/integration/verify_cross_project_integration_r227.py
+
+      - run: python research/verify_lm_hist_rel_r305.py
+
+      - run: python research/integration/scm/verify_r228_audit_majority_threshold.py
