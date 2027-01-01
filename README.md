@@ -1,3 +1,6 @@
+- **LM CORE R298:** [รายได้แยกประเภทองค์กร](research/LM-HIST-REL-R298.md) · [machine](research/datasets/LM-HIST-REL-R298.json).
+- **SCM R221:** [ผลรวมคอลัมน์ไม่สมดุล](research/integration/scm/2027-01-01-r221-asymmetric-marginal-identification.md) · [machine](research/integration/scm/2027-01-01-r221-asymmetric-marginal-identification.json).
+
 - **R220:** [16 สายวิจัยและตารางการคลังจากต้นฉบับ](research/integration/CROSS_PROJECT_INTEGRATION_R220.md) · [GitHub-first](research/integration/GITHUB_FIRST_RESEARCH_PUBLICATION_2027-01-01.md).
 
 - **SCM R220:** [ตารางจากผลรวมสมมติ](research/integration/scm/2027-01-01-r220-balanced-marginal-identification.md) · [machine packet](research/integration/scm/2027-01-01-r220-balanced-marginal-identification.json).

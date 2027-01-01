@@ -1,0 +1,197 @@
+{
+  "packet": "LM-HIST-REL-R298",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "Thai local government revenue by organization type, not same cross-tab as source types",
+  "input": "66809fd318e9a07cc91422fcb1562778e35afd8c",
+  "access_date": "2027-01-01",
+  "sources": [
+    {
+      "creator": "Department of Local Administration, Thailand",
+      "title": "ข้อมูลรายได้ขององค์กรปกครองส่วนท้องถิ่น ประจำปีงบประมาณ พ.ศ. 2568",
+      "url": "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=33",
+      "locator": "PDF p33 printed p28; PDF p9 printed p4; visually cross-checked after direct retrieval",
+      "sha256": "eaec11b535af8632c81b01e14be46379fdf2c8e7b15ef87c4b01f6d04125c408",
+      "bytes": 7335306,
+      "pages": 228,
+      "rights": "public factual numeric transcription and original analysis only; exact license version unknown; no PDF redistributed"
+    },
+    {
+      "creator": "DLA",
+      "url": "https://opendata.dla.go.th/en/dataset/localincome/resource/23cecb0f-5bad-44a6-be48-656c58cd915c",
+      "locator": "catalog Open Data Common displayed; resource range FY2563–68",
+      "rights": "citation only"
+    }
+  ],
+  "years": [
+    2563,
+    2564,
+    2565,
+    2566,
+    2567,
+    2568
+  ],
+  "scope": [
+    "provincial administrative organizations",
+    "municipalities",
+    "subdistrict administrative organizations",
+    "Pattaya",
+    "Bangkok"
+  ],
+  "unit": "0.01 million THB (integer scaled displayed figures, not unrounded underlying amounts)",
+  "categories": [
+    "provincial administrative organizations",
+    "municipalities",
+    "subdistrict administrative organizations",
+    "Pattaya",
+    "Bangkok"
+  ],
+  "rows": [
+    [
+      7179126,
+      7447684,
+      6531417,
+      7916714,
+      7963291,
+      8637828
+    ],
+    [
+      21916832,
+      22721404,
+      24245073,
+      25136626,
+      26220580,
+      30251149
+    ],
+    [
+      24223394,
+      26407283,
+      27677494,
+      28180758,
+      28879520,
+      29138997
+    ],
+    [
+      388982,
+      355243,
+      379504,
+      428725,
+      488226,
+      524532
+    ],
+    [
+      9194339,
+      8875689,
+      10803037,
+      11604835,
+      11631137,
+      11864775
+    ]
+  ],
+  "derived": {
+    "component_minus_total": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "change_67_68": [
+      674537,
+      4030569,
+      259477,
+      36306,
+      233638
+    ],
+    "share_percent_67_68": [
+      [
+        10.591912,
+        34.875791,
+        38.412426,
+        0.649386,
+        15.470485
+      ],
+      [
+        10.741259,
+        37.617722,
+        36.234746,
+        0.652263,
+        14.754012
+      ]
+    ],
+    "change_contribution_percent": [
+      12.886305,
+      76.999694,
+      4.95703,
+      0.693587,
+      4.463403
+    ],
+    "nearest_rounding_compatible_bound": "0.03m THB from six displayed cells, assumption only"
+  },
+  "limits": {
+    "actual_cash_timing": null,
+    "cause_of_changes": null,
+    "actual_unrounded_value": null,
+    "matched_FPO_cash_proxy": null,
+    "individual_unit_panel": null,
+    "organization_source_cross_tab": null
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_SOURCE_TABLE_AND_COMPOSITION",
+      "next": "R299 inspect matched organization type × revenue source cross-tab if available",
+      "next_action": "R299 inspect matched organization type × revenue source cross-tab if available"
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_SOURCE_TABLE_AND_COMPOSITION",
+      "next": "R299 inspect matched organization type × revenue source cross-tab if available",
+      "next_action": "R299 inspect matched organization type × revenue source cross-tab if available"
+    },
+    {
+      "id": "LM-SOC",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R299 inspect matched organization type × revenue source cross-tab if available",
+      "next_action": "R299 inspect matched organization type × revenue source cross-tab if available"
+    },
+    {
+      "id": "LM-REL",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R299 inspect matched organization type × revenue source cross-tab if available",
+      "next_action": "R299 inspect matched organization type × revenue source cross-tab if available"
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_SOURCE_TABLE_AND_COMPOSITION",
+      "next": "R299 inspect matched organization type × revenue source cross-tab if available",
+      "next_action": "R299 inspect matched organization type × revenue source cross-tab if available"
+    },
+    {
+      "id": "LM-AI",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R299 inspect matched organization type × revenue source cross-tab if available",
+      "next_action": "R299 inspect matched organization type × revenue source cross-tab if available"
+    },
+    {
+      "id": "LM-ATH",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R299 inspect matched organization type × revenue source cross-tab if available",
+      "next_action": "R299 inspect matched organization type × revenue source cross-tab if available"
+    },
+    {
+      "id": "LM-FUT",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R299 inspect matched organization type × revenue source cross-tab if available",
+      "next_action": "R299 inspect matched organization type × revenue source cross-tab if available"
+    }
+  ],
+  "printed_total": [
+    62902673,
+    65807303,
+    69636524,
+    73267658,
+    75182754,
+    80417280
+  ]
+}
