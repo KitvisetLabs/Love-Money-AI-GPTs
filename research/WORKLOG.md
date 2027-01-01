@@ -178,3 +178,5 @@ undefined
 - R283 all16,46 current/historical pins exact; 32 maximin cases,61140 case combinations, 4 same-target improvements; AW5018 actual checks each; FRUS collateral interpretation no implementation.
 
 - R284 primary treaty negotiation/final records from FRUS and Bevans; SCM reciprocal stipulated product odds, no actual sensing.
+
+- R284 all16,46 current/prior exact readbacks,160 bounded SCM resource profiles126 Pareto/760058 combinations; AW5036 actual tests each; final historical treaty records.
