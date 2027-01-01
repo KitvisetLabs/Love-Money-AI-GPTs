@@ -1125,3 +1125,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - R270: [LM middle width-share deviation](research/LM-HIST-REL-R347.md) · [SCM effective variance count](research/integration/scm/2027-01-01-r270-visibility-hinge-effective-variance-count.md).
 
 - [R270 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R270.md) · [A11](research/integration/core_research_round_r270.json) · [B5](research/integration/special_research_round_r270.json).
+
+- R271: [LM middle width-share asymmetry](research/LM-HIST-REL-R348.md) · [SCM effective variance fraction](research/integration/scm/2027-01-01-r271-visibility-hinge-effective-variance-fraction.md).

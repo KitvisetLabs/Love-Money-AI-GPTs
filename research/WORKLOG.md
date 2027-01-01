@@ -122,3 +122,5 @@ undefined
 - R270 exact descriptive middle width-share deviation and stipulated SCM effective variance count; no actual money/sensing.
 
 - R270 all16,46 exact current/prior; SCM646 joint cells107 regions359 points; AW1599 indexed and4784 actual tests passed.
+
+- R271 exact descriptive width-share asymmetry and stipulated SCM effective variance fraction; no actual money/sensing.
