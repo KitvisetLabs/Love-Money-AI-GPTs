@@ -1,0 +1,153 @@
+{
+  "round": "R223",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "SPECIAL:SCM",
+  "basis": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/75f689b78dfb3ec395fcd68bdeda1dc0981c7b55/research/integration/scm/2027-01-01-r222-missing-margin-sensitivity.md",
+  "sources": [
+    {
+      "creator": "Hernán, Hernández-Díaz, Robins (2004)",
+      "url": "https://doi.org/10.1097/01.ede.0000135174.63482.43",
+      "locator": "selection bias common effects, indexed primary abstract",
+      "rights": "citation only"
+    },
+    {
+      "creator": "Claude E. Shannon",
+      "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+      "locator": "information theory",
+      "rights": "citation only"
+    },
+    {
+      "creator": "SuttaCentral Mahāsaṅgīti Tipiṭaka Buddhavasse 2500",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "locator": "27.1–29.1 doctrinal only",
+      "rights": "citation only"
+    }
+  ],
+  "toy": {
+    "original_n": 16,
+    "retained_n": 8,
+    "missing_row": [
+      4,
+      4
+    ],
+    "retained": [
+      [
+        3,
+        1,
+        1,
+        3
+      ],
+      [
+        1,
+        3,
+        3,
+        1
+      ]
+    ],
+    "audit": [
+      {
+        "max": 4,
+        "i": 0,
+        "n": 12,
+        "signs": [
+          2,
+          2,
+          8
+        ],
+        "threshold": "ge2",
+        "chosen": 6,
+        "chosen_signs": [
+          0,
+          0,
+          6
+        ],
+        "weak_witness": {
+          "c": 4,
+          "u": 1,
+          "det": 0,
+          "agreement": 8
+        }
+      },
+      {
+        "max": 4,
+        "i": 1,
+        "n": 12,
+        "signs": [
+          8,
+          2,
+          2
+        ],
+        "threshold": "le1",
+        "chosen": 6,
+        "chosen_signs": [
+          6,
+          0,
+          0
+        ],
+        "weak_witness": {
+          "c": 2,
+          "u": 2,
+          "det": 0,
+          "agreement": 8
+        }
+      },
+      {
+        "max": 6,
+        "i": 0,
+        "n": 19,
+        "signs": [
+          3,
+          3,
+          13
+        ],
+        "threshold": "ge3",
+        "chosen": 7,
+        "chosen_signs": [
+          0,
+          0,
+          7
+        ],
+        "weak_witness": {
+          "c": 6,
+          "u": 2,
+          "det": 0,
+          "agreement": 8
+        }
+      },
+      {
+        "max": 6,
+        "i": 1,
+        "n": 19,
+        "signs": [
+          13,
+          3,
+          3
+        ],
+        "threshold": "le1",
+        "chosen": 7,
+        "chosen_signs": [
+          7,
+          0,
+          0
+        ],
+        "weak_witness": {
+          "c": 2,
+          "u": 2,
+          "det": 0,
+          "agreement": 8
+        }
+      }
+    ]
+  },
+  "limits": {
+    "actual_retention": null,
+    "actual_unretained_agreement": null,
+    "actual_causal_relation": null,
+    "actual_field": null,
+    "actual_source": null,
+    "actual_device_effect": null,
+    "actual_interrealm_communication": null
+  },
+  "next": "R224 compare sign identification to stipulated sampling distributions; no real measurements or causal claims."
+}

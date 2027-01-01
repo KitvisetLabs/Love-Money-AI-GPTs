@@ -1,4 +1,7 @@
 
+## R300 / SCM R223 | 2027-01-01
+Independent DLA full cross-tab and synthetic SCM sign count audit. Research-owner: Kanutsanan Pongpanna.
+
 ## R222 | 2027-01-01
 A11/B5 independent46/46, DLA cross-tab, SCM exact joint polygons and finite sensitivity, distinct caption gate. Research-owner: Kanutsanan Pongpanna.
 
