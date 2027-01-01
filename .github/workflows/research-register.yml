@@ -612,3 +612,7 @@ jobs:
       - run: python research/integration/scm/verify_r248_all_k_partial_visibility.py
 
       - run: python research/integration/verify_cross_project_integration_r248.py
+
+      - run: python research/verify_lm_hist_rel_r326.py
+
+      - run: python research/integration/scm/verify_r249_visibility_plateau.py

@@ -34,3 +34,5 @@ undefined
 - R248 LM three positive adjacent rank gaps, SCM all-k five exact visibility regimes, no actual money/sensing.
 
 - R248 all16,46 exact current/prior pins; SCM2940 ratio regret rows and10488 checks; AW4388 tests. No actual sensing or cash.
+
+- R249 LM raw vs normalized two sign reversals, same rank; SCM exact dual plateau onset; no actual cash or sensing.

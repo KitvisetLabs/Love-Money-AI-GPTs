@@ -1,0 +1,5 @@
+# LM CORE R326 — Raw versus normalized HHI direction
+
+Research-owner: Kanutsanan Pongpanna · 2027-01-01 ICT. [R325](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/2a33f3a3521782ef908419edcd78813b1b6f119d/research/LM-HIST-REL-R325.md); DLA FY2568 [p114](https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=114) [p116](https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=116). Raw H6−H5 conservative intervals retain rank allocated < total < subsidy < own, but total and subsidy signs are negative raw, positive normalized. Own positive both and allocated negative both. Normalization changes baseline with organization count; no contradiction nor claim of actual individual inequality, delivered funds or unrounded data.
+
+[Packet](datasets/LM-HIST-REL-R326.json) · `python research/verify_lm_hist_rel_r326.py`.
