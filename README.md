@@ -1169,3 +1169,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - R281: [LM recovered normalized product](research/LM-HIST-REL-R358.md) · [SCM normalized complementary product](research/integration/scm/2027-01-01-r281-visibility-hinge-normalized-fraction-product.md).
 
 - [R281 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R281.md) · [A11](research/integration/core_research_round_r281.json) · [B5](research/integration/special_research_round_r281.json).
+
+- R282: [LM normalized gap recovery](research/LM-HIST-REL-R359.md) · [SCM normalized product odds](research/integration/scm/2027-01-02-r282-visibility-hinge-normalized-product-odds.md).
