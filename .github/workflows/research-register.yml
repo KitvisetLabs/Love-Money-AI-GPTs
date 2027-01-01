@@ -636,3 +636,7 @@ jobs:
       - run: python research/integration/scm/verify_r252_visibility_conditional_halves.py
 
       - run: python research/integration/verify_cross_project_integration_r252.py
+
+      - run: python research/verify_lm_hist_rel_r330.py
+
+      - run: python research/integration/scm/verify_r253_visibility_subinterval_area.py

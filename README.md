@@ -1053,3 +1053,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - R252: [LM normalization shift](research/LM-HIST-REL-R329.md) · [SCM conditional visibility halves](research/integration/scm/2027-01-01-r252-visibility-conditional-halves.md).
 
 - [R252 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R252.md) · [A11](research/integration/core_research_round_r252.json) · [B5](research/integration/special_research_round_r252.json).
+
+- R253: [LM joint normalization shift](research/LM-HIST-REL-R330.md) · [SCM visibility subinterval area](research/integration/scm/2027-01-01-r253-visibility-subinterval-area.md).

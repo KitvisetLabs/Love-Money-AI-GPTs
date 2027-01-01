@@ -50,3 +50,5 @@ undefined
 - R252 normalization-shift conservative exact outer and two visibility half-regime means; no actual cash/sensing.
 
 - R252 all16,46 current/prior exact pins +3 separate denominator files; SCM11760 grid profiles,670722 evaluations; AW4460 tests; LMH import-only correction pending CI.
+
+- R253 joint normalization shift extrema and isolated own root; SCM general visibility subinterval formula, no actual cash/sensing.
