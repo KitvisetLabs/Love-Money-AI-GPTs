@@ -80,3 +80,5 @@ undefined
 - R259 all16,46 exact current/prior, prior2 extra bands; SCM33 frontier points and28 caps independent, AW1533 indexed archive model pending at snapshot.
 
 - R260 attenuation adjacent gaps and exact mean active-set partition; no actual money/sensing.
+
+- R260 all16,46 exact current/prior, SCM all1000 modular rows and92 Pareto points independently matched; AW1539 indexed, model CI pending snapshot.

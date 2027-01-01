@@ -1083,3 +1083,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - [R259 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R259.md) · [A11](research/integration/core_research_round_r259.json) · [B5](research/integration/special_research_round_r259.json).
 
 - R260: [LM exact attenuation gaps](research/LM-HIST-REL-R337.md) · [SCM exact mean cells](research/integration/scm/2027-01-01-r260-visibility-hinge-mean-cells.md).
+
+- [R260 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R260.md) · [A11](research/integration/core_research_round_r260.json) · [B5](research/integration/special_research_round_r260.json).
