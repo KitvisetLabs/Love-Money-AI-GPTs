@@ -496,3 +496,7 @@ jobs:
       - run: python research/integration/scm/verify_r229_decisive_coverage.py
 
       - run: python research/integration/verify_cross_project_integration_r229.py
+
+      - run: python research/verify_lm_hist_rel_r307.py
+
+      - run: python research/integration/scm/verify_r230_joint_majority_coverage.py
