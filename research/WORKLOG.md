@@ -48,3 +48,5 @@ undefined
 - R251 all16,46 exact current/prior pins; SCM2940 randomized expected-regret profiles and2940 dual certificates; AW4442 tests.
 
 - R252 normalization-shift conservative exact outer and two visibility half-regime means; no actual cash/sensing.
+
+- R252 all16,46 current/prior exact pins +3 separate denominator files; SCM11760 grid profiles,670722 evaluations; AW4460 tests; LMH import-only correction pending CI.
