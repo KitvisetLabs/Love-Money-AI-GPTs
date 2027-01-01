@@ -1,5 +1,7 @@
 - **หลักสำคัญสูงสุด | [บารมี ความสำรวม ลดความสำคัญตน และสันติภาพ](research/integration/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md)** · [R224 16 สาย](research/integration/CROSS_PROJECT_INTEGRATION_R224.md).
 
+- **[ข้อขยายล่าสุด: บารมี การไม่ครอบงำ และศักดิ์ศรี](research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md)**
+
 - **R226:** [16 สายงานวิจัย + หลักบารมีภาคปฏิบัติครบ 11 repo](research/integration/CROSS_PROJECT_INTEGRATION_R226.md) · [machine ledger](research/integration/cross_project_integration_r226.json).
 
 - **R226 CORE R303:** [สัดส่วนรายได้เทียบจังหวัด](research/LM-HIST-REL-R303.md) · **SCM R226:** [joint sign/audit](research/integration/scm/2027-01-01-r226-sign-audit-joint.md)
