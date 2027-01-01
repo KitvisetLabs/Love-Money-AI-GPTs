@@ -1,0 +1,189 @@
+{
+  "round": "R220",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "SPECIAL:SCM",
+  "basis": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/1a27713e5bdeb34f129da3c84e7418d0fc56b6f7/research/integration/scm/2027-01-01-r219-retention-agreement-identification.md",
+  "sources": [
+    {
+      "creator": "Hernán, Hernández-Díaz, Robins (2004)",
+      "url": "https://doi.org/10.1097/01.ede.0000135174.63482.43",
+      "locator": "selection bias common effects, indexed primary abstract",
+      "rights": "citation only"
+    },
+    {
+      "creator": "Claude E. Shannon",
+      "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+      "locator": "information theory",
+      "rights": "citation only"
+    },
+    {
+      "creator": "SuttaCentral Mahāsaṅgīti Tipiṭaka Buddhavasse 2500",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "locator": "27.1–29.1 doctrinal only",
+      "rights": "citation only"
+    }
+  ],
+  "toy": {
+    "original_n": 16,
+    "retained_n": 8,
+    "stipulated_original_row_col": [
+      8,
+      8
+    ],
+    "retained_row_col": [
+      4,
+      4
+    ],
+    "unretained_row_col": [
+      4,
+      4
+    ],
+    "scenarios": [
+      {
+        "label": "diagonal_retained",
+        "retained": [
+          3,
+          1,
+          1,
+          3
+        ],
+        "retained_odds_ratio": "9",
+        "completions": [
+          {
+            "u": 0,
+            "full": [
+              3,
+              5,
+              5,
+              3
+            ],
+            "agreement": "3/8",
+            "odds_ratio": "9/25"
+          },
+          {
+            "u": 1,
+            "full": [
+              4,
+              4,
+              4,
+              4
+            ],
+            "agreement": "1/2",
+            "odds_ratio": "1"
+          },
+          {
+            "u": 2,
+            "full": [
+              5,
+              3,
+              3,
+              5
+            ],
+            "agreement": "5/8",
+            "odds_ratio": "25/9"
+          },
+          {
+            "u": 3,
+            "full": [
+              6,
+              2,
+              2,
+              6
+            ],
+            "agreement": "3/4",
+            "odds_ratio": "9"
+          },
+          {
+            "u": 4,
+            "full": [
+              7,
+              1,
+              1,
+              7
+            ],
+            "agreement": "7/8",
+            "odds_ratio": "49"
+          }
+        ]
+      },
+      {
+        "label": "off_diagonal_retained",
+        "retained": [
+          1,
+          3,
+          3,
+          1
+        ],
+        "retained_odds_ratio": "1/9",
+        "completions": [
+          {
+            "u": 0,
+            "full": [
+              1,
+              7,
+              7,
+              1
+            ],
+            "agreement": "1/8",
+            "odds_ratio": "1/49"
+          },
+          {
+            "u": 1,
+            "full": [
+              2,
+              6,
+              6,
+              2
+            ],
+            "agreement": "1/4",
+            "odds_ratio": "1/9"
+          },
+          {
+            "u": 2,
+            "full": [
+              3,
+              5,
+              5,
+              3
+            ],
+            "agreement": "3/8",
+            "odds_ratio": "9/25"
+          },
+          {
+            "u": 3,
+            "full": [
+              4,
+              4,
+              4,
+              4
+            ],
+            "agreement": "1/2",
+            "odds_ratio": "1"
+          },
+          {
+            "u": 4,
+            "full": [
+              5,
+              3,
+              3,
+              5
+            ],
+            "agreement": "5/8",
+            "odds_ratio": "25/9"
+          }
+        ]
+      }
+    ]
+  },
+  "limits": {
+    "actual_retention": null,
+    "actual_unretained_agreement": null,
+    "actual_causal_relation": null,
+    "actual_field": null,
+    "actual_source": null,
+    "actual_device_effect": null,
+    "actual_interrealm_communication": null
+  },
+  "next": "R221 relax one balanced unretained margin while keeping the other fixed; enumerate feasible integer tables; do not label abstract variables as real events."
+}

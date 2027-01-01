@@ -1,3 +1,5 @@
+- **SCM R220:** [ตารางจากผลรวมสมมติ](research/integration/scm/2027-01-01-r220-balanced-marginal-identification.md) · [machine packet](research/integration/scm/2027-01-01-r220-balanced-marginal-identification.json).
+
 - **LM CORE R297:** [รายได้ท้องถิ่นจากต้นฉบับ](research/LM-HIST-REL-R297.md) · [machine packet](research/datasets/LM-HIST-REL-R297.json).
 
 - **R219:** [16 สายวิจัยและขอบเขตข้อมูล SCM](research/integration/CROSS_PROJECT_INTEGRATION_R219.md) · [GitHub-first](research/integration/GITHUB_FIRST_RESEARCH_PUBLICATION_2027-01-01.md).

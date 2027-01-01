@@ -1,4 +1,7 @@
 
+## SCM R220 | 2027-01-01
+10 synthetic balanced-margin completions, null and reversal possible, no actual sensing. Research-owner: Kanutsanan Pongpanna.
+
 ## R297 | 2027-01-01
 DLA verified six-year revenue composition; FY65/68 displayed residual +0.01m; no cash causality. Research-owner: Kanutsanan Pongpanna.
 
