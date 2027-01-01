@@ -38,3 +38,5 @@ undefined
 - R249 LM raw vs normalized two sign reversals, same rank; SCM exact dual plateau onset; no actual cash or sensing.
 
 - R249 all16,46 exact current/prior pins; SCM2940 zero-regret radii; AW4406 tests. No actual sensing/cash.
+
+- R250 exact conditional raw HHI extrema and full visibility envelope, no actual cash or sensing.
