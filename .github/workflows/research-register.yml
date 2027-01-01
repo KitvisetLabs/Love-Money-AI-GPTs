@@ -846,3 +846,5 @@ jobs:
       - run: python research/verify_lm_hist_rel_r364.py
 
       - run: python research/integration/scm/verify_r287_visibility_hinge_deficit_odds_normalization_check.py
+
+      - run: python research/integration/verify_cross_project_integration_r287.py

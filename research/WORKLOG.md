@@ -190,3 +190,5 @@ undefined
 - R286 all16,46 current/prior exact pins,842 formal λ support witnesses; AW5072 actual checks each; 1968 BOT historical vintage reconciliation.
 
 - R287 visual source vintage subcategory reconciliation and stipulated SCM deficit odds check, no actual transaction/causality.
+
+- R287 all16,46 current/prior exact pins,47 formal common λ scenarios26884 argmin checks; AW5090 actual checks each; historical 1968 component reconciliation.

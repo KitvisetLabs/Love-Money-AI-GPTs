@@ -1193,3 +1193,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - [R286 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R286.md) · [A11](research/integration/core_research_round_r286.json) · [B5](research/integration/special_research_round_r286.json).
 
 - R287: [1968 historical BoP component reconciliation](research/LM-HIST-REL-R364.md) · [SCM deficit odds normalization check](research/integration/scm/2027-01-02-r287-visibility-hinge-deficit-odds-normalization-check.md).
+
+- [R287 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R287.md) · [A11](research/integration/core_research_round_r287.json) · [B5](research/integration/special_research_round_r287.json).
