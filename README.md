@@ -1043,3 +1043,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - [R249 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R249.md) · [A11](research/integration/core_research_round_r249.json) · [B5](research/integration/special_research_round_r249.json).
 
 - R250: [LM raw HHI exact extrema](research/LM-HIST-REL-R327.md) · [SCM full visibility envelope](research/integration/scm/2027-01-01-r250-visibility-affine-envelope.md).
+
+- [R250 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R250.md) · [A11](research/integration/core_research_round_r250.json) · [B5](research/integration/special_research_round_r250.json).

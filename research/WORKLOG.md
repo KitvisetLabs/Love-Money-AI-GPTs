@@ -40,3 +40,5 @@ undefined
 - R249 all16,46 exact current/prior pins; SCM2940 zero-regret radii; AW4406 tests. No actual sensing/cash.
 
 - R250 exact conditional raw HHI extrema and full visibility envelope, no actual cash or sensing.
+
+- R250 all16,46 exact current/prior pins; SCM2940 multiplicative widths,8820 comparisons; AW4424 tests. No actual sensing/cash.
