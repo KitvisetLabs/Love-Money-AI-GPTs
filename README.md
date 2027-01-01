@@ -1175,3 +1175,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - [R282 supplemental: Siam–US commercial reciprocity 1921–22](research/LM-HIST-REL-R282-SIAM-COMMERCIAL-RECIPROCITY.md).
 
 - [R282 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R282.md) · [A11](research/integration/core_research_round_r282.json) · [B5](research/integration/special_research_round_r282.json).
+
+- R283: [Siam–US commercial collateral](research/LM-HIST-REL-R360.md) · [SCM exact odds inversion](research/integration/scm/2027-01-02-r283-visibility-hinge-inverted-product-odds.md).

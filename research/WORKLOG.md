@@ -172,3 +172,5 @@ undefined
 - R282 supplemental: four FRUS correspondence sources; treaty rights, reciprocity and domestic registration distinct.
 
 - R282 11+5,46 exact current and prior source pins,32 independent robustness certificates, AW5000 tests each; Pangola native leaf starch quantity held, historical FRUS supplementary evidence.
+
+- R283 five primary FRUS diplomatic papers, collateral request vs approval scope; SCM exact odds inversion, no actual sensing.

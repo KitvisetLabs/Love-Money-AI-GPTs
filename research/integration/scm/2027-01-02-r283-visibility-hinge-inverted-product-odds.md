@@ -1,0 +1,4 @@
+# SCM R283 — Exact inversion of normalized product odds
+Research-owner: Kanutsanan Pongpanna · B-special SCM. [R282 odds](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/3938c612933e95b0d7007285e870dafc1bafdbbb/research/integration/scm/2027-01-02-r282-visibility-hinge-normalized-product-odds.md), [Hernán et al.](https://doi.org/10.1097/01.ede.0000135174.63482.43), [Paṭṭhāna](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json) textual only. For stipulated product odds o, p=o/(1+o), q=1/(1+o); both recover prior exact fractions. This is not actual sensing, communication or source attribution.
+
+[Packet](2027-01-02-r283-visibility-hinge-inverted-product-odds.json) · `python research/integration/scm/verify_r283_visibility_hinge_inverted_product_odds.py`.
