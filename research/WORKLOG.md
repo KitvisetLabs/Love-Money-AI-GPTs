@@ -28,3 +28,5 @@ undefined
 - R246 all16,46 current and prior exact pins; SCM4900 thresholds,231 ties and2900 gaps; AW4352 tests; DLD historical institutional 70 rai documentary scope only.
 
 - R247 LM width reduction; SCM exact dual and partial visibility; publication wrong-ref negative fixture, no duplicate repost.
+
+- R247 all16,46 exact current/prior pins; SCM980 continuous cost-ratio envelopes,3402 probes and4900 archive; AW4370 tests; six publication preflight prompts patched.
