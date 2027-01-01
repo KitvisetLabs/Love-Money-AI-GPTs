@@ -1,4 +1,7 @@
 
+## R295 | 2027-01-01
+SAO category denominator and report/issue counts, discrepancies held. Research-owner: Kanutsanan Pongpanna.
+
 ## R217 | 2027-01-01
 Independent A11/B5; 46/46 pins, aggregate mass reporting slice and selection-only information; first repaired post pair verified sent. Research-owner: Kanutsanan Pongpanna.
 
