@@ -995,3 +995,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - [R237 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R237.md) · [A11](research/integration/core_research_round_r237.json) · [B5](research/integration/special_research_round_r237.json).
 
 - R238: [LM exact weighted paired shift](research/LM-HIST-REL-R315.md) · [SCM relative-price order regions](research/integration/scm/2027-01-01-r238-price-order-regions.md).
+
+- [R238 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R238.md) · [A11](research/integration/core_research_round_r238.json) · [B5](research/integration/special_research_round_r238.json).
