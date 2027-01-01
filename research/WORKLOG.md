@@ -1,4 +1,7 @@
 
+## SCM R218 | 2027-01-01
+Equal coverage but selection-only opposite agreement directions and equal MI. Research-owner: Kanutsanan Pongpanna.
+
 ## R295 | 2027-01-01
 SAO category denominator and report/issue counts, discrepancies held. Research-owner: Kanutsanan Pongpanna.
 

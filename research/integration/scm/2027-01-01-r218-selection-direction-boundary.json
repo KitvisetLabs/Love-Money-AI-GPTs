@@ -1,0 +1,86 @@
+{
+  "round": "R218",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "SPECIAL:SCM",
+  "basis": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/8b8cea246f5b67e64602c326df0851ca696f3ad3/research/integration/scm/2027-01-01-r217-selection-only-information-boundary.md",
+  "sources": [
+    {
+      "creator": "Hernán, Hernández-Díaz, Robins (2004)",
+      "url": "https://doi.org/10.1097/01.ede.0000135174.63482.43",
+      "locator": "selection bias common effect; primary indexed abstract",
+      "rights": "citation only"
+    },
+    {
+      "creator": "Claude E. Shannon",
+      "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+      "locator": "joint entropy",
+      "rights": "citation only"
+    },
+    {
+      "creator": "SuttaCentral Mahāsaṅgīti Tipiṭaka Buddhavasse 2500",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "locator": "27.1–29.1 doctrinal only",
+      "rights": "citation only"
+    }
+  ],
+  "toy": {
+    "cell_order": [
+      "00",
+      "01",
+      "10",
+      "11"
+    ],
+    "assigned": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "rows": [
+      {
+        "id": "uniform",
+        "retained": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "agreement": "1/2",
+        "information_bits": 0
+      },
+      {
+        "id": "diagonal",
+        "retained": [
+          3,
+          1,
+          1,
+          3
+        ],
+        "agreement": "3/4",
+        "information_bits": 0.18872187554086717
+      },
+      {
+        "id": "off_diagonal",
+        "retained": [
+          1,
+          3,
+          3,
+          1
+        ],
+        "agreement": "1/4",
+        "information_bits": 0.18872187554086717
+      }
+    ],
+    "scope": "stipulated equal counts only, no actual person or device"
+  },
+  "limits": {
+    "actual_selection": null,
+    "actual_message": null,
+    "actual_source": null,
+    "actual_device_effect": null,
+    "actual_field": null,
+    "actual_interrealm_communication": null
+  },
+  "next": "Compare unknown selection sign and conditional odds ratios, no actual tests."
+}
