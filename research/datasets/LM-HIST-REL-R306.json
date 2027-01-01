@@ -1,0 +1,164 @@
+{
+  "packet": "LM-HIST-REL-R306",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "Component composition and equal-organization versus revenue-weighted arithmetic",
+  "input_pins": [
+    {
+      "commit": "e28347bc2add0ed67efe0dc9fc6cced1952d1a1f",
+      "path": "research/datasets/LM-HIST-REL-R305.json"
+    },
+    {
+      "commit": "2a876914bf9b2c2dbc848ab730ce8a900e8e9dce",
+      "path": "research/datasets/LM-HIST-REL-R303.json"
+    }
+  ],
+  "access_date": "2027-01-01",
+  "sources": [
+    {
+      "creator": "Department of Local Administration, Thailand",
+      "title": "ข้อมูลรายได้ขององค์กรปกครองส่วนท้องถิ่น ประจำปีงบประมาณ พ.ศ. 2568",
+      "url": "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=114",
+      "locator": "PDF p114 printed109 municipality row24 and p116 printed111 SAO rows110–114; exact source bytes visually inspected R224; six district-label matches across Buriram listing.",
+      "sha256": "eaec11b535af8632c81b01e14be46379fdf2c8e7b15ef87c4b01f6d04125c408",
+      "bytes": 7335306,
+      "pages": 228,
+      "rights": "public factual numeric transcription and original analysis only; exact license version unknown; no PDF redistributed",
+      "paired_pages": [
+        "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=116"
+      ]
+    },
+    {
+      "creator": "DLA",
+      "url": "https://opendata.dla.go.th/en/dataset/localincome/resource/23cecb0f-5bad-44a6-be48-656c58cd915c",
+      "locator": "catalog Open Data Common displayed; resource range FY2563–68",
+      "rights": "citation only"
+    }
+  ],
+  "year": 2568,
+  "population_reference": "2024-09-30 (30 Sep 2567 in report)",
+  "units": {
+    "revenue": "0.01 million THB displayed, not unrounded",
+    "area": "0.01 km2",
+    "population": "people in report",
+    "n": "organizations in report"
+  },
+  "categories": [
+    "own revenue",
+    "state allocation",
+    "subsidies",
+    "printed total"
+  ],
+  "rows": [
+    {
+      "scope": "fiveSAO",
+      "n": 5,
+      "displayed": [
+        213,
+        10765,
+        13103,
+        24080
+      ],
+      "simple": [
+        0.8550808087606248,
+        44.817764060332294,
+        54.3307600335747
+      ],
+      "weighted": [
+        0.8845514950166113,
+        44.70514950166113,
+        54.41445182724252
+      ],
+      "diff": [
+        -0.02947068625598659,
+        0.11261455867116155,
+        -0.08369179366782475
+      ],
+      "componentResidual": 1
+    },
+    {
+      "scope": "six",
+      "n": 6,
+      "displayed": [
+        660,
+        13157,
+        16805,
+        30621
+      ],
+      "simple": [
+        1.8515369171512062,
+        43.4430253680163,
+        54.70844180038885
+      ],
+      "weighted": [
+        2.1553835603017535,
+        42.96724470134875,
+        54.88063747101662
+      ],
+      "diff": [
+        -0.3038466431505473,
+        0.4757806666675535,
+        -0.1721956706277723
+      ],
+      "componentResidual": 1
+    }
+  ],
+  "limits": {
+    "person_receipt": null,
+    "site_funding": null,
+    "actual_unrounded": null,
+    "causal_policy_effect": null,
+    "entitlement": null,
+    "total_district_economic_budget": null
+  },
+  "handoff": "R307 compare printed component rounding residual bounds at independent row level, no unrounded inference",
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_SOURCE_TABLE_AND_COMPOSITION",
+      "next": "R307 rounding residual bounds by row",
+      "next_action": "R307 rounding residual bounds by row"
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_SOURCE_TABLE_AND_COMPOSITION",
+      "next": "R307 rounding residual bounds by row",
+      "next_action": "R307 rounding residual bounds by row"
+    },
+    {
+      "id": "LM-SOC",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R307 rounding residual bounds by row",
+      "next_action": "R307 rounding residual bounds by row"
+    },
+    {
+      "id": "LM-REL",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R307 rounding residual bounds by row",
+      "next_action": "R307 rounding residual bounds by row"
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_SOURCE_TABLE_AND_COMPOSITION",
+      "next": "R307 rounding residual bounds by row",
+      "next_action": "R307 rounding residual bounds by row"
+    },
+    {
+      "id": "LM-AI",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R307 rounding residual bounds by row",
+      "next_action": "R307 rounding residual bounds by row"
+    },
+    {
+      "id": "LM-ATH",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R307 rounding residual bounds by row",
+      "next_action": "R307 rounding residual bounds by row"
+    },
+    {
+      "id": "LM-FUT",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R307 rounding residual bounds by row",
+      "next_action": "R307 rounding residual bounds by row"
+    }
+  ]
+}

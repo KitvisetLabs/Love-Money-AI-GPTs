@@ -1,0 +1,400 @@
+{
+  "round": "R229",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "SPECIAL:SCM",
+  "basis": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/e28347bc2add0ed67efe0dc9fc6cced1952d1a1f/research/integration/scm/2027-01-01-r228-audit-majority-threshold.md",
+  "sources": [
+    {
+      "creator": "Hernán, Hernández-Díaz, Robins (2004)",
+      "url": "https://doi.org/10.1097/01.ede.0000135174.63482.43",
+      "locator": "selection bias common effects, indexed primary abstract",
+      "rights": "citation only"
+    },
+    {
+      "creator": "Claude E. Shannon",
+      "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+      "locator": "information theory",
+      "rights": "citation only"
+    },
+    {
+      "creator": "SuttaCentral Mahāsaṅgīti Tipiṭaka Buddhavasse 2500",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "locator": "27.1–29.1 doctrinal only",
+      "rights": "citation only"
+    }
+  ],
+  "toy": {
+    "original_n": 16,
+    "retained_n": 8,
+    "retained": [
+      [
+        3,
+        1,
+        1,
+        3
+      ],
+      [
+        1,
+        3,
+        3,
+        1
+      ]
+    ],
+    "missing_row": [
+      4,
+      4
+    ],
+    "table_weights": "one per feasible cell-count table",
+    "assignment_weights": "stipulated independent Bernoulli column probabilities p=1/4,1/2,3/4; integer numerator weights C(4,u)C(4,c-u)*a^c*b^(8-c) with (a,b)=(1,3),(1,1),(3,1)",
+    "cases": [
+      {
+        "max": 4,
+        "i": 0,
+        "p": "1/4",
+        "C": 16443,
+        "D": 15471,
+        "values": [
+          {
+            "lambda": 0,
+            "allPositive": "216/299",
+            "decisivePositive": "216/229",
+            "coverage": "229/299"
+          },
+          {
+            "lambda": 1,
+            "allPositive": "407/490",
+            "decisivePositive": "407/420",
+            "coverage": "6/7"
+          },
+          {
+            "lambda": 2,
+            "allPositive": "598/681",
+            "decisivePositive": "46/47",
+            "coverage": "611/681"
+          }
+        ],
+        "nonzeroMajorityAllWeights": true
+      },
+      {
+        "max": 4,
+        "i": 0,
+        "p": "1/2",
+        "C": 35,
+        "D": 87,
+        "values": [
+          {
+            "lambda": 0,
+            "allPositive": "40/67",
+            "decisivePositive": "8/9",
+            "coverage": "45/67"
+          },
+          {
+            "lambda": 1,
+            "allPositive": "127/154",
+            "decisivePositive": "127/132",
+            "coverage": "6/7"
+          },
+          {
+            "lambda": 2,
+            "allPositive": "214/241",
+            "decisivePositive": "214/219",
+            "coverage": "219/241"
+          }
+        ],
+        "nonzeroMajorityAllWeights": true
+      },
+      {
+        "max": 4,
+        "i": 0,
+        "p": "3/4",
+        "C": 603,
+        "D": 5103,
+        "values": [
+          {
+            "lambda": 0,
+            "allPositive": "88/259",
+            "decisivePositive": "88/109",
+            "coverage": "109/259"
+          },
+          {
+            "lambda": 1,
+            "allPositive": "655/826",
+            "decisivePositive": "655/676",
+            "coverage": "338/413"
+          },
+          {
+            "lambda": 2,
+            "allPositive": "1222/1393",
+            "decisivePositive": "1222/1243",
+            "coverage": "1243/1393"
+          }
+        ],
+        "nonzeroMajorityAllWeights": true
+      },
+      {
+        "max": 4,
+        "i": 1,
+        "p": "1/4",
+        "C": -7695,
+        "D": -24219,
+        "values": [
+          {
+            "lambda": 0,
+            "allPositive": "13/191",
+            "decisivePositive": "13/121",
+            "coverage": "121/191"
+          },
+          {
+            "lambda": 1,
+            "allPositive": "13/490",
+            "decisivePositive": "13/420",
+            "coverage": "6/7"
+          },
+          {
+            "lambda": 2,
+            "allPositive": "13/789",
+            "decisivePositive": "13/719",
+            "coverage": "719/789"
+          }
+        ],
+        "nonzeroMajorityAllWeights": false
+      },
+      {
+        "max": 4,
+        "i": 1,
+        "p": "1/2",
+        "C": -55,
+        "D": -67,
+        "values": [
+          {
+            "lambda": 0,
+            "allPositive": "5/87",
+            "decisivePositive": "1/13",
+            "coverage": "65/87"
+          },
+          {
+            "lambda": 1,
+            "allPositive": "5/154",
+            "decisivePositive": "5/132",
+            "coverage": "6/7"
+          },
+          {
+            "lambda": 2,
+            "allPositive": "5/221",
+            "decisivePositive": "5/199",
+            "coverage": "199/221"
+          }
+        ],
+        "nonzeroMajorityAllWeights": false
+      },
+      {
+        "max": 4,
+        "i": 1,
+        "p": "3/4",
+        "C": -3375,
+        "D": -2331,
+        "values": [
+          {
+            "lambda": 0,
+            "allPositive": "1/27",
+            "decisivePositive": "7/139",
+            "coverage": "139/189"
+          },
+          {
+            "lambda": 1,
+            "allPositive": "3/118",
+            "decisivePositive": "21/676",
+            "coverage": "338/413"
+          },
+          {
+            "lambda": 2,
+            "allPositive": "3/155",
+            "decisivePositive": "21/935",
+            "coverage": "187/217"
+          }
+        ],
+        "nonzeroMajorityAllWeights": false
+      },
+      {
+        "max": 6,
+        "i": 0,
+        "p": "1/4",
+        "C": 30105,
+        "D": 3303,
+        "values": [
+          {
+            "lambda": 0,
+            "allPositive": "386/471",
+            "decisivePositive": "1158/1201",
+            "coverage": "1201/1413"
+          },
+          {
+            "lambda": 1,
+            "allPositive": "3841/4606",
+            "decisivePositive": "3841/3970",
+            "coverage": "1985/2303"
+          },
+          {
+            "lambda": 2,
+            "allPositive": "4208/4973",
+            "decisivePositive": "4208/4337",
+            "coverage": "4337/4973"
+          }
+        ],
+        "nonzeroMajorityAllWeights": true
+      },
+      {
+        "max": 6,
+        "i": 0,
+        "p": "1/2",
+        "C": 121,
+        "D": 71,
+        "values": [
+          {
+            "lambda": 0,
+            "allPositive": "130/167",
+            "decisivePositive": "130/139",
+            "coverage": "139/167"
+          },
+          {
+            "lambda": 1,
+            "allPositive": "201/238",
+            "decisivePositive": "67/70",
+            "coverage": "15/17"
+          },
+          {
+            "lambda": 2,
+            "allPositive": "272/309",
+            "decisivePositive": "272/281",
+            "coverage": "281/309"
+          }
+        ],
+        "nonzeroMajorityAllWeights": true
+      },
+      {
+        "max": 6,
+        "i": 0,
+        "p": "3/4",
+        "C": 9081,
+        "D": 24327,
+        "values": [
+          {
+            "lambda": 0,
+            "allPositive": "1138/1903",
+            "decisivePositive": "1138/1267",
+            "coverage": "1267/1903"
+          },
+          {
+            "lambda": 1,
+            "allPositive": "3841/4606",
+            "decisivePositive": "3841/3970",
+            "coverage": "1985/2303"
+          },
+          {
+            "lambda": 2,
+            "allPositive": "6544/7309",
+            "decisivePositive": "6544/6673",
+            "coverage": "6673/7309"
+          }
+        ],
+        "nonzeroMajorityAllWeights": true
+      },
+      {
+        "max": 6,
+        "i": 1,
+        "p": "1/4",
+        "C": -9081,
+        "D": -24327,
+        "values": [
+          {
+            "lambda": 0,
+            "allPositive": "129/1903",
+            "decisivePositive": "129/1267",
+            "coverage": "1267/1903"
+          },
+          {
+            "lambda": 1,
+            "allPositive": "129/4606",
+            "decisivePositive": "129/3970",
+            "coverage": "1985/2303"
+          },
+          {
+            "lambda": 2,
+            "allPositive": "129/7309",
+            "decisivePositive": "129/6673",
+            "coverage": "6673/7309"
+          }
+        ],
+        "nonzeroMajorityAllWeights": false
+      },
+      {
+        "max": 6,
+        "i": 1,
+        "p": "1/2",
+        "C": -121,
+        "D": -71,
+        "values": [
+          {
+            "lambda": 0,
+            "allPositive": "9/167",
+            "decisivePositive": "9/139",
+            "coverage": "139/167"
+          },
+          {
+            "lambda": 1,
+            "allPositive": "9/238",
+            "decisivePositive": "3/70",
+            "coverage": "15/17"
+          },
+          {
+            "lambda": 2,
+            "allPositive": "3/103",
+            "decisivePositive": "9/281",
+            "coverage": "281/309"
+          }
+        ],
+        "nonzeroMajorityAllWeights": false
+      },
+      {
+        "max": 6,
+        "i": 1,
+        "p": "3/4",
+        "C": -30105,
+        "D": -3303,
+        "values": [
+          {
+            "lambda": 0,
+            "allPositive": "43/1413",
+            "decisivePositive": "43/1201",
+            "coverage": "1201/1413"
+          },
+          {
+            "lambda": 1,
+            "allPositive": "129/4606",
+            "decisivePositive": "129/3970",
+            "coverage": "1985/2303"
+          },
+          {
+            "lambda": 2,
+            "allPositive": "129/4973",
+            "decisivePositive": "129/4337",
+            "coverage": "4337/4973"
+          }
+        ],
+        "nonzeroMajorityAllWeights": false
+      }
+    ]
+  },
+  "limits": {
+    "actual_retention": null,
+    "actual_unretained_agreement": null,
+    "actual_causal_relation": null,
+    "actual_field": null,
+    "actual_source": null,
+    "actual_device_effect": null,
+    "actual_interrealm_communication": null
+  },
+  "next": "R230 analyze joint majority and decisive coverage threshold with stipulated audit weighting",
+  "owner_ethics": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md"
+}
