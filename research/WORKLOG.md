@@ -1,4 +1,7 @@
 
+## R219 | 2027-01-01
+Independent A11/B5; 46/46 pins, finite ratio-grid and retained agreement bounds, DLA metadata source. Research-owner: Kanutsanan Pongpanna.
+
 ## SCM R219 | 2027-01-01
 Abstract retained agreement p bounds include null; no actual observation. Research-owner: Kanutsanan Pongpanna.
 
