@@ -130,3 +130,5 @@ undefined
 - R272 exact descriptive adjacent gap shares and stipulated SCM normalized concentration reciprocal; no actual money/sensing.
 
 - R272 all16,46 exact current/prior; SCM15 exact convex certificates; AW1611 indexed, archive model CI pending snapshot.
+
+- R273 exact descriptive adjacent gap ratio and stipulated SCM normalized excess/deficit relationship; no actual money/sensing.

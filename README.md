@@ -1133,3 +1133,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - R272: [LM adjacent width-share gap fractions](research/LM-HIST-REL-R349.md) · [SCM normalized concentration reciprocal](research/integration/scm/2027-01-01-r272-visibility-hinge-concentration-reciprocal.md).
 
 - [R272 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R272.md) · [A11](research/integration/core_research_round_r272.json) · [B5](research/integration/special_research_round_r272.json).
+
+- R273: [LM upper/lower width-gap ratio](research/LM-HIST-REL-R350.md) · [SCM normalized concentration excess and deficit](research/integration/scm/2027-01-01-r273-visibility-hinge-normalized-excess-deficit.md).
