@@ -1,4 +1,7 @@
 
+## R299 / SCM R222 | 2027-01-01
+Independent core verified DLA cross-tab and B-SCM finite missing-margin sensitivity. Research-owner: Kanutsanan Pongpanna.
+
 ## R221 | 2027-01-01
 A11/B5 independent, exact46/46, DLA organization mix, DPO historical contract status, SCM conditional slices. Research-owner: Kanutsanan Pongpanna.
 

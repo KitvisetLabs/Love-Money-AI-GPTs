@@ -1,0 +1,230 @@
+{
+  "packet": "LM-HIST-REL-R299",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "Matched DLA municipality and subdistrict revenue-source cross-tab",
+  "input": "7551c2337b18dd22534d9184c598d0170e571a7a",
+  "access_date": "2027-01-01",
+  "sources": [
+    {
+      "creator": "Department of Local Administration, Thailand",
+      "title": "ข้อมูลรายได้ขององค์กรปกครองส่วนท้องถิ่น ประจำปีงบประมาณ พ.ศ. 2568",
+      "url": "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=35",
+      "locator": "PDF page35 printed30 municipality and subdistrict revenue sources, visual and text match; same SHA256 as R297/298",
+      "sha256": "eaec11b535af8632c81b01e14be46379fdf2c8e7b15ef87c4b01f6d04125c408",
+      "bytes": 7335306,
+      "pages": 228,
+      "rights": "public factual numeric transcription and original analysis only; exact license version unknown; no PDF redistributed"
+    },
+    {
+      "creator": "DLA",
+      "url": "https://opendata.dla.go.th/en/dataset/localincome/resource/23cecb0f-5bad-44a6-be48-656c58cd915c",
+      "locator": "catalog Open Data Common displayed; resource range FY2563–68",
+      "rights": "citation only"
+    }
+  ],
+  "years": [
+    2563,
+    2564,
+    2565,
+    2566,
+    2567,
+    2568
+  ],
+  "unit": "0.01 million THB (displayed integer scale, not underlying unrounded values)",
+  "categories": [
+    "own revenue",
+    "state allocation",
+    "subsidies",
+    "printed total"
+  ],
+  "data": {
+    "municipality": {
+      "rows": [
+        [
+          1410239,
+          1356363,
+          2599715,
+          2820539,
+          3306008,
+          3734391
+        ],
+        [
+          9523825,
+          9745138,
+          10468633,
+          10818868,
+          11267707,
+          12295463
+        ],
+        [
+          10982767,
+          11619903,
+          11176725,
+          11497219,
+          11646865,
+          14221295
+        ],
+        [
+          21916832,
+          22721404,
+          24245073,
+          25136626,
+          26220580,
+          30251149
+        ]
+      ],
+      "residual": [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "change": [
+        428383,
+        1027756,
+        2574430,
+        4030569
+      ],
+      "source_share_67_68": [
+        [
+          12.608447,
+          42.97276,
+          44.418792
+        ],
+        [
+          12.344625,
+          40.644615,
+          47.01076
+        ]
+      ],
+      "subsidy_change_share": 63.872619
+    },
+    "subdistrict": {
+      "rows": [
+        [
+          728393,
+          718971,
+          1445615,
+          1567678,
+          1862992,
+          1720011
+        ],
+        [
+          10613638,
+          11430810,
+          12458154,
+          12852286,
+          13667872,
+          12894133
+        ],
+        [
+          12881364,
+          14257502,
+          13773725,
+          13760794,
+          13348657,
+          14524853
+        ],
+        [
+          24223394,
+          26407283,
+          27677494,
+          28180758,
+          28879520,
+          29138997
+        ]
+      ],
+      "residual": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "change": [
+        -142981,
+        -773739,
+        1176196,
+        259477
+      ],
+      "source_share_67_68": [
+        [
+          6.450911,
+          47.327213,
+          46.22188
+        ],
+        [
+          5.90278,
+          44.250435,
+          49.846784
+        ]
+      ],
+      "subsidy_change_share": 453.294897
+    },
+    "municipality_subsidy_share_national_change": 55.724896,
+    "combined_subsidy_change": 3750626,
+    "combined_subsidy_change_share": 81.184279
+  },
+  "printed_change_municipality_own": 428382,
+  "national_subsidy_change_from_r297": 4619892,
+  "limits": {
+    "actual_payment_timing": null,
+    "causal_policy_effect": null,
+    "actual_unrounded_value": null,
+    "matched_FPO_cash_proxy": null,
+    "individual_unit_panel": null
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_SOURCE_TABLE_AND_COMPOSITION",
+      "next": "R300 visually match PAO, Pattaya and Bangkok tables and reconcile all cross-tab margins",
+      "next_action": "R300 visually match PAO, Pattaya and Bangkok tables and reconcile all cross-tab margins"
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_SOURCE_TABLE_AND_COMPOSITION",
+      "next": "R300 visually match PAO, Pattaya and Bangkok tables and reconcile all cross-tab margins",
+      "next_action": "R300 visually match PAO, Pattaya and Bangkok tables and reconcile all cross-tab margins"
+    },
+    {
+      "id": "LM-SOC",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R300 visually match PAO, Pattaya and Bangkok tables and reconcile all cross-tab margins",
+      "next_action": "R300 visually match PAO, Pattaya and Bangkok tables and reconcile all cross-tab margins"
+    },
+    {
+      "id": "LM-REL",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R300 visually match PAO, Pattaya and Bangkok tables and reconcile all cross-tab margins",
+      "next_action": "R300 visually match PAO, Pattaya and Bangkok tables and reconcile all cross-tab margins"
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_SOURCE_TABLE_AND_COMPOSITION",
+      "next": "R300 visually match PAO, Pattaya and Bangkok tables and reconcile all cross-tab margins",
+      "next_action": "R300 visually match PAO, Pattaya and Bangkok tables and reconcile all cross-tab margins"
+    },
+    {
+      "id": "LM-AI",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R300 visually match PAO, Pattaya and Bangkok tables and reconcile all cross-tab margins",
+      "next_action": "R300 visually match PAO, Pattaya and Bangkok tables and reconcile all cross-tab margins"
+    },
+    {
+      "id": "LM-ATH",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R300 visually match PAO, Pattaya and Bangkok tables and reconcile all cross-tab margins",
+      "next_action": "R300 visually match PAO, Pattaya and Bangkok tables and reconcile all cross-tab margins"
+    },
+    {
+      "id": "LM-FUT",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R300 visually match PAO, Pattaya and Bangkok tables and reconcile all cross-tab margins",
+      "next_action": "R300 visually match PAO, Pattaya and Bangkok tables and reconcile all cross-tab margins"
+    }
+  ]
+}
