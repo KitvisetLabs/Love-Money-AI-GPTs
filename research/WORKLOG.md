@@ -1,4 +1,7 @@
 
+## R293 | 2027-01-01
+SAO qualification denominator and late event-year count; missing figure label conflict held. Research-owner: Kanutsanan Pongpanna.
+
 ## R215 | 2027-01-01
 A11 and B5 independent; 46/46 source pins; SCM conditional context and reporting vs population weights. Research-owner: Kanutsanan Pongpanna.
 

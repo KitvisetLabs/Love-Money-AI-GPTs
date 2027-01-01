@@ -1,0 +1,133 @@
+{
+  "packet": "LM-HIST-REL-R293",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "CORE local/national qualification and delayed filing composition",
+  "input": "eda319e6e434f86aa5f3e260d977e2d673f45347",
+  "access_date": "2027-01-01",
+  "sources": [
+    {
+      "creator": "State Audit Office of Thailand",
+      "url": "https://www.audit.go.th/sites/default/files/files/article/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%B0%E0%B8%AB%E0%B9%8C%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%A1%E0%B8%B4%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%A9%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%99%E0%B8%B1%E0%B8%A2%E0%B8%AF.pdf#page=17",
+      "locator": "PDF17 printed10 qualification visual; PDF20 printed13 fiscal late report visual and prose; PDF16 Table1 and PDF39 local appendix previously visually checked",
+      "rights": "facts and original analysis only",
+      "source_bytes_verified": false
+    }
+  ],
+  "table": {
+    "year": 2568,
+    "national_universe": 8224,
+    "local_universe": 7843,
+    "national_qual": [
+      5811,
+      607,
+      1806
+    ],
+    "local_qual": [
+      5626,
+      535,
+      1682
+    ],
+    "national_late": [
+      58,
+      17,
+      49,
+      44
+    ],
+    "local_late": [
+      56,
+      15,
+      47,
+      35
+    ],
+    "local_unqualified_subtypes": [
+      1310,
+      326,
+      31
+    ],
+    "local_missing_subtypes": [
+      4,
+      2
+    ]
+  },
+  "derived": {
+    "conditional_other": [
+      185,
+      72,
+      124
+    ],
+    "conditional_other_universe": 381,
+    "local_no_qual_rate": 0.214458753028178,
+    "conditional_other_no_qual_rate": 0.32545931758530183,
+    "local_share_of_national_no_qual": 0.9313399778516057,
+    "local_subtype_unassigned": 15,
+    "national_late_period_sum": 168,
+    "local_late_period_sum": 153,
+    "conditional_late_other_by_year": [
+      2,
+      2,
+      2,
+      9
+    ],
+    "local_share_of_national_late": 0.9107142857142857,
+    "local_missing_total": 6,
+    "figure5_local_missing_label": 0,
+    "figure5_total_missing_label": 6
+  },
+  "limits": {
+    "actual_matched_panel": null,
+    "actual_unique_late_entities": null,
+    "actual_person_qualification": null,
+    "actual_causal_link_to_revision": null,
+    "actual_fpo_gap_cause": null
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "R294 compare modified opinion category and recurrence boundaries, no panel inference",
+      "next": "R294 compare modified opinion category and recurrence boundaries, no panel inference"
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "R294 compare modified opinion category and recurrence boundaries, no panel inference",
+      "next": "R294 compare modified opinion category and recurrence boundaries, no panel inference"
+    },
+    {
+      "id": "LM-SOC",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next_action": "R294 compare modified opinion category and recurrence boundaries, no panel inference",
+      "next": "R294 compare modified opinion category and recurrence boundaries, no panel inference"
+    },
+    {
+      "id": "LM-REL",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next_action": "R294 compare modified opinion category and recurrence boundaries, no panel inference",
+      "next": "R294 compare modified opinion category and recurrence boundaries, no panel inference"
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "R294 compare modified opinion category and recurrence boundaries, no panel inference",
+      "next": "R294 compare modified opinion category and recurrence boundaries, no panel inference"
+    },
+    {
+      "id": "LM-AI",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next_action": "R294 compare modified opinion category and recurrence boundaries, no panel inference",
+      "next": "R294 compare modified opinion category and recurrence boundaries, no panel inference"
+    },
+    {
+      "id": "LM-ATH",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next_action": "R294 compare modified opinion category and recurrence boundaries, no panel inference",
+      "next": "R294 compare modified opinion category and recurrence boundaries, no panel inference"
+    },
+    {
+      "id": "LM-FUT",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next_action": "R294 compare modified opinion category and recurrence boundaries, no panel inference",
+      "next": "R294 compare modified opinion category and recurrence boundaries, no panel inference"
+    }
+  ]
+}

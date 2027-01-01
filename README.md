@@ -1,3 +1,5 @@
+- **LM CORE R293:** [ขอบเขตคุณสมบัติและส่งรายงานช้า](research/LM-HIST-REL-R293.md) · [machine packet](research/datasets/LM-HIST-REL-R293.json).
+
 - **R215:** [16 สายวิจัยและบริบทข้อมูล SCM](research/integration/CROSS_PROJECT_INTEGRATION_R215.md) · [GitHub-first](research/integration/GITHUB_FIRST_RESEARCH_PUBLICATION_2027-01-01.md).
 
 - **SCM R215:** [บริบทและข้อมูลแบบมีเงื่อนไข](research/integration/scm/2027-01-01-r215-context-conditional-information.md) · [machine packet](research/integration/scm/2027-01-01-r215-context-conditional-information.json)
