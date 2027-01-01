@@ -1,4 +1,7 @@
 
+## R223 | 2027-01-01
+A11/B5 independent46/46, exact 4D SCM and finite audit, full DLA cross-tab, corrected LKL closure. Research-owner: Kanutsanan Pongpanna.
+
 ## R300 / SCM R223 | 2027-01-01
 Independent DLA full cross-tab and synthetic SCM sign count audit. Research-owner: Kanutsanan Pongpanna.
 

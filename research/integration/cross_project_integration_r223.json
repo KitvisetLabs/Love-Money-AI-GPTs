@@ -1,0 +1,3852 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "schema_version": 2,
+  "round": "R223",
+  "date": "2027-01-01",
+  "scope": "Independent A11/B5; DLA complete matched cross-tab and displayed rounding; independent 4D and minimal cell sign audit SCM; R305 corrected closure.",
+  "prior": {
+    "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+    "sha": "133d42f0be85710ab7b10b15fdee5c48e1995a19",
+    "path": "research/integration/cross_project_integration_r222.json",
+    "blob": "8912d1c842d47bdddb4d8b5035fc9b3ccb0a0166",
+    "historical_pins_reread": 46,
+    "mismatch": 0
+  },
+  "pins": [
+    {
+      "lane": "LM",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "2ffdb40401733450980a7772bf71bf5cccebfbde",
+      "path": "research/datasets/LM-HIST-REL-R300.json",
+      "blob": "46b526fb24bf13475957e0c480a5ae7fa8b6ec8d",
+      "ci": [
+        {
+          "id": 53121835197,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53121835231,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "LM",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "2ffdb40401733450980a7772bf71bf5cccebfbde",
+      "path": "research/LM-HIST-REL-R300.md",
+      "blob": "67ab1f36a5fac41ee463fc84781ab64fe1fac062",
+      "ci": [
+        {
+          "id": 53121835197,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53121835231,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "Policy",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "05f1e7542386bc2f7ced0011eb837b0d730a1d28",
+      "path": "research/integration/GITHUB_FIRST_RESEARCH_PUBLICATION_2027-01-01.md",
+      "blob": "2ad8707a0b72a89c874f67e221a03200bb3ae9ad",
+      "ci": [
+        {
+          "id": 53102928413,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53102928408,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "SCM",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+      "path": "research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md",
+      "blob": "7679c183f1d0e0b64f5328287359b9cc7fa08f36",
+      "ci": [
+        {
+          "id": 53073233206,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53073233147,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AISU",
+      "repo": "KitvisetLabs/AI-Social-Universe",
+      "sha": "08f1b88d25ee956fd6a8066a521fa53d87a0b1a6",
+      "path": "research/architecture/aisu_review_policy_serialization_envelope_fixture.json",
+      "blob": "8dc59c20894f13a73195d750e683d323e1ec3820",
+      "ci": [
+        {
+          "id": 53121849737,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "review unmerged",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "KC",
+      "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+      "sha": "2939bb23548afc21f0c6a3eb3e1116947b0f8c0a",
+      "path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_br5053_role_history_fixture.json",
+      "blob": "4f1ed7f7f2c3fd8021480ca21c5c16304f1c4cfe",
+      "ci": [
+        {
+          "id": 53121857594,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "review unmerged",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "QGR",
+      "repo": "KitvisetLabs/Quantum-Gravity-Research",
+      "sha": "d34bbbd5691aba80032abc5eab36427cb88235ab",
+      "path": "research_tracks/QGR-008_PHASE309_VITAKKATTIKA_PANHA_INVERSE_COMBINED_SCOPE_2026-12-31.md",
+      "blob": "b9e9ae663def7c8a8c3e63e63e6878818afbe582",
+      "ci": [
+        {
+          "id": 53121846394,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "review unmerged",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "QGR",
+      "repo": "KitvisetLabs/Quantum-Gravity-Research",
+      "sha": "d34bbbd5691aba80032abc5eab36427cb88235ab",
+      "path": "research_tracks/QGR-009_PHASE302_PARITY_THREE_MARKED_ZERO_CRITERION_2026-12-31.md",
+      "blob": "39cad6bfb6964ad4d359aa411ca75698074fc614",
+      "ci": [
+        {
+          "id": 53121846394,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "review unmerged",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "SCM",
+      "repo": "KitvisetLabs/Quantum-Gravity-Research",
+      "sha": "d34bbbd5691aba80032abc5eab36427cb88235ab",
+      "path": "research_tracks/QGR-008_G_PHASE133_SCM2_TOY_REASON_CONTEXT_TYPE_2026-12-31.md",
+      "blob": "d95398f26a54258e441cdc8cd8277ace31264a00",
+      "ci": [
+        {
+          "id": 53121846394,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "review unmerged",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "CP",
+      "repo": "KitvisetLabs/Contactless-Propulsion-Research",
+      "sha": "f9596aa124388b69068ea1d53f77b647dd8b51f0",
+      "path": "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_FIVE_PIECE_WIDTH_INTEGRAL_2026-12-31.md",
+      "blob": "b9b4ed5d1357af1b4e365ff04f93652211fcd6a0",
+      "ci": [
+        {
+          "id": 53121839064,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "review unmerged",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "PG",
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "74cad22138be8bb1c798ab46f7b5a056b5c465ce",
+      "path": "research/operations/PG_CORE_R223_DPO_COMPLETION_REPORT_SCOPE_2027-01-01.md",
+      "blob": "df7e95949476dad1850549ef475cadbbffaefb55",
+      "ci": [
+        {
+          "id": 53121920551,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AIR",
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "74cad22138be8bb1c798ab46f7b5a056b5c465ce",
+      "path": "research/operations/PG_R223_AIR_N_MODELED_POOL_PARTITION_2027-01-01.md",
+      "blob": "fc7e05f3cce14d8b612cbe346562dc8271c4f444",
+      "ci": [
+        {
+          "id": 53121920551,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "FUEL",
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "74cad22138be8bb1c798ab46f7b5a056b5c465ce",
+      "path": "research/operations/PG_R223_FUEL_PARTIAL_REMOVAL_BOUNDARY_2027-01-01.md",
+      "blob": "7ed7c3e132f4fbb2db04615112b64a70fd08a476",
+      "ci": [
+        {
+          "id": 53121920551,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "FOOD",
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "74cad22138be8bb1c798ab46f7b5a056b5c465ce",
+      "path": "research/operations/PG_R223_FOOD_STANDARD_CATALOGUE_SCOPE_2027-01-01.md",
+      "blob": "0484859c22bdf1c108dce891db71bc154625e5e1",
+      "ci": [
+        {
+          "id": 53121920551,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "PG",
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "74cad22138be8bb1c798ab46f7b5a056b5c465ce",
+      "path": "datasets/pg-core-r223-dpo-completion-scope.json",
+      "blob": "97b1340cc8b8bfbba3f832cb2f5daa6811879cc7",
+      "ci": [
+        {
+          "id": 53121920551,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "B",
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "74cad22138be8bb1c798ab46f7b5a056b5c465ce",
+      "path": "datasets/pg-r223-mandatory-lane-evidence.json",
+      "blob": "176359824d9c1fc722907d8b5caeefbd2e851b10",
+      "ci": [
+        {
+          "id": 53121920551,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AW",
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "9cd1d3c71af146a7aefbcbee6f7644bfd49bbb62",
+      "path": "docs/aw_m01it_zhang_microfiber_drainage_scope.json",
+      "blob": "506e98970dabdb9f7589d73018d2c63e4e831bef",
+      "ci": [
+        {
+          "id": 53121995869,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53121995845,
+          "name": "AW-M02 comparison model",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AW",
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "9cd1d3c71af146a7aefbcbee6f7644bfd49bbb62",
+      "path": "docs/aw_m02iv_kholodkov_solar_cooling_efficiency.json",
+      "blob": "1de93c215e3c3243813eb6ba1d72f393ca9aa0ca",
+      "ci": [
+        {
+          "id": 53121995869,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53121995845,
+          "name": "AW-M02 comparison model",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AW",
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "9cd1d3c71af146a7aefbcbee6f7644bfd49bbb62",
+      "path": "docs/aw_m03iz_liu_hybrid_sorption_release.json",
+      "blob": "81e6ae61fc6f4317275ef5735e717447d6800030",
+      "ci": [
+        {
+          "id": 53121995869,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53121995845,
+          "name": "AW-M02 comparison model",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AW",
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "9cd1d3c71af146a7aefbcbee6f7644bfd49bbb62",
+      "path": "docs/aw_m04ig_moore_low_lwc_sampling_bound.json",
+      "blob": "2e5137c9f2a49e8e5925f7a19e90da29d45630d0",
+      "ci": [
+        {
+          "id": 53121995869,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53121995845,
+          "name": "AW-M02 comparison model",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AWG",
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "9cd1d3c71af146a7aefbcbee6f7644bfd49bbb62",
+      "path": "docs/aw_g03ku_chaengspui_riceberry_rain_split.json",
+      "blob": "18864492a00927b34bcb4d55ea9710bbd29f696e",
+      "ci": [
+        {
+          "id": 53121995869,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53121995845,
+          "name": "AW-M02 comparison model",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AWG",
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "9cd1d3c71af146a7aefbcbee6f7644bfd49bbb62",
+      "path": "docs/aw_g03kv_cruz_boval_pangola_factorial_control.json",
+      "blob": "ba2e0e8aa54d3fbfe21ac0f64833c67103c24a46",
+      "ci": [
+        {
+          "id": 53121995869,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53121995845,
+          "name": "AW-M02 comparison model",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "LKL",
+      "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+      "sha": "7385ba13e7235090d77e3c1a995343135cea6ada",
+      "path": "RESEARCH_METHOD/LKL_WP05_R305_T23_SANIDASSANASAPPATIGHATTIKA_CLOSURE_CST.md",
+      "blob": "f3ef77a7f5437474b4a8cf850f3a83977937c740",
+      "ci": [
+        {
+          "id": 53121771635,
+          "name": "Research textual verification",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "LKL",
+      "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+      "sha": "7385ba13e7235090d77e3c1a995343135cea6ada",
+      "path": "RESEARCH_METHOD/LKL_WP05_R305_T23_SANIDASSANASAPPATIGHATTIKA_CLOSURE_CST.json",
+      "blob": "c57bcad7263a425e66382c6bedd2a5406ceff71e",
+      "ci": [
+        {
+          "id": 53121771635,
+          "name": "Research textual verification",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "LMH",
+      "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+      "sha": "d7136eb41562fadf9828efd6d9ef5cf28ce84ca1",
+      "path": "research/financial-concepts/CORE_R387_WALLET_GTE_OBSERVATION_METADATA_DECLARATION_STAT_2027-01-01.md",
+      "blob": "d214ae516dd8c5166165b18d7ad857786132e5ec",
+      "ci": [
+        {
+          "id": 53121885177,
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "PEACE",
+      "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+      "sha": "d7136eb41562fadf9828efd6d9ef5cf28ce84ca1",
+      "path": "research/peace-finance/R73_INDEPENDENT_DECLARATION_REVISION_2027-01-01.md",
+      "blob": "0fd508f9e954ea441bb35ba1df9a25c160ee34eb",
+      "ci": [
+        {
+          "id": 53121885177,
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "ACCESS",
+      "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+      "sha": "d7136eb41562fadf9828efd6d9ef5cf28ce84ca1",
+      "path": "research/peace-finance/access/R67_INDEPENDENT_DECLARATION_REVISION_2027-01-01.md",
+      "blob": "ba9af28c8d7db475ce20ea8fbc48b209ca6ea007",
+      "ci": [
+        {
+          "id": 53121885177,
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "ARCH",
+      "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+      "sha": "d7136eb41562fadf9828efd6d9ef5cf28ce84ca1",
+      "path": "research/peace-finance/ARCH_R19_SYRIA_APPROVED_VS_IMPLEMENTED_SCOPE_2027-01-01.md",
+      "blob": "d6178e7271cb08ebc67a3dc744d5a6fb6e1f19ec",
+      "ci": [
+        {
+          "id": 53121885177,
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "UQ",
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "a369d16a676193b107513443705e18e059397f57",
+      "path": "benchmarks/results/qgr-exp05-w73-r223-next-declaration-lineage.json",
+      "blob": "9853f52098be6ae47a5b50739e9a3b05a58da4e1",
+      "ci": [
+        {
+          "id": 53121924213,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53121924154,
+          "name": "Autonomous Cold-Start Handoff Audit",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53121924209,
+          "name": "UQPU Prototype and Project Invariants",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "SCM",
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "a369d16a676193b107513443705e18e059397f57",
+      "path": "benchmarks/results/scm-gate002-r223-next-declaration-lineage.json",
+      "blob": "a8bfb2d4fbe87d64502bfdde11e125059e2ec8d0",
+      "ci": [
+        {
+          "id": 53121924213,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53121924154,
+          "name": "Autonomous Cold-Start Handoff Audit",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53121924209,
+          "name": "UQPU Prototype and Project Invariants",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "SCM",
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "a369d16a676193b107513443705e18e059397f57",
+      "path": "docs/SCM_GATE002_R223_NEXT_DECLARATION_LINEAGE.md",
+      "blob": "dc11e92e9a6c3593c2c24aed1f5cf0d7e1a748c4",
+      "ci": [
+        {
+          "id": 53121924213,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53121924154,
+          "name": "Autonomous Cold-Start Handoff Audit",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53121924209,
+          "name": "UQPU Prototype and Project Invariants",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "UQ",
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "a369d16a676193b107513443705e18e059397f57",
+      "path": "benchmarks/results/r223-host-evidence-provenance.json",
+      "blob": "a2b4a4b500f8e211b4d9721572fcfad2bc25b905",
+      "ci": [
+        {
+          "id": 53121924213,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53121924154,
+          "name": "Autonomous Cold-Start Handoff Audit",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53121924209,
+          "name": "UQPU Prototype and Project Invariants",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "KIT",
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "6501b111207076e2e046c7bd86fe74a3435cfe39",
+      "path": "research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r223-next-declaration-lineage-v1/validation-result.json",
+      "blob": "95a0de819cf047dea1a4da64bf29cf7de22c16c0",
+      "ci": [
+        {
+          "id": 53121999386,
+          "name": "Mobile host prototype contracts",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53121999392,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "KIT",
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "6501b111207076e2e046c7bd86fe74a3435cfe39",
+      "path": "docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r223-next-declaration-lineage-v1/validation-result.json",
+      "blob": "ac916a988a29ad35f81e8699480839dfd4b5db82",
+      "ci": [
+        {
+          "id": 53121999386,
+          "name": "Mobile host prototype contracts",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53121999392,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "KIT",
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "6501b111207076e2e046c7bd86fe74a3435cfe39",
+      "path": "docs/model-registry/r223-publisher-watch.json",
+      "blob": "b605d69e7324fbb06c45acc13358c00fe65720d0",
+      "ci": [
+        {
+          "id": 53121999386,
+          "name": "Mobile host prototype contracts",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53121999392,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "KIT",
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "6501b111207076e2e046c7bd86fe74a3435cfe39",
+      "path": "docs/r223-host-evidence-provenance.json",
+      "blob": "08c983f8cc8dae7d5d561339db08b9c15b1e49ec",
+      "ci": [
+        {
+          "id": 53121999386,
+          "name": "Mobile host prototype contracts",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53121999392,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AW",
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "85daf4dda6027f04d802cc469aa742ca4f96146e",
+      "path": "docs/AW_RESEARCH_NAVIGATION_2026-12-29.json",
+      "blob": "1a355343a87e4ccb37f2b88689c45e8f33b9997d",
+      "ci": [
+        {
+          "id": 53122054124,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53122054147,
+          "name": "AW-M02 comparison model",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "Registry",
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "19369d71fbd624ea3b01978020511d1815347bdf",
+      "path": "docs/model-registry/open-model-registry-2026-12-30.json",
+      "blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
+      "ci": [
+        {
+          "id": 53104354922,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104354906,
+          "name": "R206 scoped host evidence",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104354909,
+          "name": "QGR EXP05 pinned SDK block control",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104354901,
+          "name": "Autonomous Cold-Start Handoff Audit",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104354964,
+          "name": "QGR EXP05 shared host CPU scalar diagnostic",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104354887,
+          "name": "UQPU Prototype and Project Invariants",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "Registry",
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "073250413f8026128fa31f4fcfa07dfb6a44b80e",
+      "path": "docs/model-registry/open-model-registry-2026-12-30.json",
+      "blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
+      "ci": [
+        {
+          "id": 53104343292,
+          "name": "R206 scoped Kit host evidence",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104343260,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104343232,
+          "name": "Mobile host prototype contracts",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "Dataset",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "344ab59fa5d9d2530c0d1e13cbf4aabc2f9dccbc",
+      "path": "datasets/chatgpt-context-summary/research_directions_v25_manifest.json",
+      "blob": "9c67718ea4dbf093e88965911b0f07952b934afb",
+      "ci": [
+        {
+          "id": 52934772953,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52934772660,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "Dataset",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "f43c3d9c56e88b92899828c60b4b162912a9d486",
+      "path": "datasets/chatgpt-context-summary/coverage-audit-r204.json",
+      "blob": "aa58a8b6fb8264c2889c9a5ad6e4438cc980d3bd",
+      "ci": [
+        {
+          "id": 53039068778,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53039068796,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "SCM",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+      "path": "research/integration/SCM_EVERY_CYCLE_2026-12-31.md",
+      "blob": "611fe49bcc23b0327723d969721294dd8a0dc810",
+      "ci": [
+        {
+          "id": 53073233206,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53073233147,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "KIT",
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "6501b111207076e2e046c7bd86fe74a3435cfe39",
+      "path": "docs/model-registry/structural-validation-result-364-r223.json",
+      "blob": "f1d29c6b1b2bf656f2c7fcd39d74f0e6b90ffaf0",
+      "ci": [
+        {
+          "id": 53121999386,
+          "name": "Mobile host prototype contracts",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53121999392,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "KIT",
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "6501b111207076e2e046c7bd86fe74a3435cfe39",
+      "path": "docs/model-registry/r223-structural-validation-provenance.json",
+      "blob": "fd4985d95f7e6e77d2699a416e3bf4f98bdfe982",
+      "ci": [
+        {
+          "id": 53121999386,
+          "name": "Mobile host prototype contracts",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53121999392,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "SCM",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "2ffdb40401733450980a7772bf71bf5cccebfbde",
+      "path": "research/integration/scm/2027-01-01-r223-minimum-missing-cell-sign-audit.md",
+      "blob": "f3d7a89964447cace869c2e4f67f25f4b8f5a92b",
+      "ci": [
+        {
+          "id": 53121835197,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53121835231,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "SCM",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "2ffdb40401733450980a7772bf71bf5cccebfbde",
+      "path": "research/integration/scm/2027-01-01-r223-minimum-missing-cell-sign-audit.json",
+      "blob": "8a78672f022b4bdcdc95b5cd6c1fa5ecf1edc58d",
+      "ci": [
+        {
+          "id": 53121835197,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53121835231,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    }
+  ],
+  "core_queue": {
+    "round": "R223",
+    "queue": "A-CORE-11",
+    "owner": "Kanutsanan Pongpanna",
+    "all_primary": true,
+    "tracks": [
+      {
+        "id": "CORE:UQPU-GPU-Replacement-Research",
+        "task_id": "R223:CORE:UQPU-GPU-Replacement-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+            "sha": "a369d16a676193b107513443705e18e059397f57",
+            "path": "benchmarks/results/qgr-exp05-w73-r223-next-declaration-lineage.json",
+            "blob": "9853f52098be6ae47a5b50739e9a3b05a58da4e1"
+          },
+          {
+            "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+            "sha": "a369d16a676193b107513443705e18e059397f57",
+            "path": "benchmarks/results/r223-host-evidence-provenance.json",
+            "blob": "a2b4a4b500f8e211b4d9721572fcfad2bc25b905"
+          }
+        ],
+        "delta": "W73 525 accepted/840 stipulated/123 adverse; CPU scope only.",
+        "next": "W74 exact synthetic lineage/manifest.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Kitviset-AI-App",
+        "task_id": "R223:CORE:Kitviset-AI-App",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "6501b111207076e2e046c7bd86fe74a3435cfe39",
+            "path": "research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r223-next-declaration-lineage-v1/validation-result.json",
+            "blob": "95a0de819cf047dea1a4da64bf29cf7de22c16c0"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "6501b111207076e2e046c7bd86fe74a3435cfe39",
+            "path": "docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r223-next-declaration-lineage-v1/validation-result.json",
+            "blob": "ac916a988a29ad35f81e8699480839dfd4b5db82"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "6501b111207076e2e046c7bd86fe74a3435cfe39",
+            "path": "docs/model-registry/r223-publisher-watch.json",
+            "blob": "b605d69e7324fbb06c45acc13358c00fe65720d0"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "6501b111207076e2e046c7bd86fe74a3435cfe39",
+            "path": "docs/r223-host-evidence-provenance.json",
+            "blob": "08c983f8cc8dae7d5d561339db08b9c15b1e49ec"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "6501b111207076e2e046c7bd86fe74a3435cfe39",
+            "path": "docs/model-registry/structural-validation-result-364-r223.json",
+            "blob": "f1d29c6b1b2bf656f2c7fcd39d74f0e6b90ffaf0"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "6501b111207076e2e046c7bd86fe74a3435cfe39",
+            "path": "docs/model-registry/r223-structural-validation-provenance.json",
+            "blob": "fd4985d95f7e6e77d2699a416e3bf4f98bdfe982"
+          }
+        ],
+        "delta": "Kit71 independent quant/mobile each one accepted; all five publisher catalogs reached, four exact cards; Alibaba detail held; registry364/16/2 unchanged, no actual inference/device.",
+        "next": "72 quant/mobile, official watch.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Pangola-Grass",
+        "task_id": "R223:CORE:Pangola-Grass",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "74cad22138be8bb1c798ab46f7b5a056b5c465ce",
+            "path": "research/operations/PG_CORE_R223_DPO_COMPLETION_REPORT_SCOPE_2027-01-01.md",
+            "blob": "df7e95949476dad1850549ef475cadbbffaefb55"
+          },
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "74cad22138be8bb1c798ab46f7b5a056b5c465ce",
+            "path": "datasets/pg-core-r223-dpo-completion-scope.json",
+            "blob": "97b1340cc8b8bfbba3f832cb2f5daa6811879cc7"
+          }
+        ],
+        "delta": "DPO FY67 exact order: Aug completion PDF visually checked7 rows no target; Sept 3-page scan no text layer and not visually read, empty search not absence. No receipt/payment.",
+        "next": "Visually inspect Sep original scan exact SHA and match target order; continue payment/accepted mass.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Quantum-Gravity-Research",
+        "task_id": "R223:CORE:Quantum-Gravity-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Quantum-Gravity-Research",
+            "sha": "d34bbbd5691aba80032abc5eab36427cb88235ab",
+            "path": "research_tracks/QGR-008_PHASE309_VITAKKATTIKA_PANHA_INVERSE_COMBINED_SCOPE_2026-12-31.md",
+            "blob": "b9e9ae663def7c8a8c3e63e63e6878818afbe582"
+          },
+          {
+            "repo": "KitvisetLabs/Quantum-Gravity-Research",
+            "sha": "d34bbbd5691aba80032abc5eab36427cb88235ab",
+            "path": "research_tracks/QGR-009_PHASE302_PARITY_THREE_MARKED_ZERO_CRITERION_2026-12-31.md",
+            "blob": "39cad6bfb6964ad4d359aa411ca75698074fc614"
+          }
+        ],
+        "delta": "Canonical617–623 labels object6/co5/decisive7/pre3/post2/nutriment1/faculty1/ellipsis18; pure b3 zero when s=0 or sqrt(3k−2) square, exact490 direct finite counts.",
+        "next": "Next canonical and pure math.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Contactless-Propulsion-Research",
+        "task_id": "R223:CORE:Contactless-Propulsion-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Contactless-Propulsion-Research",
+            "sha": "f9596aa124388b69068ea1d53f77b647dd8b51f0",
+            "path": "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_FIVE_PIECE_WIDTH_INTEGRAL_2026-12-31.md",
+            "blob": "b9b4ed5d1357af1b4e365ff04f93652211fcd6a0"
+          }
+        ],
+        "delta": "Historical civilian aggregate exact five-piece integrated width roughly48.39% prior, lower excess invariant; no engineering.",
+        "next": "Civilian historical aggregate only.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Agro-Atmospheric-Water-Research",
+        "task_id": "R223:CORE:Agro-Atmospheric-Water-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "9cd1d3c71af146a7aefbcbee6f7644bfd49bbb62",
+            "path": "docs/aw_m01it_zhang_microfiber_drainage_scope.json",
+            "blob": "506e98970dabdb9f7589d73018d2c63e4e831bef"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "9cd1d3c71af146a7aefbcbee6f7644bfd49bbb62",
+            "path": "docs/aw_m02iv_kholodkov_solar_cooling_efficiency.json",
+            "blob": "1de93c215e3c3243813eb6ba1d72f393ca9aa0ca"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "9cd1d3c71af146a7aefbcbee6f7644bfd49bbb62",
+            "path": "docs/aw_m03iz_liu_hybrid_sorption_release.json",
+            "blob": "81e6ae61fc6f4317275ef5735e717447d6800030"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "9cd1d3c71af146a7aefbcbee6f7644bfd49bbb62",
+            "path": "docs/aw_m04ig_moore_low_lwc_sampling_bound.json",
+            "blob": "2e5137c9f2a49e8e5925f7a19e90da29d45630d0"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "85daf4dda6027f04d802cc469aa742ca4f96146e",
+            "path": "docs/AW_RESEARCH_NAVIGATION_2026-12-29.json",
+            "blob": "1a355343a87e4ccb37f2b88689c45e8f33b9997d"
+          }
+        ],
+        "delta": "Zhang microfiber five-minute horizontal >134μL vs tilted320μL conditional increase<138.806% not printed158%; Kholodkov model efficiency18→36% ratio2 no measured LCOW; Liu hybrid1.14g/g×90%=1.026 release vs daily6.74L/kg distinct; Moore LWC<.1g/m³ implies >10,000m³ air/kg even ideal capture, not field.",
+        "next": "Four independent machine-first source packets.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Love-Money-AI-GPTs",
+        "task_id": "R223:CORE:Love-Money-AI-GPTs",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "2ffdb40401733450980a7772bf71bf5cccebfbde",
+            "path": "research/datasets/LM-HIST-REL-R300.json",
+            "blob": "46b526fb24bf13475957e0c480a5ae7fa8b6ec8d"
+          },
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "2ffdb40401733450980a7772bf71bf5cccebfbde",
+            "path": "research/LM-HIST-REL-R300.md",
+            "blob": "67ab1f36a5fac41ee463fc84781ab64fe1fac062"
+          }
+        ],
+        "delta": "DLA full 5×3 matching p34–36; 24 national and24 first-three margin residuals all ±.01m, class subsidy change sum46,198.91m vs printed national46,198.92m. First three total change49,645.83m by displayed subtraction vs printed49,645.82m, no cash causality.",
+        "next": "R301 matched province three rows and population denominators.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:AI-Social-Universe",
+        "task_id": "R223:CORE:AI-Social-Universe",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/AI-Social-Universe",
+            "sha": "08f1b88d25ee956fd6a8066a521fa53d87a0b1a6",
+            "path": "research/architecture/aisu_review_policy_serialization_envelope_fixture.json",
+            "blob": "8dc59c20894f13a73195d750e683d323e1ec3820"
+          }
+        ],
+        "delta": "Synthetic typed header4/7 source6/7 raw self-length6/7 strict1/7, no actual authority.",
+        "next": "Exact explicit digest value/type and envelope field set.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Ketskaew-Chulamani-Research",
+        "task_id": "R223:CORE:Ketskaew-Chulamani-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+            "sha": "2939bb23548afc21f0c6a3eb3e1116947b0f8c0a",
+            "path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_br5053_role_history_fixture.json",
+            "blob": "4f1ed7f7f2c3fd8021480ca21c5c16304f1c4cfe"
+          }
+        ],
+        "delta": "BR5053 FY64 geometry9m/1, efficiency9.5m/1, bridge5m/1; FY66 shoulder10m/1, distinct planned role totals23.5m and10m. No actual work/cost/rights.",
+        "next": "BR4013 FY64 bridge6m/1, FY65 development22m/2.4km, FY66 development38.4m/2.3km and shoulder20m/1; verify source, not real works.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Lokathibodi-Scriptural-Research",
+        "task_id": "R223:CORE:Lokathibodi-Scriptural-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+            "sha": "7385ba13e7235090d77e3c1a995343135cea6ada",
+            "path": "RESEARCH_METHOD/LKL_WP05_R305_T23_SANIDASSANASAPPATIGHATTIKA_CLOSURE_CST.md",
+            "blob": "f3ef77a7f5437474b4a8cf850f3a83977937c740"
+          },
+          {
+            "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+            "sha": "7385ba13e7235090d77e3c1a995343135cea6ada",
+            "path": "RESEARCH_METHOD/LKL_WP05_R305_T23_SANIDASSANASAPPATIGHATTIKA_CLOSURE_CST.json",
+            "blob": "c57bcad7263a425e66382c6bedd2a5406ceff71e"
+          }
+        ],
+        "delta": "R305 bounded-source correction retained initial IndexError after five exact, diagnostic CST len4241; two explicit differences 167.1 five edits (4 separators+nasal),168.1 five separators; remaining exact with final4240 and separate4241 volume marker. No global normalization. Corrected CI53121771635 success, 11 exact and two explicit differences, closure printed24/525 and23/184 not events.",
+        "next": "Verify exact canonical next index after T23 closure; preserve source-tail marker distinct.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:LiMeiHua-Money-Infrastructure-Research",
+        "task_id": "R223:CORE:LiMeiHua-Money-Infrastructure-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+            "sha": "d7136eb41562fadf9828efd6d9ef5cf28ce84ca1",
+            "path": "research/financial-concepts/CORE_R387_WALLET_GTE_OBSERVATION_METADATA_DECLARATION_STAT_2027-01-01.md",
+            "blob": "d214ae516dd8c5166165b18d7ad857786132e5ec"
+          },
+          {
+            "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+            "sha": "d7136eb41562fadf9828efd6d9ef5cf28ce84ca1",
+            "path": "research/peace-finance/R73_INDEPENDENT_DECLARATION_REVISION_2027-01-01.md",
+            "blob": "0fd508f9e954ea441bb35ba1df9a25c160ee34eb"
+          },
+          {
+            "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+            "sha": "d7136eb41562fadf9828efd6d9ef5cf28ce84ca1",
+            "path": "research/peace-finance/access/R67_INDEPENDENT_DECLARATION_REVISION_2027-01-01.md",
+            "blob": "ba9af28c8d7db475ce20ea8fbc48b209ca6ea007"
+          },
+          {
+            "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+            "sha": "d7136eb41562fadf9828efd6d9ef5cf28ce84ca1",
+            "path": "research/peace-finance/ARCH_R19_SYRIA_APPROVED_VS_IMPLEMENTED_SCOPE_2027-01-01.md",
+            "blob": "d6178e7271cb08ebc67a3dc744d5a6fb6e1f19ec"
+          }
+        ],
+        "delta": "R387 synthetic stat artifact scope, PEACE73 ACCESS67 eight adverse held; ARCH19 Syria approved call records5+13, six institutional, 4/5 signed, reported zero CSO transfer in project year while entity receipts; 59,960 approved not delivered; Annex denominator0 N/A not country result.",
+        "next": "R388 independent declaration, PEACE74 ACCESS68 receipts, ARCH20 matched entity-level primary source.",
+        "accepted_endpoint": null,
+        "sublanes": [
+          {
+            "id": "LMH-CORE-R387",
+            "source_pins": [
+              {
+                "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+                "sha": "d7136eb41562fadf9828efd6d9ef5cf28ce84ca1",
+                "path": "research/financial-concepts/CORE_R387_WALLET_GTE_OBSERVATION_METADATA_DECLARATION_STAT_2027-01-01.md",
+                "blob": "d214ae516dd8c5166165b18d7ad857786132e5ec"
+              }
+            ]
+          },
+          {
+            "id": "LMH-PEACE-R73",
+            "source_pins": [
+              {
+                "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+                "sha": "d7136eb41562fadf9828efd6d9ef5cf28ce84ca1",
+                "path": "research/peace-finance/R73_INDEPENDENT_DECLARATION_REVISION_2027-01-01.md",
+                "blob": "0fd508f9e954ea441bb35ba1df9a25c160ee34eb"
+              }
+            ]
+          },
+          {
+            "id": "LMH-ACCESS-R67",
+            "source_pins": [
+              {
+                "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+                "sha": "d7136eb41562fadf9828efd6d9ef5cf28ce84ca1",
+                "path": "research/peace-finance/access/R67_INDEPENDENT_DECLARATION_REVISION_2027-01-01.md",
+                "blob": "ba9af28c8d7db475ce20ea8fbc48b209ca6ea007"
+              }
+            ]
+          },
+          {
+            "id": "LMH-ARCH-R19",
+            "source_pins": [
+              {
+                "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+                "sha": "d7136eb41562fadf9828efd6d9ef5cf28ce84ca1",
+                "path": "research/peace-finance/ARCH_R19_SYRIA_APPROVED_VS_IMPLEMENTED_SCOPE_2027-01-01.md",
+                "blob": "d6178e7271cb08ebc67a3dc744d5a6fb6e1f19ec"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "special_queue": {
+    "round": "R223",
+    "queue": "B-SPECIAL-5",
+    "owner": "Kanutsanan Pongpanna",
+    "all_primary": true,
+    "tracks": [
+      {
+        "id": "SPECIAL:SCM",
+        "task_id": "R223:SPECIAL:SCM",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+            "path": "research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md",
+            "blob": "7679c183f1d0e0b64f5328287359b9cc7fa08f36"
+          },
+          {
+            "repo": "KitvisetLabs/Quantum-Gravity-Research",
+            "sha": "d34bbbd5691aba80032abc5eab36427cb88235ab",
+            "path": "research_tracks/QGR-008_G_PHASE133_SCM2_TOY_REASON_CONTEXT_TYPE_2026-12-31.md",
+            "blob": "d95398f26a54258e441cdc8cd8277ace31264a00"
+          },
+          {
+            "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+            "sha": "a369d16a676193b107513443705e18e059397f57",
+            "path": "benchmarks/results/scm-gate002-r223-next-declaration-lineage.json",
+            "blob": "a8bfb2d4fbe87d64502bfdde11e125059e2ec8d0"
+          },
+          {
+            "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+            "sha": "a369d16a676193b107513443705e18e059397f57",
+            "path": "docs/SCM_GATE002_R223_NEXT_DECLARATION_LINEAGE.md",
+            "blob": "dc11e92e9a6c3593c2c24aed1f5cf0d7e1a748c4"
+          },
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+            "path": "research/integration/SCM_EVERY_CYCLE_2026-12-31.md",
+            "blob": "611fe49bcc23b0327723d969721294dd8a0dc810"
+          },
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "2ffdb40401733450980a7772bf71bf5cccebfbde",
+            "path": "research/integration/scm/2027-01-01-r223-minimum-missing-cell-sign-audit.md",
+            "blob": "f3d7a89964447cace869c2e4f67f25f4b8f5a92b"
+          },
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "2ffdb40401733450980a7772bf71bf5cccebfbde",
+            "path": "research/integration/scm/2027-01-01-r223-minimum-missing-cell-sign-audit.json",
+            "blob": "8a78672f022b4bdcdc95b5cd6c1fa5ecf1edc58d"
+          }
+        ],
+        "delta": "SCM2336 64 accepted/2272 held/96 frozen margins; independent full 4D exact 18×1001 active-set checks,351 distinct vertices, all18 extrema match projected polygon. Root finite audit D threshold u≥2 narrow/≥3 wider, O≤1, no real phenomena. QGR B reason type2/7.",
+        "next": "SCM2400 further exact mathematical controls; root compare hypothetical sampling/table-uniform vs sign feasible set.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "SPECIAL:AWG-AGRI",
+        "task_id": "R223:SPECIAL:AWG-AGRI",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "9cd1d3c71af146a7aefbcbee6f7644bfd49bbb62",
+            "path": "docs/aw_g03ku_chaengspui_riceberry_rain_split.json",
+            "blob": "18864492a00927b34bcb4d55ea9710bbd29f696e"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "9cd1d3c71af146a7aefbcbee6f7644bfd49bbb62",
+            "path": "docs/aw_g03kv_cruz_boval_pangola_factorial_control.json",
+            "blob": "ba2e0e8aa54d3fbfe21ac0f64833c67103c24a46"
+          }
+        ],
+        "delta": "RID Chaengspui visual Riceberry SRI584.37 vs OCR581.37, AWD irrigation saving78.79mm=126064L/rai, 12.239% irrigation vs10.985% rain-inclusive; Cruz/Boval Pangola 3×2×2 factorial nominal PET5mm=8000L/rai/day not actual crop; N and irrigation separate.",
+        "next": "Two separate agricultural source packets.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "SPECIAL:AIR-N-FERTILIZER",
+        "task_id": "R223:SPECIAL:AIR-N-FERTILIZER",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "74cad22138be8bb1c798ab46f7b5a056b5c465ce",
+            "path": "research/operations/PG_R223_AIR_N_MODELED_POOL_PARTITION_2027-01-01.md",
+            "blob": "fc7e05f3cce14d8b612cbe346562dc8271c4f444"
+          }
+        ],
+        "delta": "Fumoto2026 modeled CT pool5303/5127/4777, recomputed176/350 vs printed177/349 same combined526; BNF not measured.",
+        "next": "Safe biological N source constraints only.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "SPECIAL:BIOMASS-FUEL",
+        "task_id": "R223:SPECIAL:BIOMASS-FUEL",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "74cad22138be8bb1c798ab46f7b5a056b5c465ce",
+            "path": "research/operations/PG_R223_FUEL_PARTIAL_REMOVAL_BOUNDARY_2027-01-01.md",
+            "blob": "7ed7c3e132f4fbb2db04615112b64a70fd08a476"
+          }
+        ],
+        "delta": "Nguyen2019 partial removal .91/2.41=37.76%, .86/3.54=24.29%, annual1.77/5.95=29.75%; field dry mass not fuel product.",
+        "next": "High-level mass boundary and LCA only.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+        "task_id": "R223:SPECIAL:PANGOLA-FOOD-FLOUR",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "74cad22138be8bb1c798ab46f7b5a056b5c465ce",
+            "path": "research/operations/PG_R223_FOOD_STANDARD_CATALOGUE_SCOPE_2027-01-01.md",
+            "blob": "0484859c22bdf1c108dce891db71bc154625e5e1"
+          }
+        ],
+        "delta": "KEBS candidate composite flour KS EAS782:2019 catalogue4p, full not inspected/applicability unknown; S-Mark live ten checked no target; USDA taxon33596 synonym not sample voucher. No approval/recipe/outreach.",
+        "next": "Exact public standard, sample identity and KEBS product-brand-site; no consumption.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      }
+    ]
+  },
+  "mandatory": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R223:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+          "path": "research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md",
+          "blob": "7679c183f1d0e0b64f5328287359b9cc7fa08f36"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "d34bbbd5691aba80032abc5eab36427cb88235ab",
+          "path": "research_tracks/QGR-008_G_PHASE133_SCM2_TOY_REASON_CONTEXT_TYPE_2026-12-31.md",
+          "blob": "d95398f26a54258e441cdc8cd8277ace31264a00"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "a369d16a676193b107513443705e18e059397f57",
+          "path": "benchmarks/results/scm-gate002-r223-next-declaration-lineage.json",
+          "blob": "a8bfb2d4fbe87d64502bfdde11e125059e2ec8d0"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "a369d16a676193b107513443705e18e059397f57",
+          "path": "docs/SCM_GATE002_R223_NEXT_DECLARATION_LINEAGE.md",
+          "blob": "dc11e92e9a6c3593c2c24aed1f5cf0d7e1a748c4"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+          "path": "research/integration/SCM_EVERY_CYCLE_2026-12-31.md",
+          "blob": "611fe49bcc23b0327723d969721294dd8a0dc810"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "2ffdb40401733450980a7772bf71bf5cccebfbde",
+          "path": "research/integration/scm/2027-01-01-r223-minimum-missing-cell-sign-audit.md",
+          "blob": "f3d7a89964447cace869c2e4f67f25f4b8f5a92b"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "2ffdb40401733450980a7772bf71bf5cccebfbde",
+          "path": "research/integration/scm/2027-01-01-r223-minimum-missing-cell-sign-audit.json",
+          "blob": "8a78672f022b4bdcdc95b5cd6c1fa5ecf1edc58d"
+        }
+      ],
+      "delta": "SCM2336 64 accepted/2272 held/96 frozen margins; independent full 4D exact 18×1001 active-set checks,351 distinct vertices, all18 extrema match projected polygon. Root finite audit D threshold u≥2 narrow/≥3 wider, O≤1, no real phenomena. QGR B reason type2/7.",
+      "next": "SCM2400 further exact mathematical controls; root compare hypothetical sampling/table-uniform vs sign feasible set.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R223:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "9cd1d3c71af146a7aefbcbee6f7644bfd49bbb62",
+          "path": "docs/aw_g03ku_chaengspui_riceberry_rain_split.json",
+          "blob": "18864492a00927b34bcb4d55ea9710bbd29f696e"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "9cd1d3c71af146a7aefbcbee6f7644bfd49bbb62",
+          "path": "docs/aw_g03kv_cruz_boval_pangola_factorial_control.json",
+          "blob": "ba2e0e8aa54d3fbfe21ac0f64833c67103c24a46"
+        }
+      ],
+      "delta": "RID Chaengspui visual Riceberry SRI584.37 vs OCR581.37, AWD irrigation saving78.79mm=126064L/rai, 12.239% irrigation vs10.985% rain-inclusive; Cruz/Boval Pangola 3×2×2 factorial nominal PET5mm=8000L/rai/day not actual crop; N and irrigation separate.",
+      "next": "Two separate agricultural source packets.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R223:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "74cad22138be8bb1c798ab46f7b5a056b5c465ce",
+          "path": "research/operations/PG_R223_AIR_N_MODELED_POOL_PARTITION_2027-01-01.md",
+          "blob": "fc7e05f3cce14d8b612cbe346562dc8271c4f444"
+        }
+      ],
+      "delta": "Fumoto2026 modeled CT pool5303/5127/4777, recomputed176/350 vs printed177/349 same combined526; BNF not measured.",
+      "next": "Safe biological N source constraints only.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R223:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "74cad22138be8bb1c798ab46f7b5a056b5c465ce",
+          "path": "research/operations/PG_R223_FUEL_PARTIAL_REMOVAL_BOUNDARY_2027-01-01.md",
+          "blob": "7ed7c3e132f4fbb2db04615112b64a70fd08a476"
+        }
+      ],
+      "delta": "Nguyen2019 partial removal .91/2.41=37.76%, .86/3.54=24.29%, annual1.77/5.95=29.75%; field dry mass not fuel product.",
+      "next": "High-level mass boundary and LCA only.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R223:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "74cad22138be8bb1c798ab46f7b5a056b5c465ce",
+          "path": "research/operations/PG_R223_FOOD_STANDARD_CATALOGUE_SCOPE_2027-01-01.md",
+          "blob": "0484859c22bdf1c108dce891db71bc154625e5e1"
+        }
+      ],
+      "delta": "KEBS candidate composite flour KS EAS782:2019 catalogue4p, full not inspected/applicability unknown; S-Mark live ten checked no target; USDA taxon33596 synonym not sample voucher. No approval/recipe/outreach.",
+      "next": "Exact public standard, sample identity and KEBS product-brand-site; no consumption.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    }
+  ],
+  "next": [
+    {
+      "project": "CORE:UQPU-GPU-Replacement-Research",
+      "research": "W74 exact synthetic lineage/manifest."
+    },
+    {
+      "project": "CORE:Kitviset-AI-App",
+      "research": "72 quant/mobile, official watch."
+    },
+    {
+      "project": "CORE:Pangola-Grass",
+      "research": "Visually inspect Sep original scan exact SHA and match target order; continue payment/accepted mass."
+    },
+    {
+      "project": "CORE:Quantum-Gravity-Research",
+      "research": "Next canonical and pure math."
+    },
+    {
+      "project": "CORE:Contactless-Propulsion-Research",
+      "research": "Civilian historical aggregate only."
+    },
+    {
+      "project": "CORE:Agro-Atmospheric-Water-Research",
+      "research": "Four independent machine-first source packets."
+    },
+    {
+      "project": "CORE:Love-Money-AI-GPTs",
+      "research": "R301 matched province three rows and population denominators."
+    },
+    {
+      "project": "CORE:AI-Social-Universe",
+      "research": "Exact explicit digest value/type and envelope field set."
+    },
+    {
+      "project": "CORE:Ketskaew-Chulamani-Research",
+      "research": "BR4013 FY64 bridge6m/1, FY65 development22m/2.4km, FY66 development38.4m/2.3km and shoulder20m/1; verify source, not real works."
+    },
+    {
+      "project": "CORE:Lokathibodi-Scriptural-Research",
+      "research": "Verify exact canonical next index after T23 closure; preserve source-tail marker distinct."
+    },
+    {
+      "project": "CORE:LiMeiHua-Money-Infrastructure-Research",
+      "research": "R388 independent declaration, PEACE74 ACCESS68 receipts, ARCH20 matched entity-level primary source."
+    },
+    {
+      "project": "SPECIAL:SCM",
+      "research": "SCM2400 further exact mathematical controls; root compare hypothetical sampling/table-uniform vs sign feasible set."
+    },
+    {
+      "project": "SPECIAL:AWG-AGRI",
+      "research": "Two separate agricultural source packets."
+    },
+    {
+      "project": "SPECIAL:AIR-N-FERTILIZER",
+      "research": "Safe biological N source constraints only."
+    },
+    {
+      "project": "SPECIAL:BIOMASS-FUEL",
+      "research": "High-level mass boundary and LCA only."
+    },
+    {
+      "project": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "research": "Exact public standard, sample identity and KEBS product-brand-site; no consumption."
+    }
+  ],
+  "independent_checks": {
+    "prior_pins_exact": true,
+    "scm_four_dimensional_rows": [
+      {
+        "pair": [
+          0,
+          15
+        ],
+        "w": "1/4",
+        "vertices": 12,
+        "population_interval": [
+          "947/35840",
+          "2254/20659"
+        ],
+        "minimum_witness": [
+          "1/70",
+          "39/1280",
+          "1",
+          "13/15"
+        ],
+        "maximum_witness": [
+          "4/73",
+          "36/283",
+          "70/73",
+          "256/283"
+        ],
+        "active_constraint_sets": 1001,
+        "projection_agrees": true,
+        "q": [
+          "1/70",
+          "9/256"
+        ],
+        "mass": [
+          "1",
+          "1"
+        ],
+        "rectangle": [
+          [
+            "1/2",
+            "1"
+          ],
+          [
+            "1/2",
+            "1"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "1/4",
+            "4"
+          ],
+          [
+            "1/4",
+            "4"
+          ]
+        ],
+        "mass_interval": [
+          "9/10",
+          "1"
+        ],
+        "projected_interval": [
+          "947/35840",
+          "2254/20659"
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          0,
+          15
+        ],
+        "w": "1/2",
+        "vertices": 12,
+        "population_interval": [
+          "19/896",
+          "1880/20659"
+        ],
+        "minimum_witness": [
+          "1/70",
+          "9/320",
+          "1",
+          "4/5"
+        ],
+        "maximum_witness": [
+          "4/73",
+          "36/283",
+          "70/73",
+          "256/283"
+        ],
+        "active_constraint_sets": 1001,
+        "projection_agrees": true,
+        "q": [
+          "1/70",
+          "9/256"
+        ],
+        "mass": [
+          "1",
+          "1"
+        ],
+        "rectangle": [
+          [
+            "1/2",
+            "1"
+          ],
+          [
+            "1/2",
+            "1"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "1/4",
+            "4"
+          ],
+          [
+            "1/4",
+            "4"
+          ]
+        ],
+        "mass_interval": [
+          "9/10",
+          "1"
+        ],
+        "projected_interval": [
+          "19/896",
+          "1880/20659"
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          0,
+          15
+        ],
+        "w": "3/4",
+        "vertices": 12,
+        "population_interval": [
+          "573/35840",
+          "1506/20659"
+        ],
+        "minimum_witness": [
+          "1/70",
+          "27/1280",
+          "1",
+          "3/5"
+        ],
+        "maximum_witness": [
+          "4/73",
+          "36/283",
+          "70/73",
+          "256/283"
+        ],
+        "active_constraint_sets": 1001,
+        "projection_agrees": true,
+        "q": [
+          "1/70",
+          "9/256"
+        ],
+        "mass": [
+          "1",
+          "1"
+        ],
+        "rectangle": [
+          [
+            "1/2",
+            "1"
+          ],
+          [
+            "1/2",
+            "1"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "1/4",
+            "4"
+          ],
+          [
+            "1/4",
+            "4"
+          ]
+        ],
+        "mass_interval": [
+          "9/10",
+          "1"
+        ],
+        "projected_interval": [
+          "573/35840",
+          "1506/20659"
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          1,
+          16
+        ],
+        "w": "1/4",
+        "vertices": 25,
+        "population_interval": [
+          "1073/35840",
+          "632/1955"
+        ],
+        "minimum_witness": [
+          "1/70",
+          "9/256",
+          "54381/358400",
+          "283/1024"
+        ],
+        "maximum_witness": [
+          "16/85",
+          "144/391",
+          "219/560",
+          "289489/1075200"
+        ],
+        "active_constraint_sets": 1001,
+        "projection_agrees": true,
+        "q": [
+          "4/73",
+          "36/283"
+        ],
+        "mass": [
+          "73/280",
+          "283/1024"
+        ],
+        "rectangle": [
+          [
+            "73/560",
+            "219/560"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "1/4",
+            "4"
+          ],
+          [
+            "1/4",
+            "4"
+          ]
+        ],
+        "mass_interval": [
+          "351531/1433600",
+          "429649/1433600"
+        ],
+        "projected_interval": [
+          "1073/35840",
+          "632/1955"
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          1,
+          16
+        ],
+        "w": "1/2",
+        "vertices": 33,
+        "population_interval": [
+          "443/17920",
+          "32/115"
+        ],
+        "minimum_witness": [
+          "1/70",
+          "9/256",
+          "74191/358400",
+          "283/1024"
+        ],
+        "maximum_witness": [
+          "16/85",
+          "144/391",
+          "219/560",
+          "71579/358400"
+        ],
+        "active_constraint_sets": 1001,
+        "projection_agrees": true,
+        "q": [
+          "4/73",
+          "36/283"
+        ],
+        "mass": [
+          "73/280",
+          "283/1024"
+        ],
+        "rectangle": [
+          [
+            "73/560",
+            "219/560"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "1/4",
+            "4"
+          ],
+          [
+            "1/4",
+            "4"
+          ]
+        ],
+        "mass_interval": [
+          "173241/716800",
+          "211739/716800"
+        ],
+        "projected_interval": [
+          "443/17920",
+          "32/115"
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          1,
+          16
+        ],
+        "w": "3/4",
+        "vertices": 25,
+        "population_interval": [
+          "699/35840",
+          "456/1955"
+        ],
+        "minimum_witness": [
+          "1/70",
+          "9/256",
+          "242383/1075200",
+          "283/1024"
+        ],
+        "maximum_witness": [
+          "16/85",
+          "144/391",
+          "61297/179200",
+          "283/2048"
+        ],
+        "active_constraint_sets": 1001,
+        "projection_agrees": true,
+        "q": [
+          "4/73",
+          "36/283"
+        ],
+        "mass": [
+          "73/280",
+          "283/1024"
+        ],
+        "rectangle": [
+          [
+            "73/560",
+            "219/560"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "1/4",
+            "4"
+          ],
+          [
+            "1/4",
+            "4"
+          ]
+        ],
+        "mass_interval": [
+          "341433/1433600",
+          "417307/1433600"
+        ],
+        "projected_interval": [
+          "699/35840",
+          "456/1955"
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          1,
+          17
+        ],
+        "w": "1/4",
+        "vertices": 20,
+        "population_interval": [
+          "2393/140840",
+          "2429/72704"
+        ],
+        "minimum_witness": [
+          "1/70",
+          "9/503",
+          "73/560",
+          "979541/1075200"
+        ],
+        "maximum_witness": [
+          "2/71",
+          "9/256",
+          "219/560",
+          "997/1024"
+        ],
+        "active_constraint_sets": 1001,
+        "projection_agrees": true,
+        "q": [
+          "4/73",
+          "9/997"
+        ],
+        "mass": [
+          "73/280",
+          "997/1024"
+        ],
+        "rectangle": [
+          [
+            "73/560",
+            "219/560"
+          ],
+          [
+            "997/2048",
+            "1"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "2",
+            "4"
+          ],
+          [
+            "1/4",
+            "1/2"
+          ]
+        ],
+        "mass_interval": [
+          "1026261/1433600",
+          "1254319/1433600"
+        ],
+        "projected_interval": [
+          "2393/140840",
+          "2429/72704"
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          1,
+          17
+        ],
+        "w": "1/2",
+        "vertices": 24,
+        "population_interval": [
+          "1133/70420",
+          "1151/36352"
+        ],
+        "minimum_witness": [
+          "1/70",
+          "9/503",
+          "73/560",
+          "351431/358400"
+        ],
+        "maximum_witness": [
+          "2/71",
+          "9/256",
+          "219/560",
+          "346469/358400"
+        ],
+        "active_constraint_sets": 1001,
+        "projection_agrees": true,
+        "q": [
+          "4/73",
+          "9/997"
+        ],
+        "mass": [
+          "73/280",
+          "997/1024"
+        ],
+        "rectangle": [
+          [
+            "73/560",
+            "219/560"
+          ],
+          [
+            "997/2048",
+            "1"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "2",
+            "4"
+          ],
+          [
+            "1/4",
+            "1/2"
+          ]
+        ],
+        "mass_interval": [
+          "398151/716800",
+          "486629/716800"
+        ],
+        "projected_interval": [
+          "1133/70420",
+          "1151/36352"
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          1,
+          17
+        ],
+        "w": "3/4",
+        "vertices": 24,
+        "population_interval": [
+          "2139/140840",
+          "2175/72704"
+        ],
+        "minimum_witness": [
+          "1/70",
+          "9/503",
+          "106208129/540825600",
+          "997/1006"
+        ],
+        "maximum_witness": [
+          "2/71",
+          "9/256",
+          "219/560",
+          "271717/358400"
+        ],
+        "active_constraint_sets": 1001,
+        "projection_agrees": true,
+        "q": [
+          "4/73",
+          "9/997"
+        ],
+        "mass": [
+          "73/280",
+          "997/1024"
+        ],
+        "rectangle": [
+          [
+            "73/560",
+            "219/560"
+          ],
+          [
+            "997/2048",
+            "1"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "2",
+            "4"
+          ],
+          [
+            "1/4",
+            "1/2"
+          ]
+        ],
+        "mass_interval": [
+          "566343/1433600",
+          "692197/1433600"
+        ],
+        "projected_interval": [
+          "2139/140840",
+          "2175/72704"
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          2,
+          16
+        ],
+        "w": "1/4",
+        "vertices": 24,
+        "population_interval": [
+          "10759989/397107200",
+          "30631/109480"
+        ],
+        "minimum_witness": [
+          "289389/99276800",
+          "9/256",
+          "289389/358400",
+          "283/1024"
+        ],
+        "maximum_witness": [
+          "1/70",
+          "144/391",
+          "277/280",
+          "362321/1075200"
+        ],
+        "active_constraint_sets": 1001,
+        "projection_agrees": true,
+        "q": [
+          "1/277",
+          "36/283"
+        ],
+        "mass": [
+          "277/280",
+          "283/1024"
+        ],
+        "rectangle": [
+          [
+            "277/560",
+            "1"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "1/4",
+            "4"
+          ],
+          [
+            "1/4",
+            "4"
+          ]
+        ],
+        "mass_interval": [
+          "586539/1433600",
+          "716881/1433600"
+        ],
+        "projected_interval": [
+          "10759989/397107200",
+          "30631/109480"
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          2,
+          16
+        ],
+        "w": "1/2",
+        "vertices": 20,
+        "population_interval": [
+          "3799399/198553600",
+          "10471/54740"
+        ],
+        "minimum_witness": [
+          "309199/99276800",
+          "9/256",
+          "309199/358400",
+          "283/1024"
+        ],
+        "maximum_witness": [
+          "1/70",
+          "144/391",
+          "277/280",
+          "144411/358400"
+        ],
+        "active_constraint_sets": 1001,
+        "projection_agrees": true,
+        "q": [
+          "1/277",
+          "36/283"
+        ],
+        "mass": [
+          "277/280",
+          "283/1024"
+        ],
+        "rectangle": [
+          [
+            "277/560",
+            "1"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "1/4",
+            "4"
+          ],
+          [
+            "1/4",
+            "4"
+          ]
+        ],
+        "mass_interval": [
+          "408249/716800",
+          "498971/716800"
+        ],
+        "projected_interval": [
+          "3799399/198553600",
+          "10471/54740"
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          2,
+          16
+        ],
+        "w": "3/4",
+        "vertices": 20,
+        "population_interval": [
+          "4437607/397107200",
+          "11253/109480"
+        ],
+        "minimum_witness": [
+          "947407/297830400",
+          "9/256",
+          "947407/1075200",
+          "283/1024"
+        ],
+        "maximum_witness": [
+          "1/70",
+          "144/391",
+          "277/280",
+          "849/2048"
+        ],
+        "active_constraint_sets": 1001,
+        "projection_agrees": true,
+        "q": [
+          "1/277",
+          "36/283"
+        ],
+        "mass": [
+          "277/280",
+          "283/1024"
+        ],
+        "rectangle": [
+          [
+            "277/560",
+            "1"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "1/4",
+            "4"
+          ],
+          [
+            "1/4",
+            "4"
+          ]
+        ],
+        "mass_interval": [
+          "1046457/1433600",
+          "1279003/1433600"
+        ],
+        "projected_interval": [
+          "4437607/397107200",
+          "11253/109480"
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          2,
+          17
+        ],
+        "w": "1/4",
+        "vertices": 12,
+        "population_interval": [
+          "2608177217/395915878400",
+          "1073/35840"
+        ],
+        "minimum_witness": [
+          "1/277",
+          "2708607/357324800",
+          "1",
+          "902869/1075200"
+        ],
+        "maximum_witness": [
+          "1/70",
+          "9/256",
+          "277/280",
+          "997/1024"
+        ],
+        "active_constraint_sets": 1001,
+        "projection_agrees": true,
+        "q": [
+          "1/277",
+          "9/997"
+        ],
+        "mass": [
+          "277/280",
+          "997/1024"
+        ],
+        "rectangle": [
+          [
+            "277/560",
+            "1"
+          ],
+          [
+            "997/2048",
+            "1"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "1/4",
+            "4"
+          ],
+          [
+            "1/4",
+            "4"
+          ]
+        ],
+        "mass_interval": [
+          "1261269/1433600",
+          "1"
+        ],
+        "projected_interval": [
+          "2608177217/395915878400",
+          "1073/35840"
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          2,
+          17
+        ],
+        "w": "1/2",
+        "vertices": 12,
+        "population_interval": [
+          "1042298987/197957939200",
+          "443/17920"
+        ],
+        "minimum_witness": [
+          "1/277",
+          "2472831/357324800",
+          "1",
+          "274759/358400"
+        ],
+        "maximum_witness": [
+          "1/70",
+          "9/256",
+          "277/280",
+          "997/1024"
+        ],
+        "active_constraint_sets": 1001,
+        "projection_agrees": true,
+        "q": [
+          "1/277",
+          "9/997"
+        ],
+        "mass": [
+          "277/280",
+          "997/1024"
+        ],
+        "rectangle": [
+          [
+            "277/560",
+            "1"
+          ],
+          [
+            "997/2048",
+            "1"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "1/4",
+            "4"
+          ],
+          [
+            "1/4",
+            "4"
+          ]
+        ],
+        "mass_interval": [
+          "633159/716800",
+          "1"
+        ],
+        "projected_interval": [
+          "1042298987/197957939200",
+          "443/17920"
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          2,
+          17
+        ],
+        "w": "3/4",
+        "vertices": 12,
+        "population_interval": [
+          "1561018731/395915878400",
+          "699/35840"
+        ],
+        "minimum_witness": [
+          "1/277",
+          "1765503/357324800",
+          "1",
+          "196167/358400"
+        ],
+        "maximum_witness": [
+          "1/70",
+          "9/256",
+          "277/280",
+          "997/1024"
+        ],
+        "active_constraint_sets": 1001,
+        "projection_agrees": true,
+        "q": [
+          "1/277",
+          "9/997"
+        ],
+        "mass": [
+          "277/280",
+          "997/1024"
+        ],
+        "rectangle": [
+          [
+            "277/560",
+            "1"
+          ],
+          [
+            "997/2048",
+            "1"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "1/4",
+            "4"
+          ],
+          [
+            "1/4",
+            "4"
+          ]
+        ],
+        "mass_interval": [
+          "1271367/1433600",
+          "1"
+        ],
+        "projected_interval": [
+          "1561018731/395915878400",
+          "699/35840"
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          0,
+          16
+        ],
+        "w": "1/4",
+        "vertices": 24,
+        "population_interval": [
+          "83967/2867200",
+          "8275/28543"
+        ],
+        "minimum_witness": [
+          "8367/716800",
+          "9/256",
+          "8367/10240",
+          "283/1024"
+        ],
+        "maximum_witness": [
+          "4/73",
+          "144/391",
+          "70/73",
+          "787219/2242560"
+        ],
+        "active_constraint_sets": 1001,
+        "projection_agrees": true,
+        "q": [
+          "1/70",
+          "36/283"
+        ],
+        "mass": [
+          "1",
+          "283/1024"
+        ],
+        "rectangle": [
+          [
+            "1/2",
+            "1"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "1/4",
+            "4"
+          ],
+          [
+            "1/4",
+            "4"
+          ]
+        ],
+        "mass_interval": [
+          "16857/40960",
+          "20603/40960"
+        ],
+        "projected_interval": [
+          "83967/2867200",
+          "8275/28543"
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          0,
+          16
+        ],
+        "w": "1/2",
+        "vertices": 20,
+        "population_interval": [
+          "34133/1433600",
+          "6038/28543"
+        ],
+        "minimum_witness": [
+          "8933/716800",
+          "9/256",
+          "8933/10240",
+          "283/1024"
+        ],
+        "maximum_witness": [
+          "4/73",
+          "144/391",
+          "70/73",
+          "849/2048"
+        ],
+        "active_constraint_sets": 1001,
+        "projection_agrees": true,
+        "q": [
+          "1/70",
+          "36/283"
+        ],
+        "mass": [
+          "1",
+          "283/1024"
+        ],
+        "rectangle": [
+          [
+            "1/2",
+            "1"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "1/4",
+            "4"
+          ],
+          [
+            "1/4",
+            "4"
+          ]
+        ],
+        "mass_interval": [
+          "11763/20480",
+          "14377/20480"
+        ],
+        "projected_interval": [
+          "34133/1433600",
+          "6038/28543"
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          0,
+          16
+        ],
+        "w": "3/4",
+        "vertices": 20,
+        "population_interval": [
+          "10513/573440",
+          "3801/28543"
+        ],
+        "minimum_witness": [
+          "5473/430080",
+          "9/256",
+          "5473/6144",
+          "283/1024"
+        ],
+        "maximum_witness": [
+          "4/73",
+          "144/391",
+          "70/73",
+          "849/2048"
+        ],
+        "active_constraint_sets": 1001,
+        "projection_agrees": true,
+        "q": [
+          "1/70",
+          "36/283"
+        ],
+        "mass": [
+          "1",
+          "283/1024"
+        ],
+        "rectangle": [
+          [
+            "1/2",
+            "1"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "1/4",
+            "4"
+          ],
+          [
+            "1/4",
+            "4"
+          ]
+        ],
+        "mass_interval": [
+          "6039/8192",
+          "7381/8192"
+        ],
+        "projected_interval": [
+          "10513/573440",
+          "3801/28543"
+        ],
+        "match": true
+      }
+    ],
+    "scm_four_dimensional_match": true,
+    "scm_frozen_margins_exact": true,
+    "scm_exact_host_log": 53121820924,
+    "kit_exact_host_log": 53121842484,
+    "model_exact_host_log": 53121842480,
+    "scm_theory_audits": [
+      {
+        "max": 4,
+        "i": 0,
+        "n": 12,
+        "signs": [
+          2,
+          2,
+          8
+        ],
+        "threshold": "ge2",
+        "chosen": 6,
+        "chosen_signs": [
+          0,
+          0,
+          6
+        ],
+        "weak_witness": {
+          "c": 4,
+          "u": 1,
+          "det": 0,
+          "agreement": 8
+        }
+      },
+      {
+        "max": 4,
+        "i": 1,
+        "n": 12,
+        "signs": [
+          8,
+          2,
+          2
+        ],
+        "threshold": "le1",
+        "chosen": 6,
+        "chosen_signs": [
+          6,
+          0,
+          0
+        ],
+        "weak_witness": {
+          "c": 2,
+          "u": 2,
+          "det": 0,
+          "agreement": 8
+        }
+      },
+      {
+        "max": 6,
+        "i": 0,
+        "n": 19,
+        "signs": [
+          3,
+          3,
+          13
+        ],
+        "threshold": "ge3",
+        "chosen": 7,
+        "chosen_signs": [
+          0,
+          0,
+          7
+        ],
+        "weak_witness": {
+          "c": 6,
+          "u": 2,
+          "det": 0,
+          "agreement": 8
+        }
+      },
+      {
+        "max": 6,
+        "i": 1,
+        "n": 19,
+        "signs": [
+          13,
+          3,
+          3
+        ],
+        "threshold": "le1",
+        "chosen": 7,
+        "chosen_signs": [
+          7,
+          0,
+          0
+        ],
+        "weak_witness": {
+          "c": 2,
+          "u": 2,
+          "det": 0,
+          "agreement": 8
+        }
+      }
+    ],
+    "scm_theory_retained": [
+      [
+        3,
+        1,
+        1,
+        3
+      ],
+      [
+        1,
+        3,
+        3,
+        1
+      ]
+    ],
+    "fiscal_national_residual": [
+      [
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        1,
+        -1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        -1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    ],
+    "fiscal_first_three_residual": [
+      [
+        0,
+        0,
+        1,
+        -1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        -1,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0,
+        0,
+        1,
+        1
+      ]
+    ],
+    "fiscal_subsidy_sum": 4619891,
+    "fiscal_subsidy_national": 4619892,
+    "dpo_aug_target": false,
+    "dpo_sept_target": null,
+    "dpo_payment": null
+  },
+  "navigation": {
+    "actual_ci_tests": 3938,
+    "packets": 1317,
+    "json_records": 1319,
+    "blob_paths": 3960,
+    "source_run": 53121995845,
+    "source_job": 164499150083,
+    "final_run": 53122054147,
+    "final_job": 164499338901,
+    "final_ci_passed": true
+  },
+  "scm": {
+    "actual_host": {
+      "focused": 2336,
+      "accepted": 64,
+      "held": 2272,
+      "source_margins": 96,
+      "joint_population_four_dimensional": {
+        "rows": [
+          {
+            "pair": [
+              0,
+              15
+            ],
+            "w": "1/4",
+            "vertices": 12,
+            "population_interval": [
+              "947/35840",
+              "2254/20659"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "39/1280",
+              "1",
+              "13/15"
+            ],
+            "maximum_witness": [
+              "4/73",
+              "36/283",
+              "70/73",
+              "256/283"
+            ],
+            "active_constraint_sets": 1001,
+            "projection_agrees": true
+          },
+          {
+            "pair": [
+              0,
+              15
+            ],
+            "w": "1/2",
+            "vertices": 12,
+            "population_interval": [
+              "19/896",
+              "1880/20659"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "9/320",
+              "1",
+              "4/5"
+            ],
+            "maximum_witness": [
+              "4/73",
+              "36/283",
+              "70/73",
+              "256/283"
+            ],
+            "active_constraint_sets": 1001,
+            "projection_agrees": true
+          },
+          {
+            "pair": [
+              0,
+              15
+            ],
+            "w": "3/4",
+            "vertices": 12,
+            "population_interval": [
+              "573/35840",
+              "1506/20659"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "27/1280",
+              "1",
+              "3/5"
+            ],
+            "maximum_witness": [
+              "4/73",
+              "36/283",
+              "70/73",
+              "256/283"
+            ],
+            "active_constraint_sets": 1001,
+            "projection_agrees": true
+          },
+          {
+            "pair": [
+              1,
+              16
+            ],
+            "w": "1/4",
+            "vertices": 25,
+            "population_interval": [
+              "1073/35840",
+              "632/1955"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "9/256",
+              "54381/358400",
+              "283/1024"
+            ],
+            "maximum_witness": [
+              "16/85",
+              "144/391",
+              "219/560",
+              "289489/1075200"
+            ],
+            "active_constraint_sets": 1001,
+            "projection_agrees": true
+          },
+          {
+            "pair": [
+              1,
+              16
+            ],
+            "w": "1/2",
+            "vertices": 33,
+            "population_interval": [
+              "443/17920",
+              "32/115"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "9/256",
+              "74191/358400",
+              "283/1024"
+            ],
+            "maximum_witness": [
+              "16/85",
+              "144/391",
+              "219/560",
+              "71579/358400"
+            ],
+            "active_constraint_sets": 1001,
+            "projection_agrees": true
+          },
+          {
+            "pair": [
+              1,
+              16
+            ],
+            "w": "3/4",
+            "vertices": 25,
+            "population_interval": [
+              "699/35840",
+              "456/1955"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "9/256",
+              "242383/1075200",
+              "283/1024"
+            ],
+            "maximum_witness": [
+              "16/85",
+              "144/391",
+              "61297/179200",
+              "283/2048"
+            ],
+            "active_constraint_sets": 1001,
+            "projection_agrees": true
+          },
+          {
+            "pair": [
+              1,
+              17
+            ],
+            "w": "1/4",
+            "vertices": 20,
+            "population_interval": [
+              "2393/140840",
+              "2429/72704"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "9/503",
+              "73/560",
+              "979541/1075200"
+            ],
+            "maximum_witness": [
+              "2/71",
+              "9/256",
+              "219/560",
+              "997/1024"
+            ],
+            "active_constraint_sets": 1001,
+            "projection_agrees": true
+          },
+          {
+            "pair": [
+              1,
+              17
+            ],
+            "w": "1/2",
+            "vertices": 24,
+            "population_interval": [
+              "1133/70420",
+              "1151/36352"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "9/503",
+              "73/560",
+              "351431/358400"
+            ],
+            "maximum_witness": [
+              "2/71",
+              "9/256",
+              "219/560",
+              "346469/358400"
+            ],
+            "active_constraint_sets": 1001,
+            "projection_agrees": true
+          },
+          {
+            "pair": [
+              1,
+              17
+            ],
+            "w": "3/4",
+            "vertices": 24,
+            "population_interval": [
+              "2139/140840",
+              "2175/72704"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "9/503",
+              "106208129/540825600",
+              "997/1006"
+            ],
+            "maximum_witness": [
+              "2/71",
+              "9/256",
+              "219/560",
+              "271717/358400"
+            ],
+            "active_constraint_sets": 1001,
+            "projection_agrees": true
+          },
+          {
+            "pair": [
+              2,
+              16
+            ],
+            "w": "1/4",
+            "vertices": 24,
+            "population_interval": [
+              "10759989/397107200",
+              "30631/109480"
+            ],
+            "minimum_witness": [
+              "289389/99276800",
+              "9/256",
+              "289389/358400",
+              "283/1024"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "144/391",
+              "277/280",
+              "362321/1075200"
+            ],
+            "active_constraint_sets": 1001,
+            "projection_agrees": true
+          },
+          {
+            "pair": [
+              2,
+              16
+            ],
+            "w": "1/2",
+            "vertices": 20,
+            "population_interval": [
+              "3799399/198553600",
+              "10471/54740"
+            ],
+            "minimum_witness": [
+              "309199/99276800",
+              "9/256",
+              "309199/358400",
+              "283/1024"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "144/391",
+              "277/280",
+              "144411/358400"
+            ],
+            "active_constraint_sets": 1001,
+            "projection_agrees": true
+          },
+          {
+            "pair": [
+              2,
+              16
+            ],
+            "w": "3/4",
+            "vertices": 20,
+            "population_interval": [
+              "4437607/397107200",
+              "11253/109480"
+            ],
+            "minimum_witness": [
+              "947407/297830400",
+              "9/256",
+              "947407/1075200",
+              "283/1024"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "144/391",
+              "277/280",
+              "849/2048"
+            ],
+            "active_constraint_sets": 1001,
+            "projection_agrees": true
+          },
+          {
+            "pair": [
+              2,
+              17
+            ],
+            "w": "1/4",
+            "vertices": 12,
+            "population_interval": [
+              "2608177217/395915878400",
+              "1073/35840"
+            ],
+            "minimum_witness": [
+              "1/277",
+              "2708607/357324800",
+              "1",
+              "902869/1075200"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "9/256",
+              "277/280",
+              "997/1024"
+            ],
+            "active_constraint_sets": 1001,
+            "projection_agrees": true
+          },
+          {
+            "pair": [
+              2,
+              17
+            ],
+            "w": "1/2",
+            "vertices": 12,
+            "population_interval": [
+              "1042298987/197957939200",
+              "443/17920"
+            ],
+            "minimum_witness": [
+              "1/277",
+              "2472831/357324800",
+              "1",
+              "274759/358400"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "9/256",
+              "277/280",
+              "997/1024"
+            ],
+            "active_constraint_sets": 1001,
+            "projection_agrees": true
+          },
+          {
+            "pair": [
+              2,
+              17
+            ],
+            "w": "3/4",
+            "vertices": 12,
+            "population_interval": [
+              "1561018731/395915878400",
+              "699/35840"
+            ],
+            "minimum_witness": [
+              "1/277",
+              "1765503/357324800",
+              "1",
+              "196167/358400"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "9/256",
+              "277/280",
+              "997/1024"
+            ],
+            "active_constraint_sets": 1001,
+            "projection_agrees": true
+          },
+          {
+            "pair": [
+              0,
+              16
+            ],
+            "w": "1/4",
+            "vertices": 24,
+            "population_interval": [
+              "83967/2867200",
+              "8275/28543"
+            ],
+            "minimum_witness": [
+              "8367/716800",
+              "9/256",
+              "8367/10240",
+              "283/1024"
+            ],
+            "maximum_witness": [
+              "4/73",
+              "144/391",
+              "70/73",
+              "787219/2242560"
+            ],
+            "active_constraint_sets": 1001,
+            "projection_agrees": true
+          },
+          {
+            "pair": [
+              0,
+              16
+            ],
+            "w": "1/2",
+            "vertices": 20,
+            "population_interval": [
+              "34133/1433600",
+              "6038/28543"
+            ],
+            "minimum_witness": [
+              "8933/716800",
+              "9/256",
+              "8933/10240",
+              "283/1024"
+            ],
+            "maximum_witness": [
+              "4/73",
+              "144/391",
+              "70/73",
+              "849/2048"
+            ],
+            "active_constraint_sets": 1001,
+            "projection_agrees": true
+          },
+          {
+            "pair": [
+              0,
+              16
+            ],
+            "w": "3/4",
+            "vertices": 20,
+            "population_interval": [
+              "10513/573440",
+              "3801/28543"
+            ],
+            "minimum_witness": [
+              "5473/430080",
+              "9/256",
+              "5473/6144",
+              "283/1024"
+            ],
+            "maximum_witness": [
+              "4/73",
+              "144/391",
+              "70/73",
+              "849/2048"
+            ],
+            "active_constraint_sets": 1001,
+            "projection_agrees": true
+          }
+        ],
+        "scope": "independent exact rational four-dimensional vertex enumeration; full mass and population inequalities; ordinary synthetic only",
+        "phone_observed": false,
+        "causality_established": false
+      },
+      "actual_sensing": false,
+      "actual_communication": false,
+      "entity_identified": false,
+      "measured_false_positive_rate": null
+    },
+    "source_run": 53121820924,
+    "source_job": 164498595182,
+    "raw": {
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "a369d16a676193b107513443705e18e059397f57",
+      "path": "benchmarks/results/scm-gate002-r223-next-declaration-lineage.json",
+      "blob": "a8bfb2d4fbe87d64502bfdde11e125059e2ec8d0"
+    },
+    "theory": {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "2ffdb40401733450980a7772bf71bf5cccebfbde",
+      "path": "research/integration/scm/2027-01-01-r223-minimum-missing-cell-sign-audit.json",
+      "blob": "8a78672f022b4bdcdc95b5cd6c1fa5ecf1edc58d"
+    },
+    "scope": "Independent exact rational 4D mathematical enumeration; abstract count audit; no empirical or supernatural finding."
+  },
+  "model": {
+    "observed": {
+      "models": 364,
+      "full": 364,
+      "abbreviated": 0,
+      "code": 16,
+      "code_license_unknown": 2
+    },
+    "watch": {
+      "round": 223,
+      "catalogs": [
+        {
+          "url": "https://huggingface.co/Qwen/models",
+          "response_obtained": true
+        },
+        {
+          "url": "https://huggingface.co/deepseek-ai/models",
+          "response_obtained": true
+        },
+        {
+          "url": "https://huggingface.co/nvidia/models",
+          "response_obtained": true
+        },
+        {
+          "url": "https://huggingface.co/Wan-AI/models",
+          "response_obtained": true
+        },
+        {
+          "url": "https://huggingface.co/Alibaba-NLP/models",
+          "response_obtained": true
+        }
+      ],
+      "metadata": [
+        {
+          "requested": "Qwen/Qwen4-35B-A3B",
+          "id": "Qwen/Qwen4-35B-A3B",
+          "sha": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+          "license": "apache-2.0",
+          "tag": "apache-2.0",
+          "match": true,
+          "prior": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+          "prior_license": "apache-2.0",
+          "error": false
+        },
+        {
+          "requested": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sha": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+          "tag": "mit",
+          "match": true,
+          "prior": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+          "prior_license": "mit",
+          "error": false
+        },
+        {
+          "requested": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+          "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+          "sha": "ce8aed8438f7c3a6987c39e6fe1f75744dbc2d36",
+          "license": "other",
+          "name": "openmdw-1.1",
+          "tag": "other",
+          "match": true,
+          "prior": "ce8aed8438f7c3a6987c39e6fe1f75744dbc2d36",
+          "prior_license": "openmdw-1.1",
+          "error": false
+        },
+        {
+          "requested": "Wan-AI/Wan2.2-TI2V-5B",
+          "id": "Wan-AI/Wan2.2-TI2V-5B",
+          "sha": "921dbaf3f1674a56f47e83fb80a34bac8a8f203e",
+          "license": "apache-2.0",
+          "tag": "apache-2.0",
+          "match": true,
+          "prior": "921dbaf3f1674a56f47e83fb80a34bac8a8f203e",
+          "prior_license": "apache-2.0",
+          "error": false
+        },
+        {
+          "requested": "Alibaba-NLP/core-emb-2b",
+          "match": false,
+          "error": true
+        }
+      ],
+      "registry_blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
+      "model_refs": 364,
+      "scope": "reference metadata only; no weights, inference, deployment or rights enlargement; uncertain changes held"
+    },
+    "actual_native_devices": 0,
+    "authorization": false
+  },
+  "dataset": {
+    "records": 74,
+    "unique": 74,
+    "release_blobs_exact": true,
+    "releases": 25,
+    "raw_publication": false,
+    "complete_account_export": false,
+    "screened": 74
+  },
+  "owner_site_designation": {
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "site_name_th": "สวนสาระธรรมวาสนาบารมี",
+    "scope": "owner-designated first terrestrial site, public POI only",
+    "land_rights": null,
+    "build_permission": null,
+    "peace_efficacy": null
+  },
+  "review": [
+    {
+      "id": "CORE:AI-Social-Universe",
+      "sha": "08f1b88d25ee956fd6a8066a521fa53d87a0b1a6",
+      "unmerged": true
+    },
+    {
+      "id": "CORE:Ketskaew-Chulamani-Research",
+      "sha": "2939bb23548afc21f0c6a3eb3e1116947b0f8c0a",
+      "unmerged": true
+    },
+    {
+      "id": "CORE:Quantum-Gravity-Research",
+      "sha": "d34bbbd5691aba80032abc5eab36427cb88235ab",
+      "unmerged": true
+    },
+    {
+      "id": "CORE:Contactless-Propulsion-Research",
+      "sha": "f9596aa124388b69068ea1d53f77b647dd8b51f0",
+      "unmerged": true
+    }
+  ],
+  "publication": {
+    "policy": {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "05f1e7542386bc2f7ced0011eb837b0d730a1d28",
+      "path": "research/integration/GITHUB_FIRST_RESEARCH_PUBLICATION_2027-01-01.md",
+      "blob": "2ad8707a0b72a89c874f67e221a03200bb3ae9ad"
+    },
+    "examples": [
+      {
+        "lane": "SCM",
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "commit": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+        "path": "research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md",
+        "blob": "7679c183f1d0e0b64f5328287359b9cc7fa08f36",
+        "link": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/fc8ffa34342879c87d2c394c9f5028f03919e7d6/research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md"
+      },
+      {
+        "lane": "AWG",
+        "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+        "commit": "3013cc971eceff6867ee3bdeda3b4fb24ff475d7",
+        "path": "docs/aw_g03ji_rao_rice_matched_water_productivity.json",
+        "blob": "93a0c6acb7f83ccc0b511e874e545a7c33123354",
+        "link": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/3013cc971eceff6867ee3bdeda3b4fb24ff475d7/docs/aw_g03ji_rao_rice_matched_water_productivity.json"
+      },
+      {
+        "lane": "AIR",
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "commit": "8bf2436fc2dc8c46746881b7e06311bf7b01eaed",
+        "path": "research/external-sources/2027-01-01-air-nitrogen.md",
+        "blob": "76ccc2575543434ae403a852f8566b3c5844d020",
+        "link": "https://github.com/KitvisetLabs/Pangola-Grass/blob/8bf2436fc2dc8c46746881b7e06311bf7b01eaed/research/external-sources/2027-01-01-air-nitrogen.md"
+      },
+      {
+        "lane": "FUEL",
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "commit": "c4ca0cda06a864b04d0c8051fb326be182942fb8",
+        "path": "research/external-sources/2027-01-01-biomass-fuels.md",
+        "blob": "50d3cef4ba9add5ecd6a5ab9ddb85bdbb4b1f469",
+        "link": "https://github.com/KitvisetLabs/Pangola-Grass/blob/c4ca0cda06a864b04d0c8051fb326be182942fb8/research/external-sources/2027-01-01-biomass-fuels.md"
+      },
+      {
+        "lane": "FOOD",
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "commit": "7490935b601781965bc1e6713c07c1cdabd76237",
+        "path": "research/operations/PG_R204_FOOD_KEBS_PRODUCT_SITE_GATE_2027-01-01.md",
+        "blob": "107f9616d6b04d2290902c92615315ce26e8aabc",
+        "link": "https://github.com/KitvisetLabs/Pangola-Grass/blob/7490935b601781965bc1e6713c07c1cdabd76237/research/operations/PG_R204_FOOD_KEBS_PRODUCT_SITE_GATE_2027-01-01.md"
+      }
+    ],
+    "all_16_internal_required": true,
+    "external_credit_required": true,
+    "queue_repair": {
+      "scheduled_captions_checked": 16,
+      "exact_internal_after_repair": 16,
+      "posts_created": 0,
+      "schedule_changed": false,
+      "already_sent_scm_not_duplicated": true,
+      "scope": "Scheduled posts readback only; sent delivery not asserted."
+    },
+    "queue_repair_followup": {
+      "sent_pairs_verified": 7,
+      "sent_captions_exact": 14,
+      "scope": "PG, CP civil, LMH, QGR, KC, AW core, Kit paired FB/X confirmed exact; AW caption-level external credit omitted; separate AWG correct mutable file. No duplicates."
+    },
+    "caption_gate": {
+      "core_aw": {
+        "post_ids": [
+          "6b3761737dc5efb2731d0672",
+          "6b376170bb0f54f22d512d34"
+        ],
+        "artifact": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/2db20f39db9d4deabd4811677177cfa032601cd4/docs/aw_m01il_liu_soy_film_flux_vs_efficiency.json",
+        "creator": "Liu et al. (2019)",
+        "external_citation": "https://doi.org/10.1016/j.cej.2019.03.152",
+        "receipt": "sent exact artifact; caption-level external citation absent",
+        "next": "future normal slot check both creator and DOI plus immutable link"
+      },
+      "special_awg": {
+        "post_ids": [
+          "6b3772671ce30ac4b7f081c4",
+          "6b3772647dc5efb27323c723"
+        ],
+        "artifact": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/78b56a8808c4c3ddca41c48191a1917698230f83/docs/AW_G03EK_MARGINAL_ELIGIBLE_FIELD_DELIVERY.md",
+        "blob": "8d30e06a3633c1c50e89fd805622a9fa3f8e2080",
+        "receipt": "sent both correct file on mutable main; exact historical version verified; original synthetic arithmetic",
+        "next": "future normal slot use immutable file; no unrelated DOI"
+      },
+      "repost": false,
+      "edit_sent": false,
+      "updated_automation_prompts": [
+        {
+          "id": "Automation_a2c51006919c819191c3730e683368e7",
+          "success": true
+        },
+        {
+          "id": "Automation_e49f4924082c8191a7a17ef1e471b317",
+          "success": true
+        },
+        {
+          "id": "Automation_dfcf1351f2d481918574b3f3ba2c06cc",
+          "success": true,
+          "schedule_unchanged": true
+        },
+        {
+          "id": "Automation_2bb65e8a0de48191808111b1214c169f",
+          "success": true,
+          "schedule_unchanged": true
+        },
+        {
+          "id": "Automation_9d4e6602872081918c1a5b9dc2487fba",
+          "success": true,
+          "schedule_unchanged": true
+        },
+        {
+          "id": "Automation_24d6e77b1e7081918a450e016eca6dde",
+          "success": true,
+          "schedule_unchanged": true
+        }
+      ],
+      "all_six_verified": true,
+      "unchanged_schedules": true,
+      "scope": "Prompt-only forward corrections core and all5 special, no edits or new posts; next normal slots will verify."
+    }
+  },
+  "prior_ci": {
+    "central": 53121201750,
+    "handoff": 53121254638,
+    "lkl_corrected": 53121771635,
+    "uq_broad": 53120934785,
+    "success": true,
+    "scope": "All R222 source and broad and central/handoff succeeded except initial R305 failure; corrected R223 exact CI passed."
+  },
+  "ci_summary": "R223 all scoped and AW3938 source/archive, PG, QGR/CP, AISU/KC, LMH, root and corrected LKL passed; UQ broad pending earlier snapshot.",
+  "lkl_correction": {
+    "initial_commit": "c59a9937bb16fb8caef16550ba3e6982d8fc1ade",
+    "initial_run": 53120887620,
+    "initial_job": 164495658670,
+    "diagnostic_commit": "f0e0bf07e0aa1e870e0eafcf347d11865f169b4f",
+    "diagnostic_run": 53121429730,
+    "diagnostic_job": 164497354866,
+    "corrected_commit": "7385ba13e7235090d77e3c1a995343135cea6ada",
+    "corrected_run": 53121771635,
+    "corrected_job": 164498434526,
+    "conclusion": "success",
+    "exact": 11,
+    "edition_difference_rows": [
+      {
+        "row": "167.1",
+        "cst": 4231,
+        "operations": 5
+      },
+      {
+        "row": "168.1",
+        "cst": 4232,
+        "operations": 5
+      }
+    ],
+    "cst_paragraphs": 4241,
+    "matched_last": 4240,
+    "separate_tail": 4241,
+    "normalize_global": false,
+    "prior_r303": {
+      "initial_commit": "00b5b00fc479e4197249216835c547bbce521c2a",
+      "initial_run": 53117628092,
+      "initial_job": 164485414841,
+      "diagnostic_commit": "f35a5c8bb215ca5bbef4ddf338edba780457686d",
+      "diagnostic_run": 53118672496,
+      "diagnostic_job": 164488698733,
+      "corrected_commit": "6678556713274b813a95b7e82f67efcef5267cfd",
+      "corrected_run": 53118878512,
+      "corrected_job": 164489364924,
+      "conclusion": "success",
+      "final_commit": "84167ec359b510527d7caabd0799b486427b4ad6",
+      "final_run": 53118918366,
+      "exact": 12,
+      "edition_difference_rows": [
+        {
+          "row": "134.1",
+          "cst": 4188,
+          "operations": 20
+        },
+        {
+          "row": "135.1",
+          "cst": 4189,
+          "operations": 23,
+          "equivalent": false
+        }
+      ],
+      "normalize_global": false,
+      "final_conclusion": null
+    }
+  }
+}

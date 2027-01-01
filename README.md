@@ -1,3 +1,5 @@
+- **R223:** [16 สายและการประสานตารางรายได้](research/integration/CROSS_PROJECT_INTEGRATION_R223.md) · [caption gate](research/integration/PUBLICATION_CAPTION_GATE_R222.md).
+
 - **LM CORE R300:** [ยอดรายได้ห้าประเภท×สามแหล่ง](research/LM-HIST-REL-R300.md) · [machine](research/datasets/LM-HIST-REL-R300.json).
 - **SCM R223:** [การตรวจช่องที่หายไปแบบสมมติ](research/integration/scm/2027-01-01-r223-minimum-missing-cell-sign-audit.md) · [machine](research/integration/scm/2027-01-01-r223-minimum-missing-cell-sign-audit.json).
 
