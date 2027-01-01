@@ -90,3 +90,5 @@ undefined
 - R262 exact descriptive mean and residual magnitude sum; SCM 25 exact pairwise mean-axis intersection lengths; no money/sensing.
 
 - R262 all16,46 exact current/prior, SCM280 witnesses229 exact51 brackets; AW4640 tests actual source/archive passed.
+
+- R263 exact descriptive residual mean, SCM centered overlap variance cross-check, no actual money/sensing.

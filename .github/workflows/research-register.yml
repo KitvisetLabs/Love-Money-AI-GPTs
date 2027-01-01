@@ -696,3 +696,7 @@ jobs:
       - run: python research/integration/scm/verify_r262_visibility_hinge_pairwise_intersection.py
 
       - run: python research/integration/verify_cross_project_integration_r262.py
+
+      - run: python research/verify_lm_hist_rel_r340.py
+
+      - run: python research/integration/scm/verify_r263_visibility_hinge_centered_overlap_variance.py

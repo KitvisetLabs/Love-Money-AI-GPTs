@@ -1,0 +1,56 @@
+{
+  "packet": "LM-HIST-REL-R340",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "Complementary unweighted residual mean",
+  "sources": [
+    {
+      "creator": "Department of Local Administration, Thailand",
+      "title": "ข้อมูลรายได้ขององค์กรปกครองส่วนท้องถิ่น ประจำปีงบประมาณ พ.ศ. 2568",
+      "url": "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=114",
+      "locator": "PDF p114 printed109 municipality row24 and p116 printed111 SAO rows110–114; exact source bytes visually inspected R224; six district-label matches across Buriram listing.",
+      "sha256": "eaec11b535af8632c81b01e14be46379fdf2c8e7b15ef87c4b01f6d04125c408",
+      "bytes": 7335306,
+      "pages": 228,
+      "rights": "public factual numeric transcription and original analysis only; exact license version unknown; no PDF redistributed",
+      "paired_pages": [
+        "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=116"
+      ]
+    },
+    {
+      "creator": "DLA",
+      "url": "https://opendata.dla.go.th/en/dataset/localincome/resource/23cecb0f-5bad-44a6-be48-656c58cd915c",
+      "locator": "catalog Open Data Common displayed; resource range FY2563–68",
+      "rights": "citation only"
+    }
+  ],
+  "input_pins": [
+    {
+      "commit": "649957d6db95f55636241ca5a972cd344c13400f",
+      "path": "research/datasets/LM-HIST-REL-R339.json"
+    }
+  ],
+  "component_order": [
+    "own",
+    "allocated",
+    "subsidy",
+    "total"
+  ],
+  "attenuation_mean": [
+    "4724096870294186098565142160712692397879996264779957039034997874/4979875035666642644342243017740704695207810421026954273269463575",
+    "9118543644046776813955284613901710833879870937769997092654026786/9608096639011845806693016853164170572225992510278683390130322225"
+  ],
+  "residual_mean": [
+    "489552994965068992737732239262459738346121572508686297476295439/9608096639011845806693016853164170572225992510278683390130322225",
+    "255778165372456545777100857028012297327814156246997234234465701/4979875035666642644342243017740704695207810421026954273269463575"
+  ],
+  "scope": "Unweighted residual magnitude mean equals 1−attenuation mean; reverse interval endpoints under complement, exact descriptive dimensionless bounds, not actual cash/weighted outcome, own amplification excluded.",
+  "limits": {
+    "person_receipt": null,
+    "site_funding": null,
+    "actual_unrounded": null,
+    "causal_policy_effect": null,
+    "entitlement": null,
+    "total_district_economic_budget": null
+  },
+  "next": "Compare exact width of descriptive mean and each individual factor interval; explain translation/reflection width invariance."
+}
