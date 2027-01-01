@@ -144,3 +144,5 @@ undefined
 - R275 all16,46 exact current/prior; SCM eventual threshold40 last failure39; AW1629 indexed and4874 tests passed.
 
 - R276 exact descriptive complementary share difference and stipulated SCM reciprocal deficit odds; no actual money/sensing.
+
+- R276 all16,46 exact current/prior; SCM shared weight max7/15; AW1635 indexed archive model pending snapshot.

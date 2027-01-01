@@ -1147,3 +1147,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - [R275 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R275.md) · [A11](research/integration/core_research_round_r275.json) · [B5](research/integration/special_research_round_r275.json).
 
 - R276: [LM complementary gap share difference](research/LM-HIST-REL-R353.md) · [SCM reciprocal deficit odds](research/integration/scm/2027-01-01-r276-visibility-hinge-reciprocal-deficit-odds.md).
+
+- [R276 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R276.md) · [A11](research/integration/core_research_round_r276.json) · [B5](research/integration/special_research_round_r276.json).

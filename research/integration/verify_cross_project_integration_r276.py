@@ -1,0 +1,13 @@
+import json,sys
+from pathlib import Path
+from fractions import Fraction as F
+p=Path(__file__).parent
+l=json.loads((p/'cross_project_integration_r276.json').read_text());a=json.loads((p/'core_research_round_r276.json').read_text());b=json.loads((p/'special_research_round_r276.json').read_text());assert (len(a['tracks']),len(b['tracks']))==(11,5) and a==l['core_queue'] and b==l['special_queue'];assert len(l['pins'])==46 and len({x['repo'] for x in l['pins']})==11 and all(x['owner_trailer_verified'] and len(x['blob'])==40 for x in l['pins']);key=lambda q:{(x['repo'],x['sha'],x['path']) for y in q['tracks'] for x in y['source_pins']};assert not(key(a)&key(b)) and l['prior']['historical_pins_reread']==46 and l['prior']['mismatch']==0
+z=l['independent_checks'];assert z['exact'] and z['mismatch']==0;old=json.loads((p/'cross_project_integration_r272.json').read_text())['independent_checks']['rows'];intervals=[tuple(map(F,t['strict_both_weight_interval'])) for t in old];pts=sorted({F(0),F(1),*(u for t in intervals for u in t)});assert len(pts)==18;cover=lambda w:[i for i,(lo,hi) in enumerate(intervals) if lo<w<hi];points=[dict(weight=str(w),indices=cover(w),count=len(cover(w))) for w in pts];cells=[]
+for lo,hi in zip(pts,pts[1:]):
+    w=(lo+hi)/2;indices=cover(w);cells.append(dict(open_interval=[str(lo),str(hi)],witness=str(w),indices=indices,count=len(indices)))
+assert points==z['points'] and cells==z['cells'] and len(cells)==17;m=max(t['count'] for t in points+cells);lo=max(t[0] for t in intervals);hi=min(t[1] for t in intervals);assert m==z['maximum_simultaneous']==7 and [str(lo),str(hi)]==z['intersection_bounds'] and (lo<hi)==z['all15_feasible']==False;assert [t for t in cells if t['count']==m]==z['max_cells'] and [t for t in points if t['count']==m]==z['max_points']==[]
+sc=l['scm']['actual_host'];assert (sc['focused'],sc['accepted'],sc['held'],sc['source_margins'])==(5728,64,5664,96) and not sc['actual_sensing'] and not sc['actual_communication'] and not sc['deterministic_cap_certified'];assert (l['navigation']['packets'],l['navigation']['json_records'],l['navigation']['blob_paths'])==(1635,1637,4914);assert l['dataset']['screened']==74 and not l['dataset']['raw_publication'] and len(l['review'])==4 and all(t['unmerged'] for t in l['review']);n=l['noncoercion_additive'];assert n['KC']['expected']['new_consent']==0 and n['KC']['peace_efficacy'] is None and n['LMH']['empirical_peace'] is None;assert l['prior_ci']['success']
+if len(sys.argv)>1:
+    raw=json.loads(Path(sys.argv[1]).read_text())['exact_common_weight_overlap'];assert all(raw[k]==z[k] for k in raw)
+print('R276 shared weight max7/15,18 points17 cells and no all15 intersection')
