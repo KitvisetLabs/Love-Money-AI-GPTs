@@ -1,3 +1,6 @@
+## R227 historical type scope and SCM reweighting
+Separate source comparisons and stipulated joint distribution; no observed effects. Research-owner: Kanutsanan Pongpanna.
+
 ## R226 | 2027-01-01
 A11/B5 distinct 46/46, 90 fixed population mass extrema and 180 prior endpoints, DLA organization composition, separate owner practice 11/11. AW numeric identifier correction and PR2/4 conflict CI hold documented. Research-owner: Kanutsanan Pongpanna.
 
