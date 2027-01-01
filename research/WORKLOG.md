@@ -578,3 +578,5 @@ undefined
 - [SCM R209 charge carrier](integration/scm/2027-01-01-r209-charge-carrier-identification.md): physical domain distinction and signed-charge nonidentification, no owner measurement.
 
 - [R209 integration](integration/CROSS_PROJECT_INTEGRATION_R209.md): 46 current/48 prior exact, conditional null and signed carrier, R208 LKL corrected CI passed.
+
+- [R287](LM-HIST-REL-R287.md): repeated local H1/Q2 136 fields and FY68 new year-close proxy−12603; printed Q4 delta conflict.
