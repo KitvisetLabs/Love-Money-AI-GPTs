@@ -156,3 +156,5 @@ undefined
 - R278 all16,46 exact current/prior; SCM minimum grid22 unique three weights7315 checks; AW1647 indexed archive model pending snapshot; Pangola model starch lead not isolated assay.
 
 - R279 exact descriptive normalized gap product and stipulated SCM recovered fraction odds; no actual money/sensing.
+
+- R279 all16,46 exact current/prior; SCM eventual three-weight grid40 and91390 finite checks; AW1653 indexed, log count pending; Pangola 31.5 vs28.2%NSC model inputs distinct.
