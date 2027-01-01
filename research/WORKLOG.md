@@ -562,3 +562,5 @@ undefined
 - [R206 integration](integration/CROSS_PROJECT_INTEGRATION_R206.md): 44 current source pins, 48 prior corrected exact; independent A/B.
 
 - [R284](LM-HIST-REL-R284.md): FY67 proxy +32,503; Q4 −36,566; contradictory revenue narrative held; thirteen matched debt/stock rows.
+
+- [SCM R207 distinct observables](integration/scm/2027-01-01-r207-hair-perception-piloerection-evidence.md): paired-data gate, 2021/2026 primary source comparison, no physical causal claim.
