@@ -188,3 +188,5 @@ undefined
 - R286 visual primary BoP report vintage reconciliation and stipulated SCM deficit recovery; no transaction/treaty causality.
 
 - R286 all16,46 current/prior exact pins,842 formal λ support witnesses; AW5072 actual checks each; 1968 BOT historical vintage reconciliation.
+
+- R287 visual source vintage subcategory reconciliation and stipulated SCM deficit odds check, no actual transaction/causality.

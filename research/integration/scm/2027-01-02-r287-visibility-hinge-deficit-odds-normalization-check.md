@@ -1,0 +1,4 @@
+# SCM R287 — Deficit odds normalization check
+Research-owner: Kanutsanan Pongpanna · B-special SCM. [R286](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/cea52ea249aaa95e1c4be7688fb7d254c6f7e28f/research/integration/scm/2027-01-02-r286-visibility-hinge-recovered-complement-deficit.md), [Hernán et al.](https://doi.org/10.1097/01.ede.0000135174.63482.43), [Paṭṭhāna](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json) textual only. Normalize stipulated q/(1−q) and recover exact odds; not actual source or communication.
+
+[Packet](2027-01-02-r287-visibility-hinge-deficit-odds-normalization-check.json) · `python research/integration/scm/verify_r287_visibility_hinge_deficit_odds_normalization_check.py`.

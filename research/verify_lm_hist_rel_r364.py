@@ -1,0 +1,3 @@
+import json
+from pathlib import Path
+x=json.loads((Path(__file__).parent/'datasets'/'LM-HIST-REL-R364.json').read_text());a,b=x['first'],x['later'];d={k:b[k]-a[k] for k in a};assert d==x['edition_deltas'] and d['transport_receipts']==d['services_net']==-398;u=[a['state_enterprise_cap']+a['central_local_cap'],b['state_enterprise_cap']+b['central_local_cap']];assert u==x['public_net'] and u[1]-u[0]==x['public_change']==399 and d['private_cap']+x['public_change']==d['capital_net']==427;assert all(t is None for t in x['limits'].values());print('R364 selected component deltas, no transaction reconstruction')
