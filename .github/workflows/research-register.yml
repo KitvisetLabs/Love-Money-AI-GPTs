@@ -415,3 +415,5 @@ jobs:
       - run: python research/verify_lm_hist_rel_r293.py
 
       - run: python research/integration/scm/verify_r216_noisy_context_information_boundary.py
+
+      - run: python research/integration/verify_cross_project_integration_r216.py
