@@ -116,3 +116,5 @@ undefined
 - R268 all16,46 exact current/prior; SCM245 exact ratio rows,34 ratio/38 extra unique,195 positive,11 caps; AW1587 indexed and4748 actual tests passed.
 
 - R269 exact descriptive extreme width range/midpoint and stipulated SCM variance-share concentration; no actual money/sensing.
+
+- R269 all16,46 exact current/prior; SCM280 inverse exact target rows245 exact35 impossible34 regions; AW1593 indexed, model CI pending snapshot.
