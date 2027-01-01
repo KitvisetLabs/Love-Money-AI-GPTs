@@ -1,3 +1,5 @@
+- **R222:** [16 สายและตารางรายได้จับคู่](research/integration/CROSS_PROJECT_INTEGRATION_R222.md) · [caption gate](research/integration/PUBLICATION_CAPTION_GATE_R222.md).
+
 - **LM CORE R299:** [รายได้แยกองค์กรและแหล่งจริง](research/LM-HIST-REL-R299.md) · [machine](research/datasets/LM-HIST-REL-R299.json).
 - **SCM R222:** [ความไวของผลรวมที่ไม่ทราบ](research/integration/scm/2027-01-01-r222-missing-margin-sensitivity.md) · [machine](research/integration/scm/2027-01-01-r222-missing-margin-sensitivity.json).
 

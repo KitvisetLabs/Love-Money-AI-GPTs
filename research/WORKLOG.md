@@ -1,4 +1,7 @@
 
+## R222 | 2027-01-01
+A11/B5 independent46/46, DLA cross-tab, SCM exact joint polygons and finite sensitivity, distinct caption gate. Research-owner: Kanutsanan Pongpanna.
+
 ## R299 / SCM R222 | 2027-01-01
 Independent core verified DLA cross-tab and B-SCM finite missing-margin sensitivity. Research-owner: Kanutsanan Pongpanna.
 
