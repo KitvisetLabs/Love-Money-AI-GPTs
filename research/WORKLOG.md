@@ -68,3 +68,5 @@ undefined
 - R256 all16,46 exact current/prior pins plus2 band partitions; SCM8820 closed-form comparisons,2019 positive minimax excess; AW1515 indexed model CI pending snapshot.
 
 - R257 exact ratio-factor gaps; SCM threshold ordering six regimes, no actual cash or sensing.
+
+- R257 all16,46 exact current/prior plus2 band partitions; SCM35280 independent grid records; AW1521 indexed; Kit supplemental raw metadata actual.
