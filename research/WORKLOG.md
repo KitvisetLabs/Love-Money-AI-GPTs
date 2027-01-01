@@ -1,4 +1,7 @@
 
+## R224 | 2027-01-01
+A11/B5 independent46/46; DLA province scopes; SCM mass and assignments; owner pāramī ethical-philosophical priority. Research-owner: Kanutsanan Pongpanna.
+
 ## R301 / SCM R224 | 2027-01-01
 Independent DLA geographic denominator and B-SCM hypothetical assignment weights. Research-owner: Kanutsanan Pongpanna.
 
