@@ -1,3 +1,5 @@
+- **R205:** [A11/B5 และ LMH architecture](research/integration/CROSS_PROJECT_INTEGRATION_R205.md) · [ข้อกำหนด GitHub-first](research/integration/GITHUB_FIRST_RESEARCH_PUBLICATION_2027-01-01.md)
+
 - **LM CORE R282:** [หนี้ท้องถิ่นและการเปลี่ยนยอดฐาน](research/LM-HIST-REL-R282.md) · [machine packet](research/datasets/LM-HIST-REL-R282.json).
 
 - **R204:** [16 สายหลักสองชุด + LMH PEACE R54 + ACCESS R48](research/integration/CROSS_PROJECT_INTEGRATION_R204.md) · [A11](research/integration/core_research_round_r204.json) · [B5](research/integration/special_research_round_r204.json).

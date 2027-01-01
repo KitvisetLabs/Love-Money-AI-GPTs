@@ -554,3 +554,5 @@ undefined
 - [Cross-project research](integration/CROSS_PROJECT_INTEGRATION_R204.md) 120 exact source pins; 16 separate primary tracks; independent LMH receipt controls plus source-led peace architecture.
 
 - [R282 debt and stock vintage](LM-HIST-REL-R282.md): composition +1196 and base Treasury revision −26047.
+
+- [R205 integration](integration/CROSS_PROJECT_INTEGRATION_R205.md): 45 current pins plus 120 prior exact, no duplicate outputs; SCM theory-first and GitHub-first.
