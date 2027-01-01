@@ -36,8 +36,8 @@ for r in rows:
  lo,hi=min(vals),max(vals);assert [lo,hi]==list(map(F,r['support_interval']))
  for name,target in [('minimum',lo),('maximum',hi)]:
   x=r[name];t,w=F(x['t']),F(x['w']);assert 0<=t<=1 and ws[0]<=w<=ws[1]
-  d=[a+t*b for a,b in zip(d0,delta)];a,b=[list(map(F,y)) for y in x['stratum_witnesses']]
-  assert va(*a) and vb(*b) and dot(d,a)==sp(la,t) and dot(d,b)==sp(lb,t)
+  direction=[a+t*b for a,b in zip(d0,delta)];a,b=[list(map(F,y)) for y in x['stratum_witnesses']]
+  assert va(*a) and vb(*b) and dot(direction,a)==sp(la,t) and dot(direction,b)==sp(lb,t)
   assert f(t,w)==target==F(x['support'])
  for c in r['priorCorners']:
   t=F(0) if c['direction']==d0 else F(1);assert c['direction'] in (d0,d1)
