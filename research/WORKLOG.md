@@ -102,3 +102,5 @@ undefined
 - R265 conditional width shares sum1; SCM centered overlap pair extrema, no actual money or sensing.
 
 - R265 all16,46 current/prior pins; SCM221 exact24 held35 impossible coverage; AW1569 indexed source/archive model passed.
+
+- R266 exact descriptive width concentration and centered overlap signed row sums; no actual money/sensing.

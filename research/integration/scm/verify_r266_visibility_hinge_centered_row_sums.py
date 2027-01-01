@@ -1,0 +1,4 @@
+import json
+from pathlib import Path
+from fractions import Fraction as F
+p=Path(__file__).parent;r=json.loads((p/'2027-01-01-r263-visibility-hinge-centered-overlap-variance.json').read_text());v=json.loads((p/'2027-01-01-r264-visibility-hinge-independent-variance-reference.json').read_text());x=json.loads((p/'2027-01-01-r266-visibility-hinge-centered-row-sums.json').read_text());m=[list(map(F,t)) for t in r['centered_overlap_matrix']];a=[m[i][j] for i in range(5) for j in range(i+1,5)];pos=sum(t for t in a if t>0);neg=sum(t for t in a if t<0);rows=[sum(t for j,t in enumerate(m[i]) if j!=i) for i in range(5)];assert (pos,neg)==(F(x['positive_sum']),F(x['negative_sum']));assert rows==[F(t['offsum']) for t in x['offdiagonal_row_sums']] and sum(rows)==2*(pos+neg)==F(v['variance_excess']);assert all(t>0 for t in rows[:4]) and rows[4]<0 and all(t is None for t in x['limits'].values());print('R266 exact positive/negative split and row-sum variance identity')
