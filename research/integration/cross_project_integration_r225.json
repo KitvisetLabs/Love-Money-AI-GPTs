@@ -1,0 +1,5641 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "schema_version": 2,
+  "round": "R225",
+  "date": "2027-01-01",
+  "scope": "Separate independent A11 and B5 main queues; source facts and synthetic checks; owner ethical crosswalk distinct from research increment, no double credit.",
+  "prior": {
+    "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+    "sha": "c836823e9d6772368793f6f49d9f98dc301a221c",
+    "path": "research/integration/cross_project_integration_r224.json",
+    "blob": "64cfe5ad6da3888d6502ce4c997de234bf3afac1",
+    "historical_pins_reread": 46,
+    "mismatch": 0
+  },
+  "pins": [
+    {
+      "lane": "LM",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "00ffba2caacd7f91a0c14fb8821092333d8ec7d9",
+      "path": "research/datasets/LM-HIST-REL-R302.json",
+      "blob": "7aa1953c58bb2476a78fe2ca85d97e7e2805f6e1",
+      "ci": [
+        {
+          "id": 53123906199,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53123906149,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "LM",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "00ffba2caacd7f91a0c14fb8821092333d8ec7d9",
+      "path": "research/LM-HIST-REL-R302.md",
+      "blob": "95a55b654868164637d628f2f16d5b90eb0a4da0",
+      "ci": [
+        {
+          "id": 53123906199,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53123906149,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "Policy",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "05f1e7542386bc2f7ced0011eb837b0d730a1d28",
+      "path": "research/integration/GITHUB_FIRST_RESEARCH_PUBLICATION_2027-01-01.md",
+      "blob": "2ad8707a0b72a89c874f67e221a03200bb3ae9ad",
+      "ci": [
+        {
+          "id": 53102928413,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53102928408,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "SCM",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+      "path": "research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md",
+      "blob": "7679c183f1d0e0b64f5328287359b9cc7fa08f36",
+      "ci": [
+        {
+          "id": 53073233206,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53073233147,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AISU",
+      "repo": "KitvisetLabs/AI-Social-Universe",
+      "sha": "85b79d2cbc378636ba21067f0ee824d130f77257",
+      "path": "research/architecture/aisu_review_digest_encoding_context_fixture.json",
+      "blob": "6f266addc6a7175b4d5a99a02ef0274416ee6149",
+      "ci": [
+        {
+          "id": 53124171011,
+          "name": "Open-source records check",
+          "status": "queued",
+          "conclusion": null
+        }
+      ],
+      "review": "unmerged review",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "KC",
+      "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+      "sha": "bd6c52ebd003d977aa6516bd8857f558633d23c6",
+      "path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_br5024_reference_scope_history_fixture.json",
+      "blob": "61d34c449f608b4f807c9bf61c1086ed03dfda61",
+      "ci": [
+        {
+          "id": 53123973680,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "unmerged review",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "QGR",
+      "repo": "KitvisetLabs/Quantum-Gravity-Research",
+      "sha": "204fae9345bd9ed872dc84f768b6cab8b7c8b3c8",
+      "path": "research_tracks/QGR-008_PHASE311_VITAKKATTIKA_PANHA_NEGATIVE_SUMMARY_GROUPS_2026-12-31.md",
+      "blob": "fc10c661c95ef1ca17b48737bf290669e98bf50d",
+      "ci": [
+        {
+          "id": 53123917644,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "unmerged review",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "QGR",
+      "repo": "KitvisetLabs/Quantum-Gravity-Research",
+      "sha": "204fae9345bd9ed872dc84f768b6cab8b7c8b3c8",
+      "path": "research_tracks/QGR-009_PHASE304_PARITY_THREE_MARKED_PARAMETER_PARITY_2026-12-31.md",
+      "blob": "6ef423c81fea5a4d741500d7bc53685f186e76ff",
+      "ci": [
+        {
+          "id": 53123917644,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "unmerged review",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "SCM",
+      "repo": "KitvisetLabs/Quantum-Gravity-Research",
+      "sha": "204fae9345bd9ed872dc84f768b6cab8b7c8b3c8",
+      "path": "research_tracks/QGR-008_G_PHASE135_SCM2_TOY_NESTED_CONTEXT_SCOPE_2026-12-31.md",
+      "blob": "088e19be0a7bce96ade3d65276154a9bdf5ab7f2",
+      "ci": [
+        {
+          "id": 53123917644,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "unmerged review",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "CP",
+      "repo": "KitvisetLabs/Contactless-Propulsion-Research",
+      "sha": "9195b71b1449d6ac5d8116e3c65e871019fd03c2",
+      "path": "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_SIX_PIECE_PEAK_WIDTH_2026-12-31.md",
+      "blob": "a6fdc2f6a6b6d1621da0b0873182a5311362d0a3",
+      "ci": [
+        {
+          "id": 53123913245,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "unmerged review",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "PG",
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "b7f9d526717aa675f6275c281d9d8a86c542b283",
+      "path": "research/operations/PG_CORE_R225_DPO_MONTH_YEAR_CONFLICT_2027-01-01.md",
+      "blob": "279f746dce9a770f06a645f20e9504832bc3531e",
+      "ci": [
+        {
+          "id": 53123931697,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AIR",
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "b7f9d526717aa675f6275c281d9d8a86c542b283",
+      "path": "research/operations/PG_R225_AIR_N_DISTRIBUTION_SCOPE_2027-01-01.md",
+      "blob": "7ebb634fd70b73719cf08d2eec1c9f308b08f520",
+      "ci": [
+        {
+          "id": 53123931697,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "FUEL",
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "b7f9d526717aa675f6275c281d9d8a86c542b283",
+      "path": "research/operations/PG_R225_FUEL_LAND_USE_BOUNDARY_2027-01-01.md",
+      "blob": "aff3a8f58d3762f959beda991eafc25fc4c7e312",
+      "ci": [
+        {
+          "id": 53123931697,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "FOOD",
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "b7f9d526717aa675f6275c281d9d8a86c542b283",
+      "path": "research/operations/PG_R225_FOOD_MAIZE_GRAIN_SCOPE_2027-01-01.md",
+      "blob": "4b744521e71fd4ca511c09d7d94514580fedf847",
+      "ci": [
+        {
+          "id": 53123931697,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "PG",
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "b7f9d526717aa675f6275c281d9d8a86c542b283",
+      "path": "datasets/pg-core-r225-dpo-month-year.json",
+      "blob": "f67b2faef7f3dc3b97e7a8e1879c758001614bea",
+      "ci": [
+        {
+          "id": 53123931697,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "B",
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "b7f9d526717aa675f6275c281d9d8a86c542b283",
+      "path": "datasets/pg-r225-mandatory-lane-evidence.json",
+      "blob": "b0867fe5c4d8a78253f635ae3a0cb53114a76591",
+      "ci": [
+        {
+          "id": 53123931697,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AW",
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "952b104f29f237b182a273ff0e0b2e3d50237fcd",
+      "path": "docs/aw_m01iv_azad_pet_profile_mass.json",
+      "blob": "f90b15888268065fc3aeb1a88e06debc5cc8a9ec",
+      "ci": [
+        {
+          "id": 53124042618,
+          "name": "AW-M02 comparison model",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53124042592,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AW",
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "952b104f29f237b182a273ff0e0b2e3d50237fcd",
+      "path": "docs/aw_m02ix_raveesh_cooling_climate_cost.json",
+      "blob": "73bc7caebdbedc57370a64d92428b3b7d68686fa",
+      "ci": [
+        {
+          "id": 53124042618,
+          "name": "AW-M02 comparison model",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53124042592,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AW",
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "952b104f29f237b182a273ff0e0b2e3d50237fcd",
+      "path": "docs/aw_m03jb_zhang_aerogel_rh_uptake.json",
+      "blob": "59da8ed8b4b13e5bd5d4b5d0b65f437f689c47fd",
+      "ci": [
+        {
+          "id": 53124042618,
+          "name": "AW-M02 comparison model",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53124042592,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AW",
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "952b104f29f237b182a273ff0e0b2e3d50237fcd",
+      "path": "docs/aw_m04ii_aikawa_phase_species_scope.json",
+      "blob": "974e43a70c17d330b0bff2052e9b066650555f00",
+      "ci": [
+        {
+          "id": 53124042618,
+          "name": "AW-M02 comparison model",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53124042592,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AWG",
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "952b104f29f237b182a273ff0e0b2e3d50237fcd",
+      "path": "docs/aw_g03ky_chaengpui_rice_total_vs_irrigation.json",
+      "blob": "95c995fb8f33592a8556039cf420960d312c0ab9",
+      "ci": [
+        {
+          "id": 53124042618,
+          "name": "AW-M02 comparison model",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53124042592,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AWG",
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "952b104f29f237b182a273ff0e0b2e3d50237fcd",
+      "path": "docs/aw_g03kz_abraha_mixed_grass_event_depth.json",
+      "blob": "59a55bb73405ba87ad491d247b1cf8df1d9b7b6e",
+      "ci": [
+        {
+          "id": 53124042618,
+          "name": "AW-M02 comparison model",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53124042592,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "LKL",
+      "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+      "sha": "66e8231c2e445cbdc9d97586b2f91619c2b790cf",
+      "path": "RESEARCH_METHOD/LKL_WP05_R307_DUKA_HETUGOCCHAKA_OBJECT_NEGATIVE_CST.md",
+      "blob": "463e8de3d6747411d28d21e829f82e8a0834559e",
+      "ci": [
+        {
+          "id": 53123973455,
+          "name": "Research textual verification",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "LKL",
+      "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+      "sha": "66e8231c2e445cbdc9d97586b2f91619c2b790cf",
+      "path": "RESEARCH_METHOD/LKL_WP05_R307_DUKA_HETUGOCCHAKA_OBJECT_NEGATIVE_CST.json",
+      "blob": "181ac466ac3eb11b010ae5e2249712a70477e04d",
+      "ci": [
+        {
+          "id": 53123973455,
+          "name": "Research textual verification",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "LMH",
+      "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+      "sha": "21904cac94a1448786163ba8df42b8cdc7c985e2",
+      "path": "research/financial-concepts/CORE_R389_WALLET_GTE_OBSERVATION_METADATA_DECLARATION_FILE_2027-01-01.md",
+      "blob": "e92d2cf7339fcba29d6ba6ae59b56d134be9dc2b",
+      "ci": [
+        {
+          "id": 53123939818,
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "PEACE",
+      "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+      "sha": "21904cac94a1448786163ba8df42b8cdc7c985e2",
+      "path": "research/peace-finance/R75_INDEPENDENT_REVISION_RECEIPT_EVIDENCE_2027-01-01.md",
+      "blob": "3e26a6d1117fb0a056165b6d0415c100ba2b18ba",
+      "ci": [
+        {
+          "id": 53123939818,
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "ACCESS",
+      "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+      "sha": "21904cac94a1448786163ba8df42b8cdc7c985e2",
+      "path": "research/peace-finance/access/R69_INDEPENDENT_REVISION_RECEIPT_EVIDENCE_2027-01-01.md",
+      "blob": "96db20d7d6b31217850f845b8dc35090097d6c23",
+      "ci": [
+        {
+          "id": 53123939818,
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "ARCH",
+      "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+      "sha": "21904cac94a1448786163ba8df42b8cdc7c985e2",
+      "path": "research/peace-finance/ARCH_R21_IRAQ_BANGLADESH_INDIRECT_ESTIMATION_2027-01-01.md",
+      "blob": "2dfa767b6c2a55beb0f78a66819c485ae6db789a",
+      "ci": [
+        {
+          "id": 53123939818,
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "UQ",
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "60ea9f027cd4efa9b167e46b68520a7ffd75b7aa",
+      "path": "benchmarks/results/qgr-exp05-w75-r225-next-scope-ancestry.json",
+      "blob": "b99c6dd08f9fb69721fdff7a4be015a8c282f6e4",
+      "ci": [
+        {
+          "id": 53124020044,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53124020025,
+          "name": "UQPU Prototype and Project Invariants",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 53124020047,
+          "name": "Autonomous Cold-Start Handoff Audit",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "SCM",
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "60ea9f027cd4efa9b167e46b68520a7ffd75b7aa",
+      "path": "benchmarks/results/scm-gate002-r225-next-scope-ancestry.json",
+      "blob": "70e68ae63131db185ea47675ac90c73e16af5c5f",
+      "ci": [
+        {
+          "id": 53124020044,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53124020025,
+          "name": "UQPU Prototype and Project Invariants",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 53124020047,
+          "name": "Autonomous Cold-Start Handoff Audit",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "SCM",
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "60ea9f027cd4efa9b167e46b68520a7ffd75b7aa",
+      "path": "docs/SCM_GATE002_R225_NEXT_SCOPE_ANCESTRY.md",
+      "blob": "0f389027537a2dd5231b1211a46578ee7632c172",
+      "ci": [
+        {
+          "id": 53124020044,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53124020025,
+          "name": "UQPU Prototype and Project Invariants",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 53124020047,
+          "name": "Autonomous Cold-Start Handoff Audit",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "UQ",
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "60ea9f027cd4efa9b167e46b68520a7ffd75b7aa",
+      "path": "benchmarks/results/r225-host-evidence-provenance.json",
+      "blob": "5bc70554f888780912b64b2c732ac7c494d74426",
+      "ci": [
+        {
+          "id": 53124020044,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53124020025,
+          "name": "UQPU Prototype and Project Invariants",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 53124020047,
+          "name": "Autonomous Cold-Start Handoff Audit",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "KIT",
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "8877b85dd72a60ab13b27ac618914dc204f4f6f9",
+      "path": "research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r225-next-scope-ancestry-v1/validation-result.json",
+      "blob": "6fa4f6b29957312dc09072b520bbd5ffee5fd8e7",
+      "ci": [
+        {
+          "id": 53124081226,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53124081528,
+          "name": "Mobile host prototype contracts",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "KIT",
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "8877b85dd72a60ab13b27ac618914dc204f4f6f9",
+      "path": "docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r225-next-scope-ancestry-v1/validation-result.json",
+      "blob": "b6ddc2dc0641d7a97aa05e7fae0d22af46f11f4f",
+      "ci": [
+        {
+          "id": 53124081226,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53124081528,
+          "name": "Mobile host prototype contracts",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "KIT",
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "8877b85dd72a60ab13b27ac618914dc204f4f6f9",
+      "path": "docs/model-registry/r225-publisher-watch.json",
+      "blob": "7465af50d4b3257070edcec3c69baeeaf8a0d110",
+      "ci": [
+        {
+          "id": 53124081226,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53124081528,
+          "name": "Mobile host prototype contracts",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "KIT",
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "8877b85dd72a60ab13b27ac618914dc204f4f6f9",
+      "path": "docs/r225-host-evidence-provenance.json",
+      "blob": "19acc0aebe08b14e5e0cd2b99994962539188f01",
+      "ci": [
+        {
+          "id": 53124081226,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53124081528,
+          "name": "Mobile host prototype contracts",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AW",
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "4058a7776c8121beab88b4a7e10df8bc8bb4242f",
+      "path": "docs/AW_RESEARCH_NAVIGATION_2026-12-29.json",
+      "blob": "fd7ae3b217ed379138a7cdd826f2067eb0ba2da0",
+      "ci": [
+        {
+          "id": 53124095697,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53124095684,
+          "name": "AW-M02 comparison model",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "Registry",
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "19369d71fbd624ea3b01978020511d1815347bdf",
+      "path": "docs/model-registry/open-model-registry-2026-12-30.json",
+      "blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
+      "ci": [
+        {
+          "id": 53104354922,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104354906,
+          "name": "R206 scoped host evidence",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104354909,
+          "name": "QGR EXP05 pinned SDK block control",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104354901,
+          "name": "Autonomous Cold-Start Handoff Audit",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104354964,
+          "name": "QGR EXP05 shared host CPU scalar diagnostic",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104354887,
+          "name": "UQPU Prototype and Project Invariants",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "Registry",
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "073250413f8026128fa31f4fcfa07dfb6a44b80e",
+      "path": "docs/model-registry/open-model-registry-2026-12-30.json",
+      "blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
+      "ci": [
+        {
+          "id": 53104343292,
+          "name": "R206 scoped Kit host evidence",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104343260,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104343232,
+          "name": "Mobile host prototype contracts",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "Dataset",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "344ab59fa5d9d2530c0d1e13cbf4aabc2f9dccbc",
+      "path": "datasets/chatgpt-context-summary/research_directions_v25_manifest.json",
+      "blob": "9c67718ea4dbf093e88965911b0f07952b934afb",
+      "ci": [
+        {
+          "id": 52934772953,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52934772660,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "Dataset",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "f43c3d9c56e88b92899828c60b4b162912a9d486",
+      "path": "datasets/chatgpt-context-summary/coverage-audit-r204.json",
+      "blob": "aa58a8b6fb8264c2889c9a5ad6e4438cc980d3bd",
+      "ci": [
+        {
+          "id": 53039068778,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53039068796,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "SCM",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+      "path": "research/integration/SCM_EVERY_CYCLE_2026-12-31.md",
+      "blob": "611fe49bcc23b0327723d969721294dd8a0dc810",
+      "ci": [
+        {
+          "id": 53073233206,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53073233147,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "KIT",
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "8877b85dd72a60ab13b27ac618914dc204f4f6f9",
+      "path": "docs/model-registry/structural-validation-result-364-r225.json",
+      "blob": "f1d29c6b1b2bf656f2c7fcd39d74f0e6b90ffaf0",
+      "ci": [
+        {
+          "id": 53124081226,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53124081528,
+          "name": "Mobile host prototype contracts",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "KIT",
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "8877b85dd72a60ab13b27ac618914dc204f4f6f9",
+      "path": "docs/model-registry/r225-structural-validation-provenance.json",
+      "blob": "bff867ce59d3828d345f984e4618455f49f3973d",
+      "ci": [
+        {
+          "id": 53124081226,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53124081528,
+          "name": "Mobile host prototype contracts",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "SCM",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "00ffba2caacd7f91a0c14fb8821092333d8ec7d9",
+      "path": "research/integration/scm/2027-01-01-r225-weight-sensitivity.md",
+      "blob": "6f89eeb0b6d662c0290bec3c783eac88c08cd5f6",
+      "ci": [
+        {
+          "id": 53123906199,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53123906149,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "SCM",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "00ffba2caacd7f91a0c14fb8821092333d8ec7d9",
+      "path": "research/integration/scm/2027-01-01-r225-weight-sensitivity.json",
+      "blob": "4fff5d0aa2f3fbe0976d7f508360dab27354341a",
+      "ci": [
+        {
+          "id": 53123906199,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53123906149,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    }
+  ],
+  "core_queue": {
+    "round": "R225",
+    "queue": "A-CORE-11",
+    "owner": "Kanutsanan Pongpanna",
+    "all_primary": true,
+    "tracks": [
+      {
+        "id": "CORE:UQPU-GPU-Replacement-Research",
+        "task_id": "R225:CORE:UQPU-GPU-Replacement-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+            "sha": "60ea9f027cd4efa9b167e46b68520a7ffd75b7aa",
+            "path": "benchmarks/results/qgr-exp05-w75-r225-next-scope-ancestry.json",
+            "blob": "b99c6dd08f9fb69721fdff7a4be015a8c282f6e4"
+          },
+          {
+            "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+            "sha": "60ea9f027cd4efa9b167e46b68520a7ffd75b7aa",
+            "path": "benchmarks/results/r225-host-evidence-provenance.json",
+            "blob": "5bc70554f888780912b64b2c732ac7c494d74426"
+          }
+        ],
+        "delta": "W75 525/840 stipulated units,127 adverse CPU synthetic, no actual quantum/GPU.",
+        "next": "W76 new independent ancestry/source scope.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Kitviset-AI-App",
+        "task_id": "R225:CORE:Kitviset-AI-App",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "8877b85dd72a60ab13b27ac618914dc204f4f6f9",
+            "path": "research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r225-next-scope-ancestry-v1/validation-result.json",
+            "blob": "6fa4f6b29957312dc09072b520bbd5ffee5fd8e7"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "8877b85dd72a60ab13b27ac618914dc204f4f6f9",
+            "path": "docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r225-next-scope-ancestry-v1/validation-result.json",
+            "blob": "b6ddc2dc0641d7a97aa05e7fae0d22af46f11f4f"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "8877b85dd72a60ab13b27ac618914dc204f4f6f9",
+            "path": "docs/model-registry/r225-publisher-watch.json",
+            "blob": "7465af50d4b3257070edcec3c69baeeaf8a0d110"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "8877b85dd72a60ab13b27ac618914dc204f4f6f9",
+            "path": "docs/r225-host-evidence-provenance.json",
+            "blob": "19acc0aebe08b14e5e0cd2b99994962539188f01"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "8877b85dd72a60ab13b27ac618914dc204f4f6f9",
+            "path": "docs/model-registry/structural-validation-result-364-r225.json",
+            "blob": "f1d29c6b1b2bf656f2c7fcd39d74f0e6b90ffaf0"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "8877b85dd72a60ab13b27ac618914dc204f4f6f9",
+            "path": "docs/model-registry/r225-structural-validation-provenance.json",
+            "blob": "bff867ce59d3828d345f984e4618455f49f3973d"
+          }
+        ],
+        "delta": "Kit73 quant and mobile each1 accepted; official 5 catalogs, 4 exact model source pins; Alibaba held; registry364/16/2, no weights/devices.",
+        "next": "Kit74 distinct quant/mobile and official catalog watch.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Pangola-Grass",
+        "task_id": "R225:CORE:Pangola-Grass",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "b7f9d526717aa675f6275c281d9d8a86c542b283",
+            "path": "research/operations/PG_CORE_R225_DPO_MONTH_YEAR_CONFLICT_2027-01-01.md",
+            "blob": "279f746dce9a770f06a645f20e9504832bc3531e"
+          },
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "b7f9d526717aa675f6275c281d9d8a86c542b283",
+            "path": "datasets/pg-core-r225-dpo-month-year.json",
+            "blob": "f67b2faef7f3dc3b97e7a8e1879c758001614bea"
+          }
+        ],
+        "delta": "DPO website title May2567, linked source scan May2566 eight rows excluded from FY67. Grass-cutting service 95,600m² per visit×5 visits, 478,000 THB contract; not forage receipt/payment, prior33 unchanged.",
+        "next": "Search another exact dated monthly and order receipt/payment.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Quantum-Gravity-Research",
+        "task_id": "R225:CORE:Quantum-Gravity-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Quantum-Gravity-Research",
+            "sha": "204fae9345bd9ed872dc84f768b6cab8b7c8b3c8",
+            "path": "research_tracks/QGR-008_PHASE311_VITAKKATTIKA_PANHA_NEGATIVE_SUMMARY_GROUPS_2026-12-31.md",
+            "blob": "fc10c661c95ef1ca17b48737bf290669e98bf50d"
+          },
+          {
+            "repo": "KitvisetLabs/Quantum-Gravity-Research",
+            "sha": "204fae9345bd9ed872dc84f768b6cab8b7c8b3c8",
+            "path": "research_tracks/QGR-009_PHASE304_PARITY_THREE_MARKED_PARAMETER_PARITY_2026-12-31.md",
+            "blob": "6ef423c81fea5a4d741500d7bc53685f186e76ff"
+          }
+        ],
+        "delta": "Canonical630.1 negative summary24 labels/17 printed groups,8 labels share35, conditional expanded sum791. Pure b3 square parameter parity even m3 zeros odd m2,132 exact checks.",
+        "next": "Next canonical summary plus pure math parity continuation.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Contactless-Propulsion-Research",
+        "task_id": "R225:CORE:Contactless-Propulsion-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Contactless-Propulsion-Research",
+            "sha": "9195b71b1449d6ac5d8116e3c65e871019fd03c2",
+            "path": "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_SIX_PIECE_PEAK_WIDTH_2026-12-31.md",
+            "blob": "a6fdc2f6a6b6d1621da0b0873182a5311362d0a3"
+          }
+        ],
+        "delta": "Historical civilian socioeconomic aggregate six-piece peak remains117004822291274213/564948369579424408200,43 exact candidates. No engineering.",
+        "next": "Next exact civilian aggregate boundary/statistical comparator only.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Agro-Atmospheric-Water-Research",
+        "task_id": "R225:CORE:Agro-Atmospheric-Water-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "952b104f29f237b182a273ff0e0b2e3d50237fcd",
+            "path": "docs/aw_m01iv_azad_pet_profile_mass.json",
+            "blob": "f90b15888268065fc3aeb1a88e06debc5cc8a9ec"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "952b104f29f237b182a273ff0e0b2e3d50237fcd",
+            "path": "docs/aw_m02ix_raveesh_cooling_climate_cost.json",
+            "blob": "73bc7caebdbedc57370a64d92428b3b7d68686fa"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "952b104f29f237b182a273ff0e0b2e3d50237fcd",
+            "path": "docs/aw_m03jb_zhang_aerogel_rh_uptake.json",
+            "blob": "59da8ed8b4b13e5bd5d4b5d0b65f437f689c47fd"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "952b104f29f237b182a273ff0e0b2e3d50237fcd",
+            "path": "docs/aw_m04ii_aikawa_phase_species_scope.json",
+            "blob": "974e43a70c17d330b0bff2052e9b066650555f00"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "4058a7776c8121beab88b4a7e10df8bc8bb4242f",
+            "path": "docs/AW_RESEARCH_NAVIGATION_2026-12-29.json",
+            "blob": "fd7ae3b217ed379138a7cdd826f2067eb0ba2da0"
+          }
+        ],
+        "delta": "Azad PET profiles2121/1772/1109µg in30min; Raveesh SEC .345–.762 vs1–3.4kWh/L conditional energy-only; Zhang aerogel RH20/95 uptake .27/5.43=20.111 not recovery; Aikawa 3 phases×3 media scope nine not sample count.",
+        "next": "Four new independent machine-first evidence packets.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Love-Money-AI-GPTs",
+        "task_id": "R225:CORE:Love-Money-AI-GPTs",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "00ffba2caacd7f91a0c14fb8821092333d8ec7d9",
+            "path": "research/datasets/LM-HIST-REL-R302.json",
+            "blob": "7aa1953c58bb2476a78fe2ca85d97e7e2805f6e1"
+          },
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "00ffba2caacd7f91a0c14fb8821092333d8ec7d9",
+            "path": "research/LM-HIST-REL-R302.md",
+            "blob": "95a55b654868164637d628f2f16d5b90eb0a4da0"
+          }
+        ],
+        "delta": "DLA six Na Pho district-labelled organizations 242km²,31,310 population FY67, FY68 printed revenue306.21m, component residual+.01m; Ban Du42km²/5054/43.51m, quotient8609.02 THB/person not site funding or person receipt.",
+        "next": "R303 compare component shares/denominators matched province; PAO overlap held.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:AI-Social-Universe",
+        "task_id": "R225:CORE:AI-Social-Universe",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/AI-Social-Universe",
+            "sha": "85b79d2cbc378636ba21067f0ee824d130f77257",
+            "path": "research/architecture/aisu_review_digest_encoding_context_fixture.json",
+            "blob": "6f266addc6a7175b4d5a99a02ef0274416ee6149"
+          }
+        ],
+        "delta": "Synthetic digest decoded bytes5/7, lower-hex4/7, exact context5/7, strict1/7; no real authority.",
+        "next": "Next independent digest canonical/type boundary.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Ketskaew-Chulamani-Research",
+        "task_id": "R225:CORE:Ketskaew-Chulamani-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+            "sha": "bd6c52ebd003d977aa6516bd8857f558633d23c6",
+            "path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_br5024_reference_scope_history_fixture.json",
+            "blob": "61d34c449f608b4f807c9bf61c1086ed03dfda61"
+          }
+        ],
+        "delta": "BR5024 FY64 subject10m/1; FY65 BR5045 junction12m/1 only references BR5024; FY66 subject BR5024 30m/1km; 3 mentions, 2 subject,1 reference; mixed denominator held.",
+        "next": "Next primary historical planned scope; no actual construction.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Lokathibodi-Scriptural-Research",
+        "task_id": "R225:CORE:Lokathibodi-Scriptural-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+            "sha": "66e8231c2e445cbdc9d97586b2f91619c2b790cf",
+            "path": "RESEARCH_METHOD/LKL_WP05_R307_DUKA_HETUGOCCHAKA_OBJECT_NEGATIVE_CST.md",
+            "blob": "463e8de3d6747411d28d21e829f82e8a0834559e"
+          },
+          {
+            "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+            "sha": "66e8231c2e445cbdc9d97586b2f91619c2b790cf",
+            "path": "RESEARCH_METHOD/LKL_WP05_R307_DUKA_HETUGOCCHAKA_OBJECT_NEGATIVE_CST.json",
+            "blob": "181ac466ac3eb11b010ae5e2249712a70477e04d"
+          }
+        ],
+        "delta": "R307 Duka11/CST22 explicit nasal variant saṃkhitta vs saṅkhitta after exact previous boundary; 12–24 13 normalized exact, no global normalization.",
+        "next": "Duka1:25 negative prenascence.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:LiMeiHua-Money-Infrastructure-Research",
+        "task_id": "R225:CORE:LiMeiHua-Money-Infrastructure-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+            "sha": "21904cac94a1448786163ba8df42b8cdc7c985e2",
+            "path": "research/financial-concepts/CORE_R389_WALLET_GTE_OBSERVATION_METADATA_DECLARATION_FILE_2027-01-01.md",
+            "blob": "e92d2cf7339fcba29d6ba6ae59b56d134be9dc2b"
+          },
+          {
+            "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+            "sha": "21904cac94a1448786163ba8df42b8cdc7c985e2",
+            "path": "research/peace-finance/R75_INDEPENDENT_REVISION_RECEIPT_EVIDENCE_2027-01-01.md",
+            "blob": "3e26a6d1117fb0a056165b6d0415c100ba2b18ba"
+          },
+          {
+            "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+            "sha": "21904cac94a1448786163ba8df42b8cdc7c985e2",
+            "path": "research/peace-finance/access/R69_INDEPENDENT_REVISION_RECEIPT_EVIDENCE_2027-01-01.md",
+            "blob": "96db20d7d6b31217850f845b8dc35090097d6c23"
+          },
+          {
+            "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+            "sha": "21904cac94a1448786163ba8df42b8cdc7c985e2",
+            "path": "research/peace-finance/ARCH_R21_IRAQ_BANGLADESH_INDIRECT_ESTIMATION_2027-01-01.md",
+            "blob": "2dfa767b6c2a55beb0f78a66819c485ae6db789a"
+          }
+        ],
+        "delta": "R389 bounded named artifact; PEACE75 ACCESS69 revision receipt controls; ARCH21 Iraq2025 p5 declared average direct multiplier annual24999/4791=5.2179 cumulative29103/5817=5.0031 conditional difference4104/1026=4; Bangladesh annual38116/9529 and cumulative58420/14605 exact4× not formula confirmation. No unique persons or peace efficacy.",
+        "next": "R390 stat metadata, PEACE76 ACCESS70 declaration, ARCH22 counting guidance.",
+        "accepted_endpoint": null,
+        "sublanes": [
+          {
+            "id": "LMH-CORE-R389",
+            "source_pins": [
+              {
+                "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+                "sha": "21904cac94a1448786163ba8df42b8cdc7c985e2",
+                "path": "research/financial-concepts/CORE_R389_WALLET_GTE_OBSERVATION_METADATA_DECLARATION_FILE_2027-01-01.md",
+                "blob": "e92d2cf7339fcba29d6ba6ae59b56d134be9dc2b"
+              }
+            ]
+          },
+          {
+            "id": "LMH-PEACE-R75",
+            "source_pins": [
+              {
+                "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+                "sha": "21904cac94a1448786163ba8df42b8cdc7c985e2",
+                "path": "research/peace-finance/R75_INDEPENDENT_REVISION_RECEIPT_EVIDENCE_2027-01-01.md",
+                "blob": "3e26a6d1117fb0a056165b6d0415c100ba2b18ba"
+              }
+            ]
+          },
+          {
+            "id": "LMH-ACCESS-R69",
+            "source_pins": [
+              {
+                "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+                "sha": "21904cac94a1448786163ba8df42b8cdc7c985e2",
+                "path": "research/peace-finance/access/R69_INDEPENDENT_REVISION_RECEIPT_EVIDENCE_2027-01-01.md",
+                "blob": "96db20d7d6b31217850f845b8dc35090097d6c23"
+              }
+            ]
+          },
+          {
+            "id": "LMH-ARCH-R21",
+            "source_pins": [
+              {
+                "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+                "sha": "21904cac94a1448786163ba8df42b8cdc7c985e2",
+                "path": "research/peace-finance/ARCH_R21_IRAQ_BANGLADESH_INDIRECT_ESTIMATION_2027-01-01.md",
+                "blob": "2dfa767b6c2a55beb0f78a66819c485ae6db789a"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "special_queue": {
+    "round": "R225",
+    "queue": "B-SPECIAL-5",
+    "owner": "Kanutsanan Pongpanna",
+    "all_primary": true,
+    "tracks": [
+      {
+        "id": "SPECIAL:SCM",
+        "task_id": "R225:SPECIAL:SCM",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+            "path": "research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md",
+            "blob": "7679c183f1d0e0b64f5328287359b9cc7fa08f36"
+          },
+          {
+            "repo": "KitvisetLabs/Quantum-Gravity-Research",
+            "sha": "204fae9345bd9ed872dc84f768b6cab8b7c8b3c8",
+            "path": "research_tracks/QGR-008_G_PHASE135_SCM2_TOY_NESTED_CONTEXT_SCOPE_2026-12-31.md",
+            "blob": "088e19be0a7bce96ade3d65276154a9bdf5ab7f2"
+          },
+          {
+            "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+            "sha": "60ea9f027cd4efa9b167e46b68520a7ffd75b7aa",
+            "path": "benchmarks/results/scm-gate002-r225-next-scope-ancestry.json",
+            "blob": "70e68ae63131db185ea47675ac90c73e16af5c5f"
+          },
+          {
+            "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+            "sha": "60ea9f027cd4efa9b167e46b68520a7ffd75b7aa",
+            "path": "docs/SCM_GATE002_R225_NEXT_SCOPE_ANCESTRY.md",
+            "blob": "0f389027537a2dd5231b1211a46578ee7632c172"
+          },
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+            "path": "research/integration/SCM_EVERY_CYCLE_2026-12-31.md",
+            "blob": "611fe49bcc23b0327723d969721294dd8a0dc810"
+          },
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "00ffba2caacd7f91a0c14fb8821092333d8ec7d9",
+            "path": "research/integration/scm/2027-01-01-r225-weight-sensitivity.md",
+            "blob": "6f89eeb0b6d662c0290bec3c783eac88c08cd5f6"
+          },
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "00ffba2caacd7f91a0c14fb8821092333d8ec7d9",
+            "path": "research/integration/scm/2027-01-01-r225-weight-sensitivity.json",
+            "blob": "4fff5d0aa2f3fbe0976d7f508360dab27354341a"
+          }
+        ],
+        "delta": "SCM2464/64 accepted/2400 held/96 margins exact; 18×5=90 fixed aggregate mass conditional population extrema,21 inside old strip, all independent matched; root hypothetical p1/4,1/2,3/4 different audit weights, no actual phenomena. QGR B nested context2/7.",
+        "next": "SCM2528 and independent fixed-population score mass extrema; root joint sign/audit toy.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "SPECIAL:AWG-AGRI",
+        "task_id": "R225:SPECIAL:AWG-AGRI",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "952b104f29f237b182a273ff0e0b2e3d50237fcd",
+            "path": "docs/aw_g03ky_chaengpui_rice_total_vs_irrigation.json",
+            "blob": "95c995fb8f33592a8556039cf420960d312c0ab9"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "952b104f29f237b182a273ff0e0b2e3d50237fcd",
+            "path": "docs/aw_g03kz_abraha_mixed_grass_event_depth.json",
+            "blob": "59a55bb73405ba87ad491d247b1cf8df1d9b7b6e"
+          }
+        ],
+        "delta": "Chaengpui RID Phitsanulok rice irrigation626.06→435.75mm same73.5 rain saves304496L/rai under source conditions; irrigation-only30.398% vs total27.204%. Abraha mixed grass36 bins and conditional7×10mm=112000L/rai, actual event count and Pangola-only held.",
+        "next": "Two crop-grounded separate applied AWG studies, local delivery null.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "SPECIAL:AIR-N-FERTILIZER",
+        "task_id": "R225:SPECIAL:AIR-N-FERTILIZER",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "b7f9d526717aa675f6275c281d9d8a86c542b283",
+            "path": "research/operations/PG_R225_AIR_N_DISTRIBUTION_SCOPE_2027-01-01.md",
+            "blob": "7ebb634fd70b73719cf08d2eec1c9f308b08f520"
+          }
+        ],
+        "delta": "Hu 2024 combined crop+soil mean3.64 median2.97kgN/ha/77days, mean/median1.22559; not plant-only or daily measurement.",
+        "next": "Next safe biological crop-N source.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "SPECIAL:BIOMASS-FUEL",
+        "task_id": "R225:SPECIAL:BIOMASS-FUEL",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "b7f9d526717aa675f6275c281d9d8a86c542b283",
+            "path": "research/operations/PG_R225_FUEL_LAND_USE_BOUNDARY_2027-01-01.md",
+            "blob": "aff3a8f58d3762f959beda991eafc25fc4c7e312"
+          }
+        ],
+        "delta": "GIZ Table22 upstream white-rice GWP CARI/Vietnam1.375/2.601 excl LUC,3.297/2.601 incl LUC; direction reverses, not finished fuel.",
+        "next": "Next safe high-level lifecycle/product source.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+        "task_id": "R225:SPECIAL:PANGOLA-FOOD-FLOUR",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "b7f9d526717aa675f6275c281d9d8a86c542b283",
+            "path": "research/operations/PG_R225_FOOD_MAIZE_GRAIN_SCOPE_2027-01-01.md",
+            "blob": "4b744521e71fd4ca511c09d7d94514580fedf847"
+          }
+        ],
+        "delta": "KEBS KS EAS768:2026 explicitly maize Zea mays grain, not forage/starch clearance; Kenya product/site permit held, no outreach.",
+        "next": "Verify exact primary species/part and permit, no recipe or consumption.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      }
+    ]
+  },
+  "mandatory": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R225:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+          "path": "research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md",
+          "blob": "7679c183f1d0e0b64f5328287359b9cc7fa08f36"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "204fae9345bd9ed872dc84f768b6cab8b7c8b3c8",
+          "path": "research_tracks/QGR-008_G_PHASE135_SCM2_TOY_NESTED_CONTEXT_SCOPE_2026-12-31.md",
+          "blob": "088e19be0a7bce96ade3d65276154a9bdf5ab7f2"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "60ea9f027cd4efa9b167e46b68520a7ffd75b7aa",
+          "path": "benchmarks/results/scm-gate002-r225-next-scope-ancestry.json",
+          "blob": "70e68ae63131db185ea47675ac90c73e16af5c5f"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "60ea9f027cd4efa9b167e46b68520a7ffd75b7aa",
+          "path": "docs/SCM_GATE002_R225_NEXT_SCOPE_ANCESTRY.md",
+          "blob": "0f389027537a2dd5231b1211a46578ee7632c172"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+          "path": "research/integration/SCM_EVERY_CYCLE_2026-12-31.md",
+          "blob": "611fe49bcc23b0327723d969721294dd8a0dc810"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "00ffba2caacd7f91a0c14fb8821092333d8ec7d9",
+          "path": "research/integration/scm/2027-01-01-r225-weight-sensitivity.md",
+          "blob": "6f89eeb0b6d662c0290bec3c783eac88c08cd5f6"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "00ffba2caacd7f91a0c14fb8821092333d8ec7d9",
+          "path": "research/integration/scm/2027-01-01-r225-weight-sensitivity.json",
+          "blob": "4fff5d0aa2f3fbe0976d7f508360dab27354341a"
+        }
+      ],
+      "delta": "SCM2464/64 accepted/2400 held/96 margins exact; 18×5=90 fixed aggregate mass conditional population extrema,21 inside old strip, all independent matched; root hypothetical p1/4,1/2,3/4 different audit weights, no actual phenomena. QGR B nested context2/7.",
+      "next": "SCM2528 and independent fixed-population score mass extrema; root joint sign/audit toy.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R225:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "952b104f29f237b182a273ff0e0b2e3d50237fcd",
+          "path": "docs/aw_g03ky_chaengpui_rice_total_vs_irrigation.json",
+          "blob": "95c995fb8f33592a8556039cf420960d312c0ab9"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "952b104f29f237b182a273ff0e0b2e3d50237fcd",
+          "path": "docs/aw_g03kz_abraha_mixed_grass_event_depth.json",
+          "blob": "59a55bb73405ba87ad491d247b1cf8df1d9b7b6e"
+        }
+      ],
+      "delta": "Chaengpui RID Phitsanulok rice irrigation626.06→435.75mm same73.5 rain saves304496L/rai under source conditions; irrigation-only30.398% vs total27.204%. Abraha mixed grass36 bins and conditional7×10mm=112000L/rai, actual event count and Pangola-only held.",
+      "next": "Two crop-grounded separate applied AWG studies, local delivery null.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R225:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "b7f9d526717aa675f6275c281d9d8a86c542b283",
+          "path": "research/operations/PG_R225_AIR_N_DISTRIBUTION_SCOPE_2027-01-01.md",
+          "blob": "7ebb634fd70b73719cf08d2eec1c9f308b08f520"
+        }
+      ],
+      "delta": "Hu 2024 combined crop+soil mean3.64 median2.97kgN/ha/77days, mean/median1.22559; not plant-only or daily measurement.",
+      "next": "Next safe biological crop-N source.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R225:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "b7f9d526717aa675f6275c281d9d8a86c542b283",
+          "path": "research/operations/PG_R225_FUEL_LAND_USE_BOUNDARY_2027-01-01.md",
+          "blob": "aff3a8f58d3762f959beda991eafc25fc4c7e312"
+        }
+      ],
+      "delta": "GIZ Table22 upstream white-rice GWP CARI/Vietnam1.375/2.601 excl LUC,3.297/2.601 incl LUC; direction reverses, not finished fuel.",
+      "next": "Next safe high-level lifecycle/product source.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R225:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "b7f9d526717aa675f6275c281d9d8a86c542b283",
+          "path": "research/operations/PG_R225_FOOD_MAIZE_GRAIN_SCOPE_2027-01-01.md",
+          "blob": "4b744521e71fd4ca511c09d7d94514580fedf847"
+        }
+      ],
+      "delta": "KEBS KS EAS768:2026 explicitly maize Zea mays grain, not forage/starch clearance; Kenya product/site permit held, no outreach.",
+      "next": "Verify exact primary species/part and permit, no recipe or consumption.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    }
+  ],
+  "next": [
+    {
+      "project": "CORE:UQPU-GPU-Replacement-Research",
+      "research": "W76 new independent ancestry/source scope."
+    },
+    {
+      "project": "CORE:Kitviset-AI-App",
+      "research": "Kit74 distinct quant/mobile and official catalog watch."
+    },
+    {
+      "project": "CORE:Pangola-Grass",
+      "research": "Search another exact dated monthly and order receipt/payment."
+    },
+    {
+      "project": "CORE:Quantum-Gravity-Research",
+      "research": "Next canonical summary plus pure math parity continuation."
+    },
+    {
+      "project": "CORE:Contactless-Propulsion-Research",
+      "research": "Next exact civilian aggregate boundary/statistical comparator only."
+    },
+    {
+      "project": "CORE:Agro-Atmospheric-Water-Research",
+      "research": "Four new independent machine-first evidence packets."
+    },
+    {
+      "project": "CORE:Love-Money-AI-GPTs",
+      "research": "R303 compare component shares/denominators matched province; PAO overlap held."
+    },
+    {
+      "project": "CORE:AI-Social-Universe",
+      "research": "Next independent digest canonical/type boundary."
+    },
+    {
+      "project": "CORE:Ketskaew-Chulamani-Research",
+      "research": "Next primary historical planned scope; no actual construction."
+    },
+    {
+      "project": "CORE:Lokathibodi-Scriptural-Research",
+      "research": "Duka1:25 negative prenascence."
+    },
+    {
+      "project": "CORE:LiMeiHua-Money-Infrastructure-Research",
+      "research": "R390 stat metadata, PEACE76 ACCESS70 declaration, ARCH22 counting guidance."
+    },
+    {
+      "project": "SPECIAL:SCM",
+      "research": "SCM2528 and independent fixed-population score mass extrema; root joint sign/audit toy."
+    },
+    {
+      "project": "SPECIAL:AWG-AGRI",
+      "research": "Two crop-grounded separate applied AWG studies, local delivery null."
+    },
+    {
+      "project": "SPECIAL:AIR-N-FERTILIZER",
+      "research": "Next safe biological crop-N source."
+    },
+    {
+      "project": "SPECIAL:BIOMASS-FUEL",
+      "research": "Next safe high-level lifecycle/product source."
+    },
+    {
+      "project": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "research": "Verify exact primary species/part and permit, no recipe or consumption."
+    }
+  ],
+  "independent_checks": {
+    "scm_frozen_margins_exact": true,
+    "fixed_mass_warning_count": 0,
+    "scm_fixed_mass_rows": [
+      {
+        "pair": [
+          0,
+          15
+        ],
+        "w": "1/4",
+        "cases": [
+          {
+            "fraction": "0",
+            "mass": "1/2",
+            "mass_split_interval": [
+              "1/2",
+              "1/2"
+            ],
+            "population_interval": [
+              "1073/71680",
+              "2254/20659"
+            ],
+            "minimum_witness": [
+              "1/140",
+              "9/512",
+              "1/2",
+              "1/2"
+            ],
+            "maximum_witness": [
+              "4/73",
+              "36/283",
+              "1/2",
+              "1/2"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/4",
+            "mass": "5/8",
+            "mass_split_interval": [
+              "1/2",
+              "1"
+            ],
+            "population_interval": [
+              "1201/71680",
+              "2254/20659"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "9/512",
+              "1",
+              "1/2"
+            ],
+            "maximum_witness": [
+              "4/73",
+              "36/283",
+              "1/2",
+              "2/3"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/2",
+            "mass": "3/4",
+            "mass_split_interval": [
+              "1/2",
+              "1"
+            ],
+            "population_interval": [
+              "379/17920",
+              "2254/20659"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "3/128",
+              "1",
+              "2/3"
+            ],
+            "maximum_witness": [
+              "4/73",
+              "36/283",
+              "1/2",
+              "5/6"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "3/4",
+            "mass": "7/8",
+            "mass_split_interval": [
+              "1/2",
+              "1"
+            ],
+            "population_interval": [
+              "1831/71680",
+              "2254/20659"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "15/512",
+              "1",
+              "5/6"
+            ],
+            "maximum_witness": [
+              "4/73",
+              "36/283",
+              "445/566",
+              "256/283"
+            ],
+            "knot_count": 4,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1",
+            "mass": "1",
+            "mass_split_interval": [
+              "1",
+              "1"
+            ],
+            "population_interval": [
+              "1073/35840",
+              "1073/35840"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "9/256",
+              "1",
+              "1"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "9/256",
+              "1",
+              "1"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": true
+          }
+        ],
+        "q": [
+          "1/70",
+          "9/256"
+        ],
+        "rectangle": [
+          [
+            "1/2",
+            "1"
+          ],
+          [
+            "1/2",
+            "1"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "1/4",
+            "4"
+          ],
+          [
+            "1/4",
+            "4"
+          ]
+        ],
+        "original_strip": [
+          "9/10",
+          "1"
+        ],
+        "report_mass_interval": [
+          "1/2",
+          "1"
+        ]
+      },
+      {
+        "pair": [
+          0,
+          15
+        ],
+        "w": "1/2",
+        "cases": [
+          {
+            "fraction": "0",
+            "mass": "1/2",
+            "mass_split_interval": [
+              "1/2",
+              "1/2"
+            ],
+            "population_interval": [
+              "443/35840",
+              "1880/20659"
+            ],
+            "minimum_witness": [
+              "1/140",
+              "9/512",
+              "1/2",
+              "1/2"
+            ],
+            "maximum_witness": [
+              "4/73",
+              "36/283",
+              "1/2",
+              "1/2"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/4",
+            "mass": "5/8",
+            "mass_split_interval": [
+              "1/2",
+              "3/4"
+            ],
+            "population_interval": [
+              "507/35840",
+              "1880/20659"
+            ],
+            "minimum_witness": [
+              "3/280",
+              "9/512",
+              "3/4",
+              "1/2"
+            ],
+            "maximum_witness": [
+              "4/73",
+              "36/283",
+              "1/2",
+              "3/4"
+            ],
+            "knot_count": 2,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/2",
+            "mass": "3/4",
+            "mass_split_interval": [
+              "1/2",
+              "1"
+            ],
+            "population_interval": [
+              "571/35840",
+              "1880/20659"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "9/512",
+              "1",
+              "1/2"
+            ],
+            "maximum_witness": [
+              "4/73",
+              "36/283",
+              "337/566",
+              "256/283"
+            ],
+            "knot_count": 4,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "3/4",
+            "mass": "7/8",
+            "mass_split_interval": [
+              "3/4",
+              "1"
+            ],
+            "population_interval": [
+              "1457/71680",
+              "1880/20659"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "27/1024",
+              "1",
+              "3/4"
+            ],
+            "maximum_witness": [
+              "4/73",
+              "36/283",
+              "957/1132",
+              "256/283"
+            ],
+            "knot_count": 4,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1",
+            "mass": "1",
+            "mass_split_interval": [
+              "1",
+              "1"
+            ],
+            "population_interval": [
+              "443/17920",
+              "443/17920"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "9/256",
+              "1",
+              "1"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "9/256",
+              "1",
+              "1"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": true
+          }
+        ],
+        "q": [
+          "1/70",
+          "9/256"
+        ],
+        "rectangle": [
+          [
+            "1/2",
+            "1"
+          ],
+          [
+            "1/2",
+            "1"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "1/4",
+            "4"
+          ],
+          [
+            "1/4",
+            "4"
+          ]
+        ],
+        "original_strip": [
+          "9/10",
+          "1"
+        ],
+        "report_mass_interval": [
+          "1/2",
+          "1"
+        ]
+      },
+      {
+        "pair": [
+          0,
+          15
+        ],
+        "w": "3/4",
+        "cases": [
+          {
+            "fraction": "0",
+            "mass": "1/2",
+            "mass_split_interval": [
+              "1/2",
+              "1/2"
+            ],
+            "population_interval": [
+              "699/71680",
+              "1506/20659"
+            ],
+            "minimum_witness": [
+              "1/140",
+              "9/512",
+              "1/2",
+              "1/2"
+            ],
+            "maximum_witness": [
+              "4/73",
+              "36/283",
+              "1/2",
+              "1/2"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/4",
+            "mass": "5/8",
+            "mass_split_interval": [
+              "1/2",
+              "2/3"
+            ],
+            "population_interval": [
+              "827/71680",
+              "1506/20659"
+            ],
+            "minimum_witness": [
+              "1/105",
+              "9/512",
+              "2/3",
+              "1/2"
+            ],
+            "maximum_witness": [
+              "4/73",
+              "36/283",
+              "301/566",
+              "256/283"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/2",
+            "mass": "3/4",
+            "mass_split_interval": [
+              "2/3",
+              "5/6"
+            ],
+            "population_interval": [
+              "191/14336",
+              "1506/20659"
+            ],
+            "minimum_witness": [
+              "1/84",
+              "9/512",
+              "5/6",
+              "1/2"
+            ],
+            "maximum_witness": [
+              "4/73",
+              "36/283",
+              "593/849",
+              "256/283"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "3/4",
+            "mass": "7/8",
+            "mass_split_interval": [
+              "5/6",
+              "1"
+            ],
+            "population_interval": [
+              "1083/71680",
+              "1506/20659"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "9/512",
+              "1",
+              "1/2"
+            ],
+            "maximum_witness": [
+              "4/73",
+              "36/283",
+              "1469/1698",
+              "256/283"
+            ],
+            "knot_count": 4,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1",
+            "mass": "1",
+            "mass_split_interval": [
+              "1",
+              "1"
+            ],
+            "population_interval": [
+              "699/35840",
+              "699/35840"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "9/256",
+              "1",
+              "1"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "9/256",
+              "1",
+              "1"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": true
+          }
+        ],
+        "q": [
+          "1/70",
+          "9/256"
+        ],
+        "rectangle": [
+          [
+            "1/2",
+            "1"
+          ],
+          [
+            "1/2",
+            "1"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "1/4",
+            "4"
+          ],
+          [
+            "1/4",
+            "4"
+          ]
+        ],
+        "original_strip": [
+          "9/10",
+          "1"
+        ],
+        "report_mass_interval": [
+          "1/2",
+          "1"
+        ]
+      },
+      {
+        "pair": [
+          1,
+          16
+        ],
+        "w": "1/4",
+        "cases": [
+          {
+            "fraction": "0",
+            "mass": "39059/286720",
+            "mass_split_interval": [
+              "73/560",
+              "73/560"
+            ],
+            "population_interval": [
+              "1073/35840",
+              "632/1955"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "9/256",
+              "73/560",
+              "283/2048"
+            ],
+            "maximum_witness": [
+              "16/85",
+              "144/391",
+              "73/560",
+              "283/2048"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/4",
+            "mass": "117177/573440",
+            "mass_split_interval": [
+              "73/560",
+              "219/560"
+            ],
+            "population_interval": [
+              "1073/35840",
+              "632/1955"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "9/256",
+              "73/560",
+              "98489/430080"
+            ],
+            "maximum_witness": [
+              "16/85",
+              "144/391",
+              "73/560",
+              "98489/430080"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/2",
+            "mass": "39059/143360",
+            "mass_split_interval": [
+              "73/560",
+              "219/560"
+            ],
+            "population_interval": [
+              "1073/35840",
+              "632/1955"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "9/256",
+              "73/280",
+              "283/1024"
+            ],
+            "maximum_witness": [
+              "16/85",
+              "144/391",
+              "73/560",
+              "34387/107520"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": true
+          },
+          {
+            "fraction": "3/4",
+            "mass": "39059/114688",
+            "mass_split_interval": [
+              "73/560",
+              "219/560"
+            ],
+            "population_interval": [
+              "1470423/40570880",
+              "632/1955"
+            ],
+            "minimum_witness": [
+              "3/140",
+              "417693/10142720",
+              "219/560",
+              "139231/430080"
+            ],
+            "maximum_witness": [
+              "16/85",
+              "144/391",
+              "73/560",
+              "58869/143360"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1",
+            "mass": "117177/286720",
+            "mass_split_interval": [
+              "219/560",
+              "219/560"
+            ],
+            "population_interval": [
+              "3219/71680",
+              "632/1955"
+            ],
+            "minimum_witness": [
+              "3/140",
+              "27/512",
+              "219/560",
+              "849/2048"
+            ],
+            "maximum_witness": [
+              "16/85",
+              "144/391",
+              "219/560",
+              "849/2048"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": false
+          }
+        ],
+        "q": [
+          "4/73",
+          "36/283"
+        ],
+        "rectangle": [
+          [
+            "73/560",
+            "219/560"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "1/4",
+            "4"
+          ],
+          [
+            "1/4",
+            "4"
+          ]
+        ],
+        "original_strip": [
+          "351531/1433600",
+          "429649/1433600"
+        ],
+        "report_mass_interval": [
+          "39059/286720",
+          "117177/286720"
+        ]
+      },
+      {
+        "pair": [
+          1,
+          16
+        ],
+        "w": "1/2",
+        "cases": [
+          {
+            "fraction": "0",
+            "mass": "19249/143360",
+            "mass_split_interval": [
+              "73/560",
+              "73/560"
+            ],
+            "population_interval": [
+              "443/17920",
+              "32/115"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "9/256",
+              "73/560",
+              "283/2048"
+            ],
+            "maximum_witness": [
+              "16/85",
+              "144/391",
+              "73/560",
+              "283/2048"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/4",
+            "mass": "57747/286720",
+            "mass_split_interval": [
+              "73/560",
+              "37937/143360"
+            ],
+            "population_interval": [
+              "443/17920",
+              "32/115"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "9/256",
+              "73/560",
+              "39059/143360"
+            ],
+            "maximum_witness": [
+              "16/85",
+              "144/391",
+              "73/560",
+              "39059/143360"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/2",
+            "mass": "19249/71680",
+            "mass_split_interval": [
+              "73/560",
+              "219/560"
+            ],
+            "population_interval": [
+              "443/17920",
+              "32/115"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "9/256",
+              "73/280",
+              "283/1024"
+            ],
+            "maximum_witness": [
+              "16/85",
+              "144/391",
+              "73/560",
+              "14577/35840"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": true
+          },
+          {
+            "fraction": "3/4",
+            "mass": "19249/57344",
+            "mass_split_interval": [
+              "7363/28672",
+              "219/560"
+            ],
+            "population_interval": [
+              "578973/20285440",
+              "32/115"
+            ],
+            "minimum_witness": [
+              "3/140",
+              "361629/10142720",
+              "219/560",
+              "40181/143360"
+            ],
+            "maximum_witness": [
+              "16/85",
+              "144/391",
+              "7363/28672",
+              "849/2048"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1",
+            "mass": "57747/143360",
+            "mass_split_interval": [
+              "219/560",
+              "219/560"
+            ],
+            "population_interval": [
+              "1329/35840",
+              "32/115"
+            ],
+            "minimum_witness": [
+              "3/140",
+              "27/512",
+              "219/560",
+              "849/2048"
+            ],
+            "maximum_witness": [
+              "16/85",
+              "144/391",
+              "219/560",
+              "849/2048"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": false
+          }
+        ],
+        "q": [
+          "4/73",
+          "36/283"
+        ],
+        "rectangle": [
+          [
+            "73/560",
+            "219/560"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "1/4",
+            "4"
+          ],
+          [
+            "1/4",
+            "4"
+          ]
+        ],
+        "original_strip": [
+          "173241/716800",
+          "211739/716800"
+        ],
+        "report_mass_interval": [
+          "19249/143360",
+          "57747/143360"
+        ]
+      },
+      {
+        "pair": [
+          1,
+          16
+        ],
+        "w": "3/4",
+        "cases": [
+          {
+            "fraction": "0",
+            "mass": "37937/286720",
+            "mass_split_interval": [
+              "73/560",
+              "73/560"
+            ],
+            "population_interval": [
+              "699/35840",
+              "456/1955"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "9/256",
+              "73/560",
+              "283/2048"
+            ],
+            "maximum_witness": [
+              "16/85",
+              "144/391",
+              "73/560",
+              "283/2048"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/4",
+            "mass": "113811/573440",
+            "mass_split_interval": [
+              "73/560",
+              "94001/430080"
+            ],
+            "population_interval": [
+              "699/35840",
+              "456/1955"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "9/256",
+              "74191/430080",
+              "283/1024"
+            ],
+            "maximum_witness": [
+              "16/85",
+              "144/391",
+              "73/560",
+              "57747/143360"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/2",
+            "mass": "37937/143360",
+            "mass_split_interval": [
+              "46159/215040",
+              "65969/215040"
+            ],
+            "population_interval": [
+              "699/35840",
+              "456/1955"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "9/256",
+              "73/280",
+              "283/1024"
+            ],
+            "maximum_witness": [
+              "16/85",
+              "144/391",
+              "46159/215040",
+              "849/2048"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": true
+          },
+          {
+            "fraction": "3/4",
+            "mass": "37937/114688",
+            "mass_split_interval": [
+              "26051/86016",
+              "219/560"
+            ],
+            "population_interval": [
+              "48409/2093056",
+              "456/1955"
+            ],
+            "minimum_witness": [
+              "30013/1569792",
+              "9/256",
+              "30013/86016",
+              "283/1024"
+            ],
+            "maximum_witness": [
+              "16/85",
+              "144/391",
+              "26051/86016",
+              "849/2048"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1",
+            "mass": "113811/286720",
+            "mass_split_interval": [
+              "219/560",
+              "219/560"
+            ],
+            "population_interval": [
+              "2097/71680",
+              "456/1955"
+            ],
+            "minimum_witness": [
+              "3/140",
+              "27/512",
+              "219/560",
+              "849/2048"
+            ],
+            "maximum_witness": [
+              "16/85",
+              "144/391",
+              "219/560",
+              "849/2048"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": false
+          }
+        ],
+        "q": [
+          "4/73",
+          "36/283"
+        ],
+        "rectangle": [
+          [
+            "73/560",
+            "219/560"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "1/4",
+            "4"
+          ],
+          [
+            "1/4",
+            "4"
+          ]
+        ],
+        "original_strip": [
+          "341433/1433600",
+          "417307/1433600"
+        ],
+        "report_mass_interval": [
+          "37937/286720",
+          "113811/286720"
+        ]
+      },
+      {
+        "pair": [
+          1,
+          17
+        ],
+        "w": "1/4",
+        "cases": [
+          {
+            "fraction": "0",
+            "mass": "114029/286720",
+            "mass_split_interval": [
+              "73/560",
+              "73/560"
+            ],
+            "population_interval": [
+              "2393/140840",
+              "2429/72704"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "9/503",
+              "73/560",
+              "997/2048"
+            ],
+            "maximum_witness": [
+              "2/71",
+              "9/256",
+              "73/560",
+              "997/2048"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/4",
+            "mass": "293367297/576880640",
+            "mass_split_interval": [
+              "73/560",
+              "219/560"
+            ],
+            "population_interval": [
+              "2393/140840",
+              "2429/72704"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "9/503",
+              "73/560",
+              "274567169/432660480"
+            ],
+            "maximum_witness": [
+              "2/71",
+              "9/256",
+              "73/560",
+              "274567169/432660480"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/2",
+            "mass": "178654123/288440320",
+            "mass_split_interval": [
+              "73/560",
+              "219/560"
+            ],
+            "population_interval": [
+              "2393/140840",
+              "2429/72704"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "9/503",
+              "73/560",
+              "169254059/216330240"
+            ],
+            "maximum_witness": [
+              "2/71",
+              "9/256",
+              "73/560",
+              "169254059/216330240"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "3/4",
+            "mass": "84249839/115376128",
+            "mass_split_interval": [
+              "73/560",
+              "219/560"
+            ],
+            "population_interval": [
+              "2393/140840",
+              "2429/72704"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "9/503",
+              "73/560",
+              "134149689/144220160"
+            ],
+            "maximum_witness": [
+              "2/71",
+              "9/256",
+              "73/560",
+              "134149689/144220160"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": true
+          },
+          {
+            "fraction": "1",
+            "mass": "947637/1126720",
+            "mass_split_interval": [
+              "219/560",
+              "219/560"
+            ],
+            "population_interval": [
+              "5289/281680",
+              "2923/142852"
+            ],
+            "minimum_witness": [
+              "3/140",
+              "9/503",
+              "219/560",
+              "997/1006"
+            ],
+            "maximum_witness": [
+              "2/71",
+              "9/503",
+              "219/560",
+              "997/1006"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": true
+          }
+        ],
+        "q": [
+          "4/73",
+          "9/997"
+        ],
+        "rectangle": [
+          [
+            "73/560",
+            "219/560"
+          ],
+          [
+            "997/2048",
+            "1"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "2",
+            "4"
+          ],
+          [
+            "1/4",
+            "1/2"
+          ]
+        ],
+        "original_strip": [
+          "1026261/1433600",
+          "1254319/1433600"
+        ],
+        "report_mass_interval": [
+          "114029/286720",
+          "947637/1126720"
+        ]
+      },
+      {
+        "pair": [
+          1,
+          17
+        ],
+        "w": "1/2",
+        "cases": [
+          {
+            "fraction": "0",
+            "mass": "44239/143360",
+            "mass_split_interval": [
+              "73/560",
+              "73/560"
+            ],
+            "population_interval": [
+              "1133/70420",
+              "1151/36352"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "9/503",
+              "73/560",
+              "997/2048"
+            ],
+            "maximum_witness": [
+              "2/71",
+              "9/256",
+              "73/560",
+              "997/2048"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/4",
+            "mass": "116589227/288440320",
+            "mass_split_interval": [
+              "73/560",
+              "46380487/144220160"
+            ],
+            "population_interval": [
+              "1133/70420",
+              "1151/36352"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "9/503",
+              "73/560",
+              "97789099/144220160"
+            ],
+            "maximum_witness": [
+              "2/71",
+              "9/256",
+              "73/560",
+              "97789099/144220160"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/2",
+            "mass": "72084793/144220160",
+            "mass_split_interval": [
+              "73/560",
+              "219/560"
+            ],
+            "population_interval": [
+              "1133/70420",
+              "1151/36352"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "9/503",
+              "73/560",
+              "62684729/72110080"
+            ],
+            "maximum_witness": [
+              "2/71",
+              "9/256",
+              "73/560",
+              "62684729/72110080"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "3/4",
+            "mass": "34349989/57688064",
+            "mass_split_interval": [
+              "5764005/28844032",
+              "219/560"
+            ],
+            "population_interval": [
+              "1133/70420",
+              "1151/36352"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "9/503",
+              "5764005/28844032",
+              "997/1006"
+            ],
+            "maximum_witness": [
+              "2/71",
+              "9/256",
+              "6266493/28844032",
+              "997/1024"
+            ],
+            "knot_count": 4,
+            "inside_original_strip": true
+          },
+          {
+            "fraction": "1",
+            "mass": "389317/563360",
+            "mass_split_interval": [
+              "219/560",
+              "219/560"
+            ],
+            "population_interval": [
+              "2769/140840",
+              "1645/71426"
+            ],
+            "minimum_witness": [
+              "3/140",
+              "9/503",
+              "219/560",
+              "997/1006"
+            ],
+            "maximum_witness": [
+              "2/71",
+              "9/503",
+              "219/560",
+              "997/1006"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": false
+          }
+        ],
+        "q": [
+          "4/73",
+          "9/997"
+        ],
+        "rectangle": [
+          [
+            "73/560",
+            "219/560"
+          ],
+          [
+            "997/2048",
+            "1"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "2",
+            "4"
+          ],
+          [
+            "1/4",
+            "1/2"
+          ]
+        ],
+        "original_strip": [
+          "398151/716800",
+          "486629/716800"
+        ],
+        "report_mass_interval": [
+          "44239/143360",
+          "389317/563360"
+        ]
+      },
+      {
+        "pair": [
+          1,
+          17
+        ],
+        "w": "3/4",
+        "cases": [
+          {
+            "fraction": "0",
+            "mass": "62927/286720",
+            "mass_split_interval": [
+              "73/560",
+              "73/560"
+            ],
+            "population_interval": [
+              "2139/140840",
+              "2175/72704"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "9/503",
+              "73/560",
+              "997/2048"
+            ],
+            "maximum_witness": [
+              "2/71",
+              "9/256",
+              "73/560",
+              "997/2048"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/4",
+            "mass": "172989611/576880640",
+            "mass_split_interval": [
+              "73/560",
+              "102780871/432660480"
+            ],
+            "population_interval": [
+              "2139/140840",
+              "2175/72704"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "9/503",
+              "73/560",
+              "116589227/144220160"
+            ],
+            "maximum_witness": [
+              "2/71",
+              "9/256",
+              "73/560",
+              "116589227/144220160"
+            ],
+            "knot_count": 2,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/2",
+            "mass": "109685049/288440320",
+            "mass_split_interval": [
+              "38220089/216330240",
+              "74580679/216330240"
+            ],
+            "population_interval": [
+              "2139/140840",
+              "2175/72704"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "9/503",
+              "38220089/216330240",
+              "997/1006"
+            ],
+            "maximum_witness": [
+              "2/71",
+              "9/256",
+              "39476309/216330240",
+              "997/1024"
+            ],
+            "knot_count": 4,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "3/4",
+            "mass": "53150117/115376128",
+            "mass_split_interval": [
+              "24564133/86532096",
+              "219/560"
+            ],
+            "population_interval": [
+              "33982885/2105614336",
+              "2175/72704"
+            ],
+            "minimum_witness": [
+              "24564133/1579210752",
+              "9/503",
+              "24564133/86532096",
+              "997/1006"
+            ],
+            "maximum_witness": [
+              "2/71",
+              "9/256",
+              "25066621/86532096",
+              "997/1024"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": true
+          },
+          {
+            "fraction": "1",
+            "mass": "609631/1126720",
+            "mass_split_interval": [
+              "219/560",
+              "219/560"
+            ],
+            "population_interval": [
+              "5787/281680",
+              "3657/142852"
+            ],
+            "minimum_witness": [
+              "3/140",
+              "9/503",
+              "219/560",
+              "997/1006"
+            ],
+            "maximum_witness": [
+              "2/71",
+              "9/503",
+              "219/560",
+              "997/1006"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": false
+          }
+        ],
+        "q": [
+          "4/73",
+          "9/997"
+        ],
+        "rectangle": [
+          [
+            "73/560",
+            "219/560"
+          ],
+          [
+            "997/2048",
+            "1"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "2",
+            "4"
+          ],
+          [
+            "1/4",
+            "1/2"
+          ]
+        ],
+        "original_strip": [
+          "566343/1433600",
+          "692197/1433600"
+        ],
+        "report_mass_interval": [
+          "62927/286720",
+          "609631/1126720"
+        ]
+      },
+      {
+        "pair": [
+          2,
+          16
+        ],
+        "w": "1/4",
+        "cases": [
+          {
+            "fraction": "0",
+            "mass": "65171/286720",
+            "mass_split_interval": [
+              "277/560",
+              "277/560"
+            ],
+            "population_interval": [
+              "961/35840",
+              "30631/109480"
+            ],
+            "minimum_witness": [
+              "1/560",
+              "9/256",
+              "277/560",
+              "283/2048"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "144/391",
+              "277/560",
+              "283/2048"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/4",
+            "mass": "178169/573440",
+            "mass_split_interval": [
+              "277/560",
+              "118739/143360"
+            ],
+            "population_interval": [
+              "961/35840",
+              "30631/109480"
+            ],
+            "minimum_witness": [
+              "1/560",
+              "9/256",
+              "277/560",
+              "107257/430080"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "144/391",
+              "277/560",
+              "107257/430080"
+            ],
+            "knot_count": 2,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/2",
+            "mass": "56499/143360",
+            "mass_split_interval": [
+              "277/560",
+              "1"
+            ],
+            "population_interval": [
+              "268461/9927680",
+              "30631/109480"
+            ],
+            "minimum_witness": [
+              "837/310240",
+              "9/256",
+              "837/1120",
+              "283/1024"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "144/391",
+              "277/560",
+              "38771/107520"
+            ],
+            "knot_count": 4,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "3/4",
+            "mass": "273823/573440",
+            "mass_split_interval": [
+              "95533/143360",
+              "1"
+            ],
+            "population_interval": [
+              "1185113/39710720",
+              "30631/109480"
+            ],
+            "minimum_witness": [
+              "1/277",
+              "1383/35840",
+              "1",
+              "130463/430080"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "144/391",
+              "95533/143360",
+              "849/2048"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": true
+          },
+          {
+            "fraction": "1",
+            "mass": "4595/8192",
+            "mass_split_interval": [
+              "1",
+              "1"
+            ],
+            "population_interval": [
+              "22949/567296",
+              "120055/433228"
+            ],
+            "minimum_witness": [
+              "1/277",
+              "27/512",
+              "1",
+              "849/2048"
+            ],
+            "maximum_witness": [
+              "1/277",
+              "144/391",
+              "1",
+              "849/2048"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": false
+          }
+        ],
+        "q": [
+          "1/277",
+          "36/283"
+        ],
+        "rectangle": [
+          [
+            "277/560",
+            "1"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "1/4",
+            "4"
+          ],
+          [
+            "1/4",
+            "4"
+          ]
+        ],
+        "original_strip": [
+          "586539/1433600",
+          "716881/1433600"
+        ],
+        "report_mass_interval": [
+          "65171/286720",
+          "4595/8192"
+        ]
+      },
+      {
+        "pair": [
+          2,
+          16
+        ],
+        "w": "1/2",
+        "cases": [
+          {
+            "fraction": "0",
+            "mass": "45361/143360",
+            "mass_split_interval": [
+              "277/560",
+              "277/560"
+            ],
+            "population_interval": [
+              "331/17920",
+              "10471/54740"
+            ],
+            "minimum_witness": [
+              "1/560",
+              "9/256",
+              "277/560",
+              "283/2048"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "144/391",
+              "277/560",
+              "283/2048"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/4",
+            "mass": "118739/286720",
+            "mass_split_interval": [
+              "277/560",
+              "98929/143360"
+            ],
+            "population_interval": [
+              "1475199/79421440",
+              "10471/54740"
+            ],
+            "minimum_witness": [
+              "79119/39710720",
+              "9/256",
+              "79119/143360",
+              "283/1024"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "144/391",
+              "277/560",
+              "47827/143360"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/2",
+            "mass": "36689/71680",
+            "mass_split_interval": [
+              "43663/71680",
+              "63473/71680"
+            ],
+            "population_interval": [
+              "93951/4963840",
+              "10471/54740"
+            ],
+            "minimum_witness": [
+              "837/310240",
+              "9/256",
+              "837/1120",
+              "283/1024"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "144/391",
+              "43663/71680",
+              "849/2048"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "3/4",
+            "mass": "174773/286720",
+            "mass_split_interval": [
+              "115343/143360",
+              "1"
+            ],
+            "population_interval": [
+              "1531233/79421440",
+              "10471/54740"
+            ],
+            "minimum_witness": [
+              "135153/39710720",
+              "9/256",
+              "135153/143360",
+              "283/1024"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "144/391",
+              "115343/143360",
+              "849/2048"
+            ],
+            "knot_count": 4,
+            "inside_original_strip": true
+          },
+          {
+            "fraction": "1",
+            "mass": "2897/4096",
+            "mass_split_interval": [
+              "1",
+              "1"
+            ],
+            "population_interval": [
+              "7991/283648",
+              "40279/216614"
+            ],
+            "minimum_witness": [
+              "1/277",
+              "27/512",
+              "1",
+              "849/2048"
+            ],
+            "maximum_witness": [
+              "1/277",
+              "144/391",
+              "1",
+              "849/2048"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": false
+          }
+        ],
+        "q": [
+          "1/277",
+          "36/283"
+        ],
+        "rectangle": [
+          [
+            "277/560",
+            "1"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "1/4",
+            "4"
+          ],
+          [
+            "1/4",
+            "4"
+          ]
+        ],
+        "original_strip": [
+          "408249/716800",
+          "498971/716800"
+        ],
+        "report_mass_interval": [
+          "45361/143360",
+          "2897/4096"
+        ]
+      },
+      {
+        "pair": [
+          2,
+          16
+        ],
+        "w": "3/4",
+        "cases": [
+          {
+            "fraction": "0",
+            "mass": "116273/286720",
+            "mass_split_interval": [
+              "277/560",
+              "277/560"
+            ],
+            "population_interval": [
+              "363/35840",
+              "11253/109480"
+            ],
+            "minimum_witness": [
+              "1/560",
+              "9/256",
+              "277/560",
+              "283/2048"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "144/391",
+              "277/560",
+              "283/2048"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/4",
+            "mass": "296787/573440",
+            "mass_split_interval": [
+              "79119/143360",
+              "276977/430080"
+            ],
+            "population_interval": [
+              "1653247/158842880",
+              "11253/109480"
+            ],
+            "minimum_witness": [
+              "257167/119132160",
+              "9/256",
+              "257167/430080",
+              "283/1024"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "144/391",
+              "79119/143360",
+              "849/2048"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/2",
+            "mass": "90257/143360",
+            "mass_split_interval": [
+              "150799/215040",
+              "170609/215040"
+            ],
+            "population_interval": [
+              "107343/9927680",
+              "11253/109480"
+            ],
+            "minimum_witness": [
+              "837/310240",
+              "9/256",
+              "837/1120",
+              "283/1024"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "144/391",
+              "150799/215040",
+              "849/2048"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "3/4",
+            "mass": "425269/573440",
+            "mass_split_interval": [
+              "365839/430080",
+              "135153/143360"
+            ],
+            "population_interval": [
+              "1781729/158842880",
+              "11253/109480"
+            ],
+            "minimum_witness": [
+              "385649/119132160",
+              "9/256",
+              "385649/430080",
+              "283/1024"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "144/391",
+              "365839/430080",
+              "849/2048"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": true
+          },
+          {
+            "fraction": "1",
+            "mass": "6993/8192",
+            "mass_split_interval": [
+              "1",
+              "1"
+            ],
+            "population_interval": [
+              "9015/567296",
+              "41061/433228"
+            ],
+            "minimum_witness": [
+              "1/277",
+              "27/512",
+              "1",
+              "849/2048"
+            ],
+            "maximum_witness": [
+              "1/277",
+              "144/391",
+              "1",
+              "849/2048"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": true
+          }
+        ],
+        "q": [
+          "1/277",
+          "36/283"
+        ],
+        "rectangle": [
+          [
+            "277/560",
+            "1"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "1/4",
+            "4"
+          ],
+          [
+            "1/4",
+            "4"
+          ]
+        ],
+        "original_strip": [
+          "1046457/1433600",
+          "1279003/1433600"
+        ],
+        "report_mass_interval": [
+          "116273/286720",
+          "6993/8192"
+        ]
+      },
+      {
+        "pair": [
+          2,
+          17
+        ],
+        "w": "1/4",
+        "cases": [
+          {
+            "fraction": "0",
+            "mass": "140141/286720",
+            "mass_split_interval": [
+              "277/560",
+              "277/560"
+            ],
+            "population_interval": [
+              "1073/286720",
+              "1073/35840"
+            ],
+            "minimum_witness": [
+              "1/560",
+              "9/2048",
+              "277/560",
+              "997/2048"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "9/256",
+              "277/560",
+              "997/2048"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/4",
+            "mass": "707143/1146880",
+            "mass_split_interval": [
+              "277/560",
+              "1"
+            ],
+            "population_interval": [
+              "1333974379/316732702720",
+              "1073/35840"
+            ],
+            "minimum_witness": [
+              "1/277",
+              "1261269/285859840",
+              "1",
+              "140141/286720"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "9/256",
+              "277/560",
+              "565319/860160"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/2",
+            "mass": "426861/573440",
+            "mass_split_interval": [
+              "277/560",
+              "1"
+            ],
+            "population_interval": [
+              "849697913/158366351360",
+              "1073/35840"
+            ],
+            "minimum_witness": [
+              "1/277",
+              "850503/142929920",
+              "1",
+              "283501/430080"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "9/256",
+              "277/560",
+              "355949/430080"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "3/4",
+            "mass": "1000301/1146880",
+            "mass_split_interval": [
+              "277/560",
+              "1"
+            ],
+            "population_interval": [
+              "2064817273/316732702720",
+              "1073/35840"
+            ],
+            "minimum_witness": [
+              "1/277",
+              "2140743/285859840",
+              "1",
+              "713581/860160"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "9/256",
+              "162821/286720",
+              "997/1024"
+            ],
+            "knot_count": 4,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1",
+            "mass": "1",
+            "mass_split_interval": [
+              "1",
+              "1"
+            ],
+            "population_interval": [
+              "2119/276169",
+              "2119/276169"
+            ],
+            "minimum_witness": [
+              "1/277",
+              "9/997",
+              "1",
+              "1"
+            ],
+            "maximum_witness": [
+              "1/277",
+              "9/997",
+              "1",
+              "1"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": true
+          }
+        ],
+        "q": [
+          "1/277",
+          "9/997"
+        ],
+        "rectangle": [
+          [
+            "277/560",
+            "1"
+          ],
+          [
+            "997/2048",
+            "1"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "1/4",
+            "4"
+          ],
+          [
+            "1/4",
+            "4"
+          ]
+        ],
+        "original_strip": [
+          "1261269/1433600",
+          "1"
+        ],
+        "report_mass_interval": [
+          "140141/286720",
+          "1"
+        ]
+      },
+      {
+        "pair": [
+          2,
+          17
+        ],
+        "w": "1/2",
+        "cases": [
+          {
+            "fraction": "0",
+            "mass": "70351/143360",
+            "mass_split_interval": [
+              "277/560",
+              "277/560"
+            ],
+            "population_interval": [
+              "443/143360",
+              "443/17920"
+            ],
+            "minimum_witness": [
+              "1/560",
+              "9/2048",
+              "277/560",
+              "997/2048"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "9/256",
+              "277/560",
+              "997/2048"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/4",
+            "mass": "354413/573440",
+            "mass_split_interval": [
+              "277/560",
+              "214833/286720"
+            ],
+            "population_interval": [
+              "563853/158842880",
+              "443/17920"
+            ],
+            "minimum_witness": [
+              "214833/79421440",
+              "9/2048",
+              "214833/286720",
+              "997/2048"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "9/256",
+              "277/560",
+              "212589/286720"
+            ],
+            "knot_count": 2,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/2",
+            "mass": "213711/286720",
+            "mass_split_interval": [
+              "277/560",
+              "1"
+            ],
+            "population_interval": [
+              "318314963/79183175680",
+              "443/17920"
+            ],
+            "minimum_witness": [
+              "1/277",
+              "633159/142929920",
+              "1",
+              "70351/143360"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "9/256",
+              "74131/143360",
+              "997/1024"
+            ],
+            "knot_count": 4,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "3/4",
+            "mass": "500431/573440",
+            "mass_split_interval": [
+              "213711/286720",
+              "1"
+            ],
+            "population_interval": [
+              "818641363/158366351360",
+              "443/17920"
+            ],
+            "minimum_witness": [
+              "1/277",
+              "1923399/285859840",
+              "1",
+              "213711/286720"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "9/256",
+              "221271/286720",
+              "997/1024"
+            ],
+            "knot_count": 4,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1",
+            "mass": "1",
+            "mass_split_interval": [
+              "1",
+              "1"
+            ],
+            "population_interval": [
+              "1745/276169",
+              "1745/276169"
+            ],
+            "minimum_witness": [
+              "1/277",
+              "9/997",
+              "1",
+              "1"
+            ],
+            "maximum_witness": [
+              "1/277",
+              "9/997",
+              "1",
+              "1"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": true
+          }
+        ],
+        "q": [
+          "1/277",
+          "9/997"
+        ],
+        "rectangle": [
+          [
+            "277/560",
+            "1"
+          ],
+          [
+            "997/2048",
+            "1"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "1/4",
+            "4"
+          ],
+          [
+            "1/4",
+            "4"
+          ]
+        ],
+        "original_strip": [
+          "633159/716800",
+          "1"
+        ],
+        "report_mass_interval": [
+          "70351/143360",
+          "1"
+        ]
+      },
+      {
+        "pair": [
+          2,
+          17
+        ],
+        "w": "3/4",
+        "cases": [
+          {
+            "fraction": "0",
+            "mass": "141263/286720",
+            "mass_split_interval": [
+              "277/560",
+              "277/560"
+            ],
+            "population_interval": [
+              "699/286720",
+              "699/35840"
+            ],
+            "minimum_witness": [
+              "1/560",
+              "9/2048",
+              "277/560",
+              "997/2048"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "9/256",
+              "277/560",
+              "997/2048"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/4",
+            "mass": "710509/1146880",
+            "mass_split_interval": [
+              "277/560",
+              "570929/860160"
+            ],
+            "population_interval": [
+              "919949/317685760",
+              "699/35840"
+            ],
+            "minimum_witness": [
+              "570929/238264320",
+              "9/2048",
+              "570929/860160",
+              "997/2048"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "9/256",
+              "143783/286720",
+              "997/1024"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/2",
+            "mass": "427983/573440",
+            "mass_split_interval": [
+              "284623/430080",
+              "358193/430080"
+            ],
+            "population_interval": [
+              "532703/158842880",
+              "699/35840"
+            ],
+            "minimum_witness": [
+              "358193/119132160",
+              "9/2048",
+              "358193/430080",
+              "997/2048"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "9/256",
+              "288403/430080",
+              "997/1024"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "3/4",
+            "mass": "1001423/1146880",
+            "mass_split_interval": [
+              "714703/860160",
+              "1"
+            ],
+            "population_interval": [
+              "1209748179/316732702720",
+              "699/35840"
+            ],
+            "minimum_witness": [
+              "1/277",
+              "1271367/285859840",
+              "1",
+              "141263/286720"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "9/256",
+              "722263/860160",
+              "997/1024"
+            ],
+            "knot_count": 4,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1",
+            "mass": "1",
+            "mass_split_interval": [
+              "1",
+              "1"
+            ],
+            "population_interval": [
+              "1371/276169",
+              "1371/276169"
+            ],
+            "minimum_witness": [
+              "1/277",
+              "9/997",
+              "1",
+              "1"
+            ],
+            "maximum_witness": [
+              "1/277",
+              "9/997",
+              "1",
+              "1"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": true
+          }
+        ],
+        "q": [
+          "1/277",
+          "9/997"
+        ],
+        "rectangle": [
+          [
+            "277/560",
+            "1"
+          ],
+          [
+            "997/2048",
+            "1"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "1/4",
+            "4"
+          ],
+          [
+            "1/4",
+            "4"
+          ]
+        ],
+        "original_strip": [
+          "1271367/1433600",
+          "1"
+        ],
+        "report_mass_interval": [
+          "141263/286720",
+          "1"
+        ]
+      },
+      {
+        "pair": [
+          0,
+          16
+        ],
+        "w": "1/4",
+        "cases": [
+          {
+            "fraction": "0",
+            "mass": "1873/8192",
+            "mass_split_interval": [
+              "1/2",
+              "1/2"
+            ],
+            "population_interval": [
+              "1009/35840",
+              "8275/28543"
+            ],
+            "minimum_witness": [
+              "1/140",
+              "9/256",
+              "1/2",
+              "283/2048"
+            ],
+            "maximum_witness": [
+              "4/73",
+              "144/391",
+              "1/2",
+              "283/2048"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/4",
+            "mass": "5107/16384",
+            "mass_split_interval": [
+              "1/2",
+              "3409/4096"
+            ],
+            "population_interval": [
+              "1009/35840",
+              "8275/28543"
+            ],
+            "minimum_witness": [
+              "1/140",
+              "9/256",
+              "1/2",
+              "3059/12288"
+            ],
+            "maximum_witness": [
+              "4/73",
+              "144/391",
+              "1/2",
+              "3059/12288"
+            ],
+            "knot_count": 2,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/2",
+            "mass": "1617/4096",
+            "mass_split_interval": [
+              "1/2",
+              "1"
+            ],
+            "population_interval": [
+              "1041/35840",
+              "8275/28543"
+            ],
+            "minimum_witness": [
+              "3/280",
+              "9/256",
+              "3/4",
+              "283/1024"
+            ],
+            "maximum_witness": [
+              "4/73",
+              "144/391",
+              "1/2",
+              "1105/3072"
+            ],
+            "knot_count": 4,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "3/4",
+            "mass": "7829/16384",
+            "mass_split_interval": [
+              "2735/4096",
+              "1"
+            ],
+            "population_interval": [
+              "1320791/40570880",
+              "8275/28543"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "11199/289792",
+              "1",
+              "3733/12288"
+            ],
+            "maximum_witness": [
+              "4/73",
+              "144/391",
+              "2735/4096",
+              "849/2048"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": true
+          },
+          {
+            "fraction": "1",
+            "mass": "4595/8192",
+            "mass_split_interval": [
+              "1",
+              "1"
+            ],
+            "population_interval": [
+              "3091/71680",
+              "30631/109480"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "27/512",
+              "1",
+              "849/2048"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "144/391",
+              "1",
+              "849/2048"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": false
+          }
+        ],
+        "q": [
+          "1/70",
+          "36/283"
+        ],
+        "rectangle": [
+          [
+            "1/2",
+            "1"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "1/4",
+            "4"
+          ],
+          [
+            "1/4",
+            "4"
+          ]
+        ],
+        "original_strip": [
+          "16857/40960",
+          "20603/40960"
+        ],
+        "report_mass_interval": [
+          "1873/8192",
+          "4595/8192"
+        ]
+      },
+      {
+        "pair": [
+          0,
+          16
+        ],
+        "w": "1/2",
+        "cases": [
+          {
+            "fraction": "0",
+            "mass": "1307/4096",
+            "mass_split_interval": [
+              "1/2",
+              "1/2"
+            ],
+            "population_interval": [
+              "379/17920",
+              "6038/28543"
+            ],
+            "minimum_witness": [
+              "1/140",
+              "9/256",
+              "1/2",
+              "283/2048"
+            ],
+            "maximum_witness": [
+              "4/73",
+              "144/391",
+              "1/2",
+              "283/2048"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/4",
+            "mass": "3409/8192",
+            "mass_split_interval": [
+              "1/2",
+              "2843/4096"
+            ],
+            "population_interval": [
+              "12357/573440",
+              "6038/28543"
+            ],
+            "minimum_witness": [
+              "2277/286720",
+              "9/256",
+              "2277/4096",
+              "283/1024"
+            ],
+            "maximum_witness": [
+              "4/73",
+              "144/391",
+              "1/2",
+              "1361/4096"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/2",
+            "mass": "1051/2048",
+            "mass_split_interval": [
+              "1253/2048",
+              "1819/2048"
+            ],
+            "population_interval": [
+              "411/17920",
+              "6038/28543"
+            ],
+            "minimum_witness": [
+              "3/280",
+              "9/256",
+              "3/4",
+              "283/1024"
+            ],
+            "maximum_witness": [
+              "4/73",
+              "144/391",
+              "1253/2048",
+              "849/2048"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "3/4",
+            "mass": "4999/8192",
+            "mass_split_interval": [
+              "3301/4096",
+              "1"
+            ],
+            "population_interval": [
+              "13947/573440",
+              "6038/28543"
+            ],
+            "minimum_witness": [
+              "3867/286720",
+              "9/256",
+              "3867/4096",
+              "283/1024"
+            ],
+            "maximum_witness": [
+              "4/73",
+              "144/391",
+              "3301/4096",
+              "849/2048"
+            ],
+            "knot_count": 4,
+            "inside_original_strip": true
+          },
+          {
+            "fraction": "1",
+            "mass": "2897/4096",
+            "mass_split_interval": [
+              "1",
+              "1"
+            ],
+            "population_interval": [
+              "1201/35840",
+              "10471/54740"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "27/512",
+              "1",
+              "849/2048"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "144/391",
+              "1",
+              "849/2048"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": false
+          }
+        ],
+        "q": [
+          "1/70",
+          "36/283"
+        ],
+        "rectangle": [
+          [
+            "1/2",
+            "1"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "1/4",
+            "4"
+          ],
+          [
+            "1/4",
+            "4"
+          ]
+        ],
+        "original_strip": [
+          "11763/20480",
+          "14377/20480"
+        ],
+        "report_mass_interval": [
+          "1307/4096",
+          "2897/4096"
+        ]
+      },
+      {
+        "pair": [
+          0,
+          16
+        ],
+        "w": "3/4",
+        "cases": [
+          {
+            "fraction": "0",
+            "mass": "3355/8192",
+            "mass_split_interval": [
+              "1/2",
+              "1/2"
+            ],
+            "population_interval": [
+              "507/35840",
+              "3801/28543"
+            ],
+            "minimum_witness": [
+              "1/140",
+              "9/256",
+              "1/2",
+              "283/2048"
+            ],
+            "maximum_witness": [
+              "4/73",
+              "144/391",
+              "1/2",
+              "283/2048"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/4",
+            "mass": "8529/16384",
+            "mass_split_interval": [
+              "2277/4096",
+              "7963/12288"
+            ],
+            "population_interval": [
+              "17477/1146880",
+              "3801/28543"
+            ],
+            "minimum_witness": [
+              "7397/860160",
+              "9/256",
+              "7397/12288",
+              "283/1024"
+            ],
+            "maximum_witness": [
+              "4/73",
+              "144/391",
+              "2277/4096",
+              "849/2048"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "1/2",
+            "mass": "2587/4096",
+            "mass_split_interval": [
+              "4325/6144",
+              "4891/6144"
+            ],
+            "population_interval": [
+              "603/35840",
+              "3801/28543"
+            ],
+            "minimum_witness": [
+              "3/280",
+              "9/256",
+              "3/4",
+              "283/1024"
+            ],
+            "maximum_witness": [
+              "4/73",
+              "144/391",
+              "4325/6144",
+              "849/2048"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": false
+          },
+          {
+            "fraction": "3/4",
+            "mass": "12167/16384",
+            "mass_split_interval": [
+              "10469/12288",
+              "3867/4096"
+            ],
+            "population_interval": [
+              "4223/229376",
+              "3801/28543"
+            ],
+            "minimum_witness": [
+              "2207/172032",
+              "9/256",
+              "11035/12288",
+              "283/1024"
+            ],
+            "maximum_witness": [
+              "4/73",
+              "144/391",
+              "10469/12288",
+              "849/2048"
+            ],
+            "knot_count": 3,
+            "inside_original_strip": true
+          },
+          {
+            "fraction": "1",
+            "mass": "6993/8192",
+            "mass_split_interval": [
+              "1",
+              "1"
+            ],
+            "population_interval": [
+              "1713/71680",
+              "11253/109480"
+            ],
+            "minimum_witness": [
+              "1/70",
+              "27/512",
+              "1",
+              "849/2048"
+            ],
+            "maximum_witness": [
+              "1/70",
+              "144/391",
+              "1",
+              "849/2048"
+            ],
+            "knot_count": 1,
+            "inside_original_strip": true
+          }
+        ],
+        "q": [
+          "1/70",
+          "36/283"
+        ],
+        "rectangle": [
+          [
+            "1/2",
+            "1"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "external_ratios": [
+          [
+            "1/4",
+            "4"
+          ],
+          [
+            "1/4",
+            "4"
+          ]
+        ],
+        "original_strip": [
+          "6039/8192",
+          "7381/8192"
+        ],
+        "report_mass_interval": [
+          "3355/8192",
+          "6993/8192"
+        ]
+      }
+    ],
+    "scm_weight_cases": [
+      {
+        "max": 4,
+        "i": 0,
+        "p": "1/4",
+        "w": [
+          1053,
+          5670,
+          32967
+        ],
+        "total": 39690,
+        "audit": 15471
+      },
+      {
+        "max": 4,
+        "i": 0,
+        "p": "1/2",
+        "w": [
+          5,
+          22,
+          127
+        ],
+        "total": 154,
+        "audit": 87
+      },
+      {
+        "max": 4,
+        "i": 0,
+        "p": "3/4",
+        "w": [
+          189,
+          1350,
+          5895
+        ],
+        "total": 7434,
+        "audit": 5103
+      },
+      {
+        "max": 4,
+        "i": 1,
+        "p": "1/4",
+        "w": [
+          32967,
+          5670,
+          1053
+        ],
+        "total": 39690,
+        "audit": 24219
+      },
+      {
+        "max": 4,
+        "i": 1,
+        "p": "1/2",
+        "w": [
+          127,
+          22,
+          5
+        ],
+        "total": 154,
+        "audit": 67
+      },
+      {
+        "max": 4,
+        "i": 1,
+        "p": "3/4",
+        "w": [
+          5895,
+          1350,
+          189
+        ],
+        "total": 7434,
+        "audit": 2331
+      },
+      {
+        "max": 6,
+        "i": 0,
+        "p": "1/4",
+        "w": [
+          1161,
+          5724,
+          34569
+        ],
+        "total": 41454,
+        "audit": 3303
+      },
+      {
+        "max": 6,
+        "i": 0,
+        "p": "1/2",
+        "w": [
+          9,
+          28,
+          201
+        ],
+        "total": 238,
+        "audit": 71
+      },
+      {
+        "max": 6,
+        "i": 0,
+        "p": "3/4",
+        "w": [
+          1161,
+          5724,
+          34569
+        ],
+        "total": 41454,
+        "audit": 24327
+      },
+      {
+        "max": 6,
+        "i": 1,
+        "p": "1/4",
+        "w": [
+          34569,
+          5724,
+          1161
+        ],
+        "total": 41454,
+        "audit": 24327
+      },
+      {
+        "max": 6,
+        "i": 1,
+        "p": "1/2",
+        "w": [
+          201,
+          28,
+          9
+        ],
+        "total": 238,
+        "audit": 71
+      },
+      {
+        "max": 6,
+        "i": 1,
+        "p": "3/4",
+        "w": [
+          34569,
+          5724,
+          1161
+        ],
+        "total": 41454,
+        "audit": 3303
+      }
+    ],
+    "fiscal_sum": {
+      "area": 24200,
+      "pop": 31310,
+      "r": [
+        660,
+        13157,
+        16805,
+        30621
+      ]
+    },
+    "fiscal_ban_du_share": 14.209202834655954,
+    "dpo_headline_year": 2567,
+    "dpo_scan_year": 2566,
+    "dpo_excluded_rows": 8,
+    "dpo_prior_rows": 33,
+    "dpo_payment": null
+  },
+  "navigation": {
+    "packets": 1329,
+    "json_records": 1331,
+    "blob_paths": 3996,
+    "source_run": 53124042618,
+    "final_run": 53124095684,
+    "final_ci_passed": true,
+    "actual_ci_tests": 3974,
+    "source_job": 164505573679,
+    "final_job": 164505737909
+  },
+  "scm": {
+    "actual_host": {
+      "focused": 2464,
+      "accepted": 64,
+      "held": 2400,
+      "source_margins": 96,
+      "actual_sensing": false,
+      "actual_communication": false,
+      "entity_identified": false,
+      "measured_false_positive_rate": null,
+      "fixed_mass_cases": 90,
+      "inside_original_strip": 21
+    },
+    "source_run": 53123911688,
+    "source_job": 164505168261,
+    "raw": {
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "60ea9f027cd4efa9b167e46b68520a7ffd75b7aa",
+      "path": "benchmarks/results/scm-gate002-r225-next-scope-ancestry.json",
+      "blob": "70e68ae63131db185ea47675ac90c73e16af5c5f"
+    },
+    "theory": {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "00ffba2caacd7f91a0c14fb8821092333d8ec7d9",
+      "path": "research/integration/scm/2027-01-01-r225-weight-sensitivity.json",
+      "blob": "4fff5d0aa2f3fbe0976d7f508360dab27354341a"
+    },
+    "scope": "ordinary synthetic controls, no field, device, persons, spiritual signal or causal efficacy"
+  },
+  "model": {
+    "observed": {
+      "models": 364,
+      "full": 364,
+      "abbreviated": 0,
+      "code": 16,
+      "code_license_unknown": 2
+    },
+    "watch": {
+      "round": 225,
+      "catalogs": [
+        {
+          "url": "https://huggingface.co/Qwen/models",
+          "response_obtained": true
+        },
+        {
+          "url": "https://huggingface.co/deepseek-ai/models",
+          "response_obtained": true
+        },
+        {
+          "url": "https://huggingface.co/nvidia/models",
+          "response_obtained": true
+        },
+        {
+          "url": "https://huggingface.co/Wan-AI/models",
+          "response_obtained": true
+        },
+        {
+          "url": "https://huggingface.co/Alibaba-NLP/models",
+          "response_obtained": true
+        }
+      ],
+      "metadata": [
+        {
+          "requested": "Qwen/Qwen4-35B-A3B",
+          "id": "Qwen/Qwen4-35B-A3B",
+          "sha": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+          "license": "apache-2.0",
+          "tag": "apache-2.0",
+          "match": true,
+          "prior": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+          "prior_license": "apache-2.0",
+          "error": false
+        },
+        {
+          "requested": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sha": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+          "tag": "mit",
+          "match": true,
+          "prior": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+          "prior_license": "mit",
+          "error": false
+        },
+        {
+          "requested": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+          "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+          "sha": "ce8aed8438f7c3a6987c39e6fe1f75744dbc2d36",
+          "license": "other",
+          "name": "openmdw-1.1",
+          "tag": "other",
+          "match": true,
+          "prior": "ce8aed8438f7c3a6987c39e6fe1f75744dbc2d36",
+          "prior_license": "openmdw-1.1",
+          "error": false
+        },
+        {
+          "requested": "Wan-AI/Wan2.2-TI2V-5B",
+          "id": "Wan-AI/Wan2.2-TI2V-5B",
+          "sha": "921dbaf3f1674a56f47e83fb80a34bac8a8f203e",
+          "license": "apache-2.0",
+          "tag": "apache-2.0",
+          "match": true,
+          "prior": "921dbaf3f1674a56f47e83fb80a34bac8a8f203e",
+          "prior_license": "apache-2.0",
+          "error": false
+        },
+        {
+          "requested": "Alibaba-NLP/core-emb-2b",
+          "match": false,
+          "error": true
+        }
+      ],
+      "registry_blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
+      "model_refs": 364,
+      "scope": "reference metadata only; no weights, inference, deployment or rights enlargement; uncertain changes held"
+    },
+    "actual_native_devices": 0,
+    "authorization": false
+  },
+  "dataset": {
+    "records": 74,
+    "unique": 74,
+    "release_blobs_exact": true,
+    "releases": 25,
+    "raw_publication": false,
+    "complete_account_export": false,
+    "screened": 74
+  },
+  "owner_site_designation": {
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "site_name_th": "สวนสาระธรรมวาสนาบารมี",
+    "scope": "owner-designated first terrestrial site, public POI only",
+    "land_rights": null,
+    "build_permission": null,
+    "peace_efficacy": null
+  },
+  "review": [
+    {
+      "id": "CORE:AI-Social-Universe",
+      "sha": "85b79d2cbc378636ba21067f0ee824d130f77257",
+      "unmerged": true
+    },
+    {
+      "id": "CORE:Ketskaew-Chulamani-Research",
+      "sha": "bd6c52ebd003d977aa6516bd8857f558633d23c6",
+      "unmerged": true
+    },
+    {
+      "id": "CORE:Quantum-Gravity-Research",
+      "sha": "204fae9345bd9ed872dc84f768b6cab8b7c8b3c8",
+      "unmerged": true
+    },
+    {
+      "id": "CORE:Contactless-Propulsion-Research",
+      "sha": "9195b71b1449d6ac5d8116e3c65e871019fd03c2",
+      "unmerged": true
+    }
+  ],
+  "publication": {
+    "policy": {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "05f1e7542386bc2f7ced0011eb837b0d730a1d28",
+      "path": "research/integration/GITHUB_FIRST_RESEARCH_PUBLICATION_2027-01-01.md",
+      "blob": "2ad8707a0b72a89c874f67e221a03200bb3ae9ad"
+    },
+    "examples": [
+      {
+        "lane": "SCM",
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "commit": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+        "path": "research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md",
+        "blob": "7679c183f1d0e0b64f5328287359b9cc7fa08f36",
+        "link": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/fc8ffa34342879c87d2c394c9f5028f03919e7d6/research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md"
+      },
+      {
+        "lane": "AWG",
+        "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+        "commit": "3013cc971eceff6867ee3bdeda3b4fb24ff475d7",
+        "path": "docs/aw_g03ji_rao_rice_matched_water_productivity.json",
+        "blob": "93a0c6acb7f83ccc0b511e874e545a7c33123354",
+        "link": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/3013cc971eceff6867ee3bdeda3b4fb24ff475d7/docs/aw_g03ji_rao_rice_matched_water_productivity.json"
+      },
+      {
+        "lane": "AIR",
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "commit": "8bf2436fc2dc8c46746881b7e06311bf7b01eaed",
+        "path": "research/external-sources/2027-01-01-air-nitrogen.md",
+        "blob": "76ccc2575543434ae403a852f8566b3c5844d020",
+        "link": "https://github.com/KitvisetLabs/Pangola-Grass/blob/8bf2436fc2dc8c46746881b7e06311bf7b01eaed/research/external-sources/2027-01-01-air-nitrogen.md"
+      },
+      {
+        "lane": "FUEL",
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "commit": "c4ca0cda06a864b04d0c8051fb326be182942fb8",
+        "path": "research/external-sources/2027-01-01-biomass-fuels.md",
+        "blob": "50d3cef4ba9add5ecd6a5ab9ddb85bdbb4b1f469",
+        "link": "https://github.com/KitvisetLabs/Pangola-Grass/blob/c4ca0cda06a864b04d0c8051fb326be182942fb8/research/external-sources/2027-01-01-biomass-fuels.md"
+      },
+      {
+        "lane": "FOOD",
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "commit": "7490935b601781965bc1e6713c07c1cdabd76237",
+        "path": "research/operations/PG_R204_FOOD_KEBS_PRODUCT_SITE_GATE_2027-01-01.md",
+        "blob": "107f9616d6b04d2290902c92615315ce26e8aabc",
+        "link": "https://github.com/KitvisetLabs/Pangola-Grass/blob/7490935b601781965bc1e6713c07c1cdabd76237/research/operations/PG_R204_FOOD_KEBS_PRODUCT_SITE_GATE_2027-01-01.md"
+      }
+    ],
+    "all_16_internal_required": true,
+    "external_credit_required": true,
+    "queue_repair": {
+      "scheduled_captions_checked": 16,
+      "exact_internal_after_repair": 16,
+      "posts_created": 0,
+      "schedule_changed": false,
+      "already_sent_scm_not_duplicated": true,
+      "scope": "Scheduled posts readback only; sent delivery not asserted."
+    },
+    "queue_repair_followup": {
+      "sent_pairs_verified": 8,
+      "sent_captions_exact": 16,
+      "scope": "All eight repaired core pairs confirmed actual sent and exact internal artifact links; known caption external credit omission historical, future six prompt gates verified; no duplicates."
+    },
+    "caption_gate": {
+      "core_aw": {
+        "post_ids": [
+          "6b3761737dc5efb2731d0672",
+          "6b376170bb0f54f22d512d34"
+        ],
+        "artifact": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/2db20f39db9d4deabd4811677177cfa032601cd4/docs/aw_m01il_liu_soy_film_flux_vs_efficiency.json",
+        "creator": "Liu et al. (2019)",
+        "external_citation": "https://doi.org/10.1016/j.cej.2019.03.152",
+        "receipt": "sent exact artifact; caption-level external citation absent",
+        "next": "future normal slot check both creator and DOI plus immutable link"
+      },
+      "special_awg": {
+        "post_ids": [
+          "6b3772671ce30ac4b7f081c4",
+          "6b3772647dc5efb27323c723"
+        ],
+        "artifact": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/78b56a8808c4c3ddca41c48191a1917698230f83/docs/AW_G03EK_MARGINAL_ELIGIBLE_FIELD_DELIVERY.md",
+        "blob": "8d30e06a3633c1c50e89fd805622a9fa3f8e2080",
+        "receipt": "sent both correct file on mutable main; exact historical version verified; original synthetic arithmetic",
+        "next": "future normal slot use immutable file; no unrelated DOI"
+      },
+      "repost": false,
+      "edit_sent": false,
+      "updated_automation_prompts": [
+        {
+          "id": "Automation_a2c51006919c819191c3730e683368e7",
+          "success": true
+        },
+        {
+          "id": "Automation_e49f4924082c8191a7a17ef1e471b317",
+          "success": true
+        },
+        {
+          "id": "Automation_dfcf1351f2d481918574b3f3ba2c06cc",
+          "success": true,
+          "schedule_unchanged": true
+        },
+        {
+          "id": "Automation_2bb65e8a0de48191808111b1214c169f",
+          "success": true,
+          "schedule_unchanged": true
+        },
+        {
+          "id": "Automation_9d4e6602872081918c1a5b9dc2487fba",
+          "success": true,
+          "schedule_unchanged": true
+        },
+        {
+          "id": "Automation_24d6e77b1e7081918a450e016eca6dde",
+          "success": true,
+          "schedule_unchanged": true
+        }
+      ],
+      "all_six_verified": true,
+      "unchanged_schedules": true,
+      "scope": "Prompt-only forward corrections core and all5 special, no edits or new posts; next normal slots will verify."
+    }
+  },
+  "prior_ci": {
+    "success": true,
+    "scope": "Root R224 central and handoff, LKL R306 and ethics and LMH ethics verified pass; broad UQ prior pending",
+    "runs": [
+      {
+        "r": "KitvisetLabs/Love-Money-AI-GPTs",
+        "c": "c836823e9d6772368793f6f49d9f98dc301a221c",
+        "runs": [
+          {
+            "id": 53123487435,
+            "name": "Open-source records check",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53123487419,
+            "name": "Love Money research register",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "r": "KitvisetLabs/Love-Money-AI-GPTs",
+        "c": "169b5d03c57de9f9fbee7be983fae72f7efd73db",
+        "runs": [
+          {
+            "id": 53123542692,
+            "name": "Open-source records check",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53123542775,
+            "name": "Love Money research register",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "r": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+        "c": "276d453d2eb14f18a3572f658531c521bcdcd20e",
+        "runs": [
+          {
+            "id": 53123130987,
+            "name": "Research textual verification",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "r": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+        "c": "2626b6b6eea466c57be6b3ddb8d55da5d679fd4a",
+        "runs": [
+          {
+            "id": 53123131437,
+            "name": "Autonomous Cold-Start Handoff Audit",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53123128054,
+            "name": "Open-source records check",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53123127854,
+            "name": "UQPU Prototype and Project Invariants",
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ]
+      },
+      {
+        "r": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+        "c": "dbe24054e01cb6401f6f045dad046b6b1cb440c5",
+        "runs": [
+          {
+            "id": 53123408666,
+            "name": "Research textual verification",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "r": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+        "c": "0be640e02b8b1257242df7cf202598b8e23bc8e9",
+        "runs": [
+          {
+            "id": 53123473421,
+            "name": "CI",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "r": "KitvisetLabs/Love-Money-AI-GPTs",
+        "c": "00ffba2caacd7f91a0c14fb8821092333d8ec7d9",
+        "runs": [
+          {
+            "id": 53123906199,
+            "name": "Open-source records check",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53123906149,
+            "name": "Love Money research register",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      }
+    ]
+  },
+  "ci_summary": "Root, PG/QGR/CP/KC/LMH, UQ and Kit scoped and AW source/archive3974 tests each success. LKL/AISU remain pending at snapshot; broad UQ unasserted.",
+  "lkl_correction": {
+    "initial_commit": "c59a9937bb16fb8caef16550ba3e6982d8fc1ade",
+    "initial_run": 53120887620,
+    "initial_job": 164495658670,
+    "diagnostic_commit": "f0e0bf07e0aa1e870e0eafcf347d11865f169b4f",
+    "diagnostic_run": 53121429730,
+    "diagnostic_job": 164497354866,
+    "corrected_commit": "7385ba13e7235090d77e3c1a995343135cea6ada",
+    "corrected_run": 53121771635,
+    "corrected_job": 164498434526,
+    "conclusion": "success",
+    "exact": 11,
+    "edition_difference_rows": [
+      {
+        "row": "167.1",
+        "cst": 4231,
+        "operations": 5
+      },
+      {
+        "row": "168.1",
+        "cst": 4232,
+        "operations": 5
+      }
+    ],
+    "cst_paragraphs": 4241,
+    "matched_last": 4240,
+    "separate_tail": 4241,
+    "normalize_global": false,
+    "prior_r303": {
+      "initial_commit": "00b5b00fc479e4197249216835c547bbce521c2a",
+      "initial_run": 53117628092,
+      "initial_job": 164485414841,
+      "diagnostic_commit": "f35a5c8bb215ca5bbef4ddf338edba780457686d",
+      "diagnostic_run": 53118672496,
+      "diagnostic_job": 164488698733,
+      "corrected_commit": "6678556713274b813a95b7e82f67efcef5267cfd",
+      "corrected_run": 53118878512,
+      "corrected_job": 164489364924,
+      "conclusion": "success",
+      "final_commit": "84167ec359b510527d7caabd0799b486427b4ad6",
+      "final_run": 53118918366,
+      "exact": 12,
+      "edition_difference_rows": [
+        {
+          "row": "134.1",
+          "cst": 4188,
+          "operations": 20
+        },
+        {
+          "row": "135.1",
+          "cst": 4189,
+          "operations": 23,
+          "equivalent": false
+        }
+      ],
+      "normalize_global": false,
+      "final_conclusion": null
+    }
+  },
+  "owner_parami": {
+    "priority": "highest_crosscutting_research_ethics",
+    "path": "research/integration/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md",
+    "scope": "Owner philosophical/literary interpretation; non-harm, restraint and reduced self-importance; no empirical guarantee of retaliation or social rank; separate textual and measurable social research.",
+    "next": "All 11 exact owner docs crosslinked; maintain prominently in future research; no retaliation/ranking/efficacy claims.",
+    "repo_crosslinks": [
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "commit": "c836823e9d6772368793f6f49d9f98dc301a221c",
+        "path": "research/integration/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md",
+        "blob": "1050cfd514e9846739067da3f7781290b5cef99d",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123487435,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53123487419,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review": null
+      },
+      {
+        "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+        "commit": "dbe24054e01cb6401f6f045dad046b6b1cb440c5",
+        "path": "PHILOSOPHY/PARAMI_RESTRAINT_MANA_NONHARM_2027-01-01.md",
+        "blob": "e976bc7488a11b84987adbf32e23511dfedb09d7",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123408666,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review": null
+      },
+      {
+        "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+        "commit": "3cad83e2c03a34ab1b02fd682dec92cca0341372",
+        "path": "RESEARCH/PARAMI_RESTRAINT_NONCOERCIVE_PEACE.md",
+        "blob": "c4237a1eea1be1fc9d06540bc0e101a1c71f1dfa",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123472577,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review": 2
+      },
+      {
+        "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+        "commit": "0be640e02b8b1257242df7cf202598b8e23bc8e9",
+        "path": "research/peace-finance/OWNER_ETHICS_CROSSWALK_PARAMI_2027-01-01.md",
+        "blob": "dfd68422fd5064ddb4cf3dcaf6e0bf2e3030c857",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123473421,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review": null
+      },
+      {
+        "repo": "KitvisetLabs/AI-Social-Universe",
+        "commit": "268acdbb9050539d9d7adbeb5aa7e446030b6418",
+        "path": "docs/ai-agents/OWNER_PARAMI_RESTRAINT_NONCOERCION.md",
+        "blob": "75fe8a3f68c2741067f76dec3ec4a453390b267f",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123866547,
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "review": 3
+      },
+      {
+        "repo": "KitvisetLabs/Quantum-Gravity-Research",
+        "commit": "204fae9345bd9ed872dc84f768b6cab8b7c8b3c8",
+        "path": "research_tracks/ETHICAL_METHODOLOGY_CIVILIAN_RESEARCH_2027-01-01.md",
+        "blob": "69581bf34152ea9537e748482310a2ad1f5ab8d2",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123917644,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review": 4
+      },
+      {
+        "repo": "KitvisetLabs/Contactless-Propulsion-Research",
+        "commit": "9195b71b1449d6ac5d8116e3c65e871019fd03c2",
+        "path": "docs/ETHICAL_METHODOLOGY_CIVILIAN_RESEARCH_2027-01-01.md",
+        "blob": "03ab8635789ff03eee93bf3e32e790d10826c467",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123913245,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review": 5
+      },
+      {
+        "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+        "commit": "ad95bf027d1803c785c515b5cee24bec117c972f",
+        "path": "docs/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md",
+        "blob": "173ac2e6a3ffb24d32359b6c9a93f8a1ac1a332e",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123931422,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53123931340,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review": null
+      },
+      {
+        "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+        "commit": "fccfc623230d9614a60cd297c9ca50b60f333bf1",
+        "path": "docs/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md",
+        "blob": "7c7949ce7f6bdf565d2ae1d9f153136d4f6cb346",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123911688,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53123911729,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53123911744,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53123911783,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53123911696,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53123911807,
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "review": null
+      },
+      {
+        "repo": "KitvisetLabs/Kitviset-AI-App",
+        "commit": "07ba695ff58e1e0b3b250628686286828db59194",
+        "path": "docs/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md",
+        "blob": "7c7949ce7f6bdf565d2ae1d9f153136d4f6cb346",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123922494,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53123922477,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53123922486,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review": null
+      },
+      {
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "commit": "b7f9d526717aa675f6275c281d9d8a86c542b283",
+        "path": "research/operations/OWNER_PARAMI_RESTRAINT_PEACE_PG_2027-01-01.md",
+        "blob": "14a08d805c76719bcd5d59d2406e712d13a09e7a",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123931697,
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "review": null
+      }
+    ]
+  }
+}

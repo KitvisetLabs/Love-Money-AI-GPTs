@@ -469,3 +469,5 @@ jobs:
       - run: python research/verify_lm_hist_rel_r302.py
 
       - run: python research/integration/scm/verify_r225_weight_sensitivity.py
+
+      - run: python research/integration/verify_cross_project_integration_r225.py

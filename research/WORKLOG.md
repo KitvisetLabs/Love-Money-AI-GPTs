@@ -1,3 +1,6 @@
+## R225 | 2027-01-01
+A11/B5 distinct 46/46, exact SCM fixed-mass extrema, DLA Na Pho, owner ethics eleven exact repository links separate. Research-owner: Kanutsanan Pongpanna.
+
 ## R302 / SCM R225 | 2027-01-01
 Core DLA six district-labelled rows and independent SCM stipulated p-weight sensitivity. Research-owner: Kanutsanan Pongpanna.
 
