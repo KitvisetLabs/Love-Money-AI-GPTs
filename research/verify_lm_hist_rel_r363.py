@@ -1,0 +1,3 @@
+import json
+from pathlib import Path
+x=json.loads((Path(__file__).parent/'datasets'/'LM-HIST-REL-R363.json').read_text());a,b=x['first_report'],x['later_report'];c=lambda d:d['trade']+d['net_services']+d['transfers'];v=lambda d:{'current':c(d),'recorded':c(d)+d['capital'],'closure':c(d)+d['capital']+d['errors']+d['reserve_change']};assert v(a)==x['first_derived'] and v(b)==x['later_derived'] and v(a)['closure']==v(b)['closure']==0;assert x['edition_deltas']=={k:b[k]-a[k] for k in a} and b['reserve_change']==a['reserve_change'];assert all(t is None for t in x['limits'].values());print('R363 vintage reconciliation; no invented transactions')

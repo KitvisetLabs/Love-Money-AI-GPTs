@@ -836,3 +836,7 @@ jobs:
       - run: python research/integration/scm/verify_r285_visibility_hinge_complement_deficit_odds.py
 
       - run: python research/integration/verify_cross_project_integration_r285.py
+
+      - run: python research/verify_lm_hist_rel_r363.py
+
+      - run: python research/integration/scm/verify_r286_visibility_hinge_recovered_complement_deficit.py

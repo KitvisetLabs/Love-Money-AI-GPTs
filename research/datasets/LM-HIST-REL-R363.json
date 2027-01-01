@@ -1,0 +1,74 @@
+{
+  "packet": "LM-HIST-REL-R363",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "A-core historical finance",
+  "sources": [
+    {
+      "id": "WB1972",
+      "creator": "IBRD/IDA, Bank of Thailand source as printed",
+      "url": "https://documents1.worldbank.org/curated/en/675921468312025377/pdf/multi0page.pdf#page=30",
+      "locator": "Current Economic Position and Prospects of Thailand volII, Jan11 1972 Table3.6 pp30–31 PDF, visually verified 1968 selected values",
+      "rights": "Public disclosure authorized on cover, historical restricted notice also retained; citation and minimal factual numeric analysis only, no reproduction of table/PDF",
+      "paired": "https://documents1.worldbank.org/curated/en/675921468312025377/pdf/multi0page.pdf#page=31"
+    },
+    {
+      "id": "WB1974",
+      "creator": "IBRD/IDA, Bank of Thailand source as printed",
+      "url": "https://documents1.worldbank.org/curated/en/930061468334298503/pdf/multi0page.pdf#page=25",
+      "locator": "Report542-TH volII Oct11 1974, Table3.1 PDF25 visually checked",
+      "rights": "Public disclosure authorized; historical not-for-public-use notice retained, citation only, minimal numeric facts and original analysis"
+    },
+    {
+      "id": "BOT2005",
+      "creator": "Bank of Thailand Discussion Paper DP/04/2005 citing BOT Economic Focus1998",
+      "url": "https://www.bot.or.th/content/dam/bot/documents/th/research-and-publications/research/discussion-paper-and-policy-paper/dp042005runchana_thai.pdf#page=17",
+      "locator": "Appendix1 Oct1963 20.80THB/USD par, band20.59–21.00; 1973 revaluation20",
+      "rights": "citation only; no claim of actual transaction FX"
+    }
+  ],
+  "year": 1968,
+  "unit": "tenths of million THB",
+  "first_report": {
+    "trade": -106500,
+    "net_services": 61883,
+    "transfers": 15475,
+    "capital": 24013,
+    "errors": 9620,
+    "reserve_change": -4491
+  },
+  "later_report": {
+    "trade": -106500,
+    "net_services": 61485,
+    "transfers": 15475,
+    "capital": 24440,
+    "errors": 9591,
+    "reserve_change": -4491
+  },
+  "first_derived": {
+    "current": -29142,
+    "recorded": -5129,
+    "closure": 0
+  },
+  "later_derived": {
+    "current": -29540,
+    "recorded": -5100,
+    "closure": 0
+  },
+  "edition_deltas": {
+    "trade": 0,
+    "net_services": -398,
+    "transfers": 0,
+    "capital": 427,
+    "errors": -29,
+    "reserve_change": 0
+  },
+  "scope": "Visually verified selected data for 1968 from two World Bank editions both citing Bank of Thailand. Changes across report vintages not separate transactions, no treaty causality. Published par value not actual conversion.",
+  "limits": {
+    "actual_bilateral_trade_flow": null,
+    "actual_transaction_fx": null,
+    "actual_causal_treaty_effect": null,
+    "actual_peace_outcome": null,
+    "unrounded_microdata": null
+  },
+  "next": "Trace detailed service receipts/capital subcategory source reconciliation in both edition tables, maintain same scope."
+}

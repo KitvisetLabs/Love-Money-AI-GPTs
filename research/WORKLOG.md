@@ -184,3 +184,5 @@ undefined
 - R285 UNTS historical treaty payment, FX, MFN and custom procedures, no actual flows; stipulated SCM complement deficit odds.
 
 - R285 all16,46 current/prior exact pins; 587 inverse SCM threshold regions,572 feasible15 held in box; AW5054 actual tests each; treaty historic FX/payment scope.
+
+- R286 visual primary BoP report vintage reconciliation and stipulated SCM deficit recovery; no transaction/treaty causality.

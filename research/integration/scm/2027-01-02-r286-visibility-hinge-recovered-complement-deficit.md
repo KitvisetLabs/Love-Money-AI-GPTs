@@ -1,0 +1,4 @@
+# SCM R286 — Recovered complement deficit
+Research-owner: Kanutsanan Pongpanna · B-special SCM. [R285](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d0882621ce64469253d1c8de81979ce858ab5154/research/integration/scm/2027-01-02-r285-visibility-hinge-complement-deficit-odds.md), [Hernán et al.](https://doi.org/10.1097/01.ede.0000135174.63482.43), [Paṭṭhāna](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json) textual only. For stipulated deficit odds d, derive q=d/(1+d). Effect or source assignment absent in reality.
+
+[Packet](2027-01-02-r286-visibility-hinge-recovered-complement-deficit.json) · `python research/integration/scm/verify_r286_visibility_hinge_recovered_complement_deficit.py`.
