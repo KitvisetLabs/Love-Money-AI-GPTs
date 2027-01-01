@@ -20,3 +20,5 @@ undefined
 - R244 all16,46 exact current and prior pins; SCM1377 fixed-net slices,2754 comparisons/408 strict, no real sensing. R243 full corrected CI success.
 
 - R245 LM shared-row identity tighter conservative outer; SCM uniform toy area and regret with state fixed before vs after draw. No actual cash or sensing.
+
+- R245 all16,46 current and prior exact pins; SCM9639 floor slices,19278 comparisons,2205 summaries; AW4334 tests. Additive LKL same-edition non-retaliation source comparison.

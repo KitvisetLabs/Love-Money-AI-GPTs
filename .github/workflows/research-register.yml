@@ -590,3 +590,5 @@ jobs:
       - run: python research/verify_lm_hist_rel_r322.py
 
       - run: python research/integration/scm/verify_r245_timing_area_and_move_order.py
+
+      - run: python research/integration/verify_cross_project_integration_r245.py

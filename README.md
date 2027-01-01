@@ -1023,3 +1023,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - [R244 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R244.md) · [A11](research/integration/core_research_round_r244.json) · [B5](research/integration/special_research_round_r244.json).
 
 - R245: [LM paired HHI identity](research/LM-HIST-REL-R322.md) · [SCM uniform area and move order](research/integration/scm/2027-01-01-r245-timing-area-and-move-order.md).
+
+- [R245 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R245.md) · [A11](research/integration/core_research_round_r245.json) · [B5](research/integration/special_research_round_r245.json).
