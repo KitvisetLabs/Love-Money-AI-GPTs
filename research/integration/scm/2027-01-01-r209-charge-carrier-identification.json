@@ -1,0 +1,119 @@
+{
+  "round": "R209",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "SPECIAL:SCM",
+  "basis": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/92b030d9c3b4ad8ed6bd5c7403e87b80c7a51e05/research/integration/scm/2027-01-01-r208-patthana-causal-identification.md",
+  "sources": [
+    {
+      "creator": "SuttaCentral Mahāsaṅgīti Tipiṭaka Buddhavasse 2500",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "locator": "27.1,28.1,29.1, previously direct pinned",
+      "rights": "citation only"
+    },
+    {
+      "creator": "OpenStax University Physics Vol.2",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/9-1-electrical-current",
+      "locator": "§9.1 electrical current",
+      "rights": "citation and original mathematical example"
+    },
+    {
+      "creator": "OpenStax University Physics Vol.2",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/9-2-model-of-conduction-in-metals",
+      "locator": "§9.2 conductor model, drift and field",
+      "rights": "citation only"
+    },
+    {
+      "creator": "OpenStax University Physics Vol.2",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/6-4-conductors-in-electrostatic-equilibrium",
+      "locator": "§6.4 electrostatic equilibrium",
+      "rights": "citation only"
+    },
+    {
+      "creator": "Purves et al., editors Neuroscience 2ed (2001)",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK11003/",
+      "locator": "Chapter3 indexed overview, publisher browsing restriction",
+      "rights": "citation only; no text copied"
+    },
+    {
+      "creator": "NIST 2022 CODATA",
+      "url": "https://physics.nist.gov/cuu/Constants/Value/e.html",
+      "locator": "elementary charge exact",
+      "rights": "numerical constant only"
+    }
+  ],
+  "elementary_charge_decimal": "1.602176634e-19",
+  "model": {
+    "scope": "Toy signed crossings per one arbitrary time step, not physical current of person or device",
+    "orientation": "positive crossing in selected coordinate direction; electron charge negative",
+    "bounded_range": [
+      -3,
+      3
+    ],
+    "same_net_positive2": [
+      [
+        -3,
+        -1
+      ],
+      [
+        -2,
+        0
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "same_net_zero": [
+      [
+        -3,
+        -3
+      ],
+      [
+        -2,
+        -2
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "pair_order": [
+      "electron_signed_count",
+      "monovalent_cation_signed_count"
+    ],
+    "net": "cation minus electron"
+  },
+  "limits": {
+    "carrier_identified": null,
+    "owner_field_measured": null,
+    "external_charge_source": null,
+    "actual_electronic_effect": null,
+    "actual_interrealm_communication": null
+  },
+  "next": "Distinguish charge density and field observation from conduction or signal propagation; keep physical model and textual domain separate."
+}

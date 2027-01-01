@@ -1,3 +1,5 @@
+- **SCM R209:** [พาหะประจุและการระบุชนิด](research/integration/scm/2027-01-01-r209-charge-carrier-identification.md) · [machine packet](research/integration/scm/2027-01-01-r209-charge-carrier-identification.json)
+
 - **LM CORE R286:** [FY68 H1 การปรับฉบับ](research/LM-HIST-REL-R286.md) · [machine packet](research/datasets/LM-HIST-REL-R286.json).
 
 - **R208:** [16 สายวิจัยและปัจจัย SCM](research/integration/CROSS_PROJECT_INTEGRATION_R208.md) · [GitHub-first](research/integration/GITHUB_FIRST_RESEARCH_PUBLICATION_2027-01-01.md).
