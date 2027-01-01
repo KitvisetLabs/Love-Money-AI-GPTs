@@ -684,3 +684,7 @@ jobs:
       - run: python research/integration/scm/verify_r260_visibility_hinge_mean_cells.py
 
       - run: python research/integration/verify_cross_project_integration_r260.py
+
+      - run: python research/verify_lm_hist_rel_r338.py
+
+      - run: python research/integration/scm/verify_r261_visibility_hinge_active_count_measure.py

@@ -82,3 +82,5 @@ undefined
 - R260 attenuation adjacent gaps and exact mean active-set partition; no actual money/sensing.
 
 - R260 all16,46 exact current/prior, SCM all1000 modular rows and92 Pareto points independently matched; AW1539 indexed, model CI pending snapshot.
+
+- R261 exact descriptive factor sum and active hinge count length measure, no actual cash/sensing.

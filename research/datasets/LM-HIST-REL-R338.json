@@ -1,0 +1,75 @@
+{
+  "packet": "LM-HIST-REL-R338",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "Unweighted descriptive sum of three attenuation factors",
+  "sources": [
+    {
+      "creator": "Department of Local Administration, Thailand",
+      "title": "ข้อมูลรายได้ขององค์กรปกครองส่วนท้องถิ่น ประจำปีงบประมาณ พ.ศ. 2568",
+      "url": "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=114",
+      "locator": "PDF p114 printed109 municipality row24 and p116 printed111 SAO rows110–114; exact source bytes visually inspected R224; six district-label matches across Buriram listing.",
+      "sha256": "eaec11b535af8632c81b01e14be46379fdf2c8e7b15ef87c4b01f6d04125c408",
+      "bytes": 7335306,
+      "pages": 228,
+      "rights": "public factual numeric transcription and original analysis only; exact license version unknown; no PDF redistributed",
+      "paired_pages": [
+        "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=116"
+      ]
+    },
+    {
+      "creator": "DLA",
+      "url": "https://opendata.dla.go.th/en/dataset/localincome/resource/23cecb0f-5bad-44a6-be48-656c58cd915c",
+      "locator": "catalog Open Data Common displayed; resource range FY2563–68",
+      "rights": "citation only"
+    }
+  ],
+  "input_pins": [
+    {
+      "commit": "52a600a42ef2d19cc2b20bed586c7b22ea539e3a",
+      "path": "research/datasets/LM-HIST-REL-R337.json"
+    }
+  ],
+  "component_order": [
+    "own",
+    "allocated",
+    "subsidy",
+    "total"
+  ],
+  "attenuation_bounds": [
+    {
+      "component": 1,
+      "bounds": [
+        "26509243418741279/27305237472731525",
+        "2947157571072931/3034651323590425"
+      ]
+    },
+    {
+      "component": 2,
+      "bounds": [
+        "758557229285421/812612388720985",
+        "56965248522628299/60983835894727295"
+      ]
+    },
+    {
+      "component": 3,
+      "bounds": [
+        "352206403956714497907439710052186/374057009414079005955533651680293",
+        "156886216304521203669031645416228558/166568666681321113183109238070297925"
+      ]
+    }
+  ],
+  "descriptive_sum": [
+    "4724096870294186098565142160712692397879996264779957039034997874/1659958345222214214780747672580234898402603473675651424423154525",
+    "9118543644046776813955284613901710833879870937769997092654026786/3202698879670615268897672284388056857408664170092894463376774075"
+  ],
+  "scope": "Unweighted dimensionless sum of three attenuation factors, conservative outer bounds by summing marginal extrema. Not an aggregate currency, economic budget, weighted statistic, welfare, or sharp simultaneous bound. Own amplification excluded.",
+  "limits": {
+    "person_receipt": null,
+    "site_funding": null,
+    "actual_unrounded": null,
+    "causal_policy_effect": null,
+    "entitlement": null,
+    "total_district_economic_budget": null
+  },
+  "next": "Compute unweighted descriptive mean and residual normalized/raw magnitudes; separate financial aggregation."
+}
