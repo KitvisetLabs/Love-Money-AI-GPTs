@@ -1,3 +1,5 @@
+- **LM CORE R283:** [หนี้และยอดฐาน FY2567](research/LM-HIST-REL-R283.md) · [machine packet](research/datasets/LM-HIST-REL-R283.json).
+
 - **R205:** [A11/B5 และ LMH architecture](research/integration/CROSS_PROJECT_INTEGRATION_R205.md) · [ข้อกำหนด GitHub-first](research/integration/GITHUB_FIRST_RESEARCH_PUBLICATION_2027-01-01.md)
 
 - **LM CORE R282:** [หนี้ท้องถิ่นและการเปลี่ยนยอดฐาน](research/LM-HIST-REL-R282.md) · [machine packet](research/datasets/LM-HIST-REL-R282.json).

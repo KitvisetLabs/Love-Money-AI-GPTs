@@ -556,3 +556,5 @@ undefined
 - [R282 debt and stock vintage](LM-HIST-REL-R282.md): composition +1196 and base Treasury revision −26047.
 
 - [R205 integration](integration/CROSS_PROJECT_INTEGRATION_R205.md): 45 current pins plus 120 prior exact, no duplicate outputs; SCM theory-first and GitHub-first.
+
+- [R283](LM-HIST-REL-R283.md): same-vintage debt +994 H1 / +2148 nine months, stock +43605/+69069.
