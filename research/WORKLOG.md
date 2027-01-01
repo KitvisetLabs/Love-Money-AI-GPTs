@@ -32,3 +32,5 @@ undefined
 - R247 all16,46 exact current/prior pins; SCM980 continuous cost-ratio envelopes,3402 probes and4900 archive; AW4370 tests; six publication preflight prompts patched.
 
 - R248 LM three positive adjacent rank gaps, SCM all-k five exact visibility regimes, no actual money/sensing.
+
+- R248 all16,46 exact current/prior pins; SCM2940 ratio regret rows and10488 checks; AW4388 tests. No actual sensing or cash.
