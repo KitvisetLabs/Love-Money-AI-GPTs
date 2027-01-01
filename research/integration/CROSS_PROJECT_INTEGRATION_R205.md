@@ -29,3 +29,6 @@ Research-owner: Kanutsanan Pongpanna · 1 มกราคม 2570 ICT
 - [GitHub-first publication policy](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/05f1e7542386bc2f7ced0011eb837b0d730a1d28/research/integration/GITHUB_FIRST_RESEARCH_PUBLICATION_2027-01-01.md): every research post must cite internal exact commit/path and external original when used. 74 screened research records/25 exact prior release blobs unchanged; no raw transcript or training rights.
 - Separate LMH new architecture compares UN fund deposits with net transfers and protected basic-needs floor, not peace outcome. Four review PRs still unmerged. Owner public POI WGS84 15.6882795 N,102.9898702 E, not title/permit. No device, sensing, actual money, fuel, food or potable water acceptance.
 - [Machine ledger](cross_project_integration_r205.json) · [A core](core_research_round_r205.json) · [B special](special_research_round_r205.json). Prior [R204](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/f8c811ef19b015b54a87d68ea87b04d2c7e8689e/research/integration/cross_project_integration_r204.json).
+
+
+Correction: handoff CI53103481979 rejected omitted registry pointers; restored two exact unchanged registry references and prior coverage audit pointer, numerical research and queues unchanged, verifier not weakened.
