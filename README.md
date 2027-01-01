@@ -1,3 +1,5 @@
+- **R210:** [16 สายวิจัยและ SCM สนามไฟฟ้า](research/integration/CROSS_PROJECT_INTEGRATION_R210.md) · [GitHub-first](research/integration/GITHUB_FIRST_RESEARCH_PUBLICATION_2027-01-01.md).
+
 - **SCM R210:** [สนาม ฟลักซ์ และศักย์](research/integration/scm/2027-01-01-r210-field-flux-potential-identification.md) · [machine packet](research/integration/scm/2027-01-01-r210-field-flux-potential-identification.json)
 
 - **LM CORE R287:** [FY68 สิ้นปีและการพิมพ์ซ้ำ](research/LM-HIST-REL-R287.md) · [machine packet](research/datasets/LM-HIST-REL-R287.json).
