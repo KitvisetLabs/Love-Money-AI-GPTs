@@ -754,3 +754,5 @@ jobs:
       - run: python research/verify_lm_hist_rel_r349.py
 
       - run: python research/integration/scm/verify_r272_visibility_hinge_concentration_reciprocal.py
+
+      - run: python research/integration/verify_cross_project_integration_r272.py

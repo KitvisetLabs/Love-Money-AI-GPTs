@@ -128,3 +128,5 @@ undefined
 - R271 all16,46 exact current/prior; SCM359 scalarization bounds344 supported15 unsupported1 tie; AW1605 indexed, model CI pending snapshot.
 
 - R272 exact descriptive adjacent gap shares and stipulated SCM normalized concentration reciprocal; no actual money/sensing.
+
+- R272 all16,46 exact current/prior; SCM15 exact convex certificates; AW1611 indexed, archive model CI pending snapshot.
