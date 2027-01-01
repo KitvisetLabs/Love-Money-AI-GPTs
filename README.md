@@ -1,3 +1,5 @@
+- **SCM R211:** [สนามจุดเดียวและความชัน](research/integration/scm/2027-01-01-r211-field-local-derivative-identification.md) · [machine packet](research/integration/scm/2027-01-01-r211-field-local-derivative-identification.json)
+
 - **LM CORE R288:** [FY69 Q1 ช่องว่าง proxy และยอดคงเหลือ](research/LM-HIST-REL-R288.md) · [machine packet](research/datasets/LM-HIST-REL-R288.json).
 
 - **R210:** [16 สายวิจัยและ SCM สนามไฟฟ้า](research/integration/CROSS_PROJECT_INTEGRATION_R210.md) · [GitHub-first](research/integration/GITHUB_FIRST_RESEARCH_PUBLICATION_2027-01-01.md).

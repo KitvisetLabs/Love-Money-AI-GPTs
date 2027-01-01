@@ -1,0 +1,100 @@
+{
+  "round": "R211",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "SPECIAL:SCM",
+  "basis": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/01a994499f694877e13417e2d0cd984f962ad77a/research/integration/scm/2027-01-01-r210-field-flux-potential-identification.md",
+  "sources": [
+    {
+      "creator": "OpenStax University Physics Volume 2",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/5-4-electric-field",
+      "locator": "§5.4 point charge field and superposition",
+      "rights": "citation only and original theoretical example"
+    },
+    {
+      "creator": "OpenStax University Physics Volume 2",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/5-7-electric-dipoles",
+      "locator": "§5.7 dipole convention",
+      "rights": "citation only"
+    },
+    {
+      "creator": "OpenStax University Physics Volume 2",
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/6-2-explaining-gausss-law",
+      "locator": "§6.2 net flux",
+      "rights": "citation only"
+    },
+    {
+      "creator": "SuttaCentral Mahāsaṅgīti Tipiṭaka Buddhavasse 2500",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "locator": "27.1–29.1 prior exact pin, textual classification only",
+      "rights": "citation only"
+    }
+  ],
+  "toy": {
+    "units": "dimensionless x/a and E/(kq/a²); static idealized point sources; no actual device",
+    "rows": [
+      {
+        "id": "near_dipole",
+        "charges": [
+          [
+            -1,
+            -1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "net": 0,
+        "field_center": [
+          -2,
+          1
+        ],
+        "first_axial_derivative_center": [
+          0,
+          1
+        ],
+        "field_at_half": [
+          -40,
+          9
+        ]
+      },
+      {
+        "id": "far_scaled_dipole",
+        "charges": [
+          [
+            -2,
+            -4
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "net": 0,
+        "field_center": [
+          -2,
+          1
+        ],
+        "first_axial_derivative_center": [
+          0,
+          1
+        ],
+        "field_at_half": [
+          -544,
+          225
+        ]
+      }
+    ],
+    "same_center_and_slope": true,
+    "distinct_off_center": true
+  },
+  "limits": {
+    "actual_field": null,
+    "actual_charge_distribution": null,
+    "actual_event_source": null,
+    "actual_interrealm_communication": null,
+    "actual_device_effect": null
+  },
+  "next": "Energy and signal transport boundary (ordinary physics, no apparatus or empirical claim)."
+}
