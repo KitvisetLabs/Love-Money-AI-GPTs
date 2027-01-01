@@ -4,3 +4,5 @@ undefined
 - R240 all16 independently sourced,46 current/prior exact pins; SCM315 nested denominator caps/210 endpoint matches synthetic. ARCH36 FX direction, not rate loss.
 
 - R241: LM HHI displayed organization composition; SCM fixed/adaptive exact k1..6, strict gap k1–5, no actual cash/sensing.
+
+- R241 all16 source-scoped,46 current/prior exact pins; SCM compact1225 policies/315 diagonals/210 certificates, synthetic only.
