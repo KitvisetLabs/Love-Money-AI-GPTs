@@ -784,3 +784,5 @@ jobs:
       - run: python research/verify_lm_hist_rel_r354.py
 
       - run: python research/integration/scm/verify_r277_visibility_hinge_recovered_effective_fraction.py
+
+      - run: python research/integration/verify_cross_project_integration_r277.py

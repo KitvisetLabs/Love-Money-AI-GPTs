@@ -148,3 +148,5 @@ undefined
 - R276 all16,46 exact current/prior; SCM shared weight max7/15; AW1635 indexed archive model pending snapshot.
 
 - R277 exact descriptive squared difference/product identity and stipulated SCM effective fraction recovery; no actual money/sensing.
+
+- R277 all16,46 exact current/prior; SCM exact min3 weights; AW1641 indexed, actual hosted test log pending; native Pangola NSC not starch.
