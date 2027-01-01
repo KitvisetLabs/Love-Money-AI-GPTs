@@ -1,5 +1,8 @@
 # Love Money research programme / ระบบการเงินและอารยธรรมมนุษย์
 
+> **แกนบารมีและอาถรรพ์คอนโทรล** • [คำถามเรื่องความสำรวม การใช้อำนาจ และความไว้วางใจ](integration/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md) · [โลกาธิบดี • บททดสอบสามระดับ](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/main/PHILOSOPHY/PARAMI_RESTRAINT_MANA_NONHARM_2027-01-01.md) · [จุฬามณี • P-008](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/main/RESEARCH/PARAMI_PEACE_AND_LEADERSHIP_2027-01-01.md)
+
+
 Mission: investigate the links between monetary systems, economic and political institutions, society, religion and the creator's **อาถรรพ์คอนโทรล** concept across historical periods and future scenarios, without presuming contested claims true. Read the [owner scope audit](OWNER_SCOPE_AND_READINESS.md) before starting new research. Its source-located corrections clarify the historical interaction of money, power, society, culture and religion and the event-specific equation method. Corpus baseline: [6a58b3f](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/commit/6a58b3f03d14ec6a11d19d1a5a5c752a460698ad), LM-R01.
 
 | ID | สายวิจัย | Next bounded output |
