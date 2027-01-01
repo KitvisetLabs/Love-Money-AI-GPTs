@@ -99,23 +99,23 @@
     }
   ],
   "latest_integration": {
-    "commit": "16b8db8da7da195fa9de431300093fdeac94ddd5",
+    "commit": "ee93134b3484d75d62706074ae24f0f7f4267cc2",
     "path": "research/integration/cross_project_integration_r205.json",
-    "blob": "0df6f20ee7ed863b4f85969338c291fac6ff7afa",
-    "source_pins": 45,
+    "blob": "2263dd8f28bb89749c5d2cfb794ca7b60ea97a05",
+    "source_pins": 48,
     "prior_historical_reread": 120,
     "repos": 11
   },
   "model_registries": [
     {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "commit": "77170a1adbbf5eafc1bf254dc7240f10ab59d932",
+      "commit": "def471c052c1950f7a4241c4352986e38949ca47",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
       "blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b"
     },
     {
       "repo": "KitvisetLabs/Kitviset-AI-App",
-      "commit": "cbb71348ad00eaad126dbfc986d2f453bb69da7a",
+      "commit": "c349d124e32e2c2f601f992996fdf61e55bf0a95",
       "path": "docs/model-registry/open-model-registry-2026-12-30.json",
       "blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b"
     }
@@ -213,7 +213,7 @@
   ],
   "independent_readback": {
     "round": "R205",
-    "pins": 45,
+    "pins": 48,
     "prior_historical_reread": 120,
     "repos": 11,
     "actual_aw_tests": 3614,
@@ -616,10 +616,10 @@
     ],
     "scope": "Owner direction plus starting scoped source checks; not an assertion of full research-cycle completion. All other projects retained.",
     "latest_delta": {
-      "commit": "16b8db8da7da195fa9de431300093fdeac94ddd5",
+      "commit": "ee93134b3484d75d62706074ae24f0f7f4267cc2",
       "path": "research/integration/cross_project_integration_r205.json",
-      "blob": "0df6f20ee7ed863b4f85969338c291fac6ff7afa",
-      "source_pins": 45,
+      "blob": "2263dd8f28bb89749c5d2cfb794ca7b60ea97a05",
+      "source_pins": 48,
       "prior_historical_reread": 120,
       "repos": 11,
       "entries": [
@@ -2773,5 +2773,42 @@
     "final": "aee9e904a18322d4d60ec1aa83816c2653a93633",
     "final_run": 53103087777,
     "success": true
+  },
+  "r205_handoff_correction": {
+    "failed_run": 53103481979,
+    "failed_job": 164441410053,
+    "scope": "Compact ledger omitted two unchanged registry source pointers and linked prior coverage audit. Restore exact pointers; unchanged validation guard, numerical outputs and queues. Original commit 16b8db8... and handoff02924ad... retained.",
+    "added_pins": [
+      {
+        "lane": "Registry",
+        "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+        "sha": "def471c052c1950f7a4241c4352986e38949ca47",
+        "path": "docs/model-registry/open-model-registry-2026-12-30.json",
+        "blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
+        "ci": [],
+        "review": "immutable source",
+        "owner_trailer_verified": true
+      },
+      {
+        "lane": "Registry",
+        "repo": "KitvisetLabs/Kitviset-AI-App",
+        "sha": "c349d124e32e2c2f601f992996fdf61e55bf0a95",
+        "path": "docs/model-registry/open-model-registry-2026-12-30.json",
+        "blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
+        "ci": [],
+        "review": "immutable source",
+        "owner_trailer_verified": true
+      },
+      {
+        "lane": "Dataset",
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "sha": "f43c3d9c56e88b92899828c60b4b162912a9d486",
+        "path": "datasets/chatgpt-context-summary/coverage-audit-r204.json",
+        "blob": "aa58a8b6fb8264c2889c9a5ad6e4438cc980d3bd",
+        "ci": [],
+        "review": "immutable source",
+        "owner_trailer_verified": true
+      }
+    ]
   }
 }
