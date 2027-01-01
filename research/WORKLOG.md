@@ -16,3 +16,5 @@ undefined
 - R243 all16 separate,46 exact current/original prior pins;315 synthetic support profiles. R242 flags restored and handoff digest synchronized; initial failed runs retained.
 
 - R244 LM normalized HHI crossed-scope outer differences; SCM exact 11 endpoints, five unique maxima and k6 identically zero. No actual cash or sensing.
+
+- R244 all16,46 exact current and prior pins; SCM1377 fixed-net slices,2754 comparisons/408 strict, no real sensing. R243 full corrected CI success.

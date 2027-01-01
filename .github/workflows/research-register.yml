@@ -584,3 +584,5 @@ jobs:
       - run: python research/verify_lm_hist_rel_r321.py
 
       - run: python research/integration/scm/verify_r244_max_timing_gap.py
+
+      - run: python research/integration/verify_cross_project_integration_r244.py
