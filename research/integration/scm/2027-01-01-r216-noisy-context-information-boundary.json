@@ -1,0 +1,91 @@
+{
+  "round": "R216",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "SPECIAL:SCM",
+  "basis": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/f6663224a26d43ad33c246cdacebd55cc270dd49/research/integration/scm/2027-01-01-r215-context-conditional-information.md",
+  "sources": [
+    {
+      "creator": "Claude E. Shannon, 1948",
+      "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+      "author_reprint": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf#page=12",
+      "locator": "joint and conditional entropy, original paper citation and independent math",
+      "rights": "citation only"
+    },
+    {
+      "creator": "SuttaCentral Mahāsaṅgīti Tipiṭaka Buddhavasse 2500",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "locator": "27.1–29.1 doctrinal only",
+      "rights": "citation only"
+    }
+  ],
+  "toy": {
+    "scope": "abstract fair M,T independent of error variable E; Y=M xor T; Z=T xor E",
+    "rows": [
+      {
+        "error": [
+          0,
+          4
+        ],
+        "M_Y": 0,
+        "M_Z": 0,
+        "M_Y_Z": 1,
+        "context_exact": true,
+        "scope": "stipulated distribution"
+      },
+      {
+        "error": [
+          1,
+          4
+        ],
+        "M_Y": 0,
+        "M_Z": 0,
+        "M_Y_Z": 0.18872187554086717,
+        "context_exact": false,
+        "scope": "stipulated distribution"
+      },
+      {
+        "error": [
+          2,
+          4
+        ],
+        "M_Y": 0,
+        "M_Z": 0,
+        "M_Y_Z": 0,
+        "context_exact": false,
+        "scope": "stipulated distribution"
+      },
+      {
+        "error": [
+          3,
+          4
+        ],
+        "M_Y": 0,
+        "M_Z": 0,
+        "M_Y_Z": 0.18872187554086717,
+        "context_exact": false,
+        "scope": "stipulated distribution"
+      },
+      {
+        "error": [
+          4,
+          4
+        ],
+        "M_Y": 0,
+        "M_Z": 0,
+        "M_Y_Z": 1,
+        "context_exact": false,
+        "scope": "stipulated distribution"
+      }
+    ]
+  },
+  "limits": {
+    "actual_context_error": null,
+    "actual_field": null,
+    "actual_message": null,
+    "actual_sender": null,
+    "actual_device_effect": null,
+    "actual_interrealm_communication": null
+  },
+  "next": "Compare conditional information under dependent stipulated metadata error vs independent assumptions; no device tests."
+}

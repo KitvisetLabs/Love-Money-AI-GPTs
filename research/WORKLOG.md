@@ -1,4 +1,7 @@
 
+## SCM R216 | 2027-01-01
+Independent stipulated noise context, joint information vs zero marginals. Research-owner: Kanutsanan Pongpanna.
+
 ## R293 | 2027-01-01
 SAO qualification denominator and late event-year count; missing figure label conflict held. Research-owner: Kanutsanan Pongpanna.
 
