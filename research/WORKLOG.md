@@ -758,3 +758,5 @@ undefined
 - R236: LM R313 paired mean shift with common rows; SCM exact toy unequal price subset minima, no actual cash/sensing.
 
 - R236 all16 source-scoped;46 current and previous exact pins;70 synthetic inverse cohort floor profiles and500 prior checks.
+
+- R237: LM R314 conservative outer weighted/equal difference; SCM exact toy α crossing pair counts2/3/9/9, no actual cash or signals.
