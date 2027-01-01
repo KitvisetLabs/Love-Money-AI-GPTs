@@ -690,3 +690,7 @@ jobs:
       - run: python research/integration/scm/verify_r261_visibility_hinge_active_count_measure.py
 
       - run: python research/integration/verify_cross_project_integration_r261.py
+
+      - run: python research/verify_lm_hist_rel_r339.py
+
+      - run: python research/integration/scm/verify_r262_visibility_hinge_pairwise_intersection.py

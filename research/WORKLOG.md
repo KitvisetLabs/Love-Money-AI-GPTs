@@ -86,3 +86,5 @@ undefined
 - R261 exact descriptive factor sum and active hinge count length measure, no actual cash/sensing.
 
 - R261 all16,46 exact current/prior, SCM280 epsilon minima exact117 feasible163 held; AW1545 indexed archive CI pending snapshot.
+
+- R262 exact descriptive mean and residual magnitude sum; SCM 25 exact pairwise mean-axis intersection lengths; no money/sensing.
