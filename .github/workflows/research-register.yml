@@ -399,3 +399,5 @@ jobs:
       - run: python research/integration/scm/verify_r213_information_order_semantics_boundary.py
 
       - run: python research/integration/verify_cross_project_integration_r213.py
+
+      - run: python research/verify_lm_hist_rel_r291.py

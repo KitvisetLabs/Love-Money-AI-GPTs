@@ -1,4 +1,7 @@
 
+## R291 | 2027-01-01
+SAO audited denominators 7843/7837; conditional overlap 5442–5709, no matched IDs; DLA 7842 distinct. Research-owner: Kanutsanan Pongpanna.
+
 ## R213 | 2027-01-01
 A11 and B5 independent, 46/46 pins, new source-scoped research and abstract SCM information. Research-owner: Kanutsanan Pongpanna.
 

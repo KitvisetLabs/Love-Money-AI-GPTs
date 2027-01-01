@@ -1,0 +1,203 @@
+{
+  "packet": "LM-HIST-REL-R291",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "CORE historical local fiscal audit denominators and unlinked reporting quality margins",
+  "input": "fcedf5aded791bad60c1e84586a2bed62286850e",
+  "access_date": "2027-01-01",
+  "sources": [
+    {
+      "creator": "State Audit Office of Thailand",
+      "url": "https://www.audit.go.th/sites/default/files/files/article/%E0%B8%A3%E0%B8%B2%E0%B8%A2%E0%B8%87%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A8%E0%B8%B6%E0%B8%81%E0%B8%A9%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B2%E0%B8%B0%E0%B8%AB%E0%B9%8C%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%A1%E0%B8%B4%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%A9%E0%B8%B2%E0%B8%A7%E0%B8%B4%E0%B8%99%E0%B8%B1%E0%B8%A2%E0%B8%AF.pdf#page=39",
+      "locator": "PDF39 printed appendix32, local and special administration section6; visually checked exact table",
+      "rights": "citation and independently recalculated numerical facts only",
+      "source_bytes_verified": false
+    },
+    {
+      "creator": "Department of Local Administration",
+      "url": "https://asean.dla.go.th/public/article.do?lang=th&lv2Index=36&random=1792714487989",
+      "locator": "official population register 2025-12-16, direct text lines123–202",
+      "rights": "facts and original analysis only",
+      "source_bytes_verified": false
+    }
+  ],
+  "table": {
+    "years": [
+      2565,
+      2566,
+      2567,
+      2568
+    ],
+    "universe": [
+      7843,
+      7843,
+      7843,
+      7843
+    ],
+    "timely": [
+      7787,
+      7828,
+      7796,
+      7802
+    ],
+    "late": [
+      56,
+      15,
+      47,
+      35
+    ],
+    "not_submitted": [
+      "dash",
+      "dash",
+      "dash",
+      6
+    ],
+    "revision_or_incomplete": [
+      4926,
+      4912,
+      5237,
+      5709
+    ],
+    "no_revision_or_incomplete": [
+      2917,
+      2931,
+      2606,
+      2128
+    ],
+    "unmodified": [
+      7385,
+      7559,
+      7552,
+      7570
+    ],
+    "qualified": [
+      393,
+      246,
+      249,
+      235
+    ],
+    "adverse": [
+      13,
+      5,
+      4,
+      2
+    ],
+    "disclaimer": [
+      52,
+      33,
+      38,
+      30
+    ],
+    "opinion_total": [
+      7843,
+      7843,
+      7843,
+      7837
+    ],
+    "recommendation_yes": [
+      1,
+      1,
+      1,
+      464
+    ],
+    "recommendation_no": [
+      1,
+      1,
+      1,
+      7373
+    ],
+    "recommendation_total": [
+      2,
+      2,
+      2,
+      7837
+    ],
+    "fy68_printed_percentages": {
+      "revision_or_incomplete": 72.79,
+      "unmodified": 96.52,
+      "recommendation_yes": 5.92,
+      "recommendation_no": 94.01
+    },
+    "dla_2025_12_16": [
+      76,
+      2770,
+      4994,
+      2,
+      7842
+    ]
+  },
+  "derived": {
+    "fy68_audited": 7837,
+    "missing": 6,
+    "revision_delta_67_to_68": 472,
+    "unmodified_delta_67_to_68": 18,
+    "revision_pct_universe": 72.79102384291726,
+    "revision_pct_audited": 72.8467525838969,
+    "unmodified_pct_universe": 96.519189085809,
+    "unmodified_pct_audited": 96.5930840882991,
+    "conditional_overlap_bounds": [
+      5442,
+      5709
+    ],
+    "conditional_overlap_universe": 7837,
+    "conditional_modified_opinions": 267,
+    "dla_minus_sao_universe": -1
+  },
+  "limits": {
+    "actual_matched_reporting_unit_ids": null,
+    "actual_revision_overlap": null,
+    "actual_reason_for_fpo_proxy_gap": null,
+    "actual_fraud": null,
+    "actual_audit_cohort_equivalence": null,
+    "actual_post_revision_cash_flow": null
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "R292 compare SAO overview and provincial matched unit counts, hold cross-register identity",
+      "next": "R292 compare SAO overview and provincial matched unit counts, hold cross-register identity"
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "R292 compare SAO overview and provincial matched unit counts, hold cross-register identity",
+      "next": "R292 compare SAO overview and provincial matched unit counts, hold cross-register identity"
+    },
+    {
+      "id": "LM-SOC",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next_action": "R292 compare SAO overview and provincial matched unit counts, hold cross-register identity",
+      "next": "R292 compare SAO overview and provincial matched unit counts, hold cross-register identity"
+    },
+    {
+      "id": "LM-REL",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next_action": "R292 compare SAO overview and provincial matched unit counts, hold cross-register identity",
+      "next": "R292 compare SAO overview and provincial matched unit counts, hold cross-register identity"
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "R292 compare SAO overview and provincial matched unit counts, hold cross-register identity",
+      "next": "R292 compare SAO overview and provincial matched unit counts, hold cross-register identity"
+    },
+    {
+      "id": "LM-AI",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next_action": "R292 compare SAO overview and provincial matched unit counts, hold cross-register identity",
+      "next": "R292 compare SAO overview and provincial matched unit counts, hold cross-register identity"
+    },
+    {
+      "id": "LM-ATH",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next_action": "R292 compare SAO overview and provincial matched unit counts, hold cross-register identity",
+      "next": "R292 compare SAO overview and provincial matched unit counts, hold cross-register identity"
+    },
+    {
+      "id": "LM-FUT",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next_action": "R292 compare SAO overview and provincial matched unit counts, hold cross-register identity",
+      "next": "R292 compare SAO overview and provincial matched unit counts, hold cross-register identity"
+    }
+  ]
+}
