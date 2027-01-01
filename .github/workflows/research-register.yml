@@ -824,3 +824,7 @@ jobs:
       - run: python research/integration/scm/verify_r283_visibility_hinge_inverted_product_odds.py
 
       - run: python research/integration/verify_cross_project_integration_r283.py
+
+      - run: python research/verify_lm_hist_rel_r361.py
+
+      - run: python research/integration/scm/verify_r284_visibility_hinge_reciprocal_product_odds.py

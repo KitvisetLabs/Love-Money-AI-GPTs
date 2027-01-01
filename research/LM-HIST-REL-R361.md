@@ -1,0 +1,12 @@
+# LM-HIST-REL-R361 — Siam–US fiscal autonomy, monopoly and treaty chronology 1933–38
+Research-owner: Kanutsanan Pongpanna · A-core historical finance. [R360](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/e647d358b1fd5b292afba7aa85d42a8f0e3a8f61/research/LM-HIST-REL-R360.md).
+
+- [Prince Damras, Siamese Minister, D834](https://history.state.gov/historicaldocuments/frus1933v03/d834): Requests four article modifications; Art3 monopoly restriction and Art7 asymmetric customs treatment highlighted; not enacted.
+- [Phya Abhibal Rajamaitri, D938](https://history.state.gov/historicaldocuments/frus1936v04/d938): Termination notice states one year from receipt, not verified receipt date; seeks fiscal and jurisdictional autonomy.
+- [Edwin L. Neville reporting Siamese counterproposal, D1009](https://history.state.gov/historicaldocuments/frus1937v04/d1009): Counterproposal distinguishes immovable property reciprocity; not final title or approval.
+- [Cordell Hull, D1016](https://history.state.gov/historicaldocuments/frus1937v04/d1016): Authorizes signature and specifies monopoly notes in ratification; notification referenced next day.
+- [Final official treaty compilation](https://tile.loc.gov/storage-services/service/ll/lltreaties/lltreaties-ustbv011/lltreaties-ustbv011.pdf#page=1034) records signature13 Nov1937, effective1 Oct1938. [Article3](https://tile.loc.gov/storage-services/service/ll/lltreaties/lltreaties-ustbv011/lltreaties-ustbv011.pdf#page=1037) includes state monopoly exception. [Protocol and monopoly note](https://tile.loc.gov/storage-services/service/ll/lltreaties/lltreaties-ustbv011/lltreaties-ustbv011.pdf#page=1045) distinguish international-payment equal treatment and fair purchase treatment, rather than prohibition of monopoly. [Religious land note](https://tile.loc.gov/storage-services/service/ll/lltreaties/lltreaties-ustbv011/lltreaties-ustbv011.pdf#page=1047) separates existing rightful ownership from application for title and does not promise interference with religious authorities' land. Historical context only; no evidence of current KC site title.
+
+ระยะเวลาคำขอถึงหนังสือบอกเลิก 1116 วัน; หนังสือบอกเลิกถึงลงนามใหม่ 373 วัน (ไม่ใช่ระยะมีผลตามกฎหมาย เพราะวันได้รับหนังสือไม่ยืนยัน); ลงนามถึงมีผล 322 วัน; มีผลถึงประกาศ 4 วัน. สนธิสัญญาระบุสิทธิและเงื่อนไข มิใช่ผลการค้า/รายได้/สันติภาพที่วัดจริง.
+
+[Packet](datasets/LM-HIST-REL-R361.json) · `python research/verify_lm_hist_rel_r361.py`.

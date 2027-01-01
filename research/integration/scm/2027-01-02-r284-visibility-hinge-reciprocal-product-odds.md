@@ -1,0 +1,4 @@
+# SCM R284 — Reciprocal normalized product odds
+Research-owner: Kanutsanan Pongpanna · B-special SCM. [R283](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/e647d358b1fd5b292afba7aa85d42a8f0e3a8f61/research/integration/scm/2027-01-02-r283-visibility-hinge-inverted-product-odds.md), [Hernán et al.](https://doi.org/10.1097/01.ede.0000135174.63482.43), [Paṭṭhāna](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json) textual only. Exact reciprocal q/p of stipulated product odds p/q, not actual sensing, communication or field efficacy.
+
+[Packet](2027-01-02-r284-visibility-hinge-reciprocal-product-odds.json) · `python research/integration/scm/verify_r284_visibility_hinge_reciprocal_product_odds.py`.

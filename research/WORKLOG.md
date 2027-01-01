@@ -176,3 +176,5 @@ undefined
 - R283 five primary FRUS diplomatic papers, collateral request vs approval scope; SCM exact odds inversion, no actual sensing.
 
 - R283 all16,46 current/historical pins exact; 32 maximin cases,61140 case combinations, 4 same-target improvements; AW5018 actual checks each; FRUS collateral interpretation no implementation.
+
+- R284 primary treaty negotiation/final records from FRUS and Bevans; SCM reciprocal stipulated product odds, no actual sensing.
