@@ -1,4 +1,7 @@
 
+## R215 | 2027-01-01
+A11 and B5 independent; 46/46 source pins; SCM conditional context and reporting vs population weights. Research-owner: Kanutsanan Pongpanna.
+
 ## SCM R215 | 2027-01-01
 Pure context-conditioned information 0/1 bits; no actual source or contact. Research-owner: Kanutsanan Pongpanna.
 
