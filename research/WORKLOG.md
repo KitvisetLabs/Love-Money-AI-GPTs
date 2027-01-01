@@ -701,3 +701,5 @@ undefined
 - [SCM R212 energy/flux](integration/scm/2027-01-01-r212-energy-density-flux-meaning-boundary.md): equal energy density with opposite flux, static contrast; no measured effect.
 
 - [R212 integration](integration/CROSS_PROJECT_INTEGRATION_R212.md): 46 current/46 prior exact, reporting weights and theory energy flux; source CI passed.
+
+- 2027-01-01 R226: R303 historical composition, distinct SCM joint audit weighting; exact machine packets and tests; no actual causal or spiritual claims. Research-owner: Kanutsanan Pongpanna.

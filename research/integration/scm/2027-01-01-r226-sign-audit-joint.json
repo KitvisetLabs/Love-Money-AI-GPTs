@@ -1,0 +1,316 @@
+{
+  "round": "R226",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "SPECIAL:SCM",
+  "basis": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/00ffba2caacd7f91a0c14fb8821092333d8ec7d9/research/integration/scm/2027-01-01-r225-weight-sensitivity.md",
+  "sources": [
+    {
+      "creator": "Hernán, Hernández-Díaz, Robins (2004)",
+      "url": "https://doi.org/10.1097/01.ede.0000135174.63482.43",
+      "locator": "selection bias common effects, indexed primary abstract",
+      "rights": "citation only"
+    },
+    {
+      "creator": "Claude E. Shannon",
+      "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+      "locator": "information theory",
+      "rights": "citation only"
+    },
+    {
+      "creator": "SuttaCentral Mahāsaṅgīti Tipiṭaka Buddhavasse 2500",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "locator": "27.1–29.1 doctrinal only",
+      "rights": "citation only"
+    }
+  ],
+  "toy": {
+    "original_n": 16,
+    "retained_n": 8,
+    "retained": [
+      [
+        3,
+        1,
+        1,
+        3
+      ],
+      [
+        1,
+        3,
+        3,
+        1
+      ]
+    ],
+    "missing_row": [
+      4,
+      4
+    ],
+    "table_weights": "one per feasible cell-count table",
+    "assignment_weights": "stipulated independent Bernoulli column probabilities p=1/4,1/2,3/4; integer numerator weights C(4,u)C(4,c-u)*a^c*b^(8-c) with (a,b)=(1,3),(1,1),(3,1)",
+    "cases": [
+      {
+        "max": 4,
+        "i": 0,
+        "p": "1/4",
+        "t": [
+          [
+            1053,
+            5670,
+            17496
+          ],
+          [
+            0,
+            0,
+            15471
+          ]
+        ],
+        "nonAuditPositive": "216/299",
+        "auditPositive": "1/1",
+        "audited": 15471,
+        "total": 39690
+      },
+      {
+        "max": 4,
+        "i": 0,
+        "p": "1/2",
+        "t": [
+          [
+            5,
+            22,
+            40
+          ],
+          [
+            0,
+            0,
+            87
+          ]
+        ],
+        "nonAuditPositive": "40/67",
+        "auditPositive": "1/1",
+        "audited": 87,
+        "total": 154
+      },
+      {
+        "max": 4,
+        "i": 0,
+        "p": "3/4",
+        "t": [
+          [
+            189,
+            1350,
+            792
+          ],
+          [
+            0,
+            0,
+            5103
+          ]
+        ],
+        "nonAuditPositive": "88/259",
+        "auditPositive": "1/1",
+        "audited": 5103,
+        "total": 7434
+      },
+      {
+        "max": 4,
+        "i": 1,
+        "p": "1/4",
+        "t": [
+          [
+            8748,
+            5670,
+            1053
+          ],
+          [
+            24219,
+            0,
+            0
+          ]
+        ],
+        "nonAuditPositive": "13/191",
+        "auditPositive": "0/1",
+        "audited": 24219,
+        "total": 39690
+      },
+      {
+        "max": 4,
+        "i": 1,
+        "p": "1/2",
+        "t": [
+          [
+            60,
+            22,
+            5
+          ],
+          [
+            67,
+            0,
+            0
+          ]
+        ],
+        "nonAuditPositive": "5/87",
+        "auditPositive": "0/1",
+        "audited": 67,
+        "total": 154
+      },
+      {
+        "max": 4,
+        "i": 1,
+        "p": "3/4",
+        "t": [
+          [
+            3564,
+            1350,
+            189
+          ],
+          [
+            2331,
+            0,
+            0
+          ]
+        ],
+        "nonAuditPositive": "1/27",
+        "auditPositive": "0/1",
+        "audited": 2331,
+        "total": 7434
+      },
+      {
+        "max": 6,
+        "i": 0,
+        "p": "1/4",
+        "t": [
+          [
+            1161,
+            5724,
+            31266
+          ],
+          [
+            0,
+            0,
+            3303
+          ]
+        ],
+        "nonAuditPositive": "386/471",
+        "auditPositive": "1/1",
+        "audited": 3303,
+        "total": 41454
+      },
+      {
+        "max": 6,
+        "i": 0,
+        "p": "1/2",
+        "t": [
+          [
+            9,
+            28,
+            130
+          ],
+          [
+            0,
+            0,
+            71
+          ]
+        ],
+        "nonAuditPositive": "130/167",
+        "auditPositive": "1/1",
+        "audited": 71,
+        "total": 238
+      },
+      {
+        "max": 6,
+        "i": 0,
+        "p": "3/4",
+        "t": [
+          [
+            1161,
+            5724,
+            10242
+          ],
+          [
+            0,
+            0,
+            24327
+          ]
+        ],
+        "nonAuditPositive": "1138/1903",
+        "auditPositive": "1/1",
+        "audited": 24327,
+        "total": 41454
+      },
+      {
+        "max": 6,
+        "i": 1,
+        "p": "1/4",
+        "t": [
+          [
+            10242,
+            5724,
+            1161
+          ],
+          [
+            24327,
+            0,
+            0
+          ]
+        ],
+        "nonAuditPositive": "129/1903",
+        "auditPositive": "0/1",
+        "audited": 24327,
+        "total": 41454
+      },
+      {
+        "max": 6,
+        "i": 1,
+        "p": "1/2",
+        "t": [
+          [
+            130,
+            28,
+            9
+          ],
+          [
+            71,
+            0,
+            0
+          ]
+        ],
+        "nonAuditPositive": "9/167",
+        "auditPositive": "0/1",
+        "audited": 71,
+        "total": 238
+      },
+      {
+        "max": 6,
+        "i": 1,
+        "p": "3/4",
+        "t": [
+          [
+            31266,
+            5724,
+            1161
+          ],
+          [
+            3303,
+            0,
+            0
+          ]
+        ],
+        "nonAuditPositive": "43/1413",
+        "auditPositive": "0/1",
+        "audited": 3303,
+        "total": 41454
+      }
+    ]
+  },
+  "limits": {
+    "actual_retention": null,
+    "actual_unretained_agreement": null,
+    "actual_causal_relation": null,
+    "actual_field": null,
+    "actual_source": null,
+    "actual_device_effect": null,
+    "actual_interrealm_communication": null
+  },
+  "next": "R227 compare whether audit/no-audit reweighting sharpens conditional sign under a distinct toy support",
+  "owner_ethics": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/6ec8b03a1b4c277658fea4e40bb7bc42df782090/research/integration/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md"
+}

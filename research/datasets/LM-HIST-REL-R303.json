@@ -1,0 +1,260 @@
+{
+  "packet": "LM-HIST-REL-R303",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "Compare Na Pho six labels with Buriram reported province, denominators only",
+  "input_pins": [
+    {
+      "commit": "00ffba2caacd7f91a0c14fb8821092333d8ec7d9",
+      "path": "research/datasets/LM-HIST-REL-R302.json"
+    },
+    {
+      "commit": "a9efc63d89f630e82236d3c6874e5a82fb80abaa",
+      "path": "research/datasets/LM-HIST-REL-R301.json"
+    }
+  ],
+  "access_date": "2027-01-01",
+  "sources": [
+    {
+      "creator": "Department of Local Administration, Thailand",
+      "title": "ข้อมูลรายได้ขององค์กรปกครองส่วนท้องถิ่น ประจำปีงบประมาณ พ.ศ. 2568",
+      "url": "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=114",
+      "locator": "PDF p114 printed109 municipality row24 and p116 printed111 SAO rows110–114; exact source bytes visually inspected R224; six district-label matches across Buriram listing.",
+      "sha256": "eaec11b535af8632c81b01e14be46379fdf2c8e7b15ef87c4b01f6d04125c408",
+      "bytes": 7335306,
+      "pages": 228,
+      "rights": "public factual numeric transcription and original analysis only; exact license version unknown; no PDF redistributed",
+      "paired_pages": [
+        "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=116"
+      ]
+    },
+    {
+      "creator": "DLA",
+      "url": "https://opendata.dla.go.th/en/dataset/localincome/resource/23cecb0f-5bad-44a6-be48-656c58cd915c",
+      "locator": "catalog Open Data Common displayed; resource range FY2563–68",
+      "rights": "citation only"
+    },
+    {
+      "creator": "Department of Local Administration, Thailand",
+      "title": "ข้อมูลรายได้ขององค์กรปกครองส่วนท้องถิ่น ประจำปีงบประมาณ พ.ศ. 2568",
+      "url": "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=38",
+      "locator": "PDF p38 printed33 rows 29/44, p39 printed34 row49 and total; visual verified R223 on identical bytes.",
+      "sha256": "eaec11b535af8632c81b01e14be46379fdf2c8e7b15ef87c4b01f6d04125c408",
+      "bytes": 7335306,
+      "pages": 228,
+      "rights": "public factual numeric transcription and original analysis only; exact license version unknown; no PDF redistributed",
+      "paired_pages": [
+        "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=39"
+      ]
+    }
+  ],
+  "year": 2568,
+  "population_reference": "2024-09-30 (30 Sep 2567 in report)",
+  "units": {
+    "revenue": "0.01 million THB displayed, not unrounded",
+    "area": "0.01 km2",
+    "population": "people in report",
+    "n": "organizations in report"
+  },
+  "categories": [
+    "own revenue",
+    "state allocation",
+    "subsidies",
+    "printed total"
+  ],
+  "rows": [
+    {
+      "name": "ทต.นาโพธิ์",
+      "pop": 3611,
+      "area": 1850,
+      "revenue": [
+        447,
+        2392,
+        3702,
+        6541
+      ],
+      "own_pct": 6.833817459104113,
+      "state_pct": 36.569331906436325,
+      "subsidy_pct": 56.596850634459564,
+      "percap": 18114.095818332873,
+      "areaPerCap": 5123.2345610634175
+    },
+    {
+      "name": "อบต.ดอนกอก",
+      "pop": 7776,
+      "area": 4500,
+      "revenue": [
+        76,
+        2567,
+        2906,
+        5548
+      ],
+      "own_pct": 1.36986301369863,
+      "state_pct": 46.26892573900505,
+      "subsidy_pct": 52.379235760634465,
+      "percap": 7134.77366255144,
+      "areaPerCap": 5787.037037037037
+    },
+    {
+      "name": "อบต.นาโพธิ์",
+      "pop": 3491,
+      "area": 3850,
+      "revenue": [
+        23,
+        1853,
+        2149,
+        4025
+      ],
+      "own_pct": 0.5714285714285714,
+      "state_pct": 46.037267080745345,
+      "subsidy_pct": 53.391304347826086,
+      "percap": 11529.64766542538,
+      "areaPerCap": 11028.358636493842
+    },
+    {
+      "name": "อบต.บ้านคู",
+      "pop": 6467,
+      "area": 6300,
+      "revenue": [
+        51,
+        2327,
+        2695,
+        5073
+      ],
+      "own_pct": 1.0053222945002958,
+      "state_pct": 45.87029371180761,
+      "subsidy_pct": 53.12438399369209,
+      "percap": 7844.441008195454,
+      "areaPerCap": 9741.76588835627
+    },
+    {
+      "name": "อบต.บ้านดู่",
+      "pop": 5054,
+      "area": 4200,
+      "revenue": [
+        27,
+        2074,
+        2250,
+        4351
+      ],
+      "own_pct": 0.6205470006894966,
+      "state_pct": 47.667202941852445,
+      "subsidy_pct": 51.71225005745806,
+      "percap": 8609.022556390977,
+      "areaPerCap": 8310.249307479224
+    },
+    {
+      "name": "อบต.ศรีสว่าง",
+      "pop": 4911,
+      "area": 3500,
+      "revenue": [
+        36,
+        1944,
+        3103,
+        5083
+      ],
+      "own_pct": 0.7082431634861303,
+      "state_pct": 38.245130828251035,
+      "subsidy_pct": 61.046626008262834,
+      "percap": 10350.23416819385,
+      "areaPerCap": 7126.858073712075
+    },
+    {
+      "name": "6 Na Pho labels",
+      "pop": 31310,
+      "area": 24200,
+      "revenue": [
+        660,
+        13157,
+        16805,
+        30621
+      ],
+      "own_pct": 2.1553835603017535,
+      "state_pct": 42.96724470134875,
+      "subsidy_pct": 54.88063747101662,
+      "percap": 9779.94251038007,
+      "areaPerCap": 7729.160012775471
+    },
+    {
+      "name": "Buriram province row",
+      "pop": 1565285,
+      "area": 1037798,
+      "revenue": [
+        50195,
+        609659,
+        758831,
+        1418685
+      ],
+      "own_pct": 3.5381356678896303,
+      "state_pct": 42.97352830261827,
+      "subsidy_pct": 53.4883360294921,
+      "percap": 9063.429343538077,
+      "areaPerCap": 6630.08972806869
+    }
+  ],
+  "denominator_difference": {
+    "own_pct": -1.3827521075878768,
+    "state_pct": -0.006283601269522876,
+    "subsidy_pct": 1.3923014415245163,
+    "percap": 716.5131668419926,
+    "areaPerCap": 1099.0702847067805
+  },
+  "limits": {
+    "person_receipt": null,
+    "site_funding": null,
+    "actual_unrounded": null,
+    "causal_policy_effect": null,
+    "entitlement": null,
+    "total_district_economic_budget": null
+  },
+  "handoff": "R304 distinguish matched municipality and SAO organization types; do not add geographically overlapping PAO or infer payment to individuals",
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_SOURCE_TABLE_AND_COMPOSITION",
+      "next": "R304 matched organization type comparator",
+      "next_action": "R304 matched organization type comparator"
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_SOURCE_TABLE_AND_COMPOSITION",
+      "next": "R304 matched organization type comparator",
+      "next_action": "R304 matched organization type comparator"
+    },
+    {
+      "id": "LM-SOC",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R304 matched organization type comparator",
+      "next_action": "R304 matched organization type comparator"
+    },
+    {
+      "id": "LM-REL",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R304 matched organization type comparator",
+      "next_action": "R304 matched organization type comparator"
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_SOURCE_TABLE_AND_COMPOSITION",
+      "next": "R304 matched organization type comparator",
+      "next_action": "R304 matched organization type comparator"
+    },
+    {
+      "id": "LM-AI",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R304 matched organization type comparator",
+      "next_action": "R304 matched organization type comparator"
+    },
+    {
+      "id": "LM-ATH",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R304 matched organization type comparator",
+      "next_action": "R304 matched organization type comparator"
+    },
+    {
+      "id": "LM-FUT",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R304 matched organization type comparator",
+      "next_action": "R304 matched organization type comparator"
+    }
+  ]
+}

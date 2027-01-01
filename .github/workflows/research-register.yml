@@ -471,3 +471,8 @@ jobs:
       - run: python research/integration/scm/verify_r225_weight_sensitivity.py
 
       - run: python research/integration/verify_cross_project_integration_r225.py
+
+      - name: Verify R303 and R226 synthetic audit
+        run: |
+          python research/verify_lm_hist_rel_r303.py
+          python research/integration/scm/verify_r226_sign_audit_joint.py
