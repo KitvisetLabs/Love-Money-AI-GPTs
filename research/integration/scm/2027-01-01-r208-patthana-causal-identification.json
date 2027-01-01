@@ -1,0 +1,131 @@
+{
+  "round": "R208",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "SPECIAL:SCM",
+  "source_basis": [
+    {
+      "creator": "SuttaCentral, Ayya Agganyani English translation of Paṭṭhāna Nikkhepavāra",
+      "url": "https://suttacentral.net/patthana1.1/en/agganyani?highlight=false&lang=en&reference=none",
+      "locator": "§6 co-nascence, §7 mutuality; search index inspected, direct page JS blocked",
+      "scope": "citation-only, full text not independently retrieved",
+      "full_text_verified": false
+    },
+    {
+      "creator": "Mahachulalongkornrajavidyalaya Thai Tipitaka, 84000 index",
+      "url": "https://84000.org/tipitaka/pitaka_item/m_siri.php?B=40&fontsz=0&siri=7",
+      "locator": "vol40 p7 sahajāta; indexed excerpt",
+      "scope": "citation-only, direct access blocked",
+      "full_text_verified": false
+    },
+    {
+      "creator": "Mahachulalongkornrajavidyalaya Thai Tipitaka, 84000 index",
+      "url": "https://84000.org/tipitaka/read/m_siri.php?B=40&fontsz=0&siri=8",
+      "locator": "vol40 p7 aññamañña and nissaya, indexed excerpt",
+      "scope": "citation-only, direct access blocked",
+      "full_text_verified": false
+    },
+    {
+      "creator": "Judea Pearl",
+      "url": "https://doi.org/10.1093/biomet/82.4.669",
+      "locator": "Biometrika 82(4) 669–688, abstract, causal identification methods",
+      "scope": "reference only; independent toy construction",
+      "full_text_verified": false
+    }
+  ],
+  "base": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/183a40eb063d9011ef71d77213f017c1b5ff1074/research/integration/scm/2027-01-01-r207-hair-perception-piloerection-evidence.md",
+  "variables": {
+    "F": "indicator of reported attention, not citta measurement",
+    "D": "stipulated binary ordinary device state; no observed device",
+    "U": "abstract shared context; not a supernatural entity",
+    "E": "electric-field mediator unobserved and not modeled"
+  },
+  "models": {
+    "direct": {
+      "F_fair": true,
+      "noise_flip": [
+        3,
+        8
+      ],
+      "D": "F xor N"
+    },
+    "shared": {
+      "U_fair": true,
+      "F_flip": [
+        1,
+        4
+      ],
+      "D_flip": [
+        1,
+        4
+      ],
+      "F": "U xor A",
+      "D": "U xor B",
+      "noise_independence_stipulated": true
+    }
+  },
+  "observational_order": [
+    "00",
+    "01",
+    "10",
+    "11"
+  ],
+  "observational_joint": [
+    [
+      5,
+      16
+    ],
+    [
+      3,
+      16
+    ],
+    [
+      3,
+      16
+    ],
+    [
+      5,
+      16
+    ]
+  ],
+  "interventions": {
+    "direct": [
+      [
+        3,
+        8
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "shared": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "order": [
+      "do(F=0)",
+      "do(F=1)"
+    ],
+    "contrast_direct": [
+      1,
+      4
+    ],
+    "contrast_shared": [
+      0,
+      1
+    ]
+  },
+  "limits": {
+    "actual_observation": null,
+    "actual_field_strength": null,
+    "actual_device_causal_effect": null,
+    "actual_spiritual_causal_effect": null
+  },
+  "next": "Separate physical carrier E from attention proxy and ordinary contextual confounds; obtain primary textbook or source pins on charge transport; no hardware construction until evidence."
+}
