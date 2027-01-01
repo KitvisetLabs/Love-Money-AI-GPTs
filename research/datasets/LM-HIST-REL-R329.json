@@ -1,0 +1,64 @@
+{
+  "packet": "LM-HIST-REL-R329",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "Conservative normalized-minus-raw HHI difference shift",
+  "sources": [
+    {
+      "creator": "Department of Local Administration, Thailand",
+      "title": "ข้อมูลรายได้ขององค์กรปกครองส่วนท้องถิ่น ประจำปีงบประมาณ พ.ศ. 2568",
+      "url": "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=114",
+      "locator": "PDF p114 printed109 municipality row24 and p116 printed111 SAO rows110–114; exact source bytes visually inspected R224; six district-label matches across Buriram listing.",
+      "sha256": "eaec11b535af8632c81b01e14be46379fdf2c8e7b15ef87c4b01f6d04125c408",
+      "bytes": 7335306,
+      "pages": 228,
+      "rights": "public factual numeric transcription and original analysis only; exact license version unknown; no PDF redistributed",
+      "paired_pages": [
+        "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=116"
+      ]
+    },
+    {
+      "creator": "DLA",
+      "url": "https://opendata.dla.go.th/en/dataset/localincome/resource/23cecb0f-5bad-44a6-be48-656c58cd915c",
+      "locator": "catalog Open Data Common displayed; resource range FY2563–68",
+      "rights": "citation only"
+    }
+  ],
+  "input_pins": [
+    {
+      "commit": "bec8074aa480a5f5241ed60370eab6e8471c87f3",
+      "path": "research/datasets/LM-HIST-REL-R328.json"
+    }
+  ],
+  "shift_outer": [
+    {
+      "component": 0,
+      "min": "1265912454674917395167/15618039136502133504040",
+      "max": "1436770755744970303583/15618039136502133504040"
+    },
+    {
+      "component": 1,
+      "min": "29543531478526194556141625561303/894275051017525571772882088762320",
+      "max": "19707344719028644835328665115863/596183367345017047848588059174880"
+    },
+    {
+      "component": 2,
+      "min": "594902048636620302075157/17759008524188250173070750",
+      "max": "595495101739824600034801/17759008524188250173070750"
+    },
+    {
+      "component": 3,
+      "min": "35229658624634312769024132800563997/1050863815252300562862980890433664800",
+      "max": "35256342748599288424429850335299089/1051175697231832816285070071103621448"
+    }
+  ],
+  "scope": "Subtract separate exact marginal boxes, shared data dependence not captured; conservative outer not sharp.",
+  "limits": {
+    "person_receipt": null,
+    "site_funding": null,
+    "actual_unrounded": null,
+    "causal_policy_effect": null,
+    "entitlement": null,
+    "total_district_economic_budget": null
+  },
+  "next": "Derive exact normalization shift as joint functional of shared rows."
+}
