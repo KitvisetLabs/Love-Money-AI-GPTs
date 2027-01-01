@@ -1,4 +1,7 @@
 
+## SCM R219 | 2027-01-01
+Abstract retained agreement p bounds include null; no actual observation. Research-owner: Kanutsanan Pongpanna.
+
 ## R296 | 2027-01-01
 FPO FIT_D118 definition, old DGA vs direct DLA metadata, PDF resource scope held. Research-owner: Kanutsanan Pongpanna.
 
