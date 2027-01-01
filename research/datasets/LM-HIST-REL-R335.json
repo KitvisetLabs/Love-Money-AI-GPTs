@@ -1,0 +1,104 @@
+{
+  "packet": "LM-HIST-REL-R335",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "Normalized/raw HHI magnitude conditional bounds and rank",
+  "sources": [
+    {
+      "creator": "Department of Local Administration, Thailand",
+      "title": "ข้อมูลรายได้ขององค์กรปกครองส่วนท้องถิ่น ประจำปีงบประมาณ พ.ศ. 2568",
+      "url": "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=114",
+      "locator": "PDF p114 printed109 municipality row24 and p116 printed111 SAO rows110–114; exact source bytes visually inspected R224; six district-label matches across Buriram listing.",
+      "sha256": "eaec11b535af8632c81b01e14be46379fdf2c8e7b15ef87c4b01f6d04125c408",
+      "bytes": 7335306,
+      "pages": 228,
+      "rights": "public factual numeric transcription and original analysis only; exact license version unknown; no PDF redistributed",
+      "paired_pages": [
+        "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=116"
+      ]
+    },
+    {
+      "creator": "DLA",
+      "url": "https://opendata.dla.go.th/en/dataset/localincome/resource/23cecb0f-5bad-44a6-be48-656c58cd915c",
+      "locator": "catalog Open Data Common displayed; resource range FY2563–68",
+      "rights": "citation only"
+    }
+  ],
+  "input_pins": [
+    {
+      "commit": "1911f29660e66a9c13d36ef741e8df981e979e7f",
+      "path": "research/datasets/LM-HIST-REL-R334.json"
+    }
+  ],
+  "component_order": [
+    "own",
+    "allocated",
+    "subsidy",
+    "total"
+  ],
+  "magnitude_bounds": [
+    {
+      "component": 0,
+      "bounds": [
+        "20610098521596126223/15259910200859461500",
+        "8303420980319513651277301557264032667579312440567528249639/6096307186645817143064577872004199210077399187429310341600"
+      ]
+    },
+    {
+      "component": 1,
+      "bounds": [
+        "87493752517494/3034651323590425",
+        "795994053990246/27305237472731525"
+      ]
+    },
+    {
+      "component": 2,
+      "bounds": [
+        "4018587372098996/60983835894727295",
+        "54055159435564/812612388720985"
+      ]
+    },
+    {
+      "component": 3,
+      "bounds": [
+        "9682450376799909514077592654069367/166568666681321113183109238070297925",
+        "21850605457364508048093941628107/374057009414079005955533651680293"
+      ]
+    }
+  ],
+  "ascending_rank": [
+    1,
+    3,
+    2,
+    0
+  ],
+  "adjacent_gaps": [
+    {
+      "lower": 1,
+      "upper": 3,
+      "min": "1054351508776364440306263901298343114092704429241/36385575993997890288369927937181934858345762316685",
+      "max": "4797331051904859469049640256941810921336932819/162161799816672988576113238904845468824425142075"
+    },
+    {
+      "lower": 3,
+      "upper": 2,
+      "min": "170647037064183351406059375812115091292666205263/22811431277380656985004725465901975513035760697435",
+      "max": "227163341012870816843464075164960061776744367641/27071152423595578985155396400297864543161729891225"
+    },
+    {
+      "lower": 2,
+      "upper": 0,
+      "min": "3184628902505844385890080920020731/2480078415997626603615144169915500",
+      "max": "96375183870389924584655912601100921727359169904336511430254976583762032581/74355239406851030937898741353950594733932767429802250327950576331058794400"
+    }
+  ],
+  "scope": "Each normalized/raw factor interval excludes zero; absolute magnitude reverses order of negative factors only. Allocated < total < subsidy < own, all adjacent conservative gap bounds positive. Own amplification above1, other three attenuation in magnitude below1, not actual money or sharp simultaneous endpoint claims.",
+  "limits": {
+    "person_receipt": null,
+    "site_funding": null,
+    "actual_unrounded": null,
+    "causal_policy_effect": null,
+    "entitlement": null,
+    "total_district_economic_budget": null
+  },
+  "next": "Compare exact attenuation differences 1−|normalized/raw| across three attenuated components; separate own amplification from attenuation."
+}

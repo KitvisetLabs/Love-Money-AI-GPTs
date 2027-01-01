@@ -1073,3 +1073,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - R257: [LM normalized/raw factors](research/LM-HIST-REL-R334.md) · [SCM first-positive threshold order](research/integration/scm/2027-01-01-r257-visibility-hinge-threshold-rank.md).
 
 - [R257 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R257.md) · [A11](research/integration/core_research_round_r257.json) · [B5](research/integration/special_research_round_r257.json).
+
+- R258: [LM factor magnitude rank](research/LM-HIST-REL-R335.md) · [SCM arbitrary-mean hinge gap](research/integration/scm/2027-01-01-r258-visibility-hinge-arbitrary-mean.md).

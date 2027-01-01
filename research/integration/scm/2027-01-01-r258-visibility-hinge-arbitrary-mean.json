@@ -1,0 +1,183 @@
+{
+  "round": "R258",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "SPECIAL:SCM",
+  "basis": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/1911f29660e66a9c13d36ef741e8df981e979e7f/research/integration/scm/2027-01-01-r257-visibility-hinge-threshold-rank.md",
+  "sources": [
+    {
+      "creator": "Hernán, Hernández-Díaz, Robins (2004)",
+      "url": "https://doi.org/10.1097/01.ede.0000135174.63482.43",
+      "locator": "selection bias common effects, indexed primary abstract",
+      "rights": "citation only"
+    },
+    {
+      "creator": "Claude E. Shannon",
+      "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+      "locator": "information theory",
+      "rights": "citation only"
+    },
+    {
+      "creator": "SuttaCentral Mahāsaṅgīti Tipiṭaka Buddhavasse 2500",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "locator": "27.1–29.1 doctrinal only",
+      "rights": "citation only"
+    }
+  ],
+  "owner_ethics": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md",
+  "scope": "Symmetric spread d about arbitrary stipulated fixed mean m has 0≤d≤min(m,1−m); one hinge c, slope drop b gives Jensen gap b/2 max(0,d−|c−m|). Compare m=1/4,1/2,3/4; active threshold must be strictly less than max spread. No actual distribution, observation, sensing or communication.",
+  "limits": {
+    "actual_retention": null,
+    "actual_unretained_agreement": null,
+    "actual_causal_relation": null,
+    "actual_field": null,
+    "actual_source": null,
+    "actual_device_effect": null,
+    "actual_interrealm_communication": null
+  },
+  "next": "Characterize mean intervals in which each hinge is reachable by maximal symmetric spread, exact analytic condition.",
+  "means": [
+    {
+      "mean": "1/4",
+      "max_spread": "1/4",
+      "rows": [
+        {
+          "k": 1,
+          "threshold": "26741/44828",
+          "active": false,
+          "gap": "0/1"
+        },
+        {
+          "k": 2,
+          "threshold": "6611133695/19354650812",
+          "active": false,
+          "gap": "0/1"
+        },
+        {
+          "k": 3,
+          "threshold": "1443516268463119/2187947419163924",
+          "active": false,
+          "gap": "0/1"
+        },
+        {
+          "k": 4,
+          "threshold": "141506545871/696477424892",
+          "active": true,
+          "gap": "87021491747808214544/2460631986000367093971"
+        },
+        {
+          "k": 5,
+          "threshold": "1878257/17419924",
+          "active": true,
+          "gap": "383385110761/2070136792836"
+        },
+        {
+          "k": 6,
+          "threshold": null,
+          "active": false,
+          "gap": "0/1"
+        }
+      ],
+      "active_rank": [
+        5,
+        4
+      ]
+    },
+    {
+      "mean": "1/2",
+      "max_spread": "1/2",
+      "rows": [
+        {
+          "k": 1,
+          "threshold": "7767/22414",
+          "active": true,
+          "gap": "4079410/21304473"
+        },
+        {
+          "k": 2,
+          "threshold": "443117748/4838662703",
+          "active": true,
+          "gap": "167886120077557798/825095727489174399"
+        },
+        {
+          "k": 3,
+          "threshold": "448264706836069/1093973709581962",
+          "active": true,
+          "gap": "8078594345858730969435796/70922729790883359392879295"
+        },
+        {
+          "k": 4,
+          "threshold": "8153202588/174119356223",
+          "active": true,
+          "gap": "36043981555714982/105309727349260329"
+        },
+        {
+          "k": 5,
+          "threshold": "3116619/8709962",
+          "active": true,
+          "gap": "383385110761/2070136792836"
+        },
+        {
+          "k": 6,
+          "threshold": null,
+          "active": false,
+          "gap": "0/1"
+        }
+      ],
+      "active_rank": [
+        4,
+        2,
+        1,
+        5,
+        3
+      ]
+    },
+    {
+      "mean": "3/4",
+      "max_spread": "1/4",
+      "rows": [
+        {
+          "k": 1,
+          "threshold": "4327/44828",
+          "active": true,
+          "gap": "4079410/21304473"
+        },
+        {
+          "k": 2,
+          "threshold": "3066191711/19354650812",
+          "active": true,
+          "gap": "12548123900080048/275031909163058133"
+        },
+        {
+          "k": 3,
+          "threshold": "349542558881157/2187947419163924",
+          "active": true,
+          "gap": "8078594345858730969435796/70922729790883359392879295"
+        },
+        {
+          "k": 4,
+          "threshold": "206732166575/696477424892",
+          "active": false,
+          "gap": "0/1"
+        },
+        {
+          "k": 5,
+          "threshold": "10588219/17419924",
+          "active": false,
+          "gap": "0/1"
+        },
+        {
+          "k": 6,
+          "threshold": null,
+          "active": false,
+          "gap": "0/1"
+        }
+      ],
+      "active_rank": [
+        1,
+        2,
+        3
+      ]
+    }
+  ]
+}

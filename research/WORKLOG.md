@@ -70,3 +70,5 @@ undefined
 - R257 exact ratio-factor gaps; SCM threshold ordering six regimes, no actual cash or sensing.
 
 - R257 all16,46 exact current/prior plus2 band partitions; SCM35280 independent grid records; AW1521 indexed; Kit supplemental raw metadata actual.
+
+- R258 exact magnitude rank; SCM arbitrary fixed mean visibility hinge, 18 checks, no actual cash/sensing.
