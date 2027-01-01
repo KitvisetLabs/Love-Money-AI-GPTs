@@ -1,3 +1,5 @@
+- **LM CORE R284:** [ดุลสิ้นปี FY67 และเงินกู้](research/LM-HIST-REL-R284.md) · [machine packet](research/datasets/LM-HIST-REL-R284.json).
+
 - **R206:** [A11/B5 และ LMH architecture](research/integration/CROSS_PROJECT_INTEGRATION_R206.md) · [GitHub-first](research/integration/GITHUB_FIRST_RESEARCH_PUBLICATION_2027-01-01.md)
 
 - **LM CORE R283:** [หนี้และยอดฐาน FY2567](research/LM-HIST-REL-R283.md) · [machine packet](research/datasets/LM-HIST-REL-R283.json).
