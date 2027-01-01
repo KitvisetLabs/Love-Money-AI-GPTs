@@ -596,3 +596,5 @@ jobs:
       - run: python research/verify_lm_hist_rel_r323.py
 
       - run: python research/integration/scm/verify_r246_all_k_minimax.py
+
+      - run: python research/integration/verify_cross_project_integration_r246.py
