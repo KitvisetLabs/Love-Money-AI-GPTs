@@ -168,3 +168,5 @@ undefined
 - R281 all16,46 exact current/prior; SCM unrestricted DP10578 transitions19 fronts new N16K4; AW1665 indexed and4982 actual tests passed. Initial W131 format failure preserved and corrected.
 
 - R282 exact normalized historical gap recovery and stipulated SCM product odds; no actual money/sensing.
+
+- R282 supplemental: four FRUS correspondence sources; treaty rights, reciprocity and domestic registration distinct.

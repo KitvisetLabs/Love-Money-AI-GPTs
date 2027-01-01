@@ -814,3 +814,5 @@ jobs:
       - run: python research/verify_lm_hist_rel_r359.py
 
       - run: python research/integration/scm/verify_r282_visibility_hinge_normalized_product_odds.py
+
+      - run: python research/verify_lm_hist_rel_r282_siam_commercial_reciprocity.py
