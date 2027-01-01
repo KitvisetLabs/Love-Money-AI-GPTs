@@ -164,3 +164,5 @@ undefined
 - R280 all16,46 exact current/prior; SCM120 profiles102050 checks18 points; AW1659 indexed log count pending; Pangola original B1 starch+pectin supersedes model-label interpretation.
 
 - R281 exact descriptive normalized product recovery and stipulated normalized SCM complement; no actual money/sensing.
+
+- R281 all16,46 exact current/prior; SCM unrestricted DP10578 transitions19 fronts new N16K4; AW1665 indexed and4982 actual tests passed. Initial W131 format failure preserved and corrected.
