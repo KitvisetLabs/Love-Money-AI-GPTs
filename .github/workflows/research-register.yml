@@ -792,3 +792,7 @@ jobs:
       - run: python research/integration/scm/verify_r278_visibility_hinge_recovered_deficit_fraction.py
 
       - run: python research/integration/verify_cross_project_integration_r278.py
+
+      - run: python research/verify_lm_hist_rel_r356.py
+
+      - run: python research/integration/scm/verify_r279_visibility_hinge_recovered_fraction_odds.py

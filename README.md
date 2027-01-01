@@ -1157,3 +1157,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - R278: [LM exact gap product deficit](research/LM-HIST-REL-R355.md) · [SCM recovered deficit fraction](research/integration/scm/2027-01-01-r278-visibility-hinge-recovered-deficit-fraction.md).
 
 - [R278 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R278.md) · [A11](research/integration/core_research_round_r278.json) · [B5](research/integration/special_research_round_r278.json).
+
+- R279: [LM normalized product complement](research/LM-HIST-REL-R356.md) · [SCM recovered fraction odds](research/integration/scm/2027-01-01-r279-visibility-hinge-recovered-fraction-odds.md).
