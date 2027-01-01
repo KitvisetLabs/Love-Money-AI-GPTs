@@ -1,5 +1,8 @@
 - **หลักสำคัญสูงสุด | [บารมี ความสำรวม ลดความสำคัญตน และสันติภาพ](research/integration/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md)** · [R224 16 สาย](research/integration/CROSS_PROJECT_INTEGRATION_R224.md).
 
+- **LM CORE R302:** [นาโพธิ์หก อปท.](research/LM-HIST-REL-R302.md) · [machine](research/datasets/LM-HIST-REL-R302.json).
+- **SCM R225:** [conditional weight sensitivity](research/integration/scm/2027-01-01-r225-weight-sensitivity.md) · [machine](research/integration/scm/2027-01-01-r225-weight-sensitivity.json).
+
 - **LM CORE R301:** [สามจังหวัดและตัวหารรายได้](research/LM-HIST-REL-R301.md) · [machine](research/datasets/LM-HIST-REL-R301.json).
 - **SCM R224:** [น้ำหนักตารางเทียบ assignment](research/integration/scm/2027-01-01-r224-table-versus-assignment-weighting.md) · [machine](research/integration/scm/2027-01-01-r224-table-versus-assignment-weighting.json).
 

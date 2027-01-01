@@ -1,0 +1,203 @@
+{
+  "packet": "LM-HIST-REL-R302",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "FY2568 Na Pho district-labelled local revenue comparison",
+  "input": "a9efc63d89f630e82236d3c6874e5a82fb80abaa",
+  "access_date": "2027-01-01",
+  "sources": [
+    {
+      "creator": "Department of Local Administration, Thailand",
+      "title": "ข้อมูลรายได้ขององค์กรปกครองส่วนท้องถิ่น ประจำปีงบประมาณ พ.ศ. 2568",
+      "url": "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=114",
+      "locator": "PDF p114 printed109 municipality row24 and p116 printed111 SAO rows110–114; exact source bytes visually inspected R224; six district-label matches across Buriram listing.",
+      "sha256": "eaec11b535af8632c81b01e14be46379fdf2c8e7b15ef87c4b01f6d04125c408",
+      "bytes": 7335306,
+      "pages": 228,
+      "rights": "public factual numeric transcription and original analysis only; exact license version unknown; no PDF redistributed",
+      "paired_pages": [
+        "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=116"
+      ]
+    },
+    {
+      "creator": "DLA",
+      "url": "https://opendata.dla.go.th/en/dataset/localincome/resource/23cecb0f-5bad-44a6-be48-656c58cd915c",
+      "locator": "catalog Open Data Common displayed; resource range FY2563–68",
+      "rights": "citation only"
+    }
+  ],
+  "year": 2568,
+  "population_reference": "2024-09-30 (30 Sep 2567 in report)",
+  "units": {
+    "revenue": "0.01 million THB displayed, not unrounded",
+    "area": "0.01 km2",
+    "population": "people in report",
+    "n": "organizations in report"
+  },
+  "categories": [
+    "own revenue",
+    "state allocation",
+    "subsidies",
+    "printed total"
+  ],
+  "rows": [
+    {
+      "id": 24,
+      "name": "ทต.นาโพธิ์",
+      "area": 1850,
+      "pop": 3611,
+      "r": [
+        447,
+        2392,
+        3702,
+        6541
+      ]
+    },
+    {
+      "id": 110,
+      "name": "อบต.ดอนกอก",
+      "area": 4500,
+      "pop": 7776,
+      "r": [
+        76,
+        2567,
+        2906,
+        5548
+      ]
+    },
+    {
+      "id": 111,
+      "name": "อบต.นาโพธิ์",
+      "area": 3850,
+      "pop": 3491,
+      "r": [
+        23,
+        1853,
+        2149,
+        4025
+      ]
+    },
+    {
+      "id": 112,
+      "name": "อบต.บ้านคู",
+      "area": 6300,
+      "pop": 6467,
+      "r": [
+        51,
+        2327,
+        2695,
+        5073
+      ]
+    },
+    {
+      "id": 113,
+      "name": "อบต.บ้านดู่",
+      "area": 4200,
+      "pop": 5054,
+      "r": [
+        27,
+        2074,
+        2250,
+        4351
+      ]
+    },
+    {
+      "id": 114,
+      "name": "อบต.ศรีสว่าง",
+      "area": 3500,
+      "pop": 4911,
+      "r": [
+        36,
+        1944,
+        3103,
+        5083
+      ]
+    }
+  ],
+  "total": {
+    "area": 24200,
+    "pop": 31310,
+    "r": [
+      660,
+      13157,
+      16805,
+      30621
+    ]
+  },
+  "perPop": [
+    18114.095818332873,
+    7134.77366255144,
+    11529.64766542538,
+    7844.441008195454,
+    8609.022556390977,
+    10350.23416819385
+  ],
+  "residual": [
+    0,
+    1,
+    0,
+    0,
+    0,
+    0
+  ],
+  "banDuShare": 14.209202834655954,
+  "sumPerPop": 9779.94251038007,
+  "scope": "all six Na Pho district-labelled rows in entire Buriram 206 organization listing; PAO district overlap held, not whole economic value or site entitlement",
+  "limits": {
+    "person_receipt": null,
+    "site_funding": null,
+    "actual_unrounded": null,
+    "causal_policy_effect": null,
+    "entitlement": null,
+    "total_district_economic_budget": null
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_SOURCE_TABLE_AND_COMPOSITION",
+      "next": "R303 compare district local organization scopes with province; separate PAO overlap",
+      "next_action": "R303 compare district local organization scopes with province; separate PAO overlap"
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_SOURCE_TABLE_AND_COMPOSITION",
+      "next": "R303 compare district local organization scopes with province; separate PAO overlap",
+      "next_action": "R303 compare district local organization scopes with province; separate PAO overlap"
+    },
+    {
+      "id": "LM-SOC",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R303 compare district local organization scopes with province; separate PAO overlap",
+      "next_action": "R303 compare district local organization scopes with province; separate PAO overlap"
+    },
+    {
+      "id": "LM-REL",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R303 compare district local organization scopes with province; separate PAO overlap",
+      "next_action": "R303 compare district local organization scopes with province; separate PAO overlap"
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_SOURCE_TABLE_AND_COMPOSITION",
+      "next": "R303 compare district local organization scopes with province; separate PAO overlap",
+      "next_action": "R303 compare district local organization scopes with province; separate PAO overlap"
+    },
+    {
+      "id": "LM-AI",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R303 compare district local organization scopes with province; separate PAO overlap",
+      "next_action": "R303 compare district local organization scopes with province; separate PAO overlap"
+    },
+    {
+      "id": "LM-ATH",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R303 compare district local organization scopes with province; separate PAO overlap",
+      "next_action": "R303 compare district local organization scopes with province; separate PAO overlap"
+    },
+    {
+      "id": "LM-FUT",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next": "R303 compare district local organization scopes with province; separate PAO overlap",
+      "next_action": "R303 compare district local organization scopes with province; separate PAO overlap"
+    }
+  ]
+}

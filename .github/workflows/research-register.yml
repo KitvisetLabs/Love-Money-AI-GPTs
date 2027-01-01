@@ -465,3 +465,7 @@ jobs:
       - run: python research/integration/scm/verify_r224_table_versus_assignment_weighting.py
 
       - run: python research/integration/verify_cross_project_integration_r224.py
+
+      - run: python research/verify_lm_hist_rel_r302.py
+
+      - run: python research/integration/scm/verify_r225_weight_sensitivity.py

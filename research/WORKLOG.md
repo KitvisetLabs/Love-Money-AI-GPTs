@@ -1,3 +1,6 @@
+## R302 / SCM R225 | 2027-01-01
+Core DLA six district-labelled rows and independent SCM stipulated p-weight sensitivity. Research-owner: Kanutsanan Pongpanna.
+
 
 ## R224 | 2027-01-01
 A11/B5 independent46/46; DLA province scopes; SCM mass and assignments; owner pāramī ethical-philosophical priority. Research-owner: Kanutsanan Pongpanna.
