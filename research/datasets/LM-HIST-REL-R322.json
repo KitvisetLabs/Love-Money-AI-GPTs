@@ -1,0 +1,131 @@
+{
+  "packet": "LM-HIST-REL-R322",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "Shared-row normalized HHI difference outer via municipal weight",
+  "input_pins": [
+    {
+      "commit": "2b3875aec47dd64835b2abdcb4111b3dfa78a2fa",
+      "path": "research/datasets/LM-HIST-REL-R321.json"
+    },
+    {
+      "commit": "07ad0bd1ca8959f786a5b62ef142cfd1c58714ec",
+      "path": "research/datasets/LM-HIST-REL-R319.json"
+    }
+  ],
+  "sources": [
+    {
+      "creator": "Department of Local Administration, Thailand",
+      "title": "ข้อมูลรายได้ขององค์กรปกครองส่วนท้องถิ่น ประจำปีงบประมาณ พ.ศ. 2568",
+      "url": "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=114",
+      "locator": "PDF p114 printed109 municipality row24 and p116 printed111 SAO rows110–114; exact source bytes visually inspected R224; six district-label matches across Buriram listing.",
+      "sha256": "eaec11b535af8632c81b01e14be46379fdf2c8e7b15ef87c4b01f6d04125c408",
+      "bytes": 7335306,
+      "pages": 228,
+      "rights": "public factual numeric transcription and original analysis only; exact license version unknown; no PDF redistributed",
+      "paired_pages": [
+        "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=116"
+      ]
+    },
+    {
+      "creator": "DLA",
+      "url": "https://opendata.dla.go.th/en/dataset/localincome/resource/23cecb0f-5bad-44a6-be48-656c58cd915c",
+      "locator": "catalog Open Data Common displayed; resource range FY2563–68",
+      "rights": "citation only"
+    }
+  ],
+  "component_order": [
+    "own",
+    "allocated",
+    "subsidy",
+    "total"
+  ],
+  "identity": "D= (6/5*(1-w)^2-5/4)*H5+6/5*w^2+1/20",
+  "bounds": [
+    {
+      "component": 0,
+      "w": [
+        "893/1324",
+        "895/1316"
+      ],
+      "outer": [
+        "42214663951/130690934460",
+        "50741927363/151147732400"
+      ],
+      "intersection": [
+        "42214663951/130690934460",
+        "50741927363/151147732400"
+      ],
+      "value": [
+        0.32301141716849885,
+        0.33571080794461194
+      ]
+    },
+    {
+      "component": 1,
+      "w": [
+        "4783/26318",
+        "319/1754"
+      ],
+      "outer": [
+        "-79760967691068/80258952892612321",
+        "-349254227824/356555868339969"
+      ],
+      "intersection": [
+        "-79760967691068/80258952892612321",
+        "-349254227824/356555868339969"
+      ],
+      "value": [
+        -0.0009937952691432366,
+        -0.0009795217491442125
+      ]
+    },
+    {
+      "component": 2,
+      "w": [
+        "7403/33614",
+        "7405/33606"
+      ],
+      "outer": [
+        "2006037206355214/970029678430902005",
+        "225591948491774/107713336266910125"
+      ],
+      "intersection": [
+        "2006037206355214/970029678430902005",
+        "225591948491774/107713336266910125"
+      ],
+      "value": [
+        0.0020680163204904556,
+        0.0020943734203234085
+      ]
+    },
+    {
+      "component": 3,
+      "w": [
+        "13081/61246",
+        "13083/61238"
+      ],
+      "outer": [
+        "4002916349969626/2175136221305495809",
+        "4028021972345086/2174387417996537241"
+      ],
+      "intersection": [
+        "4002916349969626/2175136221305495809",
+        "4028021972345086/2174387417996537241"
+      ],
+      "value": [
+        0.0018403060510698104,
+        0.001852485872115868
+      ]
+    }
+  ],
+  "assumption": "H5 and w are still correlated; rectangle outer with shared H5 identity, not sharp. w=(municipal component)/(six component sum), conditional half-unit displayed rounding.",
+  "limits": {
+    "person_receipt": null,
+    "site_funding": null,
+    "actual_unrounded": null,
+    "causal_policy_effect": null,
+    "entitlement": null,
+    "total_district_economic_budget": null
+  },
+  "next": "Investigate exact shared H5 and weight monotonic derivatives under individual rows."
+}

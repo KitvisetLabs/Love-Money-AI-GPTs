@@ -18,3 +18,5 @@ undefined
 - R244 LM normalized HHI crossed-scope outer differences; SCM exact 11 endpoints, five unique maxima and k6 identically zero. No actual cash or sensing.
 
 - R244 all16,46 exact current and prior pins; SCM1377 fixed-net slices,2754 comparisons/408 strict, no real sensing. R243 full corrected CI success.
+
+- R245 LM shared-row identity tighter conservative outer; SCM uniform toy area and regret with state fixed before vs after draw. No actual cash or sensing.
