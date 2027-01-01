@@ -146,3 +146,5 @@ undefined
 - R276 exact descriptive complementary share difference and stipulated SCM reciprocal deficit odds; no actual money/sensing.
 
 - R276 all16,46 exact current/prior; SCM shared weight max7/15; AW1635 indexed archive model pending snapshot.
+
+- R277 exact descriptive squared difference/product identity and stipulated SCM effective fraction recovery; no actual money/sensing.
