@@ -194,3 +194,5 @@ undefined
 - R287 all16,46 current/prior exact pins,47 formal common λ scenarios26884 argmin checks; AW5090 actual checks each; historical 1968 component reconciliation.
 
 - R288 visually grounded adjacent annual vintage comparisons and stipulated SCM odds difference; no treaty causality.
+
+- R288 all16,46 current/prior exact pins; formal24-cell envelope verified supplemental pinned-source actual, original checkout delay retained; AW5108 both; 1967/69 historical vintage comparison.

@@ -1197,3 +1197,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - [R287 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R287.md) · [A11](research/integration/core_research_round_r287.json) · [B5](research/integration/special_research_round_r287.json).
 
 - R288: [1967/1969 historical BoP vintage comparison](research/LM-HIST-REL-R365.md) · [SCM stipulated odds difference](research/integration/scm/2027-01-02-r288-visibility-hinge-odds-difference.md).
+
+- [R288 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R288.md) · [A11](research/integration/core_research_round_r288.json) · [B5](research/integration/special_research_round_r288.json).
