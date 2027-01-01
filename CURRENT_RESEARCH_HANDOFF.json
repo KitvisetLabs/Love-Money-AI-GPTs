@@ -99,9 +99,9 @@
     }
   ],
   "latest_integration": {
-    "commit": "30a36af8a92d2566c1f5498608189c801ce6ff13",
+    "commit": "1abc8cd84347024f2dd7fafa7822b446e2adb01c",
     "path": "research/integration/cross_project_integration_r242.json",
-    "blob": "dc1a0b389f80c95fcd79e565f611ca10ddf78871",
+    "blob": "0254dbac343b986638183e14ec35d8ddffee12b6",
     "source_pins": 46,
     "prior_historical_reread": 46,
     "repos": 11
@@ -23843,5 +23843,17 @@
       "final_run": 53143617001,
       "final_ci_passed": true
     }
+  },
+  "r242_serialization_correction": {
+    "sha": "1abc8cd84347024f2dd7fafa7822b446e2adb01c",
+    "blob": "0254dbac343b986638183e14ec35d8ddffee12b6",
+    "initial_failure": 53143826529,
+    "job": 164567383334,
+    "reason": "two flags missing serialization; restored without weakening verifier"
+  },
+  "r243_interim_pointer_failure": {
+    "run": 53144523749,
+    "job": 164569561491,
+    "reason": "root corrected current ledger but previous local handoff digest had not yet moved; this commit synchronizes exact corrected ledger, verifier unchanged"
   }
 }

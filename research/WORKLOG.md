@@ -12,3 +12,5 @@ undefined
 - R242 all16 independently sourced,46 current/prior exact pins; SCM1225 gross/net caps,90 possible rises0 robust drops,210 certificates synthetic.
 
 - R243 LM normalized HHI conditional; SCM10 regions/54 gap continuity; R242 serialized two missing strict flags restored without weakening validation. Original failure preserved.
+
+- R243 all16 separate,46 exact current/original prior pins;315 synthetic support profiles. R242 flags restored and handoff digest synchronized; initial failed runs retained.
