@@ -590,3 +590,5 @@ undefined
 - [SCM R211 local field](integration/scm/2027-01-01-r211-field-local-derivative-identification.md): identical local field/slope, distinct off-center example, no apparatus.
 
 - [R211 integration](integration/CROSS_PROJECT_INTEGRATION_R211.md): 46 current/46 prior exact, informative missingness and local-field identification; WPHF capacity held.
+
+- [R289](LM-HIST-REL-R289.md): repeated76 local Q1 cells; FY69 nine-month proxy80687 vs stock9870; prior revision+12083, blank/dash held.
