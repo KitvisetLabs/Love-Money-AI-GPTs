@@ -6,3 +6,5 @@ undefined
 - R241: LM HHI displayed organization composition; SCM fixed/adaptive exact k1..6, strict gap k1–5, no actual cash/sensing.
 
 - R241 all16 source-scoped,46 current/prior exact pins; SCM compact1225 policies/315 diagonals/210 certificates, synthetic only.
+
+- R242 exact marginal HHI bounds one stationary coordinate; SCM expected timing18 cases/15 strict gaps. No actual cash or sensing.
