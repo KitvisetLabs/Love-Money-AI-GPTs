@@ -1057,3 +1057,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - R253: [LM joint normalization shift](research/LM-HIST-REL-R330.md) · [SCM visibility subinterval area](research/integration/scm/2027-01-01-r253-visibility-subinterval-area.md).
 
 - [R253 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R253.md) · [A11](research/integration/core_research_round_r253.json) · [B5](research/integration/special_research_round_r253.json).
+
+- R254: [LM refined normalization shift](research/LM-HIST-REL-R331.md) · [SCM regime information gap](research/integration/scm/2027-01-01-r254-regime-information-jensen.md).

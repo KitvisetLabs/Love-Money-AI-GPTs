@@ -54,3 +54,5 @@ undefined
 - R253 joint normalization shift extrema and isolated own root; SCM general visibility subinterval formula, no actual cash/sensing.
 
 - R253 all16,46 exact current/prior pins +3 split SCM files; quantization11760/35280; AW4478 tests; R252 corrected LMH CI passed.
+
+- R254 joint normalization shift bracket refinement; SCM observed/unobserved regime Jensen gap, synthetic only.

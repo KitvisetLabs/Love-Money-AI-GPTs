@@ -1,0 +1,77 @@
+{
+  "round": "R254",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "SPECIAL:SCM",
+  "basis": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/43f55124339dd4cc0ff49225084eeb20f0465a14/research/integration/scm/2027-01-01-r253-visibility-subinterval-area.md",
+  "sources": [
+    {
+      "creator": "Hernán, Hernández-Díaz, Robins (2004)",
+      "url": "https://doi.org/10.1097/01.ede.0000135174.63482.43",
+      "locator": "selection bias common effects, indexed primary abstract",
+      "rights": "citation only"
+    },
+    {
+      "creator": "Claude E. Shannon",
+      "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+      "locator": "information theory",
+      "rights": "citation only"
+    },
+    {
+      "creator": "SuttaCentral Mahāsaṅgīti Tipiṭaka Buddhavasse 2500",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "locator": "27.1–29.1 doctrinal only",
+      "rights": "citation only"
+    }
+  ],
+  "owner_ethics": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md",
+  "regime_comparison": [
+    {
+      "k": 1,
+      "observed": "302644787/85217892",
+      "unobserved": "106320809/28405964",
+      "gap": "4079410/21304473"
+    },
+    {
+      "k": 2,
+      "observed": "309744071110637/60843280546359",
+      "unobserved": "1456108489469635385/275031909163058133",
+      "gap": "167886120077557798/825095727489174399"
+    },
+    {
+      "k": 3,
+      "observed": "570129683355133121/83159551533532572",
+      "unobserved": "852198065831314015390021272119/122270786159482911593323904580",
+      "gap": "8078594345858730969435796/70922729790883359392879295"
+    },
+    {
+      "k": 4,
+      "observed": "61149681186817465/15044246764180047",
+      "unobserved": "2251351/510867",
+      "gap": "36043981555714982/105309727349260329"
+    },
+    {
+      "k": 5,
+      "observed": "5776428091883/2070136792836",
+      "unobserved": "619181/208089",
+      "gap": "383385110761/2070136792836"
+    },
+    {
+      "k": 6,
+      "observed": "0/1",
+      "unobserved": "0/1",
+      "gap": "0/1"
+    }
+  ],
+  "scope": "Two stipulated regimes r=0 or1 equally likely. Regime known before action policy versus same policy before observing; conditional state selector knows r. No actual visibility distribution, observer, deployment.",
+  "limits": {
+    "actual_retention": null,
+    "actual_unretained_agreement": null,
+    "actual_causal_relation": null,
+    "actual_field": null,
+    "actual_source": null,
+    "actual_device_effect": null,
+    "actual_interrealm_communication": null
+  },
+  "next": "Compare Jensen gap for two arbitrary support values and weights, synthetic only."
+}

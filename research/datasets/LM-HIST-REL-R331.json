@@ -1,0 +1,88 @@
+{
+  "packet": "LM-HIST-REL-R331",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "Refined joint normalization shift maximum bracket and width comparisons",
+  "sources": [
+    {
+      "creator": "Department of Local Administration, Thailand",
+      "title": "ข้อมูลรายได้ขององค์กรปกครองส่วนท้องถิ่น ประจำปีงบประมาณ พ.ศ. 2568",
+      "url": "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=114",
+      "locator": "PDF p114 printed109 municipality row24 and p116 printed111 SAO rows110–114; exact source bytes visually inspected R224; six district-label matches across Buriram listing.",
+      "sha256": "eaec11b535af8632c81b01e14be46379fdf2c8e7b15ef87c4b01f6d04125c408",
+      "bytes": 7335306,
+      "pages": 228,
+      "rights": "public factual numeric transcription and original analysis only; exact license version unknown; no PDF redistributed",
+      "paired_pages": [
+        "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=116"
+      ]
+    },
+    {
+      "creator": "DLA",
+      "url": "https://opendata.dla.go.th/en/dataset/localincome/resource/23cecb0f-5bad-44a6-be48-656c58cd915c",
+      "locator": "catalog Open Data Common displayed; resource range FY2563–68",
+      "rights": "citation only"
+    }
+  ],
+  "input_pins": [
+    {
+      "commit": "43f55124339dd4cc0ff49225084eeb20f0465a14",
+      "path": "research/datasets/LM-HIST-REL-R330.json"
+    }
+  ],
+  "own_refinement": {
+    "root_interval": [
+      "53382489159/1000000000",
+      "1334562229/25000000"
+    ],
+    "poly_sign": [
+      "1938099171172914532036134798322102004810",
+      "-3047072496230756994321158756239334400000"
+    ],
+    "maximum_bracket": [
+      "27111541155543670414804768497606816041000000000/311564979296509889950255856336502308858649252961",
+      "108446164623056171451973145749275075589989889759/1246259917191926718335440195926941280636281094400"
+    ],
+    "width": "66181039457689395190440430012133220202362201064887830015279/223395495096362062177272023336171118758168927261616934687329920536326400"
+  },
+  "widths": [
+    {
+      "component": 0,
+      "outer_width": "21357287633756613552/1952254892062766688005",
+      "tight_width": "245013188732381283837026214080508926541476571409004623/247452734316996932417219515801164808388517287774673926400",
+      "fraction_remaining": "1952359984990568598181022508792705336067199670124338496946986989467116927/21571098867623099504803732669696986338795650452281555102150507862429757440",
+      "scope": "certified outer width using maximum upper bracket"
+    },
+    {
+      "component": 1,
+      "outer_width": "3179200003049581245704020453/162595463821368285776887652502240",
+      "tight_width": "4873736552420556315026920933/1788550102035051143545764177524640",
+      "fraction_remaining": "4873736552420556315026920933/34971200033545393702744224983",
+      "scope": "exact marginal box width"
+    },
+    {
+      "component": 2,
+      "outer_width": "98842183867382993274/2959834754031375028845125",
+      "tight_width": "34632691732726349122/8879504262094125086535375",
+      "fraction_remaining": "17316345866363174561/148263275801074489911",
+      "scope": "exact marginal box width"
+    },
+    {
+      "component": 3,
+      "outer_width": "20461482876134426331947364404975931300452536490652060835007/1325365108432508157896268350153769485781348913709781960835591200",
+      "tight_width": "4977142817122150936234/2802283995845867214588370245",
+      "fraction_remaining": "2353983907154999429486151537610399048956727240535652043840/20461482876134426331947364404975931300452536490652060835007",
+      "scope": "exact marginal box width"
+    }
+  ],
+  "bracket_remaining": "36961365299093572760799018023388331884138720104168563938690777724839338278987925806778640983283132798994083839/36961365209807072307486351036553070876873302864830167662679476699856034833171269040786633641603350412514697735344",
+  "scope": "Root isolation on upper face only. Minimum from R330; bracket maximum not exact rational. Three exact component widths, own certified outer.",
+  "limits": {
+    "person_receipt": null,
+    "site_funding": null,
+    "actual_unrounded": null,
+    "causal_policy_effect": null,
+    "entitlement": null,
+    "total_district_economic_budget": null
+  },
+  "next": "Compare normalization shift to raw and normalized sign changes with exact scope."
+}
