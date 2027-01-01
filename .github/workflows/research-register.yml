@@ -706,3 +706,5 @@ jobs:
       - run: python research/verify_lm_hist_rel_r341.py
 
       - run: python research/integration/scm/verify_r264_visibility_hinge_independent_variance_reference.py
+
+      - run: python research/integration/verify_cross_project_integration_r264.py

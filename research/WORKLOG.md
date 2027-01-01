@@ -96,3 +96,5 @@ undefined
 - R263 all16,46 current/prior pins; SCM80 exact scan rows closes51 bounds atN1080 all280 minima; AW1557 indexed archive CI pending snapshot.
 
 - R264 interval-width comparison and SCM independent reference variance, no actual cash/sensing.
+
+- R264 all16,46 exact current/prior, SCM280 threshold slack tests 107 joint preserve exact min; AW1563 indexed model CI success.

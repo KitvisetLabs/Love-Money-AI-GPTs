@@ -1,0 +1,135 @@
+{
+  "round": "R264",
+  "queue": "B-SPECIAL-5",
+  "owner": "Kanutsanan Pongpanna",
+  "all_primary": true,
+  "tracks": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R264:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+          "path": "research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md",
+          "blob": "7679c183f1d0e0b64f5328287359b9cc7fa08f36"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "cb31ad329cc6254a585419205675c73fbbf09d46",
+          "path": "research_tracks/QGR-008_G_PHASE174_SCM2_TOY_CONTEXT_ZERO_ROUNDTRIP_2026-12-31.md",
+          "blob": "1dec02e3ead9fcf86586ad786e419c5d7128aaf7"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "1342adfaa8829021109c17d41e6e371cd8c38de6",
+          "path": "benchmarks/results/scm-gate002-r264-next-anchor-lineage-controls.json",
+          "blob": "8e1f16f230fc71de515b66ed907fef3baac8481c"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "1342adfaa8829021109c17d41e6e371cd8c38de6",
+          "path": "benchmarks/results/scm-gate002-r264-next-anchor-lineage-bands.json",
+          "blob": "7b17a957ab4d1c21842d884c22e6053f4907e562"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+          "path": "research/integration/SCM_EVERY_CYCLE_2026-12-31.md",
+          "blob": "611fe49bcc23b0327723d969721294dd8a0dc810"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "1fcbad98d19d8932237245954251185397fd4cff",
+          "path": "research/integration/scm/2027-01-01-r264-visibility-hinge-independent-variance-reference.md",
+          "blob": "39f957eae4a07b383d14292d5397783dea5c4eab"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "1fcbad98d19d8932237245954251185397fd4cff",
+          "path": "research/integration/scm/2027-01-01-r264-visibility-hinge-independent-variance-reference.json",
+          "blob": "004c9e62b82752853d855486e509b3ea53b757ff"
+        }
+      ],
+      "delta": "SCM4960/64/96;280 exact constraint slack rows same min N coverage+1=165 worst half197 mean half245 joint107, realized tight thresholds preserve minima all280. Root variance above independent reference 8positive2negative pair signs; QGR signed-tag symbolic no sensing.",
+      "next": "Next sensitivity reoptimization beyond slack or threshold transition; root extreme centered pairs.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R264:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "a39166d08f4139fb81b2d14313fc5be5f63fc2d0",
+          "path": "docs/aw_g03ny_rahman_bulbul_conflicting_water_tables.json",
+          "blob": "79a8af274581eadfbd250f1996d488a5097dc9e5"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "a39166d08f4139fb81b2d14313fc5be5f63fc2d0",
+          "path": "docs/aw_g03nz_franzmann_pangola_pest_confound.json",
+          "blob": "e8d768ac2f4f3283ad9a13118d42dd53a1da5e26"
+        }
+      ],
+      "delta": "Rahman/Bulbul2014 Table4 delta23cm vs Table5 2.61cm conditional368000 vs41760L/rai WUE held; Franzmann aphids22.49/.86 per20 leaves ratio26.15 affected/green weather confound no water inference.",
+      "next": "Two distinct crop-grounded sources.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R264:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "b30b8f261974c4132d60465aa9f319e142a1566d",
+          "path": "research/operations/PG_R264_AIR_N_STAGE_SPREAD_SCOPE_2027-01-01.md",
+          "blob": "2cde18a5bccdd0315d3e3c4c9c0ff897e0743151"
+        }
+      ],
+      "delta": "Wang stage relative printed spreads .394/.4/.143/.615/.214 not CV without definition; ENA inaccessible S4 held.",
+      "next": "Source spread definition/metadata biological.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R264:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "b30b8f261974c4132d60465aa9f319e142a1566d",
+          "path": "research/operations/PG_R264_FUEL_DME_REFERENCE_BOUNDARY_2027-01-01.md",
+          "blob": "82e7fe3297ba5e798d393f55add2dcce7b103667"
+        }
+      ],
+      "delta": "Silalertruksa Thai DME modeled reduction14–70 vs2–66 diesel/LPG different reference types; overlap52pp not same lifecycle, no finished fuel.",
+      "next": "High-level allocation only.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R264:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "b30b8f261974c4132d60465aa9f319e142a1566d",
+          "path": "research/operations/PG_R264_FOOD_SOLUBLE_SUGAR_WEIGHT_SCOPE_2027-01-01.md",
+          "blob": "1787232142c4075a5adfd3cb29288c7aa4065cc5"
+        }
+      ],
+      "delta": "Forde Table3 soluble sugars4.34/4.47/7.46 vs herbage5.04%; Table1 weights conditional5.74790 no common sample, not starch/oxalate; visual held no permit.",
+      "next": "Native starch/paired sample safety, no recipe or consumption.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    }
+  ]
+}
