@@ -1,5 +1,7 @@
 - **หลักบารมีสำคัญสูงสุดข้ามงาน** [“หนักนะ เอาไหม” • ลมหายใจ ความไม่ข้อง และสิทธิที่จะเงียบ](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/main/PHILOSOPHY/PARAMI_BREATH_AND_SILENCE_2027-01-01.md) · [จุฬามณี P-008](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/main/RESEARCH/PARAMI_PEACE_AND_LEADERSHIP_2027-01-01.md) · [ข้อปฏิบัติและสมมติฐานอาถรรพ์คอนโทรล](research/integration/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md)
 
+- **R232:** [16 สายและเกณฑ์กู้ corridor](research/integration/CROSS_PROJECT_INTEGRATION_R232.md) · [machine ledger](research/integration/cross_project_integration_r232.json).
+
 - **R232 CORE R309:** [component ratio bounds](research/LM-HIST-REL-R309.md) · **SCM R232:** [joint all-row coverage toy](research/integration/scm/2027-01-01-r232-all-row-coverage.md)
 
 - **R231:** [16 สายและขอบเขต corridor](research/integration/CROSS_PROJECT_INTEGRATION_R231.md) · [machine ledger](research/integration/cross_project_integration_r231.json).

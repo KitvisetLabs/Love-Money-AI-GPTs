@@ -1,3 +1,6 @@
+## R232 | 2027-01-01
+A11/B5 exact46/46, SCM192 endpoint thresholds/384 prior, AW4100, source and edition discrepancies held, ethical R04 separate. Research-owner: Kanutsanan Pongpanna.
+
 ## R232 conditional share ratios and synthetic joint coverage
 Source scope and stipulated toy only. Research-owner: Kanutsanan Pongpanna.
 
