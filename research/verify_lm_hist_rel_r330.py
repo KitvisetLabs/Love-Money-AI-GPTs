@@ -2,8 +2,8 @@ import json
 from fractions import Fraction as F
 from pathlib import Path
 p=Path(__file__).parent/'datasets';r=json.loads((p/'LM-HIST-REL-R307.json').read_text())['rows'];o=json.loads((p/'LM-HIST-REL-R319.json').read_text());old=json.loads((p/'LM-HIST-REL-R329.json').read_text());x=json.loads((p/'LM-HIST-REL-R330.json').read_text())
-def H(z):return sum(t*t for t in z)/sum(z)**2 if isinstance(z[0],F) else F(sum(t*t for t in z),sum(z)**2)
-def D(z):return H(z)/5-H(z[1:])/4+F(1,20)
+def hhi(z):return sum(t*t for t in z)/sum(z)**2 if isinstance(z[0],F) else F(sum(t*t for t in z),sum(z)**2)
+def D(z):return hhi(z)/5-hhi(z[1:])/4+F(1,20)
 def term(s,t,n,k):
     a=[k*F(z,d**3) for z in [s['lo'],s['hi']] for d in [t-n,t+n]];return min(a),max(a)
 def conv(a,b):
