@@ -1,0 +1,495 @@
+{
+  "round": "R248",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "SPECIAL:SCM",
+  "basis": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/946b050a903b25f33e574ded2d4d7f038649a6be/research/integration/scm/2027-01-01-r247-dual-and-partial-visibility.md",
+  "sources": [
+    {
+      "creator": "Hernán, Hernández-Díaz, Robins (2004)",
+      "url": "https://doi.org/10.1097/01.ede.0000135174.63482.43",
+      "locator": "selection bias common effects, indexed primary abstract",
+      "rights": "citation only"
+    },
+    {
+      "creator": "Claude E. Shannon",
+      "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+      "locator": "information theory",
+      "rights": "citation only"
+    },
+    {
+      "creator": "SuttaCentral Mahāsaṅgīti Tipiṭaka Buddhavasse 2500",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "locator": "27.1–29.1 doctrinal only",
+      "rights": "citation only"
+    }
+  ],
+  "owner_ethics": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md",
+  "all_k_sampled_regime": [
+    {
+      "k": 1,
+      "results": [
+        {
+          "r": "0",
+          "value": "106320809/42608946",
+          "a": [
+            0
+          ],
+          "b": [
+            2
+          ],
+          "q": "11207/20694",
+          "pairs": 9
+        },
+        {
+          "r": "1/4",
+          "value": "531604045/170435784",
+          "a": [
+            0
+          ],
+          "b": [
+            2
+          ],
+          "q": "11207/20694",
+          "pairs": 9
+        },
+        {
+          "r": "1/2",
+          "value": "106320809/28405964",
+          "a": [
+            0
+          ],
+          "b": [
+            2
+          ],
+          "q": "11207/20694",
+          "pairs": 9
+        },
+        {
+          "r": "3/4",
+          "value": "744245663/170435784",
+          "a": [
+            0
+          ],
+          "b": [
+            2
+          ],
+          "q": "11207/20694",
+          "pairs": 9
+        },
+        {
+          "r": "1",
+          "value": "9487/2059",
+          "a": [
+            0
+          ],
+          "b": null,
+          "q": "1/1",
+          "pairs": 0
+        }
+      ]
+    },
+    {
+      "k": 2,
+      "results": [
+        {
+          "r": "0",
+          "value": "291812144005111/60843280546359",
+          "a": [
+            0,
+            1
+          ],
+          "b": [
+            0,
+            2
+          ],
+          "q": "84953428/776190957",
+          "pairs": 54
+        },
+        {
+          "r": "1/4",
+          "value": "4162794976631108213/825095727489174399",
+          "a": [
+            0,
+            1
+          ],
+          "b": [
+            0,
+            2
+          ],
+          "q": "84953428/776190957",
+          "pairs": 54
+        },
+        {
+          "r": "1/2",
+          "value": "1456108489469635385/275031909163058133",
+          "a": [
+            0,
+            1
+          ],
+          "b": [
+            0,
+            2
+          ],
+          "q": "84953428/776190957",
+          "pairs": 54
+        },
+        {
+          "r": "3/4",
+          "value": "422159/78387",
+          "a": [
+            0,
+            2
+          ],
+          "b": null,
+          "q": "1/1",
+          "pairs": 54
+        },
+        {
+          "r": "1",
+          "value": "422159/78387",
+          "a": [
+            0,
+            2
+          ],
+          "b": null,
+          "q": "1/1",
+          "pairs": 0
+        }
+      ]
+    },
+    {
+      "k": 3,
+      "results": [
+        {
+          "r": "0",
+          "value": "6882202476962118337/1205813497236222294",
+          "a": [
+            0,
+            1,
+            2
+          ],
+          "b": [
+            0,
+            2,
+            3
+          ],
+          "q": "282155462391709/829142317182690",
+          "pairs": 91
+        },
+        {
+          "r": "1/4",
+          "value": "1550060802726892199388500167709/244541572318965823186647809160",
+          "a": [
+            0,
+            1,
+            2
+          ],
+          "b": [
+            0,
+            2,
+            3
+          ],
+          "q": "282155462391709/829142317182690",
+          "pairs": 91
+        },
+        {
+          "r": "1/2",
+          "value": "852198065831314015390021272119/122270786159482911593323904580",
+          "a": [
+            0,
+            1,
+            2
+          ],
+          "b": [
+            0,
+            2,
+            3
+          ],
+          "q": "282155462391709/829142317182690",
+          "pairs": 91
+        },
+        {
+          "r": "3/4",
+          "value": "619577153532787954057194973589/81513857439655274395549269720",
+          "a": [
+            0,
+            1,
+            2
+          ],
+          "b": [
+            0,
+            2,
+            3
+          ],
+          "q": "282155462391709/829142317182690",
+          "pairs": 91
+        },
+        {
+          "r": "1",
+          "value": "43980561982/5494693539",
+          "a": [
+            0,
+            2,
+            3
+          ],
+          "b": null,
+          "q": "1/1",
+          "pairs": 0
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "results": [
+        {
+          "r": "0",
+          "value": "392003786752007273/105309727349260329",
+          "a": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "b": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "q": "174119356223/206139224787",
+          "pairs": 26
+        },
+        {
+          "r": "1/4",
+          "value": "30265928890309831552367/7381895958001101281913",
+          "a": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "b": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "q": "174119356223/206139224787",
+          "pairs": 26
+        },
+        {
+          "r": "1/2",
+          "value": "2251351/510867",
+          "a": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "b": null,
+          "q": "1/1",
+          "pairs": 26
+        },
+        {
+          "r": "3/4",
+          "value": "2251351/510867",
+          "a": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "b": null,
+          "q": "1/1",
+          "pairs": 26
+        },
+        {
+          "r": "1",
+          "value": "2251351/510867",
+          "a": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "b": null,
+          "q": "1/1",
+          "pairs": 0
+        }
+      ]
+    },
+    {
+      "k": 5,
+      "results": [
+        {
+          "r": "0",
+          "value": "2696521490561/1035068396418",
+          "a": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "b": [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          "q": "4354981/4974162",
+          "pairs": 5
+        },
+        {
+          "r": "1/4",
+          "value": "619181/208089",
+          "a": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "b": null,
+          "q": "1/1",
+          "pairs": 5
+        },
+        {
+          "r": "1/2",
+          "value": "619181/208089",
+          "a": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "b": null,
+          "q": "1/1",
+          "pairs": 5
+        },
+        {
+          "r": "3/4",
+          "value": "619181/208089",
+          "a": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "b": null,
+          "q": "1/1",
+          "pairs": 5
+        },
+        {
+          "r": "1",
+          "value": "619181/208089",
+          "a": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "b": null,
+          "q": "1/1",
+          "pairs": 0
+        }
+      ]
+    },
+    {
+      "k": 6,
+      "results": [
+        {
+          "r": "0",
+          "value": "0/1",
+          "a": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "b": null,
+          "q": "1/1",
+          "pairs": 0
+        },
+        {
+          "r": "1/4",
+          "value": "0/1",
+          "a": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "b": null,
+          "q": "1/1",
+          "pairs": 0
+        },
+        {
+          "r": "1/2",
+          "value": "0/1",
+          "a": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "b": null,
+          "q": "1/1",
+          "pairs": 0
+        },
+        {
+          "r": "3/4",
+          "value": "0/1",
+          "a": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "b": null,
+          "q": "1/1",
+          "pairs": 0
+        },
+        {
+          "r": "1",
+          "value": "0/1",
+          "a": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "b": null,
+          "q": "1/1",
+          "pairs": 0
+        }
+      ]
+    }
+  ],
+  "scope": "Stipulated independent visible regime probability r, no measured or inferred rate. At each r transformed two-state regret point r*max(R)+(1-r)*R, min of max in planar convex hull.",
+  "limits": {
+    "actual_retention": null,
+    "actual_unretained_agreement": null,
+    "actual_causal_relation": null,
+    "actual_field": null,
+    "actual_source": null,
+    "actual_device_effect": null,
+    "actual_interrealm_communication": null
+  },
+  "next": "Derive piecewise breakpoints or monotone plateau onset with exact certificates."
+}
