@@ -1,0 +1,38 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "scope": "Observed published wrong-ref regression, no repost",
+  "checks": [
+    {
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "ref": "50d3cef4ba9add5ecd6a5ab9ddb85bdbb4b1f469",
+      "path": "research/external-sources/2027-01-01-biomass-fuels.md",
+      "blob": null,
+      "success": false
+    },
+    {
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "ref": "c4ca0cda06a864b04d0c8051fb326be182942fb8",
+      "path": "research/external-sources/2027-01-01-biomass-fuels.md",
+      "blob": "50d3cef4ba9add5ecd6a5ab9ddb85bdbb4b1f469",
+      "success": true
+    },
+    {
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "ref": "78b56a8808c4c3ddca41c48191a1917698230f83",
+      "path": "docs/AW_G03EK_MARGINAL_ELIGIBLE_FIELD_DELIVERY.md",
+      "blob": "8d30e06a3633c1c50e89fd805622a9fa3f8e2080",
+      "success": true
+    }
+  ],
+  "expected_blob": "50d3cef4ba9add5ecd6a5ab9ddb85bdbb4b1f469",
+  "negative_native": [
+    "https://x.com/1768777336407924736/status/2138995028210921812",
+    "https://www.facebook.com/122224749980027763/posts/122224845098027763"
+  ],
+  "positive_native": [
+    "https://x.com/1768777336407924736/status/2139007011492614360",
+    "https://www.facebook.com/122224749980027763/posts/122224847246027763"
+  ],
+  "external_doi": "https://doi.org/10.2172/993332",
+  "rule": "fetch exact repo/ref/path, compare separate expected blob, reject unresolved or wrong type; use clickable original DOI URL; no duplicate repost"
+}

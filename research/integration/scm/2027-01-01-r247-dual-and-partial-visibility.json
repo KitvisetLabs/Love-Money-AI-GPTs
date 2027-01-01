@@ -1,0 +1,168 @@
+{
+  "round": "R247",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "SPECIAL:SCM",
+  "basis": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/9ff49e6db6d3c3161db57fb0d5a00b1e5b7db534/research/integration/scm/2027-01-01-r246-all-k-minimax.json",
+  "sources": [
+    {
+      "creator": "Hernán, Hernández-Díaz, Robins (2004)",
+      "url": "https://doi.org/10.1097/01.ede.0000135174.63482.43",
+      "locator": "selection bias common effects, indexed primary abstract",
+      "rights": "citation only"
+    },
+    {
+      "creator": "Claude E. Shannon",
+      "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+      "locator": "information theory",
+      "rights": "citation only"
+    },
+    {
+      "creator": "SuttaCentral Mahāsaṅgīti Tipiṭaka Buddhavasse 2500",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "locator": "27.1–29.1 doctrinal only",
+      "rights": "citation only"
+    }
+  ],
+  "owner_ethics": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md",
+  "dual_certificates": [
+    {
+      "k": 1,
+      "p": "11207/20694",
+      "value": "106320809/42608946",
+      "ties": [
+        [
+          0
+        ],
+        [
+          2
+        ]
+      ],
+      "strict": 4,
+      "negative": 0,
+      "minimum_strict_gap": "27520/182797"
+    },
+    {
+      "k": 2,
+      "p": "422159/801318",
+      "value": "291812144005111/60843280546359",
+      "ties": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "strict": 13,
+      "negative": 0,
+      "minimum_strict_gap": "1403520/9482263"
+    },
+    {
+      "k": 3,
+      "p": "696865/1161114",
+      "value": "6882202476962118337/1205813497236222294",
+      "ties": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "strict": 18,
+      "negative": 0,
+      "minimum_strict_gap": "2207104/13739849"
+    },
+    {
+      "k": 4,
+      "p": "3630191/5881542",
+      "value": "392003786752007273/105309727349260329",
+      "ties": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          3,
+          4
+        ]
+      ],
+      "strict": 13,
+      "negative": 0,
+      "minimum_strict_gap": "34152320/208794741"
+    },
+    {
+      "k": 5,
+      "p": "619181/4974162",
+      "value": "2696521490561/1035068396418",
+      "ties": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          5
+        ]
+      ],
+      "strict": 4,
+      "negative": 0,
+      "minimum_strict_gap": "51243360/158344157"
+    },
+    {
+      "k": 6,
+      "p": "1/2",
+      "value": "0/1",
+      "ties": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "strict": 0,
+      "negative": 0,
+      "minimum_strict_gap": null
+    }
+  ],
+  "intermediate_visibility": {
+    "a": "11207/2059",
+    "b": "9487/2059",
+    "switch": "9487/11207",
+    "equalizer": "9487/20694",
+    "hidden_value": "106320809/42608946",
+    "half_visible_value": "106320809/28405964",
+    "fully_visible_value": "9487/2059",
+    "scope": "exogenous fictional regime r, selector sees draw with probability r; not measured"
+  },
+  "limits": {
+    "actual_retention": null,
+    "actual_unretained_agreement": null,
+    "actual_causal_relation": null,
+    "actual_field": null,
+    "actual_source": null,
+    "actual_device_effect": null,
+    "actual_interrealm_communication": null
+  },
+  "next": "Generalize partial visibility to all k using finite regret hull."
+}

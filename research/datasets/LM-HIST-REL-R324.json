@@ -1,0 +1,95 @@
+{
+  "packet": "LM-HIST-REL-R324",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "Compare conditional exact and outer interval widths",
+  "sources": [
+    {
+      "creator": "Department of Local Administration, Thailand",
+      "title": "ข้อมูลรายได้ขององค์กรปกครองส่วนท้องถิ่น ประจำปีงบประมาณ พ.ศ. 2568",
+      "url": "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=114",
+      "locator": "PDF p114 printed109 municipality row24 and p116 printed111 SAO rows110–114; exact source bytes visually inspected R224; six district-label matches across Buriram listing.",
+      "sha256": "eaec11b535af8632c81b01e14be46379fdf2c8e7b15ef87c4b01f6d04125c408",
+      "bytes": 7335306,
+      "pages": 228,
+      "rights": "public factual numeric transcription and original analysis only; exact license version unknown; no PDF redistributed",
+      "paired_pages": [
+        "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=116"
+      ]
+    },
+    {
+      "creator": "DLA",
+      "url": "https://opendata.dla.go.th/en/dataset/localincome/resource/23cecb0f-5bad-44a6-be48-656c58cd915c",
+      "locator": "catalog Open Data Common displayed; resource range FY2563–68",
+      "rights": "citation only"
+    }
+  ],
+  "input_pins": [
+    {
+      "commit": "9ff49e6db6d3c3161db57fb0d5a00b1e5b7db534",
+      "path": "research/datasets/LM-HIST-REL-R323.json"
+    }
+  ],
+  "widths": [
+    {
+      "component": 0,
+      "widths": [
+        "601475833768847/44711721115586280",
+        "5678116187194181/447117211155862800",
+        "11564134657917361872/1952254892062766688005"
+      ],
+      "relative_to_r321": [
+        "5678116187194181/6014758337688470",
+        "8720005123610534223752832/19803270278460030483162647"
+      ],
+      "reduction_exact": "11083265154849496259409815/19803270278460030483162647"
+    },
+    {
+      "component": 1,
+      "widths": [
+        "1698807553769150133716/37195454241142940639908449",
+        "408462476252855646945277388/28616800640682052857598146158049",
+        "3320411382163829168147595493/298091683672508523924294029587440"
+      ],
+      "relative_to_r321": [
+        "17676892626593479430856013753038203/56562572429204524254052195352667821",
+        "574785287667838836306487793200732957/2356773932904321477764956695973199040"
+      ],
+      "reduction_exact": "1781988645236482641458468902772466083/2356773932904321477764956695973199040"
+    },
+    {
+      "component": 2,
+      "widths": [
+        "408564249804203249192/8879504262094125086535375",
+        "550785016000799869781835893024/20897026588342088634268107603460125",
+        "165579621667437664472/8879504262094125086535375"
+      ],
+      "relative_to_r321": [
+        "777730542841896448226727277115095588/1357697991473166469007276040121791903",
+        "20697452708429708059/51070531225525406149"
+      ],
+      "reduction_exact": "30373078517095698090/51070531225525406149"
+    },
+    {
+      "component": 3,
+      "widths": [
+        "4933284824990893183760857603337/236479443114993436162845106473174480",
+        "57605545595622379122780146902708/4729588832035201648814779564637922969",
+        "23944890640890790373084/2802283995845867214588370245"
+      ],
+      "relative_to_r321": [
+        "2532280295744389343702197161272646737742482699840/4337242099354150385076446206612573183408092461153",
+        "210518532987524877338091964433723056064/513963667996017650938886679798960567113"
+      ],
+      "reduction_exact": "303445135008492773600794715365237511049/513963667996017650938886679798960567113"
+    }
+  ],
+  "limits": {
+    "person_receipt": null,
+    "site_funding": null,
+    "actual_unrounded": null,
+    "causal_policy_effect": null,
+    "entitlement": null,
+    "total_district_economic_budget": null
+  },
+  "next": "Compare normalized concentration interval overlaps by component separately."
+}

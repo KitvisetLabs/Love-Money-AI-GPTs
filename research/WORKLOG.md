@@ -26,3 +26,5 @@ undefined
 - R246 LM exact component shared-row extrema; SCM all-k hidden-draw convex hull minimax equals prior dual maximum; no actual cash/sensing.
 
 - R246 all16,46 current and prior exact pins; SCM4900 thresholds,231 ties and2900 gaps; AW4352 tests; DLD historical institutional 70 rai documentary scope only.
+
+- R247 LM width reduction; SCM exact dual and partial visibility; publication wrong-ref negative fixture, no duplicate repost.

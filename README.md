@@ -1029,3 +1029,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - R246: [LM exact shared-row HHI extrema](research/LM-HIST-REL-R323.md) · [SCM all-k minimax](research/integration/scm/2027-01-01-r246-all-k-minimax.md).
 
 - [R246 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R246.md) · [A11](research/integration/core_research_round_r246.json) · [B5](research/integration/special_research_round_r246.json).
+
+- R247: [LM exact width gains](research/LM-HIST-REL-R324.md) · [SCM dual/partial visibility](research/integration/scm/2027-01-01-r247-dual-and-partial-visibility.md) · [Publication ref gate](research/integration/PUBLICATION_REF_GATE_R247.md).
