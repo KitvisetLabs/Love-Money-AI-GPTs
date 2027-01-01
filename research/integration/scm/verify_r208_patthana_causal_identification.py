@@ -12,4 +12,6 @@ int1=[sum(P(n,Q(3,8)) for n in (0,1) if f^n) for f in (0,1)]
 int2=[sum(Q(1,2)*P(b,Q(1,4)) for u,b in product((0,1),repeat=2) if u^b) for f in (0,1)]
 assert int1==[Q(*v) for v in x['interventions']['direct']] and int2==[Q(*v) for v in x['interventions']['shared']]
 assert int1[1]-int1[0]==Q(1,4) and int2[1]-int2[0]==0
+assert x['direct_text_scope']['citta_to_mind_produced_matter']==[True,False,True]
+assert len(x['direct_text_scope']['keys'])==3 and x['source_basis'][-1]['full_text_verified']
 assert all(v is None for v in x['limits'].values());print('R208 identical observational margins, differing stipulated causal contrasts; no physical inference')
