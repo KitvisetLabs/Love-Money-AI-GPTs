@@ -766,3 +766,5 @@ jobs:
       - run: python research/verify_lm_hist_rel_r351.py
 
       - run: python research/integration/scm/verify_r274_visibility_hinge_excess_deficit_ratio.py
+
+      - run: python research/integration/verify_cross_project_integration_r274.py
