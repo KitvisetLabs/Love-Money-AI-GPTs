@@ -854,3 +854,7 @@ jobs:
       - run: python research/integration/scm/verify_r288_visibility_hinge_odds_difference.py
 
       - run: python research/integration/verify_cross_project_integration_r288.py
+
+      - run: python research/verify_lm_hist_rel_r366.py
+
+      - run: python research/integration/scm/verify_r289_visibility_hinge_product_deficit_odds_ratio.py

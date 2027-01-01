@@ -1,0 +1,4 @@
+# SCM R289 — Ratio of stipulated reciprocal odds
+Research-owner: Kanutsanan Pongpanna · B-special SCM. [R288](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/20ca25e5e4910dcfc20e5a0989221097d5576f90/research/integration/scm/2027-01-02-r288-visibility-hinge-odds-difference.md), [Hernán et al.](https://doi.org/10.1097/01.ede.0000135174.63482.43), [Paṭṭhāna](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json) textual only. Exact (p/q)/(q/p)=(p/q)² under stipulated complementary normalization only, not actual measurement or communication.
+
+[Packet](2027-01-02-r289-visibility-hinge-product-deficit-odds-ratio.json) · `python research/integration/scm/verify_r289_visibility_hinge_product_deficit_odds_ratio.py`.

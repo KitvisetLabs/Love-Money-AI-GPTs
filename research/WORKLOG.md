@@ -196,3 +196,5 @@ undefined
 - R288 visually grounded adjacent annual vintage comparisons and stipulated SCM odds difference; no treaty causality.
 
 - R288 all16,46 current/prior exact pins; formal24-cell envelope verified supplemental pinned-source actual, original checkout delay retained; AW5108 both; 1967/69 historical vintage comparison.
+
+- R289 1970 BOT report vintage reconciliation, travel source footnote difference and stipulated odds ratio, no actual transactions or treaty causality.

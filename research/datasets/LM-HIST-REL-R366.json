@@ -1,0 +1,71 @@
+{
+  "packet": "LM-HIST-REL-R366",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "A-core historical finance",
+  "unit": "tenths of million THB",
+  "year": 1970,
+  "sources": [
+    {
+      "creator": "IBRD/IDA, BOT printed source",
+      "url": "https://documents1.worldbank.org/curated/en/675921468312025377/pdf/multi0page.pdf#page=30",
+      "paired": "https://documents1.worldbank.org/curated/en/675921468312025377/pdf/multi0page.pdf#page=31",
+      "locator": "Jan11 1972 Statistical Appendix Table3.6; 1970 preliminary footnote, visually verified",
+      "rights": "Public disclosure authorized original restricted notice; limited factual numeric comparison and source citation only"
+    },
+    {
+      "creator": "IBRD/IDA, BOT printed source",
+      "url": "https://documents1.worldbank.org/curated/en/930061468334298503/pdf/multi0page.pdf#page=25",
+      "paired": "https://documents1.worldbank.org/curated/en/930061468334298503/pdf/multi0page.pdf#page=36",
+      "locator": "1974 report542-TH summary Table3.1 and Services3.9, visually verified; travel footnote1969–1973 Tourist Organization of Thailand",
+      "rights": "Public disclosure authorized historical restriction retained; no reproduction of tables/PDF"
+    }
+  ],
+  "first": {
+    "trade": -122581,
+    "services": 54545,
+    "transfers": 10117,
+    "capital": 21059,
+    "errors": 10340,
+    "reserves": 26520,
+    "merchandise_exports": 142564,
+    "travel_receipts": 15883
+  },
+  "later": {
+    "trade": -122448,
+    "services": 60362,
+    "transfers": 10117,
+    "capital": 24627,
+    "errors": 822,
+    "reserves": 26520,
+    "merchandise_exports": 142697,
+    "travel_receipts": 21700
+  },
+  "first_derived": {
+    "current": -57919,
+    "recorded": -36860,
+    "closure": 0
+  },
+  "later_derived": {
+    "current": -51969,
+    "recorded": -27342,
+    "closure": 0
+  },
+  "edition_delta": {
+    "trade": 133,
+    "services": 5817,
+    "transfers": 0,
+    "capital": 3568,
+    "errors": -9518,
+    "reserves": 0,
+    "merchandise_exports": 133,
+    "travel_receipts": 5817
+  },
+  "scope": "1970 preliminary vs later World Bank report based on BOT, later travel source footnote Tourist Organization. Travel+581.7 equals net service delta, exports+13.3 equals trade delta; not proof of specific methodology or individual transfers. Both exact printed closure.",
+  "limits": {
+    "actual_individual_payment": null,
+    "actual_treaty_causal_effect": null,
+    "actual_revision_mechanism": null,
+    "actual_peace_effect": null
+  },
+  "next": "Investigate historical reserves and exact report par-value conversion vs printed rounded equivalences; no current exchange advice."
+}

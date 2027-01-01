@@ -1,0 +1,3 @@
+import json
+from pathlib import Path
+x=json.loads((Path(__file__).parent/'datasets'/'LM-HIST-REL-R366.json').read_text());a,b=x['first'],x['later'];c=lambda t:t['trade']+t['services']+t['transfers'];v=lambda t:{'current':c(t),'recorded':c(t)+t['capital'],'closure':c(t)+t['capital']+t['errors']+t['reserves']};assert v(a)==x['first_derived'] and v(b)==x['later_derived'] and v(a)['closure']==v(b)['closure']==0;d={k:b[k]-a[k] for k in a};assert d==x['edition_delta'] and d['travel_receipts']==d['services']==5817 and d['merchandise_exports']==d['trade']==133 and d['reserves']==0;assert all(t is None for t in x['limits'].values());print('R366 preliminary-vintage edition identity, not actual new flows')
