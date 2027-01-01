@@ -1,4 +1,7 @@
 
+## R294 | 2027-01-01
+SAO modified opinion and recommendation denominator, recurrence event-year lower scopes held. Research-owner: Kanutsanan Pongpanna.
+
 ## R216 | 2027-01-01
 Independent A11/B5 research; 46/46 exact pins; SCM uncertain mass mixture and noisy abstract context; publication links repaired. Research-owner: Kanutsanan Pongpanna.
 
