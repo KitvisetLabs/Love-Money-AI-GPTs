@@ -750,3 +750,5 @@ undefined
 - R234: LM R311 stable row extreme IDs, conditional own component spread five .776805–.819814 pp, six6.241728–6.283048 pp; SCM order statistics of stipulated multiplier budgets. No real cash or sensing.
 
 - R234 all16 separate deltas,46 current and previous exact pins; independent SCM 150 shared budget outcomes solely synthetic.
+
+- R235: LM R312 paired spread common extreme cancels; SCM pooled budget B5/B10 at90% passes3/5 vs equal0/2, toy only. No actual cash or sensing.

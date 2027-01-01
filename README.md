@@ -981,3 +981,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - R234: [LM component spread](research/LM-HIST-REL-R311.md) · [SCM budget order statistic](research/integration/scm/2027-01-01-r234-budget-order-statistic.md).
 
 - [R234 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R234.md) · [A11](research/integration/core_research_round_r234.json) · [B5](research/integration/special_research_round_r234.json).
+
+- R235: [LM paired spread delta](research/LM-HIST-REL-R312.md) · [SCM pooled budget](research/integration/scm/2027-01-01-r235-pooled-budget.md).
