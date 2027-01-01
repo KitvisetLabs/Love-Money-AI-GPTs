@@ -100,3 +100,5 @@ undefined
 - R264 all16,46 exact current/prior, SCM280 threshold slack tests 107 joint preserve exact min; AW1563 indexed model CI success.
 
 - R265 conditional width shares sum1; SCM centered overlap pair extrema, no actual money or sensing.
+
+- R265 all16,46 current/prior pins; SCM221 exact24 held35 impossible coverage; AW1569 indexed source/archive model passed.

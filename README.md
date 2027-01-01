@@ -1103,3 +1103,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - [R264 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R264.md) · [A11](research/integration/core_research_round_r264.json) · [B5](research/integration/special_research_round_r264.json).
 
 - R265: [LM relative width shares](research/LM-HIST-REL-R342.md) · [SCM centered overlap extrema](research/integration/scm/2027-01-01-r265-visibility-hinge-centered-pair-extrema.md).
+
+- [R265 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R265.md) · [A11](research/integration/core_research_round_r265.json) · [B5](research/integration/special_research_round_r265.json).
