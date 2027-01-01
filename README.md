@@ -1017,3 +1017,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - R243: [LM normalized conditional HHI](research/LM-HIST-REL-R320.md) · [SCM expected probability regions](research/integration/scm/2027-01-01-r243-probability-regions.md) · [R242 serialization correction](research/integration/R242_SERIALIZATION_CORRECTION.md).
 
 - [R243 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R243.md) · [A11](research/integration/core_research_round_r243.json) · [B5](research/integration/special_research_round_r243.json).
+
+- R244: [LM conservative normalized HHI difference](research/LM-HIST-REL-R321.md) · [SCM maximum timing gap](research/integration/scm/2027-01-01-r244-max-timing-gap.md).

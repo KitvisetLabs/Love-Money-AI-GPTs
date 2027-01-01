@@ -1,0 +1,86 @@
+{
+  "packet": "LM-HIST-REL-R321",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "Conservative normalized HHI cross-scope difference under component rounding",
+  "input_pins": [
+    {
+      "commit": "1abc8cd84347024f2dd7fafa7822b446e2adb01c",
+      "path": "research/datasets/LM-HIST-REL-R320.json"
+    }
+  ],
+  "sources": [
+    {
+      "creator": "Department of Local Administration, Thailand",
+      "title": "ข้อมูลรายได้ขององค์กรปกครองส่วนท้องถิ่น ประจำปีงบประมาณ พ.ศ. 2568",
+      "url": "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=114",
+      "locator": "PDF p114 printed109 municipality row24 and p116 printed111 SAO rows110–114; exact source bytes visually inspected R224; six district-label matches across Buriram listing.",
+      "sha256": "eaec11b535af8632c81b01e14be46379fdf2c8e7b15ef87c4b01f6d04125c408",
+      "bytes": 7335306,
+      "pages": 228,
+      "rights": "public factual numeric transcription and original analysis only; exact license version unknown; no PDF redistributed",
+      "paired_pages": [
+        "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=116"
+      ]
+    },
+    {
+      "creator": "DLA",
+      "url": "https://opendata.dla.go.th/en/dataset/localincome/resource/23cecb0f-5bad-44a6-be48-656c58cd915c",
+      "locator": "catalog Open Data Common displayed; resource range FY2563–68",
+      "rights": "citation only"
+    }
+  ],
+  "component_order": [
+    "own",
+    "allocated",
+    "subsidy",
+    "total"
+  ],
+  "difference": [
+    {
+      "component": 0,
+      "min": "42164172283/130690934460",
+      "max": "5079733403/15114773240",
+      "value": [
+        0.3226250730949131,
+        0.3360773808737603
+      ]
+    },
+    {
+      "component": 1,
+      "min": "-404984480462112/401172790371224045",
+      "max": "-386733779472572/401247330094283445",
+      "value": [
+        -0.0010095013674465828,
+        -0.0009638289166477417
+      ]
+    },
+    {
+      "component": 2,
+      "min": "1996024577726818/969798828912816125",
+      "max": "27204474159422/12928677509583375",
+      "value": [
+        0.002058184149350276,
+        0.0021041962056255713
+      ]
+    },
+    {
+      "component": 3,
+      "min": "19966055885818877/10874970823176220820",
+      "max": "161508865447513/86981177958112656",
+      "value": [
+        0.001835964087670761,
+        0.0018568254562531963
+      ]
+    }
+  ],
+  "assumption": "Independent endpoint subtraction is an outer bound only, because common five SAOs are shared across scopes.",
+  "limits": {
+    "person_receipt": null,
+    "site_funding": null,
+    "actual_unrounded": null,
+    "causal_policy_effect": null,
+    "entitlement": null,
+    "total_district_economic_budget": null
+  },
+  "next": "Derive conservative paired direction using explicit shared row uncertainty; distinguish outer vs sharp."
+}

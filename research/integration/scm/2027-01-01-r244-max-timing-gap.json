@@ -1,0 +1,99 @@
+{
+  "round": "R244",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "SPECIAL:SCM",
+  "basis": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/1abc8cd84347024f2dd7fafa7822b446e2adb01c/research/integration/scm/2027-01-01-r243-probability-regions.json",
+  "sources": [
+    {
+      "creator": "Hernán, Hernández-Díaz, Robins (2004)",
+      "url": "https://doi.org/10.1097/01.ede.0000135174.63482.43",
+      "locator": "selection bias common effects, indexed primary abstract",
+      "rights": "citation only"
+    },
+    {
+      "creator": "Claude E. Shannon",
+      "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+      "locator": "information theory",
+      "rights": "citation only"
+    },
+    {
+      "creator": "SuttaCentral Mahāsaṅgīti Tipiṭaka Buddhavasse 2500",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "locator": "27.1–29.1 doctrinal only",
+      "rights": "citation only"
+    }
+  ],
+  "owner_ethics": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md",
+  "maximum": [
+    {
+      "k": 1,
+      "max_gap": "106320809/42608946",
+      "at": [
+        "11207/20694"
+      ],
+      "all_p": false
+    },
+    {
+      "k": 2,
+      "max_gap": "291812144005111/60843280546359",
+      "at": [
+        "422159/801318"
+      ],
+      "all_p": false
+    },
+    {
+      "k": 3,
+      "max_gap": "6882202476962118337/1205813497236222294",
+      "at": [
+        "696865/1161114"
+      ],
+      "all_p": false
+    },
+    {
+      "k": 4,
+      "max_gap": "392003786752007273/105309727349260329",
+      "at": [
+        "3630191/5881542"
+      ],
+      "all_p": false
+    },
+    {
+      "k": 5,
+      "max_gap": "2696521490561/1035068396418",
+      "at": [
+        "619181/4974162"
+      ],
+      "all_p": false
+    },
+    {
+      "k": 6,
+      "max_gap": "0/1",
+      "at": [
+        "0/1",
+        "4453/80226",
+        "183557/1656834",
+        "619181/4974162",
+        "422159/801318",
+        "11207/20694",
+        "696865/1161114",
+        "30767/50054",
+        "3630191/5881542",
+        "288373/456546",
+        "1/1"
+      ],
+      "all_p": true
+    }
+  ],
+  "method": "Piecewise affine continuous gap; segment extrema attained at endpoints. Unique maximizing endpoint for k=1..5 excludes a flat adjoining segment. k6 identically zero.",
+  "limits": {
+    "actual_retention": null,
+    "actual_unretained_agreement": null,
+    "actual_causal_relation": null,
+    "actual_field": null,
+    "actual_source": null,
+    "actual_device_effect": null,
+    "actual_interrealm_communication": null
+  },
+  "next": "Calculate exact area of timing gap under stipulated uniform mixture probability; not empirical."
+}

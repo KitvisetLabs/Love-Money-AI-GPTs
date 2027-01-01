@@ -14,3 +14,5 @@ undefined
 - R243 LM normalized HHI conditional; SCM10 regions/54 gap continuity; R242 serialized two missing strict flags restored without weakening validation. Original failure preserved.
 
 - R243 all16 separate,46 exact current/original prior pins;315 synthetic support profiles. R242 flags restored and handoff digest synchronized; initial failed runs retained.
+
+- R244 LM normalized HHI crossed-scope outer differences; SCM exact 11 endpoints, five unique maxima and k6 identically zero. No actual cash or sensing.
