@@ -1,0 +1,4 @@
+# SCM R268 — Exact normalized centered variance contributions
+Research-owner: Kanutsanan Pongpanna · B-SPECIAL SCM. [R267 full row rank](2027-01-01-r267-visibility-hinge-centered-variance-rank.md), [Hernán et al.](https://doi.org/10.1097/01.ede.0000135174.63482.43), [Paṭṭhāna](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json) textual only. Each positive centered full-row sum divided by total count variance gives exact shares summing to1 and retains ascending rank5,3,1,4,2. This is a mathematical decomposition of stipulated reference measure, not measured physical sensing or communication.
+
+[Packet](2027-01-01-r268-visibility-hinge-normalized-variance-contributions.json) · `python research/integration/scm/verify_r268_visibility_hinge_normalized_variance_contributions.py`.

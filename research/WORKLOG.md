@@ -110,3 +110,5 @@ undefined
 - R267 exact descriptive width effective count and stipulated SCM full variance row rank; no actual money/sensing.
 
 - R267 all16,46 exact current/prior, SCM17 regions and245 comparisons 50 coverage-only sufficient,195 extra N; AW1581 indexed; archive CI pending at snapshot.
+
+- R268 exact descriptive max/min width ratio and stipulated SCM normalized variance contributions; no actual money/sensing.
