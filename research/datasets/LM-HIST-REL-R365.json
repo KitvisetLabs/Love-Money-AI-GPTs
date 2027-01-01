@@ -1,0 +1,106 @@
+{
+  "packet": "LM-HIST-REL-R365",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "A-core historical finance",
+  "unit": "tenths of million THB",
+  "sources": [
+    {
+      "creator": "IBRD/IDA; BOT source as printed",
+      "url": "https://documents1.worldbank.org/curated/en/675921468312025377/pdf/multi0page.pdf#page=30",
+      "paired": "https://documents1.worldbank.org/curated/en/675921468312025377/pdf/multi0page.pdf#page=31",
+      "locator": "1972 Statistical Appendix Table3.6 PDFs30–31, visually verified",
+      "rights": "Public disclosure authorized with original restricted cover; limited factual numeric comparison only, no copied table or PDF"
+    },
+    {
+      "creator": "IBRD/IDA; BOT source as printed",
+      "url": "https://documents1.worldbank.org/curated/en/930061468334298503/pdf/multi0page.pdf#page=25",
+      "locator": "1974 Statistical Appendix Table3.1 PDF25 visually verified",
+      "rights": "Public disclosure authorized with historical restriction; citation and original arithmetic only"
+    }
+  ],
+  "years": [
+    {
+      "year": 1967,
+      "first": {
+        "trade": -81502,
+        "services": 59131,
+        "transfers": 11982,
+        "capital": 22549,
+        "errors": 970,
+        "reserves": -13130
+      },
+      "later": {
+        "trade": -81502,
+        "services": 59131,
+        "transfers": 11982,
+        "capital": 22501,
+        "errors": 1018,
+        "reserves": -13130
+      },
+      "first_derived": {
+        "current": -10389,
+        "recorded": 12160,
+        "closure": 0
+      },
+      "later_derived": {
+        "current": -10389,
+        "recorded": 12112,
+        "closure": 0
+      },
+      "delta": {
+        "trade": 0,
+        "services": 0,
+        "transfers": 0,
+        "capital": -48,
+        "errors": 48,
+        "reserves": 0
+      }
+    },
+    {
+      "year": 1969,
+      "first": {
+        "trade": -112977,
+        "services": 58535,
+        "transfers": 11872,
+        "capital": 25974,
+        "errors": 7458,
+        "reserves": 9138
+      },
+      "later": {
+        "trade": -112977,
+        "services": 59544,
+        "transfers": 11872,
+        "capital": 28976,
+        "errors": 3447,
+        "reserves": 9138
+      },
+      "first_derived": {
+        "current": -42570,
+        "recorded": -16596,
+        "closure": 0
+      },
+      "later_derived": {
+        "current": -41561,
+        "recorded": -12585,
+        "closure": 0
+      },
+      "delta": {
+        "trade": 0,
+        "services": 1009,
+        "transfers": 0,
+        "capital": 3002,
+        "errors": -4011,
+        "reserves": 0
+      }
+    }
+  ],
+  "scope": "Adjacent years1967/1969 revision comparison in two historical World Bank editions that both cite BOT; not independent samples. Visually verified selected fiscal-statistical facts, no actual individual transfer or treaty attribution.",
+  "limits": {
+    "actual_bilateral_flows": null,
+    "actual_fx_transactions": null,
+    "actual_causal_treaty_effect": null,
+    "actual_revision_method": null,
+    "actual_peace_effect": null
+  },
+  "next": "1970 preliminary vs revised selected historical report comparison and exact denominator; do not treat revisions as transactions."
+}

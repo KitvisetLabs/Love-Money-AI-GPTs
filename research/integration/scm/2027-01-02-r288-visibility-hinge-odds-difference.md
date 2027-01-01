@@ -1,0 +1,4 @@
+# SCM R288 — Stipulated product minus deficit odds
+Research-owner: Kanutsanan Pongpanna · B-special SCM. [R287](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/027bb8adc22aefe87f86478488fe92e486fd4b3b/research/integration/scm/2027-01-02-r287-visibility-hinge-deficit-odds-normalization-check.md), [Hernán et al.](https://doi.org/10.1097/01.ede.0000135174.63482.43), [Paṭṭhāna](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json) textual only. Exact difference p/q−q/p under stipulated reference. No actual entity detection, costs or communication.
+
+[Packet](2027-01-02-r288-visibility-hinge-odds-difference.json) · `python research/integration/scm/verify_r288_visibility_hinge_odds_difference.py`.

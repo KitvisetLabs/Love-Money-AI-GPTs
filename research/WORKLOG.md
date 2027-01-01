@@ -192,3 +192,5 @@ undefined
 - R287 visual source vintage subcategory reconciliation and stipulated SCM deficit odds check, no actual transaction/causality.
 
 - R287 all16,46 current/prior exact pins,47 formal common λ scenarios26884 argmin checks; AW5090 actual checks each; historical 1968 component reconciliation.
+
+- R288 visually grounded adjacent annual vintage comparisons and stipulated SCM odds difference; no treaty causality.
