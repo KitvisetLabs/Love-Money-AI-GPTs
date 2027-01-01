@@ -170,3 +170,5 @@ undefined
 - R282 exact normalized historical gap recovery and stipulated SCM product odds; no actual money/sensing.
 
 - R282 supplemental: four FRUS correspondence sources; treaty rights, reciprocity and domestic registration distinct.
+
+- R282 11+5,46 exact current and prior source pins,32 independent robustness certificates, AW5000 tests each; Pangola native leaf starch quantity held, historical FRUS supplementary evidence.

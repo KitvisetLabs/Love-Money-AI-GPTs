@@ -1173,3 +1173,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - R282: [LM normalized gap recovery](research/LM-HIST-REL-R359.md) · [SCM normalized product odds](research/integration/scm/2027-01-02-r282-visibility-hinge-normalized-product-odds.md).
 
 - [R282 supplemental: Siam–US commercial reciprocity 1921–22](research/LM-HIST-REL-R282-SIAM-COMMERCIAL-RECIPROCITY.md).
+
+- [R282 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R282.md) · [A11](research/integration/core_research_round_r282.json) · [B5](research/integration/special_research_round_r282.json).

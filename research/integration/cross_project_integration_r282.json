@@ -1,0 +1,5977 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "schema_version": 2,
+  "round": "R282",
+  "date": "2027-01-02",
+  "scope": "A11/B5 independent; source-pinned historical and exact synthetic analysis; no actual qualification.",
+  "prior": {
+    "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+    "sha": "d7194689803f37119f0196aa2ee45a75f1ba07d5",
+    "path": "research/integration/cross_project_integration_r281.json",
+    "blob": "fe37f86778f8800bfc6c66d92c0cbd171213fdc5",
+    "historical_pins_reread": 46,
+    "mismatch": 0,
+    "extra_band_reread": 0
+  },
+  "pins": [
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "3938c612933e95b0d7007285e870dafc1bafdbbb",
+      "path": "research/datasets/LM-HIST-REL-R359.json",
+      "lane": "LM",
+      "review": "main or immutable source",
+      "blob": "929f0d6caa13c268f623e112950daaf26d8033ee",
+      "ci": [
+        {
+          "id": 53195699443,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53195699414,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "3938c612933e95b0d7007285e870dafc1bafdbbb",
+      "path": "research/LM-HIST-REL-R359.md",
+      "lane": "LM",
+      "review": "main or immutable source",
+      "blob": "e5eb4a263a07b155001f1c78832e7e71585db827",
+      "ci": [
+        {
+          "id": 53195699443,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53195699414,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "05f1e7542386bc2f7ced0011eb837b0d730a1d28",
+      "path": "research/integration/GITHUB_FIRST_RESEARCH_PUBLICATION_2027-01-01.md",
+      "lane": "Policy",
+      "review": "main or immutable source",
+      "blob": "2ad8707a0b72a89c874f67e221a03200bb3ae9ad",
+      "ci": [
+        {
+          "id": 53102928413,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53102928408,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+      "path": "research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md",
+      "lane": "SCM",
+      "review": "main or immutable source",
+      "blob": "7679c183f1d0e0b64f5328287359b9cc7fa08f36",
+      "ci": [
+        {
+          "id": 53073233206,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53073233147,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/AI-Social-Universe",
+      "sha": "63d0c7f1a805f0599f55b98e054d241590fac1c9",
+      "path": "research/architecture/aisu_review_independent_metadata_payload_serialization_version_fixture.json",
+      "lane": "AISU",
+      "review": "review PR unmerged",
+      "blob": "5e2afd08982b28570d0fca08cbce0532077dbc38",
+      "ci": [
+        {
+          "id": 53195757266,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+      "sha": "a5b5b58b3104c3e8797668b1ff3e2f31d1130556",
+      "path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_br3009_role_reference_scope_fixture.json",
+      "lane": "KC",
+      "review": "review PR unmerged",
+      "blob": "3c8be06779e4df00e03180e51167972ef21d2e6d",
+      "ci": [],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Quantum-Gravity-Research",
+      "sha": "c2add1c3976cad57f9c6f0e2a3aa3de03bf3d0e6",
+      "path": "research_tracks/QGR-008_PHASE368_DASSANENA_PANHA_OBJECT_SCOPE_2026-12-31.md",
+      "lane": "QGR",
+      "review": "review PR unmerged",
+      "blob": "2bff054d38024663ac4f2a74ea06d5b5c763a6e7",
+      "ci": [],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Quantum-Gravity-Research",
+      "sha": "c2add1c3976cad57f9c6f0e2a3aa3de03bf3d0e6",
+      "path": "research_tracks/QGR-009_PHASE361_PARITY_TWENTY_SECOND_CORRECTION_2026-12-31.md",
+      "lane": "QGR",
+      "review": "review PR unmerged",
+      "blob": "4dcae30c13ab5909681aadaab3b9aae844924866",
+      "ci": [],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Quantum-Gravity-Research",
+      "sha": "c2add1c3976cad57f9c6f0e2a3aa3de03bf3d0e6",
+      "path": "research_tracks/QGR-008_G_PHASE192_SCM2_TOY_CONTEXT_ISSUER_VERSION_SCOPE_2026-12-31.md",
+      "lane": "SCM",
+      "review": "review PR unmerged",
+      "blob": "3b8a31ed730d256543710e0cd9291e6912b3b1a4",
+      "ci": [],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Contactless-Propulsion-Research",
+      "sha": "4cc6b643b72fc73b10cb1898b1734631237574c0",
+      "path": "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_ACTIVE_LOWER_ROUNDING_CONDITION_2026-12-31.md",
+      "lane": "CP",
+      "review": "review PR unmerged",
+      "blob": "13f429cb6d37c2cc881cdacbe920728e6c9b9db8",
+      "ci": [
+        {
+          "id": 53195790176,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "6fea2597085f1493d2b904bc12006f38675417ac",
+      "path": "research/operations/PG_CORE_R282_CHAINAT_HAY_AID_WEIGHT_2027-01-01.md",
+      "lane": "PG",
+      "review": "main or immutable source",
+      "blob": "6e6176bcf71c61868858fe830746062b43c09025",
+      "ci": [
+        {
+          "id": 53196038998,
+          "name": "Open-source records check",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "6fea2597085f1493d2b904bc12006f38675417ac",
+      "path": "research/operations/PG_R282_AIR_N_NORTHERN_SITE_MODEL_ERROR_2027-01-01.md",
+      "lane": "AIR",
+      "review": "main or immutable source",
+      "blob": "17bc9c8471872deca1b4cc133c8849de26fe69b3",
+      "ci": [
+        {
+          "id": 53196038998,
+          "name": "Open-source records check",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "6fea2597085f1493d2b904bc12006f38675417ac",
+      "path": "research/operations/PG_R282_FUEL_CROSS_COUNTRY_MULTIPLIER_SCOPE_2027-01-01.md",
+      "lane": "FUEL",
+      "review": "main or immutable source",
+      "blob": "f54ce63cc99f60373d286efb5b6e022081b5131d",
+      "ci": [
+        {
+          "id": 53196038998,
+          "name": "Open-source records check",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "6fea2597085f1493d2b904bc12006f38675417ac",
+      "path": "research/operations/PG_R282_FOOD_NATIVE_LEAF_ENZYME_BAND_SCOPE_2027-01-01.md",
+      "lane": "FOOD",
+      "review": "main or immutable source",
+      "blob": "9c3c817eeb36d6ee03317e15527c01ed9739cf0d",
+      "ci": [
+        {
+          "id": 53196038998,
+          "name": "Open-source records check",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "6fea2597085f1493d2b904bc12006f38675417ac",
+      "path": "datasets/pg-core-r282-chainat-hay-aid-weight.json",
+      "lane": "PG",
+      "review": "main or immutable source",
+      "blob": "9a72c825abd6f376269334e53178bd501f5bf65f",
+      "ci": [
+        {
+          "id": 53196038998,
+          "name": "Open-source records check",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "6fea2597085f1493d2b904bc12006f38675417ac",
+      "path": "datasets/pg-r282-mandatory-lane-evidence.json",
+      "lane": "B",
+      "review": "main or immutable source",
+      "blob": "e99b7f232933b6fabe7edd9a9bf9d113448995bd",
+      "ci": [
+        {
+          "id": 53196038998,
+          "name": "Open-source records check",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "22ab7143fc662ba8f995deb29ac9c96334477d55",
+      "path": "docs/aw_m01la_apigian_dhoje_danda_january_day_count.json",
+      "lane": "AW",
+      "review": "main or immutable source",
+      "blob": "f1e5e6c30146d367d89afc2f440d5e093ec87789",
+      "ci": [
+        {
+          "id": 53195869681,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53195869721,
+          "name": "AW-M02 comparison model",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "22ab7143fc662ba8f995deb29ac9c96334477d55",
+      "path": "docs/aw_m02lc_rodriguez_khanji_radiant_vs_wall_energy.json",
+      "lane": "AW",
+      "review": "main or immutable source",
+      "blob": "7aca87334f7084b1c4018d99101a50f65d47ba83",
+      "ci": [
+        {
+          "id": 53195869681,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53195869721,
+          "name": "AW-M02 comparison model",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "22ab7143fc662ba8f995deb29ac9c96334477d55",
+      "path": "docs/aw_m03lg_eplee_graybill_shared_fan_scope.json",
+      "lane": "AW",
+      "review": "main or immutable source",
+      "blob": "508bb7ea500465385254811e5b76ea5029df6584",
+      "ci": [
+        {
+          "id": 53195869681,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53195869721,
+          "name": "AW-M02 comparison model",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "22ab7143fc662ba8f995deb29ac9c96334477d55",
+      "path": "docs/aw_m04kn_fisak_zinc_water_air_scope_crosscheck.json",
+      "lane": "AW",
+      "review": "main or immutable source",
+      "blob": "021f5172a1ae67808c2583d408c09e5066fefe67",
+      "ci": [
+        {
+          "id": 53195869681,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53195869721,
+          "name": "AW-M02 comparison model",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "22ab7143fc662ba8f995deb29ac9c96334477d55",
+      "path": "docs/aw_g03pi_bogdan_schenk_grain_mass_concentration_decoupling.json",
+      "lane": "AWG",
+      "review": "main or immutable source",
+      "blob": "a6fa5a5eb0ebfa7012a7f5ca7dcc59c642406fdd",
+      "ci": [
+        {
+          "id": 53195869681,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53195869721,
+          "name": "AW-M02 comparison model",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "22ab7143fc662ba8f995deb29ac9c96334477d55",
+      "path": "docs/aw_g03pj_whitney_mixture_cutting_window_control.json",
+      "lane": "AWG",
+      "review": "main or immutable source",
+      "blob": "48f408ac326a53e9bbfe44c4c5967d25aa14f2d0",
+      "ci": [
+        {
+          "id": 53195869681,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53195869721,
+          "name": "AW-M02 comparison model",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+      "sha": "b0e3699cc42d74d0de1ff10f2d9d98a033c379d0",
+      "path": "RESEARCH_METHOD/LKL_WP05_R364_DUKA2_RUPI_PACCAYA_CST.md",
+      "lane": "LKL",
+      "review": "main or immutable source",
+      "blob": "7d923c043a1e3178c3a52ecb1a9e9fd359e1cefb",
+      "ci": [
+        {
+          "id": 53195818020,
+          "name": "Research textual verification",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+      "sha": "b0e3699cc42d74d0de1ff10f2d9d98a033c379d0",
+      "path": "RESEARCH_METHOD/LKL_WP05_R364_DUKA2_RUPI_PACCAYA_CST.json",
+      "lane": "LKL",
+      "review": "main or immutable source",
+      "blob": "7a68ac0b35c10657a7a49e78b84b3698df5ea9a6",
+      "ci": [
+        {
+          "id": 53195818020,
+          "name": "Research textual verification",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+      "sha": "93c98ff946704bfd2b01132b5a52f3d0d5efe780",
+      "path": "research/financial-concepts/core-r04/wallet_gte_r446_capsule_decl_file_meta.py",
+      "lane": "LMH",
+      "review": "main or immutable source",
+      "blob": "f73cf4d4a123da070e9d18ed95ceb07071633519",
+      "ci": [
+        {
+          "id": 53195823973,
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+      "sha": "93c98ff946704bfd2b01132b5a52f3d0d5efe780",
+      "path": "research/peace-finance/r132_evidence_decl.json",
+      "lane": "PEACE",
+      "review": "main or immutable source",
+      "blob": "fda3d765c201058258050a21ffb9f13fd50ce875",
+      "ci": [
+        {
+          "id": 53195823973,
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+      "sha": "93c98ff946704bfd2b01132b5a52f3d0d5efe780",
+      "path": "research/peace-finance/access/r126_evidence_decl.json",
+      "lane": "ACCESS",
+      "review": "main or immutable source",
+      "blob": "88d618e1b1a3dc9e5461da32a3e773e6333feba9",
+      "ci": [
+        {
+          "id": 53195823973,
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+      "sha": "93c98ff946704bfd2b01132b5a52f3d0d5efe780",
+      "path": "research/peace-finance/ARCH_R78_WPHF_LHUB_2023_FRAME_JOINT_BOUNDS_2027-01-01.md",
+      "lane": "ARCH",
+      "review": "main or immutable source",
+      "blob": "973f3e1a218326a6543c57516e74d58bef7d3c85",
+      "ci": [
+        {
+          "id": 53195823973,
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "feaf05818eb3c0746b6e1183ba6d0c7bc9c143aa",
+      "path": "benchmarks/results/qgr-exp05-w132-r282-next-chain-lineage.json",
+      "lane": "UQ",
+      "review": "main or immutable source",
+      "blob": "78eabb4cc2bae232858fdf80487503effaa1b6ad",
+      "ci": [
+        {
+          "id": 53195983233,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53195983183,
+          "name": "UQPU Prototype and Project Invariants",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53195983189,
+          "name": "Autonomous Cold-Start Handoff Audit",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "feaf05818eb3c0746b6e1183ba6d0c7bc9c143aa",
+      "path": "benchmarks/results/scm-gate002-r282-next-chain-lineage-controls.json",
+      "lane": "SCM",
+      "review": "main or immutable source",
+      "blob": "407c29fb81fed0b9189c931e167c0ac1ecde2577",
+      "ci": [
+        {
+          "id": 53195983233,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53195983183,
+          "name": "UQPU Prototype and Project Invariants",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53195983189,
+          "name": "Autonomous Cold-Start Handoff Audit",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "feaf05818eb3c0746b6e1183ba6d0c7bc9c143aa",
+      "path": "benchmarks/results/scm-gate002-r282-next-chain-lineage-bands.json",
+      "lane": "SCM",
+      "review": "main or immutable source",
+      "blob": "ab3535bfc8912721722b79ee6477e7ca73d10cbb",
+      "ci": [
+        {
+          "id": 53195983233,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53195983183,
+          "name": "UQPU Prototype and Project Invariants",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53195983189,
+          "name": "Autonomous Cold-Start Handoff Audit",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "feaf05818eb3c0746b6e1183ba6d0c7bc9c143aa",
+      "path": "benchmarks/results/r282-host-evidence-provenance.json",
+      "lane": "UQ",
+      "review": "main or immutable source",
+      "blob": "c9c0ec02624985bb6fc479e2f58f094e3855d6ed",
+      "ci": [
+        {
+          "id": 53195983233,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53195983183,
+          "name": "UQPU Prototype and Project Invariants",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 53195983189,
+          "name": "Autonomous Cold-Start Handoff Audit",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "17dcbcf76d237d129d72c9f6541503be3ef28ac1",
+      "path": "research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r282-next-chain-lineage-v1/validation-result.json",
+      "lane": "KIT",
+      "review": "main or immutable source",
+      "blob": "5e994a9ed8f3185773a0efc7c6f25fe02b2a49e1",
+      "ci": [
+        {
+          "id": 53195870400,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53195870329,
+          "name": "Mobile host prototype contracts",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "17dcbcf76d237d129d72c9f6541503be3ef28ac1",
+      "path": "docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r282-next-chain-lineage-v1/validation-result.json",
+      "lane": "KIT",
+      "review": "main or immutable source",
+      "blob": "a617f6ba6154dcefec30012df2e9d4c623146cf5",
+      "ci": [
+        {
+          "id": 53195870400,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53195870329,
+          "name": "Mobile host prototype contracts",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "17dcbcf76d237d129d72c9f6541503be3ef28ac1",
+      "path": "docs/model-registry/r282-publisher-watch.json",
+      "lane": "KIT",
+      "review": "main or immutable source",
+      "blob": "82e2b39be463c00853e514945a13507e7a975304",
+      "ci": [
+        {
+          "id": 53195870400,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53195870329,
+          "name": "Mobile host prototype contracts",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "17dcbcf76d237d129d72c9f6541503be3ef28ac1",
+      "path": "docs/r282-host-evidence-provenance.json",
+      "lane": "KIT",
+      "review": "main or immutable source",
+      "blob": "946b5e548ec418cd13648579073b4dbe772724a0",
+      "ci": [
+        {
+          "id": 53195870400,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53195870329,
+          "name": "Mobile host prototype contracts",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "02509fc72d0e1f388512022239041f68cc30464b",
+      "path": "docs/AW_RESEARCH_NAVIGATION_2026-12-29.json",
+      "lane": "AW",
+      "review": "main or immutable source",
+      "blob": "d9dae366459f32e9abcee220e1e3d2068c246ee9",
+      "ci": [
+        {
+          "id": 53195956734,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53195956790,
+          "name": "AW-M02 comparison model",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "19369d71fbd624ea3b01978020511d1815347bdf",
+      "path": "docs/model-registry/open-model-registry-2026-12-30.json",
+      "lane": "Registry",
+      "review": "main or immutable source",
+      "blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
+      "ci": [
+        {
+          "id": 53104354887,
+          "name": "UQPU Prototype and Project Invariants",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104354922,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104354906,
+          "name": "R206 scoped host evidence",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104354909,
+          "name": "QGR EXP05 pinned SDK block control",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104354901,
+          "name": "Autonomous Cold-Start Handoff Audit",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104354964,
+          "name": "QGR EXP05 shared host CPU scalar diagnostic",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "073250413f8026128fa31f4fcfa07dfb6a44b80e",
+      "path": "docs/model-registry/open-model-registry-2026-12-30.json",
+      "lane": "Registry",
+      "review": "main or immutable source",
+      "blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
+      "ci": [
+        {
+          "id": 53104343292,
+          "name": "R206 scoped Kit host evidence",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104343260,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104343232,
+          "name": "Mobile host prototype contracts",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "344ab59fa5d9d2530c0d1e13cbf4aabc2f9dccbc",
+      "path": "datasets/chatgpt-context-summary/research_directions_v25_manifest.json",
+      "lane": "Dataset",
+      "review": "main or immutable source",
+      "blob": "9c67718ea4dbf093e88965911b0f07952b934afb",
+      "ci": [
+        {
+          "id": 52934772953,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52934772660,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "f43c3d9c56e88b92899828c60b4b162912a9d486",
+      "path": "datasets/chatgpt-context-summary/coverage-audit-r204.json",
+      "lane": "Dataset",
+      "review": "main or immutable source",
+      "blob": "aa58a8b6fb8264c2889c9a5ad6e4438cc980d3bd",
+      "ci": [
+        {
+          "id": 53039068778,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53039068796,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+      "path": "research/integration/SCM_EVERY_CYCLE_2026-12-31.md",
+      "lane": "SCM",
+      "review": "main or immutable source",
+      "blob": "611fe49bcc23b0327723d969721294dd8a0dc810",
+      "ci": [
+        {
+          "id": 53073233206,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53073233147,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "17dcbcf76d237d129d72c9f6541503be3ef28ac1",
+      "path": "docs/model-registry/structural-validation-result-364-r282.json",
+      "lane": "KIT",
+      "review": "main or immutable source",
+      "blob": "f1d29c6b1b2bf656f2c7fcd39d74f0e6b90ffaf0",
+      "ci": [
+        {
+          "id": 53195870400,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53195870329,
+          "name": "Mobile host prototype contracts",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "17dcbcf76d237d129d72c9f6541503be3ef28ac1",
+      "path": "docs/model-registry/r282-structural-validation-provenance.json",
+      "lane": "KIT",
+      "review": "main or immutable source",
+      "blob": "8befc9ba7c7f485525b6b42d9f4b17c3cd065639",
+      "ci": [
+        {
+          "id": 53195870400,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53195870329,
+          "name": "Mobile host prototype contracts",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "3938c612933e95b0d7007285e870dafc1bafdbbb",
+      "path": "research/integration/scm/2027-01-02-r282-visibility-hinge-normalized-product-odds.md",
+      "lane": "SCM",
+      "review": "main or immutable source",
+      "blob": "40679caf0c7a5f21413a1c8f10849413b53c1b0d",
+      "ci": [
+        {
+          "id": 53195699443,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53195699414,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "3938c612933e95b0d7007285e870dafc1bafdbbb",
+      "path": "research/integration/scm/2027-01-02-r282-visibility-hinge-normalized-product-odds.json",
+      "lane": "SCM",
+      "review": "main or immutable source",
+      "blob": "a4a3aa74ddd6da24a71be42e788f38bd7eb69f1d",
+      "ci": [
+        {
+          "id": 53195699443,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53195699414,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    }
+  ],
+  "core_queue": {
+    "round": "R282",
+    "queue": "A-CORE-11",
+    "owner": "Kanutsanan Pongpanna",
+    "all_primary": true,
+    "tracks": [
+      {
+        "id": "CORE:UQPU-GPU-Replacement-Research",
+        "task_id": "R282:CORE:UQPU-GPU-Replacement-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+            "sha": "feaf05818eb3c0746b6e1183ba6d0c7bc9c143aa",
+            "path": "benchmarks/results/qgr-exp05-w132-r282-next-chain-lineage.json",
+            "blob": "78eabb4cc2bae232858fdf80487503effaa1b6ad"
+          },
+          {
+            "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+            "sha": "feaf05818eb3c0746b6e1183ba6d0c7bc9c143aa",
+            "path": "benchmarks/results/r282-host-evidence-provenance.json",
+            "blob": "c9c0ec02624985bb6fc479e2f58f094e3855d6ed"
+          }
+        ],
+        "delta": "W132 actual stipulated CPU525/840/241 adverse; no actual GPU/QPU.",
+        "next": "W133 original stipulated CPU; keep actual qualification null.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Kitviset-AI-App",
+        "task_id": "R282:CORE:Kitviset-AI-App",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "17dcbcf76d237d129d72c9f6541503be3ef28ac1",
+            "path": "research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r282-next-chain-lineage-v1/validation-result.json",
+            "blob": "5e994a9ed8f3185773a0efc7c6f25fe02b2a49e1"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "17dcbcf76d237d129d72c9f6541503be3ef28ac1",
+            "path": "docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r282-next-chain-lineage-v1/validation-result.json",
+            "blob": "a617f6ba6154dcefec30012df2e9d4c623146cf5"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "17dcbcf76d237d129d72c9f6541503be3ef28ac1",
+            "path": "docs/model-registry/r282-publisher-watch.json",
+            "blob": "82e2b39be463c00853e514945a13507e7a975304"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "17dcbcf76d237d129d72c9f6541503be3ef28ac1",
+            "path": "docs/r282-host-evidence-provenance.json",
+            "blob": "946b5e548ec418cd13648579073b4dbe772724a0"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "17dcbcf76d237d129d72c9f6541503be3ef28ac1",
+            "path": "docs/model-registry/structural-validation-result-364-r282.json",
+            "blob": "f1d29c6b1b2bf656f2c7fcd39d74f0e6b90ffaf0"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "17dcbcf76d237d129d72c9f6541503be3ef28ac1",
+            "path": "docs/model-registry/r282-structural-validation-provenance.json",
+            "blob": "8befc9ba7c7f485525b6b42d9f4b17c3cd065639"
+          }
+        ],
+        "delta": "Kit130 independent quant/mobile synthetic host; five catalogs four exact, Alibaba held; actual registry364/16/2, zero native device/inference.",
+        "next": "Kit131 independent dual and publisher watch.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Pangola-Grass",
+        "task_id": "R282:CORE:Pangola-Grass",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "6fea2597085f1493d2b904bc12006f38675417ac",
+            "path": "research/operations/PG_CORE_R282_CHAINAT_HAY_AID_WEIGHT_2027-01-01.md",
+            "blob": "6e6176bcf71c61868858fe830746062b43c09025"
+          },
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "6fea2597085f1493d2b904bc12006f38675417ac",
+            "path": "datasets/pg-core-r282-chainat-hay-aid-weight.json",
+            "blob": "9a72c825abd6f376269334e53178bd501f5bf65f"
+          }
+        ],
+        "delta": "Chainat official Oct2569 39,460kg/1,973 bales=20kg/bale historical aid; affected534rai separate; no Pangola identity or paid receipt.",
+        "next": "Actual paid lot public source, no outreach.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Quantum-Gravity-Research",
+        "task_id": "R282:CORE:Quantum-Gravity-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Quantum-Gravity-Research",
+            "sha": "c2add1c3976cad57f9c6f0e2a3aa3de03bf3d0e6",
+            "path": "research_tracks/QGR-008_PHASE368_DASSANENA_PANHA_OBJECT_SCOPE_2026-12-31.md",
+            "blob": "2bff054d38024663ac4f2a74ea06d5b5c763a6e7"
+          },
+          {
+            "repo": "KitvisetLabs/Quantum-Gravity-Research",
+            "sha": "c2add1c3976cad57f9c6f0e2a3aa3de03bf3d0e6",
+            "path": "research_tracks/QGR-009_PHASE361_PARITY_TWENTY_SECOND_CORRECTION_2026-12-31.md",
+            "blob": "4dcae30c13ab5909681aadaab3b9aae844924866"
+          }
+        ],
+        "delta": "159–162 lexical cetopariya counts2 each159/162,0 for160/161; arising7/10; 22nd negative correction exact 10k, not physical evidence.",
+        "next": "QGR163–164 and j23 limit; separate B scope revision.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Contactless-Propulsion-Research",
+        "task_id": "R282:CORE:Contactless-Propulsion-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Contactless-Propulsion-Research",
+            "sha": "4cc6b643b72fc73b10cb1898b1734631237574c0",
+            "path": "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_ACTIVE_LOWER_ROUNDING_CONDITION_2026-12-31.md",
+            "blob": "13f429cb6d37c2cc881cdacbe920728e6c9b9db8"
+          }
+        ],
+        "delta": "CP historical lower margin active iff a+b<2C; floor ×1e16 differences3350 vs350, no vehicle engineering.",
+        "next": "Compare center gaps in civilian archival data only.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Agro-Atmospheric-Water-Research",
+        "task_id": "R282:CORE:Agro-Atmospheric-Water-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "22ab7143fc662ba8f995deb29ac9c96334477d55",
+            "path": "docs/aw_m01la_apigian_dhoje_danda_january_day_count.json",
+            "blob": "f1e5e6c30146d367d89afc2f440d5e093ec87789"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "22ab7143fc662ba8f995deb29ac9c96334477d55",
+            "path": "docs/aw_m02lc_rodriguez_khanji_radiant_vs_wall_energy.json",
+            "blob": "7aca87334f7084b1c4018d99101a50f65d47ba83"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "22ab7143fc662ba8f995deb29ac9c96334477d55",
+            "path": "docs/aw_m03lg_eplee_graybill_shared_fan_scope.json",
+            "blob": "508bb7ea500465385254811e5b76ea5029df6584"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "22ab7143fc662ba8f995deb29ac9c96334477d55",
+            "path": "docs/aw_m04kn_fisak_zinc_water_air_scope_crosscheck.json",
+            "blob": "021f5172a1ae67808c2583d408c09e5066fefe67"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "02509fc72d0e1f388512022239041f68cc30464b",
+            "path": "docs/AW_RESEARCH_NAVIGATION_2026-12-29.json",
+            "blob": "d9dae366459f32e9abcee220e1e3d2068c246ee9"
+          }
+        ],
+        "delta": "Nepal Jan141.12L/day×30 vs31 day residual141.12; report denominator discrepancy held. UV example radiant not wall energy; four pathways three unique fans; fog/rime Zn water/air unit reconciliation, not removal or delivery.",
+        "next": "Four new distinct machine-first primary packets, prior discrepancy holds.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Love-Money-AI-GPTs",
+        "task_id": "R282:CORE:Love-Money-AI-GPTs",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "3938c612933e95b0d7007285e870dafc1bafdbbb",
+            "path": "research/datasets/LM-HIST-REL-R359.json",
+            "blob": "929f0d6caa13c268f623e112950daaf26d8033ee"
+          },
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "3938c612933e95b0d7007285e870dafc1bafdbbb",
+            "path": "research/LM-HIST-REL-R359.md",
+            "blob": "e5eb4a263a07b155001f1c78832e7e71585db827"
+          }
+        ],
+        "delta": "Exact normalized complement recovery plus four FRUS historical correspondence records: 218/4/105 documentary days; reciprocity, treaty and domestic authorization distinct.",
+        "next": "Siam US 1922 D796/797/800–802 next; compare provisions vs implementation, no current legal advice.",
+        "accepted_endpoint": null,
+        "sublanes": [
+          {
+            "task": "1921–22 Siam-US diplomatic correspondence",
+            "sources": [
+              {
+                "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+                "sha": "07dbd90d30d8c3c4c81b869877697cafc54e81b4",
+                "path": "research/LM-HIST-REL-R282-SIAM-COMMERCIAL-RECIPROCITY.md",
+                "blob": "41472a054c370d34d14fdf7cc2c7fb573138b5e3"
+              },
+              {
+                "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+                "sha": "07dbd90d30d8c3c4c81b869877697cafc54e81b4",
+                "path": "research/datasets/LM-HIST-REL-R282-SIAM-COMMERCIAL-RECIPROCITY.json",
+                "blob": "db8e880310996ab7a38af0c53959caaf1d338793"
+              }
+            ],
+            "scope": "Historical request/interpretation, no land title/current law/peace determination."
+          }
+        ]
+      },
+      {
+        "id": "CORE:AI-Social-Universe",
+        "task_id": "R282:CORE:AI-Social-Universe",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/AI-Social-Universe",
+            "sha": "63d0c7f1a805f0599f55b98e054d241590fac1c9",
+            "path": "research/architecture/aisu_review_independent_metadata_payload_serialization_version_fixture.json",
+            "blob": "5e2afd08982b28570d0fca08cbce0532077dbc38"
+          }
+        ],
+        "delta": "Independent metadata/payload serialization version typed7/10 metadata exact5/10 pin6/10 match5/10 payload pin5/10 match6/10 strict1/10; synthetic.",
+        "next": "Independent serialization comparator scope.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Ketskaew-Chulamani-Research",
+        "task_id": "R282:CORE:Ketskaew-Chulamani-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+            "sha": "a5b5b58b3104c3e8797668b1ff3e2f31d1130556",
+            "path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_br3009_role_reference_scope_fixture.json",
+            "blob": "3c8be06779e4df00e03180e51167972ef21d2e6d"
+          }
+        ],
+        "delta": "BR3009 FY64 25.7m/FY66 41.9m; six rows/eight planned places, FY65 no indexed match not zero; reference highway2074 vs219 not asset identity. R54 fictional strict1/10 no consent.",
+        "next": "Public project role-year source and fictional R55; owner site POI only.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Lokathibodi-Scriptural-Research",
+        "task_id": "R282:CORE:Lokathibodi-Scriptural-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+            "sha": "b0e3699cc42d74d0de1ff10f2d9d98a033c379d0",
+            "path": "RESEARCH_METHOD/LKL_WP05_R364_DUKA2_RUPI_PACCAYA_CST.md",
+            "blob": "7d923c043a1e3178c3a52ecb1a9e9fd359e1cefb"
+          },
+          {
+            "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+            "sha": "b0e3699cc42d74d0de1ff10f2d9d98a033c379d0",
+            "path": "RESEARCH_METHOD/LKL_WP05_R364_DUKA2_RUPI_PACCAYA_CST.json",
+            "blob": "7a68ac0b35c10657a7a49e78b84b3698df5ea9a6"
+          }
+        ],
+        "delta": "Duka2:230–248 18 exact+235 terminal nasal variant; AN4.133 four learning categories textual not human rank.",
+        "next": "Duka2:249 onwards and independent ethics text.",
+        "accepted_endpoint": null,
+        "sublanes": [
+          {
+            "task": "AN4.133 textual learning categories",
+            "sources": [
+              {
+                "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+                "sha": "b0e3699cc42d74d0de1ff10f2d9d98a033c379d0",
+                "path": "PHILOSOPHY/PARAMI_LEARNING_CATEGORIES_TEXTUAL_R38.md",
+                "blob": "b31e61fd8d6ed7da40b6444996c40b047c4937e3"
+              },
+              {
+                "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+                "sha": "b0e3699cc42d74d0de1ff10f2d9d98a033c379d0",
+                "path": "PHILOSOPHY/PARAMI_LEARNING_CATEGORIES_TEXTUAL_R38.json",
+                "blob": "211e76210daabbef0a18e6782c1483523b66a8ba"
+              }
+            ],
+            "scope": "Textual, not human rank or measured efficacy."
+          }
+        ]
+      },
+      {
+        "id": "CORE:LiMeiHua-Money-Infrastructure-Research",
+        "task_id": "R282:CORE:LiMeiHua-Money-Infrastructure-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+            "sha": "93c98ff946704bfd2b01132b5a52f3d0d5efe780",
+            "path": "research/financial-concepts/core-r04/wallet_gte_r446_capsule_decl_file_meta.py",
+            "blob": "f73cf4d4a123da070e9d18ed95ceb07071633519"
+          },
+          {
+            "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+            "sha": "93c98ff946704bfd2b01132b5a52f3d0d5efe780",
+            "path": "research/peace-finance/r132_evidence_decl.json",
+            "blob": "fda3d765c201058258050a21ffb9f13fd50ce875"
+          },
+          {
+            "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+            "sha": "93c98ff946704bfd2b01132b5a52f3d0d5efe780",
+            "path": "research/peace-finance/access/r126_evidence_decl.json",
+            "blob": "88d618e1b1a3dc9e5461da32a3e773e6333feba9"
+          },
+          {
+            "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+            "sha": "93c98ff946704bfd2b01132b5a52f3d0d5efe780",
+            "path": "research/peace-finance/ARCH_R78_WPHF_LHUB_2023_FRAME_JOINT_BOUNDS_2027-01-01.md",
+            "blob": "973f3e1a218326a6543c57516e74d58bef7d3c85"
+          }
+        ],
+        "delta": "Core446/PEACE132/ACCESS126 distinct evidence; ARCH78 WPHF joint full-frame75..666 of715 conditional respondent subset; NONCOERCION54 fictional.",
+        "next": "447/133/127/79/55 independent.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      }
+    ]
+  },
+  "special_queue": {
+    "round": "R282",
+    "queue": "B-SPECIAL-5",
+    "owner": "Kanutsanan Pongpanna",
+    "all_primary": true,
+    "tracks": [
+      {
+        "id": "SPECIAL:SCM",
+        "task_id": "R282:SPECIAL:SCM",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+            "path": "research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md",
+            "blob": "7679c183f1d0e0b64f5328287359b9cc7fa08f36"
+          },
+          {
+            "repo": "KitvisetLabs/Quantum-Gravity-Research",
+            "sha": "c2add1c3976cad57f9c6f0e2a3aa3de03bf3d0e6",
+            "path": "research_tracks/QGR-008_G_PHASE192_SCM2_TOY_CONTEXT_ISSUER_VERSION_SCOPE_2026-12-31.md",
+            "blob": "3b8a31ed730d256543710e0cd9291e6912b3b1a4"
+          },
+          {
+            "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+            "sha": "feaf05818eb3c0746b6e1183ba6d0c7bc9c143aa",
+            "path": "benchmarks/results/scm-gate002-r282-next-chain-lineage-controls.json",
+            "blob": "407c29fb81fed0b9189c931e167c0ac1ecde2577"
+          },
+          {
+            "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+            "sha": "feaf05818eb3c0746b6e1183ba6d0c7bc9c143aa",
+            "path": "benchmarks/results/scm-gate002-r282-next-chain-lineage-bands.json",
+            "blob": "ab3535bfc8912721722b79ee6477e7ca73d10cbb"
+          },
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+            "path": "research/integration/SCM_EVERY_CYCLE_2026-12-31.md",
+            "blob": "611fe49bcc23b0327723d969721294dd8a0dc810"
+          },
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "3938c612933e95b0d7007285e870dafc1bafdbbb",
+            "path": "research/integration/scm/2027-01-02-r282-visibility-hinge-normalized-product-odds.md",
+            "blob": "40679caf0c7a5f21413a1c8f10849413b53c1b0d"
+          },
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "3938c612933e95b0d7007285e870dafc1bafdbbb",
+            "path": "research/integration/scm/2027-01-02-r282-visibility-hinge-normalized-product-odds.json",
+            "blob": "a4a3aa74ddd6da24a71be42e788f38bd7eb69f1d"
+          }
+        ],
+        "delta": "SCM6112/64/96; 13 full-grid +19 frontier perturbation slack and boundary counterexamples; N16K4 1/2320 vs N22K3 1/374. Root stipulated normalized product odds. No physical sensing.",
+        "next": "Exact maximin radius over alternative witnesses; root odds inversion.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "SPECIAL:AWG-AGRI",
+        "task_id": "R282:SPECIAL:AWG-AGRI",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "22ab7143fc662ba8f995deb29ac9c96334477d55",
+            "path": "docs/aw_g03pi_bogdan_schenk_grain_mass_concentration_decoupling.json",
+            "blob": "a6fa5a5eb0ebfa7012a7f5ca7dcc59c642406fdd"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "22ab7143fc662ba8f995deb29ac9c96334477d55",
+            "path": "docs/aw_g03pj_whitney_mixture_cutting_window_control.json",
+            "blob": "48f408ac326a53e9bbfe44c4c5967d25aa14f2d0"
+          }
+        ],
+        "delta": "Bogdan/Schenk grain concentration vs mass; hypothetical20→25g and .2mg/kg mass .004→.005mg; Whitney mixed Pangola10wk vs hypothetical5wk comparator, no local demand.",
+        "next": "Two independent primary crop packets.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "SPECIAL:AIR-N-FERTILIZER",
+        "task_id": "R282:SPECIAL:AIR-N-FERTILIZER",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "6fea2597085f1493d2b904bc12006f38675417ac",
+            "path": "research/operations/PG_R282_AIR_N_NORTHERN_SITE_MODEL_ERROR_2027-01-01.md",
+            "blob": "17bc9c8471872deca1b4cc133c8849de26fe69b3"
+          }
+        ],
+        "delta": "Fumoto northern-site removal r.85→.91, RMSE21.1→12.6 conditional40.28% narrower; not independent tracer.",
+        "next": "Matched biological crop denominator.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "SPECIAL:BIOMASS-FUEL",
+        "task_id": "R282:SPECIAL:BIOMASS-FUEL",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "6fea2597085f1493d2b904bc12006f38675417ac",
+            "path": "research/operations/PG_R282_FUEL_CROSS_COUNTRY_MULTIPLIER_SCOPE_2027-01-01.md",
+            "blob": "f54ce63cc99f60373d286efb5b6e022081b5131d"
+          }
+        ],
+        "delta": "Vietnam modeled1.29 vs historical Japan2.38 multiplier unmatched; no production or profit.",
+        "next": "High-level product class/lifecycle only.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+        "task_id": "R282:SPECIAL:PANGOLA-FOOD-FLOUR",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "6fea2597085f1493d2b904bc12006f38675417ac",
+            "path": "research/operations/PG_R282_FOOD_NATIVE_LEAF_ENZYME_BAND_SCOPE_2027-01-01.md",
+            "blob": "9c3c817eeb36d6ee03317e15527c01ed9739cf0d"
+          }
+        ],
+        "delta": "Carter/Garrard/West1973 indexed 7 native leaf enzyme bands unchanged despite activity/starch differences; no starch mass. Chatterton Fig3 inaccessible, Karbassi archive blocked; B1 correction and no food clearance held.",
+        "next": "Recover native leaf starch absolute primary assay via legitimate source; no human consumption.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      }
+    ]
+  },
+  "mandatory": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R282:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+          "path": "research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md",
+          "blob": "7679c183f1d0e0b64f5328287359b9cc7fa08f36"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "c2add1c3976cad57f9c6f0e2a3aa3de03bf3d0e6",
+          "path": "research_tracks/QGR-008_G_PHASE192_SCM2_TOY_CONTEXT_ISSUER_VERSION_SCOPE_2026-12-31.md",
+          "blob": "3b8a31ed730d256543710e0cd9291e6912b3b1a4"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "feaf05818eb3c0746b6e1183ba6d0c7bc9c143aa",
+          "path": "benchmarks/results/scm-gate002-r282-next-chain-lineage-controls.json",
+          "blob": "407c29fb81fed0b9189c931e167c0ac1ecde2577"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "feaf05818eb3c0746b6e1183ba6d0c7bc9c143aa",
+          "path": "benchmarks/results/scm-gate002-r282-next-chain-lineage-bands.json",
+          "blob": "ab3535bfc8912721722b79ee6477e7ca73d10cbb"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+          "path": "research/integration/SCM_EVERY_CYCLE_2026-12-31.md",
+          "blob": "611fe49bcc23b0327723d969721294dd8a0dc810"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "3938c612933e95b0d7007285e870dafc1bafdbbb",
+          "path": "research/integration/scm/2027-01-02-r282-visibility-hinge-normalized-product-odds.md",
+          "blob": "40679caf0c7a5f21413a1c8f10849413b53c1b0d"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "3938c612933e95b0d7007285e870dafc1bafdbbb",
+          "path": "research/integration/scm/2027-01-02-r282-visibility-hinge-normalized-product-odds.json",
+          "blob": "a4a3aa74ddd6da24a71be42e788f38bd7eb69f1d"
+        }
+      ],
+      "delta": "SCM6112/64/96; 13 full-grid +19 frontier perturbation slack and boundary counterexamples; N16K4 1/2320 vs N22K3 1/374. Root stipulated normalized product odds. No physical sensing.",
+      "next": "Exact maximin radius over alternative witnesses; root odds inversion.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R282:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "22ab7143fc662ba8f995deb29ac9c96334477d55",
+          "path": "docs/aw_g03pi_bogdan_schenk_grain_mass_concentration_decoupling.json",
+          "blob": "a6fa5a5eb0ebfa7012a7f5ca7dcc59c642406fdd"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "22ab7143fc662ba8f995deb29ac9c96334477d55",
+          "path": "docs/aw_g03pj_whitney_mixture_cutting_window_control.json",
+          "blob": "48f408ac326a53e9bbfe44c4c5967d25aa14f2d0"
+        }
+      ],
+      "delta": "Bogdan/Schenk grain concentration vs mass; hypothetical20→25g and .2mg/kg mass .004→.005mg; Whitney mixed Pangola10wk vs hypothetical5wk comparator, no local demand.",
+      "next": "Two independent primary crop packets.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R282:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "6fea2597085f1493d2b904bc12006f38675417ac",
+          "path": "research/operations/PG_R282_AIR_N_NORTHERN_SITE_MODEL_ERROR_2027-01-01.md",
+          "blob": "17bc9c8471872deca1b4cc133c8849de26fe69b3"
+        }
+      ],
+      "delta": "Fumoto northern-site removal r.85→.91, RMSE21.1→12.6 conditional40.28% narrower; not independent tracer.",
+      "next": "Matched biological crop denominator.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R282:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "6fea2597085f1493d2b904bc12006f38675417ac",
+          "path": "research/operations/PG_R282_FUEL_CROSS_COUNTRY_MULTIPLIER_SCOPE_2027-01-01.md",
+          "blob": "f54ce63cc99f60373d286efb5b6e022081b5131d"
+        }
+      ],
+      "delta": "Vietnam modeled1.29 vs historical Japan2.38 multiplier unmatched; no production or profit.",
+      "next": "High-level product class/lifecycle only.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R282:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "6fea2597085f1493d2b904bc12006f38675417ac",
+          "path": "research/operations/PG_R282_FOOD_NATIVE_LEAF_ENZYME_BAND_SCOPE_2027-01-01.md",
+          "blob": "9c3c817eeb36d6ee03317e15527c01ed9739cf0d"
+        }
+      ],
+      "delta": "Carter/Garrard/West1973 indexed 7 native leaf enzyme bands unchanged despite activity/starch differences; no starch mass. Chatterton Fig3 inaccessible, Karbassi archive blocked; B1 correction and no food clearance held.",
+      "next": "Recover native leaf starch absolute primary assay via legitimate source; no human consumption.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    }
+  ],
+  "next": [
+    {
+      "project": "CORE:UQPU-GPU-Replacement-Research",
+      "research": "W133 original stipulated CPU; keep actual qualification null."
+    },
+    {
+      "project": "CORE:Kitviset-AI-App",
+      "research": "Kit131 independent dual and publisher watch."
+    },
+    {
+      "project": "CORE:Pangola-Grass",
+      "research": "Actual paid lot public source, no outreach."
+    },
+    {
+      "project": "CORE:Quantum-Gravity-Research",
+      "research": "QGR163–164 and j23 limit; separate B scope revision."
+    },
+    {
+      "project": "CORE:Contactless-Propulsion-Research",
+      "research": "Compare center gaps in civilian archival data only."
+    },
+    {
+      "project": "CORE:Agro-Atmospheric-Water-Research",
+      "research": "Four new distinct machine-first primary packets, prior discrepancy holds."
+    },
+    {
+      "project": "CORE:Love-Money-AI-GPTs",
+      "research": "Siam US 1922 D796/797/800–802 next; compare provisions vs implementation, no current legal advice."
+    },
+    {
+      "project": "CORE:AI-Social-Universe",
+      "research": "Independent serialization comparator scope."
+    },
+    {
+      "project": "CORE:Ketskaew-Chulamani-Research",
+      "research": "Public project role-year source and fictional R55; owner site POI only."
+    },
+    {
+      "project": "CORE:Lokathibodi-Scriptural-Research",
+      "research": "Duka2:249 onwards and independent ethics text."
+    },
+    {
+      "project": "CORE:LiMeiHua-Money-Infrastructure-Research",
+      "research": "447/133/127/79/55 independent."
+    },
+    {
+      "project": "SPECIAL:SCM",
+      "research": "Exact maximin radius over alternative witnesses; root odds inversion."
+    },
+    {
+      "project": "SPECIAL:AWG-AGRI",
+      "research": "Two independent primary crop packets."
+    },
+    {
+      "project": "SPECIAL:AIR-N-FERTILIZER",
+      "research": "Matched biological crop denominator."
+    },
+    {
+      "project": "SPECIAL:BIOMASS-FUEL",
+      "research": "High-level product class/lifecycle only."
+    },
+    {
+      "project": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "research": "Recover native leaf starch absolute primary assay via legitimate source; no human consumption."
+    }
+  ],
+  "independent_checks": {
+    "witnesses": [
+      {
+        "N": 16,
+        "K": 4,
+        "numerators": [
+          1,
+          5,
+          6,
+          10
+        ],
+        "slack": "1/2320",
+        "limiting_rows": [
+          8
+        ],
+        "rows": [
+          {
+            "row": 0,
+            "margin": "19/112",
+            "weight_index": 1,
+            "all": [
+              "-9/112",
+              "19/112",
+              "1/8",
+              "-1/8"
+            ]
+          },
+          {
+            "row": 1,
+            "margin": "1/208",
+            "weight_index": 1,
+            "all": [
+              "-51/208",
+              "1/208",
+              "-1/24",
+              "-7/24"
+            ]
+          },
+          {
+            "row": 2,
+            "margin": "1/24",
+            "weight_index": 2,
+            "all": [
+              "-13/48",
+              "-1/48",
+              "1/24",
+              "0/1"
+            ]
+          },
+          {
+            "row": 3,
+            "margin": "9/248",
+            "weight_index": 2,
+            "all": [
+              "-137/496",
+              "-13/496",
+              "9/248",
+              "0/1"
+            ]
+          },
+          {
+            "row": 4,
+            "margin": "1/48",
+            "weight_index": 1,
+            "all": [
+              "-31/144",
+              "1/48",
+              "-1/24",
+              "-7/24"
+            ]
+          },
+          {
+            "row": 5,
+            "margin": "1/48",
+            "weight_index": 1,
+            "all": [
+              "-3/16",
+              "1/48",
+              "-1/24",
+              "-7/24"
+            ]
+          },
+          {
+            "row": 6,
+            "margin": "1/272",
+            "weight_index": 0,
+            "all": [
+              "1/272",
+              "-29/144",
+              "-19/72",
+              "-37/72"
+            ]
+          },
+          {
+            "row": 7,
+            "margin": "1/272",
+            "weight_index": 0,
+            "all": [
+              "1/272",
+              "-29/144",
+              "-19/72",
+              "-37/72"
+            ]
+          },
+          {
+            "row": 8,
+            "margin": "1/2320",
+            "weight_index": 0,
+            "all": [
+              "1/2320",
+              "-29/144",
+              "-19/72",
+              "-37/72"
+            ]
+          },
+          {
+            "row": 9,
+            "margin": "1/24",
+            "weight_index": 3,
+            "all": [
+              "-25/48",
+              "-13/48",
+              "-5/24",
+              "1/24"
+            ]
+          },
+          {
+            "row": 10,
+            "margin": "1/24",
+            "weight_index": 3,
+            "all": [
+              "-25/48",
+              "-13/48",
+              "-5/24",
+              "1/24"
+            ]
+          },
+          {
+            "row": 11,
+            "margin": "5/136",
+            "weight_index": 3,
+            "all": [
+              "-143/272",
+              "-75/272",
+              "-29/136",
+              "5/136"
+            ]
+          },
+          {
+            "row": 12,
+            "margin": "1/272",
+            "weight_index": 0,
+            "all": [
+              "1/272",
+              "-19/112",
+              "-13/56",
+              "-27/56"
+            ]
+          },
+          {
+            "row": 13,
+            "margin": "1/7",
+            "weight_index": 2,
+            "all": [
+              "-19/112",
+              "9/112",
+              "1/7",
+              "1/20"
+            ]
+          },
+          {
+            "row": 14,
+            "margin": "1/7",
+            "weight_index": 2,
+            "all": [
+              "-19/112",
+              "9/112",
+              "1/7",
+              "1/20"
+            ]
+          }
+        ]
+      },
+      {
+        "N": 22,
+        "K": 3,
+        "numerators": [
+          2,
+          7,
+          13
+        ],
+        "slack": "1/374",
+        "limiting_rows": [
+          11
+        ],
+        "rows": [
+          {
+            "row": 0,
+            "margin": "27/154",
+            "weight_index": 1,
+            "all": [
+              "-4/77",
+              "27/154",
+              "-1/11"
+            ]
+          },
+          {
+            "row": 1,
+            "margin": "3/286",
+            "weight_index": 1,
+            "all": [
+              "-31/143",
+              "3/286",
+              "-17/66"
+            ]
+          },
+          {
+            "row": 2,
+            "margin": "3/88",
+            "weight_index": 2,
+            "all": [
+              "-8/33",
+              "-1/66",
+              "3/88"
+            ]
+          },
+          {
+            "row": 3,
+            "margin": "3/88",
+            "weight_index": 2,
+            "all": [
+              "-169/682",
+              "-7/341",
+              "3/88"
+            ]
+          },
+          {
+            "row": 4,
+            "margin": "1/66",
+            "weight_index": 1,
+            "all": [
+              "-37/198",
+              "1/66",
+              "-17/66"
+            ]
+          },
+          {
+            "row": 5,
+            "margin": "1/66",
+            "weight_index": 1,
+            "all": [
+              "-7/44",
+              "1/66",
+              "-17/66"
+            ]
+          },
+          {
+            "row": 6,
+            "margin": "2/99",
+            "weight_index": 0,
+            "all": [
+              "2/99",
+              "-41/198",
+              "-95/198"
+            ]
+          },
+          {
+            "row": 7,
+            "margin": "2/99",
+            "weight_index": 0,
+            "all": [
+              "2/99",
+              "-41/198",
+              "-95/198"
+            ]
+          },
+          {
+            "row": 8,
+            "margin": "2/99",
+            "weight_index": 0,
+            "all": [
+              "2/99",
+              "-41/198",
+              "-95/198"
+            ]
+          },
+          {
+            "row": 9,
+            "margin": "1/132",
+            "weight_index": 2,
+            "all": [
+              "-65/132",
+              "-35/132",
+              "1/132"
+            ]
+          },
+          {
+            "row": 10,
+            "margin": "1/132",
+            "weight_index": 2,
+            "all": [
+              "-65/132",
+              "-35/132",
+              "1/132"
+            ]
+          },
+          {
+            "row": 11,
+            "margin": "1/374",
+            "weight_index": 2,
+            "all": [
+              "-93/187",
+              "-101/374",
+              "1/374"
+            ]
+          },
+          {
+            "row": 12,
+            "margin": "6/187",
+            "weight_index": 0,
+            "all": [
+              "6/187",
+              "-27/154",
+              "-69/154"
+            ]
+          },
+          {
+            "row": 13,
+            "margin": "53/616",
+            "weight_index": 1,
+            "all": [
+              "-87/616",
+              "53/616",
+              "37/440"
+            ]
+          },
+          {
+            "row": 14,
+            "margin": "53/616",
+            "weight_index": 1,
+            "all": [
+              "-87/616",
+              "53/616",
+              "37/440"
+            ]
+          }
+        ]
+      }
+    ],
+    "scope": "ordinary synthetic exact per-witness robust radius, not optimized across alternative witnesses, no physical tolerance or actual deployment",
+    "frontier_certificates": [
+      {
+        "target": 1,
+        "N": 2,
+        "K": 1,
+        "numerators": [
+          1
+        ],
+        "guaranteed_strict_radius": "7/40",
+        "critical": [
+          13,
+          14
+        ]
+      },
+      {
+        "target": 2,
+        "N": 2,
+        "K": 1,
+        "numerators": [
+          1
+        ],
+        "guaranteed_strict_radius": "7/40",
+        "critical": [
+          13,
+          14
+        ]
+      },
+      {
+        "target": 3,
+        "N": 2,
+        "K": 1,
+        "numerators": [
+          1
+        ],
+        "guaranteed_strict_radius": "1/8",
+        "critical": [
+          2,
+          3
+        ]
+      },
+      {
+        "target": 4,
+        "N": 2,
+        "K": 1,
+        "numerators": [
+          1
+        ],
+        "guaranteed_strict_radius": "1/8",
+        "critical": [
+          2,
+          3
+        ]
+      },
+      {
+        "target": 5,
+        "N": 3,
+        "K": 1,
+        "numerators": [
+          2
+        ],
+        "guaranteed_strict_radius": "1/120",
+        "critical": [
+          13,
+          14
+        ]
+      },
+      {
+        "target": 6,
+        "N": 3,
+        "K": 2,
+        "numerators": [
+          1,
+          2
+        ],
+        "guaranteed_strict_radius": "4/51",
+        "critical": [
+          11
+        ]
+      },
+      {
+        "target": 6,
+        "N": 5,
+        "K": 1,
+        "numerators": [
+          3
+        ],
+        "guaranteed_strict_radius": "1/60",
+        "critical": [
+          9,
+          10
+        ]
+      },
+      {
+        "target": 7,
+        "N": 5,
+        "K": 1,
+        "numerators": [
+          3
+        ],
+        "guaranteed_strict_radius": "1/85",
+        "critical": [
+          11
+        ]
+      },
+      {
+        "target": 8,
+        "N": 5,
+        "K": 2,
+        "numerators": [
+          1,
+          3
+        ],
+        "guaranteed_strict_radius": "1/85",
+        "critical": [
+          11
+        ]
+      },
+      {
+        "target": 9,
+        "N": 7,
+        "K": 3,
+        "numerators": [
+          2,
+          3,
+          5
+        ],
+        "guaranteed_strict_radius": "1/28",
+        "critical": [
+          5,
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "target": 9,
+        "N": 10,
+        "K": 2,
+        "numerators": [
+          1,
+          3
+        ],
+        "guaranteed_strict_radius": "1/90",
+        "critical": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "target": 10,
+        "N": 7,
+        "K": 3,
+        "numerators": [
+          2,
+          3,
+          5
+        ],
+        "guaranteed_strict_radius": "1/126",
+        "critical": [
+          4
+        ]
+      },
+      {
+        "target": 10,
+        "N": 10,
+        "K": 2,
+        "numerators": [
+          1,
+          6
+        ],
+        "guaranteed_strict_radius": "1/90",
+        "critical": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "target": 11,
+        "N": 10,
+        "K": 2,
+        "numerators": [
+          1,
+          6
+        ],
+        "guaranteed_strict_radius": "1/90",
+        "critical": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "target": 12,
+        "N": 10,
+        "K": 3,
+        "numerators": [
+          1,
+          2,
+          6
+        ],
+        "guaranteed_strict_radius": "1/90",
+        "critical": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "target": 13,
+        "N": 10,
+        "K": 3,
+        "numerators": [
+          1,
+          3,
+          6
+        ],
+        "guaranteed_strict_radius": "1/90",
+        "critical": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "target": 14,
+        "N": 10,
+        "K": 3,
+        "numerators": [
+          1,
+          3,
+          6
+        ],
+        "guaranteed_strict_radius": "1/90",
+        "critical": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "target": 15,
+        "N": 16,
+        "K": 4,
+        "numerators": [
+          1,
+          5,
+          6,
+          10
+        ],
+        "guaranteed_strict_radius": "1/2320",
+        "critical": [
+          8
+        ]
+      },
+      {
+        "target": 15,
+        "N": 22,
+        "K": 3,
+        "numerators": [
+          2,
+          7,
+          13
+        ],
+        "guaranteed_strict_radius": "1/374",
+        "critical": [
+          11
+        ]
+      }
+    ],
+    "frontier_count": 19,
+    "exact": true,
+    "mismatch": 0,
+    "actual_certificates": [
+      {
+        "N": 16,
+        "K": 4,
+        "target": null,
+        "numerators": [
+          1,
+          5,
+          6,
+          10
+        ],
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "radius": "1/2320",
+        "critical": [
+          8
+        ],
+        "lost": [
+          8
+        ],
+        "distance": "1/2320",
+        "ok": true
+      },
+      {
+        "N": 19,
+        "K": 4,
+        "target": null,
+        "numerators": [
+          2,
+          6,
+          7,
+          12
+        ],
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "radius": "1/171",
+        "critical": [
+          6,
+          7,
+          8
+        ],
+        "lost": [
+          6,
+          7,
+          8
+        ],
+        "distance": "1/171",
+        "ok": true
+      },
+      {
+        "N": 22,
+        "K": 3,
+        "target": null,
+        "numerators": [
+          2,
+          7,
+          13
+        ],
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "radius": "1/374",
+        "critical": [
+          11
+        ],
+        "lost": [
+          11
+        ],
+        "distance": "1/374",
+        "ok": true
+      },
+      {
+        "N": 25,
+        "K": 3,
+        "target": null,
+        "numerators": [
+          2,
+          8,
+          15
+        ],
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "radius": "1/85",
+        "critical": [
+          11
+        ],
+        "lost": [
+          11
+        ],
+        "distance": "1/85",
+        "ok": true
+      },
+      {
+        "N": 28,
+        "K": 3,
+        "target": null,
+        "numerators": [
+          2,
+          9,
+          17
+        ],
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "radius": "19/2030",
+        "critical": [
+          8
+        ],
+        "lost": [
+          8
+        ],
+        "distance": "19/2030",
+        "ok": true
+      },
+      {
+        "N": 29,
+        "K": 3,
+        "target": null,
+        "numerators": [
+          2,
+          9,
+          18
+        ],
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "radius": "1/377",
+        "critical": [
+          1
+        ],
+        "lost": [
+          1
+        ],
+        "distance": "1/377",
+        "ok": true
+      },
+      {
+        "N": 31,
+        "K": 3,
+        "target": null,
+        "numerators": [
+          2,
+          10,
+          19
+        ],
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "radius": "11/4495",
+        "critical": [
+          8
+        ],
+        "lost": [
+          8
+        ],
+        "distance": "11/4495",
+        "ok": true
+      },
+      {
+        "N": 32,
+        "K": 3,
+        "target": null,
+        "numerators": [
+          2,
+          10,
+          19
+        ],
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "radius": "1/2320",
+        "critical": [
+          8
+        ],
+        "lost": [
+          8
+        ],
+        "distance": "1/2320",
+        "ok": true
+      },
+      {
+        "N": 34,
+        "K": 3,
+        "target": null,
+        "numerators": [
+          3,
+          11,
+          21
+        ],
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "radius": "1/136",
+        "critical": [
+          2,
+          3
+        ],
+        "lost": [
+          2,
+          3
+        ],
+        "distance": "1/136",
+        "ok": true
+      },
+      {
+        "N": 35,
+        "K": 3,
+        "target": null,
+        "numerators": [
+          3,
+          11,
+          21
+        ],
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "radius": "3/455",
+        "critical": [
+          1
+        ],
+        "lost": [
+          1
+        ],
+        "distance": "3/455",
+        "ok": true
+      },
+      {
+        "N": 37,
+        "K": 3,
+        "target": null,
+        "numerators": [
+          3,
+          12,
+          22
+        ],
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "radius": "4/629",
+        "critical": [
+          11
+        ],
+        "lost": [
+          11
+        ],
+        "distance": "4/629",
+        "ok": true
+      },
+      {
+        "N": 38,
+        "K": 3,
+        "target": null,
+        "numerators": [
+          3,
+          12,
+          23
+        ],
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "radius": "2/247",
+        "critical": [
+          1
+        ],
+        "lost": [
+          1
+        ],
+        "distance": "2/247",
+        "ok": true
+      },
+      {
+        "N": 40,
+        "K": 3,
+        "target": null,
+        "numerators": [
+          3,
+          13,
+          24
+        ],
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "radius": "1/120",
+        "critical": [
+          1,
+          4,
+          5
+        ],
+        "lost": [
+          1,
+          4,
+          5
+        ],
+        "distance": "1/120",
+        "ok": true
+      },
+      {
+        "N": 2,
+        "K": 1,
+        "target": 1,
+        "numerators": [
+          1
+        ],
+        "covered": [
+          2,
+          3,
+          13,
+          14
+        ],
+        "radius": "1/8",
+        "critical": [
+          2,
+          3
+        ],
+        "lost": [
+          2,
+          3
+        ],
+        "distance": "1/8",
+        "ok": true
+      },
+      {
+        "N": 2,
+        "K": 1,
+        "target": 2,
+        "numerators": [
+          1
+        ],
+        "covered": [
+          2,
+          3,
+          13,
+          14
+        ],
+        "radius": "1/8",
+        "critical": [
+          2,
+          3
+        ],
+        "lost": [
+          2,
+          3
+        ],
+        "distance": "1/8",
+        "ok": true
+      },
+      {
+        "N": 2,
+        "K": 1,
+        "target": 3,
+        "numerators": [
+          1
+        ],
+        "covered": [
+          2,
+          3,
+          13,
+          14
+        ],
+        "radius": "1/8",
+        "critical": [
+          2,
+          3
+        ],
+        "lost": [
+          2,
+          3
+        ],
+        "distance": "1/8",
+        "ok": true
+      },
+      {
+        "N": 2,
+        "K": 1,
+        "target": 4,
+        "numerators": [
+          1
+        ],
+        "covered": [
+          2,
+          3,
+          13,
+          14
+        ],
+        "radius": "1/8",
+        "critical": [
+          2,
+          3
+        ],
+        "lost": [
+          2,
+          3
+        ],
+        "distance": "1/8",
+        "ok": true
+      },
+      {
+        "N": 3,
+        "K": 1,
+        "target": 5,
+        "numerators": [
+          2
+        ],
+        "covered": [
+          9,
+          10,
+          11,
+          13,
+          14
+        ],
+        "radius": "1/120",
+        "critical": [
+          13,
+          14
+        ],
+        "lost": [
+          13,
+          14
+        ],
+        "distance": "1/120",
+        "ok": true
+      },
+      {
+        "N": 3,
+        "K": 2,
+        "target": 6,
+        "numerators": [
+          1,
+          2
+        ],
+        "covered": [
+          0,
+          9,
+          10,
+          11,
+          13,
+          14
+        ],
+        "radius": "4/51",
+        "critical": [
+          11
+        ],
+        "lost": [
+          11
+        ],
+        "distance": "4/51",
+        "ok": true
+      },
+      {
+        "N": 5,
+        "K": 1,
+        "target": 6,
+        "numerators": [
+          3
+        ],
+        "covered": [
+          2,
+          3,
+          9,
+          10,
+          11,
+          13,
+          14
+        ],
+        "radius": "1/85",
+        "critical": [
+          11
+        ],
+        "lost": [
+          11
+        ],
+        "distance": "1/85",
+        "ok": true
+      },
+      {
+        "N": 5,
+        "K": 1,
+        "target": 7,
+        "numerators": [
+          3
+        ],
+        "covered": [
+          2,
+          3,
+          9,
+          10,
+          11,
+          13,
+          14
+        ],
+        "radius": "1/85",
+        "critical": [
+          11
+        ],
+        "lost": [
+          11
+        ],
+        "distance": "1/85",
+        "ok": true
+      },
+      {
+        "N": 5,
+        "K": 2,
+        "target": 8,
+        "numerators": [
+          1,
+          3
+        ],
+        "covered": [
+          0,
+          2,
+          3,
+          9,
+          10,
+          11,
+          13,
+          14
+        ],
+        "radius": "1/85",
+        "critical": [
+          11
+        ],
+        "lost": [
+          11
+        ],
+        "distance": "1/85",
+        "ok": true
+      },
+      {
+        "N": 7,
+        "K": 3,
+        "target": 9,
+        "numerators": [
+          2,
+          3,
+          5
+        ],
+        "covered": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          9,
+          10,
+          11,
+          13,
+          14
+        ],
+        "radius": "1/126",
+        "critical": [
+          4
+        ],
+        "lost": [
+          4
+        ],
+        "distance": "1/126",
+        "ok": true
+      },
+      {
+        "N": 10,
+        "K": 2,
+        "target": 9,
+        "numerators": [
+          1,
+          3
+        ],
+        "covered": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          12,
+          13,
+          14
+        ],
+        "radius": "1/90",
+        "critical": [
+          6,
+          7,
+          8
+        ],
+        "lost": [
+          6,
+          7,
+          8
+        ],
+        "distance": "1/90",
+        "ok": true
+      },
+      {
+        "N": 7,
+        "K": 3,
+        "target": 10,
+        "numerators": [
+          2,
+          3,
+          5
+        ],
+        "covered": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          9,
+          10,
+          11,
+          13,
+          14
+        ],
+        "radius": "1/126",
+        "critical": [
+          4
+        ],
+        "lost": [
+          4
+        ],
+        "distance": "1/126",
+        "ok": true
+      },
+      {
+        "N": 10,
+        "K": 2,
+        "target": 10,
+        "numerators": [
+          1,
+          6
+        ],
+        "covered": [
+          2,
+          3,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "radius": "1/90",
+        "critical": [
+          6,
+          7,
+          8
+        ],
+        "lost": [
+          6,
+          7,
+          8
+        ],
+        "distance": "1/90",
+        "ok": true
+      },
+      {
+        "N": 10,
+        "K": 2,
+        "target": 11,
+        "numerators": [
+          1,
+          6
+        ],
+        "covered": [
+          2,
+          3,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "radius": "1/90",
+        "critical": [
+          6,
+          7,
+          8
+        ],
+        "lost": [
+          6,
+          7,
+          8
+        ],
+        "distance": "1/90",
+        "ok": true
+      },
+      {
+        "N": 10,
+        "K": 3,
+        "target": 12,
+        "numerators": [
+          1,
+          2,
+          6
+        ],
+        "covered": [
+          0,
+          2,
+          3,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "radius": "1/90",
+        "critical": [
+          6,
+          7,
+          8
+        ],
+        "lost": [
+          6,
+          7,
+          8
+        ],
+        "distance": "1/90",
+        "ok": true
+      },
+      {
+        "N": 10,
+        "K": 3,
+        "target": 13,
+        "numerators": [
+          1,
+          3,
+          6
+        ],
+        "covered": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "radius": "1/90",
+        "critical": [
+          6,
+          7,
+          8
+        ],
+        "lost": [
+          6,
+          7,
+          8
+        ],
+        "distance": "1/90",
+        "ok": true
+      },
+      {
+        "N": 10,
+        "K": 3,
+        "target": 14,
+        "numerators": [
+          1,
+          3,
+          6
+        ],
+        "covered": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "radius": "1/90",
+        "critical": [
+          6,
+          7,
+          8
+        ],
+        "lost": [
+          6,
+          7,
+          8
+        ],
+        "distance": "1/90",
+        "ok": true
+      },
+      {
+        "N": 16,
+        "K": 4,
+        "target": 15,
+        "numerators": [
+          1,
+          5,
+          6,
+          10
+        ],
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "radius": "1/2320",
+        "critical": [
+          8
+        ],
+        "lost": [
+          8
+        ],
+        "distance": "1/2320",
+        "ok": true
+      },
+      {
+        "N": 22,
+        "K": 3,
+        "target": 15,
+        "numerators": [
+          2,
+          7,
+          13
+        ],
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "radius": "1/374",
+        "critical": [
+          11
+        ],
+        "lost": [
+          11
+        ],
+        "distance": "1/374",
+        "ok": true
+      }
+    ],
+    "full_count": 13,
+    "band_pins": [
+      {
+        "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+        "sha": "feaf05818eb3c0746b6e1183ba6d0c7bc9c143aa",
+        "path": "benchmarks/results/scm-gate002-r282-next-chain-lineage-bands.json",
+        "blob": "ab3535bfc8912721722b79ee6477e7ca73d10cbb"
+      }
+    ],
+    "prior_band_pins": [
+      {
+        "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+        "sha": "23bbd72e939486a6362dc49a3c4b33667d0cec64",
+        "path": "benchmarks/results/scm-gate002-r281-next-scope-chain-bands.json",
+        "blob": "4f64ebd3384d1916225e95443f32be4a84684063"
+      }
+    ],
+    "raw_certificates": [
+      {
+        "N": 16,
+        "K": 4,
+        "numerators": [
+          1,
+          5,
+          6,
+          10
+        ],
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "slack_by_interval": [
+          "19/112",
+          "1/208",
+          "1/24",
+          "9/248",
+          "1/48",
+          "1/48",
+          "1/272",
+          "1/272",
+          "1/2320",
+          "1/24",
+          "1/24",
+          "5/136",
+          "1/272",
+          "1/7",
+          "1/7"
+        ],
+        "strict_radius_supremum": "1/2320",
+        "critical_indices": [
+          8
+        ],
+        "boundary_counterexample": [
+          "9/145",
+          "5/16",
+          "3/8",
+          "5/8"
+        ],
+        "scope": "all listed initially covered intervals stay covered for independent perturbations strictly below radius; boundary counterexample loses at least one listed interval"
+      },
+      {
+        "N": 19,
+        "K": 4,
+        "numerators": [
+          2,
+          6,
+          7,
+          12
+        ],
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "slack_by_interval": [
+          "23/133",
+          "2/247",
+          "2/57",
+          "35/1178",
+          "1/57",
+          "1/57",
+          "1/171",
+          "1/171",
+          "1/171",
+          "11/228",
+          "11/228",
+          "14/323",
+          "5/133",
+          "145/1064",
+          "145/1064"
+        ],
+        "strict_radius_supremum": "1/171",
+        "critical_indices": [
+          6,
+          7,
+          8
+        ],
+        "boundary_counterexample": [
+          "1/9",
+          "6/19",
+          "7/19",
+          "12/19"
+        ],
+        "scope": "all listed initially covered intervals stay covered for independent perturbations strictly below radius; boundary counterexample loses at least one listed interval"
+      },
+      {
+        "N": 22,
+        "K": 3,
+        "numerators": [
+          2,
+          7,
+          13
+        ],
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "slack_by_interval": [
+          "27/154",
+          "3/286",
+          "3/88",
+          "3/88",
+          "1/66",
+          "1/66",
+          "2/99",
+          "2/99",
+          "2/99",
+          "1/132",
+          "1/132",
+          "1/374",
+          "6/187",
+          "53/616",
+          "53/616"
+        ],
+        "strict_radius_supremum": "1/374",
+        "critical_indices": [
+          11
+        ],
+        "boundary_counterexample": [
+          "1/11",
+          "7/22",
+          "10/17"
+        ],
+        "scope": "all listed initially covered intervals stay covered for independent perturbations strictly below radius; boundary counterexample loses at least one listed interval"
+      },
+      {
+        "N": 25,
+        "K": 3,
+        "numerators": [
+          2,
+          8,
+          15
+        ],
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "slack_by_interval": [
+          "31/175",
+          "4/325",
+          "1/40",
+          "1/40",
+          "1/75",
+          "1/75",
+          "9/425",
+          "9/425",
+          "13/725",
+          "1/60",
+          "1/60",
+          "1/85",
+          "9/425",
+          "123/1400",
+          "123/1400"
+        ],
+        "strict_radius_supremum": "1/85",
+        "critical_indices": [
+          11
+        ],
+        "boundary_counterexample": [
+          "2/25",
+          "8/25",
+          "10/17"
+        ],
+        "scope": "all listed initially covered intervals stay covered for independent perturbations strictly below radius; boundary counterexample loses at least one listed interval"
+      },
+      {
+        "N": 28,
+        "K": 3,
+        "numerators": [
+          2,
+          9,
+          17
+        ],
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "slack_by_interval": [
+          "5/28",
+          "1/84",
+          "1/56",
+          "1/56",
+          "1/84",
+          "1/84",
+          "3/238",
+          "3/238",
+          "19/2030",
+          "1/42",
+          "1/42",
+          "9/476",
+          "3/238",
+          "5/56",
+          "5/56"
+        ],
+        "strict_radius_supremum": "19/2030",
+        "critical_indices": [
+          8
+        ],
+        "boundary_counterexample": [
+          "9/145",
+          "9/28",
+          "17/28"
+        ],
+        "scope": "all listed initially covered intervals stay covered for independent perturbations strictly below radius; boundary counterexample loses at least one listed interval"
+      },
+      {
+        "N": 29,
+        "K": 3,
+        "numerators": [
+          2,
+          9,
+          18
+        ],
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "slack_by_interval": [
+          "34/203",
+          "1/377",
+          "1/232",
+          "1/232",
+          "2/87",
+          "2/87",
+          "5/493",
+          "5/493",
+          "1/145",
+          "13/348",
+          "13/348",
+          "16/493",
+          "5/493",
+          "127/1624",
+          "127/1624"
+        ],
+        "strict_radius_supremum": "1/377",
+        "critical_indices": [
+          1
+        ],
+        "boundary_counterexample": [
+          "2/29",
+          "4/13",
+          "18/29"
+        ],
+        "scope": "all listed initially covered intervals stay covered for independent perturbations strictly below radius; boundary counterexample loses at least one listed interval"
+      },
+      {
+        "N": 31,
+        "K": 3,
+        "numerators": [
+          2,
+          10,
+          19
+        ],
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "slack_by_interval": [
+          "11/62",
+          "1/93",
+          "3/248",
+          "3/248",
+          "1/93",
+          "1/93",
+          "3/527",
+          "3/527",
+          "11/4495",
+          "11/372",
+          "11/372",
+          "13/527",
+          "3/527",
+          "157/1736",
+          "157/1736"
+        ],
+        "strict_radius_supremum": "11/4495",
+        "critical_indices": [
+          8
+        ],
+        "boundary_counterexample": [
+          "9/145",
+          "10/31",
+          "19/31"
+        ],
+        "scope": "all listed initially covered intervals stay covered for independent perturbations strictly below radius; boundary counterexample loses at least one listed interval"
+      },
+      {
+        "N": 32,
+        "K": 3,
+        "numerators": [
+          2,
+          10,
+          19
+        ],
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "slack_by_interval": [
+          "19/112",
+          "1/208",
+          "1/32",
+          "1/32",
+          "1/48",
+          "1/48",
+          "1/272",
+          "1/272",
+          "1/2320",
+          "1/96",
+          "1/96",
+          "3/544",
+          "1/272",
+          "13/160",
+          "13/160"
+        ],
+        "strict_radius_supremum": "1/2320",
+        "critical_indices": [
+          8
+        ],
+        "boundary_counterexample": [
+          "9/145",
+          "5/16",
+          "19/32"
+        ],
+        "scope": "all listed initially covered intervals stay covered for independent perturbations strictly below radius; boundary counterexample loses at least one listed interval"
+      },
+      {
+        "N": 34,
+        "K": 3,
+        "numerators": [
+          3,
+          11,
+          21
+        ],
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "slack_by_interval": [
+          "3/17",
+          "1/102",
+          "1/136",
+          "1/136",
+          "1/102",
+          "1/102",
+          "7/306",
+          "7/306",
+          "7/306",
+          "7/204",
+          "7/204",
+          "1/34",
+          "1/34",
+          "87/952",
+          "87/952"
+        ],
+        "strict_radius_supremum": "1/136",
+        "critical_indices": [
+          2,
+          3
+        ],
+        "boundary_counterexample": [
+          "3/34",
+          "11/34",
+          "5/8"
+        ],
+        "scope": "all listed initially covered intervals stay covered for independent perturbations strictly below radius; boundary counterexample loses at least one listed interval"
+      },
+      {
+        "N": 35,
+        "K": 3,
+        "numerators": [
+          3,
+          11,
+          21
+        ],
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "slack_by_interval": [
+          "6/35",
+          "3/455",
+          "1/40",
+          "1/40",
+          "2/105",
+          "2/105",
+          "8/315",
+          "8/315",
+          "24/1015",
+          "1/60",
+          "1/60",
+          "1/85",
+          "16/595",
+          "23/280",
+          "23/280"
+        ],
+        "strict_radius_supremum": "3/455",
+        "critical_indices": [
+          1
+        ],
+        "boundary_counterexample": [
+          "3/35",
+          "4/13",
+          "3/5"
+        ],
+        "scope": "all listed initially covered intervals stay covered for independent perturbations strictly below radius; boundary counterexample loses at least one listed interval"
+      },
+      {
+        "N": 37,
+        "K": 3,
+        "numerators": [
+          3,
+          12,
+          22
+        ],
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "slack_by_interval": [
+          "13/74",
+          "1/111",
+          "9/296",
+          "9/296",
+          "1/111",
+          "1/111",
+          "14/629",
+          "14/629",
+          "102/5365",
+          "5/444",
+          "5/444",
+          "4/629",
+          "14/629",
+          "191/2072",
+          "191/2072"
+        ],
+        "strict_radius_supremum": "4/629",
+        "critical_indices": [
+          11
+        ],
+        "boundary_counterexample": [
+          "3/37",
+          "12/37",
+          "10/17"
+        ],
+        "scope": "all listed initially covered intervals stay covered for independent perturbations strictly below radius; boundary counterexample loses at least one listed interval"
+      },
+      {
+        "N": 38,
+        "K": 3,
+        "numerators": [
+          3,
+          12,
+          23
+        ],
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "slack_by_interval": [
+          "23/133",
+          "2/247",
+          "3/152",
+          "3/152",
+          "1/57",
+          "1/57",
+          "13/646",
+          "13/646",
+          "93/5510",
+          "5/228",
+          "5/228",
+          "11/646",
+          "13/646",
+          "89/1064",
+          "89/1064"
+        ],
+        "strict_radius_supremum": "2/247",
+        "critical_indices": [
+          1
+        ],
+        "boundary_counterexample": [
+          "3/38",
+          "4/13",
+          "23/38"
+        ],
+        "scope": "all listed initially covered intervals stay covered for independent perturbations strictly below radius; boundary counterexample loses at least one listed interval"
+      },
+      {
+        "N": 40,
+        "K": 3,
+        "numerators": [
+          3,
+          13,
+          24
+        ],
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "slack_by_interval": [
+          "7/40",
+          "1/120",
+          "1/40",
+          "1/40",
+          "1/120",
+          "1/120",
+          "11/680",
+          "11/680",
+          "3/232",
+          "1/60",
+          "1/60",
+          "1/85",
+          "11/680",
+          "13/140",
+          "13/140"
+        ],
+        "strict_radius_supremum": "1/120",
+        "critical_indices": [
+          1,
+          4,
+          5
+        ],
+        "boundary_counterexample": [
+          "3/40",
+          "1/3",
+          "3/5"
+        ],
+        "scope": "all listed initially covered intervals stay covered for independent perturbations strictly below radius; boundary counterexample loses at least one listed interval"
+      },
+      {
+        "target": 1,
+        "N": 2,
+        "K": 1,
+        "numerators": [
+          1
+        ],
+        "covered": [
+          2,
+          3,
+          13,
+          14
+        ],
+        "slack_by_interval": [
+          "0",
+          "-1/6",
+          "1/8",
+          "1/8",
+          "-1/6",
+          "-1/6",
+          "-7/18",
+          "-7/18",
+          "-7/18",
+          "-1/12",
+          "-1/12",
+          "-3/34",
+          "-5/14",
+          "7/40",
+          "7/40"
+        ],
+        "strict_radius_supremum": "1/8",
+        "critical_indices": [
+          2,
+          3
+        ],
+        "boundary_counterexample": [
+          "5/8"
+        ],
+        "scope": "all listed initially covered intervals stay covered for independent perturbations strictly below radius; boundary counterexample loses at least one listed interval"
+      },
+      {
+        "target": 2,
+        "N": 2,
+        "K": 1,
+        "numerators": [
+          1
+        ],
+        "covered": [
+          2,
+          3,
+          13,
+          14
+        ],
+        "slack_by_interval": [
+          "0",
+          "-1/6",
+          "1/8",
+          "1/8",
+          "-1/6",
+          "-1/6",
+          "-7/18",
+          "-7/18",
+          "-7/18",
+          "-1/12",
+          "-1/12",
+          "-3/34",
+          "-5/14",
+          "7/40",
+          "7/40"
+        ],
+        "strict_radius_supremum": "1/8",
+        "critical_indices": [
+          2,
+          3
+        ],
+        "boundary_counterexample": [
+          "5/8"
+        ],
+        "scope": "all listed initially covered intervals stay covered for independent perturbations strictly below radius; boundary counterexample loses at least one listed interval"
+      },
+      {
+        "target": 3,
+        "N": 2,
+        "K": 1,
+        "numerators": [
+          1
+        ],
+        "covered": [
+          2,
+          3,
+          13,
+          14
+        ],
+        "slack_by_interval": [
+          "0",
+          "-1/6",
+          "1/8",
+          "1/8",
+          "-1/6",
+          "-1/6",
+          "-7/18",
+          "-7/18",
+          "-7/18",
+          "-1/12",
+          "-1/12",
+          "-3/34",
+          "-5/14",
+          "7/40",
+          "7/40"
+        ],
+        "strict_radius_supremum": "1/8",
+        "critical_indices": [
+          2,
+          3
+        ],
+        "boundary_counterexample": [
+          "5/8"
+        ],
+        "scope": "all listed initially covered intervals stay covered for independent perturbations strictly below radius; boundary counterexample loses at least one listed interval"
+      },
+      {
+        "target": 4,
+        "N": 2,
+        "K": 1,
+        "numerators": [
+          1
+        ],
+        "covered": [
+          2,
+          3,
+          13,
+          14
+        ],
+        "slack_by_interval": [
+          "0",
+          "-1/6",
+          "1/8",
+          "1/8",
+          "-1/6",
+          "-1/6",
+          "-7/18",
+          "-7/18",
+          "-7/18",
+          "-1/12",
+          "-1/12",
+          "-3/34",
+          "-5/14",
+          "7/40",
+          "7/40"
+        ],
+        "strict_radius_supremum": "1/8",
+        "critical_indices": [
+          2,
+          3
+        ],
+        "boundary_counterexample": [
+          "5/8"
+        ],
+        "scope": "all listed initially covered intervals stay covered for independent perturbations strictly below radius; boundary counterexample loses at least one listed interval"
+      },
+      {
+        "target": 5,
+        "N": 3,
+        "K": 1,
+        "numerators": [
+          2
+        ],
+        "covered": [
+          9,
+          10,
+          11,
+          13,
+          14
+        ],
+        "slack_by_interval": [
+          "-1/6",
+          "-1/3",
+          "-1/24",
+          "-1/24",
+          "-1/3",
+          "-1/3",
+          "-5/9",
+          "-5/9",
+          "-5/9",
+          "1/12",
+          "1/12",
+          "4/51",
+          "-11/21",
+          "1/120",
+          "1/120"
+        ],
+        "strict_radius_supremum": "1/120",
+        "critical_indices": [
+          13,
+          14
+        ],
+        "boundary_counterexample": [
+          "27/40"
+        ],
+        "scope": "all listed initially covered intervals stay covered for independent perturbations strictly below radius; boundary counterexample loses at least one listed interval"
+      },
+      {
+        "target": 6,
+        "N": 3,
+        "K": 2,
+        "numerators": [
+          1,
+          2
+        ],
+        "covered": [
+          0,
+          9,
+          10,
+          11,
+          13,
+          14
+        ],
+        "slack_by_interval": [
+          "1/6",
+          "0",
+          "0",
+          "-1/186",
+          "0",
+          "0",
+          "-2/9",
+          "-2/9",
+          "-2/9",
+          "1/12",
+          "1/12",
+          "4/51",
+          "-4/21",
+          "17/168",
+          "17/168"
+        ],
+        "strict_radius_supremum": "4/51",
+        "critical_indices": [
+          11
+        ],
+        "boundary_counterexample": [
+          "1/3",
+          "10/17"
+        ],
+        "scope": "all listed initially covered intervals stay covered for independent perturbations strictly below radius; boundary counterexample loses at least one listed interval"
+      },
+      {
+        "target": 6,
+        "N": 5,
+        "K": 1,
+        "numerators": [
+          3
+        ],
+        "covered": [
+          2,
+          3,
+          9,
+          10,
+          11,
+          13,
+          14
+        ],
+        "slack_by_interval": [
+          "-1/10",
+          "-4/15",
+          "1/40",
+          "1/40",
+          "-4/15",
+          "-4/15",
+          "-22/45",
+          "-22/45",
+          "-22/45",
+          "1/60",
+          "1/60",
+          "1/85",
+          "-16/35",
+          "3/40",
+          "3/40"
+        ],
+        "strict_radius_supremum": "1/85",
+        "critical_indices": [
+          11
+        ],
+        "boundary_counterexample": [
+          "10/17"
+        ],
+        "scope": "all listed initially covered intervals stay covered for independent perturbations strictly below radius; boundary counterexample loses at least one listed interval"
+      },
+      {
+        "target": 7,
+        "N": 5,
+        "K": 1,
+        "numerators": [
+          3
+        ],
+        "covered": [
+          2,
+          3,
+          9,
+          10,
+          11,
+          13,
+          14
+        ],
+        "slack_by_interval": [
+          "-1/10",
+          "-4/15",
+          "1/40",
+          "1/40",
+          "-4/15",
+          "-4/15",
+          "-22/45",
+          "-22/45",
+          "-22/45",
+          "1/60",
+          "1/60",
+          "1/85",
+          "-16/35",
+          "3/40",
+          "3/40"
+        ],
+        "strict_radius_supremum": "1/85",
+        "critical_indices": [
+          11
+        ],
+        "boundary_counterexample": [
+          "10/17"
+        ],
+        "scope": "all listed initially covered intervals stay covered for independent perturbations strictly below radius; boundary counterexample loses at least one listed interval"
+      },
+      {
+        "target": 8,
+        "N": 5,
+        "K": 2,
+        "numerators": [
+          1,
+          3
+        ],
+        "covered": [
+          0,
+          2,
+          3,
+          9,
+          10,
+          11,
+          13,
+          14
+        ],
+        "slack_by_interval": [
+          "2/35",
+          "-7/65",
+          "1/40",
+          "1/40",
+          "-7/90",
+          "-1/20",
+          "-4/45",
+          "-4/45",
+          "-4/45",
+          "1/60",
+          "1/60",
+          "1/85",
+          "-2/35",
+          "3/40",
+          "3/40"
+        ],
+        "strict_radius_supremum": "1/85",
+        "critical_indices": [
+          11
+        ],
+        "boundary_counterexample": [
+          "1/5",
+          "10/17"
+        ],
+        "scope": "all listed initially covered intervals stay covered for independent perturbations strictly below radius; boundary counterexample loses at least one listed interval"
+      },
+      {
+        "target": 9,
+        "N": 7,
+        "K": 3,
+        "numerators": [
+          2,
+          3,
+          5
+        ],
+        "covered": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          9,
+          10,
+          11,
+          13,
+          14
+        ],
+        "slack_by_interval": [
+          "1/7",
+          "-2/91",
+          "2/21",
+          "39/434",
+          "1/126",
+          "1/28",
+          "-11/63",
+          "-11/63",
+          "-11/63",
+          "1/28",
+          "1/28",
+          "1/28",
+          "-1/7",
+          "11/56",
+          "11/56"
+        ],
+        "strict_radius_supremum": "1/126",
+        "critical_indices": [
+          4
+        ],
+        "boundary_counterexample": [
+          "5/18",
+          "3/7",
+          "5/7"
+        ],
+        "scope": "all listed initially covered intervals stay covered for independent perturbations strictly below radius; boundary counterexample loses at least one listed interval"
+      },
+      {
+        "target": 9,
+        "N": 10,
+        "K": 2,
+        "numerators": [
+          1,
+          3
+        ],
+        "covered": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          12,
+          13,
+          14
+        ],
+        "slack_by_interval": [
+          "11/70",
+          "-1/130",
+          "-1/30",
+          "-6/155",
+          "1/45",
+          "1/30",
+          "1/90",
+          "1/90",
+          "1/90",
+          "-17/60",
+          "-17/60",
+          "-49/170",
+          "7/170",
+          "19/280",
+          "19/280"
+        ],
+        "strict_radius_supremum": "1/90",
+        "critical_indices": [
+          6,
+          7,
+          8
+        ],
+        "boundary_counterexample": [
+          "1/9",
+          "3/10"
+        ],
+        "scope": "all listed initially covered intervals stay covered for independent perturbations strictly below radius; boundary counterexample loses at least one listed interval"
+      },
+      {
+        "target": 10,
+        "N": 7,
+        "K": 3,
+        "numerators": [
+          2,
+          3,
+          5
+        ],
+        "covered": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          9,
+          10,
+          11,
+          13,
+          14
+        ],
+        "slack_by_interval": [
+          "1/7",
+          "-2/91",
+          "2/21",
+          "39/434",
+          "1/126",
+          "1/28",
+          "-11/63",
+          "-11/63",
+          "-11/63",
+          "1/28",
+          "1/28",
+          "1/28",
+          "-1/7",
+          "11/56",
+          "11/56"
+        ],
+        "strict_radius_supremum": "1/126",
+        "critical_indices": [
+          4
+        ],
+        "boundary_counterexample": [
+          "5/18",
+          "3/7",
+          "5/7"
+        ],
+        "scope": "all listed initially covered intervals stay covered for independent perturbations strictly below radius; boundary counterexample loses at least one listed interval"
+      },
+      {
+        "target": 10,
+        "N": 10,
+        "K": 2,
+        "numerators": [
+          1,
+          6
+        ],
+        "covered": [
+          2,
+          3,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "slack_by_interval": [
+          "-3/70",
+          "-27/130",
+          "1/40",
+          "1/40",
+          "-8/45",
+          "-3/20",
+          "1/90",
+          "1/90",
+          "1/90",
+          "1/60",
+          "1/60",
+          "1/85",
+          "7/170",
+          "3/40",
+          "3/40"
+        ],
+        "strict_radius_supremum": "1/90",
+        "critical_indices": [
+          6,
+          7,
+          8
+        ],
+        "boundary_counterexample": [
+          "1/9",
+          "3/5"
+        ],
+        "scope": "all listed initially covered intervals stay covered for independent perturbations strictly below radius; boundary counterexample loses at least one listed interval"
+      },
+      {
+        "target": 11,
+        "N": 10,
+        "K": 2,
+        "numerators": [
+          1,
+          6
+        ],
+        "covered": [
+          2,
+          3,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "slack_by_interval": [
+          "-3/70",
+          "-27/130",
+          "1/40",
+          "1/40",
+          "-8/45",
+          "-3/20",
+          "1/90",
+          "1/90",
+          "1/90",
+          "1/60",
+          "1/60",
+          "1/85",
+          "7/170",
+          "3/40",
+          "3/40"
+        ],
+        "strict_radius_supremum": "1/90",
+        "critical_indices": [
+          6,
+          7,
+          8
+        ],
+        "boundary_counterexample": [
+          "1/9",
+          "3/5"
+        ],
+        "scope": "all listed initially covered intervals stay covered for independent perturbations strictly below radius; boundary counterexample loses at least one listed interval"
+      },
+      {
+        "target": 12,
+        "N": 10,
+        "K": 3,
+        "numerators": [
+          1,
+          2,
+          6
+        ],
+        "covered": [
+          0,
+          2,
+          3,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "slack_by_interval": [
+          "2/35",
+          "-7/65",
+          "1/40",
+          "1/40",
+          "-7/90",
+          "-1/20",
+          "1/90",
+          "1/90",
+          "1/90",
+          "1/60",
+          "1/60",
+          "1/85",
+          "7/170",
+          "3/40",
+          "3/40"
+        ],
+        "strict_radius_supremum": "1/90",
+        "critical_indices": [
+          6,
+          7,
+          8
+        ],
+        "boundary_counterexample": [
+          "1/9",
+          "1/5",
+          "3/5"
+        ],
+        "scope": "all listed initially covered intervals stay covered for independent perturbations strictly below radius; boundary counterexample loses at least one listed interval"
+      },
+      {
+        "target": 13,
+        "N": 10,
+        "K": 3,
+        "numerators": [
+          1,
+          3,
+          6
+        ],
+        "covered": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "slack_by_interval": [
+          "11/70",
+          "-1/130",
+          "1/40",
+          "1/40",
+          "1/45",
+          "1/30",
+          "1/90",
+          "1/90",
+          "1/90",
+          "1/60",
+          "1/60",
+          "1/85",
+          "7/170",
+          "3/40",
+          "3/40"
+        ],
+        "strict_radius_supremum": "1/90",
+        "critical_indices": [
+          6,
+          7,
+          8
+        ],
+        "boundary_counterexample": [
+          "1/9",
+          "3/10",
+          "3/5"
+        ],
+        "scope": "all listed initially covered intervals stay covered for independent perturbations strictly below radius; boundary counterexample loses at least one listed interval"
+      },
+      {
+        "target": 14,
+        "N": 10,
+        "K": 3,
+        "numerators": [
+          1,
+          3,
+          6
+        ],
+        "covered": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "slack_by_interval": [
+          "11/70",
+          "-1/130",
+          "1/40",
+          "1/40",
+          "1/45",
+          "1/30",
+          "1/90",
+          "1/90",
+          "1/90",
+          "1/60",
+          "1/60",
+          "1/85",
+          "7/170",
+          "3/40",
+          "3/40"
+        ],
+        "strict_radius_supremum": "1/90",
+        "critical_indices": [
+          6,
+          7,
+          8
+        ],
+        "boundary_counterexample": [
+          "1/9",
+          "3/10",
+          "3/5"
+        ],
+        "scope": "all listed initially covered intervals stay covered for independent perturbations strictly below radius; boundary counterexample loses at least one listed interval"
+      },
+      {
+        "target": 15,
+        "N": 16,
+        "K": 4,
+        "numerators": [
+          1,
+          5,
+          6,
+          10
+        ],
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "slack_by_interval": [
+          "19/112",
+          "1/208",
+          "1/24",
+          "9/248",
+          "1/48",
+          "1/48",
+          "1/272",
+          "1/272",
+          "1/2320",
+          "1/24",
+          "1/24",
+          "5/136",
+          "1/272",
+          "1/7",
+          "1/7"
+        ],
+        "strict_radius_supremum": "1/2320",
+        "critical_indices": [
+          8
+        ],
+        "boundary_counterexample": [
+          "9/145",
+          "5/16",
+          "3/8",
+          "5/8"
+        ],
+        "scope": "all listed initially covered intervals stay covered for independent perturbations strictly below radius; boundary counterexample loses at least one listed interval"
+      },
+      {
+        "target": 15,
+        "N": 22,
+        "K": 3,
+        "numerators": [
+          2,
+          7,
+          13
+        ],
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "slack_by_interval": [
+          "27/154",
+          "3/286",
+          "3/88",
+          "3/88",
+          "1/66",
+          "1/66",
+          "2/99",
+          "2/99",
+          "2/99",
+          "1/132",
+          "1/132",
+          "1/374",
+          "6/187",
+          "53/616",
+          "53/616"
+        ],
+        "strict_radius_supremum": "1/374",
+        "critical_indices": [
+          11
+        ],
+        "boundary_counterexample": [
+          "1/11",
+          "7/22",
+          "10/17"
+        ],
+        "scope": "all listed initially covered intervals stay covered for independent perturbations strictly below radius; boundary counterexample loses at least one listed interval"
+      }
+    ],
+    "summary": "32 exact independent strict perturbation radii and explicit boundary counterexamples; no physical capability."
+  },
+  "navigation": {
+    "packets": 1671,
+    "json_records": 1673,
+    "blob_paths": 5022,
+    "source_run": 53195869721,
+    "final_run": 53195956790,
+    "source_job": 164731603606,
+    "final_job": 164731877692,
+    "actual_ci_tests": 5000,
+    "final_ci_passed": true,
+    "scope": "Both actual model runs 5000 pass; no actual qualified water."
+  },
+  "scm": {
+    "actual_host": {
+      "focused": 6112,
+      "accepted": 64,
+      "held": 6048,
+      "source_margins": 96,
+      "actual_sensing": false,
+      "actual_communication": false,
+      "entity_identified": false,
+      "measured_false_positive_rate": null,
+      "full_witnesses": 13,
+      "frontier_witnesses": 19,
+      "deterministic_cap_certified": false
+    },
+    "source_run": 53195766063,
+    "source_job": 164731283328,
+    "raw": {
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "feaf05818eb3c0746b6e1183ba6d0c7bc9c143aa",
+      "path": "benchmarks/results/scm-gate002-r282-next-chain-lineage-controls.json",
+      "blob": "407c29fb81fed0b9189c931e167c0ac1ecde2577"
+    },
+    "theory": {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "3938c612933e95b0d7007285e870dafc1bafdbbb",
+      "path": "research/integration/scm/2027-01-02-r282-visibility-hinge-normalized-product-odds.json",
+      "blob": "a4a3aa74ddd6da24a71be42e788f38bd7eb69f1d"
+    },
+    "scope": "Exact abstract strict perturbation radius only.",
+    "prior_failure": {
+      "source": "f761efd17ca0910d06b38f0f23b78eda312f6c3b",
+      "run": 53126245400,
+      "jobs": [
+        164512414353,
+        164512414104
+      ],
+      "original_fixture_blobs": [
+        "406620f5cae4928c427caec6f075fb5079e6260d",
+        "7bca04950c12af866509dbdab60a37b3d7d54d85"
+      ],
+      "archive": {
+        "commit": "c50c62a137037a6addfcdd3e36f2b8a08af67676",
+        "path": "benchmarks/results/r227-initial-scoped-failure.json",
+        "blob": "95a31ddd774badbf60414c81f6e96b1400ff84b9"
+      },
+      "correction": "Distinct changed-value fixture and variable shadowing fixed; gate unchanged.",
+      "corrected_scope": 53126342608
+    },
+    "bands": {
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "feaf05818eb3c0746b6e1183ba6d0c7bc9c143aa",
+      "path": "benchmarks/results/scm-gate002-r282-next-chain-lineage-bands.json",
+      "blob": "ab3535bfc8912721722b79ee6477e7ca73d10cbb"
+    },
+    "bands_job": 164731282741,
+    "initial_result": {
+      "source": "5c5316a7c183ca52f05fc5afe0e0c52c3821743a",
+      "run": 53136737831,
+      "job": 164545183418,
+      "status": "success",
+      "stdout": "Transport closed; full stdout unavailable, no archived full packet claim",
+      "compact_source": "525dbcba96ef7b51fec4c0e6bc2f9636b964683a",
+      "compact_run": 53136909077,
+      "compact_jobs": [
+        164545735239,
+        164545735481
+      ],
+      "unchanged_experiment_blob": "d67b47a6304136cf91ab077b5556b277d2dfd130"
+    },
+    "band_partitions": {
+      "full": 13,
+      "frontier": 19
+    },
+    "r281_initial_failure": {
+      "source": "6c691f3569c92eb8f5d84736118f69d0813a5273",
+      "run": 53194284359,
+      "job": 164726546278,
+      "correction_source": "f16cc3092fb4e9b50b62f58464056ed7663ab6c2",
+      "rerun": 53194441137,
+      "rerun_job": 164727059192,
+      "archive": {
+        "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+        "sha": "23bbd72e939486a6362dc49a3c4b33667d0cec64",
+        "path": "benchmarks/results/r281-initial-w131-failure-provenance.json",
+        "blob": "32396f184a042f0ef3f70be5eb8ea0ce0f4eb9a0"
+      },
+      "scope": "Unreduced expected663/1040 normalized51/80; original failure archived."
+    }
+  },
+  "model": {
+    "observed": {
+      "models": 364,
+      "full": 364,
+      "abbreviated": 0,
+      "code": 16,
+      "code_license_unknown": 2
+    },
+    "watch": {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "17dcbcf76d237d129d72c9f6541503be3ef28ac1",
+      "path": "docs/model-registry/r282-publisher-watch.json",
+      "blob": "82e2b39be463c00853e514945a13507e7a975304"
+    },
+    "actual_native_devices": 0,
+    "authorization": false,
+    "actual_structural": {
+      "pin": {
+        "repo": "KitvisetLabs/Kitviset-AI-App",
+        "sha": "17dcbcf76d237d129d72c9f6541503be3ef28ac1",
+        "path": "docs/model-registry/structural-validation-result-364-r282.json",
+        "blob": "f1d29c6b1b2bf656f2c7fcd39d74f0e6b90ffaf0"
+      },
+      "source": "487aafe4b77a1905b805e90c586c59b4f6f6ac3c",
+      "run": 53195775773,
+      "job": 164731312404,
+      "full": 364,
+      "code": 16,
+      "unknown_license": 2
+    }
+  },
+  "dataset": {
+    "records": 74,
+    "unique": 74,
+    "release_blobs_exact": true,
+    "releases": 25,
+    "raw_publication": false,
+    "complete_account_export": false,
+    "screened": 74
+  },
+  "owner_site_designation": {
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "site_name_th": "สวนสาระธรรมวาสนาบารมี",
+    "scope": "owner-designated first terrestrial site, public POI only",
+    "land_rights": null,
+    "build_permission": null,
+    "peace_efficacy": null
+  },
+  "review": [
+    {
+      "id": "CORE:AI-Social-Universe",
+      "name": "AI-Social-Universe",
+      "pr": 3,
+      "sha": "63d0c7f1a805f0599f55b98e054d241590fac1c9",
+      "unmerged": true,
+      "state": "open",
+      "mergeable": true,
+      "base": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+      "verification": "R282 exact unmerged review heads, QGR/KC conflict held."
+    },
+    {
+      "id": "CORE:Ketskaew-Chulamani-Research",
+      "name": "Ketskaew-Chulamani-Research",
+      "pr": 2,
+      "sha": "a5b5b58b3104c3e8797668b1ff3e2f31d1130556",
+      "unmerged": true,
+      "state": "open",
+      "mergeable": false,
+      "base": "37e538e49c98311352248033b781d75cb5cc104b",
+      "verification": "R282 exact unmerged review heads, QGR/KC conflict held."
+    },
+    {
+      "id": "CORE:Quantum-Gravity-Research",
+      "name": "Quantum-Gravity-Research",
+      "pr": 4,
+      "sha": "c2add1c3976cad57f9c6f0e2a3aa3de03bf3d0e6",
+      "unmerged": true,
+      "state": "open",
+      "mergeable": false,
+      "base": "8b48bc91642d8029715ce7a93edfce38394ec336",
+      "verification": "R282 exact unmerged review heads, QGR/KC conflict held."
+    },
+    {
+      "id": "CORE:Contactless-Propulsion-Research",
+      "name": "Contactless-Propulsion-Research",
+      "pr": 5,
+      "sha": "4cc6b643b72fc73b10cb1898b1734631237574c0",
+      "unmerged": true,
+      "state": "open",
+      "mergeable": true,
+      "base": "56aa2ec1d196daafad2f62fb302c8e1a161b2f1a",
+      "verification": "R282 exact unmerged review heads, QGR/KC conflict held."
+    }
+  ],
+  "publication": {
+    "policy": {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "05f1e7542386bc2f7ced0011eb837b0d730a1d28",
+      "path": "research/integration/GITHUB_FIRST_RESEARCH_PUBLICATION_2027-01-01.md",
+      "blob": "2ad8707a0b72a89c874f67e221a03200bb3ae9ad"
+    },
+    "examples": [
+      {
+        "lane": "SCM",
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "commit": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+        "path": "research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md",
+        "blob": "7679c183f1d0e0b64f5328287359b9cc7fa08f36",
+        "link": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/fc8ffa34342879c87d2c394c9f5028f03919e7d6/research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md"
+      },
+      {
+        "lane": "AWG",
+        "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+        "commit": "3013cc971eceff6867ee3bdeda3b4fb24ff475d7",
+        "path": "docs/aw_g03ji_rao_rice_matched_water_productivity.json",
+        "blob": "93a0c6acb7f83ccc0b511e874e545a7c33123354",
+        "link": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/3013cc971eceff6867ee3bdeda3b4fb24ff475d7/docs/aw_g03ji_rao_rice_matched_water_productivity.json"
+      },
+      {
+        "lane": "AIR",
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "commit": "8bf2436fc2dc8c46746881b7e06311bf7b01eaed",
+        "path": "research/external-sources/2027-01-01-air-nitrogen.md",
+        "blob": "76ccc2575543434ae403a852f8566b3c5844d020",
+        "link": "https://github.com/KitvisetLabs/Pangola-Grass/blob/8bf2436fc2dc8c46746881b7e06311bf7b01eaed/research/external-sources/2027-01-01-air-nitrogen.md"
+      },
+      {
+        "lane": "FUEL",
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "commit": "c4ca0cda06a864b04d0c8051fb326be182942fb8",
+        "path": "research/external-sources/2027-01-01-biomass-fuels.md",
+        "blob": "50d3cef4ba9add5ecd6a5ab9ddb85bdbb4b1f469",
+        "link": "https://github.com/KitvisetLabs/Pangola-Grass/blob/c4ca0cda06a864b04d0c8051fb326be182942fb8/research/external-sources/2027-01-01-biomass-fuels.md"
+      },
+      {
+        "lane": "FOOD",
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "commit": "7490935b601781965bc1e6713c07c1cdabd76237",
+        "path": "research/operations/PG_R204_FOOD_KEBS_PRODUCT_SITE_GATE_2027-01-01.md",
+        "blob": "107f9616d6b04d2290902c92615315ce26e8aabc",
+        "link": "https://github.com/KitvisetLabs/Pangola-Grass/blob/7490935b601781965bc1e6713c07c1cdabd76237/research/operations/PG_R204_FOOD_KEBS_PRODUCT_SITE_GATE_2027-01-01.md"
+      }
+    ],
+    "all_16_internal_required": true,
+    "external_credit_required": true,
+    "queue_repair": {
+      "scheduled_captions_checked": 16,
+      "exact_internal_after_repair": 16,
+      "posts_created": 0,
+      "schedule_changed": false,
+      "already_sent_scm_not_duplicated": true,
+      "scope": "Scheduled posts readback only; sent delivery not asserted."
+    },
+    "queue_repair_followup": {
+      "sent_pairs_verified": 8,
+      "sent_captions_exact": 16,
+      "scope": "All eight repaired core pairs confirmed actual sent and exact internal artifact links; known caption external credit omission historical, future six prompt gates verified; no duplicates."
+    },
+    "caption_gate": {
+      "core_aw": {
+        "post_ids": [
+          "6b3761737dc5efb2731d0672",
+          "6b376170bb0f54f22d512d34"
+        ],
+        "artifact": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/2db20f39db9d4deabd4811677177cfa032601cd4/docs/aw_m01il_liu_soy_film_flux_vs_efficiency.json",
+        "creator": "Liu et al. (2019)",
+        "external_citation": "https://doi.org/10.1016/j.cej.2019.03.152",
+        "receipt": "sent exact artifact; caption-level external citation absent",
+        "next": "future normal slot check both creator and DOI plus immutable link"
+      },
+      "special_awg": {
+        "post_ids": [
+          "6b3772671ce30ac4b7f081c4",
+          "6b3772647dc5efb27323c723"
+        ],
+        "artifact": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/78b56a8808c4c3ddca41c48191a1917698230f83/docs/AW_G03EK_MARGINAL_ELIGIBLE_FIELD_DELIVERY.md",
+        "blob": "8d30e06a3633c1c50e89fd805622a9fa3f8e2080",
+        "receipt": "sent both correct file on mutable main; exact historical version verified; original synthetic arithmetic",
+        "next": "future normal slot use immutable file; no unrelated DOI"
+      },
+      "repost": false,
+      "edit_sent": false,
+      "updated_automation_prompts": [
+        {
+          "id": "Automation_a2c51006919c819191c3730e683368e7",
+          "success": true
+        },
+        {
+          "id": "Automation_e49f4924082c8191a7a17ef1e471b317",
+          "success": true
+        },
+        {
+          "id": "Automation_dfcf1351f2d481918574b3f3ba2c06cc",
+          "success": true,
+          "schedule_unchanged": true
+        },
+        {
+          "id": "Automation_2bb65e8a0de48191808111b1214c169f",
+          "success": true,
+          "schedule_unchanged": true
+        },
+        {
+          "id": "Automation_9d4e6602872081918c1a5b9dc2487fba",
+          "success": true,
+          "schedule_unchanged": true
+        },
+        {
+          "id": "Automation_24d6e77b1e7081918a450e016eca6dde",
+          "success": true,
+          "schedule_unchanged": true
+        }
+      ],
+      "all_six_verified": true,
+      "unchanged_schedules": true,
+      "scope": "Prompt-only forward corrections core and all5 special, no edits or new posts; next normal slots will verify."
+    },
+    "ref_gate_r247": {
+      "pin": {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "sha": "946b050a903b25f33e574ded2d4d7f038649a6be",
+        "path": "research/integration/PUBLICATION_REF_GATE_R247.md",
+        "blob": "9b36b05663d2fbd3fc3d85cb192dc46204458eb7"
+      },
+      "live_checks": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "ref": "50d3cef4ba9add5ecd6a5ab9ddb85bdbb4b1f469",
+          "path": "research/external-sources/2027-01-01-biomass-fuels.md",
+          "blob": null,
+          "success": false
+        },
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "ref": "c4ca0cda06a864b04d0c8051fb326be182942fb8",
+          "path": "research/external-sources/2027-01-01-biomass-fuels.md",
+          "blob": "50d3cef4ba9add5ecd6a5ab9ddb85bdbb4b1f469",
+          "success": true
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "ref": "78b56a8808c4c3ddca41c48191a1917698230f83",
+          "path": "docs/AW_G03EK_MARGINAL_ELIGIBLE_FIELD_DELIVERY.md",
+          "blob": "8d30e06a3633c1c50e89fd805622a9fa3f8e2080",
+          "success": true
+        }
+      ],
+      "six_prompt_updates": true,
+      "schedule_unchanged": true,
+      "repost": false,
+      "scope": "Wrong blob-as-ref rejected, expected correct commit file readback. Future preflight both channels."
+    }
+  },
+  "prior_ci": {
+    "success": true,
+    "source_runs": [
+      53194233210,
+      53194750775,
+      53194814198
+    ],
+    "scope": "R281 root, central, handoff CI passed."
+  },
+  "ci_summary": "R282 scoped UQ/Kit actual, AW5000 both passed; QGR/KC conflicts held; broad CI snapshot pending where listed.",
+  "lkl_correction": {
+    "initial": "5ae7ca22306462c252d64a59a6f72becf3548595",
+    "initial_run": 53183498088,
+    "initial_job": 164692360972,
+    "initial_affected_step": "Verify ethics R28",
+    "canonical_passed": true,
+    "correction_sha": "3a87394801c51a0f0cded7ab771ac9296c235894",
+    "pins": [
+      {
+        "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+        "sha": "3a87394801c51a0f0cded7ab771ac9296c235894",
+        "path": "PHILOSOPHY/verify_PARAMI_SIX_RELEASES_TEXTUAL_R28.py",
+        "blob": "7684dbb221f1922aa96cbe7c4cf00401ebb80685"
+      },
+      {
+        "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+        "sha": "3a87394801c51a0f0cded7ab771ac9296c235894",
+        "path": "PHILOSOPHY/PARAMI_SIX_RELEASES_R28_CI_CORRECTION_2027-01-01.md",
+        "blob": "10232b95fe1fe91117e9f999d5101deb15b78102"
+      }
+    ],
+    "owner_trailer_verified": true,
+    "correction": "Five source literal cetovimuttī before iti, not cetovimutti; row-specific literal only. Canonical normalization/source/fixture guards unchanged.",
+    "runs": [],
+    "trigger_commit": "3b62771b2761ef99abe99cba52755bf6d43cc41e",
+    "trigger_owner_verified": true,
+    "trigger_files": [
+      {
+        "path": ".github/workflows/research-verification.yml",
+        "actual": "f5deec8f211c14d1e7ac0418e34a0d5c2fb1e437"
+      }
+    ],
+    "trigger_run": 53184992284,
+    "trigger_status": "completed",
+    "trigger_conclusion": "success",
+    "scope": "PHILOSOPHY/** push trigger added; all existing guards unchanged, full correction-trigger CI success; original failure retained.",
+    "current_R273_full_run": 53185097205,
+    "current_R273_full_status": "success"
+  },
+  "owner_parami": {
+    "priority": "highest_crosscutting_research_ethics",
+    "path": "research/integration/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md",
+    "scope": "Owner philosophical/literary interpretation; non-harm, restraint and reduced self-importance; no empirical guarantee of retaliation or social rank; separate textual and measurable social research.",
+    "next": "All 11 exact owner docs crosslinked; maintain prominently in future research; no retaliation/ranking/efficacy claims.",
+    "repo_crosslinks": [
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "commit": "c836823e9d6772368793f6f49d9f98dc301a221c",
+        "path": "research/integration/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md",
+        "blob": "1050cfd514e9846739067da3f7781290b5cef99d",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123487435,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53123487419,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review": null
+      },
+      {
+        "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+        "commit": "dbe24054e01cb6401f6f045dad046b6b1cb440c5",
+        "path": "PHILOSOPHY/PARAMI_RESTRAINT_MANA_NONHARM_2027-01-01.md",
+        "blob": "e976bc7488a11b84987adbf32e23511dfedb09d7",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123408666,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review": null
+      },
+      {
+        "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+        "commit": "3cad83e2c03a34ab1b02fd682dec92cca0341372",
+        "path": "RESEARCH/PARAMI_RESTRAINT_NONCOERCIVE_PEACE.md",
+        "blob": "c4237a1eea1be1fc9d06540bc0e101a1c71f1dfa",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123472577,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review": 2
+      },
+      {
+        "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+        "commit": "0be640e02b8b1257242df7cf202598b8e23bc8e9",
+        "path": "research/peace-finance/OWNER_ETHICS_CROSSWALK_PARAMI_2027-01-01.md",
+        "blob": "dfd68422fd5064ddb4cf3dcaf6e0bf2e3030c857",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123473421,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review": null
+      },
+      {
+        "repo": "KitvisetLabs/AI-Social-Universe",
+        "commit": "268acdbb9050539d9d7adbeb5aa7e446030b6418",
+        "path": "docs/ai-agents/OWNER_PARAMI_RESTRAINT_NONCOERCION.md",
+        "blob": "75fe8a3f68c2741067f76dec3ec4a453390b267f",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123866547,
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "review": 3
+      },
+      {
+        "repo": "KitvisetLabs/Quantum-Gravity-Research",
+        "commit": "204fae9345bd9ed872dc84f768b6cab8b7c8b3c8",
+        "path": "research_tracks/ETHICAL_METHODOLOGY_CIVILIAN_RESEARCH_2027-01-01.md",
+        "blob": "69581bf34152ea9537e748482310a2ad1f5ab8d2",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123917644,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review": 4
+      },
+      {
+        "repo": "KitvisetLabs/Contactless-Propulsion-Research",
+        "commit": "9195b71b1449d6ac5d8116e3c65e871019fd03c2",
+        "path": "docs/ETHICAL_METHODOLOGY_CIVILIAN_RESEARCH_2027-01-01.md",
+        "blob": "03ab8635789ff03eee93bf3e32e790d10826c467",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123913245,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review": 5
+      },
+      {
+        "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+        "commit": "ad95bf027d1803c785c515b5cee24bec117c972f",
+        "path": "docs/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md",
+        "blob": "173ac2e6a3ffb24d32359b6c9a93f8a1ac1a332e",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123931422,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53123931340,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review": null
+      },
+      {
+        "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+        "commit": "fccfc623230d9614a60cd297c9ca50b60f333bf1",
+        "path": "docs/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md",
+        "blob": "7c7949ce7f6bdf565d2ae1d9f153136d4f6cb346",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123911688,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53123911729,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53123911744,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53123911783,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53123911696,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53123911807,
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "review": null
+      },
+      {
+        "repo": "KitvisetLabs/Kitviset-AI-App",
+        "commit": "07ba695ff58e1e0b3b250628686286828db59194",
+        "path": "docs/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md",
+        "blob": "7c7949ce7f6bdf565d2ae1d9f153136d4f6cb346",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123922494,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53123922477,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53123922486,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review": null
+      },
+      {
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "commit": "b7f9d526717aa675f6275c281d9d8a86c542b283",
+        "path": "research/operations/OWNER_PARAMI_RESTRAINT_PEACE_PG_2027-01-01.md",
+        "blob": "14a08d805c76719bcd5d59d2406e712d13a09e7a",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123931697,
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "review": null
+      }
+    ]
+  },
+  "owner_practice_supplement": {
+    "priority": "highest_crosscutting_research_ethics",
+    "central": {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "commit": "6ec8b03a1b4c277658fea4e40bb7bc42df782090",
+      "path": "research/integration/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md",
+      "blob": "c684992023fa280b29cbef277fa3568acf5f894c",
+      "exact": true,
+      "owner": true
+    },
+    "repo_crosslinks": [
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "commit": "6ec8b03a1b4c277658fea4e40bb7bc42df782090",
+        "path": "research/integration/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md",
+        "blob": "c684992023fa280b29cbef277fa3568acf5f894c",
+        "exact": true,
+        "owner": true
+      },
+      {
+        "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+        "commit": "e2909f502f147ed04171e34eb9c4603fdea51556",
+        "path": "PHILOSOPHY/PARAMI_BODY_SPEECH_MIND_PRACTICE_2027-01-01.md",
+        "blob": "5ad9966ed0a7e37ec38d369c27e23ce48fe8bd7c",
+        "exact": true,
+        "owner": true
+      },
+      {
+        "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+        "commit": "af9432d6c5cb965e190e4cfb5d5a164647d31325",
+        "path": "research/peace-finance/OWNER_ETHICS_CROSSWALK_PARAMI_2027-01-01.md",
+        "blob": "05649a6c01c29a4b470bd5c97ab2fbf76c069909",
+        "exact": true,
+        "owner": true
+      },
+      {
+        "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+        "commit": "6819be80131cab906393475a6a31240edfd3cac8",
+        "path": "RESEARCH/PARAMI_RESTRAINT_NONCOERCIVE_PEACE.md",
+        "blob": "8ec33ee146daa568c32e7df2a3dd362c5eef08aa",
+        "exact": true,
+        "owner": true,
+        "review": 2,
+        "unmerged": true
+      },
+      {
+        "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+        "commit": "ed382be90bdefe6abe72bfe1a36035c0ca57dcf4",
+        "path": "docs/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md",
+        "blob": "3b4d5aa1d8bb05c5e91587276fc3483ab41db192",
+        "exact": true,
+        "owner": true,
+        "central_link": true
+      },
+      {
+        "repo": "KitvisetLabs/Kitviset-AI-App",
+        "commit": "d968911106b41979d7191d7e79b692d3bc8c4be8",
+        "path": "docs/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md",
+        "blob": "3b4d5aa1d8bb05c5e91587276fc3483ab41db192",
+        "exact": true,
+        "owner": true,
+        "central_link": true
+      },
+      {
+        "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+        "commit": "c0e0186df06ca4ab2d535e5263a8a7b21caf8ab4",
+        "path": "docs/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md",
+        "blob": "442781ee9d08c7b2322e139a215733bb75d1290f",
+        "exact": true,
+        "owner": true,
+        "central_link": true
+      },
+      {
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "commit": "a831bac594ebbebf435ac77ac26ea3b3569774f9",
+        "path": "research/operations/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_PG_2027-01-01.md",
+        "blob": "f693b0565dd9d4eb16698b9d50b86be6e54c3cea",
+        "exact": true,
+        "owner": true,
+        "central_link": true
+      },
+      {
+        "repo": "KitvisetLabs/Quantum-Gravity-Research",
+        "commit": "5d65ce841eab1920f763e112b448e45818fa0f3c",
+        "path": "research_tracks/ETHICAL_METHODOLOGY_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md",
+        "blob": "2e0175d0858ea0f5649aa63315c34c562e779c35",
+        "exact": true,
+        "owner": true,
+        "central_link": true,
+        "review": 4,
+        "unmerged": true
+      },
+      {
+        "repo": "KitvisetLabs/Contactless-Propulsion-Research",
+        "commit": "2ea73d59ec7b478c717ddf362e038dd49069ae87",
+        "path": "docs/ETHICAL_METHODOLOGY_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md",
+        "blob": "8e4a833494e7b7309c84dea4190d15d94eec7b74",
+        "exact": true,
+        "owner": true,
+        "central_link": true,
+        "review": 5,
+        "unmerged": true
+      },
+      {
+        "repo": "KitvisetLabs/AI-Social-Universe",
+        "commit": "dc78890cac7f20cd61c90134e4ee46adbc2f4668",
+        "path": "docs/ai-agents/OWNER_PARAMI_BREATH_AUTONOMY_SUPPLEMENT.md",
+        "blob": "59f9a667ff489662cd1ff8647f10995de5dbaa28",
+        "review": 3,
+        "exact": true,
+        "owner": true,
+        "central_link": true,
+        "unmerged": true
+      }
+    ],
+    "next": "Maintain eleven exact links in future research; no supernatural reward/rank or person classification; user notified completion.",
+    "status": "complete_11_exact"
+  },
+  "owner_dignity_clarification": {
+    "priority": "highest_crosscutting_research_ethics",
+    "central": {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "commit": "d07787b011623dc0c023ef5d077d63b0963b283f",
+      "path": "research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md",
+      "blob": "6f6b9339f39668272cf5b9a08bd70e0466ba65b1",
+      "exact": true,
+      "owner": true,
+      "central_link": true
+    },
+    "repo_crosslinks": [
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "commit": "d07787b011623dc0c023ef5d077d63b0963b283f",
+        "path": "research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md",
+        "blob": "6f6b9339f39668272cf5b9a08bd70e0466ba65b1",
+        "exact": true,
+        "owner": true,
+        "central_link": true
+      },
+      {
+        "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+        "commit": "79d8ba051077555a803fec874596591a36cc1fc8",
+        "path": "docs/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md",
+        "blob": "6682a18c2045d60104b549229706437f490b5efb",
+        "exact": true,
+        "owner": true,
+        "central_link": true
+      },
+      {
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "commit": "415b4e59f55e11eaaae7c6de55f074ca07550a81",
+        "path": "research/operations/OWNER_PARAMI_NONCOERCION_DIGNITY_PG_2027-01-01.md",
+        "blob": "a982f1217b74d659b725b839c88a80d0c3b4b0ad",
+        "exact": true,
+        "owner": true,
+        "central_link": true
+      },
+      {
+        "repo": "KitvisetLabs/Quantum-Gravity-Research",
+        "commit": "c93b11b1d62293239d9b9671e2b4697a5b0e942c",
+        "path": "research_tracks/ETHICAL_METHODOLOGY_NONCOERCION_DIGNITY_2027-01-01.md",
+        "blob": "72b5c454390bbda51983552614408a69014ef2d3",
+        "review": 4,
+        "exact": true,
+        "owner": true,
+        "central_link": true,
+        "unmerged": true
+      },
+      {
+        "repo": "KitvisetLabs/Contactless-Propulsion-Research",
+        "commit": "5c4d966244a014c9266bb41f501bbb1cdb05c666",
+        "path": "docs/ETHICAL_METHODOLOGY_NONCOERCION_DIGNITY_2027-01-01.md",
+        "blob": "01fa3d145652cb495df52752362b6a232971c1e2",
+        "review": 5,
+        "exact": true,
+        "owner": true,
+        "central_link": true,
+        "unmerged": true
+      },
+      {
+        "repo": "KitvisetLabs/AI-Social-Universe",
+        "commit": "7341def5f4f81b24230103b128a8a923e3c1bfe8",
+        "path": "docs/ai-agents/OWNER_PARAMI_NONCOERCION_DIGNITY_SUPPLEMENT.md",
+        "blob": "7fee4cd4495ad7b5c32f5ad92a47957ba51805a0",
+        "review": 3,
+        "exact": true,
+        "owner": true,
+        "central_link": true,
+        "unmerged": true
+      },
+      {
+        "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+        "commit": "361a75ed4177339dafb59a0a796af75d4202a3ab",
+        "path": "RESEARCH/PARAMI_RESTRAINT_NONCOERCIVE_PEACE.md",
+        "blob": "6a0b2be7f1ad149be071709268eeabc64f43447d",
+        "review": 2,
+        "exact": true,
+        "owner": true,
+        "central_link": true,
+        "unmerged": true
+      },
+      {
+        "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+        "commit": "c50c62a137037a6addfcdd3e36f2b8a08af67676",
+        "path": "docs/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md",
+        "blob": "7d978e2b3921d66ba31e92399feabe8f0954f1c9",
+        "exact": true,
+        "owner": true,
+        "central_link": true
+      },
+      {
+        "repo": "KitvisetLabs/Kitviset-AI-App",
+        "commit": "289e83f30d45ef2d5b00a49a4397375ca2fa977a",
+        "path": "docs/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md",
+        "blob": "7d978e2b3921d66ba31e92399feabe8f0954f1c9",
+        "exact": true,
+        "owner": true,
+        "central_link": true
+      },
+      {
+        "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+        "commit": "b25c4951775a1305e728d8c996e96c96d27237e9",
+        "path": "PHILOSOPHY/OWNER_NONCOERCION_DIGNITY_2027-01-01.md",
+        "blob": "28a10eba7e1cc50aab0fd2c536ac5d7c9cee8209",
+        "exact": true,
+        "owner": true,
+        "central_link": true
+      },
+      {
+        "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+        "commit": "c23144d9107539bf5fe983178fe40fa00285957c",
+        "path": "research/peace-finance/OWNER_ETHICS_CROSSWALK_PARAMI_2027-01-01.md",
+        "blob": "52f7d382b17bf8668950d568d7dce749d4cb5d14",
+        "exact": true,
+        "owner": true,
+        "central_link": true
+      }
+    ],
+    "status": "complete_11_exact",
+    "next": "Maintain all three ethics sets without repeating commits, research evidence independent; owner notified."
+  },
+  "noncoercion_additive": {
+    "scope": "Fictional metadata/payload serialization and evidence declarations, no actual consent or authority.",
+    "KC": {
+      "pin": {
+        "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+        "sha": "a5b5b58b3104c3e8797668b1ff3e2f31d1130556",
+        "path": "RESEARCH/kc_peace_noncoercion_replay_metadata_payload_serialization_version_r54_fixture.json",
+        "blob": "affc99d6568bc8ad6c38a3ef444050c398654749"
+      },
+      "expected": {
+        "cases": 10,
+        "strict": 1,
+        "held": 9,
+        "new_consent": 0,
+        "protected_service": 10,
+        "protected_appeal": 10
+      },
+      "actual_people": null,
+      "actual_authority": null,
+      "peace_efficacy": null,
+      "ci": "PR2 held"
+    },
+    "LMH": {
+      "pin": {
+        "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+        "sha": "93c98ff946704bfd2b01132b5a52f3d0d5efe780",
+        "path": "research/peace-finance/noncoercion/r54_fixture.json",
+        "blob": "9613b64c3e4789c4882bb88a657e4c71ef980e5e"
+      },
+      "actual_people": 0,
+      "actual_funds": null,
+      "actual_authority": null,
+      "empirical_peace": null,
+      "adverse_holds": 12,
+      "ci": 53195823973
+    }
+  },
+  "scoped_sources": [
+    {
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "c": "64e0f296a0ff818dd92c3542f260143d1c6d4b21",
+      "runs": [
+        {
+          "id": 53195766063,
+          "status": "completed",
+          "conclusion": "success",
+          "jobs": [
+            164731283304,
+            164731282741,
+            164731283328
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "c": "487aafe4b77a1905b805e90c586c59b4f6f6ac3c",
+      "runs": [
+        {
+          "id": 53195775858,
+          "status": "completed",
+          "conclusion": "success",
+          "job": 164731312262
+        },
+        {
+          "id": 53195775773,
+          "status": "completed",
+          "conclusion": "success",
+          "job": 164731312404
+        }
+      ]
+    }
+  ],
+  "textual_ethics_additive": {
+    "pins": [
+      {
+        "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+        "sha": "b0e3699cc42d74d0de1ff10f2d9d98a033c379d0",
+        "path": "PHILOSOPHY/PARAMI_LEARNING_CATEGORIES_TEXTUAL_R38.md",
+        "blob": "b31e61fd8d6ed7da40b6444996c40b047c4937e3"
+      },
+      {
+        "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+        "sha": "b0e3699cc42d74d0de1ff10f2d9d98a033c379d0",
+        "path": "PHILOSOPHY/PARAMI_LEARNING_CATEGORIES_TEXTUAL_R38.json",
+        "blob": "211e76210daabbef0a18e6782c1483523b66a8ba"
+      }
+    ],
+    "summary": "AN4.133 learning categories textual only."
+  },
+  "food_scope_correction": {
+    "pin": {
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "94b58d9577bc703256b4a424db6c69105adad2a9",
+      "path": "research/operations/PG_R280_FOOD_CNCPS_B1_ORIGINAL_PROVENANCE_2027-01-01.md",
+      "blob": "853435498a65048dffc15832ed9467ae869d0ee9"
+    },
+    "source": "https://doi.org/10.1590/S0103-90162002000100001",
+    "supersedes": "R278/R279 model starch-label interpretation",
+    "finding": "Original Table2 distinct rows58/59 CHO:B1 explicitly starch plus pectic substances; 28.2/31.5%NSC not isolated starch; conditional B1 pools only. Row assay/imputation unknown, rights conflict citation-only, no food clearance.",
+    "followup": {
+      "pin": {
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "sha": "56567c8e66d608fa45a682ba3a9963d3baf412a0",
+        "path": "research/operations/PG_R281_FOOD_NATIVE_CHLOROPLAST_STARCH_CORRELATION_2027-01-01.md",
+        "blob": "3b274bacb401682a154ca52a9df1ba1ecaa6e40f"
+      },
+      "source": "https://doi.org/10.2135/CROPSCI1972.0011183X001200020017X",
+      "scope": "Independent chloroplast starch mg/g fresh weight correlation, absolute mass not recovered, distinct from B1."
+    },
+    "followup_r282": {
+      "pin": {
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "sha": "6fea2597085f1493d2b904bc12006f38675417ac",
+        "path": "research/operations/PG_R282_FOOD_NATIVE_LEAF_ENZYME_BAND_SCOPE_2027-01-01.md",
+        "blob": "9c3c817eeb36d6ee03317e15527c01ed9739cf0d"
+      },
+      "scope": "Seven native Pangola leaf enzyme bands reported unchanged; starch/activity differences not mass; original Fig3 unavailable; no food clearance."
+    }
+  },
+  "historical_finance_supplement": {
+    "pins": [
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "sha": "07dbd90d30d8c3c4c81b869877697cafc54e81b4",
+        "path": "research/LM-HIST-REL-R282-SIAM-COMMERCIAL-RECIPROCITY.md",
+        "blob": "41472a054c370d34d14fdf7cc2c7fb573138b5e3"
+      },
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "sha": "07dbd90d30d8c3c4c81b869877697cafc54e81b4",
+        "path": "research/datasets/LM-HIST-REL-R282-SIAM-COMMERCIAL-RECIPROCITY.json",
+        "blob": "db8e880310996ab7a38af0c53959caaf1d338793"
+      }
+    ],
+    "events": 5,
+    "days": [
+      218,
+      4,
+      105
+    ],
+    "limits": "Historical documents only; original diplomatic report is not independent Siamese archive."
+  }
+}
