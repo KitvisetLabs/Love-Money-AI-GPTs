@@ -56,3 +56,5 @@ undefined
 - R253 all16,46 exact current/prior pins +3 split SCM files; quantization11760/35280; AW4478 tests; R252 corrected LMH CI passed.
 
 - R254 joint normalization shift bracket refinement; SCM observed/unobserved regime Jensen gap, synthetic only.
+
+- R254 all16,46 exact current/prior primary pins plus2 weighted SCM partitions; 8820 profiles/12730 crossings; AW4496 tests; Buu pF/pressure discrepancy held; R253 corrected CI pass.

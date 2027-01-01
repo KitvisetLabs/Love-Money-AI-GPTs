@@ -646,3 +646,5 @@ jobs:
       - run: python research/verify_lm_hist_rel_r331.py
 
       - run: python research/integration/scm/verify_r254_regime_information_jensen.py
+
+      - run: python research/integration/verify_cross_project_integration_r254.py
