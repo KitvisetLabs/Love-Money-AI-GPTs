@@ -1,0 +1,117 @@
+{
+  "packet": "LM-HIST-REL-R290",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "CORE historical fiscal data provenance, electronic ledger migration and reporting scope",
+  "input": "97756409e536987e0e8c20fdede6a08cf696adef",
+  "access_date": "2027-01-01",
+  "sources": [
+    {
+      "creator": "DLA",
+      "url": "https://kmlaas.dla.go.th/laws-regulations/%E0%B8%AB%E0%B8%99%E0%B8%B1%E0%B8%87%E0%B8%AA%E0%B8%B7%E0%B8%AD%E0%B8%97%E0%B8%B5%E0%B9%88-%E0%B8%A1%E0%B8%97-0808-4-%E0%B8%A74007-%E0%B8%A5%E0%B8%A7-17-%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B8%A2%E0%B8%B2/",
+      "locator": "Letter MT0808.4/W4007 2024-09-17; prior direct PDF clauses 2.2, 2.4, 3.3, 3.5, 3.10; current direct request blocked; index corroborates document identity",
+      "rights": "facts and original analysis only",
+      "source_bytes_verified": false
+    },
+    {
+      "creator": "DLA Local Service",
+      "url": "https://lsv.dla.go.th/",
+      "locator": "2025-03-27 closure notice lines 28–43; direct current text; W1394 of March26 and W734 of Feb17",
+      "rights": "facts and original analysis only",
+      "source_bytes_verified": false
+    },
+    {
+      "creator": "DLA New e-LAAS KM",
+      "url": "https://kmlaas.dla.go.th/press_release/",
+      "locator": "indexed official notices, 2026-02-18 depreciation correction, 2026-08-20 year-end reporting and W4785 dated 2026-08-19; direct page blocked on re-open",
+      "rights": "facts and original analysis only",
+      "source_bytes_verified": false
+    }
+  ],
+  "dates": {
+    "opening_balance": "2024-09-30",
+    "planned_start": "2025-02-01",
+    "planned_end": "2025-02-17",
+    "planned_reopen": "2025-02-18",
+    "separate_closure_start": "2025-03-27",
+    "close_cohort_start": "2025-10-01",
+    "close_cohort_end": "2025-12-19",
+    "correction_start": "2026-02-16",
+    "correction_end": "2026-02-18"
+  },
+  "derived_calendar": {
+    "planned_suspension_inclusive_days": 17,
+    "scheduled_reopen_to_separate_closure_days": 37,
+    "opening_balance_to_planned_start_days": 124,
+    "indexed_close_cohort_inclusive_days": 80,
+    "indexed_correction_inclusive_days": 3
+  },
+  "prior_fpo_proxy_gaps_million_thb": [
+    15251,
+    70817
+  ],
+  "scope": {
+    "manual_receipts_and_later_entry": "planned",
+    "opening_trial_balance_and_subunit_changes": "planned",
+    "separate_closure": "official notice, endpoint not identified",
+    "depreciation_correction": "indexed notice; affected asset items and closure cohort only",
+    "year_end_reporting": "indexed instruction, not completed audit"
+  },
+  "limits": {
+    "actual_reopen_date": null,
+    "actual_outage_duration": null,
+    "matched_agency_panel": null,
+    "actual_financial_gap_cause": null,
+    "actual_transaction_reconciliation": null,
+    "actual_audit_completion": null
+  },
+  "lane_status": [
+    {
+      "id": "LM-HIST",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "R291 compare data definitions and matched reporting entities; find actual audit evidence, hold causal gaps.",
+      "next": "R291 compare data definitions and matched reporting entities; find actual audit evidence, hold causal gaps."
+    },
+    {
+      "id": "LM-POL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "R291 compare data definitions and matched reporting entities; find actual audit evidence, hold causal gaps.",
+      "next": "R291 compare data definitions and matched reporting entities; find actual audit evidence, hold causal gaps."
+    },
+    {
+      "id": "LM-SOC",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next_action": "R291 compare data definitions and matched reporting entities; find actual audit evidence, hold causal gaps.",
+      "next": "R291 compare data definitions and matched reporting entities; find actual audit evidence, hold causal gaps."
+    },
+    {
+      "id": "LM-REL",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next_action": "R291 compare data definitions and matched reporting entities; find actual audit evidence, hold causal gaps.",
+      "next": "R291 compare data definitions and matched reporting entities; find actual audit evidence, hold causal gaps."
+    },
+    {
+      "id": "LM-MODEL",
+      "status": "ADVANCED_DOCUMENT_SCOPE_OR_METHOD",
+      "next_action": "R291 compare data definitions and matched reporting entities; find actual audit evidence, hold causal gaps.",
+      "next": "R291 compare data definitions and matched reporting entities; find actual audit evidence, hold causal gaps."
+    },
+    {
+      "id": "LM-AI",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next_action": "R291 compare data definitions and matched reporting entities; find actual audit evidence, hold causal gaps.",
+      "next": "R291 compare data definitions and matched reporting entities; find actual audit evidence, hold causal gaps."
+    },
+    {
+      "id": "LM-ATH",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next_action": "R291 compare data definitions and matched reporting entities; find actual audit evidence, hold causal gaps.",
+      "next": "R291 compare data definitions and matched reporting entities; find actual audit evidence, hold causal gaps."
+    },
+    {
+      "id": "LM-FUT",
+      "status": "OPEN_NOT_INCREMENTED_THIS_PACKET",
+      "next_action": "R291 compare data definitions and matched reporting entities; find actual audit evidence, hold causal gaps.",
+      "next": "R291 compare data definitions and matched reporting entities; find actual audit evidence, hold causal gaps."
+    }
+  ]
+}

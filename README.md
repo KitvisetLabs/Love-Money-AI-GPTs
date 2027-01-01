@@ -1,3 +1,5 @@
+- **LM CORE R290:** [New e-LAAS และ provenance การคลัง](research/LM-HIST-REL-R290.md) · [machine packet](research/datasets/LM-HIST-REL-R290.json).
+
 - **R212:** [16 สายวิจัยและ SCM พลังงานสนาม](research/integration/CROSS_PROJECT_INTEGRATION_R212.md) · [GitHub-first](research/integration/GITHUB_FIRST_RESEARCH_PUBLICATION_2027-01-01.md).
 
 - **SCM R212:** [พลังงานสนามและทิศการส่งผ่าน](research/integration/scm/2027-01-01-r212-energy-density-flux-meaning-boundary.md) · [machine packet](research/integration/scm/2027-01-01-r212-energy-density-flux-meaning-boundary.json)

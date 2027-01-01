@@ -1,3 +1,6 @@
+
+## R290 | 2027-01-01
+New e-LAAS migration provenance, 17-day planned window, distinct closure and indexed correction; no matched agency panel. Research-owner: Kanutsanan Pongpanna.
 undefined
 - [R107 Assignment versus loss accounting](LM-HIST-REL-R107.md): explicit and inferred grain amounts, unresolved encoded numeral.
 
