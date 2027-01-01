@@ -1,3 +1,5 @@
+- **R207:** [A11/B5 และ SCM ทฤษฎีก่อนเทคโนโลยี](research/integration/CROSS_PROJECT_INTEGRATION_R207.md) · [GitHub-first](research/integration/GITHUB_FIRST_RESEARCH_PUBLICATION_2027-01-01.md).
+
 - **SCM R207:** [ทฤษฎีจิต–รูป: การรับรู้สนามและขนลุก](research/integration/scm/2027-01-01-r207-hair-perception-piloerection-evidence.md) · [machine evidence](research/integration/scm/2027-01-01-r207-hair-perception-piloerection-evidence.json)
 
 - **LM CORE R284:** [ดุลสิ้นปี FY67 และเงินกู้](research/LM-HIST-REL-R284.md) · [machine packet](research/datasets/LM-HIST-REL-R284.json).
