@@ -118,3 +118,5 @@ undefined
 - R269 exact descriptive extreme width range/midpoint and stipulated SCM variance-share concentration; no actual money/sensing.
 
 - R269 all16,46 exact current/prior; SCM280 inverse exact target rows245 exact35 impossible34 regions; AW1593 indexed, model CI pending snapshot.
+
+- R270 exact descriptive middle width-share deviation and stipulated SCM effective variance count; no actual money/sensing.
