@@ -106,3 +106,5 @@ undefined
 - R266 exact descriptive width concentration and centered overlap signed row sums; no actual money/sensing.
 
 - R266 all16,46 exact current/prior; SCM all24 held resolve at8640,245 exact35 impossible; AW1575 indexed archive CI pending snapshot.
+
+- R267 exact descriptive width effective count and stipulated SCM full variance row rank; no actual money/sensing.

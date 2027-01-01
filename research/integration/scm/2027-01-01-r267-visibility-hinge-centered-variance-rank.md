@@ -1,0 +1,4 @@
+# SCM R267 — Exact centered variance row rank
+Research-owner: Kanutsanan Pongpanna · B-SPECIAL SCM. [R266 signed row sums](2027-01-01-r266-visibility-hinge-centered-row-sums.md), [Hernán et al.](https://doi.org/10.1097/01.ede.0000135174.63482.43), [Paṭṭhāna](https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json) textual only. Adding diagonal 1/4 to each signed row yields positive contributions whose exact ascending rank is 5,3,1,4,2, and sum equals stipulated count variance. Not a physical measurement or communication claim.
+
+[Packet](2027-01-01-r267-visibility-hinge-centered-variance-rank.json) · `python research/integration/scm/verify_r267_visibility_hinge_centered_variance_rank.py`.
