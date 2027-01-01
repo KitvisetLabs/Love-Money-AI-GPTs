@@ -10,3 +10,5 @@ undefined
 - R242 exact marginal HHI bounds one stationary coordinate; SCM expected timing18 cases/15 strict gaps. No actual cash or sensing.
 
 - R242 all16 independently sourced,46 current/prior exact pins; SCM1225 gross/net caps,90 possible rises0 robust drops,210 certificates synthetic.
+
+- R243 LM normalized HHI conditional; SCM10 regions/54 gap continuity; R242 serialized two missing strict flags restored without weakening validation. Original failure preserved.

@@ -574,3 +574,7 @@ jobs:
       - run: python research/integration/scm/verify_r242_expected_price_timing.py
 
       - run: python research/integration/verify_cross_project_integration_r242.py
+
+      - run: python research/verify_lm_hist_rel_r320.py
+
+      - run: python research/integration/scm/verify_r243_probability_regions.py
