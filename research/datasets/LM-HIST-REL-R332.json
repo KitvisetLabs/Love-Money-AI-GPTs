@@ -1,0 +1,96 @@
+{
+  "packet": "LM-HIST-REL-R332",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "Rank joint normalization shifts using conservative adjacent differences",
+  "sources": [
+    {
+      "creator": "Department of Local Administration, Thailand",
+      "title": "ข้อมูลรายได้ขององค์กรปกครองส่วนท้องถิ่น ประจำปีงบประมาณ พ.ศ. 2568",
+      "url": "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=114",
+      "locator": "PDF p114 printed109 municipality row24 and p116 printed111 SAO rows110–114; exact source bytes visually inspected R224; six district-label matches across Buriram listing.",
+      "sha256": "eaec11b535af8632c81b01e14be46379fdf2c8e7b15ef87c4b01f6d04125c408",
+      "bytes": 7335306,
+      "pages": 228,
+      "rights": "public factual numeric transcription and original analysis only; exact license version unknown; no PDF redistributed",
+      "paired_pages": [
+        "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=116"
+      ]
+    },
+    {
+      "creator": "DLA",
+      "url": "https://opendata.dla.go.th/en/dataset/localincome/resource/23cecb0f-5bad-44a6-be48-656c58cd915c",
+      "locator": "catalog Open Data Common displayed; resource range FY2563–68",
+      "rights": "citation only"
+    }
+  ],
+  "input_pins": [
+    {
+      "commit": "43f55124339dd4cc0ff49225084eeb20f0465a14",
+      "path": "research/datasets/LM-HIST-REL-R330.json"
+    },
+    {
+      "commit": "3764ab63d5f38122b40615260d2d353317bb1be7",
+      "path": "research/datasets/LM-HIST-REL-R331.json"
+    }
+  ],
+  "component_order": [
+    "own",
+    "allocated",
+    "subsidy",
+    "total"
+  ],
+  "bounds": [
+    [
+      "13664985067/158845024800",
+      "108446164623056171451973145749275075589989889759/1246259917191926718335440195926941280636281094400"
+    ],
+    [
+      "26509243418741279/802223620555545760",
+      "2947157571072931/89179628034211560"
+    ],
+    [
+      "65002423266826291/1939597657825632250",
+      "866667548156549/25857355019166750"
+    ],
+    [
+      "81028483819555927/2416502347337729290",
+      "16205209151445871/483260329899483138"
+    ]
+  ],
+  "ascending_rank": [
+    1,
+    2,
+    3,
+    0
+  ],
+  "adjacent_outer_gaps": [
+    {
+      "lower": 1,
+      "upper": 2,
+      "min": "8059200616181139550602572849921/17297259766091783456636408725881000",
+      "max": "980225993224160164214220390899/2074338096146606351434780669548000"
+    },
+    {
+      "lower": 2,
+      "upper": 3,
+      "min": "43905415266552070805173060352/3124217954988073375563168643455375",
+      "max": "4623300631650253798557424339648/234332650998269963371615050766000125"
+    },
+    {
+      "lower": 3,
+      "upper": 0,
+      "min": "223868241222184686496427747/4264638838207754475710656800",
+      "max": "55736283680360522926240013883749839376740847832301759029383679/1042072669649555377611864142232197800829282245173117826661638400"
+    }
+  ],
+  "scope": "Conditional common displayed rounding boxes; marginal outer bounds imply strict order pointwise, not simultaneous attainment of endpoints or actual amounts. Shift rank is distinct from normalized difference rank [1,3,2,0] from R325.",
+  "limits": {
+    "person_receipt": null,
+    "site_funding": null,
+    "actual_unrounded": null,
+    "causal_policy_effect": null,
+    "entitlement": null,
+    "total_district_economic_budget": null
+  },
+  "next": "Compare ranks by ratio of shift to conditional raw HHI difference; hold denominator intervals crossing zero."
+}

@@ -1,0 +1,353 @@
+{
+  "round": "R255",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "SPECIAL:SCM",
+  "basis": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/3764ab63d5f38122b40615260d2d353317bb1be7/research/integration/scm/2027-01-01-r254-regime-information-jensen.md",
+  "sources": [
+    {
+      "creator": "Hernán, Hernández-Díaz, Robins (2004)",
+      "url": "https://doi.org/10.1097/01.ede.0000135174.63482.43",
+      "locator": "selection bias common effects, indexed primary abstract",
+      "rights": "citation only"
+    },
+    {
+      "creator": "Claude E. Shannon",
+      "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+      "locator": "information theory",
+      "rights": "citation only"
+    },
+    {
+      "creator": "SuttaCentral Mahāsaṅgīti Tipiṭaka Buddhavasse 2500",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "locator": "27.1–29.1 doctrinal only",
+      "rights": "citation only"
+    }
+  ],
+  "owner_ethics": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md",
+  "scope": "Five equally weighted symmetric regime spreads with fixed mean 1/2, stipulated only. V(r)=minimum of affine losses, hence concave. Observed regime average loss nonincreasing as spread grows; unobserved loss fixed. Jensen gap nondecreasing. No actual visibility distribution, observer, deployment.",
+  "limits": {
+    "actual_retention": null,
+    "actual_unretained_agreement": null,
+    "actual_causal_relation": null,
+    "actual_field": null,
+    "actual_source": null,
+    "actual_device_effect": null,
+    "actual_interrealm_communication": null
+  },
+  "next": "Exact first positive spread threshold from envelope breakpoints and centered support; synthetic only.",
+  "visibility_spreads": [
+    {
+      "k": 1,
+      "mean": "1/2",
+      "unobserved": "106320809/28405964",
+      "symmetric_spreads": [
+        {
+          "spread": "0",
+          "regimes": [
+            "1/2",
+            "1/2"
+          ],
+          "observed": "106320809/28405964",
+          "gap": "0/1"
+        },
+        {
+          "spread": "1/8",
+          "regimes": [
+            "3/8",
+            "5/8"
+          ],
+          "observed": "106320809/28405964",
+          "gap": "0/1"
+        },
+        {
+          "spread": "1/4",
+          "regimes": [
+            "1/4",
+            "3/4"
+          ],
+          "observed": "106320809/28405964",
+          "gap": "0/1"
+        },
+        {
+          "spread": "3/8",
+          "regimes": [
+            "1/8",
+            "7/8"
+          ],
+          "observed": "842493035/227247712",
+          "gap": "8073437/227247712"
+        },
+        {
+          "spread": "1/2",
+          "regimes": [
+            "0/1",
+            "1/1"
+          ],
+          "observed": "302644787/85217892",
+          "gap": "4079410/21304473"
+        }
+      ]
+    },
+    {
+      "k": 2,
+      "mean": "1/2",
+      "unobserved": "1456108489469635385/275031909163058133",
+      "symmetric_spreads": [
+        {
+          "spread": "0",
+          "regimes": [
+            "1/2",
+            "1/2"
+          ],
+          "observed": "1456108489469635385/275031909163058133",
+          "gap": "0/1"
+        },
+        {
+          "spread": "1/8",
+          "regimes": [
+            "3/8",
+            "5/8"
+          ],
+          "observed": "512304378489964331/97070085586961694",
+          "gap": "27476502488418683/1650191454978348798"
+        },
+        {
+          "spread": "1/4",
+          "regimes": [
+            "1/4",
+            "3/4"
+          ],
+          "observed": "4303204594220247328/825095727489174399",
+          "gap": "65120874188658827/825095727489174399"
+        },
+        {
+          "spread": "3/8",
+          "regimes": [
+            "1/8",
+            "7/8"
+          ],
+          "observed": "2834547980850531895/550063818326116266",
+          "gap": "25889666029579625/183354606108705422"
+        },
+        {
+          "spread": "1/2",
+          "regimes": [
+            "0/1",
+            "1/1"
+          ],
+          "observed": "309744071110637/60843280546359",
+          "gap": "167886120077557798/825095727489174399"
+        }
+      ]
+    },
+    {
+      "k": 3,
+      "mean": "1/2",
+      "unobserved": "852198065831314015390021272119/122270786159482911593323904580",
+      "symmetric_spreads": [
+        {
+          "spread": "0",
+          "regimes": [
+            "1/2",
+            "1/2"
+          ],
+          "observed": "852198065831314015390021272119/122270786159482911593323904580",
+          "gap": "0/1"
+        },
+        {
+          "spread": "1/8",
+          "regimes": [
+            "3/8",
+            "5/8"
+          ],
+          "observed": "852198065831314015390021272119/122270786159482911593323904580",
+          "gap": "0/1"
+        },
+        {
+          "spread": "1/4",
+          "regimes": [
+            "1/4",
+            "3/4"
+          ],
+          "observed": "852198065831314015390021272119/122270786159482911593323904580",
+          "gap": "0/1"
+        },
+        {
+          "spread": "3/8",
+          "regimes": [
+            "1/8",
+            "7/8"
+          ],
+          "observed": "852198065831314015390021272119/122270786159482911593323904580",
+          "gap": "0/1"
+        },
+        {
+          "spread": "1/2",
+          "regimes": [
+            "0/1",
+            "1/1"
+          ],
+          "observed": "570129683355133121/83159551533532572",
+          "gap": "8078594345858730969435796/70922729790883359392879295"
+        }
+      ]
+    },
+    {
+      "k": 4,
+      "mean": "1/2",
+      "unobserved": "2251351/510867",
+      "symmetric_spreads": [
+        {
+          "spread": "0",
+          "regimes": [
+            "1/2",
+            "1/2"
+          ],
+          "observed": "2251351/510867",
+          "gap": "0/1"
+        },
+        {
+          "spread": "1/8",
+          "regimes": [
+            "3/8",
+            "5/8"
+          ],
+          "observed": "64191188005664380422799/14763791916002202563826",
+          "gap": "871690774690339581179/14763791916002202563826"
+        },
+        {
+          "spread": "1/4",
+          "regimes": [
+            "1/4",
+            "3/4"
+          ],
+          "observed": "31398684140243595777178/7381895958001101281913",
+          "gap": "66632661760809660283/434229174000064781289"
+        },
+        {
+          "spread": "3/8",
+          "regimes": [
+            "1/8",
+            "7/8"
+          ],
+          "observed": "20467849518436667561971/4921263972000734187942",
+          "gap": "1219776741681572439355/4921263972000734187942"
+        },
+        {
+          "spread": "1/2",
+          "regimes": [
+            "0/1",
+            "1/1"
+          ],
+          "observed": "61149681186817465/15044246764180047",
+          "gap": "36043981555714982/105309727349260329"
+        }
+      ]
+    },
+    {
+      "k": 5,
+      "mean": "1/2",
+      "unobserved": "619181/208089",
+      "symmetric_spreads": [
+        {
+          "spread": "0",
+          "regimes": [
+            "1/2",
+            "1/2"
+          ],
+          "observed": "619181/208089",
+          "gap": "0/1"
+        },
+        {
+          "spread": "1/8",
+          "regimes": [
+            "3/8",
+            "5/8"
+          ],
+          "observed": "619181/208089",
+          "gap": "0/1"
+        },
+        {
+          "spread": "1/4",
+          "regimes": [
+            "1/4",
+            "3/4"
+          ],
+          "observed": "619181/208089",
+          "gap": "0/1"
+        },
+        {
+          "spread": "3/8",
+          "regimes": [
+            "1/8",
+            "7/8"
+          ],
+          "observed": "16302648741875/5520364780896",
+          "gap": "123519798509/5520364780896"
+        },
+        {
+          "spread": "1/2",
+          "regimes": [
+            "0/1",
+            "1/1"
+          ],
+          "observed": "5776428091883/2070136792836",
+          "gap": "383385110761/2070136792836"
+        }
+      ]
+    },
+    {
+      "k": 6,
+      "mean": "1/2",
+      "unobserved": "0/1",
+      "symmetric_spreads": [
+        {
+          "spread": "0",
+          "regimes": [
+            "1/2",
+            "1/2"
+          ],
+          "observed": "0/1",
+          "gap": "0/1"
+        },
+        {
+          "spread": "1/8",
+          "regimes": [
+            "3/8",
+            "5/8"
+          ],
+          "observed": "0/1",
+          "gap": "0/1"
+        },
+        {
+          "spread": "1/4",
+          "regimes": [
+            "1/4",
+            "3/4"
+          ],
+          "observed": "0/1",
+          "gap": "0/1"
+        },
+        {
+          "spread": "3/8",
+          "regimes": [
+            "1/8",
+            "7/8"
+          ],
+          "observed": "0/1",
+          "gap": "0/1"
+        },
+        {
+          "spread": "1/2",
+          "regimes": [
+            "0/1",
+            "1/1"
+          ],
+          "observed": "0/1",
+          "gap": "0/1"
+        }
+      ]
+    }
+  ]
+}
