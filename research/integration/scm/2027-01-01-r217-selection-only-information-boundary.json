@@ -1,0 +1,75 @@
+{
+  "round": "R217",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "SPECIAL:SCM",
+  "basis": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/5458925e55f4ecbb3da828f3e1341a88dd78d168/research/integration/scm/2027-01-01-r216-noisy-context-information-boundary.md",
+  "sources": [
+    {
+      "creator": "Miguel A. Hernán, Sonia Hernández-Díaz, James M. Robins",
+      "url": "https://doi.org/10.1097/01.ede.0000135174.63482.43",
+      "locator": "A structural approach to selection bias, Epidemiology 15(5), 615–625 (2004), indexed primary abstract",
+      "rights": "citation only; independent toy arithmetic"
+    },
+    {
+      "creator": "Claude E. Shannon",
+      "url": "https://doi.org/10.1002/j.1538-7305.1948.tb01338.x",
+      "locator": "joint entropy",
+      "rights": "citation only"
+    },
+    {
+      "creator": "SuttaCentral Mahāsaṅgīti Tipiṭaka Buddhavasse 2500",
+      "url": "https://github.com/suttacentral/bilara-data/blob/995417f177901d74fd036aca3903cb9f1deff02b/root/pli/ms/abhidhamma/patthana/patthana1/patthana1.1_root-pli-ms.json",
+      "blob": "6da2874dbff8b33d882ed2c6ee535b9e0a254b99",
+      "locator": "27.1–29.1 doctrinal only",
+      "rights": "citation only"
+    }
+  ],
+  "toy": {
+    "scope": "sixteen stipulated abstract units; no person or device",
+    "rows": [
+      {
+        "T": 0,
+        "Y": 0,
+        "assigned": 4,
+        "retained": 3
+      },
+      {
+        "T": 0,
+        "Y": 1,
+        "assigned": 4,
+        "retained": 1
+      },
+      {
+        "T": 1,
+        "Y": 0,
+        "assigned": 4,
+        "retained": 1
+      },
+      {
+        "T": 1,
+        "Y": 1,
+        "assigned": 4,
+        "retained": 3
+      }
+    ],
+    "marginals_balanced": true,
+    "retention_by_target": [
+      "1/2",
+      "1/2"
+    ],
+    "all_agreement": "1/2",
+    "retained_agreement": "3/4",
+    "all_information_bits": 0,
+    "retained_information_bits": 0.18872187554086717
+  },
+  "limits": {
+    "actual_selection": null,
+    "actual_target": null,
+    "actual_outcome": null,
+    "actual_source": null,
+    "actual_field": null,
+    "actual_device_effect": null,
+    "actual_interrealm_communication": null
+  },
+  "next": "Contrast outcome-blind and outcome-dependent abstract selection at fixed marginal coverage; no physical tests."
+}

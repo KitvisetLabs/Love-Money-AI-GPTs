@@ -1,3 +1,5 @@
+- **SCM R217:** [อคติจากการคัดเลือก](research/integration/scm/2027-01-01-r217-selection-only-information-boundary.md) · [machine packet](research/integration/scm/2027-01-01-r217-selection-only-information-boundary.json)
+
 - **LM CORE R294:** [ความเห็นซ้ำและข้อเสนอแนะ](research/LM-HIST-REL-R294.md) · [machine packet](research/datasets/LM-HIST-REL-R294.json).
 
 - **R216:** [16 สายวิจัยและความไม่แน่นอนของบริบท SCM](research/integration/CROSS_PROJECT_INTEGRATION_R216.md) · [GitHub-first](research/integration/GITHUB_FIRST_RESEARCH_PUBLICATION_2027-01-01.md).

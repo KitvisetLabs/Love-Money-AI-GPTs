@@ -1,4 +1,7 @@
 
+## SCM R217 | 2027-01-01
+Balanced marginal coverage yet stipulated selection creates 0.18872 bits; no actual observation. Research-owner: Kanutsanan Pongpanna.
+
 ## R294 | 2027-01-01
 SAO modified opinion and recommendation denominator, recurrence event-year lower scopes held. Research-owner: Kanutsanan Pongpanna.
 
