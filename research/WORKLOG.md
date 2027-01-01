@@ -66,3 +66,5 @@ undefined
 - R256 exact conditional shift/raw ratios; SCM exact symmetric visibility hinge, no actual cash or sensing.
 
 - R256 all16,46 exact current/prior pins plus2 band partitions; SCM8820 closed-form comparisons,2019 positive minimax excess; AW1515 indexed model CI pending snapshot.
+
+- R257 exact ratio-factor gaps; SCM threshold ordering six regimes, no actual cash or sensing.
