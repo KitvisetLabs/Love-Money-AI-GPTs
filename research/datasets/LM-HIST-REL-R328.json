@@ -1,0 +1,80 @@
+{
+  "packet": "LM-HIST-REL-R328",
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "Exact raw versus normalized conditional interval width reductions",
+  "sources": [
+    {
+      "creator": "Department of Local Administration, Thailand",
+      "title": "ข้อมูลรายได้ขององค์กรปกครองส่วนท้องถิ่น ประจำปีงบประมาณ พ.ศ. 2568",
+      "url": "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=114",
+      "locator": "PDF p114 printed109 municipality row24 and p116 printed111 SAO rows110–114; exact source bytes visually inspected R224; six district-label matches across Buriram listing.",
+      "sha256": "eaec11b535af8632c81b01e14be46379fdf2c8e7b15ef87c4b01f6d04125c408",
+      "bytes": 7335306,
+      "pages": 228,
+      "rights": "public factual numeric transcription and original analysis only; exact license version unknown; no PDF redistributed",
+      "paired_pages": [
+        "https://opendata.dla.go.th/dataset/e865f164-6484-47e2-a3b4-62d17eb6f8e3/resource/23cecb0f-5bad-44a6-be48-656c58cd915c/download/untitled.pdf#page=116"
+      ]
+    },
+    {
+      "creator": "DLA",
+      "url": "https://opendata.dla.go.th/en/dataset/localincome/resource/23cecb0f-5bad-44a6-be48-656c58cd915c",
+      "locator": "catalog Open Data Common displayed; resource range FY2563–68",
+      "rights": "citation only"
+    }
+  ],
+  "input_pins": [
+    {
+      "commit": "9ea48977ad04cc6844ad1b4def5b02a046f01ab0",
+      "path": "research/datasets/LM-HIST-REL-R327.json"
+    }
+  ],
+  "widths": [
+    {
+      "component": 0,
+      "raw_outer_width": "123397583577283/11177930278896570",
+      "raw_exact_width": "1958630595167850336/390450978412553337601",
+      "raw_fraction_remaining": "1846146440087360691203520/4062799471057259943085483",
+      "normalized_fraction_remaining": "8720005123610534223752832/19803270278460030483162647",
+      "raw_reduction": "2216653030969899251881963/4062799471057259943085483",
+      "normalized_reduction": "11083265154849496259409815/19803270278460030483162647"
+    },
+    {
+      "component": 1,
+      "raw_outer_width": "1383369345698496539326/37195454241142940639908449",
+      "raw_exact_width": "3009746348112483738771730405/357710020407010228709152835504928",
+      "raw_fraction_remaining": "521007104661739535085765626340962845/2302995749898222176544234529113428928",
+      "normalized_fraction_remaining": "574785287667838836306487793200732957/2356773932904321477764956695973199040",
+      "raw_reduction": "1781988645236482641458468902772466083/2302995749898222176544234529113428928",
+      "normalized_reduction": "1781988645236482641458468902772466083/2356773932904321477764956695973199040"
+    },
+    {
+      "component": 2,
+      "raw_outer_width": "13337364801947305438/355180170483765003461415",
+      "raw_exact_width": "5237877197388452614/355180170483765003461415",
+      "raw_fraction_remaining": "2618938598694226307/6668682400973652719",
+      "normalized_fraction_remaining": "20697452708429708059/51070531225525406149",
+      "raw_reduction": "4049743802279426412/6668682400973652719",
+      "normalized_reduction": "30373078517095698090/51070531225525406149"
+    },
+    {
+      "component": 3,
+      "raw_outer_width": "1611134543453972045756851028227/94591777245997374465138042589269792",
+      "raw_exact_width": "16301941843488654684936383705983/2364794414836687073441783091558048800",
+      "raw_fraction_remaining": "87697104019910859084324609989959680803884050496383/216679451486794818214056480861877157747512301119675",
+      "normalized_fraction_remaining": "210518532987524877338091964433723056064/513963667996017650938886679798960567113",
+      "raw_reduction": "128982347466883959129731870871917476943628250623292/216679451486794818214056480861877157747512301119675",
+      "normalized_reduction": "303445135008492773600794715365237511049/513963667996017650938886679798960567113"
+    }
+  ],
+  "scope": "Raw and normalized have different target statistics. Compare each shrinkage to its own earlier outer width, not cross-statistic quality.",
+  "limits": {
+    "person_receipt": null,
+    "site_funding": null,
+    "actual_unrounded": null,
+    "causal_policy_effect": null,
+    "entitlement": null,
+    "total_district_economic_budget": null
+  },
+  "next": "Compare exact raw versus normalized sign/rank gaps in common reporting context."
+}

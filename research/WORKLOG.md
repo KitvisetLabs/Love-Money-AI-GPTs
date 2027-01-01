@@ -42,3 +42,5 @@ undefined
 - R250 exact conditional raw HHI extrema and full visibility envelope, no actual cash or sensing.
 
 - R250 all16,46 exact current/prior pins; SCM2940 multiplicative widths,8820 comparisons; AW4424 tests. No actual sensing/cash.
+
+- R251 raw versus normalized width reductions and exact uniform visibility area, no actual money/sensing.
