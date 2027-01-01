@@ -174,3 +174,5 @@ undefined
 - R282 11+5,46 exact current and prior source pins,32 independent robustness certificates, AW5000 tests each; Pangola native leaf starch quantity held, historical FRUS supplementary evidence.
 
 - R283 five primary FRUS diplomatic papers, collateral request vs approval scope; SCM exact odds inversion, no actual sensing.
+
+- R283 all16,46 current/historical pins exact; 32 maximin cases,61140 case combinations, 4 same-target improvements; AW5018 actual checks each; FRUS collateral interpretation no implementation.
