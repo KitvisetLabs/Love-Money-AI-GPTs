@@ -1185,3 +1185,5 @@ Independent 26/26, owner-designated site crosswalk; KC site verification green, 
 - [R284 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R284.md) · [A11](research/integration/core_research_round_r284.json) · [B5](research/integration/special_research_round_r284.json).
 
 - R285: [Historical payment and customs clauses](research/LM-HIST-REL-R362.md) · [SCM complement deficit odds](research/integration/scm/2027-01-02-r285-visibility-hinge-complement-deficit-odds.md).
+
+- [R285 cross-project integration](research/integration/CROSS_PROJECT_INTEGRATION_R285.md) · [A11](research/integration/core_research_round_r285.json) · [B5](research/integration/special_research_round_r285.json).
