@@ -1,0 +1,4210 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "schema_version": 2,
+  "round": "R218",
+  "date": "2027-01-01",
+  "scope": "Independent A11/B5; LMH additive; theory-first SCM opposite selection direction and exact aggregate mass-strip polygons.",
+  "prior": {
+    "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+    "sha": "07562c00769c36f9bc75b476dd945b65853377f5",
+    "path": "research/integration/cross_project_integration_r217.json",
+    "blob": "b83839e62b8f2cd1d8fd568b422e7b5c7136a45f",
+    "historical_pins_reread": 46,
+    "mismatch": 0
+  },
+  "pins": [
+    {
+      "lane": "LM",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "d3cabb0b96578c5ee4a15fb7ae4b63d326902942",
+      "path": "research/datasets/LM-HIST-REL-R295.json",
+      "blob": "18fc68ff31dd71188b27163844f9de8d59e3d793",
+      "ci": [
+        {
+          "id": 53116502091,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53116502015,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Love Money research register"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "LM",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "d3cabb0b96578c5ee4a15fb7ae4b63d326902942",
+      "path": "research/LM-HIST-REL-R295.md",
+      "blob": "c03d3d96ec7e3a93b7d0dd5632dd814553f23cb5",
+      "ci": [
+        {
+          "id": 53116502091,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53116502015,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Love Money research register"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "Policy",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "05f1e7542386bc2f7ced0011eb837b0d730a1d28",
+      "path": "research/integration/GITHUB_FIRST_RESEARCH_PUBLICATION_2027-01-01.md",
+      "blob": "2ad8707a0b72a89c874f67e221a03200bb3ae9ad",
+      "ci": [
+        {
+          "id": 53102928413,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53102928408,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Love Money research register"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "SCM",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+      "path": "research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md",
+      "blob": "7679c183f1d0e0b64f5328287359b9cc7fa08f36",
+      "ci": [
+        {
+          "id": 53073233206,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53073233147,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Love Money research register"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AISU",
+      "repo": "KitvisetLabs/AI-Social-Universe",
+      "sha": "b94c28a3c9ca5fed296f85d51ddb6c1367a33546",
+      "path": "research/architecture/aisu_review_utf8_sibling_key_scope_fixture.json",
+      "blob": "9fe2b763f4b5c1fc73b70456ce6f2957a8e71bdb",
+      "ci": [
+        {
+          "id": 53116499896,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        }
+      ],
+      "review": "review unmerged",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "KC",
+      "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+      "sha": "6b8f3c4edae621f04d7fa8cd30017511be4612f2",
+      "path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_br3001_role_quantity_history_fixture.json",
+      "blob": "f3357584f16885d87cb0cf0fbd765216a9cbdd2b",
+      "ci": [
+        {
+          "id": 53116511417,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        }
+      ],
+      "review": "review unmerged",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "QGR",
+      "repo": "KitvisetLabs/Quantum-Gravity-Research",
+      "sha": "08979384dee9d15d189ac1281e1c08211515d78f",
+      "path": "research_tracks/QGR-008_PHASE304_VITAKKATTIKA_PANHA_SUMMARY_BOUNDARY_2026-12-31.md",
+      "blob": "8ed6455c772689fe0a60718bed90278f380ba222",
+      "ci": [
+        {
+          "id": 53116518821,
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "review unmerged",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "QGR",
+      "repo": "KitvisetLabs/Quantum-Gravity-Research",
+      "sha": "08979384dee9d15d189ac1281e1c08211515d78f",
+      "path": "research_tracks/QGR-009_PHASE297_PARITY_FINITE_MAXIMIZER_MULTIPLICITY_2026-12-31.md",
+      "blob": "a587e28d3972b47df290ff12d9e80e68f16c1c09",
+      "ci": [
+        {
+          "id": 53116518821,
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "review unmerged",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "SCM",
+      "repo": "KitvisetLabs/Quantum-Gravity-Research",
+      "sha": "08979384dee9d15d189ac1281e1c08211515d78f",
+      "path": "research_tracks/QGR-008_G_PHASE128_SCM2_TOY_FAILURE_TRACE_2026-12-31.md",
+      "blob": "b1e90169f0033b094827b0e8bc43338044ff5f54",
+      "ci": [
+        {
+          "id": 53116518821,
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "review": "review unmerged",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "CP",
+      "repo": "KitvisetLabs/Contactless-Propulsion-Research",
+      "sha": "6e9f1c5cba55e1e7826f6fa98ff9364a4a5fbd78",
+      "path": "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_FOUR_PIECE_PEAK_WIDTH_2026-12-31.md",
+      "blob": "4dc14a43852c3b84117a027fe1c4ed135ce948ec",
+      "ci": [
+        {
+          "id": 53116511237,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        }
+      ],
+      "review": "review unmerged",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "PG",
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "cb3b1997c06bf6cefe09fd73dac31ddbbc9c96d7",
+      "path": "research/operations/PG_CORE_R218_MISSING_BALE_MASS_2027-01-01.md",
+      "blob": "f361280c5008294a7e1ac0d44ea6f2c55b595e7f",
+      "ci": [
+        {
+          "id": 53116493885,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AIR",
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "cb3b1997c06bf6cefe09fd73dac31ddbbc9c96d7",
+      "path": "research/operations/PG_R218_AIR_N_MASS_ISOTOPE_DISTINCTION_2027-01-01.md",
+      "blob": "22e96c95da68c2fac9911f32e086894ac33a9fb0",
+      "ci": [
+        {
+          "id": 53116493885,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "FUEL",
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "cb3b1997c06bf6cefe09fd73dac31ddbbc9c96d7",
+      "path": "research/operations/PG_R218_FUEL_CULTIVATION_BOUNDARY_2027-01-01.md",
+      "blob": "c4a363a95bc522a934321d1e692296938279ec56",
+      "ci": [
+        {
+          "id": 53116493885,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "FOOD",
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "cb3b1997c06bf6cefe09fd73dac31ddbbc9c96d7",
+      "path": "research/operations/PG_R218_FOOD_SOLUBILITY_ANALYTE_SCOPE_2027-01-01.md",
+      "blob": "6232eb85cb524a3182ffddef703ccfefcda62bf9",
+      "ci": [
+        {
+          "id": 53116493885,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "PG",
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "cb3b1997c06bf6cefe09fd73dac31ddbbc9c96d7",
+      "path": "datasets/pg-core-r218-bale-mass-hold.json",
+      "blob": "b69fe631267238732c85fe30a3c1e2309132c911",
+      "ci": [
+        {
+          "id": 53116493885,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "B",
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "cb3b1997c06bf6cefe09fd73dac31ddbbc9c96d7",
+      "path": "datasets/pg-r218-mandatory-lane-evidence.json",
+      "blob": "1a4c14e294b44f51407c6c9cc0ecccbd78bb601a",
+      "ci": [
+        {
+          "id": 53116493885,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AW",
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "dffb0369b6dfe584ea25e8c80b363ef51ff5eba9",
+      "path": "docs/aw_m01io_gao_angle_fog_rate_unit_discrepancy.json",
+      "blob": "6a9bff3e3731bd84e37336ac79e9ab5dcccba8d4",
+      "ci": [
+        {
+          "id": 53116633208,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53116633193,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "AW-M02 comparison model"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AW",
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "dffb0369b6dfe584ea25e8c80b363ef51ff5eba9",
+      "path": "docs/aw_m02iq_beldar_tec_area_and_power_boundary.json",
+      "blob": "9ec50923258be2df906953ccc5f960943ff37893",
+      "ci": [
+        {
+          "id": 53116633208,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53116633193,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "AW-M02 comparison model"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AW",
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "dffb0369b6dfe584ea25e8c80b363ef51ff5eba9",
+      "path": "docs/aw_m03iu_lin_multistage_rh_energy_tradeoff.json",
+      "blob": "3e7a5ea7b8e4bb4aa864892b082e17aa1dfd7d55",
+      "ci": [
+        {
+          "id": 53116633208,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53116633193,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "AW-M02 comparison model"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AW",
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "dffb0369b6dfe584ea25e8c80b363ef51ff5eba9",
+      "path": "docs/aw_m04ib_aleksic_ion_balance_screen_not_potability.json",
+      "blob": "2fa3f112b619cb90c7eafc2571e734f68511710a",
+      "ci": [
+        {
+          "id": 53116633208,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53116633193,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "AW-M02 comparison model"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AWG",
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "dffb0369b6dfe584ea25e8c80b363ef51ff5eba9",
+      "path": "docs/aw_g03kk_khunthasuvon_rice_irrigation_nutrient_interaction.json",
+      "blob": "7aaf99ffd7adb9379edffcef14c8bd9d2e25bfc7",
+      "ci": [
+        {
+          "id": 53116633208,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53116633193,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "AW-M02 comparison model"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AWG",
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "dffb0369b6dfe584ea25e8c80b363ef51ff5eba9",
+      "path": "docs/aw_g03kl_teitzel_pangola_seasonal_rain_site_scope.json",
+      "blob": "4589a7f81dc8a5510d71d2ee2aba712d73810937",
+      "ci": [
+        {
+          "id": 53116633208,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53116633193,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "AW-M02 comparison model"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "LKL",
+      "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+      "sha": "7f519a507d2e2fca21791713da3036c37d58b0f4",
+      "path": "RESEARCH_METHOD/LKL_WP05_R302_T23_SANIDASSANASAPPATIGHATTIKA_PRESENCE_CST.md",
+      "blob": "8534ba7867ed61784994d6c482d9fb27147a4087",
+      "ci": [
+        {
+          "id": 53116727567,
+          "status": "in_progress",
+          "conclusion": null,
+          "name": "Research textual verification"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "LKL",
+      "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+      "sha": "7f519a507d2e2fca21791713da3036c37d58b0f4",
+      "path": "RESEARCH_METHOD/LKL_WP05_R302_T23_SANIDASSANASAPPATIGHATTIKA_PRESENCE_CST.json",
+      "blob": "9b487f86d06340e7c25c0bb577347a98275ecb8e",
+      "ci": [
+        {
+          "id": 53116727567,
+          "status": "in_progress",
+          "conclusion": null,
+          "name": "Research textual verification"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "LMH",
+      "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+      "sha": "ece0ef55126b816d71a798254ddc5735c8bbb6f6",
+      "path": "research/financial-concepts/CORE_R382_WALLET_GTE_OBSERVATION_FILE_STAT_DECLARATION_2027-01-01.md",
+      "blob": "f59a20187893827146220249ff5055820e419112",
+      "ci": [
+        {
+          "id": 53116583766,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "CI"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "PEACE",
+      "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+      "sha": "ece0ef55126b816d71a798254ddc5735c8bbb6f6",
+      "path": "research/peace-finance/R68_INDEPENDENT_RECEIPT_EVIDENCE_DECLARATION_2027-01-01.md",
+      "blob": "80b66eefd16877e411887e915ee718cc3764f9ec",
+      "ci": [
+        {
+          "id": 53116583766,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "CI"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "ACCESS",
+      "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+      "sha": "ece0ef55126b816d71a798254ddc5735c8bbb6f6",
+      "path": "research/peace-finance/access/R62_INDEPENDENT_RECEIPT_EVIDENCE_DECLARATION_2027-01-01.md",
+      "blob": "f90c465d53861289e0a5260971525b1f63219afc",
+      "ci": [
+        {
+          "id": 53116583766,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "CI"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "ARCH",
+      "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+      "sha": "ece0ef55126b816d71a798254ddc5735c8bbb6f6",
+      "path": "research/peace-finance/ARCH_R14_MOLDOVA_MATCHED_COHORT_DENOMINATORS_2027-01-01.md",
+      "blob": "ffe85c50640eb97192a39be96276bedd6b5b3a31",
+      "ci": [
+        {
+          "id": 53116583766,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "CI"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "UQ",
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "abc41583e8a0b48e0204c5604a4ef594512ab27b",
+      "path": "benchmarks/results/qgr-exp05-w68-r218-next-lineage-scope.json",
+      "blob": "39596a9c825ea286a1e51715bdf79071de813063",
+      "ci": [
+        {
+          "id": 53116652052,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Autonomous Cold-Start Handoff Audit"
+        },
+        {
+          "id": 53116651984,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53116652012,
+          "status": "queued",
+          "conclusion": null,
+          "name": "UQPU Prototype and Project Invariants"
+        },
+        {
+          "id": 53116522702,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "source scoped"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "SCM",
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "abc41583e8a0b48e0204c5604a4ef594512ab27b",
+      "path": "benchmarks/results/scm-gate002-r218-next-lineage-scope.json",
+      "blob": "6f3b69bbb0168342f1e6b8103f07b714e14758e5",
+      "ci": [
+        {
+          "id": 53116652052,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Autonomous Cold-Start Handoff Audit"
+        },
+        {
+          "id": 53116651984,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53116652012,
+          "status": "queued",
+          "conclusion": null,
+          "name": "UQPU Prototype and Project Invariants"
+        },
+        {
+          "id": 53116522702,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "source scoped"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "SCM",
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "abc41583e8a0b48e0204c5604a4ef594512ab27b",
+      "path": "docs/SCM_GATE002_R218_NEXT_LINEAGE_SCOPE.md",
+      "blob": "d63cb77820ff1c6bf8936bf84b81997e492eb06d",
+      "ci": [
+        {
+          "id": 53116652052,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Autonomous Cold-Start Handoff Audit"
+        },
+        {
+          "id": 53116651984,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53116652012,
+          "status": "queued",
+          "conclusion": null,
+          "name": "UQPU Prototype and Project Invariants"
+        },
+        {
+          "id": 53116522702,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "source scoped"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "UQ",
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "abc41583e8a0b48e0204c5604a4ef594512ab27b",
+      "path": "benchmarks/results/r218-host-evidence-provenance.json",
+      "blob": "d5532cb47bc8d37e0edd2185c90ee33319c3ec35",
+      "ci": [
+        {
+          "id": 53116652052,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Autonomous Cold-Start Handoff Audit"
+        },
+        {
+          "id": 53116651984,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53116652012,
+          "status": "queued",
+          "conclusion": null,
+          "name": "UQPU Prototype and Project Invariants"
+        },
+        {
+          "id": 53116522702,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "source scoped"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "KIT",
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "859fb48181e2f6f30cd7567f870a40daef46ac09",
+      "path": "research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r218-next-lineage-scope-v1/validation-result.json",
+      "blob": "45c0255027056e920457cc3eb24a2ed7785480c4",
+      "ci": [
+        {
+          "id": 53116728868,
+          "status": "in_progress",
+          "conclusion": null,
+          "name": "Mobile host prototype contracts"
+        },
+        {
+          "id": 53116728880,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53116510388,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "source scoped"
+        },
+        {
+          "id": 53116510394,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "source registry"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "KIT",
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "859fb48181e2f6f30cd7567f870a40daef46ac09",
+      "path": "docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r218-next-lineage-scope-v1/validation-result.json",
+      "blob": "6128ba7a14a21cd746fcc327e3d13a3a23c75eb0",
+      "ci": [
+        {
+          "id": 53116728868,
+          "status": "in_progress",
+          "conclusion": null,
+          "name": "Mobile host prototype contracts"
+        },
+        {
+          "id": 53116728880,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53116510388,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "source scoped"
+        },
+        {
+          "id": 53116510394,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "source registry"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "KIT",
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "859fb48181e2f6f30cd7567f870a40daef46ac09",
+      "path": "docs/model-registry/r218-publisher-watch.json",
+      "blob": "67930637a6a8c6ad2f9c6bb378864ea0b456db4e",
+      "ci": [
+        {
+          "id": 53116728868,
+          "status": "in_progress",
+          "conclusion": null,
+          "name": "Mobile host prototype contracts"
+        },
+        {
+          "id": 53116728880,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53116510388,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "source scoped"
+        },
+        {
+          "id": 53116510394,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "source registry"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "KIT",
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "859fb48181e2f6f30cd7567f870a40daef46ac09",
+      "path": "docs/r218-host-evidence-provenance.json",
+      "blob": "903d2f74f133d1325a8467357a883ddc2673c39f",
+      "ci": [
+        {
+          "id": 53116728868,
+          "status": "in_progress",
+          "conclusion": null,
+          "name": "Mobile host prototype contracts"
+        },
+        {
+          "id": 53116728880,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53116510388,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "source scoped"
+        },
+        {
+          "id": 53116510394,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "source registry"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "AW",
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "11d564f39b4cf84c944bf6ef2b45542141f1790c",
+      "path": "docs/AW_RESEARCH_NAVIGATION_2026-12-29.json",
+      "blob": "fe4596d2aff7075171e71b102e85d1ecb1249bd0",
+      "ci": [
+        {
+          "id": 53116698189,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53116698102,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "AW-M02 comparison model"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "Registry",
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "19369d71fbd624ea3b01978020511d1815347bdf",
+      "path": "docs/model-registry/open-model-registry-2026-12-30.json",
+      "blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
+      "ci": [
+        {
+          "id": 53104354922,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53104354906,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "R206 scoped host evidence"
+        },
+        {
+          "id": 53104354909,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "QGR EXP05 pinned SDK block control"
+        },
+        {
+          "id": 53104354901,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Autonomous Cold-Start Handoff Audit"
+        },
+        {
+          "id": 53104354964,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "QGR EXP05 shared host CPU scalar diagnostic"
+        },
+        {
+          "id": 53104354887,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "UQPU Prototype and Project Invariants"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "Registry",
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "073250413f8026128fa31f4fcfa07dfb6a44b80e",
+      "path": "docs/model-registry/open-model-registry-2026-12-30.json",
+      "blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
+      "ci": [
+        {
+          "id": 53104343292,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "R206 scoped Kit host evidence"
+        },
+        {
+          "id": 53104343260,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53104343232,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Mobile host prototype contracts"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "Dataset",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "344ab59fa5d9d2530c0d1e13cbf4aabc2f9dccbc",
+      "path": "datasets/chatgpt-context-summary/research_directions_v25_manifest.json",
+      "blob": "9c67718ea4dbf093e88965911b0f07952b934afb",
+      "ci": [
+        {
+          "id": 52934772953,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 52934772660,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Love Money research register"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "Dataset",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "f43c3d9c56e88b92899828c60b4b162912a9d486",
+      "path": "datasets/chatgpt-context-summary/coverage-audit-r204.json",
+      "blob": "aa58a8b6fb8264c2889c9a5ad6e4438cc980d3bd",
+      "ci": [
+        {
+          "id": 53039068778,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Love Money research register"
+        },
+        {
+          "id": 53039068796,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "SCM",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+      "path": "research/integration/SCM_EVERY_CYCLE_2026-12-31.md",
+      "blob": "611fe49bcc23b0327723d969721294dd8a0dc810",
+      "ci": [
+        {
+          "id": 53073233206,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53073233147,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Love Money research register"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "KIT",
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "859fb48181e2f6f30cd7567f870a40daef46ac09",
+      "path": "docs/model-registry/structural-validation-result-364-r218.json",
+      "blob": "f1d29c6b1b2bf656f2c7fcd39d74f0e6b90ffaf0",
+      "ci": [
+        {
+          "id": 53116728868,
+          "status": "in_progress",
+          "conclusion": null,
+          "name": "Mobile host prototype contracts"
+        },
+        {
+          "id": 53116728880,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53116510388,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "source scoped"
+        },
+        {
+          "id": 53116510394,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "source registry"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "KIT",
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "859fb48181e2f6f30cd7567f870a40daef46ac09",
+      "path": "docs/model-registry/r218-structural-validation-provenance.json",
+      "blob": "a2b883a66066471fa8e5da5518b0eaa1daf10e40",
+      "ci": [
+        {
+          "id": 53116728868,
+          "status": "in_progress",
+          "conclusion": null,
+          "name": "Mobile host prototype contracts"
+        },
+        {
+          "id": 53116728880,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        },
+        {
+          "id": 53116510388,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "source scoped"
+        },
+        {
+          "id": 53116510394,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "source registry"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "SCM",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "096939bf7281b1818d51dd144c6b00cebea183b9",
+      "path": "research/integration/scm/2027-01-01-r218-selection-direction-boundary.md",
+      "blob": "28a09f7eec5eb29c601bfb931e1ab2c72f8d3230",
+      "ci": [
+        {
+          "id": 53116559527,
+          "status": "in_progress",
+          "conclusion": null,
+          "name": "Love Money research register"
+        },
+        {
+          "id": 53116559481,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    },
+    {
+      "lane": "SCM",
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "096939bf7281b1818d51dd144c6b00cebea183b9",
+      "path": "research/integration/scm/2027-01-01-r218-selection-direction-boundary.json",
+      "blob": "1886f9d5890a984c81b7489e37ce4b292a4e8bbf",
+      "ci": [
+        {
+          "id": 53116559527,
+          "status": "in_progress",
+          "conclusion": null,
+          "name": "Love Money research register"
+        },
+        {
+          "id": 53116559481,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Open-source records check"
+        }
+      ],
+      "review": "main or immutable source",
+      "owner_trailer_verified": true
+    }
+  ],
+  "core_queue": {
+    "round": "R218",
+    "queue": "A-CORE-11",
+    "owner": "Kanutsanan Pongpanna",
+    "all_primary": true,
+    "tracks": [
+      {
+        "id": "CORE:UQPU-GPU-Replacement-Research",
+        "task_id": "R218:CORE:UQPU-GPU-Replacement-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+            "sha": "abc41583e8a0b48e0204c5604a4ef594512ab27b",
+            "path": "benchmarks/results/qgr-exp05-w68-r218-next-lineage-scope.json",
+            "blob": "39596a9c825ea286a1e51715bdf79071de813063"
+          },
+          {
+            "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+            "sha": "abc41583e8a0b48e0204c5604a4ef594512ab27b",
+            "path": "benchmarks/results/r218-host-evidence-provenance.json",
+            "blob": "d5532cb47bc8d37e0edd2185c90ee33319c3ec35"
+          }
+        ],
+        "delta": "W68 525 accepted/840 stipulated/113 adverse; scoped CPU only.",
+        "next": "W69 next.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Kitviset-AI-App",
+        "task_id": "R218:CORE:Kitviset-AI-App",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "859fb48181e2f6f30cd7567f870a40daef46ac09",
+            "path": "research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r218-next-lineage-scope-v1/validation-result.json",
+            "blob": "45c0255027056e920457cc3eb24a2ed7785480c4"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "859fb48181e2f6f30cd7567f870a40daef46ac09",
+            "path": "docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r218-next-lineage-scope-v1/validation-result.json",
+            "blob": "6128ba7a14a21cd746fcc327e3d13a3a23c75eb0"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "859fb48181e2f6f30cd7567f870a40daef46ac09",
+            "path": "docs/model-registry/r218-publisher-watch.json",
+            "blob": "67930637a6a8c6ad2f9c6bb378864ea0b456db4e"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "859fb48181e2f6f30cd7567f870a40daef46ac09",
+            "path": "docs/r218-host-evidence-provenance.json",
+            "blob": "903d2f74f133d1325a8467357a883ddc2673c39f"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "859fb48181e2f6f30cd7567f870a40daef46ac09",
+            "path": "docs/model-registry/structural-validation-result-364-r218.json",
+            "blob": "f1d29c6b1b2bf656f2c7fcd39d74f0e6b90ffaf0"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "859fb48181e2f6f30cd7567f870a40daef46ac09",
+            "path": "docs/model-registry/r218-structural-validation-provenance.json",
+            "blob": "a2b883a66066471fa8e5da5518b0eaa1daf10e40"
+          }
+        ],
+        "delta": "66 quant/mobile separate controls each/one accepted; five catalogs four exact Alibaba hold; registry364/16/2 no weights/devices.",
+        "next": "67 separate controls and publisher watch.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Pangola-Grass",
+        "task_id": "R218:CORE:Pangola-Grass",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "cb3b1997c06bf6cefe09fd73dac31ddbbc9c96d7",
+            "path": "research/operations/PG_CORE_R218_MISSING_BALE_MASS_2027-01-01.md",
+            "blob": "f361280c5008294a7e1ac0d44ea6f2c55b595e7f"
+          },
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "cb3b1997c06bf6cefe09fd73dac31ddbbc9c96d7",
+            "path": "datasets/pg-core-r218-bale-mass-hold.json",
+            "blob": "b69fe631267238732c85fe30a3c1e2309132c911"
+          }
+        ],
+        "delta": "DLD Wang Yen 3500kg no bale number and Si Sawat 175 bales no mass distinct event; deceptive join20kg/bale rejected, no paid lot.",
+        "next": "Actual weighed paid lot and exact scope.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Quantum-Gravity-Research",
+        "task_id": "R218:CORE:Quantum-Gravity-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Quantum-Gravity-Research",
+            "sha": "08979384dee9d15d189ac1281e1c08211515d78f",
+            "path": "research_tracks/QGR-008_PHASE304_VITAKKATTIKA_PANHA_SUMMARY_BOUNDARY_2026-12-31.md",
+            "blob": "8ed6455c772689fe0a60718bed90278f380ba222"
+          },
+          {
+            "repo": "KitvisetLabs/Quantum-Gravity-Research",
+            "sha": "08979384dee9d15d189ac1281e1c08211515d78f",
+            "path": "research_tracks/QGR-009_PHASE297_PARITY_FINITE_MAXIMIZER_MULTIPLICITY_2026-12-31.md",
+            "blob": "a587e28d3972b47df290ff12d9e80e68f16c1c09"
+          }
+        ],
+        "delta": "Canonical586–591.0.1 presence9/absence1/disappearance1/rebirth3/ellipsis6; pure finite k2 single vs k3–15 four maximizer corners,1015 checks.",
+        "next": "Next canonical and pure mathematics.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Contactless-Propulsion-Research",
+        "task_id": "R218:CORE:Contactless-Propulsion-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Contactless-Propulsion-Research",
+            "sha": "6e9f1c5cba55e1e7826f6fa98ff9364a4a5fbd78",
+            "path": "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_FOUR_PIECE_PEAK_WIDTH_2026-12-31.md",
+            "blob": "4dc14a43852c3b84117a027fe1c4ed135ce948ec"
+          }
+        ],
+        "delta": "Historical civilian aggregate four-piece width peak117004822291274213/564948369579424408200 at12394139917673/12629853300000,41 exact candidates; docs only.",
+        "next": "Historical civilian statistics only.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Agro-Atmospheric-Water-Research",
+        "task_id": "R218:CORE:Agro-Atmospheric-Water-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "dffb0369b6dfe584ea25e8c80b363ef51ff5eba9",
+            "path": "docs/aw_m01io_gao_angle_fog_rate_unit_discrepancy.json",
+            "blob": "6a9bff3e3731bd84e37336ac79e9ab5dcccba8d4"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "dffb0369b6dfe584ea25e8c80b363ef51ff5eba9",
+            "path": "docs/aw_m02iq_beldar_tec_area_and_power_boundary.json",
+            "blob": "9ec50923258be2df906953ccc5f960943ff37893"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "dffb0369b6dfe584ea25e8c80b363ef51ff5eba9",
+            "path": "docs/aw_m03iu_lin_multistage_rh_energy_tradeoff.json",
+            "blob": "3e7a5ea7b8e4bb4aa864892b082e17aa1dfd7d55"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "dffb0369b6dfe584ea25e8c80b363ef51ff5eba9",
+            "path": "docs/aw_m04ib_aleksic_ion_balance_screen_not_potability.json",
+            "blob": "2fa3f112b619cb90c7eafc2571e734f68511710a"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "11d564f39b4cf84c944bf6ef2b45542141f1790c",
+            "path": "docs/AW_RESEARCH_NAVIGATION_2026-12-29.json",
+            "blob": "fe4596d2aff7075171e71b102e85d1ecb1249bd0"
+          }
+        ],
+        "delta": "Gao angle rate literal unit conflict 761.19× vs printed+61.62%; Beldar conditional10.74kWh/L incomplete wall boundary; Lin dual/triple .79/.81kg/day, conditional marginal7.88kWh/kg; Aleksic ion QC not safety.",
+        "next": "Four primary machine packets.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Love-Money-AI-GPTs",
+        "task_id": "R218:CORE:Love-Money-AI-GPTs",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "d3cabb0b96578c5ee4a15fb7ae4b63d326902942",
+            "path": "research/datasets/LM-HIST-REL-R295.json",
+            "blob": "18fc68ff31dd71188b27163844f9de8d59e3d793"
+          },
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "d3cabb0b96578c5ee4a15fb7ae4b63d326902942",
+            "path": "research/LM-HIST-REL-R295.md",
+            "blob": "c03d3d96ec7e3a93b7d0dd5632dd814553f23cb5"
+          }
+        ],
+        "delta": "SAO recommendation categories total593/7625; local share78.246% vs rate5.9206%; three of11=27.27 not printed27.77; 753 items distinct from593 units.",
+        "next": "R296 FPO definition FIT_D118 and DLA catalog landing version mismatch.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:AI-Social-Universe",
+        "task_id": "R218:CORE:AI-Social-Universe",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/AI-Social-Universe",
+            "sha": "b94c28a3c9ca5fed296f85d51ddb6c1367a33546",
+            "path": "research/architecture/aisu_review_utf8_sibling_key_scope_fixture.json",
+            "blob": "9fe2b763f4b5c1fc73b70456ce6f2957a8e71bdb"
+          }
+        ],
+        "delta": "Toy sibling key scope global unique0/6 local4/6 strict decoded2/6; no actual authority.",
+        "next": "Explicit raw lexical vs decoded key policy.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Ketskaew-Chulamani-Research",
+        "task_id": "R218:CORE:Ketskaew-Chulamani-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+            "sha": "6b8f3c4edae621f04d7fa8cd30017511be4612f2",
+            "path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_br3001_role_quantity_history_fixture.json",
+            "blob": "f3357584f16885d87cb0cf0fbd765216a9cbdd2b"
+          }
+        ],
+        "delta": "Historical BR3001 FY64 shoulder12m/1, FY65 shoulder25m/1 and bridge7m/1, FY66 shoulder25m/2 and bridge10m/2; same nominal amount distinct units/roles; no actual works.",
+        "next": "BR4056/BR4034 historical role comparison source only.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:Lokathibodi-Scriptural-Research",
+        "task_id": "R218:CORE:Lokathibodi-Scriptural-Research",
+        "status": "source_specific_correction_published_ci_pending",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+            "sha": "7f519a507d2e2fca21791713da3036c37d58b0f4",
+            "path": "RESEARCH_METHOD/LKL_WP05_R302_T23_SANIDASSANASAPPATIGHATTIKA_PRESENCE_CST.md",
+            "blob": "8534ba7867ed61784994d6c482d9fb27147a4087"
+          },
+          {
+            "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+            "sha": "7f519a507d2e2fca21791713da3036c37d58b0f4",
+            "path": "RESEARCH_METHOD/LKL_WP05_R302_T23_SANIDASSANASAPPATIGHATTIKA_PRESENCE_CST.json",
+            "blob": "9b487f86d06340e7c25c0bb577347a98275ecb8e"
+          }
+        ],
+        "delta": "R302 source-specific correction after initial R217 CI failed at126.1: exact ṁ→ṅ positions126.1/127.1 and CST4177 split 128.1+128.2 literal3 at351; later ordered search, no generalized normalization change. R303 held until corrected check passes.",
+        "next": "Wait corrected R302 CI, next132 only if passed.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "CORE:LiMeiHua-Money-Infrastructure-Research",
+        "task_id": "R218:CORE:LiMeiHua-Money-Infrastructure-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+            "sha": "ece0ef55126b816d71a798254ddc5735c8bbb6f6",
+            "path": "research/financial-concepts/CORE_R382_WALLET_GTE_OBSERVATION_FILE_STAT_DECLARATION_2027-01-01.md",
+            "blob": "f59a20187893827146220249ff5055820e419112"
+          },
+          {
+            "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+            "sha": "ece0ef55126b816d71a798254ddc5735c8bbb6f6",
+            "path": "research/peace-finance/R68_INDEPENDENT_RECEIPT_EVIDENCE_DECLARATION_2027-01-01.md",
+            "blob": "80b66eefd16877e411887e915ee718cc3764f9ec"
+          },
+          {
+            "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+            "sha": "ece0ef55126b816d71a798254ddc5735c8bbb6f6",
+            "path": "research/peace-finance/access/R62_INDEPENDENT_RECEIPT_EVIDENCE_DECLARATION_2027-01-01.md",
+            "blob": "f90c465d53861289e0a5260971525b1f63219afc"
+          },
+          {
+            "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+            "sha": "ece0ef55126b816d71a798254ddc5735c8bbb6f6",
+            "path": "research/peace-finance/ARCH_R14_MOLDOVA_MATCHED_COHORT_DENOMINATORS_2027-01-01.md",
+            "blob": "ffe85c50640eb97192a39be96276bedd6b5b3a31"
+          }
+        ],
+        "delta": "R382 six synthetic metadata gates; PEACE68 ACCESS62 independent; ARCH14 Moldova19/35 signed, 1016 direct, 171 unique trainees vs422 entries, transfer72565.68/cumulative3812344.61 1.90%; no actual benefit/peace.",
+        "next": "R383 PEACE69 ACCESS63 ARCH15 independent source.",
+        "accepted_endpoint": null,
+        "sublanes": [
+          {
+            "id": "LMH-CORE-R382",
+            "source_pins": [
+              {
+                "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+                "sha": "ece0ef55126b816d71a798254ddc5735c8bbb6f6",
+                "path": "research/financial-concepts/CORE_R382_WALLET_GTE_OBSERVATION_FILE_STAT_DECLARATION_2027-01-01.md",
+                "blob": "f59a20187893827146220249ff5055820e419112"
+              }
+            ]
+          },
+          {
+            "id": "LMH-PEACE-R68",
+            "source_pins": [
+              {
+                "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+                "sha": "ece0ef55126b816d71a798254ddc5735c8bbb6f6",
+                "path": "research/peace-finance/R68_INDEPENDENT_RECEIPT_EVIDENCE_DECLARATION_2027-01-01.md",
+                "blob": "80b66eefd16877e411887e915ee718cc3764f9ec"
+              }
+            ]
+          },
+          {
+            "id": "LMH-ACCESS-R62",
+            "source_pins": [
+              {
+                "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+                "sha": "ece0ef55126b816d71a798254ddc5735c8bbb6f6",
+                "path": "research/peace-finance/access/R62_INDEPENDENT_RECEIPT_EVIDENCE_DECLARATION_2027-01-01.md",
+                "blob": "f90c465d53861289e0a5260971525b1f63219afc"
+              }
+            ]
+          },
+          {
+            "id": "LMH-ARCH-R14",
+            "source_pins": [
+              {
+                "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+                "sha": "ece0ef55126b816d71a798254ddc5735c8bbb6f6",
+                "path": "research/peace-finance/ARCH_R14_MOLDOVA_MATCHED_COHORT_DENOMINATORS_2027-01-01.md",
+                "blob": "ffe85c50640eb97192a39be96276bedd6b5b3a31"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "special_queue": {
+    "round": "R218",
+    "queue": "B-SPECIAL-5",
+    "owner": "Kanutsanan Pongpanna",
+    "all_primary": true,
+    "tracks": [
+      {
+        "id": "SPECIAL:SCM",
+        "task_id": "R218:SPECIAL:SCM",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+            "path": "research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md",
+            "blob": "7679c183f1d0e0b64f5328287359b9cc7fa08f36"
+          },
+          {
+            "repo": "KitvisetLabs/Quantum-Gravity-Research",
+            "sha": "08979384dee9d15d189ac1281e1c08211515d78f",
+            "path": "research_tracks/QGR-008_G_PHASE128_SCM2_TOY_FAILURE_TRACE_2026-12-31.md",
+            "blob": "b1e90169f0033b094827b0e8bc43338044ff5f54"
+          },
+          {
+            "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+            "sha": "abc41583e8a0b48e0204c5604a4ef594512ab27b",
+            "path": "benchmarks/results/scm-gate002-r218-next-lineage-scope.json",
+            "blob": "6f3b69bbb0168342f1e6b8103f07b714e14758e5"
+          },
+          {
+            "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+            "sha": "abc41583e8a0b48e0204c5604a4ef594512ab27b",
+            "path": "docs/SCM_GATE002_R218_NEXT_LINEAGE_SCOPE.md",
+            "blob": "d63cb77820ff1c6bf8936bf84b81997e492eb06d"
+          },
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+            "path": "research/integration/SCM_EVERY_CYCLE_2026-12-31.md",
+            "blob": "611fe49bcc23b0327723d969721294dd8a0dc810"
+          },
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "096939bf7281b1818d51dd144c6b00cebea183b9",
+            "path": "research/integration/scm/2027-01-01-r218-selection-direction-boundary.md",
+            "blob": "28a09f7eec5eb29c601bfb931e1ab2c72f8d3230"
+          },
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "096939bf7281b1818d51dd144c6b00cebea183b9",
+            "path": "research/integration/scm/2027-01-01-r218-selection-direction-boundary.json",
+            "blob": "1886f9d5890a984c81b7489e37ce4b292a4e8bbf"
+          }
+        ],
+        "delta": "SCM2016/64/1952/96 ordinary synthetic; 18 exact mass-strip polygon bounds independently recomputed, prior population outer only. Equal retained marginals, 0.5 coverage, selection directions give agreement.75/.25 and same .18872 bits; no actual observation.",
+        "next": "SCM2080 independent ordinary synthetic next; unknown selection sign or aggregate strip; no real tests.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "SPECIAL:AWG-AGRI",
+        "task_id": "R218:SPECIAL:AWG-AGRI",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "dffb0369b6dfe584ea25e8c80b363ef51ff5eba9",
+            "path": "docs/aw_g03kk_khunthasuvon_rice_irrigation_nutrient_interaction.json",
+            "blob": "7aaf99ffd7adb9379edffcef14c8bd9d2e25bfc7"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "dffb0369b6dfe584ea25e8c80b363ef51ff5eba9",
+            "path": "docs/aw_g03kl_teitzel_pangola_seasonal_rain_site_scope.json",
+            "blob": "4589a7f81dc8a5510d71d2ee2aba712d73810937"
+          }
+        ],
+        "delta": "Khunthasuvon Thai 7 paired trials max rainfed loss65%, no water liters; Teitzel two historic rain sums266/226mm conditional425600/361600 L/rai, not actual effective rain or crop demand.",
+        "next": "Two independent crop-water evidence packets.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "SPECIAL:AIR-N-FERTILIZER",
+        "task_id": "R218:SPECIAL:AIR-N-FERTILIZER",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "cb3b1997c06bf6cefe09fd73dac31ddbbc9c96d7",
+            "path": "research/operations/PG_R218_AIR_N_MASS_ISOTOPE_DISTINCTION_2027-01-01.md",
+            "blob": "22e96c95da68c2fac9911f32e086894ac33a9fb0"
+          }
+        ],
+        "delta": "Yoneyama1991 whole δ15N−11.2‰ same with11.15/9.66mg N, mineral source, no atmospheric mass.",
+        "next": "Biological N provenance only.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "SPECIAL:BIOMASS-FUEL",
+        "task_id": "R218:SPECIAL:BIOMASS-FUEL",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "cb3b1997c06bf6cefe09fd73dac31ddbbc9c96d7",
+            "path": "research/operations/PG_R218_FUEL_CULTIVATION_BOUNDARY_2027-01-01.md",
+            "blob": "c4a363a95bc522a934321d1e692296938279ec56"
+          }
+        ],
+        "delta": "Silalertruksa Thailand modeled DME GWP72 vs25gCO2e/MJ cultivation included/excluded; difference47/72=65.28% distinct from production-stage50%, no finished fuel.",
+        "next": "High-level LCA only.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      },
+      {
+        "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+        "task_id": "R218:SPECIAL:PANGOLA-FOOD-FLOUR",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "cb3b1997c06bf6cefe09fd73dac31ddbbc9c96d7",
+            "path": "research/operations/PG_R218_FOOD_SOLUBILITY_ANALYTE_SCOPE_2027-01-01.md",
+            "blob": "6232eb85cb524a3182ffddef703ccfefcda62bf9"
+          }
+        ],
+        "delta": "Goto/Minson pooled Pangola/Rhodes dry matter solubility53.6→63.8%; not native starch or edible; Hunter/KEBS held, Kabarak no outreach pending owner.",
+        "next": "Source Hunter/KEBS, Kabarak outreach awaits permission; no consumption.",
+        "accepted_endpoint": null,
+        "sublanes": []
+      }
+    ]
+  },
+  "mandatory": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R218:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+          "path": "research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md",
+          "blob": "7679c183f1d0e0b64f5328287359b9cc7fa08f36"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "08979384dee9d15d189ac1281e1c08211515d78f",
+          "path": "research_tracks/QGR-008_G_PHASE128_SCM2_TOY_FAILURE_TRACE_2026-12-31.md",
+          "blob": "b1e90169f0033b094827b0e8bc43338044ff5f54"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "abc41583e8a0b48e0204c5604a4ef594512ab27b",
+          "path": "benchmarks/results/scm-gate002-r218-next-lineage-scope.json",
+          "blob": "6f3b69bbb0168342f1e6b8103f07b714e14758e5"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "abc41583e8a0b48e0204c5604a4ef594512ab27b",
+          "path": "docs/SCM_GATE002_R218_NEXT_LINEAGE_SCOPE.md",
+          "blob": "d63cb77820ff1c6bf8936bf84b81997e492eb06d"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+          "path": "research/integration/SCM_EVERY_CYCLE_2026-12-31.md",
+          "blob": "611fe49bcc23b0327723d969721294dd8a0dc810"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "096939bf7281b1818d51dd144c6b00cebea183b9",
+          "path": "research/integration/scm/2027-01-01-r218-selection-direction-boundary.md",
+          "blob": "28a09f7eec5eb29c601bfb931e1ab2c72f8d3230"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "096939bf7281b1818d51dd144c6b00cebea183b9",
+          "path": "research/integration/scm/2027-01-01-r218-selection-direction-boundary.json",
+          "blob": "1886f9d5890a984c81b7489e37ce4b292a4e8bbf"
+        }
+      ],
+      "delta": "SCM2016/64/1952/96 ordinary synthetic; 18 exact mass-strip polygon bounds independently recomputed, prior population outer only. Equal retained marginals, 0.5 coverage, selection directions give agreement.75/.25 and same .18872 bits; no actual observation.",
+      "next": "SCM2080 independent ordinary synthetic next; unknown selection sign or aggregate strip; no real tests.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R218:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "dffb0369b6dfe584ea25e8c80b363ef51ff5eba9",
+          "path": "docs/aw_g03kk_khunthasuvon_rice_irrigation_nutrient_interaction.json",
+          "blob": "7aaf99ffd7adb9379edffcef14c8bd9d2e25bfc7"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "dffb0369b6dfe584ea25e8c80b363ef51ff5eba9",
+          "path": "docs/aw_g03kl_teitzel_pangola_seasonal_rain_site_scope.json",
+          "blob": "4589a7f81dc8a5510d71d2ee2aba712d73810937"
+        }
+      ],
+      "delta": "Khunthasuvon Thai 7 paired trials max rainfed loss65%, no water liters; Teitzel two historic rain sums266/226mm conditional425600/361600 L/rai, not actual effective rain or crop demand.",
+      "next": "Two independent crop-water evidence packets.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R218:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "cb3b1997c06bf6cefe09fd73dac31ddbbc9c96d7",
+          "path": "research/operations/PG_R218_AIR_N_MASS_ISOTOPE_DISTINCTION_2027-01-01.md",
+          "blob": "22e96c95da68c2fac9911f32e086894ac33a9fb0"
+        }
+      ],
+      "delta": "Yoneyama1991 whole δ15N−11.2‰ same with11.15/9.66mg N, mineral source, no atmospheric mass.",
+      "next": "Biological N provenance only.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R218:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "cb3b1997c06bf6cefe09fd73dac31ddbbc9c96d7",
+          "path": "research/operations/PG_R218_FUEL_CULTIVATION_BOUNDARY_2027-01-01.md",
+          "blob": "c4a363a95bc522a934321d1e692296938279ec56"
+        }
+      ],
+      "delta": "Silalertruksa Thailand modeled DME GWP72 vs25gCO2e/MJ cultivation included/excluded; difference47/72=65.28% distinct from production-stage50%, no finished fuel.",
+      "next": "High-level LCA only.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R218:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "cb3b1997c06bf6cefe09fd73dac31ddbbc9c96d7",
+          "path": "research/operations/PG_R218_FOOD_SOLUBILITY_ANALYTE_SCOPE_2027-01-01.md",
+          "blob": "6232eb85cb524a3182ffddef703ccfefcda62bf9"
+        }
+      ],
+      "delta": "Goto/Minson pooled Pangola/Rhodes dry matter solubility53.6→63.8%; not native starch or edible; Hunter/KEBS held, Kabarak no outreach pending owner.",
+      "next": "Source Hunter/KEBS, Kabarak outreach awaits permission; no consumption.",
+      "accepted_endpoint": null,
+      "sublanes": []
+    }
+  ],
+  "next": [
+    {
+      "project": "CORE:UQPU-GPU-Replacement-Research",
+      "research": "W69 next."
+    },
+    {
+      "project": "CORE:Kitviset-AI-App",
+      "research": "67 separate controls and publisher watch."
+    },
+    {
+      "project": "CORE:Pangola-Grass",
+      "research": "Actual weighed paid lot and exact scope."
+    },
+    {
+      "project": "CORE:Quantum-Gravity-Research",
+      "research": "Next canonical and pure mathematics."
+    },
+    {
+      "project": "CORE:Contactless-Propulsion-Research",
+      "research": "Historical civilian statistics only."
+    },
+    {
+      "project": "CORE:Agro-Atmospheric-Water-Research",
+      "research": "Four primary machine packets."
+    },
+    {
+      "project": "CORE:Love-Money-AI-GPTs",
+      "research": "R296 FPO definition FIT_D118 and DLA catalog landing version mismatch."
+    },
+    {
+      "project": "CORE:AI-Social-Universe",
+      "research": "Explicit raw lexical vs decoded key policy."
+    },
+    {
+      "project": "CORE:Ketskaew-Chulamani-Research",
+      "research": "BR4056/BR4034 historical role comparison source only."
+    },
+    {
+      "project": "CORE:Lokathibodi-Scriptural-Research",
+      "research": "Wait corrected R302 CI, next132 only if passed."
+    },
+    {
+      "project": "CORE:LiMeiHua-Money-Infrastructure-Research",
+      "research": "R383 PEACE69 ACCESS63 ARCH15 independent source."
+    },
+    {
+      "project": "SPECIAL:SCM",
+      "research": "SCM2080 independent ordinary synthetic next; unknown selection sign or aggregate strip; no real tests."
+    },
+    {
+      "project": "SPECIAL:AWG-AGRI",
+      "research": "Two independent crop-water evidence packets."
+    },
+    {
+      "project": "SPECIAL:AIR-N-FERTILIZER",
+      "research": "Biological N provenance only."
+    },
+    {
+      "project": "SPECIAL:BIOMASS-FUEL",
+      "research": "High-level LCA only."
+    },
+    {
+      "project": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "research": "Source Hunter/KEBS, Kabarak outreach awaits permission; no consumption."
+    }
+  ],
+  "independent_checks": {
+    "prior_pins_exact": 46,
+    "scm_mass_strip_rows": [
+      {
+        "pair": [
+          0,
+          15
+        ],
+        "w": "1/4",
+        "mass_interval": [
+          "9/10",
+          "1"
+        ],
+        "vertices": [
+          [
+            "3/5",
+            "1"
+          ],
+          [
+            "1",
+            "13/15"
+          ],
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "reported_weight": [
+          "1/6",
+          "5/18"
+        ],
+        "reported_tail": [
+          "947/32256",
+          "1703/53760"
+        ],
+        "exact_slice_weight": [
+          "1/4",
+          "1/4"
+        ],
+        "outer_rectangle_weight": [
+          "1/7",
+          "2/5"
+        ],
+        "population_tail_outer_only": [
+          "1073/71680",
+          "2254/20659"
+        ],
+        "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only",
+        "q": [
+          "1/70",
+          "9/256"
+        ],
+        "mass": [
+          "1",
+          "1"
+        ],
+        "rectangle": [
+          [
+            "1/2",
+            "1"
+          ],
+          [
+            "1/2",
+            "1"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          0,
+          15
+        ],
+        "w": "1/2",
+        "mass_interval": [
+          "9/10",
+          "1"
+        ],
+        "vertices": [
+          [
+            "4/5",
+            "1"
+          ],
+          [
+            "1",
+            "4/5"
+          ],
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "reported_weight": [
+          "4/9",
+          "5/9"
+        ],
+        "reported_tail": [
+          "95/4032",
+          "2087/80640"
+        ],
+        "exact_slice_weight": [
+          "1/2",
+          "1/2"
+        ],
+        "outer_rectangle_weight": [
+          "1/3",
+          "2/3"
+        ],
+        "population_tail_outer_only": [
+          "443/35840",
+          "1880/20659"
+        ],
+        "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only",
+        "q": [
+          "1/70",
+          "9/256"
+        ],
+        "mass": [
+          "1",
+          "1"
+        ],
+        "rectangle": [
+          [
+            "1/2",
+            "1"
+          ],
+          [
+            "1/2",
+            "1"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          0,
+          15
+        ],
+        "w": "3/4",
+        "mass_interval": [
+          "9/10",
+          "1"
+        ],
+        "vertices": [
+          [
+            "13/15",
+            "1"
+          ],
+          [
+            "1",
+            "3/5"
+          ],
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "reported_weight": [
+          "13/18",
+          "5/6"
+        ],
+        "reported_tail": [
+          "191/10752",
+          "3239/161280"
+        ],
+        "exact_slice_weight": [
+          "3/4",
+          "3/4"
+        ],
+        "outer_rectangle_weight": [
+          "3/5",
+          "6/7"
+        ],
+        "population_tail_outer_only": [
+          "699/71680",
+          "1506/20659"
+        ],
+        "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only",
+        "q": [
+          "1/70",
+          "9/256"
+        ],
+        "mass": [
+          "1",
+          "1"
+        ],
+        "rectangle": [
+          [
+            "1/2",
+            "1"
+          ],
+          [
+            "1/2",
+            "1"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          1,
+          16
+        ],
+        "w": "1/4",
+        "mass_interval": [
+          "351531/1433600",
+          "429649/1433600"
+        ],
+        "vertices": [
+          [
+            "73/560",
+            "304811/1075200"
+          ],
+          [
+            "73/560",
+            "127643/358400"
+          ],
+          [
+            "219/560",
+            "70457/358400"
+          ],
+          [
+            "219/560",
+            "289489/1075200"
+          ]
+        ],
+        "reported_weight": [
+          "46720/429649",
+          "46720/117177"
+        ],
+        "reported_tail": [
+          "3260932/33161091",
+          "1319084/11053697"
+        ],
+        "exact_slice_weight": [
+          "4672/39059",
+          "14016/39059"
+        ],
+        "outer_rectangle_weight": [
+          "9344/98489",
+          "9344/19249"
+        ],
+        "population_tail_outer_only": [
+          "1073/35840",
+          "632/1955"
+        ],
+        "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only",
+        "q": [
+          "4/73",
+          "36/283"
+        ],
+        "mass": [
+          "73/280",
+          "283/1024"
+        ],
+        "rectangle": [
+          [
+            "73/560",
+            "219/560"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          1,
+          16
+        ],
+        "w": "1/2",
+        "mass_interval": [
+          "173241/716800",
+          "211739/716800"
+        ],
+        "vertices": [
+          [
+            "73/560",
+            "126521/358400"
+          ],
+          [
+            "73/560",
+            "849/2048"
+          ],
+          [
+            "15791/89600",
+            "849/2048"
+          ],
+          [
+            "30929/89600",
+            "283/2048"
+          ],
+          [
+            "219/560",
+            "283/2048"
+          ],
+          [
+            "219/560",
+            "71579/358400"
+          ]
+        ],
+        "reported_weight": [
+          "9344/39059",
+          "28032/37937"
+        ],
+        "reported_tail": [
+          "2796/37937",
+          "4292/39059"
+        ],
+        "exact_slice_weight": [
+          "4672/19249",
+          "14016/19249"
+        ],
+        "outer_rectangle_weight": [
+          "9344/39059",
+          "28032/37937"
+        ],
+        "population_tail_outer_only": [
+          "443/17920",
+          "32/115"
+        ],
+        "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only",
+        "q": [
+          "4/73",
+          "36/283"
+        ],
+        "mass": [
+          "73/280",
+          "283/1024"
+        ],
+        "rectangle": [
+          [
+            "73/560",
+            "219/560"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          1,
+          16
+        ],
+        "w": "3/4",
+        "mass_interval": [
+          "341433/1433600",
+          "417307/1433600"
+        ],
+        "vertices": [
+          [
+            "32143/179200",
+            "849/2048"
+          ],
+          [
+            "67183/268800",
+            "849/2048"
+          ],
+          [
+            "72977/268800",
+            "283/2048"
+          ],
+          [
+            "61297/179200",
+            "283/2048"
+          ]
+        ],
+        "reported_weight": [
+          "64286/113811",
+          "367782/417307"
+        ],
+        "reported_tail": [
+          "175548/2769401",
+          "717044/8308203"
+        ],
+        "exact_slice_weight": [
+          "46159/75874",
+          "65969/75874"
+        ],
+        "outer_rectangle_weight": [
+          "9344/19249",
+          "84096/94001"
+        ],
+        "population_tail_outer_only": [
+          "699/35840",
+          "456/1955"
+        ],
+        "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only",
+        "q": [
+          "4/73",
+          "36/283"
+        ],
+        "mass": [
+          "73/280",
+          "283/1024"
+        ],
+        "rectangle": [
+          [
+            "73/560",
+            "219/560"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          1,
+          17
+        ],
+        "w": "1/4",
+        "mass_interval": [
+          "1026261/1433600",
+          "1254319/1433600"
+        ],
+        "vertices": [
+          [
+            "73/560",
+            "979541/1075200"
+          ],
+          [
+            "73/560",
+            "1"
+          ],
+          [
+            "219/560",
+            "295367/358400"
+          ],
+          [
+            "219/560",
+            "1"
+          ]
+        ],
+        "reported_weight": [
+          "73/1753",
+          "46720/342087"
+        ],
+        "reported_tail": [
+          "19108/1747741",
+          "5210623/341060739"
+        ],
+        "exact_slice_weight": [
+          "6509/114029",
+          "14016/114029"
+        ],
+        "outer_rectangle_weight": [
+          "73/1753",
+          "9344/44239"
+        ],
+        "population_tail_outer_only": [
+          "2393/140840",
+          "2429/72704"
+        ],
+        "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only",
+        "q": [
+          "4/73",
+          "9/997"
+        ],
+        "mass": [
+          "73/280",
+          "997/1024"
+        ],
+        "rectangle": [
+          [
+            "73/560",
+            "219/560"
+          ],
+          [
+            "997/2048",
+            "1"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          1,
+          17
+        ],
+        "w": "1/2",
+        "mass_interval": [
+          "398151/716800",
+          "486629/716800"
+        ],
+        "vertices": [
+          [
+            "73/560",
+            "351431/358400"
+          ],
+          [
+            "73/560",
+            "1"
+          ],
+          [
+            "128229/358400",
+            "1"
+          ],
+          [
+            "219/560",
+            "257991/358400"
+          ],
+          [
+            "219/560",
+            "346469/358400"
+          ]
+        ],
+        "reported_weight": [
+          "73/633",
+          "46720/132717"
+        ],
+        "reported_tail": [
+          "9028/631101",
+          "3326293/132318849"
+        ],
+        "exact_slice_weight": [
+          "8399/44239",
+          "14016/44239"
+        ],
+        "outer_rectangle_weight": [
+          "73/633",
+          "28032/62927"
+        ],
+        "population_tail_outer_only": [
+          "1133/70420",
+          "1151/36352"
+        ],
+        "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only",
+        "q": [
+          "4/73",
+          "9/997"
+        ],
+        "mass": [
+          "73/280",
+          "997/1024"
+        ],
+        "rectangle": [
+          [
+            "73/560",
+            "219/560"
+          ],
+          [
+            "997/2048",
+            "1"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          1,
+          17
+        ],
+        "w": "3/4",
+        "mass_interval": [
+          "566343/1433600",
+          "692197/1433600"
+        ],
+        "vertices": [
+          [
+            "207943/1075200",
+            "1"
+          ],
+          [
+            "333797/1075200",
+            "1"
+          ],
+          [
+            "97967/268800",
+            "997/2048"
+          ],
+          [
+            "219/560",
+            "997/2048"
+          ],
+          [
+            "219/560",
+            "271717/358400"
+          ]
+        ],
+        "reported_weight": [
+          "207943/566343",
+          "84096/118991"
+        ],
+        "reported_tail": [
+          "1064745484/41219009883",
+          "4923/118991"
+        ],
+        "exact_slice_weight": [
+          "27087/62927",
+          "42048/62927"
+        ],
+        "outer_rectangle_weight": [
+          "219/779",
+          "84096/118991"
+        ],
+        "population_tail_outer_only": [
+          "2139/140840",
+          "2175/72704"
+        ],
+        "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only",
+        "q": [
+          "4/73",
+          "9/997"
+        ],
+        "mass": [
+          "73/280",
+          "997/1024"
+        ],
+        "rectangle": [
+          [
+            "73/560",
+            "219/560"
+          ],
+          [
+            "997/2048",
+            "1"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          2,
+          16
+        ],
+        "w": "1/4",
+        "mass_interval": [
+          "586539/1433600",
+          "716881/1433600"
+        ],
+        "vertices": [
+          [
+            "277/560",
+            "409259/1075200"
+          ],
+          [
+            "277/560",
+            "849/2048"
+          ],
+          [
+            "67789/89600",
+            "849/2048"
+          ],
+          [
+            "1",
+            "228139/1075200"
+          ],
+          [
+            "1",
+            "358481/1075200"
+          ]
+        ],
+        "reported_weight": [
+          "35456/124601",
+          "358400/586539"
+        ],
+        "reported_tail": [
+          "2376429308/45979378749",
+          "11468/124601"
+        ],
+        "exact_slice_weight": [
+          "41197/130342",
+          "35840/65171"
+        ],
+        "outer_rectangle_weight": [
+          "35456/124601",
+          "2048/2897"
+        ],
+        "population_tail_outer_only": [
+          "961/35840",
+          "30631/109480"
+        ],
+        "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only",
+        "q": [
+          "1/277",
+          "36/283"
+        ],
+        "mass": [
+          "277/280",
+          "283/1024"
+        ],
+        "rectangle": [
+          [
+            "277/560",
+            "1"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          2,
+          16
+        ],
+        "w": "1/2",
+        "mass_interval": [
+          "408249/716800",
+          "498971/716800"
+        ],
+        "vertices": [
+          [
+            "129837/179200",
+            "849/2048"
+          ],
+          [
+            "87599/89600",
+            "849/2048"
+          ],
+          [
+            "1",
+            "49849/358400"
+          ],
+          [
+            "1",
+            "140571/358400"
+          ]
+        ],
+        "reported_weight": [
+          "86558/136083",
+          "358400/408249"
+        ],
+        "reported_tail": [
+          "598521428/32003047359",
+          "1831658/37694991"
+        ],
+        "exact_slice_weight": [
+          "61007/90722",
+          "35840/45361"
+        ],
+        "outer_rectangle_weight": [
+          "35456/65171",
+          "2048/2331"
+        ],
+        "population_tail_outer_only": [
+          "331/17920",
+          "10471/54740"
+        ],
+        "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only",
+        "q": [
+          "1/277",
+          "36/283"
+        ],
+        "mass": [
+          "277/280",
+          "283/1024"
+        ],
+        "rectangle": [
+          [
+            "277/560",
+            "1"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          2,
+          16
+        ],
+        "w": "3/4",
+        "mass_interval": [
+          "1046457/1433600",
+          "1279003/1433600"
+        ],
+        "vertices": [
+          [
+            "149647/179200",
+            "849/2048"
+          ],
+          [
+            "249233/268800",
+            "283/2048"
+          ],
+          [
+            "1",
+            "283/2048"
+          ],
+          [
+            "1",
+            "849/2048"
+          ]
+        ],
+        "reported_weight": [
+          "299294/348819",
+          "6144/6427"
+        ],
+        "reported_tail": [
+          "16116/1780279",
+          "2044394/96622863"
+        ],
+        "exact_slice_weight": [
+          "202831/232546",
+          "107520/116273"
+        ],
+        "outer_rectangle_weight": [
+          "35456/45361",
+          "6144/6427"
+        ],
+        "population_tail_outer_only": [
+          "363/35840",
+          "11253/109480"
+        ],
+        "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only",
+        "q": [
+          "1/277",
+          "36/283"
+        ],
+        "mass": [
+          "277/280",
+          "283/1024"
+        ],
+        "rectangle": [
+          [
+            "277/560",
+            "1"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          2,
+          17
+        ],
+        "w": "1/4",
+        "mass_interval": [
+          "1261269/1433600",
+          "1"
+        ],
+        "vertices": [
+          [
+            "186069/358400",
+            "1"
+          ],
+          [
+            "1",
+            "902869/1075200"
+          ],
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "reported_weight": [
+          "62023/420423",
+          "358400/1261269"
+        ],
+        "reported_tail": [
+          "2608177217/348323398461",
+          "955328131/116107799487"
+        ],
+        "exact_slice_weight": [
+          "32621/140141",
+          "35840/140141"
+        ],
+        "outer_rectangle_weight": [
+          "277/1957",
+          "2048/5039"
+        ],
+        "population_tail_outer_only": [
+          "1073/286720",
+          "1073/35840"
+        ],
+        "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only",
+        "q": [
+          "1/277",
+          "9/997"
+        ],
+        "mass": [
+          "277/280",
+          "997/1024"
+        ],
+        "rectangle": [
+          [
+            "277/560",
+            "1"
+          ],
+          [
+            "997/2048",
+            "1"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          2,
+          17
+        ],
+        "w": "1/2",
+        "mass_interval": [
+          "633159/716800",
+          "1"
+        ],
+        "vertices": [
+          [
+            "274759/358400",
+            "1"
+          ],
+          [
+            "1",
+            "274759/358400"
+          ],
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "reported_weight": [
+          "274759/633159",
+          "358400/633159"
+        ],
+        "reported_tail": [
+          "1042298987/174858887871",
+          "1167425923/174858887871"
+        ],
+        "exact_slice_weight": [
+          "34511/70351",
+          "35840/70351"
+        ],
+        "outer_rectangle_weight": [
+          "277/837",
+          "2048/3045"
+        ],
+        "population_tail_outer_only": [
+          "443/143360",
+          "443/17920"
+        ],
+        "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only",
+        "q": [
+          "1/277",
+          "9/997"
+        ],
+        "mass": [
+          "277/280",
+          "997/1024"
+        ],
+        "rectangle": [
+          [
+            "277/560",
+            "1"
+          ],
+          [
+            "997/2048",
+            "1"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          2,
+          17
+        ],
+        "w": "3/4",
+        "mass_interval": [
+          "1271367/1433600",
+          "1"
+        ],
+        "vertices": [
+          [
+            "912967/1075200",
+            "1"
+          ],
+          [
+            "1",
+            "196167/358400"
+          ],
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "reported_weight": [
+          "912967/1271367",
+          "358400/423789"
+        ],
+        "reported_tail": [
+          "520339577/117037384341",
+          "1803719299/351112153023"
+        ],
+        "exact_slice_weight": [
+          "105423/141263",
+          "107520/141263"
+        ],
+        "outer_rectangle_weight": [
+          "831/1391",
+          "6144/7141"
+        ],
+        "population_tail_outer_only": [
+          "699/286720",
+          "699/35840"
+        ],
+        "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only",
+        "q": [
+          "1/277",
+          "9/997"
+        ],
+        "mass": [
+          "277/280",
+          "997/1024"
+        ],
+        "rectangle": [
+          [
+            "277/560",
+            "1"
+          ],
+          [
+            "997/2048",
+            "1"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          0,
+          16
+        ],
+        "w": "1/4",
+        "mass_interval": [
+          "16857/40960",
+          "20603/40960"
+        ],
+        "vertices": [
+          [
+            "1/2",
+            "11737/30720"
+          ],
+          [
+            "1/2",
+            "849/2048"
+          ],
+          [
+            "1967/2560",
+            "849/2048"
+          ],
+          [
+            "1",
+            "6617/30720"
+          ],
+          [
+            "1",
+            "10363/30720"
+          ]
+        ],
+        "reported_weight": [
+          "1024/3571",
+          "10240/16857"
+        ],
+        "reported_tail": [
+          "1957276/33393717",
+          "11852/124985"
+        ],
+        "exact_slice_weight": [
+          "1199/3746",
+          "1024/1873"
+        ],
+        "outer_rectangle_weight": [
+          "1024/3571",
+          "2048/2897"
+        ],
+        "population_tail_outer_only": [
+          "1009/35840",
+          "8275/28543"
+        ],
+        "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only",
+        "q": [
+          "1/70",
+          "36/283"
+        ],
+        "mass": [
+          "1",
+          "283/1024"
+        ],
+        "rectangle": [
+          [
+            "1/2",
+            "1"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          0,
+          16
+        ],
+        "w": "1/2",
+        "mass_interval": [
+          "11763/20480",
+          "14377/20480"
+        ],
+        "vertices": [
+          [
+            "3759/5120",
+            "849/2048"
+          ],
+          [
+            "2533/2560",
+            "849/2048"
+          ],
+          [
+            "1",
+            "1523/10240"
+          ],
+          [
+            "1",
+            "4137/10240"
+          ]
+        ],
+        "reported_weight": [
+          "2506/3921",
+          "10240/11763"
+        ],
+        "reported_tail": [
+          "673588/23302503",
+          "1079/19605"
+        ],
+        "exact_slice_weight": [
+          "1765/2614",
+          "1024/1307"
+        ],
+        "outer_rectangle_weight": [
+          "1024/1873",
+          "2048/2331"
+        ],
+        "population_tail_outer_only": [
+          "379/17920",
+          "6038/28543"
+        ],
+        "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only",
+        "q": [
+          "1/70",
+          "36/283"
+        ],
+        "mass": [
+          "1",
+          "283/1024"
+        ],
+        "rectangle": [
+          [
+            "1/2",
+            "1"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "match": true
+      },
+      {
+        "pair": [
+          0,
+          16
+        ],
+        "w": "3/4",
+        "mass_interval": [
+          "6039/8192",
+          "7381/8192"
+        ],
+        "vertices": [
+          [
+            "865/1024",
+            "849/2048"
+          ],
+          [
+            "1439/1536",
+            "283/2048"
+          ],
+          [
+            "1",
+            "283/2048"
+          ],
+          [
+            "1",
+            "849/2048"
+          ]
+        ],
+        "reported_weight": [
+          "1730/2013",
+          "6144/6427"
+        ],
+        "reported_tail": [
+          "4332/224945",
+          "425/14091"
+        ],
+        "exact_slice_weight": [
+          "5861/6710",
+          "3072/3355"
+        ],
+        "outer_rectangle_weight": [
+          "1024/1307",
+          "6144/6427"
+        ],
+        "population_tail_outer_only": [
+          "507/35840",
+          "3801/28543"
+        ],
+        "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only",
+        "q": [
+          "1/70",
+          "36/283"
+        ],
+        "mass": [
+          "1",
+          "283/1024"
+        ],
+        "rectangle": [
+          [
+            "1/2",
+            "1"
+          ],
+          [
+            "283/2048",
+            "849/2048"
+          ]
+        ],
+        "match": true
+      }
+    ],
+    "scm_strip_match": true,
+    "scm_frozen_margins_exact": true,
+    "scm_exact_host_log": 53116522702,
+    "kit_exact_host_log": 53116510388,
+    "model_exact_host_log": 53116510394,
+    "scm_theory_agreements": [
+      "1/2",
+      "3/4",
+      "1/4"
+    ],
+    "scm_theory_bits": [
+      0,
+      0.18872187554086717,
+      0.18872187554086717
+    ],
+    "lm_reports": [
+      593,
+      7625
+    ],
+    "lm_issues": 753
+  },
+  "navigation": {
+    "actual_ci_tests": 3848,
+    "packets": 1287,
+    "json_records": 1289,
+    "blob_paths": 3870,
+    "source_run": 53116633193,
+    "final_run": 53116698102
+  },
+  "scm": {
+    "actual_host": {
+      "focused": 2016,
+      "accepted": 64,
+      "held": 1952,
+      "source_margins": 96,
+      "aggregate_mass_strip": {
+        "rows": [
+          {
+            "pair": [
+              0,
+              15
+            ],
+            "w": "1/4",
+            "mass_interval": [
+              "9/10",
+              "1"
+            ],
+            "vertices": [
+              [
+                "3/5",
+                "1"
+              ],
+              [
+                "1",
+                "13/15"
+              ],
+              [
+                "1",
+                "1"
+              ]
+            ],
+            "reported_weight": [
+              "1/6",
+              "5/18"
+            ],
+            "reported_tail": [
+              "947/32256",
+              "1703/53760"
+            ],
+            "exact_slice_weight": [
+              "1/4",
+              "1/4"
+            ],
+            "outer_rectangle_weight": [
+              "1/7",
+              "2/5"
+            ],
+            "population_tail_outer_only": [
+              "1073/71680",
+              "2254/20659"
+            ],
+            "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only"
+          },
+          {
+            "pair": [
+              0,
+              15
+            ],
+            "w": "1/2",
+            "mass_interval": [
+              "9/10",
+              "1"
+            ],
+            "vertices": [
+              [
+                "4/5",
+                "1"
+              ],
+              [
+                "1",
+                "4/5"
+              ],
+              [
+                "1",
+                "1"
+              ]
+            ],
+            "reported_weight": [
+              "4/9",
+              "5/9"
+            ],
+            "reported_tail": [
+              "95/4032",
+              "2087/80640"
+            ],
+            "exact_slice_weight": [
+              "1/2",
+              "1/2"
+            ],
+            "outer_rectangle_weight": [
+              "1/3",
+              "2/3"
+            ],
+            "population_tail_outer_only": [
+              "443/35840",
+              "1880/20659"
+            ],
+            "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only"
+          },
+          {
+            "pair": [
+              0,
+              15
+            ],
+            "w": "3/4",
+            "mass_interval": [
+              "9/10",
+              "1"
+            ],
+            "vertices": [
+              [
+                "13/15",
+                "1"
+              ],
+              [
+                "1",
+                "3/5"
+              ],
+              [
+                "1",
+                "1"
+              ]
+            ],
+            "reported_weight": [
+              "13/18",
+              "5/6"
+            ],
+            "reported_tail": [
+              "191/10752",
+              "3239/161280"
+            ],
+            "exact_slice_weight": [
+              "3/4",
+              "3/4"
+            ],
+            "outer_rectangle_weight": [
+              "3/5",
+              "6/7"
+            ],
+            "population_tail_outer_only": [
+              "699/71680",
+              "1506/20659"
+            ],
+            "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only"
+          },
+          {
+            "pair": [
+              1,
+              16
+            ],
+            "w": "1/4",
+            "mass_interval": [
+              "351531/1433600",
+              "429649/1433600"
+            ],
+            "vertices": [
+              [
+                "73/560",
+                "304811/1075200"
+              ],
+              [
+                "73/560",
+                "127643/358400"
+              ],
+              [
+                "219/560",
+                "70457/358400"
+              ],
+              [
+                "219/560",
+                "289489/1075200"
+              ]
+            ],
+            "reported_weight": [
+              "46720/429649",
+              "46720/117177"
+            ],
+            "reported_tail": [
+              "3260932/33161091",
+              "1319084/11053697"
+            ],
+            "exact_slice_weight": [
+              "4672/39059",
+              "14016/39059"
+            ],
+            "outer_rectangle_weight": [
+              "9344/98489",
+              "9344/19249"
+            ],
+            "population_tail_outer_only": [
+              "1073/35840",
+              "632/1955"
+            ],
+            "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only"
+          },
+          {
+            "pair": [
+              1,
+              16
+            ],
+            "w": "1/2",
+            "mass_interval": [
+              "173241/716800",
+              "211739/716800"
+            ],
+            "vertices": [
+              [
+                "73/560",
+                "126521/358400"
+              ],
+              [
+                "73/560",
+                "849/2048"
+              ],
+              [
+                "15791/89600",
+                "849/2048"
+              ],
+              [
+                "30929/89600",
+                "283/2048"
+              ],
+              [
+                "219/560",
+                "283/2048"
+              ],
+              [
+                "219/560",
+                "71579/358400"
+              ]
+            ],
+            "reported_weight": [
+              "9344/39059",
+              "28032/37937"
+            ],
+            "reported_tail": [
+              "2796/37937",
+              "4292/39059"
+            ],
+            "exact_slice_weight": [
+              "4672/19249",
+              "14016/19249"
+            ],
+            "outer_rectangle_weight": [
+              "9344/39059",
+              "28032/37937"
+            ],
+            "population_tail_outer_only": [
+              "443/17920",
+              "32/115"
+            ],
+            "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only"
+          },
+          {
+            "pair": [
+              1,
+              16
+            ],
+            "w": "3/4",
+            "mass_interval": [
+              "341433/1433600",
+              "417307/1433600"
+            ],
+            "vertices": [
+              [
+                "32143/179200",
+                "849/2048"
+              ],
+              [
+                "67183/268800",
+                "849/2048"
+              ],
+              [
+                "72977/268800",
+                "283/2048"
+              ],
+              [
+                "61297/179200",
+                "283/2048"
+              ]
+            ],
+            "reported_weight": [
+              "64286/113811",
+              "367782/417307"
+            ],
+            "reported_tail": [
+              "175548/2769401",
+              "717044/8308203"
+            ],
+            "exact_slice_weight": [
+              "46159/75874",
+              "65969/75874"
+            ],
+            "outer_rectangle_weight": [
+              "9344/19249",
+              "84096/94001"
+            ],
+            "population_tail_outer_only": [
+              "699/35840",
+              "456/1955"
+            ],
+            "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only"
+          },
+          {
+            "pair": [
+              1,
+              17
+            ],
+            "w": "1/4",
+            "mass_interval": [
+              "1026261/1433600",
+              "1254319/1433600"
+            ],
+            "vertices": [
+              [
+                "73/560",
+                "979541/1075200"
+              ],
+              [
+                "73/560",
+                "1"
+              ],
+              [
+                "219/560",
+                "295367/358400"
+              ],
+              [
+                "219/560",
+                "1"
+              ]
+            ],
+            "reported_weight": [
+              "73/1753",
+              "46720/342087"
+            ],
+            "reported_tail": [
+              "19108/1747741",
+              "5210623/341060739"
+            ],
+            "exact_slice_weight": [
+              "6509/114029",
+              "14016/114029"
+            ],
+            "outer_rectangle_weight": [
+              "73/1753",
+              "9344/44239"
+            ],
+            "population_tail_outer_only": [
+              "2393/140840",
+              "2429/72704"
+            ],
+            "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only"
+          },
+          {
+            "pair": [
+              1,
+              17
+            ],
+            "w": "1/2",
+            "mass_interval": [
+              "398151/716800",
+              "486629/716800"
+            ],
+            "vertices": [
+              [
+                "73/560",
+                "351431/358400"
+              ],
+              [
+                "73/560",
+                "1"
+              ],
+              [
+                "128229/358400",
+                "1"
+              ],
+              [
+                "219/560",
+                "257991/358400"
+              ],
+              [
+                "219/560",
+                "346469/358400"
+              ]
+            ],
+            "reported_weight": [
+              "73/633",
+              "46720/132717"
+            ],
+            "reported_tail": [
+              "9028/631101",
+              "3326293/132318849"
+            ],
+            "exact_slice_weight": [
+              "8399/44239",
+              "14016/44239"
+            ],
+            "outer_rectangle_weight": [
+              "73/633",
+              "28032/62927"
+            ],
+            "population_tail_outer_only": [
+              "1133/70420",
+              "1151/36352"
+            ],
+            "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only"
+          },
+          {
+            "pair": [
+              1,
+              17
+            ],
+            "w": "3/4",
+            "mass_interval": [
+              "566343/1433600",
+              "692197/1433600"
+            ],
+            "vertices": [
+              [
+                "207943/1075200",
+                "1"
+              ],
+              [
+                "333797/1075200",
+                "1"
+              ],
+              [
+                "97967/268800",
+                "997/2048"
+              ],
+              [
+                "219/560",
+                "997/2048"
+              ],
+              [
+                "219/560",
+                "271717/358400"
+              ]
+            ],
+            "reported_weight": [
+              "207943/566343",
+              "84096/118991"
+            ],
+            "reported_tail": [
+              "1064745484/41219009883",
+              "4923/118991"
+            ],
+            "exact_slice_weight": [
+              "27087/62927",
+              "42048/62927"
+            ],
+            "outer_rectangle_weight": [
+              "219/779",
+              "84096/118991"
+            ],
+            "population_tail_outer_only": [
+              "2139/140840",
+              "2175/72704"
+            ],
+            "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only"
+          },
+          {
+            "pair": [
+              2,
+              16
+            ],
+            "w": "1/4",
+            "mass_interval": [
+              "586539/1433600",
+              "716881/1433600"
+            ],
+            "vertices": [
+              [
+                "277/560",
+                "409259/1075200"
+              ],
+              [
+                "277/560",
+                "849/2048"
+              ],
+              [
+                "67789/89600",
+                "849/2048"
+              ],
+              [
+                "1",
+                "228139/1075200"
+              ],
+              [
+                "1",
+                "358481/1075200"
+              ]
+            ],
+            "reported_weight": [
+              "35456/124601",
+              "358400/586539"
+            ],
+            "reported_tail": [
+              "2376429308/45979378749",
+              "11468/124601"
+            ],
+            "exact_slice_weight": [
+              "41197/130342",
+              "35840/65171"
+            ],
+            "outer_rectangle_weight": [
+              "35456/124601",
+              "2048/2897"
+            ],
+            "population_tail_outer_only": [
+              "961/35840",
+              "30631/109480"
+            ],
+            "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only"
+          },
+          {
+            "pair": [
+              2,
+              16
+            ],
+            "w": "1/2",
+            "mass_interval": [
+              "408249/716800",
+              "498971/716800"
+            ],
+            "vertices": [
+              [
+                "129837/179200",
+                "849/2048"
+              ],
+              [
+                "87599/89600",
+                "849/2048"
+              ],
+              [
+                "1",
+                "49849/358400"
+              ],
+              [
+                "1",
+                "140571/358400"
+              ]
+            ],
+            "reported_weight": [
+              "86558/136083",
+              "358400/408249"
+            ],
+            "reported_tail": [
+              "598521428/32003047359",
+              "1831658/37694991"
+            ],
+            "exact_slice_weight": [
+              "61007/90722",
+              "35840/45361"
+            ],
+            "outer_rectangle_weight": [
+              "35456/65171",
+              "2048/2331"
+            ],
+            "population_tail_outer_only": [
+              "331/17920",
+              "10471/54740"
+            ],
+            "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only"
+          },
+          {
+            "pair": [
+              2,
+              16
+            ],
+            "w": "3/4",
+            "mass_interval": [
+              "1046457/1433600",
+              "1279003/1433600"
+            ],
+            "vertices": [
+              [
+                "149647/179200",
+                "849/2048"
+              ],
+              [
+                "249233/268800",
+                "283/2048"
+              ],
+              [
+                "1",
+                "283/2048"
+              ],
+              [
+                "1",
+                "849/2048"
+              ]
+            ],
+            "reported_weight": [
+              "299294/348819",
+              "6144/6427"
+            ],
+            "reported_tail": [
+              "16116/1780279",
+              "2044394/96622863"
+            ],
+            "exact_slice_weight": [
+              "202831/232546",
+              "107520/116273"
+            ],
+            "outer_rectangle_weight": [
+              "35456/45361",
+              "6144/6427"
+            ],
+            "population_tail_outer_only": [
+              "363/35840",
+              "11253/109480"
+            ],
+            "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only"
+          },
+          {
+            "pair": [
+              2,
+              17
+            ],
+            "w": "1/4",
+            "mass_interval": [
+              "1261269/1433600",
+              "1"
+            ],
+            "vertices": [
+              [
+                "186069/358400",
+                "1"
+              ],
+              [
+                "1",
+                "902869/1075200"
+              ],
+              [
+                "1",
+                "1"
+              ]
+            ],
+            "reported_weight": [
+              "62023/420423",
+              "358400/1261269"
+            ],
+            "reported_tail": [
+              "2608177217/348323398461",
+              "955328131/116107799487"
+            ],
+            "exact_slice_weight": [
+              "32621/140141",
+              "35840/140141"
+            ],
+            "outer_rectangle_weight": [
+              "277/1957",
+              "2048/5039"
+            ],
+            "population_tail_outer_only": [
+              "1073/286720",
+              "1073/35840"
+            ],
+            "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only"
+          },
+          {
+            "pair": [
+              2,
+              17
+            ],
+            "w": "1/2",
+            "mass_interval": [
+              "633159/716800",
+              "1"
+            ],
+            "vertices": [
+              [
+                "274759/358400",
+                "1"
+              ],
+              [
+                "1",
+                "274759/358400"
+              ],
+              [
+                "1",
+                "1"
+              ]
+            ],
+            "reported_weight": [
+              "274759/633159",
+              "358400/633159"
+            ],
+            "reported_tail": [
+              "1042298987/174858887871",
+              "1167425923/174858887871"
+            ],
+            "exact_slice_weight": [
+              "34511/70351",
+              "35840/70351"
+            ],
+            "outer_rectangle_weight": [
+              "277/837",
+              "2048/3045"
+            ],
+            "population_tail_outer_only": [
+              "443/143360",
+              "443/17920"
+            ],
+            "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only"
+          },
+          {
+            "pair": [
+              2,
+              17
+            ],
+            "w": "3/4",
+            "mass_interval": [
+              "1271367/1433600",
+              "1"
+            ],
+            "vertices": [
+              [
+                "912967/1075200",
+                "1"
+              ],
+              [
+                "1",
+                "196167/358400"
+              ],
+              [
+                "1",
+                "1"
+              ]
+            ],
+            "reported_weight": [
+              "912967/1271367",
+              "358400/423789"
+            ],
+            "reported_tail": [
+              "520339577/117037384341",
+              "1803719299/351112153023"
+            ],
+            "exact_slice_weight": [
+              "105423/141263",
+              "107520/141263"
+            ],
+            "outer_rectangle_weight": [
+              "831/1391",
+              "6144/7141"
+            ],
+            "population_tail_outer_only": [
+              "699/286720",
+              "699/35840"
+            ],
+            "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only"
+          },
+          {
+            "pair": [
+              0,
+              16
+            ],
+            "w": "1/4",
+            "mass_interval": [
+              "16857/40960",
+              "20603/40960"
+            ],
+            "vertices": [
+              [
+                "1/2",
+                "11737/30720"
+              ],
+              [
+                "1/2",
+                "849/2048"
+              ],
+              [
+                "1967/2560",
+                "849/2048"
+              ],
+              [
+                "1",
+                "6617/30720"
+              ],
+              [
+                "1",
+                "10363/30720"
+              ]
+            ],
+            "reported_weight": [
+              "1024/3571",
+              "10240/16857"
+            ],
+            "reported_tail": [
+              "1957276/33393717",
+              "11852/124985"
+            ],
+            "exact_slice_weight": [
+              "1199/3746",
+              "1024/1873"
+            ],
+            "outer_rectangle_weight": [
+              "1024/3571",
+              "2048/2897"
+            ],
+            "population_tail_outer_only": [
+              "1009/35840",
+              "8275/28543"
+            ],
+            "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only"
+          },
+          {
+            "pair": [
+              0,
+              16
+            ],
+            "w": "1/2",
+            "mass_interval": [
+              "11763/20480",
+              "14377/20480"
+            ],
+            "vertices": [
+              [
+                "3759/5120",
+                "849/2048"
+              ],
+              [
+                "2533/2560",
+                "849/2048"
+              ],
+              [
+                "1",
+                "1523/10240"
+              ],
+              [
+                "1",
+                "4137/10240"
+              ]
+            ],
+            "reported_weight": [
+              "2506/3921",
+              "10240/11763"
+            ],
+            "reported_tail": [
+              "673588/23302503",
+              "1079/19605"
+            ],
+            "exact_slice_weight": [
+              "1765/2614",
+              "1024/1307"
+            ],
+            "outer_rectangle_weight": [
+              "1024/1873",
+              "2048/2331"
+            ],
+            "population_tail_outer_only": [
+              "379/17920",
+              "6038/28543"
+            ],
+            "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only"
+          },
+          {
+            "pair": [
+              0,
+              16
+            ],
+            "w": "3/4",
+            "mass_interval": [
+              "6039/8192",
+              "7381/8192"
+            ],
+            "vertices": [
+              [
+                "865/1024",
+                "849/2048"
+              ],
+              [
+                "1439/1536",
+                "283/2048"
+              ],
+              [
+                "1",
+                "283/2048"
+              ],
+              [
+                "1",
+                "849/2048"
+              ]
+            ],
+            "reported_weight": [
+              "1730/2013",
+              "6144/6427"
+            ],
+            "reported_tail": [
+              "4332/224945",
+              "425/14091"
+            ],
+            "exact_slice_weight": [
+              "5861/6710",
+              "3072/3355"
+            ],
+            "outer_rectangle_weight": [
+              "1024/1307",
+              "6144/6427"
+            ],
+            "population_tail_outer_only": [
+              "507/35840",
+              "3801/28543"
+            ],
+            "scope": "positive linear-fractional objective over exact mass-strip polygon; population-tail outer only"
+          }
+        ],
+        "phone_observed": false,
+        "causality_established": false,
+        "scope": "ordinary synthetic aggregate mass interval, exact polygon vertices and reported mixture bounds"
+      },
+      "actual_sensing": false,
+      "actual_communication": false,
+      "entity_identified": false,
+      "measured_false_positive_rate": null
+    },
+    "source_run": 53116522702,
+    "raw": {
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "abc41583e8a0b48e0204c5604a4ef594512ab27b",
+      "path": "benchmarks/results/scm-gate002-r218-next-lineage-scope.json",
+      "blob": "6f3b69bbb0168342f1e6b8103f07b714e14758e5"
+    },
+    "theory": {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "096939bf7281b1818d51dd144c6b00cebea183b9",
+      "path": "research/integration/scm/2027-01-01-r218-selection-direction-boundary.json",
+      "blob": "1886f9d5890a984c81b7489e37ce4b292a4e8bbf"
+    },
+    "scope": "Ordinary mathematical and synthetic only."
+  },
+  "model": {
+    "observed": {
+      "models": 364,
+      "full": 364,
+      "abbreviated": 0,
+      "code": 16,
+      "code_license_unknown": 2
+    },
+    "watch": {
+      "round": 218,
+      "catalogs": [
+        {
+          "url": "https://huggingface.co/Qwen/models",
+          "response_obtained": true
+        },
+        {
+          "url": "https://huggingface.co/deepseek-ai/models",
+          "response_obtained": true
+        },
+        {
+          "url": "https://huggingface.co/nvidia/models",
+          "response_obtained": true
+        },
+        {
+          "url": "https://huggingface.co/Wan-AI/models",
+          "response_obtained": true
+        },
+        {
+          "url": "https://huggingface.co/Alibaba-NLP/models",
+          "response_obtained": true
+        }
+      ],
+      "metadata": [
+        {
+          "requested": "Qwen/Qwen4-35B-A3B",
+          "id": "Qwen/Qwen4-35B-A3B",
+          "sha": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+          "license": "apache-2.0",
+          "tag": "apache-2.0",
+          "match": true,
+          "prior": "c93e56b88723044caa5fb44d752795e41f7a0cc8",
+          "prior_license": "apache-2.0",
+          "error": false
+        },
+        {
+          "requested": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "sha": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+          "tag": "mit",
+          "match": true,
+          "prior": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+          "prior_license": "mit",
+          "error": false
+        },
+        {
+          "requested": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+          "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+          "sha": "ce8aed8438f7c3a6987c39e6fe1f75744dbc2d36",
+          "license": "other",
+          "name": "openmdw-1.1",
+          "tag": "other",
+          "match": true,
+          "prior": "ce8aed8438f7c3a6987c39e6fe1f75744dbc2d36",
+          "prior_license": "openmdw-1.1",
+          "error": false
+        },
+        {
+          "requested": "Wan-AI/Wan2.2-TI2V-5B",
+          "id": "Wan-AI/Wan2.2-TI2V-5B",
+          "sha": "921dbaf3f1674a56f47e83fb80a34bac8a8f203e",
+          "license": "apache-2.0",
+          "tag": "apache-2.0",
+          "match": true,
+          "prior": "921dbaf3f1674a56f47e83fb80a34bac8a8f203e",
+          "prior_license": "apache-2.0",
+          "error": false
+        },
+        {
+          "requested": "Alibaba-NLP/core-reranker-2b",
+          "match": false,
+          "error": true
+        }
+      ],
+      "registry_blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
+      "model_refs": 364,
+      "scope": "reference metadata only; no weights, inference, deployment or rights enlargement; uncertain changes held"
+    },
+    "actual_native_devices": 0,
+    "authorization": false
+  },
+  "dataset": {
+    "records": 74,
+    "unique": 74,
+    "release_blobs_exact": true,
+    "releases": 25,
+    "raw_publication": false,
+    "complete_account_export": false,
+    "screened": 74
+  },
+  "owner_site_designation": {
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "site_name_th": "สวนสาระธรรมวาสนาบารมี",
+    "scope": "owner-designated first terrestrial site, public POI only",
+    "land_rights": null,
+    "build_permission": null,
+    "peace_efficacy": null
+  },
+  "review": [
+    {
+      "id": "CORE:Quantum-Gravity-Research",
+      "unmerged": true,
+      "sha": "08979384dee9d15d189ac1281e1c08211515d78f"
+    },
+    {
+      "id": "CORE:Contactless-Propulsion-Research",
+      "unmerged": true,
+      "sha": "6e9f1c5cba55e1e7826f6fa98ff9364a4a5fbd78"
+    },
+    {
+      "id": "CORE:AI-Social-Universe",
+      "unmerged": true,
+      "sha": "b94c28a3c9ca5fed296f85d51ddb6c1367a33546"
+    },
+    {
+      "id": "CORE:Ketskaew-Chulamani-Research",
+      "unmerged": true,
+      "sha": "6b8f3c4edae621f04d7fa8cd30017511be4612f2"
+    }
+  ],
+  "publication": {
+    "policy": {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "05f1e7542386bc2f7ced0011eb837b0d730a1d28",
+      "path": "research/integration/GITHUB_FIRST_RESEARCH_PUBLICATION_2027-01-01.md",
+      "blob": "2ad8707a0b72a89c874f67e221a03200bb3ae9ad"
+    },
+    "examples": [
+      {
+        "lane": "SCM",
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "commit": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+        "path": "research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md",
+        "blob": "7679c183f1d0e0b64f5328287359b9cc7fa08f36",
+        "link": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/fc8ffa34342879c87d2c394c9f5028f03919e7d6/research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md"
+      },
+      {
+        "lane": "AWG",
+        "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+        "commit": "3013cc971eceff6867ee3bdeda3b4fb24ff475d7",
+        "path": "docs/aw_g03ji_rao_rice_matched_water_productivity.json",
+        "blob": "93a0c6acb7f83ccc0b511e874e545a7c33123354",
+        "link": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/3013cc971eceff6867ee3bdeda3b4fb24ff475d7/docs/aw_g03ji_rao_rice_matched_water_productivity.json"
+      },
+      {
+        "lane": "AIR",
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "commit": "8bf2436fc2dc8c46746881b7e06311bf7b01eaed",
+        "path": "research/external-sources/2027-01-01-air-nitrogen.md",
+        "blob": "76ccc2575543434ae403a852f8566b3c5844d020",
+        "link": "https://github.com/KitvisetLabs/Pangola-Grass/blob/8bf2436fc2dc8c46746881b7e06311bf7b01eaed/research/external-sources/2027-01-01-air-nitrogen.md"
+      },
+      {
+        "lane": "FUEL",
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "commit": "c4ca0cda06a864b04d0c8051fb326be182942fb8",
+        "path": "research/external-sources/2027-01-01-biomass-fuels.md",
+        "blob": "50d3cef4ba9add5ecd6a5ab9ddb85bdbb4b1f469",
+        "link": "https://github.com/KitvisetLabs/Pangola-Grass/blob/c4ca0cda06a864b04d0c8051fb326be182942fb8/research/external-sources/2027-01-01-biomass-fuels.md"
+      },
+      {
+        "lane": "FOOD",
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "commit": "7490935b601781965bc1e6713c07c1cdabd76237",
+        "path": "research/operations/PG_R204_FOOD_KEBS_PRODUCT_SITE_GATE_2027-01-01.md",
+        "blob": "107f9616d6b04d2290902c92615315ce26e8aabc",
+        "link": "https://github.com/KitvisetLabs/Pangola-Grass/blob/7490935b601781965bc1e6713c07c1cdabd76237/research/operations/PG_R204_FOOD_KEBS_PRODUCT_SITE_GATE_2027-01-01.md"
+      }
+    ],
+    "all_16_internal_required": true,
+    "external_credit_required": true,
+    "queue_repair": {
+      "scheduled_captions_checked": 16,
+      "exact_internal_after_repair": 16,
+      "posts_created": 0,
+      "schedule_changed": false,
+      "already_sent_scm_not_duplicated": true,
+      "scope": "Scheduled posts readback only; sent delivery not asserted."
+    },
+    "queue_repair_followup": {
+      "sent_pairs_verified": 2,
+      "sent_captions_exact": 4,
+      "scope": "PG and civilian CP posts sent with exact internal artifact; no duplicate."
+    }
+  },
+  "prior_ci": {
+    "central": 53115928973,
+    "handoff": 53115968471,
+    "success": true,
+    "scope": "Central/handoff success only",
+    "lkl_original_run": 53115635700,
+    "lkl_original_conclusion": "failure",
+    "lkl_diagnostic": 53116440213,
+    "lkl_correction": 53116727567
+  },
+  "ci_summary": "R217 central and handoff success, LKL R302 initially failed at126.1; R218 correction preserved and awaiting CI. R218 scoped UQ/Kit/model, AW3848, PG, Love, QGR/CP, AISU/KC, LMH passed; SCM theory CI pending at snapshot.",
+  "lkl_correction": {
+    "original": "b4308c0ef76ca8b5ff732f183979c17e960fa382",
+    "run": 53115635700,
+    "job": 164479139500,
+    "diagnostic": "d6301b26353b520c3cf5ba009f94b8d020780917",
+    "diagnostic_run": 53116440213,
+    "corrected": "7f519a507d2e2fca21791713da3036c37d58b0f4",
+    "corrected_run": 53116727567,
+    "scope": "Exact source-row correction; no claim of new rows until CI succeeds"
+  }
+}

@@ -1,4 +1,7 @@
 
+## R218 | 2027-01-01
+Independent A11/B5, 46/46 exact pins, mass-strip and opposite selection direction, LKL original failure retained and correction pending. Research-owner: Kanutsanan Pongpanna.
+
 ## SCM R218 | 2027-01-01
 Equal coverage but selection-only opposite agreement directions and equal MI. Research-owner: Kanutsanan Pongpanna.
 
