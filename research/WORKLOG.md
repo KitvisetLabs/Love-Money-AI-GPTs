@@ -594,3 +594,5 @@ undefined
 - [R289](LM-HIST-REL-R289.md): repeated76 local Q1 cells; FY69 nine-month proxy80687 vs stock9870; prior revision+12083, blank/dash held.
 
 - [SCM R212 energy/flux](integration/scm/2027-01-01-r212-energy-density-flux-meaning-boundary.md): equal energy density with opposite flux, static contrast; no measured effect.
+
+- [R212 integration](integration/CROSS_PROJECT_INTEGRATION_R212.md): 46 current/46 prior exact, reporting weights and theory energy flux; source CI passed.

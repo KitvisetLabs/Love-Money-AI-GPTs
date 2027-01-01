@@ -391,3 +391,5 @@ jobs:
       - run: python research/verify_lm_hist_rel_r289.py
 
       - run: python research/integration/scm/verify_r212_energy_density_flux_meaning_boundary.py
+
+      - run: python research/integration/verify_cross_project_integration_r212.py
