@@ -92812,5 +92812,14 @@
     },
     "g2_card_exact": true,
     "g2_blank_fields": 17
+  },
+  "r308_root_initial_failure": {
+    "commit": "8ed1b47a0e58685f34d88f3a0bc92806b7b2679c",
+    "run": 53282023036,
+    "job": 165006683171,
+    "step": 562,
+    "scope": "Python clipped-response return could be int and /2 became binary float; promote clipping constants and divisor to Fraction. Exact witness data unchanged; no tolerance added or removed assertions.",
+    "corrected_path": "research/integration/scm/verify_r308_continuous_arm_dependence.py",
+    "corrected_status": "pending"
   }
 }
