@@ -1,0 +1,106 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "LM-STRATEGY-G0-R299-FY74-TRIPLE-GAPS",
+  "scope": "Three source vintage classifications, not payment evidence",
+  "year": "FY1974",
+  "unit": "million THB",
+  "sources": [
+    {
+      "author": "World Bank/DLA/BOT",
+      "date": "1976-10-29",
+      "url": "https://documents1.worldbank.org/curated/en/912421468303648948/pdf/multi0page.pdf#page=127",
+      "table": "5.7"
+    },
+    {
+      "author": "Jacob Meerman, World Bank/DLA/BOT",
+      "date": "1978-11",
+      "url": "https://documents1.worldbank.org/curated/en/332001468914376672/pdf/Thailand-an-analysis-of-fiscal-activity-in-Thailand.pdf#page=76",
+      "table": "A-7"
+    },
+    {
+      "author": "World Bank/DLA/BOT",
+      "date": "1983-08-31",
+      "url": "https://documents1.worldbank.org/curated/en/415351468334300207/pdf/multi-page.pdf#page=97",
+      "table": "5.6"
+    }
+  ],
+  "rights": "public factual arithmetic and citation only",
+  "fields": [
+    "tax_other",
+    "current",
+    "printed_surplus",
+    "capital",
+    "printed_deficit",
+    "transfer",
+    "grants_loans",
+    "vehicle_registration",
+    "loans_reserves",
+    "cash_balances"
+  ],
+  "v1976": [
+    2259,
+    1407,
+    850,
+    1006,
+    -154,
+    1234,
+    592,
+    642,
+    140,
+    -1220
+  ],
+  "v1978": [
+    1617,
+    1407,
+    210,
+    1006,
+    -796,
+    1234,
+    642,
+    592,
+    140,
+    -578
+  ],
+  "v1983": [
+    2857,
+    4712,
+    -2455,
+    1765,
+    -4220,
+    4651,
+    4651,
+    null,
+    140,
+    -571
+  ],
+  "derived_surplus": [
+    852,
+    210,
+    -1855
+  ],
+  "printed_minus_derived_surplus": [
+    -2,
+    0,
+    -600
+  ],
+  "direct_deficit": [
+    -154,
+    -796,
+    -3620
+  ],
+  "printed_minus_direct_deficit": [
+    0,
+    0,
+    -600
+  ],
+  "financing": [
+    154,
+    796,
+    4220
+  ],
+  "registration_1983_dash_not_zero": true,
+  "actual_local_receipt": null,
+  "revision_cause": null,
+  "accepted_endpoint": null,
+  "next": "FY75 triple vintage status and scope differences including preliminary 1976 table."
+}

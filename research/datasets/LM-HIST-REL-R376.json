@@ -1,0 +1,84 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "LM-HIST-REL-R376",
+  "scope": "1977 stock vs two non-equivalent flow publications, Thailand",
+  "source": {
+    "author": "World Bank 1983 report 4366-TH; BOT and NESDB original sources",
+    "date": "1983-08-31",
+    "stock": "https://documents1.worldbank.org/curated/en/415351468334300207/pdf/multi-page.pdf#page=84",
+    "nesdb": "https://documents1.worldbank.org/curated/en/415351468334300207/pdf/multi-page.pdf#page=48",
+    "bot": "https://documents1.worldbank.org/curated/en/415351468334300207/pdf/multi-page.pdf#page=65",
+    "rights": "public citation and independently derived factual arithmetic",
+    "accessed": "2027-01-02"
+  },
+  "unit_stock": "USD million, integer tenths",
+  "fields": [
+    "gold",
+    "SDR",
+    "IMF",
+    "FX",
+    "authority",
+    "bank_assets",
+    "bank_liabs",
+    "bank_net",
+    "total"
+  ],
+  "dec1976": [
+    952,
+    336,
+    389,
+    17252,
+    18929,
+    3445,
+    7530,
+    -4085,
+    14844
+  ],
+  "dec1977": [
+    1019,
+    371,
+    407,
+    17352,
+    19149,
+    4355,
+    11310,
+    -6955,
+    12194
+  ],
+  "delta": [
+    67,
+    35,
+    18,
+    100,
+    220,
+    910,
+    3780,
+    -2870,
+    -2650
+  ],
+  "nesdb_usd_tenths": {
+    "current": -11105,
+    "capital_components": [
+      1061,
+      129,
+      3464,
+      -241,
+      170,
+      6174,
+      435
+    ],
+    "flow_increase": 87,
+    "stock_minus_flow": -2737
+  },
+  "bot_thb_tenths": {
+    "current": -223917,
+    "capital": 139669,
+    "errors": 8869,
+    "reserve_increase_sign_negative": 75379
+  },
+  "same_scope": null,
+  "currency_conversion": null,
+  "actual_gold_mass": null,
+  "actual_cash": null,
+  "next": "1978 valuation-method break and stock/flow reconciliation by source."
+}

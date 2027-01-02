@@ -1,0 +1,58 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "SCM-R299-POOLED-SUPPORT-BOUNDS",
+  "scope": "Synthetic partial identification with outcome in [0,1], no real observation or causal claim",
+  "prior": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/91a37e2534fd2bde322d97473a772b0ea0cf2ce4/research/integration/scm/2027-01-02-r298-scm-one-joint-support.json",
+  "cells": [
+    {
+      "id": "30X",
+      "n_A": 2,
+      "n_B": 1,
+      "A": 0,
+      "B": 0
+    },
+    {
+      "id": "50Y",
+      "n_A": 2,
+      "n_B": 0,
+      "A": 0,
+      "B": null
+    },
+    {
+      "id": "30Y",
+      "n_A": 0,
+      "n_B": 1,
+      "A": null,
+      "B": 1
+    },
+    {
+      "id": "50X",
+      "n_A": 0,
+      "n_B": 2,
+      "A": null,
+      "B": 1
+    }
+  ],
+  "pooled_target_count": 8,
+  "support_weight": "3/8",
+  "pooled_bounds": [
+    "0",
+    "5/8"
+  ],
+  "equal_cell_bounds": [
+    "0",
+    "3/4"
+  ],
+  "lower_missing": [
+    0,
+    1,
+    1
+  ],
+  "upper_missing": [
+    1,
+    0,
+    0
+  ],
+  "actual_causal_claim": null,
+  "next": "Compare target weights and alternative missing-cell bounds; no extrapolation."
+}
