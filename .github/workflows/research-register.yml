@@ -1004,3 +1004,9 @@ jobs:
       - run: python research/integration/verify_LM_STRATEGY_G0_R307_FY81_82_PRELIMINARY_SCOPE.py
 
       - run: python research/integration/verify_cross_project_integration_r307.py
+
+      - run: python research/verify_lm_hist_rel_r385.py
+
+      - run: python research/integration/scm/verify_r308_continuous_arm_dependence.py
+
+      - run: python research/integration/verify_LM_STRATEGY_G0_R308_FY82_83_ESTIMATE_SCOPE.py
