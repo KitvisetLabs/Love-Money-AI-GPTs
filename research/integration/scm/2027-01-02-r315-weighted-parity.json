@@ -1,0 +1,122 @@
+{
+  "id": "SCM-R315",
+  "research_owner": "Kanutsanan Pongpanna",
+  "scope": "weighted occupancy synthetic three-way pairwise margins, not actual sensing or response",
+  "even": [
+    0,
+    3,
+    5,
+    6
+  ],
+  "odd": [
+    1,
+    2,
+    4,
+    7
+  ],
+  "profiles": [
+    {
+      "N": 1,
+      "tables": 2,
+      "ordered_pairs": 4,
+      "maps_checked": 1024,
+      "max_abs_numerator": 4,
+      "denominator": 4
+    },
+    {
+      "N": 2,
+      "tables": 3,
+      "ordered_pairs": 9,
+      "maps_checked": 2304,
+      "max_abs_numerator": 8,
+      "denominator": 8
+    },
+    {
+      "N": 3,
+      "tables": 4,
+      "ordered_pairs": 16,
+      "maps_checked": 4096,
+      "max_abs_numerator": 12,
+      "denominator": 12
+    },
+    {
+      "N": 4,
+      "tables": 5,
+      "ordered_pairs": 25,
+      "maps_checked": 6400,
+      "max_abs_numerator": 16,
+      "denominator": 16
+    },
+    {
+      "N": 5,
+      "tables": 6,
+      "ordered_pairs": 36,
+      "maps_checked": 9216,
+      "max_abs_numerator": 20,
+      "denominator": 20
+    },
+    {
+      "N": 6,
+      "tables": 7,
+      "ordered_pairs": 49,
+      "maps_checked": 12544,
+      "max_abs_numerator": 24,
+      "denominator": 24
+    },
+    {
+      "N": 7,
+      "tables": 8,
+      "ordered_pairs": 64,
+      "maps_checked": 16384,
+      "max_abs_numerator": 28,
+      "denominator": 28
+    },
+    {
+      "N": 8,
+      "tables": 9,
+      "ordered_pairs": 81,
+      "maps_checked": 20736,
+      "max_abs_numerator": 32,
+      "denominator": 32
+    },
+    {
+      "N": 9,
+      "tables": 10,
+      "ordered_pairs": 100,
+      "maps_checked": 25600,
+      "max_abs_numerator": 36,
+      "denominator": 36
+    },
+    {
+      "N": 10,
+      "tables": 11,
+      "ordered_pairs": 121,
+      "maps_checked": 30976,
+      "max_abs_numerator": 40,
+      "denominator": 40
+    },
+    {
+      "N": 11,
+      "tables": 12,
+      "ordered_pairs": 144,
+      "maps_checked": 36864,
+      "max_abs_numerator": 44,
+      "denominator": 44
+    },
+    {
+      "N": 12,
+      "tables": 13,
+      "ordered_pairs": 169,
+      "maps_checked": 43264,
+      "max_abs_numerator": 48,
+      "denominator": 48
+    }
+  ],
+  "ordered_pairs": 818,
+  "stable_map_checks": 209408,
+  "proof": "For fixed pairwise margins N, let n000=t. The other entry along each binary axis equals N−t; adjacency propagates parity, so all even cells t and odd cells N−t. For two arms a,b, normalized stable response difference=(b−a)(sum_even f−sum_odd f)/(4N). For f in [0,1]^8 exact bound |b−a|/N, attained by binary parity response; zero by constant map. All 256 binary vertices enumerated for every pair and N=1..12.",
+  "actual_measurement": null,
+  "actual_sensing": null,
+  "actual_effect": null,
+  "next": "Vary pairwise margins/common support and distinguish missing strata from changed weights."
+}
