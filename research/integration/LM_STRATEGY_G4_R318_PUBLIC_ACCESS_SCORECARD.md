@@ -19,3 +19,5 @@ Research-owner: Kanutsanan Pongpanna
 **R319 dated descriptor supplement:** [Kanchanaburi reported 33.5/35km, 20/10/7 THB and cash acceptance](LM_STRATEGY_G4_R319_KANCHANABURI_SOURCE_BOUNDARY.md). Historical schedule/fare descriptors differ by source date; no actual farebox inference.
 
 **R321 announced timetable supplement:** [free trial, fare start, February 24 timetable change and cash for non-smartphone riders](LM_STRATEGY_G4_R321_KANCHANABURI_TIMETABLE_CHANGE.md). Conditional schedule counts not actual trips.
+
+**R330 optional feedback safeguard:** [BMA respondent coverage and municipal channel evidence](LM_STRATEGY_G4_R330_FEEDBACK_COVERAGE.md). Service and appeal remain independent of any rating; record case funnel and missing denominators instead of equating response with approval. No actual local service claim.

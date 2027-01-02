@@ -1,0 +1,58 @@
+{
+  "id": "LM-STRATEGY-G4-R330-FEEDBACK-COVERAGE",
+  "research_owner": "Kanutsanan Pongpanna",
+  "source_bma": "https://openpolicy.bangkok.go.th/policy/043",
+  "source_study": "https://doi.org/10.3390/socsci13120666",
+  "source_attribution": "Bangkok Metropolitan Administration 2568 policy043; Prachumrasee et al. 2024 municipalities study, citation-only 2027-01-02",
+  "reported_rated_case_share": "<50%",
+  "reported_satisfied_among_rated": ">80%",
+  "header_district_pct": 83,
+  "header_city_pct": 78,
+  "header_update_valid": false,
+  "matched_cohort": false,
+  "study_purposive_officers": 52,
+  "study_municipalities": [
+    "Khon Kaen",
+    "Nakhon Ratchasima",
+    "Udon Thani",
+    "Ubon Ratchathani"
+  ],
+  "funnel": [
+    "reported",
+    "review_eligible",
+    "operator_resolved",
+    "optionally_rated",
+    "resident_confirmed",
+    "reopened"
+  ],
+  "ratings_required_for_service": false,
+  "offline_assisted_fallback": true,
+  "case_counts_not_people": true,
+  "hypothetical": [
+    {
+      "label": "A",
+      "cases": 100,
+      "rated": 40,
+      "positive": 36,
+      "bounds": [
+        36,
+        96
+      ]
+    },
+    {
+      "label": "B",
+      "cases": 100,
+      "rated": 80,
+      "positive": 56,
+      "bounds": [
+        56,
+        76
+      ]
+    }
+  ],
+  "actual_local_access": null,
+  "actual_local_remedy": null,
+  "actual_local_satisfaction": null,
+  "actual_partner": null,
+  "next": "same-period case funnel and aggregate denominator with permission; no contact or ranking"
+}

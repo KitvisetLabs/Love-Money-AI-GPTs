@@ -1,0 +1,108 @@
+{
+  "id": "SCM-R330-DEPENDENCE",
+  "research_owner": "Kanutsanan Pongpanna",
+  "scope": "toy common map [1,1,0,0]; A retains two, B retains three; uniform per-arm marginals, dependence free",
+  "A_masks": [
+    3,
+    5,
+    6,
+    9,
+    10,
+    12
+  ],
+  "B_masks": [
+    7,
+    11,
+    13,
+    14
+  ],
+  "high_B_columns": [
+    0,
+    1
+  ],
+  "zero_A_row": 5,
+  "denominator": 60,
+  "lower": [
+    [
+      3,
+      3,
+      2,
+      2
+    ],
+    [
+      3,
+      3,
+      2,
+      2
+    ],
+    [
+      3,
+      3,
+      2,
+      2
+    ],
+    [
+      3,
+      3,
+      2,
+      2
+    ],
+    [
+      3,
+      3,
+      2,
+      2
+    ],
+    [
+      0,
+      0,
+      5,
+      5
+    ]
+  ],
+  "upper": [
+    [
+      2,
+      2,
+      3,
+      3
+    ],
+    [
+      2,
+      2,
+      3,
+      3
+    ],
+    [
+      2,
+      2,
+      3,
+      3
+    ],
+    [
+      2,
+      2,
+      3,
+      3
+    ],
+    [
+      2,
+      2,
+      3,
+      3
+    ],
+    [
+      5,
+      5,
+      0,
+      0
+    ]
+  ],
+  "actual_effect": null,
+  "not_empirical_probability": true,
+  "bound": [
+    "0",
+    "1/6"
+  ],
+  "independent": "1/12"
+}

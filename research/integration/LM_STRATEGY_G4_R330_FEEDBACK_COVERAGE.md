@@ -1,0 +1,6 @@
+# G4 optional feedback coverage safeguard
+Research-owner: Kanutsanan Pongpanna
+
+[BMA policy043, OKR2568](https://openpolicy.bangkok.go.th/policy/043): fewer than half of complaint cases rated; rated-case satisfaction described >80%; separate header83% district/78% city, invalid timestamp. Different populations/periods cannot be pooled. Feedback used in performance appraisal, but rating is not all-case approval, remedy, or access. [Prachumrasee et al. 2024](https://doi.org/10.3390/socsci13120666) purposive52 officers in four Thai municipalities, describes in-person/online routes; not resident outcome estimates or known partners. Citation only.
+
+Use a same-period aggregate funnel: reported, review eligible, operator resolved, voluntarily rated, resident confirmed, reopened. No rating requirement for access, service or appeal; offer offline/assisted path, respect nonresponse, no resident identifiers. Hypothetical 36 of40 rated/100 vs56 of80/100 ranks90% vs70% among respondents, but all-case latent positive bounds36–96% vs56–76%, rankings reversible. Not BMA percentages or all residents. All local actual outcomes null. [Data](LM_STRATEGY_G4_R330_FEEDBACK_COVERAGE.json). No contact or deployment.
