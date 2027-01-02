@@ -882,3 +882,11 @@ jobs:
       - run: python research/integration/verify_LM_STRATEGY_G0_R292_FY74_GRANT_ACCOUNT_CROSSWALK.py
 
       - run: python research/integration/verify_cross_project_integration_r292.py
+
+      - run: python research/verify_lm_hist_rel_r370.py
+
+      - run: python research/integration/scm/verify_r293_visibility_hinge_deficit_inverse.py
+
+      - run: python research/integration/verify_LM_STRATEGY_G0_R293_FY75_FY76_VINTAGE_STATUS.py
+
+      - run: python research/integration/verify_cross_project_integration_r293.py

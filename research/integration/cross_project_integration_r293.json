@@ -1,0 +1,3480 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "schema_version": 2,
+  "round": "R293",
+  "date": "2027-01-02",
+  "scope": "A11/B5 independent plus additive PG-CARBON direct external Pangola total C, LM strategy; actual endpoints null",
+  "prior": {
+    "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+    "sha": "ec1db04d782586f4a12e4e91c50daab7a8556c9a",
+    "path": "research/integration/cross_project_integration_r292.json",
+    "blob": "cc2d03331d1e93b93bd868fc3ea216ad076c8988",
+    "historical_pins_reread": 55,
+    "mismatch": 0
+  },
+  "pins": [
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "04fe840668fd24c0e2b6bbb8f03c3b5b161889d7",
+      "path": "research/datasets/LM-HIST-REL-R370.json",
+      "blob": "0b5b44c725fcf6f39fe99594e7d31fad389647c2",
+      "exact": true,
+      "lane": "LM",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266556183,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53266556140,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "04fe840668fd24c0e2b6bbb8f03c3b5b161889d7",
+      "path": "research/LM-HIST-REL-R370.md",
+      "blob": "0dcb96dd380e44a4a6e97ce727916969ed5b5f90",
+      "exact": true,
+      "lane": "LM",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266556183,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53266556140,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "04fe840668fd24c0e2b6bbb8f03c3b5b161889d7",
+      "path": "research/integration/scm/2027-01-02-r293-visibility-hinge-deficit-inverse.json",
+      "blob": "1d31056ec9d259b14378e134adde2cd4d7433eab",
+      "exact": true,
+      "lane": "SCM",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266556183,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53266556140,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "04fe840668fd24c0e2b6bbb8f03c3b5b161889d7",
+      "path": "research/integration/scm/2027-01-02-r293-visibility-hinge-deficit-inverse.md",
+      "blob": "69220f066ff30e7e1ec779e666cdeb937e84549e",
+      "exact": true,
+      "lane": "SCM",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266556183,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53266556140,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "04fe840668fd24c0e2b6bbb8f03c3b5b161889d7",
+      "path": "research/integration/LM_STRATEGY_G0_R293_FY75_FY76_VINTAGE_STATUS.json",
+      "blob": "531f8af455a2fc3d38b7ddab8064a718644dfc45",
+      "exact": true,
+      "lane": "Strategy",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266556183,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53266556140,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "04fe840668fd24c0e2b6bbb8f03c3b5b161889d7",
+      "path": "research/integration/LM_STRATEGY_G0_R293_FY75_FY76_VINTAGE_STATUS.md",
+      "blob": "7ca284361ef4c2b41c0487a95a588ee1018e93b6",
+      "exact": true,
+      "lane": "Strategy",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266556183,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53266556140,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Quantum-Gravity-Research",
+      "sha": "1a067333843af1e860c28f2751f3242892eaae6b",
+      "path": "research_tracks/QGR-008_PHASE379_DASSANENA_PANHA_SAMANANTARA_SAHAJATA_2026-12-31.md",
+      "blob": "f8006805b9286c8025bcfffdfabe7d17a1078945",
+      "lane": "QGR",
+      "review": "review PR unmerged",
+      "ci": [],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Quantum-Gravity-Research",
+      "sha": "1a067333843af1e860c28f2751f3242892eaae6b",
+      "path": "research_tracks/QGR-009_PHASE372_PARITY_TWENTY_EIGHTH_LIMIT_2026-12-31.md",
+      "blob": "9f79c2b16b26baf2e10365378dedb2c20375edc4",
+      "lane": "QGR",
+      "review": "review PR unmerged",
+      "ci": [],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Quantum-Gravity-Research",
+      "sha": "1a067333843af1e860c28f2751f3242892eaae6b",
+      "path": "research_tracks/QGR-008_G_PHASE203_SCM2_TOY_CONTEXT_SCOPE_VERSION_NAMESPACE_ISSUER_2026-12-31.md",
+      "blob": "c632ec6ccb3b1aa7288b898e4ac9f6fc3092e7de",
+      "lane": "SCM",
+      "review": "review PR unmerged",
+      "ci": [],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Contactless-Propulsion-Research",
+      "sha": "cdd81b0c5e4168b84e079908d147f0b60863d2fc",
+      "path": "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_LOSS_NORMALIZATION_COMPARISON_2026-12-31.md",
+      "blob": "4b3724082317e9743c2462de4aedf92e6184dc33",
+      "lane": "CP",
+      "review": "review PR unmerged",
+      "ci": [],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "05f1e7542386bc2f7ced0011eb837b0d730a1d28",
+      "path": "research/integration/GITHUB_FIRST_RESEARCH_PUBLICATION_2027-01-01.md",
+      "blob": "2ad8707a0b72a89c874f67e221a03200bb3ae9ad",
+      "lane": "Policy",
+      "historical": true,
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53102928413,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53102928408,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+      "path": "research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md",
+      "blob": "7679c183f1d0e0b64f5328287359b9cc7fa08f36",
+      "lane": "SCM",
+      "historical": true,
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53073233206,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53073233147,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "19369d71fbd624ea3b01978020511d1815347bdf",
+      "path": "docs/model-registry/open-model-registry-2026-12-30.json",
+      "blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
+      "lane": "Registry",
+      "historical": true,
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53104354887,
+          "name": "UQPU Prototype and Project Invariants",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104354922,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104354906,
+          "name": "R206 scoped host evidence",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104354909,
+          "name": "QGR EXP05 pinned SDK block control",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104354901,
+          "name": "Autonomous Cold-Start Handoff Audit",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104354964,
+          "name": "QGR EXP05 shared host CPU scalar diagnostic",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "073250413f8026128fa31f4fcfa07dfb6a44b80e",
+      "path": "docs/model-registry/open-model-registry-2026-12-30.json",
+      "blob": "7fa71a8ef8eb6ff3db821313e053bc05b1e16e3b",
+      "lane": "Registry",
+      "historical": true,
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53104343292,
+          "name": "R206 scoped Kit host evidence",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104343260,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104343232,
+          "name": "Mobile host prototype contracts",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "344ab59fa5d9d2530c0d1e13cbf4aabc2f9dccbc",
+      "path": "datasets/chatgpt-context-summary/research_directions_v25_manifest.json",
+      "blob": "9c67718ea4dbf093e88965911b0f07952b934afb",
+      "lane": "Dataset",
+      "historical": true,
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 52934772953,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52934772660,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "f43c3d9c56e88b92899828c60b4b162912a9d486",
+      "path": "datasets/chatgpt-context-summary/coverage-audit-r204.json",
+      "blob": "aa58a8b6fb8264c2889c9a5ad6e4438cc980d3bd",
+      "lane": "Dataset",
+      "historical": true,
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53039068778,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53039068796,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+      "path": "research/integration/SCM_EVERY_CYCLE_2026-12-31.md",
+      "blob": "611fe49bcc23b0327723d969721294dd8a0dc810",
+      "lane": "SCM",
+      "historical": true,
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53073233206,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53073233147,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/AI-Social-Universe",
+      "sha": "f1d8be8ddd313bc188a5bd337a2074e0135368c6",
+      "path": "research/architecture/aisu_review_city_game_group_specific_missing_data_fairness_fixture.json",
+      "blob": "a1358cf16a8b125ac525432dc1589ff5299ec7f8",
+      "lane": "AISU",
+      "review": "review PR unmerged",
+      "ci": [],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+      "sha": "06e06e893e86b1f3697ce99d8363edd457b2bcfe",
+      "path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_cooperative_grants_parent_role_reconciliation_fixture.json",
+      "blob": "5f4b14a986a340bf9aec863e0ac25ea10e5beb38",
+      "lane": "KC",
+      "review": "review PR unmerged",
+      "ci": [],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+      "sha": "06e06e893e86b1f3697ce99d8363edd457b2bcfe",
+      "path": "RESEARCH/kc_peace_noncoercion_replay_group_specific_missing_data_r65_fixture.json",
+      "blob": "69c4a9837dbdd496e0ece127dd23a3869908483f",
+      "lane": "KC",
+      "review": "review PR unmerged",
+      "ci": [],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+      "sha": "7fc5b1fd3eb4b3ea2afca6764b0d8d00947443f4",
+      "path": "RESEARCH_METHOD/LKL_WP05_R375_DUKA3_ASAVA_SAMSATTHA_PANHA_CST.md",
+      "blob": "977dbdc287cf561e8288ccc302627e5f0feab039",
+      "lane": "LKL",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266607383,
+          "name": "Research textual verification",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+      "sha": "7fc5b1fd3eb4b3ea2afca6764b0d8d00947443f4",
+      "path": "RESEARCH_METHOD/LKL_WP05_R375_DUKA3_ASAVA_SAMSATTHA_PANHA_CST.json",
+      "blob": "25ce9131cc5084ecbdc04227e3b32335feebc704",
+      "lane": "LKL",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266607383,
+          "name": "Research textual verification",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+      "sha": "7fc5b1fd3eb4b3ea2afca6764b0d8d00947443f4",
+      "path": "PHILOSOPHY/PARAMI_WISDOM_BRIGHTNESS_TEXTUAL_R49.md",
+      "blob": "2709cf611004861342f87ec80d4957f771def70d",
+      "lane": "LKL",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266607383,
+          "name": "Research textual verification",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+      "sha": "7fc5b1fd3eb4b3ea2afca6764b0d8d00947443f4",
+      "path": "PHILOSOPHY/PARAMI_WISDOM_BRIGHTNESS_TEXTUAL_R49.json",
+      "blob": "bf0c740910f8a401e95770834953224ed7cf302a",
+      "lane": "LKL",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266607383,
+          "name": "Research textual verification",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+      "sha": "39f4168c9f46794966c24696286897aab8788a46",
+      "path": "research/financial-concepts/core-r04/wallet_gte_r457_capsule_decl_file.py",
+      "blob": "b9ac7764e608b22362f8d9d0a0939f5b5cd07197",
+      "lane": "LMH",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266615169,
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+      "sha": "39f4168c9f46794966c24696286897aab8788a46",
+      "path": "research/peace-finance/r143_decl_revision_receipt_evidence.json",
+      "blob": "56236d3341a8a1ddcb807d5e82b9779de6fee1b2",
+      "lane": "PEACE",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266615169,
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+      "sha": "39f4168c9f46794966c24696286897aab8788a46",
+      "path": "research/peace-finance/access/r137_decl_revision_receipt_evidence.json",
+      "blob": "8c8082e49bd67f0afafb53dc57c4546119ce2f11",
+      "lane": "ACCESS",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266615169,
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+      "sha": "39f4168c9f46794966c24696286897aab8788a46",
+      "path": "research/peace-finance/noncoercion/r65_fixture.json",
+      "blob": "a6af5863a7e93258cc82188c9cd4ecdd6aad2ff9",
+      "lane": "NONCOERCION",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266615169,
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+      "sha": "39f4168c9f46794966c24696286897aab8788a46",
+      "path": "research/peace-finance/ARCH_R89_WPHF_LHUB_2024_ANNUAL_REPORT_COHORT_CROSSCHECK_2027-01-02.md",
+      "blob": "4e6b7b4e810d2ca574b4ddab71e77afde226b295",
+      "lane": "ARCH",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266615169,
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "9bdbc898f4d56b6eed8206a17d211689547c0ae0",
+      "path": "research/operations/PG_CORE_R293_SINGBURI_AID_UNIT_CONFLICT_2027-01-02.md",
+      "blob": "51d993712e06b3200fd14898108ce67a35fd358d",
+      "lane": "PG",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266603881,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "9bdbc898f4d56b6eed8206a17d211689547c0ae0",
+      "path": "research/operations/PG_R293_AIR_N_MODEL_CLASS_CONTRAST_2027-01-02.md",
+      "blob": "f6fd909dc5e138ddd56369ab0a497609d581072f",
+      "lane": "AIR",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266603881,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "9bdbc898f4d56b6eed8206a17d211689547c0ae0",
+      "path": "research/operations/PG_R293_FUEL_REFERENCE_PERCENT_DENOMINATOR_2027-01-02.md",
+      "blob": "55168f3f2e97faf56f77431c2a3f08fe21e7be8d",
+      "lane": "FUEL",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266603881,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "9bdbc898f4d56b6eed8206a17d211689547c0ae0",
+      "path": "research/operations/PG_R293_FOOD_LEAF_RATIO_ROUNDING_CONTROL_2027-01-02.md",
+      "blob": "44f2dcfb78ff76767f560f5d292b46e8d3cecab9",
+      "lane": "FOOD",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266603881,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "9bdbc898f4d56b6eed8206a17d211689547c0ae0",
+      "path": "research/operations/PG_CARBON_R293_DIRECT_PANGOLA_CHAR_TOTAL_C_2027-01-02.md",
+      "blob": "dbd7f4e13c7bb10cdab9dde805c9be976784ce24",
+      "lane": "CARBON",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266603881,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "9bdbc898f4d56b6eed8206a17d211689547c0ae0",
+      "path": "datasets/pg-core-r293-singburi-aid-unit-conflict.json",
+      "blob": "558a1d297670a1835be6ac8fbf46ccfeb55faf74",
+      "lane": "PG",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266603881,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "9bdbc898f4d56b6eed8206a17d211689547c0ae0",
+      "path": "datasets/pg-r293-mandatory-lane-evidence.json",
+      "blob": "d6d45691e0b8b05c6a4978c91348a272d05b5d76",
+      "lane": "B",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266603881,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "9bdbc898f4d56b6eed8206a17d211689547c0ae0",
+      "path": "datasets/pg-carbon-r293-direct-pangola-char-total-c.json",
+      "blob": "bf35665b7f36952381a9820b6442e3ff14cf2791",
+      "lane": "CARBON",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266603881,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "4cace330eae85d01b0bf380e617d6d040581cba7",
+      "path": "README.md",
+      "blob": "52a8a572868a6b42e36e2734e97d608469de5541",
+      "lane": "CARBON",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266689955,
+          "name": "Open-source records check",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "690810386665f0f711e38ee20552bf9812b2f83d",
+      "path": "docs/aw_m01ll_fog_influx_drip_surface_boundary.json",
+      "blob": "4aa1c11373e311db9cd000e3be464181a9ae5cc4",
+      "lane": "AW",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266693678,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53266693703,
+          "name": "AW-M02 comparison model",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "690810386665f0f711e38ee20552bf9812b2f83d",
+      "path": "docs/aw_m02ln_heat_recovery_patent_energy_scope.json",
+      "blob": "033ea2a13b50673d53857c691d4554d25192ec78",
+      "lane": "AW",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266693678,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53266693703,
+          "name": "AW-M02 comparison model",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "690810386665f0f711e38ee20552bf9812b2f83d",
+      "path": "docs/aw_m03lr_biopolymer_aerogel_uptake_outdoor_scope.json",
+      "blob": "ed21477989998cfa23cf2b96c924153642087c49",
+      "lane": "AW",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266693678,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53266693703,
+          "name": "AW-M02 comparison model",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "690810386665f0f711e38ee20552bf9812b2f83d",
+      "path": "docs/aw_m04ky_condensate_lab_inorganic_removal_residual.json",
+      "blob": "b1c1475f32553065b7350dfb01361a2576c12061",
+      "lane": "AW",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266693678,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53266693703,
+          "name": "AW-M02 comparison model",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "690810386665f0f711e38ee20552bf9812b2f83d",
+      "path": "docs/aw_g03qe_thai_rice_iot_water_denominator_discrepancy.json",
+      "blob": "c7def0371c9b950f4bc583d2d7d5398b5187f063",
+      "lane": "AWG",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266693678,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53266693703,
+          "name": "AW-M02 comparison model",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "690810386665f0f711e38ee20552bf9812b2f83d",
+      "path": "docs/aw_g03qf_salvador_pangola_etp_not_applied_water.json",
+      "blob": "192e5ef5d1f388d5dd13f0b8d90e33add230186a",
+      "lane": "AWG",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266693678,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53266693703,
+          "name": "AW-M02 comparison model",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "d90196c3199ad68cf81f7fa34735ce2a8941b373",
+      "path": "benchmarks/results/qgr-exp05-w143-r293-next-scope-anchor.json",
+      "blob": "6f8200866b54c039fb979dd3f01595b1c45a28e6",
+      "lane": "UQ",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266698913,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53266698914,
+          "name": "Autonomous Cold-Start Handoff Audit",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "d90196c3199ad68cf81f7fa34735ce2a8941b373",
+      "path": "benchmarks/results/scm-gate002-r293-next-scope-anchor-controls.json",
+      "blob": "22e37ef36feae21c99f7d5c1d48f7a1775ce1d6c",
+      "lane": "SCM",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266698913,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53266698914,
+          "name": "Autonomous Cold-Start Handoff Audit",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "d90196c3199ad68cf81f7fa34735ce2a8941b373",
+      "path": "benchmarks/results/scm-gate002-r293-next-scope-anchor-bands.json",
+      "blob": "ee8842b975ad70d4adc6358cba7d4341e41a8caf",
+      "lane": "SCM",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266698913,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53266698914,
+          "name": "Autonomous Cold-Start Handoff Audit",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "d90196c3199ad68cf81f7fa34735ce2a8941b373",
+      "path": "benchmarks/results/r293-host-evidence-provenance.json",
+      "blob": "375c4f1d2a93ffcbc2de47fc338cd97970f729c7",
+      "lane": "UQ",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266698913,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53266698914,
+          "name": "Autonomous Cold-Start Handoff Audit",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "2c9a7c0d5d62d20c8265959b15a8527e421a32b6",
+      "path": "research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r293-next-scope-anchor-v1/validation-result.json",
+      "blob": "a54b9df812f769f86267fe89eddf189d2537ec00",
+      "lane": "KIT",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266637346,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53266637359,
+          "name": "Mobile host prototype contracts",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "2c9a7c0d5d62d20c8265959b15a8527e421a32b6",
+      "path": "docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r293-next-scope-anchor-v1/validation-result.json",
+      "blob": "0b39e95094560d97d95df60b48c1f95e5a675c34",
+      "lane": "KIT",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266637346,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53266637359,
+          "name": "Mobile host prototype contracts",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "2c9a7c0d5d62d20c8265959b15a8527e421a32b6",
+      "path": "docs/r293-host-evidence-provenance.json",
+      "blob": "b592ffe3dd7ec940f16f278c3fb8296b59c37a13",
+      "lane": "KIT",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266637346,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53266637359,
+          "name": "Mobile host prototype contracts",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "2c9a7c0d5d62d20c8265959b15a8527e421a32b6",
+      "path": "docs/model-registry/structural-validation-result-364-r293.json",
+      "blob": "f1d29c6b1b2bf656f2c7fcd39d74f0e6b90ffaf0",
+      "lane": "KIT",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266637346,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53266637359,
+          "name": "Mobile host prototype contracts",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "2c9a7c0d5d62d20c8265959b15a8527e421a32b6",
+      "path": "docs/model-registry/r293-structural-validation-provenance.json",
+      "blob": "19faeb26517315dee789d34edae0c4dab9da279a",
+      "lane": "KIT",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266637346,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53266637359,
+          "name": "Mobile host prototype contracts",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "2c9a7c0d5d62d20c8265959b15a8527e421a32b6",
+      "path": "docs/model-registry/r293-publisher-watch.json",
+      "blob": "1972e5b827f21f1b53de5b7b06aa6ce3875718bc",
+      "lane": "KIT",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266637346,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53266637359,
+          "name": "Mobile host prototype contracts",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    {
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "32f96a0ccf7f63bec960fbf1973569176f142570",
+      "path": "docs/AW_RESEARCH_NAVIGATION_2026-12-29.json",
+      "blob": "4dfe832f56bac02aebc5983769245129b9594470",
+      "lane": "AW",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266750266,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53266750240,
+          "name": "AW-M02 comparison model",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    }
+  ],
+  "core_queue": {
+    "round": "R293",
+    "queue": "A-CORE-11",
+    "owner": "Kanutsanan Pongpanna",
+    "all_primary": true,
+    "tracks": [
+      {
+        "id": "CORE:UQPU-GPU-Replacement-Research",
+        "task_id": "R293:CORE:UQPU-GPU-Replacement-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+            "sha": "d90196c3199ad68cf81f7fa34735ce2a8941b373",
+            "path": "benchmarks/results/qgr-exp05-w143-r293-next-scope-anchor.json",
+            "blob": "6f8200866b54c039fb979dd3f01595b1c45a28e6"
+          },
+          {
+            "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+            "sha": "d90196c3199ad68cf81f7fa34735ce2a8941b373",
+            "path": "benchmarks/results/r293-host-evidence-provenance.json",
+            "blob": "375c4f1d2a93ffcbc2de47fc338cd97970f729c7"
+          }
+        ],
+        "delta": "W143 actual stipulated CPU525/840/263 adverse; no GPU/QPU readiness.",
+        "next": "W144 original CPU toy, independent negative control and cost accessibility.",
+        "accepted_endpoint": null,
+        "sublanes": [],
+        "strategy_dependency": "G1 compute reproducibility"
+      },
+      {
+        "id": "CORE:Kitviset-AI-App",
+        "task_id": "R293:CORE:Kitviset-AI-App",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "2c9a7c0d5d62d20c8265959b15a8527e421a32b6",
+            "path": "research/quant-trading/prototypes/synthetic-recovery-authority-result-count-r293-next-scope-anchor-v1/validation-result.json",
+            "blob": "a54b9df812f769f86267fe89eddf189d2537ec00"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "2c9a7c0d5d62d20c8265959b15a8527e421a32b6",
+            "path": "docs/mobile-ai-super-app/prototypes/local-thai-context-token-result-count-r293-next-scope-anchor-v1/validation-result.json",
+            "blob": "0b39e95094560d97d95df60b48c1f95e5a675c34"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "2c9a7c0d5d62d20c8265959b15a8527e421a32b6",
+            "path": "docs/r293-host-evidence-provenance.json",
+            "blob": "b592ffe3dd7ec940f16f278c3fb8296b59c37a13"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "2c9a7c0d5d62d20c8265959b15a8527e421a32b6",
+            "path": "docs/model-registry/structural-validation-result-364-r293.json",
+            "blob": "f1d29c6b1b2bf656f2c7fcd39d74f0e6b90ffaf0"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "2c9a7c0d5d62d20c8265959b15a8527e421a32b6",
+            "path": "docs/model-registry/r293-structural-validation-provenance.json",
+            "blob": "19faeb26517315dee789d34edae0c4dab9da279a"
+          },
+          {
+            "repo": "KitvisetLabs/Kitviset-AI-App",
+            "sha": "2c9a7c0d5d62d20c8265959b15a8527e421a32b6",
+            "path": "docs/model-registry/r293-publisher-watch.json",
+            "blob": "1972e5b827f21f1b53de5b7b06aa6ce3875718bc"
+          }
+        ],
+        "delta": "141 independent quant/mobile host cases and 5 publisher metadata watch, no real devices or finance.",
+        "next": "142 independent dual and watch.",
+        "accepted_endpoint": null,
+        "sublanes": [],
+        "strategy_dependency": "G1 access/rights"
+      },
+      {
+        "id": "CORE:Pangola-Grass",
+        "task_id": "R293:CORE:Pangola-Grass",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "9bdbc898f4d56b6eed8206a17d211689547c0ae0",
+            "path": "research/operations/PG_CORE_R293_SINGBURI_AID_UNIT_CONFLICT_2027-01-02.md",
+            "blob": "51d993712e06b3200fd14898108ce67a35fd358d"
+          },
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "9bdbc898f4d56b6eed8206a17d211689547c0ae0",
+            "path": "datasets/pg-core-r293-singburi-aid-unit-conflict.json",
+            "blob": "558a1d297670a1835be6ac8fbf46ccfeb55faf74"
+          }
+        ],
+        "delta": "DLD Singburi site2 printed 1400g, literal 3601.4kg vs reported5000kg, gap1398.6 unresolved; no actual paid lot.",
+        "next": "Primary paid lot or independently resolve unit; no inventing corrections.",
+        "accepted_endpoint": null,
+        "sublanes": [],
+        "strategy_dependency": "G0/G3 local paid value"
+      },
+      {
+        "id": "CORE:Quantum-Gravity-Research",
+        "task_id": "R293:CORE:Quantum-Gravity-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Quantum-Gravity-Research",
+            "sha": "1a067333843af1e860c28f2751f3242892eaae6b",
+            "path": "research_tracks/QGR-008_PHASE379_DASSANENA_PANHA_SAMANANTARA_SAHAJATA_2026-12-31.md",
+            "blob": "f8006805b9286c8025bcfffdfabe7d17a1078945"
+          },
+          {
+            "repo": "KitvisetLabs/Quantum-Gravity-Research",
+            "sha": "1a067333843af1e860c28f2751f3242892eaae6b",
+            "path": "research_tracks/QGR-009_PHASE372_PARITY_TWENTY_EIGHTH_LIMIT_2026-12-31.md",
+            "blob": "9f79c2b16b26baf2e10365378dedb2c20375edc4"
+          }
+        ],
+        "delta": "183 Anantara lexical comparison;184 co-arising declared3 no expansion; j28 exact limit825192545755528811561/252428641478023053312 from below,10k; not physical evidence.",
+        "next": "185–186 and j28 correction; SCM namespace issuer version.",
+        "accepted_endpoint": null,
+        "sublanes": [],
+        "strategy_dependency": "G1 mathematical/textual boundaries"
+      },
+      {
+        "id": "CORE:Contactless-Propulsion-Research",
+        "task_id": "R293:CORE:Contactless-Propulsion-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Contactless-Propulsion-Research",
+            "sha": "cdd81b0c5e4168b84e079908d147f0b60863d2fc",
+            "path": "docs/CIVILIAN_2015_2017_GLOBAL_THRESHOLD_LOSS_NORMALIZATION_COMPARISON_2026-12-31.md",
+            "blob": "4b3724082317e9743c2462de4aedf92e6184dc33"
+          }
+        ],
+        "delta": "Civilian historical difference of normalizations [0.000397,0.000398), not engineering or current welfare.",
+        "next": "Civilian exact factorization only.",
+        "accepted_endpoint": null,
+        "sublanes": [],
+        "strategy_dependency": "G0 civilian history"
+      },
+      {
+        "id": "CORE:Agro-Atmospheric-Water-Research",
+        "task_id": "R293:CORE:Agro-Atmospheric-Water-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "690810386665f0f711e38ee20552bf9812b2f83d",
+            "path": "docs/aw_m01ll_fog_influx_drip_surface_boundary.json",
+            "blob": "4aa1c11373e311db9cd000e3be464181a9ae5cc4"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "690810386665f0f711e38ee20552bf9812b2f83d",
+            "path": "docs/aw_m02ln_heat_recovery_patent_energy_scope.json",
+            "blob": "033ea2a13b50673d53857c691d4554d25192ec78"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "690810386665f0f711e38ee20552bf9812b2f83d",
+            "path": "docs/aw_m03lr_biopolymer_aerogel_uptake_outdoor_scope.json",
+            "blob": "ed21477989998cfa23cf2b96c924153642087c49"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "690810386665f0f711e38ee20552bf9812b2f83d",
+            "path": "docs/aw_m04ky_condensate_lab_inorganic_removal_residual.json",
+            "blob": "b1c1475f32553065b7350dfb01361a2576c12061"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "32f96a0ccf7f63bec960fbf1973569176f142570",
+            "path": "docs/AW_RESEARCH_NAVIGATION_2026-12-29.json",
+            "blob": "4dfe832f56bac02aebc5983769245129b9594470"
+          }
+        ],
+        "delta": "Chile fog crest influx500 and drip35L/m² conditional7%, mean forest12% distinct; patent .35→.28kWh/L conditional20%, wall/30/80 g/m³ scope held; aerogel lab5g/g vs .92L/kg outdoor not recovery; condensate lab nitrite4.19% and ammoniacal N11.44% residual not microbial clearance.",
+        "next": "Four distinct primary machine-first packets.",
+        "accepted_endpoint": null,
+        "sublanes": [],
+        "strategy_dependency": "G1/G2 usable water cost and quality"
+      },
+      {
+        "id": "CORE:Love-Money-AI-GPTs",
+        "task_id": "R293:CORE:Love-Money-AI-GPTs",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "04fe840668fd24c0e2b6bbb8f03c3b5b161889d7",
+            "path": "research/datasets/LM-HIST-REL-R370.json",
+            "blob": "0b5b44c725fcf6f39fe99594e7d31fad389647c2"
+          },
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "04fe840668fd24c0e2b6bbb8f03c3b5b161889d7",
+            "path": "research/LM-HIST-REL-R370.md",
+            "blob": "0dcb96dd380e44a4a6e97ce727916969ed5b5f90"
+          }
+        ],
+        "delta": "1970 1974→1976 vintage added compared to R366, net/private capital+16.1m (direct+9.7 medium/long+6.4), errors−16.1, other aggregates held, exact closure. No new receipts inferred.",
+        "next": "Matched reserve/reporting-scope and source rights.",
+        "accepted_endpoint": null,
+        "sublanes": [],
+        "strategy_dependency": "G0/G3 distinguish reporting vs real settlement"
+      },
+      {
+        "id": "CORE:AI-Social-Universe",
+        "task_id": "R293:CORE:AI-Social-Universe",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/AI-Social-Universe",
+            "sha": "f1d8be8ddd313bc188a5bd337a2074e0135368c6",
+            "path": "research/architecture/aisu_review_city_game_group_specific_missing_data_fairness_fixture.json",
+            "blob": "a1358cf16a8b125ac525432dc1589ff5299ec7f8"
+          }
+        ],
+        "delta": "Fictional pooled5/7 vs equal163/240; swapped denominator same pooled/equal173/240, gap2/3 vs3/10. First missing 3 completions gap[3/10,4/5], all missing360, bounds[0,1]; known zero distinct.",
+        "next": "Robust decision across completions; no real city population.",
+        "accepted_endpoint": null,
+        "sublanes": [],
+        "strategy_dependency": "G1/G4 city participation and fairness"
+      },
+      {
+        "id": "CORE:Ketskaew-Chulamani-Research",
+        "task_id": "R293:CORE:Ketskaew-Chulamani-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+            "sha": "06e06e893e86b1f3697ce99d8363edd457b2bcfe",
+            "path": "02-Design-and-Architecture/pre_feasibility/kc_buriram_cooperative_grants_parent_role_reconciliation_fixture.json",
+            "blob": "5f4b14a986a340bf9aec863e0ac25ea10e5beb38"
+          },
+          {
+            "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+            "sha": "06e06e893e86b1f3697ce99d8363edd457b2bcfe",
+            "path": "RESEARCH/kc_peace_noncoercion_replay_group_specific_missing_data_r65_fixture.json",
+            "blob": "69c4a9837dbdd496e0ece127dd23a3869908483f"
+          }
+        ],
+        "delta": "New six equipment planned rows3.556m + four prior construction4.4996m=8.0556m, plus basic2.9022m=10.9578m; 3 vehicles/4 machines/4 places roles distinct. Na Pho3.822m shares1365/1607,65/137,910/2609; no actual stock. R65 expected strict1/10 no consent.",
+        "next": "Role-year scope/source and robust choice across completions.",
+        "accepted_endpoint": null,
+        "sublanes": [],
+        "strategy_dependency": "G0/G4 planned supply-chain vs actual capacity"
+      },
+      {
+        "id": "CORE:Lokathibodi-Scriptural-Research",
+        "task_id": "R293:CORE:Lokathibodi-Scriptural-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+            "sha": "7fc5b1fd3eb4b3ea2afca6764b0d8d00947443f4",
+            "path": "RESEARCH_METHOD/LKL_WP05_R375_DUKA3_ASAVA_SAMSATTHA_PANHA_CST.md",
+            "blob": "977dbdc287cf561e8288ccc302627e5f0feab039"
+          },
+          {
+            "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+            "sha": "7fc5b1fd3eb4b3ea2afca6764b0d8d00947443f4",
+            "path": "RESEARCH_METHOD/LKL_WP05_R375_DUKA3_ASAVA_SAMSATTHA_PANHA_CST.json",
+            "blob": "25ce9131cc5084ecbdc04227e3b32335feebc704"
+          },
+          {
+            "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+            "sha": "7fc5b1fd3eb4b3ea2afca6764b0d8d00947443f4",
+            "path": "PHILOSOPHY/PARAMI_WISDOM_BRIGHTNESS_TEXTUAL_R49.md",
+            "blob": "2709cf611004861342f87ec80d4957f771def70d"
+          },
+          {
+            "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+            "sha": "7fc5b1fd3eb4b3ea2afca6764b0d8d00947443f4",
+            "path": "PHILOSOPHY/PARAMI_WISDOM_BRIGHTNESS_TEXTUAL_R49.json",
+            "blob": "bf0c740910f8a401e95770834953224ed7cf302a"
+          }
+        ],
+        "delta": "Duka3:33–56 23 exact + nasal37; AN4.144 four obhāsa forms textual not sensor evidence.",
+        "next": "Duka3:57 onward independent ethics.",
+        "accepted_endpoint": null,
+        "sublanes": [],
+        "strategy_dependency": "G1 textual and dignity"
+      },
+      {
+        "id": "CORE:LiMeiHua-Money-Infrastructure-Research",
+        "task_id": "R293:CORE:LiMeiHua-Money-Infrastructure-Research",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+            "sha": "39f4168c9f46794966c24696286897aab8788a46",
+            "path": "research/financial-concepts/core-r04/wallet_gte_r457_capsule_decl_file.py",
+            "blob": "b9ac7764e608b22362f8d9d0a0939f5b5cd07197"
+          },
+          {
+            "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+            "sha": "39f4168c9f46794966c24696286897aab8788a46",
+            "path": "research/peace-finance/r143_decl_revision_receipt_evidence.json",
+            "blob": "56236d3341a8a1ddcb807d5e82b9779de6fee1b2"
+          },
+          {
+            "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+            "sha": "39f4168c9f46794966c24696286897aab8788a46",
+            "path": "research/peace-finance/access/r137_decl_revision_receipt_evidence.json",
+            "blob": "8c8082e49bd67f0afafb53dc57c4546119ce2f11"
+          },
+          {
+            "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+            "sha": "39f4168c9f46794966c24696286897aab8788a46",
+            "path": "research/peace-finance/noncoercion/r65_fixture.json",
+            "blob": "a6af5863a7e93258cc82188c9cd4ecdd6aad2ff9"
+          },
+          {
+            "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+            "sha": "39f4168c9f46794966c24696286897aab8788a46",
+            "path": "research/peace-finance/ARCH_R89_WPHF_LHUB_2024_ANNUAL_REPORT_COHORT_CROSSCHECK_2027-01-02.md",
+            "blob": "4e6b7b4e810d2ca574b4ddab71e77afde226b295"
+          }
+        ],
+        "delta": "457/143/137/65 distinct; WPHF annual report p3fn3 31countries &207 corroborates same survey, not independent cohort; 30/31 and 154/155 unresolved, top2 conditional missing1→124..125/155.",
+        "next": "458/144/138/90/66, independent denominator and actual verified value.",
+        "accepted_endpoint": null,
+        "sublanes": [],
+        "strategy_dependency": "G0/G3 eligibility and receipt"
+      }
+    ]
+  },
+  "special_queue": {
+    "round": "R293",
+    "queue": "B-SPECIAL-5",
+    "owner": "Kanutsanan Pongpanna",
+    "all_primary": true,
+    "tracks": [
+      {
+        "id": "SPECIAL:SCM",
+        "task_id": "R293:SPECIAL:SCM",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "04fe840668fd24c0e2b6bbb8f03c3b5b161889d7",
+            "path": "research/integration/scm/2027-01-02-r293-visibility-hinge-deficit-inverse.json",
+            "blob": "1d31056ec9d259b14378e134adde2cd4d7433eab"
+          },
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "04fe840668fd24c0e2b6bbb8f03c3b5b161889d7",
+            "path": "research/integration/scm/2027-01-02-r293-visibility-hinge-deficit-inverse.md",
+            "blob": "69220f066ff30e7e1ec779e666cdeb937e84549e"
+          },
+          {
+            "repo": "KitvisetLabs/Quantum-Gravity-Research",
+            "sha": "1a067333843af1e860c28f2751f3242892eaae6b",
+            "path": "research_tracks/QGR-008_G_PHASE203_SCM2_TOY_CONTEXT_SCOPE_VERSION_NAMESPACE_ISSUER_2026-12-31.md",
+            "blob": "c632ec6ccb3b1aa7288b898e4ac9f6fc3092e7de"
+          },
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+            "path": "research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md",
+            "blob": "7679c183f1d0e0b64f5328287359b9cc7fa08f36"
+          },
+          {
+            "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+            "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+            "path": "research/integration/SCM_EVERY_CYCLE_2026-12-31.md",
+            "blob": "611fe49bcc23b0327723d969721294dd8a0dc810"
+          },
+          {
+            "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+            "sha": "d90196c3199ad68cf81f7fa34735ce2a8941b373",
+            "path": "benchmarks/results/scm-gate002-r293-next-scope-anchor-controls.json",
+            "blob": "22e37ef36feae21c99f7d5c1d48f7a1775ce1d6c"
+          },
+          {
+            "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+            "sha": "d90196c3199ad68cf81f7fa34735ce2a8941b373",
+            "path": "benchmarks/results/scm-gate002-r293-next-scope-anchor-bands.json",
+            "blob": "ee8842b975ad70d4adc6358cba7d4341e41a8caf"
+          }
+        ],
+        "delta": "6816/64/96, 64-step exact cumulative signed-integral root bracket with six checkpoints and three prior checks; root inverse magnitude D/(2−D)=g² loses sign, prior equality ratio hold; QGR typed2/7. No actual sensing.",
+        "next": "Bounded integral root error and exact residual bracket; signed contrast vs D, QGR issuer version.",
+        "accepted_endpoint": null,
+        "sublanes": [],
+        "strategy_dependency": "G1 exact synthetic domain"
+      },
+      {
+        "id": "SPECIAL:AWG-AGRI",
+        "task_id": "R293:SPECIAL:AWG-AGRI",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "690810386665f0f711e38ee20552bf9812b2f83d",
+            "path": "docs/aw_g03qe_thai_rice_iot_water_denominator_discrepancy.json",
+            "blob": "c7def0371c9b950f4bc583d2d7d5398b5187f063"
+          },
+          {
+            "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+            "sha": "690810386665f0f711e38ee20552bf9812b2f83d",
+            "path": "docs/aw_g03qf_salvador_pangola_etp_not_applied_water.json",
+            "blob": "192e5ef5d1f388d5dd13f0b8d90e33add230186a"
+          }
+        ],
+        "delta": "Thai IoT rice Table5 water difference1024.19m³/ha vs divergent abstract, printed WP4.06/5.12 vs ratio-of-means .651/.824 held; Salvador ETP162.5mm/month=260000L/rai/month not applied irrigation, fresh yield not DM.",
+        "next": "Two independent applied agricultural source packets.",
+        "accepted_endpoint": null,
+        "sublanes": [],
+        "strategy_dependency": "G2/G4 local water demand and quality"
+      },
+      {
+        "id": "SPECIAL:AIR-N-FERTILIZER",
+        "task_id": "R293:SPECIAL:AIR-N-FERTILIZER",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "9bdbc898f4d56b6eed8206a17d211689547c0ae0",
+            "path": "research/operations/PG_R293_AIR_N_MODEL_CLASS_CONTRAST_2027-01-02.md",
+            "blob": "f6fd909dc5e138ddd56369ab0a497609d581072f"
+          }
+        ],
+        "delta": "HO1 same model class44.9 vs24.6 difference20.3, not direct actual nitrogen.",
+        "next": "Biological matched independent denominator.",
+        "accepted_endpoint": null,
+        "sublanes": [],
+        "strategy_dependency": "G1 biological scope"
+      },
+      {
+        "id": "SPECIAL:BIOMASS-FUEL",
+        "task_id": "R293:SPECIAL:BIOMASS-FUEL",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "9bdbc898f4d56b6eed8206a17d211689547c0ae0",
+            "path": "research/operations/PG_R293_FUEL_REFERENCE_PERCENT_DENOMINATOR_2027-01-02.md",
+            "blob": "55168f3f2e97faf56f77431c2a3f08fe21e7be8d"
+          }
+        ],
+        "delta": "Modeled biogas reference denominators62.623%,68.421%,55.469%,63.462% not gasoline/diesel or actual yield.",
+        "next": "Independent high-level LCA functional scope.",
+        "accepted_endpoint": null,
+        "sublanes": [],
+        "strategy_dependency": "G1/G2 nonoperational LCA"
+      },
+      {
+        "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+        "task_id": "R293:SPECIAL:PANGOLA-FOOD-FLOUR",
+        "status": "substantive_delta_published",
+        "source_pins": [
+          {
+            "repo": "KitvisetLabs/Pangola-Grass",
+            "sha": "9bdbc898f4d56b6eed8206a17d211689547c0ae0",
+            "path": "research/operations/PG_R293_FOOD_LEAF_RATIO_ROUNDING_CONTROL_2027-01-02.md",
+            "blob": "44f2dcfb78ff76767f560f5d292b46e8d3cecab9"
+          }
+        ],
+        "delta": "Sugarbeet negative control ratio printed2.56 vs component2.611 within rounding2.5135–2.7143; Pangola isolated mass/human clearance unknown.",
+        "next": "Native isolated starch assay and safety independent; no consumption.",
+        "accepted_endpoint": null,
+        "sublanes": [],
+        "strategy_dependency": "G1/G2 analytical identity"
+      }
+    ]
+  },
+  "mandatory": [
+    {
+      "id": "SPECIAL:SCM",
+      "task_id": "R293:SPECIAL:SCM",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "04fe840668fd24c0e2b6bbb8f03c3b5b161889d7",
+          "path": "research/integration/scm/2027-01-02-r293-visibility-hinge-deficit-inverse.json",
+          "blob": "1d31056ec9d259b14378e134adde2cd4d7433eab"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "04fe840668fd24c0e2b6bbb8f03c3b5b161889d7",
+          "path": "research/integration/scm/2027-01-02-r293-visibility-hinge-deficit-inverse.md",
+          "blob": "69220f066ff30e7e1ec779e666cdeb937e84549e"
+        },
+        {
+          "repo": "KitvisetLabs/Quantum-Gravity-Research",
+          "sha": "1a067333843af1e860c28f2751f3242892eaae6b",
+          "path": "research_tracks/QGR-008_G_PHASE203_SCM2_TOY_CONTEXT_SCOPE_VERSION_NAMESPACE_ISSUER_2026-12-31.md",
+          "blob": "c632ec6ccb3b1aa7288b898e4ac9f6fc3092e7de"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+          "path": "research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md",
+          "blob": "7679c183f1d0e0b64f5328287359b9cc7fa08f36"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+          "path": "research/integration/SCM_EVERY_CYCLE_2026-12-31.md",
+          "blob": "611fe49bcc23b0327723d969721294dd8a0dc810"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "d90196c3199ad68cf81f7fa34735ce2a8941b373",
+          "path": "benchmarks/results/scm-gate002-r293-next-scope-anchor-controls.json",
+          "blob": "22e37ef36feae21c99f7d5c1d48f7a1775ce1d6c"
+        },
+        {
+          "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+          "sha": "d90196c3199ad68cf81f7fa34735ce2a8941b373",
+          "path": "benchmarks/results/scm-gate002-r293-next-scope-anchor-bands.json",
+          "blob": "ee8842b975ad70d4adc6358cba7d4341e41a8caf"
+        }
+      ],
+      "delta": "6816/64/96, 64-step exact cumulative signed-integral root bracket with six checkpoints and three prior checks; root inverse magnitude D/(2−D)=g² loses sign, prior equality ratio hold; QGR typed2/7. No actual sensing.",
+      "next": "Bounded integral root error and exact residual bracket; signed contrast vs D, QGR issuer version.",
+      "accepted_endpoint": null,
+      "sublanes": [],
+      "strategy_dependency": "G1 exact synthetic domain"
+    },
+    {
+      "id": "SPECIAL:AWG-AGRI",
+      "task_id": "R293:SPECIAL:AWG-AGRI",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "690810386665f0f711e38ee20552bf9812b2f83d",
+          "path": "docs/aw_g03qe_thai_rice_iot_water_denominator_discrepancy.json",
+          "blob": "c7def0371c9b950f4bc583d2d7d5398b5187f063"
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "sha": "690810386665f0f711e38ee20552bf9812b2f83d",
+          "path": "docs/aw_g03qf_salvador_pangola_etp_not_applied_water.json",
+          "blob": "192e5ef5d1f388d5dd13f0b8d90e33add230186a"
+        }
+      ],
+      "delta": "Thai IoT rice Table5 water difference1024.19m³/ha vs divergent abstract, printed WP4.06/5.12 vs ratio-of-means .651/.824 held; Salvador ETP162.5mm/month=260000L/rai/month not applied irrigation, fresh yield not DM.",
+      "next": "Two independent applied agricultural source packets.",
+      "accepted_endpoint": null,
+      "sublanes": [],
+      "strategy_dependency": "G2/G4 local water demand and quality"
+    },
+    {
+      "id": "SPECIAL:AIR-N-FERTILIZER",
+      "task_id": "R293:SPECIAL:AIR-N-FERTILIZER",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "9bdbc898f4d56b6eed8206a17d211689547c0ae0",
+          "path": "research/operations/PG_R293_AIR_N_MODEL_CLASS_CONTRAST_2027-01-02.md",
+          "blob": "f6fd909dc5e138ddd56369ab0a497609d581072f"
+        }
+      ],
+      "delta": "HO1 same model class44.9 vs24.6 difference20.3, not direct actual nitrogen.",
+      "next": "Biological matched independent denominator.",
+      "accepted_endpoint": null,
+      "sublanes": [],
+      "strategy_dependency": "G1 biological scope"
+    },
+    {
+      "id": "SPECIAL:BIOMASS-FUEL",
+      "task_id": "R293:SPECIAL:BIOMASS-FUEL",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "9bdbc898f4d56b6eed8206a17d211689547c0ae0",
+          "path": "research/operations/PG_R293_FUEL_REFERENCE_PERCENT_DENOMINATOR_2027-01-02.md",
+          "blob": "55168f3f2e97faf56f77431c2a3f08fe21e7be8d"
+        }
+      ],
+      "delta": "Modeled biogas reference denominators62.623%,68.421%,55.469%,63.462% not gasoline/diesel or actual yield.",
+      "next": "Independent high-level LCA functional scope.",
+      "accepted_endpoint": null,
+      "sublanes": [],
+      "strategy_dependency": "G1/G2 nonoperational LCA"
+    },
+    {
+      "id": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "task_id": "R293:SPECIAL:PANGOLA-FOOD-FLOUR",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "9bdbc898f4d56b6eed8206a17d211689547c0ae0",
+          "path": "research/operations/PG_R293_FOOD_LEAF_RATIO_ROUNDING_CONTROL_2027-01-02.md",
+          "blob": "44f2dcfb78ff76767f560f5d292b46e8d3cecab9"
+        }
+      ],
+      "delta": "Sugarbeet negative control ratio printed2.56 vs component2.611 within rounding2.5135–2.7143; Pangola isolated mass/human clearance unknown.",
+      "next": "Native isolated starch assay and safety independent; no consumption.",
+      "accepted_endpoint": null,
+      "sublanes": [],
+      "strategy_dependency": "G1/G2 analytical identity"
+    }
+  ],
+  "next": [
+    {
+      "project": "CORE:UQPU-GPU-Replacement-Research",
+      "research": "W144 original CPU toy, independent negative control and cost accessibility."
+    },
+    {
+      "project": "CORE:Kitviset-AI-App",
+      "research": "142 independent dual and watch."
+    },
+    {
+      "project": "CORE:Pangola-Grass",
+      "research": "Primary paid lot or independently resolve unit; no inventing corrections."
+    },
+    {
+      "project": "CORE:Quantum-Gravity-Research",
+      "research": "185–186 and j28 correction; SCM namespace issuer version."
+    },
+    {
+      "project": "CORE:Contactless-Propulsion-Research",
+      "research": "Civilian exact factorization only."
+    },
+    {
+      "project": "CORE:Agro-Atmospheric-Water-Research",
+      "research": "Four distinct primary machine-first packets."
+    },
+    {
+      "project": "CORE:Love-Money-AI-GPTs",
+      "research": "Matched reserve/reporting-scope and source rights."
+    },
+    {
+      "project": "CORE:AI-Social-Universe",
+      "research": "Robust decision across completions; no real city population."
+    },
+    {
+      "project": "CORE:Ketskaew-Chulamani-Research",
+      "research": "Role-year scope/source and robust choice across completions."
+    },
+    {
+      "project": "CORE:Lokathibodi-Scriptural-Research",
+      "research": "Duka3:57 onward independent ethics."
+    },
+    {
+      "project": "CORE:LiMeiHua-Money-Infrastructure-Research",
+      "research": "458/144/138/90/66, independent denominator and actual verified value."
+    },
+    {
+      "project": "SPECIAL:SCM",
+      "research": "Bounded integral root error and exact residual bracket; signed contrast vs D, QGR issuer version."
+    },
+    {
+      "project": "SPECIAL:AWG-AGRI",
+      "research": "Two independent applied agricultural source packets."
+    },
+    {
+      "project": "SPECIAL:AIR-N-FERTILIZER",
+      "research": "Biological matched independent denominator."
+    },
+    {
+      "project": "SPECIAL:BIOMASS-FUEL",
+      "research": "Independent high-level LCA functional scope."
+    },
+    {
+      "project": "SPECIAL:PANGOLA-FOOD-FLOUR",
+      "research": "Native isolated starch assay and safety independent; no consumption."
+    },
+    {
+      "project": "ADD:PG-CARBON",
+      "research": "Verify lot basis, ash/impurity variability and independent civilian grade/market acceptance; actual local assay null."
+    },
+    {
+      "project": "ADD:LM-STRATEGY",
+      "research": "Matched actual FY75/76 vintage; local planned funding vs paid/private value and public services separate."
+    }
+  ],
+  "independent_checks": {
+    "source_readbacks": 55,
+    "exact": 55,
+    "previous55": true,
+    "scm_cumulative_root": {
+      "checkpoints": 6,
+      "exact": 6,
+      "prior": 3,
+      "prior_exact": 3,
+      "final": {
+        "steps": 64,
+        "lo": "95896055499622228475/1152921504606846976",
+        "hi": "767168443996977827825/9223372036854775808",
+        "Qlo": "1388206024587699206506139586046759/5737653305291141435093722913600450308837187833036800",
+        "Qhi": "-41493835286193578194005486429076979/98519705534755209031853193443285780912716591084339200",
+        "width": "25/9223372036854775808"
+      }
+    },
+    "carbon_visual": "Taiwan primary Table1 p211, exact 64.2/54.2/73/12.9 and CV20"
+  },
+  "navigation": {
+    "packets": 1737,
+    "json_records": 1739,
+    "blob_paths": 5220,
+    "source_run": 53266693703,
+    "source_job": 164957676017,
+    "final_run": 53266750240,
+    "final_job": 164957852509,
+    "actual_ci_tests": 5198,
+    "final_ci_passed": true,
+    "scope": "source/archive actual5198 pass,0 fail; all actual water endpoints null"
+  },
+  "scm": {
+    "actual_host": {
+      "focused": 6816,
+      "accepted": 64,
+      "held": 6752,
+      "source_margins": 96,
+      "actual_sensing": false,
+      "actual_communication": false,
+      "entity_identified": false
+    },
+    "scope": "64-step exact cumulative signed-integral crossing after gap root, six checkpoints, no actual physical cost",
+    "source_run": 53266569256,
+    "source_job": 164957291026,
+    "raw": {
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "d90196c3199ad68cf81f7fa34735ce2a8941b373",
+      "path": "benchmarks/results/scm-gate002-r293-next-scope-anchor-controls.json",
+      "blob": "22e37ef36feae21c99f7d5c1d48f7a1775ce1d6c",
+      "lane": "SCM",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266698913,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53266698914,
+          "name": "Autonomous Cold-Start Handoff Audit",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    "theory": {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "04fe840668fd24c0e2b6bbb8f03c3b5b161889d7",
+      "path": "research/integration/scm/2027-01-02-r293-visibility-hinge-deficit-inverse.json",
+      "blob": "1d31056ec9d259b14378e134adde2cd4d7433eab",
+      "exact": true,
+      "lane": "SCM",
+      "review": "main or immutable source",
+      "ci": [
+        {
+          "id": 53266556183,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53266556140,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "owner_trailer_verified": true
+    },
+    "prior_failure": {
+      "source": "f761efd17ca0910d06b38f0f23b78eda312f6c3b",
+      "run": 53126245400,
+      "jobs": [
+        164512414353,
+        164512414104
+      ],
+      "original_fixture_blobs": [
+        "406620f5cae4928c427caec6f075fb5079e6260d",
+        "7bca04950c12af866509dbdab60a37b3d7d54d85"
+      ],
+      "archive": {
+        "commit": "c50c62a137037a6addfcdd3e36f2b8a08af67676",
+        "path": "benchmarks/results/r227-initial-scoped-failure.json",
+        "blob": "95a31ddd774badbf60414c81f6e96b1400ff84b9"
+      },
+      "correction": "Distinct changed-value fixture and variable shadowing fixed; gate unchanged.",
+      "corrected_scope": 53126342608
+    }
+  },
+  "model": {
+    "observed": {
+      "models": 364,
+      "full": 364,
+      "abbreviated": 0,
+      "code": 16,
+      "code_license_unknown": 2
+    },
+    "watch": {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "2c9a7c0d5d62d20c8265959b15a8527e421a32b6",
+      "path": "docs/model-registry/r293-publisher-watch.json",
+      "blob": "1972e5b827f21f1b53de5b7b06aa6ce3875718bc"
+    },
+    "actual_native_devices": 0,
+    "authorization": false,
+    "actual_structural": {
+      "pin": {
+        "repo": "KitvisetLabs/Kitviset-AI-App",
+        "sha": "2c9a7c0d5d62d20c8265959b15a8527e421a32b6",
+        "path": "docs/model-registry/structural-validation-result-364-r293.json",
+        "blob": "f1d29c6b1b2bf656f2c7fcd39d74f0e6b90ffaf0"
+      },
+      "source": "11a9a4cfda2e746a020e550211eb4fffc8d89d96",
+      "run": 53266553348,
+      "job": 164957241714,
+      "full": 364,
+      "code": 16,
+      "unknown_license": 2
+    },
+    "publisher_scope": "5 catalogs,4 exact, Alibaba held; no weights/inference"
+  },
+  "dataset": {
+    "records": 74,
+    "unique": 74,
+    "release_blobs_exact": true,
+    "releases": 25,
+    "raw_publication": false,
+    "complete_account_export": false,
+    "screened": 74
+  },
+  "owner_site_designation": {
+    "latitude": 15.6882795,
+    "longitude": 102.9898702,
+    "site_name_th": "สวนสาระธรรมวาสนาบารมี",
+    "scope": "owner-designated first terrestrial site, public POI only",
+    "land_rights": null,
+    "build_permission": null,
+    "peace_efficacy": null
+  },
+  "review": [
+    {
+      "id": "CORE:AI-Social-Universe",
+      "name": "AI-Social-Universe",
+      "pr": 3,
+      "sha": "f1d8be8ddd313bc188a5bd337a2074e0135368c6",
+      "unmerged": true,
+      "state": "open",
+      "mergeable": false,
+      "base": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+      "verification": "PR exact open unmerged conflict-held no CI"
+    },
+    {
+      "id": "CORE:Ketskaew-Chulamani-Research",
+      "name": "Ketskaew-Chulamani-Research",
+      "pr": 2,
+      "sha": "06e06e893e86b1f3697ce99d8363edd457b2bcfe",
+      "unmerged": true,
+      "state": "open",
+      "mergeable": false,
+      "base": "37e538e49c98311352248033b781d75cb5cc104b",
+      "verification": "PR exact open unmerged conflict-held no CI"
+    },
+    {
+      "id": "CORE:Quantum-Gravity-Research",
+      "name": "Quantum-Gravity-Research",
+      "pr": 4,
+      "sha": "1a067333843af1e860c28f2751f3242892eaae6b",
+      "unmerged": true,
+      "state": "open",
+      "mergeable": false,
+      "base": "8b48bc91642d8029715ce7a93edfce38394ec336",
+      "verification": "PR exact open unmerged conflict-held no CI"
+    },
+    {
+      "id": "CORE:Contactless-Propulsion-Research",
+      "name": "Contactless-Propulsion-Research",
+      "pr": 5,
+      "sha": "cdd81b0c5e4168b84e079908d147f0b60863d2fc",
+      "unmerged": true,
+      "state": "open",
+      "mergeable": false,
+      "base": "56aa2ec1d196daafad2f62fb302c8e1a161b2f1a",
+      "verification": "PR exact open unmerged conflict-held no CI"
+    }
+  ],
+  "publication": {
+    "policy": {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "05f1e7542386bc2f7ced0011eb837b0d730a1d28",
+      "path": "research/integration/GITHUB_FIRST_RESEARCH_PUBLICATION_2027-01-01.md",
+      "blob": "2ad8707a0b72a89c874f67e221a03200bb3ae9ad"
+    },
+    "examples": [
+      {
+        "lane": "SCM",
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "commit": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+        "path": "research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md",
+        "blob": "7679c183f1d0e0b64f5328287359b9cc7fa08f36",
+        "link": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/fc8ffa34342879c87d2c394c9f5028f03919e7d6/research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md"
+      },
+      {
+        "lane": "AWG",
+        "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+        "commit": "3013cc971eceff6867ee3bdeda3b4fb24ff475d7",
+        "path": "docs/aw_g03ji_rao_rice_matched_water_productivity.json",
+        "blob": "93a0c6acb7f83ccc0b511e874e545a7c33123354",
+        "link": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/3013cc971eceff6867ee3bdeda3b4fb24ff475d7/docs/aw_g03ji_rao_rice_matched_water_productivity.json"
+      },
+      {
+        "lane": "AIR",
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "commit": "8bf2436fc2dc8c46746881b7e06311bf7b01eaed",
+        "path": "research/external-sources/2027-01-01-air-nitrogen.md",
+        "blob": "76ccc2575543434ae403a852f8566b3c5844d020",
+        "link": "https://github.com/KitvisetLabs/Pangola-Grass/blob/8bf2436fc2dc8c46746881b7e06311bf7b01eaed/research/external-sources/2027-01-01-air-nitrogen.md"
+      },
+      {
+        "lane": "FUEL",
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "commit": "c4ca0cda06a864b04d0c8051fb326be182942fb8",
+        "path": "research/external-sources/2027-01-01-biomass-fuels.md",
+        "blob": "50d3cef4ba9add5ecd6a5ab9ddb85bdbb4b1f469",
+        "link": "https://github.com/KitvisetLabs/Pangola-Grass/blob/c4ca0cda06a864b04d0c8051fb326be182942fb8/research/external-sources/2027-01-01-biomass-fuels.md"
+      },
+      {
+        "lane": "FOOD",
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "commit": "7490935b601781965bc1e6713c07c1cdabd76237",
+        "path": "research/operations/PG_R204_FOOD_KEBS_PRODUCT_SITE_GATE_2027-01-01.md",
+        "blob": "107f9616d6b04d2290902c92615315ce26e8aabc",
+        "link": "https://github.com/KitvisetLabs/Pangola-Grass/blob/7490935b601781965bc1e6713c07c1cdabd76237/research/operations/PG_R204_FOOD_KEBS_PRODUCT_SITE_GATE_2027-01-01.md"
+      }
+    ],
+    "all_16_internal_required": true,
+    "external_credit_required": true,
+    "queue_repair": {
+      "scheduled_captions_checked": 16,
+      "exact_internal_after_repair": 16,
+      "posts_created": 0,
+      "schedule_changed": false,
+      "already_sent_scm_not_duplicated": true,
+      "scope": "Scheduled posts readback only; sent delivery not asserted."
+    },
+    "queue_repair_followup": {
+      "sent_pairs_verified": 8,
+      "sent_captions_exact": 16,
+      "scope": "All eight repaired core pairs confirmed actual sent and exact internal artifact links; known caption external credit omission historical, future six prompt gates verified; no duplicates."
+    },
+    "caption_gate": {
+      "core_aw": {
+        "post_ids": [
+          "6b3761737dc5efb2731d0672",
+          "6b376170bb0f54f22d512d34"
+        ],
+        "artifact": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/2db20f39db9d4deabd4811677177cfa032601cd4/docs/aw_m01il_liu_soy_film_flux_vs_efficiency.json",
+        "creator": "Liu et al. (2019)",
+        "external_citation": "https://doi.org/10.1016/j.cej.2019.03.152",
+        "receipt": "sent exact artifact; caption-level external citation absent",
+        "next": "future normal slot check both creator and DOI plus immutable link"
+      },
+      "special_awg": {
+        "post_ids": [
+          "6b3772671ce30ac4b7f081c4",
+          "6b3772647dc5efb27323c723"
+        ],
+        "artifact": "https://github.com/KitvisetLabs/Agro-Atmospheric-Water-Research/blob/78b56a8808c4c3ddca41c48191a1917698230f83/docs/AW_G03EK_MARGINAL_ELIGIBLE_FIELD_DELIVERY.md",
+        "blob": "8d30e06a3633c1c50e89fd805622a9fa3f8e2080",
+        "receipt": "sent both correct file on mutable main; exact historical version verified; original synthetic arithmetic",
+        "next": "future normal slot use immutable file; no unrelated DOI"
+      },
+      "repost": false,
+      "edit_sent": false,
+      "updated_automation_prompts": [
+        {
+          "id": "Automation_a2c51006919c819191c3730e683368e7",
+          "success": true
+        },
+        {
+          "id": "Automation_e49f4924082c8191a7a17ef1e471b317",
+          "success": true
+        },
+        {
+          "id": "Automation_dfcf1351f2d481918574b3f3ba2c06cc",
+          "success": true,
+          "schedule_unchanged": true
+        },
+        {
+          "id": "Automation_2bb65e8a0de48191808111b1214c169f",
+          "success": true,
+          "schedule_unchanged": true
+        },
+        {
+          "id": "Automation_9d4e6602872081918c1a5b9dc2487fba",
+          "success": true,
+          "schedule_unchanged": true
+        },
+        {
+          "id": "Automation_24d6e77b1e7081918a450e016eca6dde",
+          "success": true,
+          "schedule_unchanged": true
+        }
+      ],
+      "all_six_verified": true,
+      "unchanged_schedules": true,
+      "scope": "Prompt-only forward corrections core and all5 special, no edits or new posts; next normal slots will verify."
+    },
+    "ref_gate_r247": {
+      "pin": {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "sha": "946b050a903b25f33e574ded2d4d7f038649a6be",
+        "path": "research/integration/PUBLICATION_REF_GATE_R247.md",
+        "blob": "9b36b05663d2fbd3fc3d85cb192dc46204458eb7"
+      },
+      "live_checks": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "ref": "50d3cef4ba9add5ecd6a5ab9ddb85bdbb4b1f469",
+          "path": "research/external-sources/2027-01-01-biomass-fuels.md",
+          "blob": null,
+          "success": false
+        },
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "ref": "c4ca0cda06a864b04d0c8051fb326be182942fb8",
+          "path": "research/external-sources/2027-01-01-biomass-fuels.md",
+          "blob": "50d3cef4ba9add5ecd6a5ab9ddb85bdbb4b1f469",
+          "success": true
+        },
+        {
+          "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+          "ref": "78b56a8808c4c3ddca41c48191a1917698230f83",
+          "path": "docs/AW_G03EK_MARGINAL_ELIGIBLE_FIELD_DELIVERY.md",
+          "blob": "8d30e06a3633c1c50e89fd805622a9fa3f8e2080",
+          "success": true
+        }
+      ],
+      "six_prompt_updates": true,
+      "schedule_unchanged": true,
+      "repost": false,
+      "scope": "Wrong blob-as-ref rejected, expected correct commit file readback. Future preflight both channels."
+    },
+    "scope": "Historical policy and examples; current 49 pins available for citation; no posts claimed"
+  },
+  "prior_ci": {
+    "scope": "R292 integrated handoff and new tests passed",
+    "run": 53266019390,
+    "job": 164955545616,
+    "conclusion": "success",
+    "source": "ef5e1dad84b7c057be8abd98b2f546583d3bd714"
+  },
+  "ci_summary": [
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "04fe840668fd24c0e2b6bbb8f03c3b5b161889d7",
+      "owner": true,
+      "ci": [
+        {
+          "id": 53266556183,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53266556140,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "repo": "KitvisetLabs/Quantum-Gravity-Research",
+      "sha": "1a067333843af1e860c28f2751f3242892eaae6b",
+      "owner": true,
+      "ci": []
+    },
+    {
+      "repo": "KitvisetLabs/Contactless-Propulsion-Research",
+      "sha": "cdd81b0c5e4168b84e079908d147f0b60863d2fc",
+      "owner": true,
+      "ci": []
+    },
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "05f1e7542386bc2f7ced0011eb837b0d730a1d28",
+      "owner": true,
+      "ci": [
+        {
+          "id": 53102928413,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53102928408,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+      "owner": true,
+      "ci": [
+        {
+          "id": 53073233206,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53073233147,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "19369d71fbd624ea3b01978020511d1815347bdf",
+      "owner": true,
+      "ci": [
+        {
+          "id": 53104354887,
+          "name": "UQPU Prototype and Project Invariants",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104354922,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104354906,
+          "name": "R206 scoped host evidence",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104354909,
+          "name": "QGR EXP05 pinned SDK block control",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104354901,
+          "name": "Autonomous Cold-Start Handoff Audit",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104354964,
+          "name": "QGR EXP05 shared host CPU scalar diagnostic",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "073250413f8026128fa31f4fcfa07dfb6a44b80e",
+      "owner": true,
+      "ci": [
+        {
+          "id": 53104343292,
+          "name": "R206 scoped Kit host evidence",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104343260,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53104343232,
+          "name": "Mobile host prototype contracts",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "344ab59fa5d9d2530c0d1e13cbf4aabc2f9dccbc",
+      "owner": true,
+      "ci": [
+        {
+          "id": 52934772953,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 52934772660,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "f43c3d9c56e88b92899828c60b4b162912a9d486",
+      "owner": true,
+      "ci": [
+        {
+          "id": 53039068778,
+          "name": "Love Money research register",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53039068796,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "repo": "KitvisetLabs/AI-Social-Universe",
+      "sha": "f1d8be8ddd313bc188a5bd337a2074e0135368c6",
+      "owner": true,
+      "ci": []
+    },
+    {
+      "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+      "sha": "06e06e893e86b1f3697ce99d8363edd457b2bcfe",
+      "owner": true,
+      "ci": []
+    },
+    {
+      "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+      "sha": "7fc5b1fd3eb4b3ea2afca6764b0d8d00947443f4",
+      "owner": true,
+      "ci": [
+        {
+          "id": 53266607383,
+          "name": "Research textual verification",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    },
+    {
+      "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+      "sha": "39f4168c9f46794966c24696286897aab8788a46",
+      "owner": true,
+      "ci": [
+        {
+          "id": 53266615169,
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "9bdbc898f4d56b6eed8206a17d211689547c0ae0",
+      "owner": true,
+      "ci": [
+        {
+          "id": 53266603881,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "4cace330eae85d01b0bf380e617d6d040581cba7",
+      "owner": true,
+      "ci": [
+        {
+          "id": 53266689955,
+          "name": "Open-source records check",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
+    },
+    {
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "690810386665f0f711e38ee20552bf9812b2f83d",
+      "owner": true,
+      "ci": [
+        {
+          "id": 53266693678,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53266693703,
+          "name": "AW-M02 comparison model",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "sha": "d90196c3199ad68cf81f7fa34735ce2a8941b373",
+      "owner": true,
+      "ci": [
+        {
+          "id": 53266698913,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53266698914,
+          "name": "Autonomous Cold-Start Handoff Audit",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "2c9a7c0d5d62d20c8265959b15a8527e421a32b6",
+      "owner": true,
+      "ci": [
+        {
+          "id": 53266637346,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53266637359,
+          "name": "Mobile host prototype contracts",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+      "sha": "32f96a0ccf7f63bec960fbf1973569176f142570",
+      "owner": true,
+      "ci": [
+        {
+          "id": 53266750266,
+          "name": "Open-source records check",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 53266750240,
+          "name": "AW-M02 comparison model",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ],
+  "lkl_correction": "Duka3:37 terminal nasal held",
+  "owner_parami": {
+    "priority": "highest_crosscutting_research_ethics",
+    "path": "research/integration/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md",
+    "scope": "Owner philosophical/literary interpretation; non-harm, restraint and reduced self-importance; no empirical guarantee of retaliation or social rank; separate textual and measurable social research.",
+    "next": "All 11 exact owner docs crosslinked; maintain prominently in future research; no retaliation/ranking/efficacy claims.",
+    "repo_crosslinks": [
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "commit": "c836823e9d6772368793f6f49d9f98dc301a221c",
+        "path": "research/integration/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md",
+        "blob": "1050cfd514e9846739067da3f7781290b5cef99d",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123487435,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53123487419,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review": null
+      },
+      {
+        "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+        "commit": "dbe24054e01cb6401f6f045dad046b6b1cb440c5",
+        "path": "PHILOSOPHY/PARAMI_RESTRAINT_MANA_NONHARM_2027-01-01.md",
+        "blob": "e976bc7488a11b84987adbf32e23511dfedb09d7",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123408666,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review": null
+      },
+      {
+        "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+        "commit": "3cad83e2c03a34ab1b02fd682dec92cca0341372",
+        "path": "RESEARCH/PARAMI_RESTRAINT_NONCOERCIVE_PEACE.md",
+        "blob": "c4237a1eea1be1fc9d06540bc0e101a1c71f1dfa",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123472577,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review": 2
+      },
+      {
+        "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+        "commit": "0be640e02b8b1257242df7cf202598b8e23bc8e9",
+        "path": "research/peace-finance/OWNER_ETHICS_CROSSWALK_PARAMI_2027-01-01.md",
+        "blob": "dfd68422fd5064ddb4cf3dcaf6e0bf2e3030c857",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123473421,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review": null
+      },
+      {
+        "repo": "KitvisetLabs/AI-Social-Universe",
+        "commit": "268acdbb9050539d9d7adbeb5aa7e446030b6418",
+        "path": "docs/ai-agents/OWNER_PARAMI_RESTRAINT_NONCOERCION.md",
+        "blob": "75fe8a3f68c2741067f76dec3ec4a453390b267f",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123866547,
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "review": 3
+      },
+      {
+        "repo": "KitvisetLabs/Quantum-Gravity-Research",
+        "commit": "204fae9345bd9ed872dc84f768b6cab8b7c8b3c8",
+        "path": "research_tracks/ETHICAL_METHODOLOGY_CIVILIAN_RESEARCH_2027-01-01.md",
+        "blob": "69581bf34152ea9537e748482310a2ad1f5ab8d2",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123917644,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review": 4
+      },
+      {
+        "repo": "KitvisetLabs/Contactless-Propulsion-Research",
+        "commit": "9195b71b1449d6ac5d8116e3c65e871019fd03c2",
+        "path": "docs/ETHICAL_METHODOLOGY_CIVILIAN_RESEARCH_2027-01-01.md",
+        "blob": "03ab8635789ff03eee93bf3e32e790d10826c467",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123913245,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review": 5
+      },
+      {
+        "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+        "commit": "ad95bf027d1803c785c515b5cee24bec117c972f",
+        "path": "docs/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md",
+        "blob": "173ac2e6a3ffb24d32359b6c9a93f8a1ac1a332e",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123931422,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53123931340,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review": null
+      },
+      {
+        "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+        "commit": "fccfc623230d9614a60cd297c9ca50b60f333bf1",
+        "path": "docs/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md",
+        "blob": "7c7949ce7f6bdf565d2ae1d9f153136d4f6cb346",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123911688,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53123911729,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53123911744,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53123911783,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53123911696,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53123911807,
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "review": null
+      },
+      {
+        "repo": "KitvisetLabs/Kitviset-AI-App",
+        "commit": "07ba695ff58e1e0b3b250628686286828db59194",
+        "path": "docs/OWNER_PARAMI_RESTRAINT_PEACE_2027-01-01.md",
+        "blob": "7c7949ce7f6bdf565d2ae1d9f153136d4f6cb346",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123922494,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53123922477,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53123922486,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "review": null
+      },
+      {
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "commit": "b7f9d526717aa675f6275c281d9d8a86c542b283",
+        "path": "research/operations/OWNER_PARAMI_RESTRAINT_PEACE_PG_2027-01-01.md",
+        "blob": "14a08d805c76719bcd5d59d2406e712d13a09e7a",
+        "exact": true,
+        "owner": true,
+        "ci": [
+          {
+            "id": 53123931697,
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "review": null
+      }
+    ]
+  },
+  "owner_practice_supplement": {
+    "priority": "highest_crosscutting_research_ethics",
+    "central": {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "commit": "6ec8b03a1b4c277658fea4e40bb7bc42df782090",
+      "path": "research/integration/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md",
+      "blob": "c684992023fa280b29cbef277fa3568acf5f894c",
+      "exact": true,
+      "owner": true
+    },
+    "repo_crosslinks": [
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "commit": "6ec8b03a1b4c277658fea4e40bb7bc42df782090",
+        "path": "research/integration/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md",
+        "blob": "c684992023fa280b29cbef277fa3568acf5f894c",
+        "exact": true,
+        "owner": true
+      },
+      {
+        "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+        "commit": "e2909f502f147ed04171e34eb9c4603fdea51556",
+        "path": "PHILOSOPHY/PARAMI_BODY_SPEECH_MIND_PRACTICE_2027-01-01.md",
+        "blob": "5ad9966ed0a7e37ec38d369c27e23ce48fe8bd7c",
+        "exact": true,
+        "owner": true
+      },
+      {
+        "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+        "commit": "af9432d6c5cb965e190e4cfb5d5a164647d31325",
+        "path": "research/peace-finance/OWNER_ETHICS_CROSSWALK_PARAMI_2027-01-01.md",
+        "blob": "05649a6c01c29a4b470bd5c97ab2fbf76c069909",
+        "exact": true,
+        "owner": true
+      },
+      {
+        "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+        "commit": "6819be80131cab906393475a6a31240edfd3cac8",
+        "path": "RESEARCH/PARAMI_RESTRAINT_NONCOERCIVE_PEACE.md",
+        "blob": "8ec33ee146daa568c32e7df2a3dd362c5eef08aa",
+        "exact": true,
+        "owner": true,
+        "review": 2,
+        "unmerged": true
+      },
+      {
+        "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+        "commit": "ed382be90bdefe6abe72bfe1a36035c0ca57dcf4",
+        "path": "docs/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md",
+        "blob": "3b4d5aa1d8bb05c5e91587276fc3483ab41db192",
+        "exact": true,
+        "owner": true,
+        "central_link": true
+      },
+      {
+        "repo": "KitvisetLabs/Kitviset-AI-App",
+        "commit": "d968911106b41979d7191d7e79b692d3bc8c4be8",
+        "path": "docs/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md",
+        "blob": "3b4d5aa1d8bb05c5e91587276fc3483ab41db192",
+        "exact": true,
+        "owner": true,
+        "central_link": true
+      },
+      {
+        "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+        "commit": "c0e0186df06ca4ab2d535e5263a8a7b21caf8ab4",
+        "path": "docs/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md",
+        "blob": "442781ee9d08c7b2322e139a215733bb75d1290f",
+        "exact": true,
+        "owner": true,
+        "central_link": true
+      },
+      {
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "commit": "a831bac594ebbebf435ac77ac26ea3b3569774f9",
+        "path": "research/operations/OWNER_PARAMI_BREATH_RESTRAINT_AUTONOMY_PG_2027-01-01.md",
+        "blob": "f693b0565dd9d4eb16698b9d50b86be6e54c3cea",
+        "exact": true,
+        "owner": true,
+        "central_link": true
+      },
+      {
+        "repo": "KitvisetLabs/Quantum-Gravity-Research",
+        "commit": "5d65ce841eab1920f763e112b448e45818fa0f3c",
+        "path": "research_tracks/ETHICAL_METHODOLOGY_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md",
+        "blob": "2e0175d0858ea0f5649aa63315c34c562e779c35",
+        "exact": true,
+        "owner": true,
+        "central_link": true,
+        "review": 4,
+        "unmerged": true
+      },
+      {
+        "repo": "KitvisetLabs/Contactless-Propulsion-Research",
+        "commit": "2ea73d59ec7b478c717ddf362e038dd49069ae87",
+        "path": "docs/ETHICAL_METHODOLOGY_BREATH_RESTRAINT_AUTONOMY_2027-01-01.md",
+        "blob": "8e4a833494e7b7309c84dea4190d15d94eec7b74",
+        "exact": true,
+        "owner": true,
+        "central_link": true,
+        "review": 5,
+        "unmerged": true
+      },
+      {
+        "repo": "KitvisetLabs/AI-Social-Universe",
+        "commit": "dc78890cac7f20cd61c90134e4ee46adbc2f4668",
+        "path": "docs/ai-agents/OWNER_PARAMI_BREATH_AUTONOMY_SUPPLEMENT.md",
+        "blob": "59f9a667ff489662cd1ff8647f10995de5dbaa28",
+        "review": 3,
+        "exact": true,
+        "owner": true,
+        "central_link": true,
+        "unmerged": true
+      }
+    ],
+    "next": "Maintain eleven exact links in future research; no supernatural reward/rank or person classification; user notified completion.",
+    "status": "complete_11_exact"
+  },
+  "owner_dignity_clarification": {
+    "priority": "highest_crosscutting_research_ethics",
+    "central": {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "commit": "d07787b011623dc0c023ef5d077d63b0963b283f",
+      "path": "research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md",
+      "blob": "6f6b9339f39668272cf5b9a08bd70e0466ba65b1",
+      "exact": true,
+      "owner": true,
+      "central_link": true
+    },
+    "repo_crosslinks": [
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "commit": "d07787b011623dc0c023ef5d077d63b0963b283f",
+        "path": "research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md",
+        "blob": "6f6b9339f39668272cf5b9a08bd70e0466ba65b1",
+        "exact": true,
+        "owner": true,
+        "central_link": true
+      },
+      {
+        "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+        "commit": "79d8ba051077555a803fec874596591a36cc1fc8",
+        "path": "docs/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md",
+        "blob": "6682a18c2045d60104b549229706437f490b5efb",
+        "exact": true,
+        "owner": true,
+        "central_link": true
+      },
+      {
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "commit": "415b4e59f55e11eaaae7c6de55f074ca07550a81",
+        "path": "research/operations/OWNER_PARAMI_NONCOERCION_DIGNITY_PG_2027-01-01.md",
+        "blob": "a982f1217b74d659b725b839c88a80d0c3b4b0ad",
+        "exact": true,
+        "owner": true,
+        "central_link": true
+      },
+      {
+        "repo": "KitvisetLabs/Quantum-Gravity-Research",
+        "commit": "c93b11b1d62293239d9b9671e2b4697a5b0e942c",
+        "path": "research_tracks/ETHICAL_METHODOLOGY_NONCOERCION_DIGNITY_2027-01-01.md",
+        "blob": "72b5c454390bbda51983552614408a69014ef2d3",
+        "review": 4,
+        "exact": true,
+        "owner": true,
+        "central_link": true,
+        "unmerged": true
+      },
+      {
+        "repo": "KitvisetLabs/Contactless-Propulsion-Research",
+        "commit": "5c4d966244a014c9266bb41f501bbb1cdb05c666",
+        "path": "docs/ETHICAL_METHODOLOGY_NONCOERCION_DIGNITY_2027-01-01.md",
+        "blob": "01fa3d145652cb495df52752362b6a232971c1e2",
+        "review": 5,
+        "exact": true,
+        "owner": true,
+        "central_link": true,
+        "unmerged": true
+      },
+      {
+        "repo": "KitvisetLabs/AI-Social-Universe",
+        "commit": "7341def5f4f81b24230103b128a8a923e3c1bfe8",
+        "path": "docs/ai-agents/OWNER_PARAMI_NONCOERCION_DIGNITY_SUPPLEMENT.md",
+        "blob": "7fee4cd4495ad7b5c32f5ad92a47957ba51805a0",
+        "review": 3,
+        "exact": true,
+        "owner": true,
+        "central_link": true,
+        "unmerged": true
+      },
+      {
+        "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+        "commit": "361a75ed4177339dafb59a0a796af75d4202a3ab",
+        "path": "RESEARCH/PARAMI_RESTRAINT_NONCOERCIVE_PEACE.md",
+        "blob": "6a0b2be7f1ad149be071709268eeabc64f43447d",
+        "review": 2,
+        "exact": true,
+        "owner": true,
+        "central_link": true,
+        "unmerged": true
+      },
+      {
+        "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+        "commit": "c50c62a137037a6addfcdd3e36f2b8a08af67676",
+        "path": "docs/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md",
+        "blob": "7d978e2b3921d66ba31e92399feabe8f0954f1c9",
+        "exact": true,
+        "owner": true,
+        "central_link": true
+      },
+      {
+        "repo": "KitvisetLabs/Kitviset-AI-App",
+        "commit": "289e83f30d45ef2d5b00a49a4397375ca2fa977a",
+        "path": "docs/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md",
+        "blob": "7d978e2b3921d66ba31e92399feabe8f0954f1c9",
+        "exact": true,
+        "owner": true,
+        "central_link": true
+      },
+      {
+        "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+        "commit": "b25c4951775a1305e728d8c996e96c96d27237e9",
+        "path": "PHILOSOPHY/OWNER_NONCOERCION_DIGNITY_2027-01-01.md",
+        "blob": "28a10eba7e1cc50aab0fd2c536ac5d7c9cee8209",
+        "exact": true,
+        "owner": true,
+        "central_link": true
+      },
+      {
+        "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+        "commit": "c23144d9107539bf5fe983178fe40fa00285957c",
+        "path": "research/peace-finance/OWNER_ETHICS_CROSSWALK_PARAMI_2027-01-01.md",
+        "blob": "52f7d382b17bf8668950d568d7dce749d4cb5d14",
+        "exact": true,
+        "owner": true,
+        "central_link": true
+      }
+    ],
+    "status": "complete_11_exact",
+    "next": "Maintain all three ethics sets without repeating commits, research evidence independent; owner notified."
+  },
+  "noncoercion_additive": {
+    "scope": "Fictional tuple revision receipts, no actual consent or authority.",
+    "KC": {
+      "pin": {
+        "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+        "sha": "8bce79d26842446362cbc4bd06c70219e3675935",
+        "path": "RESEARCH/kc_peace_noncoercion_replay_frame_metadata_source_tuple_revision_r60_fixture.json",
+        "blob": "ac62db217dd98c537b3a8c458d2047acb3b42bdc"
+      },
+      "expected": {
+        "cases": 10,
+        "strict": 1,
+        "held": 9,
+        "new_consent": 0,
+        "protected_service": 10,
+        "protected_appeal": 10
+      },
+      "actual_people": null,
+      "actual_authority": null,
+      "peace_efficacy": null,
+      "ci": "PR2 held"
+    },
+    "LMH": {
+      "pin": {
+        "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+        "sha": "98b415fb26852d1410a40d4c6929d95e56da19bf",
+        "path": "research/peace-finance/noncoercion/r60_fixture.json",
+        "blob": "4f0b1d94e9894884d52d5659552333a7c476f5c9"
+      },
+      "actual_people": 0,
+      "actual_funds": null,
+      "actual_authority": null,
+      "empirical_peace": null,
+      "adverse_holds": 12,
+      "ci": 53203031085
+    }
+  },
+  "scoped_sources": [
+    {
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "c": "cd23bf7cbac38b1b6ed34e7336763071be00d844",
+      "runs": [
+        {
+          "id": 53266569256,
+          "conclusion": "success",
+          "jobs": [
+            164957291117,
+            164957291242,
+            164957291026
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "c": "11a9a4cfda2e746a020e550211eb4fffc8d89d96",
+      "runs": [
+        {
+          "id": 53266553233,
+          "conclusion": "success",
+          "job": 164957241260
+        },
+        {
+          "id": 53266553348,
+          "conclusion": "success",
+          "job": 164957241714
+        }
+      ]
+    }
+  ],
+  "textual_ethics_additive": {
+    "pins": [
+      {
+        "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+        "sha": "588fd469d018a5ba004324cff5b9e35c343c36c4",
+        "path": "PHILOSOPHY/PARAMI_SPEECH_AUDIENCE_TEXTUAL_R44.md",
+        "blob": "8172f5ca395df517d1da40c4413fd97ec8a85582"
+      },
+      {
+        "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+        "sha": "588fd469d018a5ba004324cff5b9e35c343c36c4",
+        "path": "PHILOSOPHY/PARAMI_SPEECH_AUDIENCE_TEXTUAL_R44.json",
+        "blob": "b14e88e132131f5e5a5fd5a25de2cbb51a935b1b"
+      }
+    ],
+    "summary": "AN4.139 textual speech discernment only."
+  },
+  "food_scope_correction": {
+    "pin": {
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "94b58d9577bc703256b4a424db6c69105adad2a9",
+      "path": "research/operations/PG_R280_FOOD_CNCPS_B1_ORIGINAL_PROVENANCE_2027-01-01.md",
+      "blob": "853435498a65048dffc15832ed9467ae869d0ee9"
+    },
+    "source": "https://doi.org/10.1590/S0103-90162002000100001",
+    "supersedes": "R278/R279 model starch-label interpretation",
+    "finding": "Original Table2 distinct rows58/59 CHO:B1 explicitly starch plus pectic substances; 28.2/31.5%NSC not isolated starch; conditional B1 pools only. Row assay/imputation unknown, rights conflict citation-only, no food clearance.",
+    "followup": {
+      "pin": {
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "sha": "56567c8e66d608fa45a682ba3a9963d3baf412a0",
+        "path": "research/operations/PG_R281_FOOD_NATIVE_CHLOROPLAST_STARCH_CORRELATION_2027-01-01.md",
+        "blob": "3b274bacb401682a154ca52a9df1ba1ecaa6e40f"
+      },
+      "source": "https://doi.org/10.2135/CROPSCI1972.0011183X001200020017X",
+      "scope": "Independent chloroplast starch mg/g fresh weight correlation, absolute mass not recovered, distinct from B1."
+    },
+    "followup_r282": {
+      "pin": {
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "sha": "6fea2597085f1493d2b904bc12006f38675417ac",
+        "path": "research/operations/PG_R282_FOOD_NATIVE_LEAF_ENZYME_BAND_SCOPE_2027-01-01.md",
+        "blob": "9c3c817eeb36d6ee03317e15527c01ed9739cf0d"
+      },
+      "scope": "Seven native Pangola leaf enzyme bands reported unchanged; starch/activity differences not mass; original Fig3 unavailable; no food clearance."
+    },
+    "followup_r283": {
+      "pin": {
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "sha": "08b5ad1b42f3314c011f3400b5641cda5bd757f9",
+        "path": "research/operations/PG_R283_FOOD_NATIVE_CHLOROPLAST_RETENTION_2027-01-01.md",
+        "blob": "ed7fec7d6805d7b844938082572998537ae8370a"
+      },
+      "scope": "Original author abstract Hilliard/West1970 DOI10.1126/science.168.3930.494 confirms chloroplast starch retention vs disappearance; not quantitative native starch mass; no food clearance."
+    },
+    "followup_r284": {
+      "pin": {
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "sha": "0624845575f232c6f02cb5e8bd3cbce66085b3c6",
+        "path": "research/operations/PG_R284_FOOD_NATIVE_ASSAY_COHORT_SEPARATION_2027-01-01.md",
+        "blob": "d8d3433b352ee392091c36ccacd57dd53cd30dba"
+      },
+      "scope": "Chatterton p207 two distinct cohorts 96 and22, not additive starch assay sample; quantitative Fig3 and native mass held, no food clearance."
+    },
+    "followup_r285": {
+      "pin": {
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "sha": "7449e681320bf5077b2d21b3c6f853783577d6af",
+        "path": "research/operations/PG_R285_FOOD_STARCH_ACCLIMATION_RATE_NOT_MASS_2027-01-01.md",
+        "blob": "d308fe5eb5776e9e716616b156308af9812a0a18"
+      },
+      "scope": "Native Pangola starch-rate acclimation timing, not measured mass; Sicher1982 source blocked and previous B1/KEBS holds."
+    },
+    "followup_r286": {
+      "pin": {
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "sha": "397af4387d98e269bf93c47169ab6e34b0a72d3f",
+        "path": "research/operations/PG_R286_FOOD_NATIVE_LEAF_STARCH_STARTING_BASIS_2027-01-01.md",
+        "blob": "434781ac6cd55f11705ec88186a9682e64dbd70a"
+      },
+      "scope": "Original native leaf assay endpoints from indexed Table2 and conditional starts, not observed start, isolated yield or food clearance; hold B1/KEBS."
+    },
+    "followup_r287": {
+      "pin": {
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "sha": "e8ea6b312cff57d6608eef4cc2370b69af333439",
+        "path": "research/operations/PG_R287_FOOD_NATIVE_LEAF_AREA_MASS_BASIS_2027-01-01.md",
+        "blob": "3a6adc1859772087d65b82b9a482670211044c24"
+      },
+      "scope": "Conditional ratio normalizers group endpoints, not independently measured SLW or paired sample. No food qualification."
+    },
+    "followup_r288": {
+      "pin": {
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "sha": "c6d99139faee4b3e90135137099958d881b73c92",
+        "path": "research/operations/PG_R288_FOOD_NATIVE_LEAF_RATE_CONTENT_RANK_2027-01-01.md",
+        "blob": "d2d600ab3cfe50300272e97da81966b92a7bb371"
+      },
+      "scope": "Native leaf endpoint-content vs starch-rate rank reversal across distinct light contexts; not isolated paired fresh yield or food clearance."
+    }
+  },
+  "historical_finance_supplement": {
+    "pins": [
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "sha": "07dbd90d30d8c3c4c81b869877697cafc54e81b4",
+        "path": "research/LM-HIST-REL-R282-SIAM-COMMERCIAL-RECIPROCITY.md",
+        "blob": "41472a054c370d34d14fdf7cc2c7fb573138b5e3"
+      },
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "sha": "07dbd90d30d8c3c4c81b869877697cafc54e81b4",
+        "path": "research/datasets/LM-HIST-REL-R282-SIAM-COMMERCIAL-RECIPROCITY.json",
+        "blob": "db8e880310996ab7a38af0c53959caaf1d338793"
+      }
+    ],
+    "events": 5,
+    "days": [
+      218,
+      4,
+      105
+    ],
+    "limits": "Historical documents only; original diplomatic report is not independent Siamese archive."
+  },
+  "historical_finance_r283": {
+    "pins": [
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "sha": "e647d358b1fd5b292afba7aa85d42a8f0e3a8f61",
+        "path": "research/datasets/LM-HIST-REL-R360.json",
+        "blob": "d1ad6d1fb97568fd12d7a34e5fa3a77dcf346d4c"
+      },
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "sha": "e647d358b1fd5b292afba7aa85d42a8f0e3a8f61",
+        "path": "research/LM-HIST-REL-R360.md",
+        "blob": "cfc0a0e03557ad209e821600432bd8c3e2b62b8d"
+      }
+    ],
+    "documents": 5,
+    "days": {
+      "initial_to_followup": 1,
+      "inquiry_to_mail_instruction": 75,
+      "mail_to_telegram": 7,
+      "telegram_to_further_request": 40,
+      "mail_to_acknowledgment": 47
+    },
+    "scope": "Correspondence only; no actual registered mortgage, title or capital flow.",
+    "next_primary_sources": [
+      "https://history.state.gov/historicaldocuments/frus1933v03/d834",
+      "https://history.state.gov/historicaldocuments/frus1936v04/d938",
+      "https://history.state.gov/historicaldocuments/frus1937v04/d1009"
+    ]
+  },
+  "historical_finance_r284": {
+    "pins": [
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "sha": "74b310d7680b2029320a6237381cddfd546ad8cf",
+        "path": "research/datasets/LM-HIST-REL-R361.json",
+        "blob": "b75eaebbd9805d30c5e67ce38c0bec7e99290129"
+      },
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "sha": "74b310d7680b2029320a6237381cddfd546ad8cf",
+        "path": "research/LM-HIST-REL-R361.md",
+        "blob": "b3e8aadb5ddbb114cf4f3d5e1be58d66b7ad62e4"
+      }
+    ],
+    "days": {
+      "request_to_notice": 1116,
+      "notice_to_signature": 373,
+      "counterproposal_to_signature": 7,
+      "signature_to_effective": 322,
+      "effective_to_proclamation": 4
+    },
+    "source_count": 5,
+    "scope": "1933–38 requests, notes and final treaty lifecycle, no actual monopoly or land right/peace outcome."
+  },
+  "historical_finance_r285": {
+    "pins": [
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "sha": "d0882621ce64469253d1c8de81979ce858ab5154",
+        "path": "research/datasets/LM-HIST-REL-R362.json",
+        "blob": "582b42637f73af00975fc9c96d36316b543a2f50"
+      },
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "sha": "d0882621ce64469253d1c8de81979ce858ab5154",
+        "path": "research/LM-HIST-REL-R362.md",
+        "blob": "1eb37c9c4dd9cda226727896e8fbaaa3c3676525"
+      }
+    ],
+    "days": {
+      "prior_effective_to_replacement": 10843,
+      "signature_to_exchange": 710,
+      "exchange_to_effective": 31,
+      "effective_to_registration": 191
+    },
+    "source_count": 5,
+    "scope": "Historical 1937 protocol/1966 treaty and notes, exact1937 Art4 held, actual exchange rate and transfer unverified."
+  },
+  "historical_finance_r286": {
+    "pins": [
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "sha": "cea52ea249aaa95e1c4be7688fb7d254c6f7e28f",
+        "path": "research/datasets/LM-HIST-REL-R363.json",
+        "blob": "08bbec83eb4e68e534eb9f084ed22327eb174b96"
+      },
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "sha": "cea52ea249aaa95e1c4be7688fb7d254c6f7e28f",
+        "path": "research/LM-HIST-REL-R363.md",
+        "blob": "2fa171c73dce3d979efe0418a7cdabef484a2c6c"
+      }
+    ],
+    "actual": {
+      "first": {
+        "current": -29142,
+        "recorded": -5129,
+        "closure": 0
+      },
+      "later": {
+        "current": -29540,
+        "recorded": -5100,
+        "closure": 0
+      },
+      "diff": {
+        "trade": 0,
+        "net_services": -398,
+        "transfers": 0,
+        "capital": 427,
+        "errors": -29,
+        "reserve_change": 0
+      }
+    },
+    "source_count": 3,
+    "scope": "1968 report vintage reconciliation, no transaction or causal treaty outcome."
+  },
+  "historical_finance_r287": {
+    "pins": [
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "sha": "027bb8adc22aefe87f86478488fe92e486fd4b3b",
+        "path": "research/datasets/LM-HIST-REL-R364.json",
+        "blob": "040358f4e9b3fe70a7bf8209562867795f278128"
+      },
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "sha": "027bb8adc22aefe87f86478488fe92e486fd4b3b",
+        "path": "research/LM-HIST-REL-R364.md",
+        "blob": "3a162fdb33ece9f03145eeddbad296ea9b34d2ab"
+      }
+    ],
+    "actual": {
+      "diff": {
+        "transport_receipts": -398,
+        "services_net": -398,
+        "private_cap": 28,
+        "state_enterprise_cap": 2967,
+        "central_local_cap": -2568,
+        "capital_net": 427
+      },
+      "public1": 2994,
+      "public2": 3393
+    },
+    "source_count": 3,
+    "scope": "1968 selected component revision, no causal classification mapping or transaction."
+  },
+  "historical_finance_r288": {
+    "pins": [
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "sha": "20ca25e5e4910dcfc20e5a0989221097d5576f90",
+        "path": "research/datasets/LM-HIST-REL-R365.json",
+        "blob": "3041dc1c78776ea2c9229b9f6af0c2aec04364ac"
+      },
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "sha": "20ca25e5e4910dcfc20e5a0989221097d5576f90",
+        "path": "research/LM-HIST-REL-R365.md",
+        "blob": "5f26336fc91ea8c560ca0270f8d8efbc19ce937a"
+      }
+    ],
+    "actual": [
+      {
+        "year": 1967,
+        "first": {
+          "trade": -81502,
+          "services": 59131,
+          "transfers": 11982,
+          "capital": 22549,
+          "errors": 970,
+          "reserves": -13130
+        },
+        "later": {
+          "trade": -81502,
+          "services": 59131,
+          "transfers": 11982,
+          "capital": 22501,
+          "errors": 1018,
+          "reserves": -13130
+        },
+        "first_derived": {
+          "current": -10389,
+          "recorded": 12160,
+          "closure": 0
+        },
+        "later_derived": {
+          "current": -10389,
+          "recorded": 12112,
+          "closure": 0
+        },
+        "delta": {
+          "trade": 0,
+          "services": 0,
+          "transfers": 0,
+          "capital": -48,
+          "errors": 48,
+          "reserves": 0
+        }
+      },
+      {
+        "year": 1969,
+        "first": {
+          "trade": -112977,
+          "services": 58535,
+          "transfers": 11872,
+          "capital": 25974,
+          "errors": 7458,
+          "reserves": 9138
+        },
+        "later": {
+          "trade": -112977,
+          "services": 59544,
+          "transfers": 11872,
+          "capital": 28976,
+          "errors": 3447,
+          "reserves": 9138
+        },
+        "first_derived": {
+          "current": -42570,
+          "recorded": -16596,
+          "closure": 0
+        },
+        "later_derived": {
+          "current": -41561,
+          "recorded": -12585,
+          "closure": 0
+        },
+        "delta": {
+          "trade": 0,
+          "services": 1009,
+          "transfers": 0,
+          "capital": 3002,
+          "errors": -4011,
+          "reserves": 0
+        }
+      }
+    ],
+    "source_count": 2,
+    "scope": "1967/1969 vintage differences, no causal or actual transaction claim."
+  },
+  "owner_grand_strategy": {
+    "commit": "10ecc263105768cc6b07c5d08d8f65747909ff1b",
+    "path": "research/integration/OWNER_GRAND_STRATEGY_2027-01-02.md",
+    "readme_manifest": {
+      "commit": "0637fbd34317048209eae44e0c5121433c415748",
+      "path": "research/integration/owner_grand_strategy_readme_pins_2027-01-02.json",
+      "blob": "219b1f5e130a3201fc0f1e78577324e2e15b1b63"
+    },
+    "scope": "11/11 documentation; PG-CARBON additive, no empirical qualification"
+  },
+  "historical_finance_r289": "1970 preliminary vs revised BOT published historical tables: trade+13.3, services+581.7, capital+356.8 offset errors−951.8; reserve unchanged2652.0, exact closure; no causal attribution.",
+  "aw_date_correction": {
+    "original_source": "537c4880a61cd7e33cfeb280b1277da167cb532b",
+    "original_ci": 53262864803,
+    "tests": 5126,
+    "correction": "fa5d638de1764f36b4e6fb153b823f6d8384f778",
+    "intermediate_ci_failure": "stale nav record hashes; corrected nav 0c0f960",
+    "final_ci": 53263062043,
+    "final_ci_result": "success 5126 passed 0 failed"
+  },
+  "additive_strategy": [
+    {
+      "id": "ADD:PG-CARBON",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "9bdbc898f4d56b6eed8206a17d211689547c0ae0",
+          "path": "research/operations/PG_CARBON_R293_DIRECT_PANGOLA_CHAR_TOTAL_C_2027-01-02.md",
+          "blob": "dbd7f4e13c7bb10cdab9dde805c9be976784ce24"
+        },
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "9bdbc898f4d56b6eed8206a17d211689547c0ae0",
+          "path": "datasets/pg-carbon-r293-direct-pangola-char-total-c.json",
+          "blob": "bf35665b7f36952381a9820b6442e3ff14cf2791"
+        },
+        {
+          "repo": "KitvisetLabs/Pangola-Grass",
+          "sha": "4cace330eae85d01b0bf380e617d6d040581cba7",
+          "path": "README.md",
+          "blob": "52a8a572868a6b42e36e2734e97d608469de5541"
+        }
+      ],
+      "delta": "Direct 2018 Taiwan primary Wang/Liu/Yu/Chen Table1 independently visually verified Pangola spoiled-hay biochar total carbon average64.2%, min54.2 max73.0, CV20%; ash average12.9. Not Thai char or dry-basis confirmed, not fixed C or graphite/industrial grade; prominently linked in PG README.",
+      "next": "Verify lot basis, ash/impurity variability and independent civilian grade/market acceptance; actual local assay null.",
+      "strategy_dependency": "G0/G1/G2 direct material identity now primary external, G3 buyer hold",
+      "accepted_endpoint": null
+    },
+    {
+      "id": "ADD:LM-STRATEGY",
+      "status": "substantive_delta_published",
+      "source_pins": [
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "04fe840668fd24c0e2b6bbb8f03c3b5b161889d7",
+          "path": "research/integration/LM_STRATEGY_G0_R293_FY75_FY76_VINTAGE_STATUS.json",
+          "blob": "531f8af455a2fc3d38b7ddab8064a718644dfc45"
+        },
+        {
+          "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+          "sha": "04fe840668fd24c0e2b6bbb8f03c3b5b161889d7",
+          "path": "research/integration/LM_STRATEGY_G0_R293_FY75_FY76_VINTAGE_STATUS.md",
+          "blob": "7ca284361ef4c2b41c0487a95a588ee1018e93b6"
+        }
+      ],
+      "delta": "FY75 preliminary vs FY76 estimate tax−45m current+223m surplus−268m cap+6m deficit−274m; finance+274 via transfers+77 loans/reserves−82 cash line+279; no final actual outturn.",
+      "next": "Matched actual FY75/76 vintage; local planned funding vs paid/private value and public services separate.",
+      "strategy_dependency": "G0/G3/G4 evidence status and realized receipt",
+      "accepted_endpoint": null
+    }
+  ],
+  "historical_finance_r290": "1971 1974 table printed trade−9985.0 vs components−9935.0 and residual−50.0; 1976 trade−9940.9 and closure0. Printed +44.1 vs components−5.9; nonmonetary gold imports26.6 both, not production.",
+  "historical_finance_r291": "1972 BOT vintage 1974 vs1976: services −0.1, private transfers+422.5, public other capital−20.1, errors−402.3; trade and reserves unchanged, printed closures exact; no actual new payment.",
+  "historical_finance_r292": "1973 source 1974 vs1976 trade−389.3 (exports+9.1 imports+398.4), private transfers+1580.5, private capital+846, errors−2044.7, services+7.5, reserves unchanged; exact closure both.",
+  "aw_source_discrepancy": "DLD Table2 DMRT yields support Thai sign, EN abstract contradiction held; raw ANOVA p unknown, no replication",
+  "historical_finance_r293": "1970 1974→1976 vintage added compared to R366, net/private capital+16.1m (direct+9.7 medium/long+6.4), errors−16.1, other aggregates held, exact closure. No new receipts inferred."
+}
