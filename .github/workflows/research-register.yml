@@ -1018,3 +1018,5 @@ jobs:
       - run: python research/integration/scm/verify_r309_mixed_shared_arm_offsets.py
 
       - run: python research/integration/verify_LM_STRATEGY_G0_R309_FY83_CONSOLIDATED_VINTAGE.py
+
+      - run: python research/integration/verify_cross_project_integration_r309.py
