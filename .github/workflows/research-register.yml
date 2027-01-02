@@ -936,3 +936,5 @@ jobs:
       - run: python research/integration/scm/verify_r299_pooled_support_bounds.py
 
       - run: python research/integration/verify_LM_STRATEGY_G0_R299_FY74_TRIPLE_GAPS.py
+
+      - run: python research/integration/verify_cross_project_integration_r299.py
