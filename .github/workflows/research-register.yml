@@ -962,3 +962,5 @@ jobs:
       - run: python research/integration/scm/verify_r302_error_dependence.py
 
       - run: python research/integration/verify_LM_STRATEGY_G0_R302_FY77_ESTIMATE_ACTUAL.py
+
+      - run: python research/integration/verify_cross_project_integration_r302.py
