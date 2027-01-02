@@ -1036,3 +1036,9 @@ jobs:
       - run: python research/integration/verify_LM_STRATEGY_G0_R311_FY85_MATCHED_TABLES.py
 
       - run: python research/integration/verify_cross_project_integration_r311.py
+
+      - run: python research/verify_lm_hist_rel_r389.py
+
+      - run: python research/integration/scm/verify_r312_general_independent_row_bounds.py
+
+      - run: python research/integration/verify_LM_STRATEGY_G0_R312_FY86_MATCHED_TABLES.py

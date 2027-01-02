@@ -1,0 +1,5 @@
+# R389 1989 SDR source-rate ambiguity and component closure
+
+Research-owner: Kanutsanan Pongpanna
+
+[1993 Table8](https://documents1.worldbank.org/curated/en/410571467980478547/pdf/multi0page.pdf#page=110) authority10508 USDm closes; increase3396 from1988 printed total, not a transaction. [IMF holdings Dec31 1989](https://www.imf.org/external/np/fin/tad/extsdr2.aspx?date1key=1989-12-31) 12,536,368 SDR. [IFS Yearbook2005 p29](https://www.imf.org/-/media/files/publications/ifs/iyiea2005001.pdf#page=29) has competing web extracted December rates1.34169 and1.31416, implying 16819919.58192 or 16474793.37088 USD, rounded17m versus16m. Reciprocal sc0.76094 and [1991 government report p407](https://www.presidency.ucsb.edu/sites/default/files/books/presidential-documents-archive-guidebook/the-economic-report-of-the-president-truman-1947-obama-2017/1991.pdf#page=413) favor1.31416, matching Table8 SDR16m; original page not visually verified. Keep competing extracts and no actual bank net or flow. [Data](LM-HIST-REL-R389.json).
