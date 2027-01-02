@@ -1,0 +1,65 @@
+{
+  "id": "LM-STRATEGY-G4-R319",
+  "research_owner": "Kanutsanan Pongpanna",
+  "scope": "historical published civilian service descriptors, not measured trips or local route",
+  "parent_pin": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/24bca65a2592afb7e8bbf416b850f3ff30e02d1a/research/integration/LM_STRATEGY_G4_R318_PUBLIC_ACCESS_SCORECARD.md",
+  "sources": [
+    {
+      "creator": "NBT Kanchanaburi, PRD",
+      "date": "2026-02-17",
+      "url": "https://nbtkanchanaburi.prd.go.th/th/content/category/detail/id/2997/iid/477126",
+      "role": "published route descriptors",
+      "rights": "citation/factual paraphrase only"
+    },
+    {
+      "creator": "Thailand Consumer Council",
+      "date": "2026-06-17",
+      "url": "https://www.tcc.or.th/170669_kanchanaburi-ev-bus_news/",
+      "role": "partner report",
+      "rights": "citation/factual paraphrase only"
+    },
+    {
+      "creator": "INNOPOWER",
+      "url": "https://www.innopower.co.th/%E0%B8%AD%E0%B8%9A%E0%B8%88-%E0%B8%81%E0%B8%B2%E0%B8%8D%E0%B8%88%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5-%E0%B8%9C%E0%B8%99%E0%B8%B6%E0%B8%81%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B9%82%E0%B8%99%E0%B8%9E/",
+      "role": "lease provider ceremony/role",
+      "rights": "citation/factual paraphrase only"
+    }
+  ],
+  "february_NBT": {
+    "route_text": "6273",
+    "distance_km": 33.5,
+    "reported_service_hours": "06:00–19:00",
+    "reported_stops": 83,
+    "reported_vehicles": 12,
+    "reported_fares_THB": [
+      20,
+      10,
+      7
+    ],
+    "reported_cash_and_cashless": true,
+    "fare_start": "2026-02-01"
+  },
+  "june_TCC": {
+    "distance_km": 35,
+    "reported_service_hours": "06:00–18:30",
+    "reported_fares_THB": [
+      20,
+      10
+    ],
+    "reported_vehicles": 12
+  },
+  "provider_ceremony": "2026-01-27",
+  "reported_distance_delta_km": 1.5,
+  "reported_hours_delta_minutes": -30,
+  "reason_for_discrepancy": null,
+  "actual_boardings": null,
+  "actual_fare_mix": null,
+  "actual_paid_revenue": null,
+  "actual_operating_cost": null,
+  "actual_service_reliability": null,
+  "actual_local_route": null,
+  "actual_local_permission": null,
+  "actual_partner": null,
+  "contact": false,
+  "next": "Seek period-specific verified boarding, fare class and actual paid ledger; compare dated schedule descriptors without assuming identical service period."
+}

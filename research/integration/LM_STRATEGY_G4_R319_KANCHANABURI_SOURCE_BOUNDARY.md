@@ -1,0 +1,7 @@
+# G4 R319 public access: route descriptor/source boundary
+
+Research-owner: Kanutsanan Pongpanna
+
+[Public-access scorecard R318](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/24bca65a2592afb7e8bbf416b850f3ff30e02d1a/research/integration/LM_STRATEGY_G4_R318_PUBLIC_ACCESS_SCORECARD.md). [NBT Kanchanaburi/PRD 17 Feb 2026](https://nbtkanchanaburi.prd.go.th/th/content/category/detail/id/2997/iid/477126) reports route6273, 33.5km, 83 stops, service06:00–19:00, 20/10/**7** THB fare classes and cash/cashless accepted; fare collection from Feb1. [TCC 17 Jun 2026](https://www.tcc.or.th/170669_kanchanaburi-ev-bus_news/) reports35km, 06:00–18:30 and 20/10 THB tiers. Differences1.5km and−30min are documentary differences across dates, not evidence of actual route changes or service reliability. [INNOPOWER](https://www.innopower.co.th/%E0%B8%AD%E0%B8%9A%E0%B8%88-%E0%B8%81%E0%B8%B2%E0%B8%8D%E0%B8%88%E0%B8%99%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5-%E0%B8%9C%E0%B8%99%E0%B8%B6%E0%B8%81%E0%B8%AD%E0%B8%B4%E0%B8%99%E0%B9%82%E0%B8%99%E0%B8%9E/) reports ceremony Jan27 and provision of12 leased vehicles; different from fare-start February1, not a paid-cost ledger.
+
+The third reported fare class and cash acceptance strengthen the need for actual fare mix/counts; do not infer cash from aggregate users or assume current eligibility. No owner-site route, no permission, no partner, no vehicle purchase or operation. [Data](LM_STRATEGY_G4_R319_KANCHANABURI_SOURCE_BOUNDARY.json).
