@@ -920,3 +920,5 @@ jobs:
       - run: python research/integration/scm/verify_r297_joint_positivity.py
 
       - run: python research/integration/verify_LM_STRATEGY_G0_R297_FY73_ACTUAL_VINTAGE.py
+
+      - run: python research/integration/verify_cross_project_integration_r297.py
