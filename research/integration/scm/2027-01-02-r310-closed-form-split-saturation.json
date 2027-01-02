@@ -1,0 +1,1358 @@
+{
+  "id": "SCM-R310",
+  "research_owner": "Kanutsanan Pongpanna",
+  "scope": "hypothetical continuous response g, no device, person, sensing or physical calibration",
+  "definition": "g(d) even; 0≤|d|≤δ≤6, width w>0",
+  "proof": "For w≤10 the nonzero slope has positive sign on [|5−w|,min(δ,5)], if nonempty. For w>10 the nonzero slope is negative on [5,min(δ,w−5)]. Else g constant. L is clipped length, absolute slope 1/(2w); exact max contrast min(κ,L)/(2w). Under fixed total δ=σ+η, projection κ_eff=min(2η,κ), so first saturation η*=min(κ,L)/2; envelope nondecreasing η. Shared-only zero. R308 and R309 exact historical profiles are separately checked by verifier.",
+  "rows": [
+    {
+      "delta": "49/10",
+      "kappa": "0",
+      "width": "1/10",
+      "slope_length": "0",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "49/10",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "49/10",
+      "kappa": "0",
+      "width": "1",
+      "slope_length": "9/10",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "49/10",
+      "witness": [
+        "4",
+        "4"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "49/10",
+      "kappa": "0",
+      "width": "5",
+      "slope_length": "49/10",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "49/10",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "49/10",
+      "kappa": "0",
+      "width": "9",
+      "slope_length": "9/10",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "49/10",
+      "witness": [
+        "4",
+        "4"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "49/10",
+      "kappa": "0",
+      "width": "10",
+      "slope_length": "0",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "49/10",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": 0
+    },
+    {
+      "delta": "49/10",
+      "kappa": "0",
+      "width": "21/2",
+      "slope_length": "0",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "49/10",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "49/10",
+      "kappa": "0",
+      "width": "11",
+      "slope_length": "0",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "49/10",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "49/10",
+      "kappa": "0",
+      "width": "20",
+      "slope_length": "0",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "49/10",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "49/10",
+      "kappa": "1/10",
+      "width": "1/10",
+      "slope_length": "0",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "49/10",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "49/10",
+      "kappa": "1/10",
+      "width": "1",
+      "slope_length": "9/10",
+      "exact_contrast": "1/20",
+      "first_saturation_eta": "1/20",
+      "shared_budget_at_saturation": "97/20",
+      "witness": [
+        "4",
+        "41/10"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "49/10",
+      "kappa": "1/10",
+      "width": "5",
+      "slope_length": "49/10",
+      "exact_contrast": "1/100",
+      "first_saturation_eta": "1/20",
+      "shared_budget_at_saturation": "97/20",
+      "witness": [
+        "0",
+        "1/10"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "49/10",
+      "kappa": "1/10",
+      "width": "9",
+      "slope_length": "9/10",
+      "exact_contrast": "1/180",
+      "first_saturation_eta": "1/20",
+      "shared_budget_at_saturation": "97/20",
+      "witness": [
+        "4",
+        "41/10"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "49/10",
+      "kappa": "1/10",
+      "width": "10",
+      "slope_length": "0",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "49/10",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": 0
+    },
+    {
+      "delta": "49/10",
+      "kappa": "1/10",
+      "width": "21/2",
+      "slope_length": "0",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "49/10",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "49/10",
+      "kappa": "1/10",
+      "width": "11",
+      "slope_length": "0",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "49/10",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "49/10",
+      "kappa": "1/10",
+      "width": "20",
+      "slope_length": "0",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "49/10",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "49/10",
+      "kappa": "1",
+      "width": "1/10",
+      "slope_length": "0",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "49/10",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "49/10",
+      "kappa": "1",
+      "width": "1",
+      "slope_length": "9/10",
+      "exact_contrast": "9/20",
+      "first_saturation_eta": "9/20",
+      "shared_budget_at_saturation": "89/20",
+      "witness": [
+        "4",
+        "49/10"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "49/10",
+      "kappa": "1",
+      "width": "5",
+      "slope_length": "49/10",
+      "exact_contrast": "1/10",
+      "first_saturation_eta": "1/2",
+      "shared_budget_at_saturation": "22/5",
+      "witness": [
+        "0",
+        "1"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "49/10",
+      "kappa": "1",
+      "width": "9",
+      "slope_length": "9/10",
+      "exact_contrast": "1/20",
+      "first_saturation_eta": "9/20",
+      "shared_budget_at_saturation": "89/20",
+      "witness": [
+        "4",
+        "49/10"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "49/10",
+      "kappa": "1",
+      "width": "10",
+      "slope_length": "0",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "49/10",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": 0
+    },
+    {
+      "delta": "49/10",
+      "kappa": "1",
+      "width": "21/2",
+      "slope_length": "0",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "49/10",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "49/10",
+      "kappa": "1",
+      "width": "11",
+      "slope_length": "0",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "49/10",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "49/10",
+      "kappa": "1",
+      "width": "20",
+      "slope_length": "0",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "49/10",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "5",
+      "kappa": "0",
+      "width": "1/10",
+      "slope_length": "1/10",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "5",
+      "witness": [
+        "49/10",
+        "49/10"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "5",
+      "kappa": "0",
+      "width": "1",
+      "slope_length": "1",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "5",
+      "witness": [
+        "4",
+        "4"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "5",
+      "kappa": "0",
+      "width": "5",
+      "slope_length": "5",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "5",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "5",
+      "kappa": "0",
+      "width": "9",
+      "slope_length": "1",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "5",
+      "witness": [
+        "4",
+        "4"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "5",
+      "kappa": "0",
+      "width": "10",
+      "slope_length": "0",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "5",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": 0
+    },
+    {
+      "delta": "5",
+      "kappa": "0",
+      "width": "21/2",
+      "slope_length": "0",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "5",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "5",
+      "kappa": "0",
+      "width": "11",
+      "slope_length": "0",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "5",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "5",
+      "kappa": "0",
+      "width": "20",
+      "slope_length": "0",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "5",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "5",
+      "kappa": "1/10",
+      "width": "1/10",
+      "slope_length": "1/10",
+      "exact_contrast": "1/2",
+      "first_saturation_eta": "1/20",
+      "shared_budget_at_saturation": "99/20",
+      "witness": [
+        "49/10",
+        "5"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "5",
+      "kappa": "1/10",
+      "width": "1",
+      "slope_length": "1",
+      "exact_contrast": "1/20",
+      "first_saturation_eta": "1/20",
+      "shared_budget_at_saturation": "99/20",
+      "witness": [
+        "4",
+        "41/10"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "5",
+      "kappa": "1/10",
+      "width": "5",
+      "slope_length": "5",
+      "exact_contrast": "1/100",
+      "first_saturation_eta": "1/20",
+      "shared_budget_at_saturation": "99/20",
+      "witness": [
+        "0",
+        "1/10"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "5",
+      "kappa": "1/10",
+      "width": "9",
+      "slope_length": "1",
+      "exact_contrast": "1/180",
+      "first_saturation_eta": "1/20",
+      "shared_budget_at_saturation": "99/20",
+      "witness": [
+        "4",
+        "41/10"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "5",
+      "kappa": "1/10",
+      "width": "10",
+      "slope_length": "0",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "5",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": 0
+    },
+    {
+      "delta": "5",
+      "kappa": "1/10",
+      "width": "21/2",
+      "slope_length": "0",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "5",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "5",
+      "kappa": "1/10",
+      "width": "11",
+      "slope_length": "0",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "5",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "5",
+      "kappa": "1/10",
+      "width": "20",
+      "slope_length": "0",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "5",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "5",
+      "kappa": "1",
+      "width": "1/10",
+      "slope_length": "1/10",
+      "exact_contrast": "1/2",
+      "first_saturation_eta": "1/20",
+      "shared_budget_at_saturation": "99/20",
+      "witness": [
+        "49/10",
+        "5"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "5",
+      "kappa": "1",
+      "width": "1",
+      "slope_length": "1",
+      "exact_contrast": "1/2",
+      "first_saturation_eta": "1/2",
+      "shared_budget_at_saturation": "9/2",
+      "witness": [
+        "4",
+        "5"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "5",
+      "kappa": "1",
+      "width": "5",
+      "slope_length": "5",
+      "exact_contrast": "1/10",
+      "first_saturation_eta": "1/2",
+      "shared_budget_at_saturation": "9/2",
+      "witness": [
+        "0",
+        "1"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "5",
+      "kappa": "1",
+      "width": "9",
+      "slope_length": "1",
+      "exact_contrast": "1/18",
+      "first_saturation_eta": "1/2",
+      "shared_budget_at_saturation": "9/2",
+      "witness": [
+        "4",
+        "5"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "5",
+      "kappa": "1",
+      "width": "10",
+      "slope_length": "0",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "5",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": 0
+    },
+    {
+      "delta": "5",
+      "kappa": "1",
+      "width": "21/2",
+      "slope_length": "0",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "5",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "5",
+      "kappa": "1",
+      "width": "11",
+      "slope_length": "0",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "5",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "5",
+      "kappa": "1",
+      "width": "20",
+      "slope_length": "0",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "5",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "51/10",
+      "kappa": "0",
+      "width": "1/10",
+      "slope_length": "1/10",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "51/10",
+      "witness": [
+        "49/10",
+        "49/10"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "51/10",
+      "kappa": "0",
+      "width": "1",
+      "slope_length": "1",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "51/10",
+      "witness": [
+        "4",
+        "4"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "51/10",
+      "kappa": "0",
+      "width": "5",
+      "slope_length": "5",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "51/10",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "51/10",
+      "kappa": "0",
+      "width": "9",
+      "slope_length": "1",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "51/10",
+      "witness": [
+        "4",
+        "4"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "51/10",
+      "kappa": "0",
+      "width": "10",
+      "slope_length": "0",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "51/10",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": 0
+    },
+    {
+      "delta": "51/10",
+      "kappa": "0",
+      "width": "21/2",
+      "slope_length": "1/10",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "51/10",
+      "witness": [
+        "5",
+        "5"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "51/10",
+      "kappa": "0",
+      "width": "11",
+      "slope_length": "1/10",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "51/10",
+      "witness": [
+        "5",
+        "5"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "51/10",
+      "kappa": "0",
+      "width": "20",
+      "slope_length": "1/10",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "51/10",
+      "witness": [
+        "5",
+        "5"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "51/10",
+      "kappa": "1/10",
+      "width": "1/10",
+      "slope_length": "1/10",
+      "exact_contrast": "1/2",
+      "first_saturation_eta": "1/20",
+      "shared_budget_at_saturation": "101/20",
+      "witness": [
+        "49/10",
+        "5"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "51/10",
+      "kappa": "1/10",
+      "width": "1",
+      "slope_length": "1",
+      "exact_contrast": "1/20",
+      "first_saturation_eta": "1/20",
+      "shared_budget_at_saturation": "101/20",
+      "witness": [
+        "4",
+        "41/10"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "51/10",
+      "kappa": "1/10",
+      "width": "5",
+      "slope_length": "5",
+      "exact_contrast": "1/100",
+      "first_saturation_eta": "1/20",
+      "shared_budget_at_saturation": "101/20",
+      "witness": [
+        "0",
+        "1/10"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "51/10",
+      "kappa": "1/10",
+      "width": "9",
+      "slope_length": "1",
+      "exact_contrast": "1/180",
+      "first_saturation_eta": "1/20",
+      "shared_budget_at_saturation": "101/20",
+      "witness": [
+        "4",
+        "41/10"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "51/10",
+      "kappa": "1/10",
+      "width": "10",
+      "slope_length": "0",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "51/10",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": 0
+    },
+    {
+      "delta": "51/10",
+      "kappa": "1/10",
+      "width": "21/2",
+      "slope_length": "1/10",
+      "exact_contrast": "1/210",
+      "first_saturation_eta": "1/20",
+      "shared_budget_at_saturation": "101/20",
+      "witness": [
+        "51/10",
+        "5"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "51/10",
+      "kappa": "1/10",
+      "width": "11",
+      "slope_length": "1/10",
+      "exact_contrast": "1/220",
+      "first_saturation_eta": "1/20",
+      "shared_budget_at_saturation": "101/20",
+      "witness": [
+        "51/10",
+        "5"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "51/10",
+      "kappa": "1/10",
+      "width": "20",
+      "slope_length": "1/10",
+      "exact_contrast": "1/400",
+      "first_saturation_eta": "1/20",
+      "shared_budget_at_saturation": "101/20",
+      "witness": [
+        "51/10",
+        "5"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "51/10",
+      "kappa": "1",
+      "width": "1/10",
+      "slope_length": "1/10",
+      "exact_contrast": "1/2",
+      "first_saturation_eta": "1/20",
+      "shared_budget_at_saturation": "101/20",
+      "witness": [
+        "49/10",
+        "5"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "51/10",
+      "kappa": "1",
+      "width": "1",
+      "slope_length": "1",
+      "exact_contrast": "1/2",
+      "first_saturation_eta": "1/2",
+      "shared_budget_at_saturation": "23/5",
+      "witness": [
+        "4",
+        "5"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "51/10",
+      "kappa": "1",
+      "width": "5",
+      "slope_length": "5",
+      "exact_contrast": "1/10",
+      "first_saturation_eta": "1/2",
+      "shared_budget_at_saturation": "23/5",
+      "witness": [
+        "0",
+        "1"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "51/10",
+      "kappa": "1",
+      "width": "9",
+      "slope_length": "1",
+      "exact_contrast": "1/18",
+      "first_saturation_eta": "1/2",
+      "shared_budget_at_saturation": "23/5",
+      "witness": [
+        "4",
+        "5"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "51/10",
+      "kappa": "1",
+      "width": "10",
+      "slope_length": "0",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "51/10",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": 0
+    },
+    {
+      "delta": "51/10",
+      "kappa": "1",
+      "width": "21/2",
+      "slope_length": "1/10",
+      "exact_contrast": "1/210",
+      "first_saturation_eta": "1/20",
+      "shared_budget_at_saturation": "101/20",
+      "witness": [
+        "51/10",
+        "5"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "51/10",
+      "kappa": "1",
+      "width": "11",
+      "slope_length": "1/10",
+      "exact_contrast": "1/220",
+      "first_saturation_eta": "1/20",
+      "shared_budget_at_saturation": "101/20",
+      "witness": [
+        "51/10",
+        "5"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "51/10",
+      "kappa": "1",
+      "width": "20",
+      "slope_length": "1/10",
+      "exact_contrast": "1/400",
+      "first_saturation_eta": "1/20",
+      "shared_budget_at_saturation": "101/20",
+      "witness": [
+        "51/10",
+        "5"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "6",
+      "kappa": "0",
+      "width": "1/10",
+      "slope_length": "1/10",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "6",
+      "witness": [
+        "49/10",
+        "49/10"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "6",
+      "kappa": "0",
+      "width": "1",
+      "slope_length": "1",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "6",
+      "witness": [
+        "4",
+        "4"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "6",
+      "kappa": "0",
+      "width": "5",
+      "slope_length": "5",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "6",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "6",
+      "kappa": "0",
+      "width": "9",
+      "slope_length": "1",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "6",
+      "witness": [
+        "4",
+        "4"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "6",
+      "kappa": "0",
+      "width": "10",
+      "slope_length": "0",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "6",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": 0
+    },
+    {
+      "delta": "6",
+      "kappa": "0",
+      "width": "21/2",
+      "slope_length": "1/2",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "6",
+      "witness": [
+        "5",
+        "5"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "6",
+      "kappa": "0",
+      "width": "11",
+      "slope_length": "1",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "6",
+      "witness": [
+        "5",
+        "5"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "6",
+      "kappa": "0",
+      "width": "20",
+      "slope_length": "1",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "6",
+      "witness": [
+        "5",
+        "5"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "6",
+      "kappa": "1/10",
+      "width": "1/10",
+      "slope_length": "1/10",
+      "exact_contrast": "1/2",
+      "first_saturation_eta": "1/20",
+      "shared_budget_at_saturation": "119/20",
+      "witness": [
+        "49/10",
+        "5"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "6",
+      "kappa": "1/10",
+      "width": "1",
+      "slope_length": "1",
+      "exact_contrast": "1/20",
+      "first_saturation_eta": "1/20",
+      "shared_budget_at_saturation": "119/20",
+      "witness": [
+        "4",
+        "41/10"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "6",
+      "kappa": "1/10",
+      "width": "5",
+      "slope_length": "5",
+      "exact_contrast": "1/100",
+      "first_saturation_eta": "1/20",
+      "shared_budget_at_saturation": "119/20",
+      "witness": [
+        "0",
+        "1/10"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "6",
+      "kappa": "1/10",
+      "width": "9",
+      "slope_length": "1",
+      "exact_contrast": "1/180",
+      "first_saturation_eta": "1/20",
+      "shared_budget_at_saturation": "119/20",
+      "witness": [
+        "4",
+        "41/10"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "6",
+      "kappa": "1/10",
+      "width": "10",
+      "slope_length": "0",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "6",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": 0
+    },
+    {
+      "delta": "6",
+      "kappa": "1/10",
+      "width": "21/2",
+      "slope_length": "1/2",
+      "exact_contrast": "1/210",
+      "first_saturation_eta": "1/20",
+      "shared_budget_at_saturation": "119/20",
+      "witness": [
+        "51/10",
+        "5"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "6",
+      "kappa": "1/10",
+      "width": "11",
+      "slope_length": "1",
+      "exact_contrast": "1/220",
+      "first_saturation_eta": "1/20",
+      "shared_budget_at_saturation": "119/20",
+      "witness": [
+        "51/10",
+        "5"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "6",
+      "kappa": "1/10",
+      "width": "20",
+      "slope_length": "1",
+      "exact_contrast": "1/400",
+      "first_saturation_eta": "1/20",
+      "shared_budget_at_saturation": "119/20",
+      "witness": [
+        "51/10",
+        "5"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "6",
+      "kappa": "1",
+      "width": "1/10",
+      "slope_length": "1/10",
+      "exact_contrast": "1/2",
+      "first_saturation_eta": "1/20",
+      "shared_budget_at_saturation": "119/20",
+      "witness": [
+        "49/10",
+        "5"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "6",
+      "kappa": "1",
+      "width": "1",
+      "slope_length": "1",
+      "exact_contrast": "1/2",
+      "first_saturation_eta": "1/2",
+      "shared_budget_at_saturation": "11/2",
+      "witness": [
+        "4",
+        "5"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "6",
+      "kappa": "1",
+      "width": "5",
+      "slope_length": "5",
+      "exact_contrast": "1/10",
+      "first_saturation_eta": "1/2",
+      "shared_budget_at_saturation": "11/2",
+      "witness": [
+        "0",
+        "1"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "6",
+      "kappa": "1",
+      "width": "9",
+      "slope_length": "1",
+      "exact_contrast": "1/18",
+      "first_saturation_eta": "1/2",
+      "shared_budget_at_saturation": "11/2",
+      "witness": [
+        "4",
+        "5"
+      ],
+      "slope_sign": 1
+    },
+    {
+      "delta": "6",
+      "kappa": "1",
+      "width": "10",
+      "slope_length": "0",
+      "exact_contrast": "0",
+      "first_saturation_eta": "0",
+      "shared_budget_at_saturation": "6",
+      "witness": [
+        "0",
+        "0"
+      ],
+      "slope_sign": 0
+    },
+    {
+      "delta": "6",
+      "kappa": "1",
+      "width": "21/2",
+      "slope_length": "1/2",
+      "exact_contrast": "1/42",
+      "first_saturation_eta": "1/4",
+      "shared_budget_at_saturation": "23/4",
+      "witness": [
+        "11/2",
+        "5"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "6",
+      "kappa": "1",
+      "width": "11",
+      "slope_length": "1",
+      "exact_contrast": "1/22",
+      "first_saturation_eta": "1/2",
+      "shared_budget_at_saturation": "11/2",
+      "witness": [
+        "6",
+        "5"
+      ],
+      "slope_sign": -1
+    },
+    {
+      "delta": "6",
+      "kappa": "1",
+      "width": "20",
+      "slope_length": "1",
+      "exact_contrast": "1/40",
+      "first_saturation_eta": "1/2",
+      "shared_budget_at_saturation": "11/2",
+      "witness": [
+        "6",
+        "5"
+      ],
+      "slope_sign": -1
+    }
+  ],
+  "prior_r308_profiles": 80,
+  "prior_r309_profiles": 144,
+  "actual_response": null,
+  "actual_effect": null,
+  "next": "Consider δ>6 where additional slope regimes appear, keep purely mathematical."
+}

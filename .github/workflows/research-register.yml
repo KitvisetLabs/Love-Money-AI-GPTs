@@ -1020,3 +1020,9 @@ jobs:
       - run: python research/integration/verify_LM_STRATEGY_G0_R309_FY83_CONSOLIDATED_VINTAGE.py
 
       - run: python research/integration/verify_cross_project_integration_r309.py
+
+      - run: python research/verify_lm_hist_rel_r387.py
+
+      - run: python research/integration/scm/verify_r310_closed_form_split_saturation.py
+
+      - run: python research/integration/verify_LM_STRATEGY_G0_R310_FY84_MAIN_ANNEX_SCOPE.py
