@@ -1,0 +1,188 @@
+{
+  "id": "SCM-R324",
+  "research_owner": "Kanutsanan Pongpanna",
+  "scope": "Independent binary-arm mathematical toy sensitivity only; no real people, device or supernatural claim",
+  "rules": "Each arm missing count bound derived hypothetically from n missing times observed positive rate s/(4−n); free 0..n, bracket floor..ceil, floor or ceil exact; no empirical basis.",
+  "rows": [
+    {
+      "A_rule": "free",
+      "B_rule": "free",
+      "cases": 30976,
+      "holds": 30976,
+      "covered": 30976,
+      "covered_if_holds": 30976,
+      "covered_if_false": 0,
+      "width_quarters_sum": 90112,
+      "width_if_holds_sum": 90112
+    },
+    {
+      "A_rule": "free",
+      "B_rule": "bracket",
+      "cases": 30976,
+      "holds": 19008,
+      "covered": 25120,
+      "covered_if_holds": 19008,
+      "covered_if_false": 6112,
+      "width_quarters_sum": 53504,
+      "width_if_holds_sum": 36096
+    },
+    {
+      "A_rule": "free",
+      "B_rule": "floor",
+      "cases": 30976,
+      "holds": 14784,
+      "covered": 23392,
+      "covered_if_holds": 14784,
+      "covered_if_false": 8608,
+      "width_quarters_sum": 45056,
+      "width_if_holds_sum": 21504
+    },
+    {
+      "A_rule": "free",
+      "B_rule": "ceil",
+      "cases": 30976,
+      "holds": 14784,
+      "covered": 23392,
+      "covered_if_holds": 14784,
+      "covered_if_false": 8608,
+      "width_quarters_sum": 45056,
+      "width_if_holds_sum": 21504
+    },
+    {
+      "A_rule": "bracket",
+      "B_rule": "free",
+      "cases": 30976,
+      "holds": 19008,
+      "covered": 25120,
+      "covered_if_holds": 19008,
+      "covered_if_false": 6112,
+      "width_quarters_sum": 53504,
+      "width_if_holds_sum": 36096
+    },
+    {
+      "A_rule": "bracket",
+      "B_rule": "bracket",
+      "cases": 30976,
+      "holds": 11664,
+      "covered": 15992,
+      "covered_if_holds": 11664,
+      "covered_if_false": 4328,
+      "width_quarters_sum": 16896,
+      "width_if_holds_sum": 10368
+    },
+    {
+      "A_rule": "bracket",
+      "B_rule": "floor",
+      "cases": 30976,
+      "holds": 9072,
+      "covered": 13304,
+      "covered_if_holds": 9072,
+      "covered_if_false": 4232,
+      "width_quarters_sum": 8448,
+      "width_if_holds_sum": 4032
+    },
+    {
+      "A_rule": "bracket",
+      "B_rule": "ceil",
+      "cases": 30976,
+      "holds": 9072,
+      "covered": 13304,
+      "covered_if_holds": 9072,
+      "covered_if_false": 4232,
+      "width_quarters_sum": 8448,
+      "width_if_holds_sum": 4032
+    },
+    {
+      "A_rule": "floor",
+      "B_rule": "free",
+      "cases": 30976,
+      "holds": 14784,
+      "covered": 23392,
+      "covered_if_holds": 14784,
+      "covered_if_false": 8608,
+      "width_quarters_sum": 45056,
+      "width_if_holds_sum": 21504
+    },
+    {
+      "A_rule": "floor",
+      "B_rule": "bracket",
+      "cases": 30976,
+      "holds": 9072,
+      "covered": 13304,
+      "covered_if_holds": 9072,
+      "covered_if_false": 4232,
+      "width_quarters_sum": 8448,
+      "width_if_holds_sum": 4032
+    },
+    {
+      "A_rule": "floor",
+      "B_rule": "floor",
+      "cases": 30976,
+      "holds": 7056,
+      "covered": 10616,
+      "covered_if_holds": 7056,
+      "covered_if_false": 3560,
+      "width_quarters_sum": 0,
+      "width_if_holds_sum": 0
+    },
+    {
+      "A_rule": "floor",
+      "B_rule": "ceil",
+      "cases": 30976,
+      "holds": 7056,
+      "covered": 10040,
+      "covered_if_holds": 7056,
+      "covered_if_false": 2984,
+      "width_quarters_sum": 0,
+      "width_if_holds_sum": 0
+    },
+    {
+      "A_rule": "ceil",
+      "B_rule": "free",
+      "cases": 30976,
+      "holds": 14784,
+      "covered": 23392,
+      "covered_if_holds": 14784,
+      "covered_if_false": 8608,
+      "width_quarters_sum": 45056,
+      "width_if_holds_sum": 21504
+    },
+    {
+      "A_rule": "ceil",
+      "B_rule": "bracket",
+      "cases": 30976,
+      "holds": 9072,
+      "covered": 13304,
+      "covered_if_holds": 9072,
+      "covered_if_false": 4232,
+      "width_quarters_sum": 8448,
+      "width_if_holds_sum": 4032
+    },
+    {
+      "A_rule": "ceil",
+      "B_rule": "floor",
+      "cases": 30976,
+      "holds": 7056,
+      "covered": 10040,
+      "covered_if_holds": 7056,
+      "covered_if_false": 2984,
+      "width_quarters_sum": 0,
+      "width_if_holds_sum": 0
+    },
+    {
+      "A_rule": "ceil",
+      "B_rule": "ceil",
+      "cases": 30976,
+      "holds": 7056,
+      "covered": 10616,
+      "covered_if_holds": 7056,
+      "covered_if_false": 3560,
+      "width_quarters_sum": 0,
+      "width_if_holds_sum": 0
+    }
+  ],
+  "actual_effect": null,
+  "actual_sensing": null,
+  "actual_measurement": null,
+  "next": "Mixed restriction ±1 slack; report conditional validity only"
+}
