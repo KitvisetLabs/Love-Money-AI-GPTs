@@ -1,0 +1,87 @@
+{
+  "packet": "LM-HIST-REL-R368",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "A-core historical finance",
+  "year": 1972,
+  "unit": "tenths of million THB",
+  "sources": [
+    {
+      "creator": "IBRD/IDA, Bank of Thailand printed source",
+      "url": "https://documents1.worldbank.org/curated/en/930061468334298503/pdf/multi0page.pdf#page=25",
+      "locator": "1974 report542-TH Table3.1 1972 column, visual verification",
+      "rights": "Public disclosure authorized; citation and facts only"
+    },
+    {
+      "creator": "World Bank, Bank of Thailand printed source",
+      "url": "https://documents1.worldbank.org/curated/en/912421468303648948/pdf/multi0page.pdf#page=90",
+      "locator": "1976 report1280a-TH Table3.1 1972 column, visual verification",
+      "rights": "Public disclosure authorized; historical restricted notice retained"
+    }
+  ],
+  "first": {
+    "trade": -88846,
+    "services": 65831,
+    "transfers": 8163,
+    "capital": 36633,
+    "errors": 14926,
+    "reserves": -36707,
+    "private_transfers": 2082,
+    "government_transfers": 6081,
+    "service_receipts": 113228,
+    "service_payments": 47397,
+    "private_capital": 34066,
+    "public_capital": 2567,
+    "other_public_capital": -2963
+  },
+  "later": {
+    "trade": -88846,
+    "services": 65830,
+    "transfers": 12388,
+    "capital": 36432,
+    "errors": 10903,
+    "reserves": -36707,
+    "private_transfers": 6307,
+    "government_transfers": 6081,
+    "service_receipts": 113227,
+    "service_payments": 47397,
+    "private_capital": 34066,
+    "public_capital": 2366,
+    "other_public_capital": -3164
+  },
+  "first_derived": {
+    "closure": 0,
+    "transfer_residual": 0,
+    "service_residual": 0,
+    "capital_residual": 0
+  },
+  "later_derived": {
+    "closure": 0,
+    "transfer_residual": 0,
+    "service_residual": 0,
+    "capital_residual": 0
+  },
+  "edition_delta": {
+    "trade": 0,
+    "services": -1,
+    "transfers": 4225,
+    "capital": -201,
+    "errors": -4023,
+    "reserves": 0,
+    "private_transfers": 4225,
+    "government_transfers": 0,
+    "service_receipts": -1,
+    "service_payments": 0,
+    "private_capital": 0,
+    "public_capital": -201,
+    "other_public_capital": -201
+  },
+  "scope": "1972 same trade and reserve; net service -0.1, private transfers +422.5, net capital -20.1 fully public other; errors -402.3. Both printed accounts close. Private transfers not necessarily individual settlement or aid; no attribution.",
+  "strategy_dependency": "G0 compare scope and G3 independently verify real cash; do not count revisions as income",
+  "limits": {
+    "actual_private_recipient": null,
+    "actual_revision_cause": null,
+    "actual_local_cash": null,
+    "actual_peace_effect": null
+  },
+  "next": "1973 report edition comparison, especially transfer/capital and reserves; maintain source scope."
+}

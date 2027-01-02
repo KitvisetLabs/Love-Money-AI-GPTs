@@ -1,0 +1,51 @@
+{
+  "packet": "LM-STRATEGY-G0-R291-FY74-LOCAL-FINANCE",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "additive strategy",
+  "source": {
+    "creator": "World Bank; Department of Economic Research, Bank of Thailand source",
+    "url": "https://documents1.worldbank.org/curated/en/912421468303648948/pdf/multi0page.pdf#page=56",
+    "context": "https://documents1.worldbank.org/curated/en/912421468303648948/pdf/multi0page.pdf#page=55",
+    "locator": "1976 report1280a-TH Annex I pp1–2 Table1 FY74, visually verified; CAO grants estimate primary school only and Bangkok grant estimate",
+    "rights": "Public disclosure authorized historical restricted notice; selected numeric facts citation only"
+  },
+  "units": "million THB historical FY74",
+  "selected": {
+    "bangkok": {
+      "total": 1308,
+      "grant": 74,
+      "tax": 1049,
+      "local_levied": 207
+    },
+    "cao": {
+      "total": 4134,
+      "grant": 3832,
+      "tax": 272,
+      "local_levied": 185
+    },
+    "national": {
+      "total": 6515,
+      "grant": 4170,
+      "tax": 1914,
+      "local_levied": 557
+    }
+  },
+  "derived": {
+    "bangkok_non_grant_share": "617/654",
+    "cao_non_grant_share": "151/2067",
+    "aggregate_grant_share": "834/1303",
+    "aggregate_local_levied_over_tax": "557/1914",
+    "aggregate_local_levied_over_total": "557/6515",
+    "cao_tax_over_bangkok_tax": "272/1049"
+  },
+  "discrepancy": "Annex text Bangkok nearly85% non-grant, table (1308−74)/1308=94.34%; cannot resolve prose/table scope; CAO <10% agrees table7.31%; estimated grants source scope not equal; no present authority or tax claim.",
+  "strategy_dependency": "G0/G3/G4 separate actual paid local income, public revenue, earmarked grants, independent local tax authority and public service measures",
+  "limits": {
+    "current_local_tax_authority": null,
+    "actual_local_city_revenue": null,
+    "actual_private_income": null,
+    "actual_utility_service": null,
+    "actual_gold_revenue_base_case": 0
+  },
+  "next": "Cross-check independent FY74 local-government accounts with grant definitions and coverage; design separate local net-value ledger for each participant."
+}
