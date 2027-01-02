@@ -1,0 +1,612 @@
+{
+  "id": "SCM-R317",
+  "research_owner": "Kanutsanan Pongpanna",
+  "scope": "fixed total binary 2x2x2 synthetic arm occupancy; no physical measurements",
+  "tables": 255,
+  "byTotal": [
+    {
+      "T": 1,
+      "tables": 8,
+      "cases": [
+        {
+          "e": 0,
+          "eligible": 8,
+          "commonZero": 8,
+          "nonzeroCommon": 0,
+          "maxDiff": 0,
+          "maxCommon": 0,
+          "witness": null
+        },
+        {
+          "e": 1,
+          "eligible": 64,
+          "commonZero": 64,
+          "nonzeroCommon": 56,
+          "maxDiff": 1,
+          "maxCommon": 1,
+          "witness": {
+            "a": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "b": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "e": 2,
+          "eligible": 64,
+          "commonZero": 64,
+          "nonzeroCommon": 56,
+          "maxDiff": 1,
+          "maxCommon": 1,
+          "witness": {
+            "a": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "b": [
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "T": 2,
+      "tables": 28,
+      "cases": [
+        {
+          "e": 0,
+          "eligible": 28,
+          "commonZero": 28,
+          "nonzeroCommon": 0,
+          "maxDiff": 0,
+          "maxCommon": 0,
+          "witness": null
+        },
+        {
+          "e": 1,
+          "eligible": 508,
+          "commonZero": 508,
+          "nonzeroCommon": 480,
+          "maxDiff": 2,
+          "maxCommon": 2,
+          "witness": {
+            "a": [
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "b": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "e": 2,
+          "eligible": 784,
+          "commonZero": 784,
+          "nonzeroCommon": 756,
+          "maxDiff": 2,
+          "maxCommon": 2,
+          "witness": {
+            "a": [
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "b": [
+              0,
+              0,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "T": 3,
+      "tables": 56,
+      "cases": [
+        {
+          "e": 0,
+          "eligible": 56,
+          "commonZero": 56,
+          "nonzeroCommon": 0,
+          "maxDiff": 0,
+          "maxCommon": 0,
+          "witness": null
+        },
+        {
+          "e": 1,
+          "eligible": 1504,
+          "commonZero": 1504,
+          "nonzeroCommon": 1448,
+          "maxDiff": 3,
+          "maxCommon": 3,
+          "witness": {
+            "a": [
+              0,
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            "b": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "e": 2,
+          "eligible": 3136,
+          "commonZero": 3136,
+          "nonzeroCommon": 3080,
+          "maxDiff": 3,
+          "maxCommon": 3,
+          "witness": {
+            "a": [
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "b": [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "T": 4,
+      "tables": 70,
+      "cases": [
+        {
+          "e": 0,
+          "eligible": 72,
+          "commonZero": 70,
+          "nonzeroCommon": 0,
+          "maxDiff": 4,
+          "maxCommon": 0,
+          "witness": {
+            "a": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ],
+            "b": [
+              0,
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "e": 1,
+          "eligible": 2120,
+          "commonZero": 2118,
+          "nonzeroCommon": 2048,
+          "maxDiff": 4,
+          "maxCommon": 3,
+          "witness": {
+            "a": [
+              1,
+              0,
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ],
+            "b": [
+              0,
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "e": 2,
+          "eligible": 4900,
+          "commonZero": 4830,
+          "nonzeroCommon": 4760,
+          "maxDiff": 4,
+          "maxCommon": 3,
+          "witness": {
+            "a": [
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "b": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "T": 5,
+      "tables": 56,
+      "cases": [
+        {
+          "e": 0,
+          "eligible": 56,
+          "commonZero": 56,
+          "nonzeroCommon": 0,
+          "maxDiff": 0,
+          "maxCommon": 0,
+          "witness": null
+        },
+        {
+          "e": 1,
+          "eligible": 1504,
+          "commonZero": 1472,
+          "nonzeroCommon": 1416,
+          "maxDiff": 3,
+          "maxCommon": 2,
+          "witness": {
+            "a": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              1,
+              1,
+              0
+            ],
+            "b": [
+              1,
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "e": 2,
+          "eligible": 3136,
+          "commonZero": 2576,
+          "nonzeroCommon": 2520,
+          "maxDiff": 3,
+          "maxCommon": 2,
+          "witness": {
+            "a": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              0
+            ],
+            "b": [
+              1,
+              1,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "T": 6,
+      "tables": 28,
+      "cases": [
+        {
+          "e": 0,
+          "eligible": 28,
+          "commonZero": 28,
+          "nonzeroCommon": 0,
+          "maxDiff": 0,
+          "maxCommon": 0,
+          "witness": null
+        },
+        {
+          "e": 1,
+          "eligible": 508,
+          "commonZero": 364,
+          "nonzeroCommon": 336,
+          "maxDiff": 2,
+          "maxCommon": 1,
+          "witness": {
+            "a": [
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0
+            ],
+            "b": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "e": 2,
+          "eligible": 784,
+          "commonZero": 364,
+          "nonzeroCommon": 336,
+          "maxDiff": 2,
+          "maxCommon": 1,
+          "witness": {
+            "a": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0
+            ],
+            "b": [
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              1,
+              1
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "T": 7,
+      "tables": 8,
+      "cases": [
+        {
+          "e": 0,
+          "eligible": 8,
+          "commonZero": 8,
+          "nonzeroCommon": 0,
+          "maxDiff": 0,
+          "maxCommon": 0,
+          "witness": null
+        },
+        {
+          "e": 1,
+          "eligible": 64,
+          "commonZero": 8,
+          "nonzeroCommon": 0,
+          "maxDiff": 1,
+          "maxCommon": 0,
+          "witness": {
+            "a": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            "b": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "e": 2,
+          "eligible": 64,
+          "commonZero": 8,
+          "nonzeroCommon": 0,
+          "maxDiff": 1,
+          "maxCommon": 0,
+          "witness": {
+            "a": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0
+            ],
+            "b": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "T": 8,
+      "tables": 1,
+      "cases": [
+        {
+          "e": 0,
+          "eligible": 1,
+          "commonZero": 0,
+          "nonzeroCommon": 0,
+          "maxDiff": 0,
+          "maxCommon": 0,
+          "witness": null
+        },
+        {
+          "e": 1,
+          "eligible": 1,
+          "commonZero": 0,
+          "nonzeroCommon": 0,
+          "maxDiff": 0,
+          "maxCommon": 0,
+          "witness": null
+        },
+        {
+          "e": 2,
+          "eligible": 1,
+          "commonZero": 0,
+          "nonzeroCommon": 0,
+          "maxDiff": 0,
+          "maxCommon": 0,
+          "witness": null
+        }
+      ]
+    }
+  ],
+  "totals": [
+    {
+      "e": 0,
+      "eligible": 257,
+      "commonZero": 254,
+      "nonzeroCommon": 0
+    },
+    {
+      "e": 1,
+      "eligible": 6273,
+      "commonZero": 6038,
+      "nonzeroCommon": 5784
+    },
+    {
+      "e": 2,
+      "eligible": 12869,
+      "commonZero": 11762,
+      "nonzeroCommon": 11508
+    }
+  ],
+  "proof": "With equal total T, max stable response contrast over f∈[0,1]^8 is sum of positive differences/T, attained at binary response supported on positive difference cells. Relaxed per-cell two-way marginal discrepancy e permits contrast even with common structural zero, unlike exact equal pairwise margins. Enumerated every ordered equal-total ordered pair over binary tables for e=0,1,2.",
+  "actual_effect": null,
+  "actual_sensing": null,
+  "actual_measurement": null,
+  "next": "General bounded counts, compare tolerance norms and robust common zero conditions."
+}
