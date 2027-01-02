@@ -994,3 +994,5 @@ jobs:
       - run: python research/integration/scm/verify_r306_paired_error_discontinuity.py
 
       - run: python research/integration/verify_LM_STRATEGY_G0_R306_FY80_81_SAME_VINTAGE.py
+
+      - run: python research/integration/verify_cross_project_integration_r306.py
