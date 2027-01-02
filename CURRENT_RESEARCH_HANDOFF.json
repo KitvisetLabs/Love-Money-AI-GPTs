@@ -96476,9 +96476,9 @@
     "source_ci_tests": 5594,
     "final_run": 53289654948,
     "final_job": 165030968746,
-    "actual_ci_tests": null,
-    "final_ci_passed": false,
-    "scope": "source5594 pass 0fail; archive pending readback, no qualified local water"
+    "actual_ci_tests": 5594,
+    "final_ci_passed": true,
+    "scope": "source and archive5594 actual tests passed,0 fail; no local qualification"
   },
   "r315_review_hold": [
     {
@@ -97067,5 +97067,17 @@
   },
   "r314_kit_prior_broad": {
     "conclusion": "success"
+  },
+  "r315_aw_late_verified": {
+    "archive": "412d32eed575daf93503123afb77d5f82676041d",
+    "job": 165030968746,
+    "run": 53289654948,
+    "counts": {
+      "tests": 5594,
+      "pass": 5594,
+      "fail": 0
+    },
+    "source_run": 53289579096,
+    "source_job": 165030733030
   }
 }
