@@ -970,3 +970,5 @@ jobs:
       - run: python research/integration/scm/verify_r303_mixed_error_budget.py
 
       - run: python research/integration/verify_LM_STRATEGY_G0_R303_FY77_78_SAME_VINTAGE.py
+
+      - run: python research/integration/verify_cross_project_integration_r303.py
