@@ -1,0 +1,42 @@
+{
+  "id": "SCM-R332",
+  "research_owner": "Kanutsanan Pongpanna",
+  "scope": "mathematical asymmetric minimax weight sensitivity only",
+  "mean_interval": [
+    "0",
+    "2/3"
+  ],
+  "rows": [
+    {
+      "w": 1,
+      "a": "1/3",
+      "worst": "1/9"
+    },
+    {
+      "w": 2,
+      "a_bracket": [
+        "276142/1000000",
+        "276143/1000000"
+      ],
+      "worst_bracket": [
+        "152508/1000000",
+        "152511/1000000"
+      ]
+    },
+    {
+      "w": 4,
+      "a": "2/9",
+      "worst": "16/81"
+    },
+    {
+      "w": 9,
+      "a": "1/6",
+      "worst": "1/4"
+    }
+  ],
+  "proof": "a=(2/3)/(1+sqrt(w)), worst=w*a², decreasing action and increasing binding risk as w increases",
+  "actual_effect": null,
+  "actual_sensing": null,
+  "not_empirical_probability": true,
+  "next": "uncertain asymmetric cost range fixed action, mathematical toy"
+}
