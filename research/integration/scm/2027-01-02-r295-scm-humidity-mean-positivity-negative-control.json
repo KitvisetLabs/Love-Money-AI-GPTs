@@ -1,0 +1,83 @@
+{
+  "round": "R295",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "SPECIAL:SCM",
+  "base_theory": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/fc8ffa34342879c87d2c394c9f5028f03919e7d6/research/integration/scm/2027-01-01-scm-theory-first-citta-rupa-electricity.md",
+  "sources": [
+    {
+      "creator": "Kun Wang et al.",
+      "url": "https://doi.org/10.1016/j.nanoen.2021.106880",
+      "locator": "primary publisher abstract, material pair-specific RH response",
+      "rights": "citation only"
+    },
+    {
+      "creator": "Ignaas S. M. Jimidar et al.",
+      "url": "https://doi.org/10.1021/acsami.3c05729",
+      "locator": "primary article abstract, geometry/wettability dependent humidity effects",
+      "rights": "citation only"
+    }
+  ],
+  "scope": "Invented eight-window counterexample for mean-only matching; Y=1 iff RH bin middle (50), independent of arm by construction. No person, physical sensor or device data.",
+  "unmatched": {
+    "A": [
+      30,
+      30,
+      70,
+      70
+    ],
+    "B": [
+      50,
+      50,
+      50,
+      50
+    ],
+    "mean_A": 50,
+    "mean_B": 50,
+    "outcome_A": 0,
+    "outcome_B": 4,
+    "difference_B_minus_A": "1",
+    "global_assignment_count": 70,
+    "global_one_sided_tail": 1,
+    "global_wrong_p": "1/70",
+    "conditioned_count": 1,
+    "within_bin_overlap": false,
+    "conditional_contrast": null,
+    "conditional_p": null
+  },
+  "balanced": {
+    "A": [
+      30,
+      50,
+      50,
+      70
+    ],
+    "B": [
+      30,
+      50,
+      50,
+      70
+    ],
+    "mean_A": 50,
+    "mean_B": 50,
+    "outcome_A": 2,
+    "outcome_B": 2,
+    "global_assignment_count": 70,
+    "global_tail_at_zero": 53,
+    "conditioned_count": 24,
+    "within_bin_overlap": true,
+    "conditional_contrast": "0",
+    "conditional_null_all_zero": true,
+    "conditional_tail_at_zero": 24
+  },
+  "strategy_dependency": "G1 exact missing-overlap/ordinary nonlinear confound; never infer intentions/entities or use RH number as real threshold. Textual causality separate.",
+  "limits": {
+    "actual_rh": null,
+    "actual_field": null,
+    "actual_electronic_effect": null,
+    "actual_person_event": null,
+    "actual_interrealm_communication": null,
+    "actual_sensitivity": null,
+    "actual_specificity": null
+  },
+  "next": "Add material×geometry and ordinary confound partial-overlap cells with explicit positivity/conditional support; no exposure or device tests."
+}

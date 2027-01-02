@@ -1,0 +1,59 @@
+{
+  "packet": "LM-STRATEGY-G0-R295-FY76-VINTAGE-SCOPE",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "additive strategy",
+  "sources": [
+    {
+      "creator": "Jacob Meerman, WB staff research, DLA/BOT",
+      "url": "https://documents1.worldbank.org/curated/en/332001468914376672/pdf/Thailand-an-analysis-of-fiscal-activity-in-Thailand.pdf#page=76",
+      "locator": "Nov1978 Table A-7 FY76 preliminary visual",
+      "rights": "public disclosure historic facts citation only"
+    },
+    {
+      "creator": "World Bank DLA/BOT",
+      "url": "https://documents1.worldbank.org/curated/en/415351468334300207/pdf/multi-page.pdf#page=97",
+      "locator": "Aug1983 report4366-TH Table5.6 FY76 actual visual",
+      "rights": "historical restricted notice; public source citation facts only"
+    }
+  ],
+  "unit": "million THB",
+  "earlier": {
+    "tax": 2257,
+    "current": 2224,
+    "surplus": 33,
+    "capital": 1722,
+    "deficit": -1689,
+    "transfer": 1895,
+    "loans_reserves": 234,
+    "cash": -440
+  },
+  "later": {
+    "tax": 3172,
+    "current": 9160,
+    "surplus": -5988,
+    "capital": 4959,
+    "deficit": -10947,
+    "transfer": 11285,
+    "loans_reserves": 156,
+    "cash": -494
+  },
+  "delta": {
+    "tax": 915,
+    "current": 6936,
+    "surplus": -6021,
+    "capital": 3237,
+    "deficit": -9258,
+    "transfer": 9390,
+    "loans_reserves": -78,
+    "cash": -54
+  },
+  "scope": "FY76 later published actual differs preliminary: tax+915 current+6936 cap+3237 deficit−9258, financing+9258=transfers+9390 loans/reserves−78 cash−54. Both internally close. Later source no separate auto fee post-FY73; definitions and coverage not confirmed same; no causal or new receipt inference.",
+  "strategy_dependency": "G0/G3/G4 account category/vintage and actual paid local cash, public financing vs realized services separate",
+  "limits": {
+    "actual_current_local_cash": null,
+    "actual_scope_change_cause": null,
+    "actual_service_delivery": null,
+    "base_case_gold_revenue": 0
+  },
+  "next": "Investigate explicit definition and FY75/76 later source transfer treatment; no current authority or mixed accounts."
+}
