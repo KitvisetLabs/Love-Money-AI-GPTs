@@ -1050,3 +1050,5 @@ jobs:
       - run: python research/integration/scm/verify_r313_joint_instrument_level_balance.py
 
       - run: python research/integration/verify_LM_STRATEGY_G0_R313_FY87_MAIN_ANNEX_SCOPE.py
+
+      - run: python research/integration/verify_cross_project_integration_r313.py
