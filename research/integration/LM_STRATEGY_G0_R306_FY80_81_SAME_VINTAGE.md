@@ -1,0 +1,5 @@
+# G0 R306: FY80–81 same-vintage local fiscal strategy / ยุทธศาสตร์การคลังชุมชน
+
+Research-owner: Kanutsanan Pongpanna
+
+[World Bank Thailand historical economic report, Table 5.6 p97](https://documents1.worldbank.org/curated/en/415351468334300207/pdf/multi-page.pdf#page=97), citation-only. Historical aggregate million baht: tax +1222, current expenditure −7583, surplus +8805, capital expenditure −2865, deficit improvement +11670; financing decrease −11670 = grants −12106 + loans 91 + cash 345. Dash not a measured zero. Accounting comparison is not an explanation of financing, grant payment, specific locality or future municipal capacity. Grand strategy G0–G4: agricultural-residue value chain, retained grower income, reinvestment and voluntary civic services; no automatic growth or fusion/gold revenue. Continue G0 source scope, keep G3 grower ledger and G4 permissions separate. [Data](LM_STRATEGY_G0_R306_FY80_81_SAME_VINTAGE.json).
