@@ -1028,3 +1028,9 @@ jobs:
       - run: python research/integration/verify_LM_STRATEGY_G0_R310_FY84_MAIN_ANNEX_SCOPE.py
 
       - run: python research/integration/verify_cross_project_integration_r310.py
+
+      - run: python research/verify_lm_hist_rel_r388.py
+
+      - run: python research/integration/scm/verify_r311_general_offset_breakpoints.py
+
+      - run: python research/integration/verify_LM_STRATEGY_G0_R311_FY85_MATCHED_TABLES.py
