@@ -1,0 +1,177 @@
+{
+  "id": "SCM-R319",
+  "research_owner": "Kanutsanan Pongpanna",
+  "scope": "four-cell stable synthetic attrition with unequal dropout; no actual sensing/device/participants",
+  "cells": 4,
+  "stable_maps": 16,
+  "drop_masks": 11,
+  "profiles": [
+    {
+      "dropA": 0,
+      "dropB": 0,
+      "cases": 16,
+      "positive": 0,
+      "negative": 0,
+      "zero": 16,
+      "empty_overlap": 0,
+      "overlap_counts": {
+        "4": 16
+      },
+      "full_completion_contains_zero": 16,
+      "max_abs_observed_rational": [
+        0,
+        1
+      ]
+    },
+    {
+      "dropA": 0,
+      "dropB": 1,
+      "cases": 64,
+      "positive": 28,
+      "negative": 28,
+      "zero": 8,
+      "empty_overlap": 0,
+      "overlap_counts": {
+        "3": 64
+      },
+      "full_completion_contains_zero": 64,
+      "max_abs_observed_rational": [
+        3,
+        12
+      ]
+    },
+    {
+      "dropA": 0,
+      "dropB": 2,
+      "cases": 96,
+      "positive": 30,
+      "negative": 30,
+      "zero": 36,
+      "empty_overlap": 0,
+      "overlap_counts": {
+        "2": 96
+      },
+      "full_completion_contains_zero": 96,
+      "max_abs_observed_rational": [
+        4,
+        8
+      ]
+    },
+    {
+      "dropA": 1,
+      "dropB": 0,
+      "cases": 64,
+      "positive": 28,
+      "negative": 28,
+      "zero": 8,
+      "empty_overlap": 0,
+      "overlap_counts": {
+        "3": 64
+      },
+      "full_completion_contains_zero": 64,
+      "max_abs_observed_rational": [
+        3,
+        12
+      ]
+    },
+    {
+      "dropA": 1,
+      "dropB": 1,
+      "cases": 256,
+      "positive": 48,
+      "negative": 48,
+      "zero": 160,
+      "empty_overlap": 0,
+      "overlap_counts": {
+        "2": 192,
+        "3": 64
+      },
+      "full_completion_contains_zero": 256,
+      "max_abs_observed_rational": [
+        3,
+        9
+      ]
+    },
+    {
+      "dropA": 1,
+      "dropB": 2,
+      "cases": 384,
+      "positive": 156,
+      "negative": 156,
+      "zero": 72,
+      "empty_overlap": 0,
+      "overlap_counts": {
+        "1": 192,
+        "2": 192
+      },
+      "full_completion_contains_zero": 384,
+      "max_abs_observed_rational": [
+        4,
+        6
+      ]
+    },
+    {
+      "dropA": 2,
+      "dropB": 0,
+      "cases": 96,
+      "positive": 30,
+      "negative": 30,
+      "zero": 36,
+      "empty_overlap": 0,
+      "overlap_counts": {
+        "2": 96
+      },
+      "full_completion_contains_zero": 96,
+      "max_abs_observed_rational": [
+        4,
+        8
+      ]
+    },
+    {
+      "dropA": 2,
+      "dropB": 1,
+      "cases": 384,
+      "positive": 156,
+      "negative": 156,
+      "zero": 72,
+      "empty_overlap": 0,
+      "overlap_counts": {
+        "1": 192,
+        "2": 192
+      },
+      "full_completion_contains_zero": 384,
+      "max_abs_observed_rational": [
+        4,
+        6
+      ]
+    },
+    {
+      "dropA": 2,
+      "dropB": 2,
+      "cases": 576,
+      "positive": 126,
+      "negative": 126,
+      "zero": 324,
+      "empty_overlap": 96,
+      "overlap_counts": {
+        "0": 96,
+        "1": 384,
+        "2": 96
+      },
+      "full_completion_contains_zero": 576,
+      "max_abs_observed_rational": [
+        4,
+        4
+      ]
+    }
+  ],
+  "cases": 1936,
+  "empty_overlap": 96,
+  "nonzero_complete_case": 1204,
+  "full_completion_contains_zero": 1936,
+  "proof": "For drop a,b (0..2), observed sums SA,SB and denominators 4−a,4−b. Complete-case difference=SB/(4−b)−SA/(4−a). Under unrestricted missing binary outcomes the full target lies in [(SB−SA−a)/4,(SB−SA+b)/4]. Shared retained cells have zero contrast under the stipulated stable map, not unrestricted full-population correction; empty overlap held. Enumerated 16 stable maps and 11×11 drop pairs.",
+  "actual_effect": null,
+  "actual_sensing": null,
+  "actual_measurement": null,
+  "next": "Unrestricted heterogeneous arm maps; identify overlap contrast separately from full bounds; no physical inference."
+}
