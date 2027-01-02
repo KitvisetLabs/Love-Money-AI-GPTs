@@ -1,0 +1,35 @@
+{
+  "id": "SCM-R324-MASK-PROBABILITY",
+  "research_owner": "Kanutsanan Pongpanna",
+  "scope": "toy common binary map no actual measurements or sensing",
+  "map": [
+    1,
+    1,
+    0,
+    0
+  ],
+  "retained_A": 2,
+  "retained_B": 3,
+  "denominator": 6,
+  "uniform_independent": {
+    "pairs": 24,
+    "counts": {
+      "1": 8,
+      "2": 2,
+      "4": 2,
+      "-2": 2,
+      "-4": 2,
+      "-1": 8
+    },
+    "mean_numerator": 0,
+    "maximum_probability": "1/12"
+  },
+  "directed": {
+    "mask_A": 12,
+    "mask_B": 7,
+    "contrast_numerator": 4,
+    "probability": "1"
+  },
+  "not_empirical_p_value": true,
+  "actual_effect": null
+}

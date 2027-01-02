@@ -1,0 +1,70 @@
+{
+  "id": "LM-STRATEGY-G4-R324-WATER-SOURCE-TAXONOMY",
+  "research_owner": "Kanutsanan Pongpanna",
+  "scope": "documentary industrial water comparators, not added AWG machine evidence",
+  "sources": [
+    {
+      "organization": "Mitsubishi Motors",
+      "url": "https://www.mitsubishi-motors.com/en/sustainability/esg/report/pdf/report-2024/sustainability2024.pdf#page=54",
+      "scope": "published report 2024, printed p53; diagram labels per background primary source visual; root online source confirmed narrative",
+      "rights": "citation-only"
+    },
+    {
+      "organization": "Mitsubishi Motors",
+      "url": "https://www.mitsubishi-motors.com/en/sustainability/environment/water/index.html",
+      "scope": "same reporting organization, not independent",
+      "rights": "citation-only"
+    },
+    {
+      "organization": "HaadThip",
+      "url": "https://www.haadthip.com/storage/document/annual-reports/2025/htc-e-one-report2025-en.pdf#page=71",
+      "scope": "2025 One Report p67, company reported heating process condensate freshwater reduction",
+      "rights": "citation-only"
+    }
+  ],
+  "classes": [
+    {
+      "class": "existing_cooling_condensate",
+      "source": "ambient moisture from existing dehumidification",
+      "reported_m3_day": 100,
+      "diagram_reference_m3_day": 300,
+      "conditional_ratio": "1/3",
+      "reported_approx_percent": 30,
+      "reported_end_use": "cooling tower",
+      "existing_conditioning_energy": null,
+      "incremental_capture_energy": null,
+      "operating_period": null,
+      "pre_post_basis": null,
+      "actual_delivered_qualified": null,
+      "local_available": null,
+      "offsite_rights": null
+    },
+    {
+      "class": "process_water_condensate",
+      "source": "heating process, not ambient",
+      "reported_freshwater_displacement_m3_year": 25000,
+      "reported_end_use": "warmer process",
+      "existing_conditioning_energy": null,
+      "incremental_capture_energy": null,
+      "actual_delivered_qualified": null,
+      "local_available": null,
+      "offsite_rights": null
+    },
+    {
+      "class": "dedicated_AWG",
+      "source": "ambient moisture; purpose-built system",
+      "reported_m3_day": null,
+      "actual_delivered_qualified": null,
+      "incremental_capture_energy": null,
+      "local_available": null,
+      "offsite_rights": null
+    }
+  ],
+  "separate_wastewater_recycling_percent": 79,
+  "not_condensate_efficiency": true,
+  "actual_local_qualified_water": null,
+  "actual_local_LCOW": null,
+  "actual_partner": null,
+  "no_annualization": true,
+  "next": "compare matched time interval, withdrawal displacement vs delivery; local quality, storage, use and incremental energy separate. No procurement."
+}
