@@ -906,3 +906,9 @@ jobs:
       - run: python research/integration/verify_LM_STRATEGY_G0_R295_FY76_LATER_ACTUAL_SCOPE.py
 
       - run: python research/integration/verify_cross_project_integration_r295.py
+
+      - run: python research/verify_lm_hist_rel_r373.py
+
+      - run: python research/integration/scm/verify_r296_humidity_partial_overlap.py
+
+      - run: python research/integration/verify_LM_STRATEGY_G0_R296_FY75_ACTUAL_VINTAGE.py

@@ -1,0 +1,47 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "SCM-R296-PARTIAL-OVERLAP",
+  "scope": "Synthetic ordinary-source confounder counterexample only; no device, participant, experience attribution or physical effect",
+  "source_prior": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/4b592c4922825f594740db10c7cf897a9258d596/research/integration/scm/2027-01-02-r295-scm-humidity-mean-positivity-negative-control.md",
+  "references": [
+    {
+      "author": "Wang et al.",
+      "doi": "https://doi.org/10.1016/j.nanoen.2021.106880",
+      "scope": "material-specific humidity association"
+    },
+    {
+      "author": "Jimidar et al.",
+      "doi": "https://doi.org/10.1021/acsami.3c05729",
+      "scope": "geometry/wettability dependent charge"
+    }
+  ],
+  "A": [
+    30,
+    30,
+    50,
+    70
+  ],
+  "B": [
+    30,
+    50,
+    50,
+    50
+  ],
+  "mean_RH": 45,
+  "toy_Y": "1 only at 50",
+  "observed_A": 1,
+  "observed_B": 3,
+  "naive_global_tail": "17/70",
+  "conditioned_assignments": 12,
+  "overlap": [
+    30,
+    50
+  ],
+  "no_overlap": [
+    70
+  ],
+  "overlap_contrast": 0,
+  "full_standardized_contrast": null,
+  "causal_claim": null,
+  "next": "Compare material×humidity joint positivity and marginal overlap; preregister estimand only."
+}
