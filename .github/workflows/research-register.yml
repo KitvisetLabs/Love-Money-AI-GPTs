@@ -1026,3 +1026,5 @@ jobs:
       - run: python research/integration/scm/verify_r310_closed_form_split_saturation.py
 
       - run: python research/integration/verify_LM_STRATEGY_G0_R310_FY84_MAIN_ANNEX_SCOPE.py
+
+      - run: python research/integration/verify_cross_project_integration_r310.py
