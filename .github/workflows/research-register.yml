@@ -1034,3 +1034,5 @@ jobs:
       - run: python research/integration/scm/verify_r311_general_offset_breakpoints.py
 
       - run: python research/integration/verify_LM_STRATEGY_G0_R311_FY85_MATCHED_TABLES.py
+
+      - run: python research/integration/verify_cross_project_integration_r311.py
