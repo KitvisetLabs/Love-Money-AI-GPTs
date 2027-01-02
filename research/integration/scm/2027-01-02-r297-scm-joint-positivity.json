@@ -1,0 +1,65 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "SCM-R297-JOINT-OVERLAP",
+  "scope": "Ordinary-source synthetic negative control, no actual observations, spiritual mechanism or sensing",
+  "prior": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d59c09a336a183f5bb5ceabf3504cf867111aca7/research/integration/scm/2027-01-02-r296-scm-humidity-partial-overlap.md",
+  "references": [
+    {
+      "author": "Wang et al.",
+      "doi": "https://doi.org/10.1016/j.nanoen.2021.106880"
+    },
+    {
+      "author": "Jimidar et al.",
+      "doi": "https://doi.org/10.1021/acsami.3c05729"
+    }
+  ],
+  "A": [
+    [
+      30,
+      "X"
+    ],
+    [
+      30,
+      "X"
+    ],
+    [
+      50,
+      "Y"
+    ],
+    [
+      50,
+      "Y"
+    ]
+  ],
+  "B": [
+    [
+      30,
+      "Y"
+    ],
+    [
+      30,
+      "Y"
+    ],
+    [
+      50,
+      "X"
+    ],
+    [
+      50,
+      "X"
+    ]
+  ],
+  "toy_Y": "1 only for (30,Y) or (50,X)",
+  "mean_RH": 40,
+  "observed_A": 0,
+  "observed_B": 4,
+  "global_tail": "1/70",
+  "RH_only_tail": "1/36",
+  "material_only_tail": "1/36",
+  "both_marginal_counts_tail": "1/18",
+  "joint_assignment_count": 1,
+  "joint_overlap": [],
+  "full_standardized_contrast": null,
+  "causal_claim": null,
+  "next": "Introduce one shared joint cell; identify only supported contrast and no extrapolation."
+}

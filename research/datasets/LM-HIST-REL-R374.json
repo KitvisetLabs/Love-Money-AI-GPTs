@@ -1,0 +1,91 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "LM-HIST-REL-R374",
+  "period": "1975–1976 Thailand, reserve stock and rounded reporting bridge",
+  "source": {
+    "author": "World Bank report 1280a-TH with Bank of Thailand underlying statistics",
+    "date": "1976-10-29",
+    "accessed": "2027-01-02",
+    "table2": "https://documents1.worldbank.org/curated/en/912421468303648948/pdf/multi0page.pdf#page=21",
+    "table315": "https://documents1.worldbank.org/curated/en/912421468303648948/pdf/multi0page.pdf#page=111",
+    "rights": "public factual arithmetic and citation only"
+  },
+  "unit": "USD million, stock fields in tenths",
+  "fields": [
+    "gold",
+    "SDR",
+    "IMF",
+    "FX",
+    "authority",
+    "bank_assets",
+    "bank_liabs",
+    "bank_net",
+    "total"
+  ],
+  "dec1975": [
+    959,
+    346,
+    392,
+    16054,
+    17751,
+    2579,
+    6642,
+    -4063,
+    13688
+  ],
+  "mar1976": [
+    947,
+    342,
+    387,
+    17416,
+    19092,
+    2770,
+    7358,
+    -4588,
+    14504
+  ],
+  "jun1976": [
+    939,
+    339,
+    384,
+    17302,
+    18964,
+    2631,
+    7263,
+    -4632,
+    14332
+  ],
+  "quarter_changes_tenth": [
+    816,
+    -172
+  ],
+  "half_year_delta_tenth": 644,
+  "authority_delta_tenth": 1213,
+  "bank_net_delta_tenth": -569,
+  "gold_valuation_delta_tenth": -20,
+  "table2_rounded_bridge": {
+    "1974": {
+      "overall": 400,
+      "combined_sdr_revaluation": 82,
+      "change": 482
+    },
+    "1975": {
+      "overall": -143,
+      "combined_sdr_revaluation": -52,
+      "change": -195
+    },
+    "estimate1976": {
+      "overall": 42,
+      "combined_sdr_revaluation": null,
+      "start_rounded": 1369,
+      "end_estimate": 1410,
+      "arithmetic_gap": -1
+    }
+  },
+  "prior_1975_residual_tenth": -525,
+  "prior_1974_residual_tenth": 816,
+  "scope": "Combined adjustment explicitly named in Table2; precise composition and exact unrounded reconciliation unknown. 1976 June stock not year-end and Table2 estimate not actual.",
+  "actual_gold_mass": null,
+  "actual_cash": null,
+  "next": "Find later report actual 1976 year-end, compare to estimate without attributing forecast error causes."
+}
