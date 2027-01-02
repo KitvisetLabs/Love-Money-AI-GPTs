@@ -1,0 +1,78 @@
+{
+  "packet": "LM-HIST-REL-R370",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "A-core historical finance",
+  "unit": "tenths of million THB",
+  "year": 1970,
+  "sources": [
+    {
+      "creator": "IBRD/IDA; Bank of Thailand",
+      "url": "https://documents1.worldbank.org/curated/en/930061468334298503/pdf/multi0page.pdf#page=25",
+      "locator": "1974 report542-TH Table3.1, 1970 visually checked",
+      "rights": "historical public disclosure; selected facts citation only"
+    },
+    {
+      "creator": "World Bank; BOT",
+      "url": "https://documents1.worldbank.org/curated/en/912421468303648948/pdf/multi0page.pdf#page=90",
+      "locator": "1976 report1280a-TH Table3.1, 1970 visually checked",
+      "rights": "historical public disclosure, restricted notice retained"
+    }
+  ],
+  "first": {
+    "trade": -122448,
+    "services": 60362,
+    "transfers": 10117,
+    "capital": 24627,
+    "errors": 822,
+    "reserves": 26520,
+    "private_capital": 23099,
+    "public_capital": 1528,
+    "direct": 8808,
+    "medium_long": 10013,
+    "other": 4278
+  },
+  "later": {
+    "trade": -122448,
+    "services": 60362,
+    "transfers": 10117,
+    "capital": 24788,
+    "errors": 661,
+    "reserves": 26520,
+    "private_capital": 23260,
+    "public_capital": 1528,
+    "direct": 8905,
+    "medium_long": 10077,
+    "other": 4278
+  },
+  "first_derived": {
+    "closure": 0,
+    "capital_residual": 0,
+    "private_capital_residual": 0
+  },
+  "later_derived": {
+    "closure": 0,
+    "capital_residual": 0,
+    "private_capital_residual": 0
+  },
+  "edition_delta": {
+    "trade": 0,
+    "services": 0,
+    "transfers": 0,
+    "capital": 161,
+    "errors": -161,
+    "reserves": 0,
+    "private_capital": 161,
+    "public_capital": 0,
+    "direct": 97,
+    "medium_long": 64,
+    "other": 0
+  },
+  "scope": "1970 third vintage vs 1974 (not repeat 1972 preliminary comparison). Private and net capital+16.1m = direct+9.7 and medium/long+6.4; errors -16.1; trade/service/transfer/reserve unchanged; both exact closures. No evidence new individual flow or causal policy effect.",
+  "strategy_dependency": "G0/G3 distinguish report revisions and documented real receipts",
+  "limits": {
+    "actual_revision_cause": null,
+    "actual_local_receipts": null,
+    "actual_causal_effect": null
+  },
+  "next": "Compare printed historical exchange/boP reserve measures or explicit reporting-scope change."
+}
