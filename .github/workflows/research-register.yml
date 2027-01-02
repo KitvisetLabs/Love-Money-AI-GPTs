@@ -898,3 +898,11 @@ jobs:
       - run: python research/integration/verify_LM_STRATEGY_G0_R294_FY75_FY76_VINTAGE_RECONCILIATION.py
 
       - run: python research/integration/verify_cross_project_integration_r294.py
+
+      - run: python research/verify_lm_hist_rel_r372.py
+
+      - run: python research/integration/scm/verify_r295_scm_humidity_mean_positivity_negative_control.py
+
+      - run: python research/integration/verify_LM_STRATEGY_G0_R295_FY76_LATER_ACTUAL_SCOPE.py
+
+      - run: python research/integration/verify_cross_project_integration_r295.py
