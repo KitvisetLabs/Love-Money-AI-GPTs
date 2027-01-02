@@ -1,0 +1,126 @@
+{
+  "id": "SCM-R314",
+  "research_owner": "Kanutsanan Pongpanna",
+  "scope": "pure combinatorial 2×2×2 synthetic design, not physical response, people, device or sensing",
+  "cells": [
+    {
+      "id": 0,
+      "q": 40,
+      "instrument": "L",
+      "session": "S0",
+      "parity": 0
+    },
+    {
+      "id": 1,
+      "q": 40,
+      "instrument": "L",
+      "session": "S1",
+      "parity": 1
+    },
+    {
+      "id": 2,
+      "q": 40,
+      "instrument": "H",
+      "session": "S0",
+      "parity": 1
+    },
+    {
+      "id": 3,
+      "q": 40,
+      "instrument": "H",
+      "session": "S1",
+      "parity": 0
+    },
+    {
+      "id": 4,
+      "q": 60,
+      "instrument": "L",
+      "session": "S0",
+      "parity": 1
+    },
+    {
+      "id": 5,
+      "q": 60,
+      "instrument": "L",
+      "session": "S1",
+      "parity": 0
+    },
+    {
+      "id": 6,
+      "q": 60,
+      "instrument": "H",
+      "session": "S0",
+      "parity": 0
+    },
+    {
+      "id": 7,
+      "q": 60,
+      "instrument": "H",
+      "session": "S1",
+      "parity": 1
+    }
+  ],
+  "examined_subsets": 70,
+  "pairwise_balanced_tables": [
+    {
+      "cells": [
+        0,
+        3,
+        5,
+        6
+      ],
+      "response": 0
+    },
+    {
+      "cells": [
+        1,
+        2,
+        4,
+        7
+      ],
+      "response": 4
+    }
+  ],
+  "ordered_pairs": [
+    {
+      "A": 0,
+      "B": 0,
+      "pairwise_margins_equal": true,
+      "triple_equal": true,
+      "contrast": 0
+    },
+    {
+      "A": 0,
+      "B": 1,
+      "pairwise_margins_equal": true,
+      "triple_equal": false,
+      "contrast": 4
+    },
+    {
+      "A": 1,
+      "B": 0,
+      "pairwise_margins_equal": true,
+      "triple_equal": false,
+      "contrast": -4
+    },
+    {
+      "A": 1,
+      "B": 1,
+      "pairwise_margins_equal": true,
+      "triple_equal": true,
+      "contrast": 0
+    }
+  ],
+  "contrast_distribution": {
+    "0": 2,
+    "4": 1,
+    "-4": 1
+  },
+  "stable_map_count": 256,
+  "triple_match_checks": 512,
+  "proof": "Each arm 4 distinct cells across reported level, instrument and session. Every two-factor marginal contains every pair once. Exactly two parity tables pass 70 subsets. Opposite parity can yield 0 vs4 under stable hypothetical parity response despite all two-way margins matched. Triple match guarantees equal sum for any stable map (256 maps); exact exhaustive check. This is not evidence of actual session effects.",
+  "actual_measurement": null,
+  "actual_sensing": null,
+  "actual_effect": null,
+  "next": "Extend to weighted/missing occupancy and parity nonidentification with nonbinary outcomes; no physical system."
+}
