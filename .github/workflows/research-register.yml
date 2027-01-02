@@ -948,3 +948,9 @@ jobs:
       - run: python research/integration/verify_LM_STRATEGY_G3_R300_FARMER_RETENTION.py
 
       - run: python research/integration/verify_cross_project_integration_r300.py
+
+      - run: python research/verify_lm_hist_rel_r378.py
+
+      - run: python research/integration/scm/verify_r301_rh_measurement_error_boundary.py
+
+      - run: python research/integration/verify_LM_STRATEGY_G0_R301_FY76_TRIPLE_VINTAGE.py

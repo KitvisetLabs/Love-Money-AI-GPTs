@@ -1,0 +1,67 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "LM-HIST-REL-R378",
+  "scope": "Thailand 1979 reserve stocks after December 1978 valuation-method change, distinct flow series",
+  "source": {
+    "author": "World Bank 1983 report 4366-TH; BOT/NESDB source",
+    "date": "1983-08-31",
+    "stock": "https://documents1.worldbank.org/curated/en/415351468334300207/pdf/multi-page.pdf#page=84",
+    "nesdb": "https://documents1.worldbank.org/curated/en/415351468334300207/pdf/multi-page.pdf#page=48",
+    "bot": "https://documents1.worldbank.org/curated/en/415351468334300207/pdf/multi-page.pdf#page=65",
+    "rights": "public citation and factual arithmetic",
+    "accessed": "2027-01-02"
+  },
+  "unit": "USD millions, tenths",
+  "fields": [
+    "gold",
+    "SDR",
+    "IMF",
+    "FX",
+    "authority",
+    "bank_assets",
+    "bank_liabs",
+    "bank_net",
+    "total"
+  ],
+  "dec1978": [
+    5483,
+    346,
+    null,
+    19744,
+    25573,
+    5135,
+    17769,
+    -12634,
+    12939
+  ],
+  "dec1979": [
+    12862,
+    488,
+    null,
+    17940,
+    31290,
+    7182,
+    20981,
+    -13799,
+    17491
+  ],
+  "delta": [
+    7379,
+    142,
+    null,
+    -1804,
+    5717,
+    2047,
+    3212,
+    -1165,
+    4552
+  ],
+  "valuation": "Both Dec1978 and Dec1979 under monthly London market valuation footnote f, IMF dash not numeric zero; no quantity inference.",
+  "nesdb_flow_increase_tenth_usd": 726,
+  "stock_minus_nesdb_tenth_usd": 3826,
+  "bot_reserve_line_tenth_thb": 79250,
+  "common_scope": null,
+  "gold_mass": null,
+  "actual_cash": null,
+  "next": "1980 annual valuation change and IMF reserve tranche deletion note."
+}

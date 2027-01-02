@@ -1,0 +1,107 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "LM-STRATEGY-G0-R301-FY76-TRIPLE-VINTAGE",
+  "scope": "Historical fiscal report status, no local revenue or actual payment",
+  "year": "FY1976",
+  "unit": "million THB",
+  "source": [
+    {
+      "author": "World Bank/DLA/BOT",
+      "date": "1976-10-29",
+      "url": "https://documents1.worldbank.org/curated/en/912421468303648948/pdf/multi0page.pdf#page=127",
+      "table": "5.7",
+      "status": "estimate"
+    },
+    {
+      "author": "Jacob Meerman, World Bank/DLA/BOT",
+      "date": "1978-11",
+      "url": "https://documents1.worldbank.org/curated/en/332001468914376672/pdf/Thailand-an-analysis-of-fiscal-activity-in-Thailand.pdf#page=76",
+      "table": "A-7",
+      "status": "preliminary"
+    },
+    {
+      "author": "World Bank/DLA/BOT",
+      "date": "1983-08-31",
+      "url": "https://documents1.worldbank.org/curated/en/415351468334300207/pdf/multi-page.pdf#page=97",
+      "table": "5.6",
+      "status": "actual"
+    }
+  ],
+  "rights": "public factual arithmetic and citation only",
+  "fields": [
+    "tax_other",
+    "current",
+    "surplus",
+    "capital",
+    "deficit",
+    "transfer",
+    "grants_loans",
+    "vehicle_registration",
+    "loans_reserves",
+    "cash_balances"
+  ],
+  "v1976": [
+    2866,
+    2077,
+    789,
+    1405,
+    -616,
+    1505,
+    710,
+    795,
+    32,
+    -921
+  ],
+  "v1978": [
+    2257,
+    2224,
+    33,
+    1722,
+    -1689,
+    1895,
+    928,
+    967,
+    234,
+    -440
+  ],
+  "v1983": [
+    3172,
+    9160,
+    -5988,
+    4959,
+    -10947,
+    11285,
+    11285,
+    null,
+    156,
+    -494
+  ],
+  "deficits": [
+    -616,
+    -1689,
+    -10947
+  ],
+  "financing": [
+    616,
+    1689,
+    10947
+  ],
+  "delta_78_76": [
+    -609,
+    147,
+    -756,
+    317,
+    -1073,
+    390,
+    218,
+    172,
+    202,
+    481
+  ],
+  "delta_83_78_direct": -9258,
+  "delta_83_78_finance": 9258,
+  "actual_local_receipt": null,
+  "revision_cause": null,
+  "accepted_endpoint": null,
+  "next": "FY77 estimate vs 1983 actual and matched source coverage."
+}

@@ -1,0 +1,144 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "SCM-R301-RH-MEASUREMENT-ERROR-BOUNDARY",
+  "scope": "Synthetic ordinary-source bounded-error negative control, no actual device or measurement, no physical threshold",
+  "prior": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/4b592c4922825f594740db10c7cf897a9258d596/research/integration/scm/2027-01-02-r295-scm-humidity-mean-positivity-negative-control.md",
+  "references": [
+    {
+      "author": "Wang et al.",
+      "doi": "https://doi.org/10.1016/j.nanoen.2021.106880"
+    },
+    {
+      "author": "Jimidar et al.",
+      "doi": "https://doi.org/10.1021/acsami.3c05729"
+    }
+  ],
+  "recorded_A": [
+    40,
+    40,
+    60,
+    60
+  ],
+  "recorded_B": [
+    40,
+    40,
+    60,
+    60
+  ],
+  "toy_closed_band": [
+    45,
+    55
+  ],
+  "toy_open_band": [
+    45,
+    55
+  ],
+  "closed_threshold_pp": "5",
+  "open_threshold": "strictly greater than 5",
+  "rows": [
+    {
+      "epsilon": "0",
+      "closed_counts": [
+        0,
+        0
+      ],
+      "open_counts": [
+        0,
+        0
+      ]
+    },
+    {
+      "epsilon": "49/10",
+      "closed_counts": [
+        0,
+        0
+      ],
+      "open_counts": [
+        0,
+        0
+      ]
+    },
+    {
+      "epsilon": "5",
+      "closed_counts": [
+        -4,
+        4
+      ],
+      "open_counts": [
+        0,
+        0
+      ]
+    },
+    {
+      "epsilon": "51/10",
+      "closed_counts": [
+        -4,
+        4
+      ],
+      "open_counts": [
+        -4,
+        4
+      ]
+    },
+    {
+      "epsilon": "10",
+      "closed_counts": [
+        -4,
+        4
+      ],
+      "open_counts": [
+        -4,
+        4
+      ]
+    }
+  ],
+  "closed_positive_witness": {
+    "A": [
+      40,
+      40,
+      60,
+      60
+    ],
+    "B": [
+      45,
+      45,
+      55,
+      55
+    ],
+    "B_minus_A": 4
+  },
+  "closed_negative_witness": {
+    "A": [
+      45,
+      45,
+      55,
+      55
+    ],
+    "B": [
+      40,
+      40,
+      60,
+      60
+    ],
+    "B_minus_A": -4
+  },
+  "open_positive_witness_at_51_10": {
+    "A": [
+      40,
+      40,
+      60,
+      60
+    ],
+    "B": [
+      "451/10",
+      "451/10",
+      "549/10",
+      "549/10"
+    ],
+    "B_minus_A": 4
+  },
+  "actual_threshold": null,
+  "actual_causal_claim": null,
+  "actual_sensing": null,
+  "next": "Add differential calibration error and mixed material strata synthetic sensitivity."
+}
