@@ -1,0 +1,2604 @@
+{
+  "id": "SCM-R309",
+  "research_owner": "Kanutsanan Pongpanna",
+  "scope": "ordinary hypothetical continuous response, no actual equipment or entities",
+  "definition": "dA=s+a, dB=s+b, |s|≤σ, |a|,|b|≤η, |a−b|≤κ; same g(d) as R308",
+  "proof": "Feasible projected pair iff each |d_i|≤σ+η and |dA−dB|≤min(2η,κ), since three closed intervals for s [−σ,σ], [dA−η,dA+η], [dB−η,dB+η] pairwise intersect iff all intersect. Reconstruct s=max lower endpoints. Then R308 exact finite vertex proof applies with adjusted bounds. Common alone yields zero; mixed may be greater than differential alone because feasible offsets expand. No external causation.",
+  "rows": [
+    {
+      "sigma": "0",
+      "eta": "0",
+      "kappa": "0",
+      "width": "1/10",
+      "projected_delta": "0",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "0",
+      "kappa": "0",
+      "width": "1",
+      "projected_delta": "0",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "0",
+      "kappa": "0",
+      "width": "5",
+      "projected_delta": "0",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "0",
+      "kappa": "0",
+      "width": "10",
+      "projected_delta": "0",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "0",
+      "kappa": "1/10",
+      "width": "1/10",
+      "projected_delta": "0",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "0",
+      "kappa": "1/10",
+      "width": "1",
+      "projected_delta": "0",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "0",
+      "kappa": "1/10",
+      "width": "5",
+      "projected_delta": "0",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "0",
+      "kappa": "1/10",
+      "width": "10",
+      "projected_delta": "0",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "0",
+      "kappa": "1",
+      "width": "1/10",
+      "projected_delta": "0",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "0",
+      "kappa": "1",
+      "width": "1",
+      "projected_delta": "0",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "0",
+      "kappa": "1",
+      "width": "5",
+      "projected_delta": "0",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "0",
+      "kappa": "1",
+      "width": "10",
+      "projected_delta": "0",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1/10",
+      "kappa": "0",
+      "width": "1/10",
+      "projected_delta": "1/10",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1/10",
+      "kappa": "0",
+      "width": "1",
+      "projected_delta": "1/10",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1/10",
+      "kappa": "0",
+      "width": "5",
+      "projected_delta": "1/10",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1/10",
+      "kappa": "0",
+      "width": "10",
+      "projected_delta": "1/10",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1/10",
+      "kappa": "1/10",
+      "width": "1/10",
+      "projected_delta": "1/10",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1/10",
+      "kappa": "1/10",
+      "width": "1",
+      "projected_delta": "1/10",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1/10",
+      "kappa": "1/10",
+      "width": "5",
+      "projected_delta": "1/10",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "1/100",
+      "differential_only_contrast": "1/100",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "1/10",
+        "offset_A": "0",
+        "offset_B": "1/10"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1/10",
+      "kappa": "1/10",
+      "width": "10",
+      "projected_delta": "1/10",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1/10",
+      "kappa": "1",
+      "width": "1/10",
+      "projected_delta": "1/10",
+      "projected_kappa": "1/5",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1/10",
+      "kappa": "1",
+      "width": "1",
+      "projected_delta": "1/10",
+      "projected_kappa": "1/5",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1/10",
+      "kappa": "1",
+      "width": "5",
+      "projected_delta": "1/10",
+      "projected_kappa": "1/5",
+      "mixed_contrast": "1/100",
+      "differential_only_contrast": "1/100",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "1/10",
+        "offset_A": "0",
+        "offset_B": "1/10"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1/10",
+      "kappa": "1",
+      "width": "10",
+      "projected_delta": "1/10",
+      "projected_kappa": "1/5",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1/2",
+      "kappa": "0",
+      "width": "1/10",
+      "projected_delta": "1/2",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1/2",
+      "kappa": "0",
+      "width": "1",
+      "projected_delta": "1/2",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1/2",
+      "kappa": "0",
+      "width": "5",
+      "projected_delta": "1/2",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1/2",
+      "kappa": "0",
+      "width": "10",
+      "projected_delta": "1/2",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1/2",
+      "kappa": "1/10",
+      "width": "1/10",
+      "projected_delta": "1/2",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1/2",
+      "kappa": "1/10",
+      "width": "1",
+      "projected_delta": "1/2",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1/2",
+      "kappa": "1/10",
+      "width": "5",
+      "projected_delta": "1/2",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "1/100",
+      "differential_only_contrast": "1/100",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "1/10",
+        "offset_A": "0",
+        "offset_B": "1/10"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1/2",
+      "kappa": "1/10",
+      "width": "10",
+      "projected_delta": "1/2",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1/2",
+      "kappa": "1",
+      "width": "1/10",
+      "projected_delta": "1/2",
+      "projected_kappa": "1",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1/2",
+      "kappa": "1",
+      "width": "1",
+      "projected_delta": "1/2",
+      "projected_kappa": "1",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1/2",
+      "kappa": "1",
+      "width": "5",
+      "projected_delta": "1/2",
+      "projected_kappa": "1",
+      "mixed_contrast": "1/20",
+      "differential_only_contrast": "1/20",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "1/2",
+        "offset_A": "0",
+        "offset_B": "1/2"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1/2",
+      "kappa": "1",
+      "width": "10",
+      "projected_delta": "1/2",
+      "projected_kappa": "1",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1",
+      "kappa": "0",
+      "width": "1/10",
+      "projected_delta": "1",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1",
+      "kappa": "0",
+      "width": "1",
+      "projected_delta": "1",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1",
+      "kappa": "0",
+      "width": "5",
+      "projected_delta": "1",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1",
+      "kappa": "0",
+      "width": "10",
+      "projected_delta": "1",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1",
+      "kappa": "1/10",
+      "width": "1/10",
+      "projected_delta": "1",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1",
+      "kappa": "1/10",
+      "width": "1",
+      "projected_delta": "1",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1",
+      "kappa": "1/10",
+      "width": "5",
+      "projected_delta": "1",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "1/100",
+      "differential_only_contrast": "1/100",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "1/10",
+        "offset_A": "0",
+        "offset_B": "1/10"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1",
+      "kappa": "1/10",
+      "width": "10",
+      "projected_delta": "1",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1",
+      "kappa": "1",
+      "width": "1/10",
+      "projected_delta": "1",
+      "projected_kappa": "1",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1",
+      "kappa": "1",
+      "width": "1",
+      "projected_delta": "1",
+      "projected_kappa": "1",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1",
+      "kappa": "1",
+      "width": "5",
+      "projected_delta": "1",
+      "projected_kappa": "1",
+      "mixed_contrast": "1/10",
+      "differential_only_contrast": "1/10",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "1",
+        "offset_A": "0",
+        "offset_B": "1"
+      }
+    },
+    {
+      "sigma": "0",
+      "eta": "1",
+      "kappa": "1",
+      "width": "10",
+      "projected_delta": "1",
+      "projected_kappa": "1",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "0",
+      "kappa": "0",
+      "width": "1/10",
+      "projected_delta": "49/10",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "0",
+      "kappa": "0",
+      "width": "1",
+      "projected_delta": "49/10",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "0",
+      "kappa": "0",
+      "width": "5",
+      "projected_delta": "49/10",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "0",
+      "kappa": "0",
+      "width": "10",
+      "projected_delta": "49/10",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "0",
+      "kappa": "1/10",
+      "width": "1/10",
+      "projected_delta": "49/10",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "0",
+      "kappa": "1/10",
+      "width": "1",
+      "projected_delta": "49/10",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "0",
+      "kappa": "1/10",
+      "width": "5",
+      "projected_delta": "49/10",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "0",
+      "kappa": "1/10",
+      "width": "10",
+      "projected_delta": "49/10",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "0",
+      "kappa": "1",
+      "width": "1/10",
+      "projected_delta": "49/10",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "0",
+      "kappa": "1",
+      "width": "1",
+      "projected_delta": "49/10",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "0",
+      "kappa": "1",
+      "width": "5",
+      "projected_delta": "49/10",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "0",
+      "kappa": "1",
+      "width": "10",
+      "projected_delta": "49/10",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1/10",
+      "kappa": "0",
+      "width": "1/10",
+      "projected_delta": "5",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1/10",
+        "arm_A": "1/10",
+        "arm_B": "1/10",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1/10",
+      "kappa": "0",
+      "width": "1",
+      "projected_delta": "5",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1/10",
+        "arm_A": "1/10",
+        "arm_B": "1/10",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1/10",
+      "kappa": "0",
+      "width": "5",
+      "projected_delta": "5",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1/10",
+        "arm_A": "1/10",
+        "arm_B": "1/10",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1/10",
+      "kappa": "0",
+      "width": "10",
+      "projected_delta": "5",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1/10",
+        "arm_A": "1/10",
+        "arm_B": "1/10",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1/10",
+      "kappa": "1/10",
+      "width": "1/10",
+      "projected_delta": "5",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "1/2",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "49/10",
+        "arm_A": "0",
+        "arm_B": "1/10",
+        "offset_A": "49/10",
+        "offset_B": "5"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1/10",
+      "kappa": "1/10",
+      "width": "1",
+      "projected_delta": "5",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "1/20",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "4",
+        "arm_A": "0",
+        "arm_B": "1/10",
+        "offset_A": "4",
+        "offset_B": "41/10"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1/10",
+      "kappa": "1/10",
+      "width": "5",
+      "projected_delta": "5",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "1/100",
+      "differential_only_contrast": "1/100",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "1/10",
+        "offset_A": "0",
+        "offset_B": "1/10"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1/10",
+      "kappa": "1/10",
+      "width": "10",
+      "projected_delta": "5",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1/10",
+        "arm_A": "1/10",
+        "arm_B": "1/10",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1/10",
+      "kappa": "1",
+      "width": "1/10",
+      "projected_delta": "5",
+      "projected_kappa": "1/5",
+      "mixed_contrast": "1/2",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "49/10",
+        "arm_A": "-1/10",
+        "arm_B": "1/10",
+        "offset_A": "24/5",
+        "offset_B": "5"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1/10",
+      "kappa": "1",
+      "width": "1",
+      "projected_delta": "5",
+      "projected_kappa": "1/5",
+      "mixed_contrast": "1/10",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "41/10",
+        "arm_A": "-1/10",
+        "arm_B": "1/10",
+        "offset_A": "4",
+        "offset_B": "21/5"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1/10",
+      "kappa": "1",
+      "width": "5",
+      "projected_delta": "5",
+      "projected_kappa": "1/5",
+      "mixed_contrast": "1/50",
+      "differential_only_contrast": "1/100",
+      "shared_only": "0",
+      "witness": {
+        "shared": "1/10",
+        "arm_A": "-1/10",
+        "arm_B": "1/10",
+        "offset_A": "0",
+        "offset_B": "1/5"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1/10",
+      "kappa": "1",
+      "width": "10",
+      "projected_delta": "5",
+      "projected_kappa": "1/5",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1/10",
+        "arm_A": "1/10",
+        "arm_B": "1/10",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1/2",
+      "kappa": "0",
+      "width": "1/10",
+      "projected_delta": "27/5",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1/2",
+        "arm_A": "1/2",
+        "arm_B": "1/2",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1/2",
+      "kappa": "0",
+      "width": "1",
+      "projected_delta": "27/5",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1/2",
+        "arm_A": "1/2",
+        "arm_B": "1/2",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1/2",
+      "kappa": "0",
+      "width": "5",
+      "projected_delta": "27/5",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1/2",
+        "arm_A": "1/2",
+        "arm_B": "1/2",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1/2",
+      "kappa": "0",
+      "width": "10",
+      "projected_delta": "27/5",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1/2",
+        "arm_A": "1/2",
+        "arm_B": "1/2",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1/2",
+      "kappa": "1/10",
+      "width": "1/10",
+      "projected_delta": "27/5",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "1/2",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "9/2",
+        "arm_A": "2/5",
+        "arm_B": "1/2",
+        "offset_A": "49/10",
+        "offset_B": "5"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1/2",
+      "kappa": "1/10",
+      "width": "1",
+      "projected_delta": "27/5",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "1/20",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "18/5",
+        "arm_A": "2/5",
+        "arm_B": "1/2",
+        "offset_A": "4",
+        "offset_B": "41/10"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1/2",
+      "kappa": "1/10",
+      "width": "5",
+      "projected_delta": "27/5",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "1/100",
+      "differential_only_contrast": "1/100",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-2/5",
+        "arm_A": "2/5",
+        "arm_B": "1/2",
+        "offset_A": "0",
+        "offset_B": "1/10"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1/2",
+      "kappa": "1/10",
+      "width": "10",
+      "projected_delta": "27/5",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1/2",
+        "arm_A": "1/2",
+        "arm_B": "1/2",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1/2",
+      "kappa": "1",
+      "width": "1/10",
+      "projected_delta": "27/5",
+      "projected_kappa": "1",
+      "mixed_contrast": "1/2",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "9/2",
+        "arm_A": "-1/2",
+        "arm_B": "1/2",
+        "offset_A": "4",
+        "offset_B": "5"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1/2",
+      "kappa": "1",
+      "width": "1",
+      "projected_delta": "27/5",
+      "projected_kappa": "1",
+      "mixed_contrast": "1/2",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "9/2",
+        "arm_A": "-1/2",
+        "arm_B": "1/2",
+        "offset_A": "4",
+        "offset_B": "5"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1/2",
+      "kappa": "1",
+      "width": "5",
+      "projected_delta": "27/5",
+      "projected_kappa": "1",
+      "mixed_contrast": "1/10",
+      "differential_only_contrast": "1/20",
+      "shared_only": "0",
+      "witness": {
+        "shared": "1/2",
+        "arm_A": "-1/2",
+        "arm_B": "1/2",
+        "offset_A": "0",
+        "offset_B": "1"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1/2",
+      "kappa": "1",
+      "width": "10",
+      "projected_delta": "27/5",
+      "projected_kappa": "1",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1/2",
+        "arm_A": "1/2",
+        "arm_B": "1/2",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1",
+      "kappa": "0",
+      "width": "1/10",
+      "projected_delta": "59/10",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1",
+        "arm_A": "1",
+        "arm_B": "1",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1",
+      "kappa": "0",
+      "width": "1",
+      "projected_delta": "59/10",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1",
+        "arm_A": "1",
+        "arm_B": "1",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1",
+      "kappa": "0",
+      "width": "5",
+      "projected_delta": "59/10",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1",
+        "arm_A": "1",
+        "arm_B": "1",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1",
+      "kappa": "0",
+      "width": "10",
+      "projected_delta": "59/10",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1",
+        "arm_A": "1",
+        "arm_B": "1",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1",
+      "kappa": "1/10",
+      "width": "1/10",
+      "projected_delta": "59/10",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "1/2",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "4",
+        "arm_A": "9/10",
+        "arm_B": "1",
+        "offset_A": "49/10",
+        "offset_B": "5"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1",
+      "kappa": "1/10",
+      "width": "1",
+      "projected_delta": "59/10",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "1/20",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "31/10",
+        "arm_A": "9/10",
+        "arm_B": "1",
+        "offset_A": "4",
+        "offset_B": "41/10"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1",
+      "kappa": "1/10",
+      "width": "5",
+      "projected_delta": "59/10",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "1/100",
+      "differential_only_contrast": "1/100",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-9/10",
+        "arm_A": "9/10",
+        "arm_B": "1",
+        "offset_A": "0",
+        "offset_B": "1/10"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1",
+      "kappa": "1/10",
+      "width": "10",
+      "projected_delta": "59/10",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1",
+        "arm_A": "1",
+        "arm_B": "1",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1",
+      "kappa": "1",
+      "width": "1/10",
+      "projected_delta": "59/10",
+      "projected_kappa": "1",
+      "mixed_contrast": "1/2",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "4",
+        "arm_A": "0",
+        "arm_B": "1",
+        "offset_A": "4",
+        "offset_B": "5"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1",
+      "kappa": "1",
+      "width": "1",
+      "projected_delta": "59/10",
+      "projected_kappa": "1",
+      "mixed_contrast": "1/2",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "4",
+        "arm_A": "0",
+        "arm_B": "1",
+        "offset_A": "4",
+        "offset_B": "5"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1",
+      "kappa": "1",
+      "width": "5",
+      "projected_delta": "59/10",
+      "projected_kappa": "1",
+      "mixed_contrast": "1/10",
+      "differential_only_contrast": "1/10",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "1",
+        "offset_A": "0",
+        "offset_B": "1"
+      }
+    },
+    {
+      "sigma": "49/10",
+      "eta": "1",
+      "kappa": "1",
+      "width": "10",
+      "projected_delta": "59/10",
+      "projected_kappa": "1",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1",
+        "arm_A": "1",
+        "arm_B": "1",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "0",
+      "kappa": "0",
+      "width": "1/10",
+      "projected_delta": "5",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "0",
+      "kappa": "0",
+      "width": "1",
+      "projected_delta": "5",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "0",
+      "kappa": "0",
+      "width": "5",
+      "projected_delta": "5",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "0",
+      "kappa": "0",
+      "width": "10",
+      "projected_delta": "5",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "0",
+      "kappa": "1/10",
+      "width": "1/10",
+      "projected_delta": "5",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "0",
+      "kappa": "1/10",
+      "width": "1",
+      "projected_delta": "5",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "0",
+      "kappa": "1/10",
+      "width": "5",
+      "projected_delta": "5",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "0",
+      "kappa": "1/10",
+      "width": "10",
+      "projected_delta": "5",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "0",
+      "kappa": "1",
+      "width": "1/10",
+      "projected_delta": "5",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "0",
+      "kappa": "1",
+      "width": "1",
+      "projected_delta": "5",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "0",
+      "kappa": "1",
+      "width": "5",
+      "projected_delta": "5",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "0",
+      "kappa": "1",
+      "width": "10",
+      "projected_delta": "5",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "0",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1/10",
+      "kappa": "0",
+      "width": "1/10",
+      "projected_delta": "51/10",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1/10",
+        "arm_A": "1/10",
+        "arm_B": "1/10",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1/10",
+      "kappa": "0",
+      "width": "1",
+      "projected_delta": "51/10",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1/10",
+        "arm_A": "1/10",
+        "arm_B": "1/10",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1/10",
+      "kappa": "0",
+      "width": "5",
+      "projected_delta": "51/10",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1/10",
+        "arm_A": "1/10",
+        "arm_B": "1/10",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1/10",
+      "kappa": "0",
+      "width": "10",
+      "projected_delta": "51/10",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1/10",
+        "arm_A": "1/10",
+        "arm_B": "1/10",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1/10",
+      "kappa": "1/10",
+      "width": "1/10",
+      "projected_delta": "51/10",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "1/2",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "49/10",
+        "arm_A": "0",
+        "arm_B": "1/10",
+        "offset_A": "49/10",
+        "offset_B": "5"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1/10",
+      "kappa": "1/10",
+      "width": "1",
+      "projected_delta": "51/10",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "1/20",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "4",
+        "arm_A": "0",
+        "arm_B": "1/10",
+        "offset_A": "4",
+        "offset_B": "41/10"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1/10",
+      "kappa": "1/10",
+      "width": "5",
+      "projected_delta": "51/10",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "1/100",
+      "differential_only_contrast": "1/100",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "1/10",
+        "offset_A": "0",
+        "offset_B": "1/10"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1/10",
+      "kappa": "1/10",
+      "width": "10",
+      "projected_delta": "51/10",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1/10",
+        "arm_A": "1/10",
+        "arm_B": "1/10",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1/10",
+      "kappa": "1",
+      "width": "1/10",
+      "projected_delta": "51/10",
+      "projected_kappa": "1/5",
+      "mixed_contrast": "1/2",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "49/10",
+        "arm_A": "-1/10",
+        "arm_B": "1/10",
+        "offset_A": "24/5",
+        "offset_B": "5"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1/10",
+      "kappa": "1",
+      "width": "1",
+      "projected_delta": "51/10",
+      "projected_kappa": "1/5",
+      "mixed_contrast": "1/10",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "41/10",
+        "arm_A": "-1/10",
+        "arm_B": "1/10",
+        "offset_A": "4",
+        "offset_B": "21/5"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1/10",
+      "kappa": "1",
+      "width": "5",
+      "projected_delta": "51/10",
+      "projected_kappa": "1/5",
+      "mixed_contrast": "1/50",
+      "differential_only_contrast": "1/100",
+      "shared_only": "0",
+      "witness": {
+        "shared": "1/10",
+        "arm_A": "-1/10",
+        "arm_B": "1/10",
+        "offset_A": "0",
+        "offset_B": "1/5"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1/10",
+      "kappa": "1",
+      "width": "10",
+      "projected_delta": "51/10",
+      "projected_kappa": "1/5",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1/10",
+        "arm_A": "1/10",
+        "arm_B": "1/10",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1/2",
+      "kappa": "0",
+      "width": "1/10",
+      "projected_delta": "11/2",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1/2",
+        "arm_A": "1/2",
+        "arm_B": "1/2",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1/2",
+      "kappa": "0",
+      "width": "1",
+      "projected_delta": "11/2",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1/2",
+        "arm_A": "1/2",
+        "arm_B": "1/2",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1/2",
+      "kappa": "0",
+      "width": "5",
+      "projected_delta": "11/2",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1/2",
+        "arm_A": "1/2",
+        "arm_B": "1/2",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1/2",
+      "kappa": "0",
+      "width": "10",
+      "projected_delta": "11/2",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1/2",
+        "arm_A": "1/2",
+        "arm_B": "1/2",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1/2",
+      "kappa": "1/10",
+      "width": "1/10",
+      "projected_delta": "11/2",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "1/2",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "9/2",
+        "arm_A": "2/5",
+        "arm_B": "1/2",
+        "offset_A": "49/10",
+        "offset_B": "5"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1/2",
+      "kappa": "1/10",
+      "width": "1",
+      "projected_delta": "11/2",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "1/20",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "18/5",
+        "arm_A": "2/5",
+        "arm_B": "1/2",
+        "offset_A": "4",
+        "offset_B": "41/10"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1/2",
+      "kappa": "1/10",
+      "width": "5",
+      "projected_delta": "11/2",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "1/100",
+      "differential_only_contrast": "1/100",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-2/5",
+        "arm_A": "2/5",
+        "arm_B": "1/2",
+        "offset_A": "0",
+        "offset_B": "1/10"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1/2",
+      "kappa": "1/10",
+      "width": "10",
+      "projected_delta": "11/2",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1/2",
+        "arm_A": "1/2",
+        "arm_B": "1/2",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1/2",
+      "kappa": "1",
+      "width": "1/10",
+      "projected_delta": "11/2",
+      "projected_kappa": "1",
+      "mixed_contrast": "1/2",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "9/2",
+        "arm_A": "-1/2",
+        "arm_B": "1/2",
+        "offset_A": "4",
+        "offset_B": "5"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1/2",
+      "kappa": "1",
+      "width": "1",
+      "projected_delta": "11/2",
+      "projected_kappa": "1",
+      "mixed_contrast": "1/2",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "9/2",
+        "arm_A": "-1/2",
+        "arm_B": "1/2",
+        "offset_A": "4",
+        "offset_B": "5"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1/2",
+      "kappa": "1",
+      "width": "5",
+      "projected_delta": "11/2",
+      "projected_kappa": "1",
+      "mixed_contrast": "1/10",
+      "differential_only_contrast": "1/20",
+      "shared_only": "0",
+      "witness": {
+        "shared": "1/2",
+        "arm_A": "-1/2",
+        "arm_B": "1/2",
+        "offset_A": "0",
+        "offset_B": "1"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1/2",
+      "kappa": "1",
+      "width": "10",
+      "projected_delta": "11/2",
+      "projected_kappa": "1",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1/2",
+        "arm_A": "1/2",
+        "arm_B": "1/2",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1",
+      "kappa": "0",
+      "width": "1/10",
+      "projected_delta": "6",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1",
+        "arm_A": "1",
+        "arm_B": "1",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1",
+      "kappa": "0",
+      "width": "1",
+      "projected_delta": "6",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1",
+        "arm_A": "1",
+        "arm_B": "1",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1",
+      "kappa": "0",
+      "width": "5",
+      "projected_delta": "6",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1",
+        "arm_A": "1",
+        "arm_B": "1",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1",
+      "kappa": "0",
+      "width": "10",
+      "projected_delta": "6",
+      "projected_kappa": "0",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1",
+        "arm_A": "1",
+        "arm_B": "1",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1",
+      "kappa": "1/10",
+      "width": "1/10",
+      "projected_delta": "6",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "1/2",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "4",
+        "arm_A": "9/10",
+        "arm_B": "1",
+        "offset_A": "49/10",
+        "offset_B": "5"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1",
+      "kappa": "1/10",
+      "width": "1",
+      "projected_delta": "6",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "1/20",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "31/10",
+        "arm_A": "9/10",
+        "arm_B": "1",
+        "offset_A": "4",
+        "offset_B": "41/10"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1",
+      "kappa": "1/10",
+      "width": "5",
+      "projected_delta": "6",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "1/100",
+      "differential_only_contrast": "1/100",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-9/10",
+        "arm_A": "9/10",
+        "arm_B": "1",
+        "offset_A": "0",
+        "offset_B": "1/10"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1",
+      "kappa": "1/10",
+      "width": "10",
+      "projected_delta": "6",
+      "projected_kappa": "1/10",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1",
+        "arm_A": "1",
+        "arm_B": "1",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1",
+      "kappa": "1",
+      "width": "1/10",
+      "projected_delta": "6",
+      "projected_kappa": "1",
+      "mixed_contrast": "1/2",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "4",
+        "arm_A": "0",
+        "arm_B": "1",
+        "offset_A": "4",
+        "offset_B": "5"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1",
+      "kappa": "1",
+      "width": "1",
+      "projected_delta": "6",
+      "projected_kappa": "1",
+      "mixed_contrast": "1/2",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "4",
+        "arm_A": "0",
+        "arm_B": "1",
+        "offset_A": "4",
+        "offset_B": "5"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1",
+      "kappa": "1",
+      "width": "5",
+      "projected_delta": "6",
+      "projected_kappa": "1",
+      "mixed_contrast": "1/10",
+      "differential_only_contrast": "1/10",
+      "shared_only": "0",
+      "witness": {
+        "shared": "0",
+        "arm_A": "0",
+        "arm_B": "1",
+        "offset_A": "0",
+        "offset_B": "1"
+      }
+    },
+    {
+      "sigma": "5",
+      "eta": "1",
+      "kappa": "1",
+      "width": "10",
+      "projected_delta": "6",
+      "projected_kappa": "1",
+      "mixed_contrast": "0",
+      "differential_only_contrast": "0",
+      "shared_only": "0",
+      "witness": {
+        "shared": "-1",
+        "arm_A": "1",
+        "arm_B": "1",
+        "offset_A": "0",
+        "offset_B": "0"
+      }
+    }
+  ],
+  "actual_calibration": null,
+  "actual_effect": null,
+  "next": "Quantify fixed total budget split tradeoff and non-monotonicity with κ held; no physical claim."
+}

@@ -1012,3 +1012,9 @@ jobs:
       - run: python research/integration/verify_LM_STRATEGY_G0_R308_FY82_83_ESTIMATE_SCOPE.py
 
       - run: python research/integration/verify_cross_project_integration_r308.py
+
+      - run: python research/verify_lm_hist_rel_r386.py
+
+      - run: python research/integration/scm/verify_r309_mixed_shared_arm_offsets.py
+
+      - run: python research/integration/verify_LM_STRATEGY_G0_R309_FY83_CONSOLIDATED_VINTAGE.py
