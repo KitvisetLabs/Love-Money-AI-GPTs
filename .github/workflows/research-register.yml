@@ -978,3 +978,5 @@ jobs:
       - run: python research/integration/scm/verify_r304_asymmetric_error_budget.py
 
       - run: python research/integration/verify_LM_STRATEGY_G0_R304_FY78_79_SAME_VINTAGE.py
+
+      - run: python research/integration/verify_cross_project_integration_r304.py
