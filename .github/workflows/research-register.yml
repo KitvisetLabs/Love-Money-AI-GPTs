@@ -890,3 +890,11 @@ jobs:
       - run: python research/integration/verify_LM_STRATEGY_G0_R293_FY75_FY76_VINTAGE_STATUS.py
 
       - run: python research/integration/verify_cross_project_integration_r293.py
+
+      - run: python research/verify_lm_hist_rel_r371.py
+
+      - run: python research/integration/scm/verify_r294_visibility_hinge_signed_contrast_witness.py
+
+      - run: python research/integration/verify_LM_STRATEGY_G0_R294_FY75_FY76_VINTAGE_RECONCILIATION.py
+
+      - run: python research/integration/verify_cross_project_integration_r294.py
