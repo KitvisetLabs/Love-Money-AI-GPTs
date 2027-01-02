@@ -1,0 +1,102 @@
+{
+  "id": "SCM-R329",
+  "research_owner": "Kanutsanan Pongpanna",
+  "scope": "stipulated mathematical mask mixture squared-loss risk and regret; no empirical probability or decisions about people",
+  "rows": [
+    {
+      "type": "directed",
+      "q": "0/1",
+      "zero_risk": "1/9",
+      "positive_risk": "5/9",
+      "optimal_risk": "1/9",
+      "zero_regret": "0/1",
+      "positive_regret": "4/9"
+    },
+    {
+      "type": "symmetric",
+      "q": "0/1",
+      "zero_risk": "1/9",
+      "positive_risk": "5/9",
+      "optimal_risk": "1/9",
+      "zero_regret": "0/1",
+      "positive_regret": "4/9"
+    },
+    {
+      "type": "directed",
+      "q": "1/4",
+      "zero_risk": "7/36",
+      "positive_risk": "5/12",
+      "optimal_risk": "1/6",
+      "zero_regret": "1/36",
+      "positive_regret": "1/4"
+    },
+    {
+      "type": "symmetric",
+      "q": "1/4",
+      "zero_risk": "7/36",
+      "positive_risk": "23/36",
+      "optimal_risk": "7/36",
+      "zero_regret": "0/1",
+      "positive_regret": "4/9"
+    },
+    {
+      "type": "directed",
+      "q": "1/2",
+      "zero_risk": "5/18",
+      "positive_risk": "5/18",
+      "optimal_risk": "1/6",
+      "zero_regret": "1/9",
+      "positive_regret": "1/9"
+    },
+    {
+      "type": "symmetric",
+      "q": "1/2",
+      "zero_risk": "5/18",
+      "positive_risk": "13/18",
+      "optimal_risk": "5/18",
+      "zero_regret": "0/1",
+      "positive_regret": "4/9"
+    },
+    {
+      "type": "directed",
+      "q": "3/4",
+      "zero_risk": "13/36",
+      "positive_risk": "5/36",
+      "optimal_risk": "1/9",
+      "zero_regret": "1/4",
+      "positive_regret": "1/36"
+    },
+    {
+      "type": "symmetric",
+      "q": "3/4",
+      "zero_risk": "13/36",
+      "positive_risk": "29/36",
+      "optimal_risk": "13/36",
+      "zero_regret": "0/1",
+      "positive_regret": "4/9"
+    },
+    {
+      "type": "directed",
+      "q": "1/1",
+      "zero_risk": "4/9",
+      "positive_risk": "0/1",
+      "optimal_risk": "0/1",
+      "zero_regret": "4/9",
+      "positive_regret": "0/1"
+    },
+    {
+      "type": "symmetric",
+      "q": "1/1",
+      "zero_risk": "4/9",
+      "positive_risk": "8/9",
+      "optimal_risk": "4/9",
+      "zero_regret": "0/1",
+      "positive_regret": "4/9"
+    }
+  ],
+  "source": "research/integration/scm/2027-01-02-r326-mask-mixture-probability.json",
+  "actual_effect": null,
+  "actual_sensing": null,
+  "not_empirical_probability": true,
+  "next": "minimax regret across unknown q in finite model"
+}
