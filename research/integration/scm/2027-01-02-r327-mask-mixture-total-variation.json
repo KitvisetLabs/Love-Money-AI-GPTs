@@ -1,0 +1,42 @@
+{
+  "id": "SCM-R327",
+  "research_owner": "Kanutsanan Pongpanna",
+  "scope": "total variation distance between stipulated mask probability mixtures, common four-cell truth zero mathematical only",
+  "rows": [
+    {
+      "q": "0/1",
+      "directed_vs_symmetric": "0/1",
+      "directed_vs_uniform": "0/1",
+      "symmetric_vs_uniform": "0/1"
+    },
+    {
+      "q": "1/4",
+      "directed_vs_symmetric": "1/8",
+      "directed_vs_uniform": "11/48",
+      "symmetric_vs_uniform": "5/24"
+    },
+    {
+      "q": "1/2",
+      "directed_vs_symmetric": "1/4",
+      "directed_vs_uniform": "11/24",
+      "symmetric_vs_uniform": "5/12"
+    },
+    {
+      "q": "3/4",
+      "directed_vs_symmetric": "3/8",
+      "directed_vs_uniform": "11/16",
+      "symmetric_vs_uniform": "5/8"
+    },
+    {
+      "q": "1/1",
+      "directed_vs_symmetric": "1/2",
+      "directed_vs_uniform": "11/12",
+      "symmetric_vs_uniform": "5/6"
+    }
+  ],
+  "source": "research/integration/scm/2027-01-02-r326-mask-mixture-probability.json",
+  "actual_effect": null,
+  "actual_sensing": null,
+  "not_empirical_probability": true,
+  "next": "contrast total variation with probability-sensitive expected loss, toy only"
+}
