@@ -1,0 +1,72 @@
+{
+  "id": "SCM-R328",
+  "research_owner": "Kanutsanan Pongpanna",
+  "scope": "stipulated mask mixtures, absolute and asymmetric directional loss, mathematical only",
+  "rows": [
+    {
+      "type": "directed",
+      "q": "0/1",
+      "mean_abs": "5/18",
+      "asymmetric_loss": "5/12"
+    },
+    {
+      "type": "symmetric",
+      "q": "0/1",
+      "mean_abs": "5/18",
+      "asymmetric_loss": "5/12"
+    },
+    {
+      "type": "directed",
+      "q": "1/4",
+      "mean_abs": "3/8",
+      "asymmetric_loss": "31/48"
+    },
+    {
+      "type": "symmetric",
+      "q": "1/4",
+      "mean_abs": "3/8",
+      "asymmetric_loss": "9/16"
+    },
+    {
+      "type": "directed",
+      "q": "1/2",
+      "mean_abs": "17/36",
+      "asymmetric_loss": "7/8"
+    },
+    {
+      "type": "symmetric",
+      "q": "1/2",
+      "mean_abs": "17/36",
+      "asymmetric_loss": "17/24"
+    },
+    {
+      "type": "directed",
+      "q": "3/4",
+      "mean_abs": "41/72",
+      "asymmetric_loss": "53/48"
+    },
+    {
+      "type": "symmetric",
+      "q": "3/4",
+      "mean_abs": "41/72",
+      "asymmetric_loss": "41/48"
+    },
+    {
+      "type": "directed",
+      "q": "1/1",
+      "mean_abs": "2/3",
+      "asymmetric_loss": "4/3"
+    },
+    {
+      "type": "symmetric",
+      "q": "1/1",
+      "mean_abs": "2/3",
+      "asymmetric_loss": "1/1"
+    }
+  ],
+  "source": "research/integration/scm/2027-01-02-r326-mask-mixture-probability.json",
+  "actual_effect": null,
+  "actual_sensing": null,
+  "not_empirical_probability": true,
+  "next": "decision regret comparison under explicit mixture model"
+}
