@@ -858,3 +858,11 @@ jobs:
       - run: python research/verify_lm_hist_rel_r366.py
 
       - run: python research/integration/scm/verify_r289_visibility_hinge_product_deficit_odds_ratio.py
+
+      - run: python research/verify_lm_hist_rel_r367.py
+
+      - run: python research/integration/scm/verify_r290_visibility_hinge_bounded_reciprocal_contrast.py
+
+      - run: python research/integration/verify_LM_STRATEGY_G0_R290_HISTORICAL_PRODUCTIVITY_AND_SERVICE_BOUNDARY.py
+
+      - run: python research/integration/verify_cross_project_integration_r290.py
