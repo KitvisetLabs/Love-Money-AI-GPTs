@@ -1,8 +1,8 @@
 {
   "owner": "Kanutsanan Pongpanna",
-  "round": "R315",
+  "round": "R316",
   "date": "2027-01-02",
-  "scope": "A11/B5 independent plus G0 fiscal budget classification/G2 impurity and dating, owner civilization vision preserved; actual endpoints held",
+  "scope": "A11/B5 independent plus G0 fiscal scope/G2 dating fields, owner civilization vision preserved; actual endpoints held",
   "canonical_direction_snapshot": {
     "path": "research/integration/owner_cross_disciplinary_handoff_2026-12-30.json",
     "blob": "751d69d84d596706c76b22c8bb8a29b6da1c374b",
@@ -99,9 +99,9 @@
     }
   ],
   "latest_integration": {
-    "commit": "9e69487054d87bf6b217ac4e46af2e5705deb09a",
-    "path": "research/integration/cross_project_integration_r315.json",
-    "blob": "871cb95e3b8f23e06daa7cbd116cd110c7b704d8",
+    "commit": "19d7c5f60b91b2ed79edd5261e891922e8b45b95",
+    "path": "research/integration/cross_project_integration_r316.json",
+    "blob": "65422a94808481def62fa3c88c59c140a292a795",
     "source_pins": 58,
     "prior_historical_reread": 58,
     "repos": 11
@@ -148,101 +148,253 @@
   "next": [
     {
       "project": "CORE:UQPU-GPU-Replacement-Research",
-      "research": "W166 independent CPU controls; native replacement held."
+      "research": "W167 independent CPU controls; native replacement held."
     },
     {
       "project": "CORE:Kitviset-AI-App",
-      "research": "164 dual, publisher surveillance."
+      "research": "165 dual, publisher surveillance."
     },
     {
       "project": "CORE:Pangola-Grass",
-      "research": "Actual paid dry lot/grower retention."
+      "research": "Actual paid grower lots and retained net income."
     },
     {
       "project": "CORE:Quantum-Gravity-Research",
-      "research": "228–229, j39 correction; B scope namespace."
+      "research": "230–231, j40 limit; B scope issuer."
     },
     {
       "project": "CORE:Contactless-Propulsion-Research",
-      "research": "Nearest-cell margin, civilian statistical arithmetic only."
+      "research": "Absolute margins by rounding scale, civilian arithmetic only."
     },
     {
       "project": "CORE:Agro-Atmospheric-Water-Research",
-      "research": "Four new machine-first primary packets; no actual qualified water."
+      "research": "Four independent machine studies; no actual qualified local water."
     },
     {
       "project": "CORE:Love-Money-AI-GPTs",
-      "research": "1993 stock and separate BOP."
+      "research": "1994 stock separately compared with BOP estimate."
     },
     {
       "project": "CORE:AI-Social-Universe",
-      "research": "Digest/length and independent revision; no actual permissions."
+      "research": "Independent source receipt relation; no actual permissions."
     },
     {
       "project": "CORE:Ketskaew-Chulamani-Research",
-      "research": "Selected locality-year matrices/source-role deduplication; no actual assets, rights/service/peace."
+      "research": "Full-page archive completeness and source-role identity, not actual assets/title/service/peace."
     },
     {
       "project": "CORE:Lokathibodi-Scriptural-Research",
-      "research": "Next225 plus independent textual ethics."
+      "research": "Next250 and independent ethics."
     },
     {
       "project": "CORE:LiMeiHua-Money-Infrastructure-Research",
-      "research": "480/166/160/112/88; no actual funds/authority/peace."
+      "research": "481/167/161/113/89 no actual funds/authority/peace."
     },
     {
       "project": "SPECIAL:SCM",
-      "research": "Vary weighted pairwise margins and common support; retain formal overlap bounds only."
+      "research": "Threshold monotonicity/robustness; separate relaxed margin tolerance intervals; no physical measurement."
     },
     {
       "project": "SPECIAL:AWG-AGRI",
-      "research": "Two independent crop-water primary sources; no local demand/delivery."
+      "research": "Two independent crop-water studies; local demand/delivery null."
     },
     {
       "project": "SPECIAL:AIR-N-FERTILIZER",
-      "research": "Safe source scope; no crop yield."
+      "research": "Safe sample provenance, not crop yield."
     },
     {
       "project": "SPECIAL:BIOMASS-FUEL",
-      "research": "Matched nonoperational product class/LCA."
+      "research": "Matched LCA and nonoperational boundaries."
     },
     {
       "project": "SPECIAL:PANGOLA-FOOD-FLOUR",
-      "research": "Primary identity/native starch and food clearance."
+      "research": "Primary identity, publication and food clearance separately."
     },
     {
       "project": "ADD:PG-CARBON",
-      "research": "Exact impurity/dating/grade and local buyer evidence; no contact or purchase."
+      "research": "Exact local lots impurity/dating/buyer evidence; no contact/purchase."
     },
     {
       "project": "ADD:LM-STRATEGY",
-      "research": "FY1989/90 separate IMF vintage and fiscal interval; do not conflate with FY89 budget."
+      "research": "Cross-vintage IMF1995/1996 same FY1990/91 and later differences, no actual local funds."
     }
   ],
   "independent_readback": {
     "source_readbacks": 58,
     "exact": 58,
     "previous58": true,
-    "scm_overlap": {
+    "scm_threshold": {
       "pairs": 648,
-      "matched": 648,
-      "positive": 372,
-      "zero_union": 276,
+      "matched_pairs": 648,
+      "positive_cells": 9300,
+      "matched_cells": 9300,
       "held_zero_baseline": 270,
-      "exact_checks": 2784,
+      "independent_margin_checks": 3720,
       "counts": {
-        "exact_one": 136,
-        "exact_interior": 141,
+        "1": {
+          "0": {
+            "pass": 193,
+            "floor_below": 179
+          },
+          "1": {
+            "pass": 136,
+            "fail": 57,
+            "floor_below": 179
+          },
+          "1/4": {
+            "pass": 193,
+            "floor_below": 179
+          },
+          "1/2": {
+            "pass": 193,
+            "floor_below": 179
+          },
+          "3/4": {
+            "pass": 173,
+            "floor_below": 179,
+            "fail": 20
+          }
+        },
+        "1/64": {
+          "0": {
+            "pass": 368,
+            "floor_below": 4
+          },
+          "1": {
+            "pass": 136,
+            "fail": 232,
+            "floor_below": 4
+          },
+          "1/4": {
+            "pass": 304,
+            "fail": 64,
+            "floor_below": 4
+          },
+          "1/2": {
+            "pass": 299,
+            "fail": 69,
+            "floor_below": 4
+          },
+          "3/4": {
+            "pass": 270,
+            "fail": 98,
+            "floor_below": 4
+          }
+        },
+        "1/16": {
+          "0": {
+            "pass": 367,
+            "floor_below": 5
+          },
+          "1": {
+            "pass": 136,
+            "fail": 231,
+            "floor_below": 5
+          },
+          "1/4": {
+            "pass": 304,
+            "fail": 63,
+            "floor_below": 5
+          },
+          "1/2": {
+            "pass": 299,
+            "fail": 68,
+            "floor_below": 5
+          },
+          "3/4": {
+            "pass": 270,
+            "fail": 97,
+            "floor_below": 5
+          }
+        },
+        "1/4": {
+          "0": {
+            "pass": 327,
+            "floor_below": 45
+          },
+          "1": {
+            "pass": 136,
+            "fail": 191,
+            "floor_below": 45
+          },
+          "1/4": {
+            "pass": 304,
+            "fail": 23,
+            "floor_below": 45
+          },
+          "1/2": {
+            "pass": 299,
+            "fail": 28,
+            "floor_below": 45
+          },
+          "3/4": {
+            "pass": 270,
+            "fail": 57,
+            "floor_below": 45
+          }
+        },
+        "1/2": {
+          "0": {
+            "pass": 268,
+            "floor_below": 104
+          },
+          "1": {
+            "pass": 136,
+            "fail": 132,
+            "floor_below": 104
+          },
+          "1/4": {
+            "pass": 268,
+            "floor_below": 104
+          },
+          "1/2": {
+            "pass": 268,
+            "floor_below": 104
+          },
+          "3/4": {
+            "pass": 245,
+            "floor_below": 104,
+            "fail": 23
+          }
+        }
+      },
+      "status_counts": {
+        "pass": 6162,
+        "fail": 1453,
         "zero_union_isolated": 52,
-        "certified_bracket": 31,
-        "zero_union_empty": 224,
-        "exact_zero": 64
+        "floor_below": 1685,
+        "zero_union_empty": 224
+      },
+      "floor_counts": {
+        "1": {
+          "floor_met": 193,
+          "floor_below": 179
+        },
+        "1/64": {
+          "floor_met": 368,
+          "floor_below": 4
+        },
+        "1/16": {
+          "floor_met": 367,
+          "floor_below": 5
+        },
+        "1/4": {
+          "floor_met": 327,
+          "floor_below": 45
+        },
+        "1/2": {
+          "floor_met": 268,
+          "floor_below": 104
+        }
       }
     },
-    "ordinary_weighted_parity": {
-      "pairs": 818,
-      "checks": 209408,
-      "profiles": 12,
+    "ordinary_nonuniform_kernel": {
+      "seeds": 6560,
+      "groups": 6304,
+      "capped_ordered_pairs": 7074,
+      "shared_zero_pairs": 6304,
+      "unbounded_alternatives": 9314,
+      "collapsed": 4224,
       "actual_effect": null
     }
   },
@@ -319,35 +471,35 @@
   },
   "scm": {
     "actual_host": {
-      "focused": 8224,
+      "focused": 8288,
       "accepted": 64,
-      "held": 8160,
+      "held": 8224,
       "source_margins": 96,
       "actual_sensing": false,
       "actual_communication": false,
       "entity_identified": false
     },
-    "scope": "648 overlap/dissimilarity cases independently compatible;276 zero union held; separate818 weighted table pairs and209408 stable map checks",
-    "source_run": 53289382692,
-    "source_job": 165030097252,
+    "scope": "648 pairs and9300 positive floor-threshold cells independently matched;276 zero denominator held; separate6560 nonuniform count seeds and7074 pairs",
+    "source_run": 53290357589,
+    "source_job": 165033146405,
     "raw": {
       "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
-      "sha": "34f2b3aa6211a3619f6fd6013eff5e733b347fba",
-      "path": "benchmarks/results/scm-gate002-r315-next-anchor-lineage-controls.json",
-      "blob": "f6d7204db6a2eab0e722e75eab7915dfdfedf4d6",
+      "sha": "bc6b42c1c5c7f8af3c87510a4a758aaff92251b7",
+      "path": "benchmarks/results/scm-gate002-r316-next-lineage-scope-controls.json",
+      "blob": "74b2b84fcd9b5e96acd2203bcfa1f6d3391b270f",
       "historical": null,
       "exact": true,
       "owner_trailer_verified": true,
       "ci": [
         {
-          "id": 53289505260,
-          "name": "Open-source records check",
+          "id": 53290471894,
+          "name": "Autonomous Cold-Start Handoff Audit",
           "status": "completed",
           "conclusion": "success"
         },
         {
-          "id": 53289505253,
-          "name": "Autonomous Cold-Start Handoff Audit",
+          "id": 53290471983,
+          "name": "Open-source records check",
           "status": "completed",
           "conclusion": "success"
         }
@@ -356,21 +508,21 @@
     },
     "theory": {
       "repo": "KitvisetLabs/Love-Money-AI-GPTs",
-      "sha": "72dae136bf6d78b279942b1a6bce93115ffd968d",
-      "path": "research/integration/scm/2027-01-02-r315-weighted-parity.json",
-      "blob": "0caaf04497a02269061cc7f6daf413ba8ae29e7d",
+      "sha": "7a6c15eb333bd96ee88a003154cf434654514b91",
+      "path": "research/integration/scm/2027-01-02-r316-nonuniform-margin-kernel.json",
+      "blob": "53e3f65d9360ec4fd283dfb6b75a5e5a3460338f",
       "exact": true,
       "historical": null,
       "owner_trailer_verified": true,
       "ci": [
         {
-          "id": 53289334688,
+          "id": 53290305493,
           "name": "Love Money research register",
           "status": "in_progress",
           "conclusion": null
         },
         {
-          "id": 53289334687,
+          "id": 53290305487,
           "name": "Open-source records check",
           "status": "completed",
           "conclusion": "success"
@@ -401,13 +553,13 @@
   "model_host_validation": {
     "pin": {
       "repo": "KitvisetLabs/Kitviset-AI-App",
-      "sha": "3a1c253858e81a07f98a1dc3ad03002822e773aa",
-      "path": "docs/model-registry/structural-validation-result-364-r315.json",
+      "sha": "bc800c11ac17539512da1e5b43fdfb0dd94faea6",
+      "path": "docs/model-registry/structural-validation-result-364-r316.json",
       "blob": "f1d29c6b1b2bf656f2c7fcd39d74f0e6b90ffaf0"
     },
-    "source": "b22cc239b0de1fa06e79a738e9638afb9172557e",
-    "run": 53289375063,
-    "job": 165030072030,
+    "source": "206931d270e2fe0bbd98f344ea23ef7636e69d74",
+    "run": 53290335211,
+    "job": 165033078725,
     "full": 364,
     "code": 16,
     "unknown_license": 2
@@ -485,7 +637,7 @@
     "unconsumed_cursors": 0,
     "partial_queries": 0
   },
-  "prior_round": "R314",
+  "prior_round": "R315",
   "aw_marginal_service_supplement": {
     "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
     "commit": "56b8fbf3dbf29d0b9b12b00b52559e9339e8548d",
@@ -97079,5 +97231,817 @@
     },
     "source_run": 53289579096,
     "source_job": 165030733030
+  },
+  "r316_scoped_sources": [
+    {
+      "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+      "c": "010841f9cce47c7694e769b61c8597b79ad4d200",
+      "runs": [
+        {
+          "id": 53290357589,
+          "conclusion": "success",
+          "jobs": [
+            165033146148,
+            165033146405,
+            165033145872
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "c": "206931d270e2fe0bbd98f344ea23ef7636e69d74",
+      "runs": [
+        {
+          "id": 53290335279,
+          "conclusion": "success",
+          "job": 165033078754
+        },
+        {
+          "id": 53290335211,
+          "conclusion": "success",
+          "job": 165033078725
+        }
+      ]
+    }
+  ],
+  "r316_aw_actual": {
+    "packets": 1875,
+    "json_records": 1877,
+    "blob_paths": 5634,
+    "source_run": 53290445751,
+    "source_job": 165033425126,
+    "source_ci_tests": 5612,
+    "final_run": 53290529431,
+    "final_job": 165033697004,
+    "actual_ci_tests": 5612,
+    "final_ci_passed": true,
+    "scope": "source and archive5612 actual hosted pass,0 fail; no local qualification"
+  },
+  "r316_aw_late_verified": {
+    "archive": "df380e6c537c096adceebaa825e7724351836e42",
+    "job": 165033697004,
+    "run": 53290529431,
+    "counts": {
+      "tests": 5612,
+      "pass": 5612,
+      "fail": 0
+    },
+    "source_run": 53290445751,
+    "source_job": 165033425126
+  },
+  "r316_review_hold": [
+    {
+      "id": "CORE:AI-Social-Universe",
+      "name": "AI-Social-Universe",
+      "pr": 3,
+      "sha": "c0197e9e7e82b0019fe2a514a3392e4eb4f21278",
+      "unmerged": true,
+      "state": "open",
+      "mergeable": false,
+      "base": "e7a0dded990f8db14081a803fa4e662a053afdf4",
+      "verification": "PR exact open unmerged conflict-held no CI"
+    },
+    {
+      "id": "CORE:Ketskaew-Chulamani-Research",
+      "name": "Ketskaew-Chulamani-Research",
+      "pr": 2,
+      "sha": "644bc4a83d476bf52827c5bc9852b51a8e61977d",
+      "unmerged": true,
+      "state": "open",
+      "mergeable": false,
+      "base": "37e538e49c98311352248033b781d75cb5cc104b",
+      "verification": "PR exact open unmerged conflict-held no CI"
+    },
+    {
+      "id": "CORE:Quantum-Gravity-Research",
+      "name": "Quantum-Gravity-Research",
+      "pr": 4,
+      "sha": "d705ff61bbf3378ea8d1a29c782c2eacb79a29c5",
+      "unmerged": true,
+      "state": "open",
+      "mergeable": false,
+      "base": "8b48bc91642d8029715ce7a93edfce38394ec336",
+      "verification": "PR exact open unmerged conflict-held no CI"
+    },
+    {
+      "id": "CORE:Contactless-Propulsion-Research",
+      "name": "Contactless-Propulsion-Research",
+      "pr": 5,
+      "sha": "d5e3162f43eacb8ccb7388cf654c6315cb2354f1",
+      "unmerged": true,
+      "state": "open",
+      "mergeable": false,
+      "base": "56aa2ec1d196daafad2f62fb302c8e1a161b2f1a",
+      "verification": "PR exact open unmerged conflict-held no CI"
+    }
+  ],
+  "r316_exact_pins": {
+    "source_readbacks": 58,
+    "exact": 58,
+    "previous58": true,
+    "scm_threshold": {
+      "pairs": 648,
+      "matched_pairs": 648,
+      "positive_cells": 9300,
+      "matched_cells": 9300,
+      "held_zero_baseline": 270,
+      "independent_margin_checks": 3720,
+      "counts": {
+        "1": {
+          "0": {
+            "pass": 193,
+            "floor_below": 179
+          },
+          "1": {
+            "pass": 136,
+            "fail": 57,
+            "floor_below": 179
+          },
+          "1/4": {
+            "pass": 193,
+            "floor_below": 179
+          },
+          "1/2": {
+            "pass": 193,
+            "floor_below": 179
+          },
+          "3/4": {
+            "pass": 173,
+            "floor_below": 179,
+            "fail": 20
+          }
+        },
+        "1/64": {
+          "0": {
+            "pass": 368,
+            "floor_below": 4
+          },
+          "1": {
+            "pass": 136,
+            "fail": 232,
+            "floor_below": 4
+          },
+          "1/4": {
+            "pass": 304,
+            "fail": 64,
+            "floor_below": 4
+          },
+          "1/2": {
+            "pass": 299,
+            "fail": 69,
+            "floor_below": 4
+          },
+          "3/4": {
+            "pass": 270,
+            "fail": 98,
+            "floor_below": 4
+          }
+        },
+        "1/16": {
+          "0": {
+            "pass": 367,
+            "floor_below": 5
+          },
+          "1": {
+            "pass": 136,
+            "fail": 231,
+            "floor_below": 5
+          },
+          "1/4": {
+            "pass": 304,
+            "fail": 63,
+            "floor_below": 5
+          },
+          "1/2": {
+            "pass": 299,
+            "fail": 68,
+            "floor_below": 5
+          },
+          "3/4": {
+            "pass": 270,
+            "fail": 97,
+            "floor_below": 5
+          }
+        },
+        "1/4": {
+          "0": {
+            "pass": 327,
+            "floor_below": 45
+          },
+          "1": {
+            "pass": 136,
+            "fail": 191,
+            "floor_below": 45
+          },
+          "1/4": {
+            "pass": 304,
+            "fail": 23,
+            "floor_below": 45
+          },
+          "1/2": {
+            "pass": 299,
+            "fail": 28,
+            "floor_below": 45
+          },
+          "3/4": {
+            "pass": 270,
+            "fail": 57,
+            "floor_below": 45
+          }
+        },
+        "1/2": {
+          "0": {
+            "pass": 268,
+            "floor_below": 104
+          },
+          "1": {
+            "pass": 136,
+            "fail": 132,
+            "floor_below": 104
+          },
+          "1/4": {
+            "pass": 268,
+            "floor_below": 104
+          },
+          "1/2": {
+            "pass": 268,
+            "floor_below": 104
+          },
+          "3/4": {
+            "pass": 245,
+            "floor_below": 104,
+            "fail": 23
+          }
+        }
+      },
+      "status_counts": {
+        "pass": 6162,
+        "fail": 1453,
+        "zero_union_isolated": 52,
+        "floor_below": 1685,
+        "zero_union_empty": 224
+      },
+      "floor_counts": {
+        "1": {
+          "floor_met": 193,
+          "floor_below": 179
+        },
+        "1/64": {
+          "floor_met": 368,
+          "floor_below": 4
+        },
+        "1/16": {
+          "floor_met": 367,
+          "floor_below": 5
+        },
+        "1/4": {
+          "floor_met": 327,
+          "floor_below": 45
+        },
+        "1/2": {
+          "floor_met": 268,
+          "floor_below": 104
+        }
+      }
+    },
+    "ordinary_nonuniform_kernel": {
+      "seeds": 6560,
+      "groups": 6304,
+      "capped_ordered_pairs": 7074,
+      "shared_zero_pairs": 6304,
+      "unbounded_alternatives": 9314,
+      "collapsed": 4224,
+      "actual_effect": null
+    }
+  },
+  "r316_registry": {
+    "observed": {
+      "models": 364,
+      "full": 364,
+      "abbreviated": 0,
+      "code": 16,
+      "code_license_unknown": 2
+    },
+    "watch": {
+      "repo": "KitvisetLabs/Kitviset-AI-App",
+      "sha": "bc800c11ac17539512da1e5b43fdfb0dd94faea6",
+      "path": "docs/model-registry/r316-publisher-watch.json",
+      "blob": "c9414e06a09006964cef6f3df25baab0d9248a21"
+    },
+    "actual_native_devices": 0,
+    "authorization": false,
+    "actual_structural": {
+      "pin": {
+        "repo": "KitvisetLabs/Kitviset-AI-App",
+        "sha": "bc800c11ac17539512da1e5b43fdfb0dd94faea6",
+        "path": "docs/model-registry/structural-validation-result-364-r316.json",
+        "blob": "f1d29c6b1b2bf656f2c7fcd39d74f0e6b90ffaf0"
+      },
+      "source": "206931d270e2fe0bbd98f344ea23ef7636e69d74",
+      "run": 53290335211,
+      "job": 165033078725,
+      "full": 364,
+      "code": 16,
+      "unknown_license": 2
+    },
+    "publisher_scope": "5 publisher catalog checks, 4 exact and Alibaba held; no weights/inference"
+  },
+  "r316_historical_finance": "1993 stock+4258, authority BOP−4258, valuation344, overall3914; SDR−1 and gold+1 displayed component residuals cancel, no matched flow.",
+  "r316_strategy": {
+    "id": "ADD:LM-STRATEGY",
+    "status": "substantive_delta_published",
+    "source_pins": [
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "sha": "7a6c15eb333bd96ee88a003154cf434654514b91",
+        "path": "research/integration/LM_STRATEGY_G0_R316_FY1990_1991_IMF_SCOPE.json",
+        "blob": "6eba4b17826daf8063b46356d3b73f05d985acad"
+      },
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "sha": "7a6c15eb333bd96ee88a003154cf434654514b91",
+        "path": "research/integration/LM_STRATEGY_G0_R316_FY1990_1991_IMF_SCOPE.md",
+        "blob": "d64f02df9b9e163d008a58b2cda10335a4ef464b"
+      },
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "sha": "05304648c6e2c58d1a049118638de1011f592649",
+        "path": "research/integration/LM_STRATEGY_G3_R300_FARMER_RETENTION.json",
+        "blob": "a85ab7b1a1dc24ee20573b6f40f4d343283b0512"
+      },
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "sha": "05304648c6e2c58d1a049118638de1011f592649",
+        "path": "research/integration/LM_STRATEGY_G3_R300_FARMER_RETENTION.md",
+        "blob": "312e8708b3f1fcb39820cf8a90c433f25b65c9d2"
+      }
+    ],
+    "delta": "IMF1995 FY89/90→90/91 historical total +6000m, own+4800, spending+8000, balance−2000; not same interval as FY89 budget.",
+    "next": "Cross-vintage IMF1995/1996 same FY1990/91 and later differences, no actual local funds.",
+    "strategy_dependency": "G0/G3/G4 fiscal and actual receipts",
+    "accepted_endpoint": null,
+    "task_id": "R316:ADD:LM-STRATEGY"
+  },
+  "r316_carbon": {
+    "source": "https://www.sigmaaldrich.com/deepweb/assets/sigmaaldrich/marketing/global/documents/356/113/product-dating-information-06-25-ms.pdf",
+    "document_version": "2025-06",
+    "date_fields": [
+      "manufacture",
+      "release",
+      "expiration",
+      "retest"
+    ],
+    "distinct_event_fields": 4,
+    "standard_warranty_from_shipment_year": 1,
+    "none_assigned_expiry_policy": "release and/or manufacture only; no inferred shelf life",
+    "actual_lot": null,
+    "actual_local_grade": null,
+    "actual_buyer": null,
+    "contact": false,
+    "g2_card": {
+      "repo": "KitvisetLabs/Pangola-Grass",
+      "sha": "31a276401466980b12b77ebc2b4f0b53c7cf3ff3",
+      "path": "datasets/pg-carbon-r307-buyer-spec-blank-card.json",
+      "blob": "c28a239dc9b0d4bceeeca71c00a20410aebba22e"
+    },
+    "g3_retention": {
+      "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+      "sha": "05304648c6e2c58d1a049118638de1011f592649",
+      "path": "research/integration/LM_STRATEGY_G3_R300_FARMER_RETENTION.json",
+      "blob": "a85ab7b1a1dc24ee20573b6f40f4d343283b0512"
+    }
+  },
+  "r316_scm_next_math": "R317 exact threshold/floor breakpoints and coverage Pareto; separate relaxed pairwise margin tolerances and total-variation bounds; no physical effects",
+  "r316_prior_ci": {
+    "latest": [
+      {
+        "sha": "3455864a6a753f2264f77bb66cc8bd1337346615",
+        "ci": [
+          {
+            "id": 53289942099,
+            "name": "Open-source records check",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53289942030,
+            "name": "Love Money research register",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "sha": "9e69487054d87bf6b217ac4e46af2e5705deb09a",
+        "ci": [
+          {
+            "id": 53289842258,
+            "name": "Open-source records check",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53289842217,
+            "name": "Love Money research register",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "sha": "79ff3699d807854889e445d8403360464d73f776",
+        "ci": [
+          {
+            "id": 53289892980,
+            "name": "Open-source records check",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53289892942,
+            "name": "Love Money research register",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      }
+    ],
+    "prior_root_source": "72dae136bf6d78b279942b1a6bce93115ffd968d",
+    "prior_root_success": true,
+    "prior_aw": {
+      "archive": "412d32eed575daf93503123afb77d5f82676041d",
+      "job": 165030968746,
+      "run": 53289654948,
+      "counts": {
+        "tests": 5594,
+        "pass": 5594,
+        "fail": 0
+      },
+      "source_run": 53289579096,
+      "source_job": 165030733030
+    }
+  },
+  "r316_current_ci": {
+    "root_source": "7a6c15eb333bd96ee88a003154cf434654514b91",
+    "source_ci": "in progress at handoff",
+    "integration": "19d7c5f60b91b2ed79edd5261e891922e8b45b95",
+    "integrated_ci": "pending",
+    "other": [
+      {
+        "repo": "KitvisetLabs/Quantum-Gravity-Research",
+        "sha": "d705ff61bbf3378ea8d1a29c782c2eacb79a29c5",
+        "owner": true,
+        "ci": []
+      },
+      {
+        "repo": "KitvisetLabs/Contactless-Propulsion-Research",
+        "sha": "d5e3162f43eacb8ccb7388cf654c6315cb2354f1",
+        "owner": true,
+        "ci": []
+      },
+      {
+        "repo": "KitvisetLabs/AI-Social-Universe",
+        "sha": "c0197e9e7e82b0019fe2a514a3392e4eb4f21278",
+        "owner": true,
+        "ci": []
+      },
+      {
+        "repo": "KitvisetLabs/Ketskaew-Chulamani-Research",
+        "sha": "644bc4a83d476bf52827c5bc9852b51a8e61977d",
+        "owner": true,
+        "ci": []
+      },
+      {
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "sha": "7ecaf1a75bdf1daaec7ddcfe523a37b77ed32049",
+        "owner": true,
+        "ci": [
+          {
+            "id": 53290431103,
+            "name": "Open-source records check",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "sha": "7a6c15eb333bd96ee88a003154cf434654514b91",
+        "owner": true,
+        "ci": [
+          {
+            "id": 53290305493,
+            "name": "Love Money research register",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53290305487,
+            "name": "Open-source records check",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "repo": "KitvisetLabs/Pangola-Grass",
+        "sha": "0b5280ac1d60f08a9860f2fff80fbe2bf3f91f3b",
+        "owner": true,
+        "ci": [
+          {
+            "id": 53273869292,
+            "name": "Open-source records check",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "sha": "05304648c6e2c58d1a049118638de1011f592649",
+        "owner": true,
+        "ci": [
+          {
+            "id": 53273800746,
+            "name": "Open-source records check",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53273800693,
+            "name": "Love Money research register",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "repo": "KitvisetLabs/Lokathibodi-Scriptural-Research",
+        "sha": "0040b1b7311256c58a55b26643391033d4a2bd5e",
+        "owner": true,
+        "ci": [
+          {
+            "id": 53290370560,
+            "name": "Research textual verification",
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ]
+      },
+      {
+        "repo": "KitvisetLabs/LiMeiHua-Money-Infrastructure-Research",
+        "sha": "f532a8fb71f783f383c4d30802ec9db68625ac6b",
+        "owner": true,
+        "ci": [
+          {
+            "id": 53290342678,
+            "name": "CI",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+        "sha": "a9c617090f0f4f1b93800784c4b252415b49b8ca",
+        "owner": true,
+        "ci": [
+          {
+            "id": 53290445751,
+            "name": "AW-M02 comparison model",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53290445766,
+            "name": "Open-source records check",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "repo": "KitvisetLabs/Agro-Atmospheric-Water-Research",
+        "sha": "df380e6c537c096adceebaa825e7724351836e42",
+        "owner": true,
+        "ci": [
+          {
+            "id": 53290529431,
+            "name": "AW-M02 comparison model",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 53290529669,
+            "name": "Open-source records check",
+            "status": "queued",
+            "conclusion": null
+          }
+        ]
+      },
+      {
+        "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+        "sha": "bc6b42c1c5c7f8af3c87510a4a758aaff92251b7",
+        "owner": true,
+        "ci": [
+          {
+            "id": 53290471894,
+            "name": "Autonomous Cold-Start Handoff Audit",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53290471983,
+            "name": "Open-source records check",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "repo": "KitvisetLabs/Kitviset-AI-App",
+        "sha": "bc800c11ac17539512da1e5b43fdfb0dd94faea6",
+        "owner": true,
+        "ci": [
+          {
+            "id": 53290465339,
+            "name": "Open-source records check",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53290465255,
+            "name": "Mobile host prototype contracts",
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ]
+      },
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "sha": "fc8ffa34342879c87d2c394c9f5028f03919e7d6",
+        "owner": true,
+        "ci": [
+          {
+            "id": 53073233206,
+            "name": "Open-source records check",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53073233147,
+            "name": "Love Money research register",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "sha": "05f1e7542386bc2f7ced0011eb837b0d730a1d28",
+        "owner": true,
+        "ci": [
+          {
+            "id": 53102928413,
+            "name": "Open-source records check",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53102928408,
+            "name": "Love Money research register",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "repo": "KitvisetLabs/UQPU-GPU-Replacement-Research",
+        "sha": "19369d71fbd624ea3b01978020511d1815347bdf",
+        "owner": true,
+        "ci": [
+          {
+            "id": 53104354887,
+            "name": "UQPU Prototype and Project Invariants",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53104354922,
+            "name": "Open-source records check",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53104354906,
+            "name": "R206 scoped host evidence",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53104354909,
+            "name": "QGR EXP05 pinned SDK block control",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53104354901,
+            "name": "Autonomous Cold-Start Handoff Audit",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53104354964,
+            "name": "QGR EXP05 shared host CPU scalar diagnostic",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "repo": "KitvisetLabs/Kitviset-AI-App",
+        "sha": "073250413f8026128fa31f4fcfa07dfb6a44b80e",
+        "owner": true,
+        "ci": [
+          {
+            "id": 53104343292,
+            "name": "R206 scoped Kit host evidence",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53104343260,
+            "name": "Open-source records check",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53104343232,
+            "name": "Mobile host prototype contracts",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "sha": "344ab59fa5d9d2530c0d1e13cbf4aabc2f9dccbc",
+        "owner": true,
+        "ci": [
+          {
+            "id": 52934772953,
+            "name": "Open-source records check",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 52934772660,
+            "name": "Love Money research register",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "repo": "KitvisetLabs/Love-Money-AI-GPTs",
+        "sha": "f43c3d9c56e88b92899828c60b4b162912a9d486",
+        "owner": true,
+        "ci": [
+          {
+            "id": 53039068778,
+            "name": "Love Money research register",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 53039068796,
+            "name": "Open-source records check",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      }
+    ]
+  },
+  "r316_food_provenance": {
+    "issues": [
+      "2024-05-31",
+      "2024-06-30"
+    ],
+    "queries": [
+      "4356",
+      "Wandia"
+    ],
+    "indexed_no_hit": true,
+    "exhaustive_absence": false,
+    "draft_unsent": true
+  },
+  "r315_uq_prior_broad": {
+    "conclusion": "cancelled",
+    "scope": "broad; scoped host success"
+  },
+  "r315_kit_prior_broad": {
+    "conclusion": "success"
   }
 }
