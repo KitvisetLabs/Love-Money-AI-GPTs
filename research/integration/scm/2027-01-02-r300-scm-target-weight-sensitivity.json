@@ -1,0 +1,71 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "SCM-R300-TARGET-WEIGHT-SENSITIVITY",
+  "scope": "Synthetic target weight partial identification; no actual observation or causal inference",
+  "prior": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/a02a2fbbb768b2c6f0b3365ca15daa7e63ee2cc5/research/integration/scm/2027-01-02-r299-scm-pooled-support-bounds.json",
+  "cells": [
+    "30X",
+    "50Y",
+    "30Y",
+    "50X"
+  ],
+  "A_counts": [
+    2,
+    2,
+    0,
+    0
+  ],
+  "B_counts": [
+    1,
+    0,
+    1,
+    2
+  ],
+  "known_overlap_contrast": 0,
+  "missing_difference_interval": [
+    0,
+    1
+  ],
+  "target_mixture": "lambda*empirical A + (1-lambda)*empirical B",
+  "rows": [
+    {
+      "lambda": "0",
+      "weight_supported": "1/4",
+      "lower": "0",
+      "upper": "3/4"
+    },
+    {
+      "lambda": "1/4",
+      "weight_supported": "5/16",
+      "lower": "0",
+      "upper": "11/16"
+    },
+    {
+      "lambda": "1/2",
+      "weight_supported": "3/8",
+      "lower": "0",
+      "upper": "5/8"
+    },
+    {
+      "lambda": "3/4",
+      "weight_supported": "7/16",
+      "lower": "0",
+      "upper": "9/16"
+    },
+    {
+      "lambda": "1",
+      "weight_supported": "1/2",
+      "lower": "0",
+      "upper": "1/2"
+    }
+  ],
+  "formula": "upper=(3-lambda)/4",
+  "missing_common_cap_sensitivity": [
+    "0",
+    "1/4",
+    "1/2",
+    "1"
+  ],
+  "actual_causal_claim": null,
+  "next": "Signed missing contrast interval alternative and partial support sensitivity, no extrapolation."
+}

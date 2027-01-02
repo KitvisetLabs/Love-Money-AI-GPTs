@@ -1,0 +1,67 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "LM-HIST-REL-R377",
+  "scope": "Thailand 1978 reserve stock and change in gold valuation, separate flow series",
+  "source": {
+    "author": "World Bank 1983 report 4366-TH; BOT and NESDB underlying sources",
+    "date": "1983-08-31",
+    "stock": "https://documents1.worldbank.org/curated/en/415351468334300207/pdf/multi-page.pdf#page=84",
+    "nesdb": "https://documents1.worldbank.org/curated/en/415351468334300207/pdf/multi-page.pdf#page=48",
+    "bot": "https://documents1.worldbank.org/curated/en/415351468334300207/pdf/multi-page.pdf#page=65",
+    "rights": "public factual arithmetic and citation only",
+    "accessed": "2027-01-02"
+  },
+  "unit": "USD millions, tenths",
+  "fields": [
+    "gold",
+    "SDR",
+    "IMF",
+    "FX",
+    "authority",
+    "bank_assets",
+    "bank_liabs",
+    "bank_net",
+    "total"
+  ],
+  "dec1977": [
+    1019,
+    371,
+    407,
+    17352,
+    19149,
+    4355,
+    11310,
+    -6955,
+    12194
+  ],
+  "dec1978": [
+    5483,
+    346,
+    null,
+    19744,
+    25573,
+    5135,
+    17769,
+    -12634,
+    12939
+  ],
+  "delta": [
+    4464,
+    -25,
+    null,
+    2392,
+    6424,
+    780,
+    6459,
+    -5679,
+    745
+  ],
+  "valuation_note": "Beginning Dec1978 gold monthly London market price on last working day, annual from Jan1980. No mass inferred; prior IMF position40.7 to dash not numeric zero.",
+  "nesdb_flow_increase_tenth_usd": 1566,
+  "stock_minus_nesdb_tenth_usd": -821,
+  "bot_reserve_line_tenth_thb": 132980,
+  "common_scope": null,
+  "gold_mass": null,
+  "actual_cash": null,
+  "next": "1979 stock/flow on same market valuation method, no mass inference."
+}
