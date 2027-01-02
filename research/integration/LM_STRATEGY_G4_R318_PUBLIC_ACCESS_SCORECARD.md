@@ -17,3 +17,5 @@ Research-owner: Kanutsanan Pongpanna
 ไม่มีการเสนอเส้นทาง ณ สถานที่เจ้าของ ไม่มีสิทธิหรือหุ้นส่วนที่ยืนยัน ไม่ติดต่อหรือซื้อ. [แบบข้อมูลเครื่องอ่านได้](LM_STRATEGY_G4_R318_PUBLIC_ACCESS_SCORECARD.json).
 
 **R319 dated descriptor supplement:** [Kanchanaburi reported 33.5/35km, 20/10/7 THB and cash acceptance](LM_STRATEGY_G4_R319_KANCHANABURI_SOURCE_BOUNDARY.md). Historical schedule/fare descriptors differ by source date; no actual farebox inference.
+
+**R321 announced timetable supplement:** [free trial, fare start, February 24 timetable change and cash for non-smartphone riders](LM_STRATEGY_G4_R321_KANCHANABURI_TIMETABLE_CHANGE.md). Conditional schedule counts not actual trips.

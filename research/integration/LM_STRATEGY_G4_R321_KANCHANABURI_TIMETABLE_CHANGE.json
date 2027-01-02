@@ -1,0 +1,53 @@
+{
+  "id": "LM-STRATEGY-G4-R321",
+  "research_owner": "Kanutsanan Pongpanna",
+  "scope": "historical announced civilian service periods and non-smartphone payment availability, not measured trips or owner-site route",
+  "parent_pin": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/666e90241a8fbfcf4558b76db5e080af6417aab7/research/integration/LM_STRATEGY_G4_R319_KANCHANABURI_SOURCE_BOUNDARY.md",
+  "sources": [
+    {
+      "creator": "NBT Kanchanaburi/PRD, PAO leader attributed",
+      "date": "2026-01-24",
+      "url": "https://nbtkanchanaburi.prd.go.th/th/content/category/detail/id/2997/iid/469015",
+      "role": "announced free trial Jan25, fare start Feb1",
+      "rights": "citation/factual paraphrase only"
+    },
+    {
+      "creator": "NBT Kanchanaburi/PRD",
+      "date": "2026-02-24",
+      "url": "https://nbtkanchanaburi.prd.go.th/th/content/category/detail/id/2997/iid/479320",
+      "role": "announced timetable change",
+      "rights": "citation/factual paraphrase only"
+    }
+  ],
+  "reported_events": {
+    "free_trial_announced_for": "2026-01-25",
+    "ceremony_reported": "2026-01-27",
+    "fare_start_reported": "2026-02-01",
+    "timetable_change_announcement": "2026-02-24"
+  },
+  "announced_changed_timetable": {
+    "weekday_trips_combined_directions": 60,
+    "weekend_trips_combined_directions": 52,
+    "hours": "06:00–18:30",
+    "weekday_peak_minutes": 15,
+    "weekend_interval_minutes": 30,
+    "conditional_weekly_total_trips": 404,
+    "assumption": "five weekdays and two weekend days with no cancellations or exceptions; count as source combined-direction trips, not completed trips"
+  },
+  "reported_fare_classes_THB": [
+    20,
+    10,
+    7
+  ],
+  "cash_for_no_smartphone_reported": true,
+  "actual_trip_completion": null,
+  "actual_fare_mix": null,
+  "actual_paid_revenue": null,
+  "actual_paid_cost": null,
+  "actual_current_timetable": null,
+  "actual_local_route": null,
+  "actual_local_permission": null,
+  "actual_partner": null,
+  "contact": false,
+  "next": "Obtain actual operated vs scheduled counts for a documented period and paid ledger/public support, not infer from schedule."
+}
