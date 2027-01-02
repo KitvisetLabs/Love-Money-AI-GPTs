@@ -1,0 +1,111 @@
+{
+  "id": "SCM-R325",
+  "research_owner": "Kanutsanan Pongpanna",
+  "scope": "independent binary-arm mathematical sensitivity only",
+  "rule": "hypothetical missing count bracket from observed mean, expanded by integer symmetric slack 0,1,2 and clipped to [0,n]; zero whole empirical justification",
+  "rows": [
+    {
+      "A_slack": 0,
+      "B_slack": 0,
+      "cases": 30976,
+      "holds": 11664,
+      "covered": 15992,
+      "covered_if_holds": 11664,
+      "covered_if_false": 4328,
+      "width_quarters_sum": 16896,
+      "width_if_holds_sum": 10368
+    },
+    {
+      "A_slack": 0,
+      "B_slack": 1,
+      "cases": 30976,
+      "holds": 17712,
+      "covered": 23368,
+      "covered_if_holds": 17712,
+      "covered_if_false": 5656,
+      "width_quarters_sum": 45056,
+      "width_if_holds_sum": 29040
+    },
+    {
+      "A_slack": 0,
+      "B_slack": 2,
+      "cases": 30976,
+      "holds": 19008,
+      "covered": 25120,
+      "covered_if_holds": 19008,
+      "covered_if_false": 6112,
+      "width_quarters_sum": 53504,
+      "width_if_holds_sum": 36096
+    },
+    {
+      "A_slack": 1,
+      "B_slack": 0,
+      "cases": 30976,
+      "holds": 17712,
+      "covered": 23368,
+      "covered_if_holds": 17712,
+      "covered_if_false": 5656,
+      "width_quarters_sum": 45056,
+      "width_if_holds_sum": 29040
+    },
+    {
+      "A_slack": 1,
+      "B_slack": 1,
+      "cases": 30976,
+      "holds": 26896,
+      "covered": 29032,
+      "covered_if_holds": 26896,
+      "covered_if_false": 2136,
+      "width_quarters_sum": 73216,
+      "width_if_holds_sum": 64288
+    },
+    {
+      "A_slack": 1,
+      "B_slack": 2,
+      "cases": 30976,
+      "holds": 28864,
+      "covered": 30112,
+      "covered_if_holds": 28864,
+      "covered_if_false": 1248,
+      "width_quarters_sum": 81664,
+      "width_if_holds_sum": 76480
+    },
+    {
+      "A_slack": 2,
+      "B_slack": 0,
+      "cases": 30976,
+      "holds": 19008,
+      "covered": 25120,
+      "covered_if_holds": 19008,
+      "covered_if_false": 6112,
+      "width_quarters_sum": 53504,
+      "width_if_holds_sum": 36096
+    },
+    {
+      "A_slack": 2,
+      "B_slack": 1,
+      "cases": 30976,
+      "holds": 28864,
+      "covered": 30112,
+      "covered_if_holds": 28864,
+      "covered_if_false": 1248,
+      "width_quarters_sum": 81664,
+      "width_if_holds_sum": 76480
+    },
+    {
+      "A_slack": 2,
+      "B_slack": 2,
+      "cases": 30976,
+      "holds": 30976,
+      "covered": 30976,
+      "covered_if_holds": 30976,
+      "covered_if_false": 0,
+      "width_quarters_sum": 90112,
+      "width_if_holds_sum": 90112
+    }
+  ],
+  "actual_effect": null,
+  "actual_sensing": null,
+  "actual_measurement": null,
+  "next": "compare probability-weighted selection or asymmetric slack, no real evidence"
+}
