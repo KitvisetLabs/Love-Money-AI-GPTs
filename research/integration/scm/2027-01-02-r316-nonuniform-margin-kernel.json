@@ -1,0 +1,23 @@
+{
+  "id": "SCM-R316",
+  "research_owner": "Kanutsanan Pongpanna",
+  "scope": "nonuniform two-way-margin occupancy, mathematical toy only",
+  "seed_domain": "all 3^8 nonnegative count tables with entries0..2 except total0",
+  "seeds": 6560,
+  "distinct_margin_groups": 6304,
+  "capped_group_size_counts": {
+    "1": 6049,
+    "2": 254,
+    "3": 1
+  },
+  "capped_ordered_pairs": 7074,
+  "shared_zero_pairs": 6304,
+  "collapsed_unbounded_seeds": 4224,
+  "unbounded_seed_alternatives": 9314,
+  "max_unbounded_alternatives": 5,
+  "proof": "Fixed pairwise margins imply every adjacent difference negates, hence kernel spans parity sign s. All alternatives n+d*s with d integer in [−min_even n,min_odd n], total T unchanged. For stable f∈[0,1]^8 normalized contrast exactly bounded by 4|d_B−d_A|/T, attained by parity binary outcomes. A common structural zero in a cell forces d_B=d_A; missing observations are not structural zero declarations. Bounded grid groups independently verify kernel, not all tables under unrestricted count domain.",
+  "actual_effect": null,
+  "actual_sensing": null,
+  "actual_measurement": null,
+  "next": "Examine effects of relaxed margins or partial unknown cells with intervals, not actual sensing."
+}
