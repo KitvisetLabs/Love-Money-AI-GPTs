@@ -1,0 +1,57 @@
+{
+  "packet": "LM-STRATEGY-G0-R292-FY74-GRANT-ACCOUNT-CROSSWALK",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "additive strategy",
+  "sources": [
+    {
+      "creator": "World Bank, BOT",
+      "url": "https://documents1.worldbank.org/curated/en/912421468303648948/pdf/multi0page.pdf#page=56",
+      "locator": "Annex I Table1 FY74 selected totals",
+      "rights": "historical public disclosure, citation only"
+    },
+    {
+      "creator": "World Bank, DLA and BOT",
+      "url": "https://documents1.worldbank.org/curated/en/912421468303648948/pdf/multi0page.pdf#page=127",
+      "locator": "Table5.7 FY74 actual printed account and notes, visually verified",
+      "rights": "historical public disclosure, selective numeric facts only"
+    }
+  ],
+  "unit": "million THB FY74",
+  "annex": {
+    "total": 6515,
+    "grants": 4170,
+    "shared_vehicle": 616
+  },
+  "account": {
+    "tax_and_other": 2259,
+    "current_expenditure": 1407,
+    "printed_current_surplus": 850,
+    "capital_expenditure": 1006,
+    "printed_deficit": -154,
+    "transfers": 1234,
+    "grants_loans": 592,
+    "auto_fee": 642,
+    "loans_reserves": 140,
+    "cash_balances": -1220
+  },
+  "derived": {
+    "annex_non_grant": 2345,
+    "annex_non_grant_minus_account_revenue": 86,
+    "account_computed_current_surplus": 852,
+    "printed_surplus_residual": -2,
+    "account_direct_deficit": -154,
+    "printed_surplus_minus_capital": -156,
+    "net_financing": 154,
+    "vehicle_amount_gap": 26
+  },
+  "scope": "Annex estimated grant categories include CAO primary education, Table5.7 financing grants/loans and transfers not directly comparable. Printed surplus −2m mismatch; direct account deficit and finance match. No current authority, available budget or local income implied.",
+  "strategy_dependency": "G0/G3/G4 match receipts and restricted transfers, avoid treating grant/loan as private earned income",
+  "limits": {
+    "current_local_authority": null,
+    "actual_local_cash": null,
+    "actual_paid_lot": null,
+    "actual_service_delivery": null,
+    "base_case_gold_revenue": 0
+  },
+  "next": "Check FY75 preliminary/estimated and FY73 structural transfer basis; independent current local revenue evidence only if source scope matches."
+}
