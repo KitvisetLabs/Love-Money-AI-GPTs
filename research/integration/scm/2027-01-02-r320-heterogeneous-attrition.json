@@ -1,0 +1,28 @@
+{
+  "id": "SCM-R320",
+  "research_owner": "Kanutsanan Pongpanna",
+  "scope": "four-cell heterogeneous arm maps, one missing cell per arm, all synthetic not actual sensing",
+  "arm_maps_each": 16,
+  "drop_pairs": 16,
+  "cases": 4096,
+  "full_bounds_contains_actual": 4096,
+  "overlap_sign_mismatch": 1504,
+  "complete_case_sign_mismatch": 1120,
+  "overlap_strict_opposite_sign": 96,
+  "full_sign_class": {
+    "unresolved": 3200,
+    "positive": 448,
+    "negative": 448
+  },
+  "identified_strict_sign": 896,
+  "identified_sign_correct": 896,
+  "overlap_counts": {
+    "2": 3072,
+    "3": 1024
+  },
+  "proof": "For arbitrary binary A and B, full numerator F=sum(B−A), observed numerator D=SB−SA where each arm drops one cell. F=D+b_missing−a_missing∈[D−1,D+1]. Shared retained cells estimate a different target, and its sign can differ from full F. Enumeration covers all 16×16×16 cases. No empirical correction or physical effects.",
+  "actual_sensing": null,
+  "actual_effect": null,
+  "actual_measurement": null,
+  "next": "Generalize uneven attrition, observed overlap interval and full-design identified sign."
+}
