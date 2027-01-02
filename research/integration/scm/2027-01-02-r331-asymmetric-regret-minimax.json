@@ -1,0 +1,22 @@
+{
+  "id": "SCM-R331",
+  "research_owner": "Kanutsanan Pongpanna",
+  "scope": "stipulated asymmetric quadratic regret only; no empirical probabilities",
+  "mean_interval": [
+    "0",
+    "2/3"
+  ],
+  "overshoot_weight": 2,
+  "undershoot_weight": 1,
+  "exact_action": "(2/3)/(1+sqrt(2))",
+  "action_bracket": [
+    "276142/1000000",
+    "276143/1000000"
+  ],
+  "exact_worst": "(8/9)*(3-2*sqrt(2))",
+  "endpoint_balance": "2*a^2=(2/3-a)^2",
+  "actual_effect": null,
+  "actual_sensing": null,
+  "not_empirical_probability": true,
+  "next": "asymmetric weight sensitivity grid, no real effect"
+}
