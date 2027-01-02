@@ -1,0 +1,104 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "LM-STRATEGY-G0-R298-FY73-TRIPLE-VINTAGE",
+  "scope": "G0/G3/G4 source classification, no local payments",
+  "year": "FY1973",
+  "unit": "million THB",
+  "sources": [
+    {
+      "author": "World Bank/Bank of Thailand and DLA",
+      "date": "1976-10-29",
+      "url": "https://documents1.worldbank.org/curated/en/912421468303648948/pdf/multi0page.pdf#page=127",
+      "table": "5.7"
+    },
+    {
+      "author": "Jacob Meerman, World Bank/DLA/BOT",
+      "date": "1978-11",
+      "url": "https://documents1.worldbank.org/curated/en/332001468914376672/pdf/Thailand-an-analysis-of-fiscal-activity-in-Thailand.pdf#page=76",
+      "table": "A-7"
+    },
+    {
+      "author": "World Bank/DLA/BOT",
+      "date": "1983-08-31",
+      "url": "https://documents1.worldbank.org/curated/en/415351468334300207/pdf/multi-page.pdf#page=97",
+      "table": "5.6"
+    }
+  ],
+  "rights": "public factual arithmetic and citation only",
+  "fields": [
+    "tax_other",
+    "current",
+    "surplus",
+    "capital",
+    "deficit",
+    "transfer",
+    "grants_loans",
+    "vehicle_registration",
+    "loans_reserves",
+    "cash_balances"
+  ],
+  "v1976": [
+    1459,
+    1048,
+    411,
+    910,
+    -499,
+    711,
+    532,
+    179,
+    106,
+    -318
+  ],
+  "v1978": [
+    1280,
+    1048,
+    232,
+    910,
+    -678,
+    711,
+    179,
+    532,
+    106,
+    -139
+  ],
+  "v1983": [
+    1278,
+    3531,
+    -2253,
+    1493,
+    -3746,
+    3908,
+    3729,
+    179,
+    33,
+    -195
+  ],
+  "delta_78_minus_76": [
+    -179,
+    0,
+    -179,
+    0,
+    -179,
+    0,
+    -353,
+    353,
+    0,
+    179
+  ],
+  "delta_83_minus_76": [
+    -181,
+    2483,
+    -2664,
+    583,
+    -3247,
+    3197,
+    3197,
+    0,
+    -73,
+    123
+  ],
+  "actual_local_receipt": null,
+  "revision_cause": null,
+  "accepted_endpoint": null,
+  "next": "Compare FY74 contemporaneous 1976→1978→1983, explicit footnote and category scope."
+}

@@ -1,0 +1,4 @@
+# SCM R298 — one jointly supported cell
+Research-owner: Kanutsanan Pongpanna. Theory-first Abhidhamma/Lokathibodi; ordinary-source synthetic control only. [Wang et al.](https://doi.org/10.1016/j.nanoen.2021.106880) [Jimidar et al.](https://doi.org/10.1021/acsami.3c05729) motivate environmental joint controls. [Prior R297](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/413b62072b81e786c806068148a6ece2b85f0261/research/integration/scm/2027-01-02-r297-scm-joint-positivity.md).
+
+A={(30,X)×2,(50,Y)×2}, B={(30,X),(30,Y),(50,X)×2}; both mean RH40 but only (30,X) overlaps (2 A/1 B). Toy outcome totals0 and3; unconditioned tail5/70=1/14. Conditional joint counts allow3 assignments; outcome fixed and descriptive overlap contrast0. Absent cell contrasts mean full standardized target remains unidentified. No actual measurements or causal effect. [JSON](./2027-01-02-r298-scm-one-joint-support.json).

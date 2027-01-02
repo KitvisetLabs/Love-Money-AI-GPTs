@@ -1,0 +1,4 @@
+# LM-HIST-REL-R375 — later reported 1976 reserve stock vs estimate
+Research-owner: Kanutsanan Pongpanna. [World Bank 1983 table 3.14/Bank of Thailand](https://documents1.worldbank.org/curated/en/415351468334300207/pdf/multi-page.pdf#page=84), visually verified; [1976 estimate table2](https://documents1.worldbank.org/curated/en/912421468303648948/pdf/multi0page.pdf#page=21) and [June stock](https://documents1.worldbank.org/curated/en/912421468303648948/pdf/multi0page.pdf#page=111). Public factual arithmetic, no redistribution license inferred.
+
+Year-end historical reserves 1368.8→1484.4m USD (+115.6); authority +117.8 and bank net −2.2; gold value −0.7, not gold mass. H1 +64.4 and H2 +51.2, not actual cash. Later December value exceeds 1976 mission estimate1410 by74.4m; estimate and realized report vintages are explicitly distinct, no forecast error cause assigned. [JSON](./LM-HIST-REL-R375.json). Next 1977 and 1978 valuation basis change.
