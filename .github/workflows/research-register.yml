@@ -980,3 +980,9 @@ jobs:
       - run: python research/integration/verify_LM_STRATEGY_G0_R304_FY78_79_SAME_VINTAGE.py
 
       - run: python research/integration/verify_cross_project_integration_r304.py
+
+      - run: python research/verify_lm_hist_rel_r382.py
+
+      - run: python research/integration/scm/verify_r305_signed_bound_symmetry.py
+
+      - run: python research/integration/verify_LM_STRATEGY_G0_R305_FY79_80_SAME_VINTAGE.py

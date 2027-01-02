@@ -1,0 +1,2 @@
+# Strategy R305 — FY79→80 same-report fiscal structure
+Research-owner: Kanutsanan Pongpanna. [World Bank 1983 Table5.6](https://documents1.worldbank.org/curated/en/415351468334300207/pdf/multi-page.pdf#page=97) original DLA/BOT; both actual-labelled. Tax+440/current+3141/capital+3162m THB, direct deficit−5863, financing+5863=transfer+6100, loans/reserves+167, cash−404. Both close. Report aggregate not project disbursement; automobile registration dash not zero. No actual local receipt or authorization. [JSON](./LM_STRATEGY_G0_R305_FY79_80_SAME_VINTAGE.json).
