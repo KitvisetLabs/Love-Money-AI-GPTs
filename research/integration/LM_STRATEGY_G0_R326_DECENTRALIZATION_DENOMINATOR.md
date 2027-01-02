@@ -1,0 +1,4 @@
+# G0 decentralization denominator distinction
+Research-owner: Kanutsanan Pongpanna
+
+[BOT annual2001](https://www.bot.or.th/content/dam/bot/documents/en/research-and-publications/reports/others-report/Annual-01.pdf#page=42) reports 12.7bn allocation and 20% revenue share policy; [cash account](https://www.bot.or.th/content/dam/bot/documents/en/research-and-publications/reports/others-report/Annual-01.pdf#page=43) 765.4bn central actual cash revenue vs805bn estimated, 876bn disbursed vs910bn budget. [IMF Table13](https://www.elibrary.imf.org/view/journals/002/2002/195/article-A006-en.xml) local144.2bn; 20%×765.4=153.08bn and 144.2/765.4=18.84% only conditional, not matched policy denominator. Preserve unexplained3.7bn R325 residual, do not repair. No actual community receipt, buyer or services. [Data](LM_STRATEGY_G0_R326_DECENTRALIZATION_DENOMINATOR.json).
