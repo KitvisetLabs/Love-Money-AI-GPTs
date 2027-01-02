@@ -944,3 +944,5 @@ jobs:
       - run: python research/integration/scm/verify_r300_target_weight_sensitivity.py
 
       - run: python research/integration/verify_LM_STRATEGY_G0_R300_FY75_TRIPLE_STATUS.py
+
+      - run: python research/integration/verify_LM_STRATEGY_G3_R300_FARMER_RETENTION.py
