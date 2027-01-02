@@ -1,0 +1,4 @@
+# G0: historical FY1997/98 comparison (R323)
+Research-owner: Kanutsanan Pongpanna
+
+[IMF 2000 Table31](https://www.elibrary.imf.org/downloadpdf/view/journals/002/2000/020/002.2000.issue-020-en.pdf#page=36) and [IMF 2001 Table29](https://www.elibrary.imf.org/downloadpdf/view/journals/002/2001/155/002.2001.issue-155-en.pdf#page=36), Thai authorities, citation-only: equal FY1996/97 and FY1997/98 rows in rounded million baht. Changes 5900, 1300, 4600, -4700, -9900, 20500 in total, transfer, own, current, capital, balance. Ex-transfer arithmetic −24500→−5300. Agreement does not certify independent sources or realized community revenue. G0 provenance only; zero actual buyer, local receipts, public service or peace evidence. Fusion/gold remains long-horizon nonoperational vision, not base revenue. [Data](LM_STRATEGY_G0_R323_FY1997_1998_COMPARISON.json). Next historical fiscal scope.

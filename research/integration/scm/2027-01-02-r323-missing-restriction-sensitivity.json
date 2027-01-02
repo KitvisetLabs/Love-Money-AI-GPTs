@@ -1,0 +1,110 @@
+{
+  "id": "SCM-R323",
+  "research_owner": "Kanutsanan Pongpanna",
+  "scope": "Binary heterogeneous arm maps with hypothetical missing-outcome restriction, mathematical sensitivity only; no real effect, devices or people",
+  "rows": [
+    {
+      "A": "free",
+      "B": "free",
+      "cases": 30976,
+      "holds": 30976,
+      "covered": 30976,
+      "covered_if_holds": 30976,
+      "covered_if_false": 0,
+      "width_quarters_sum": 90112,
+      "width_if_holds_sum": 90112
+    },
+    {
+      "A": "free",
+      "B": "zero",
+      "cases": 30976,
+      "holds": 12672,
+      "covered": 21568,
+      "covered_if_holds": 12672,
+      "covered_if_false": 8896,
+      "width_quarters_sum": 45056,
+      "width_if_holds_sum": 18432
+    },
+    {
+      "A": "free",
+      "B": "one",
+      "cases": 30976,
+      "holds": 12672,
+      "covered": 21568,
+      "covered_if_holds": 12672,
+      "covered_if_false": 8896,
+      "width_quarters_sum": 45056,
+      "width_if_holds_sum": 18432
+    },
+    {
+      "A": "zero",
+      "B": "free",
+      "cases": 30976,
+      "holds": 12672,
+      "covered": 21568,
+      "covered_if_holds": 12672,
+      "covered_if_false": 8896,
+      "width_quarters_sum": 45056,
+      "width_if_holds_sum": 18432
+    },
+    {
+      "A": "zero",
+      "B": "zero",
+      "cases": 30976,
+      "holds": 5184,
+      "covered": 12160,
+      "covered_if_holds": 5184,
+      "covered_if_false": 6976,
+      "width_quarters_sum": 0,
+      "width_if_holds_sum": 0
+    },
+    {
+      "A": "zero",
+      "B": "one",
+      "cases": 30976,
+      "holds": 5184,
+      "covered": 5184,
+      "covered_if_holds": 5184,
+      "covered_if_false": 0,
+      "width_quarters_sum": 0,
+      "width_if_holds_sum": 0
+    },
+    {
+      "A": "one",
+      "B": "free",
+      "cases": 30976,
+      "holds": 12672,
+      "covered": 21568,
+      "covered_if_holds": 12672,
+      "covered_if_false": 8896,
+      "width_quarters_sum": 45056,
+      "width_if_holds_sum": 18432
+    },
+    {
+      "A": "one",
+      "B": "zero",
+      "cases": 30976,
+      "holds": 5184,
+      "covered": 5184,
+      "covered_if_holds": 5184,
+      "covered_if_false": 0,
+      "width_quarters_sum": 0,
+      "width_if_holds_sum": 0
+    },
+    {
+      "A": "one",
+      "B": "one",
+      "cases": 30976,
+      "holds": 5184,
+      "covered": 12160,
+      "covered_if_holds": 5184,
+      "covered_if_false": 6976,
+      "width_quarters_sum": 0,
+      "width_if_holds_sum": 0
+    }
+  ],
+  "actual_effect": null,
+  "actual_sensing": null,
+  "actual_measurement": null,
+  "next": "relax extreme all-zero/all-one restrictions to graded missing-count intervals; compare false-restriction failure"
+}
