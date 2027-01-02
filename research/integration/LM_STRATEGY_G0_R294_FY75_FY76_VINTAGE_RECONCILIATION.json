@@ -1,0 +1,115 @@
+{
+  "packet": "LM-STRATEGY-G0-R294-FY75-VINTAGE-RECONCILIATION",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "additive strategy",
+  "sources": [
+    {
+      "creator": "World Bank, DLA/BOT",
+      "url": "https://documents1.worldbank.org/curated/en/912421468303648948/pdf/multi0page.pdf#page=127",
+      "locator": "1976 report Table5.7 visually checked",
+      "rights": "historical facts citation only"
+    },
+    {
+      "creator": "Jacob Meerman, WB staff paper; DLA/BOT underlying",
+      "url": "https://documents1.worldbank.org/curated/en/332001468914376672/pdf/Thailand-an-analysis-of-fiscal-activity-in-Thailand.pdf#page=76",
+      "locator": "Nov1978 Analysis of Fiscal Activity Table A-7 printed p66, visual FY75 actual and FY76 preliminary",
+      "rights": "public disclosure historical restricted notice; selected facts citation only"
+    }
+  ],
+  "unit": "million THB",
+  "fy75_1976_prelim": {
+    "tax": 2911,
+    "current": 1854,
+    "surplus": 1057,
+    "capital": 1399,
+    "deficit": -342,
+    "transfer": 1428,
+    "loans_reserves": 114,
+    "cash": -1200
+  },
+  "fy75_1978_actual": {
+    "tax": 2120,
+    "current": 1942,
+    "surplus": 178,
+    "capital": 1412,
+    "deficit": -1243,
+    "transfer": 1486,
+    "loans_reserves": 115,
+    "cash": -367
+  },
+  "fy76_1976_estimate": {
+    "tax": 2866,
+    "current": 2077,
+    "surplus": 789,
+    "capital": 1405,
+    "deficit": -616,
+    "transfer": 1505,
+    "loans_reserves": 32,
+    "cash": -921
+  },
+  "fy76_1978_prelim": {
+    "tax": 2257,
+    "current": 2224,
+    "surplus": 33,
+    "capital": 1722,
+    "deficit": -1689,
+    "transfer": 1895,
+    "loans_reserves": 234,
+    "cash": -440
+  },
+  "fy75_delta": {
+    "tax": -791,
+    "current": 88,
+    "surplus": -879,
+    "capital": 13,
+    "deficit": -901,
+    "transfer": 58,
+    "loans_reserves": 1,
+    "cash": 833
+  },
+  "fy76_delta": {
+    "tax": -609,
+    "current": 147,
+    "surplus": -756,
+    "capital": 317,
+    "deficit": -1073,
+    "transfer": 390,
+    "loans_reserves": 202,
+    "cash": 481
+  },
+  "derived": {
+    "early75": {
+      "direct_deficit": -342,
+      "printed_residual": 0,
+      "funding": 342,
+      "finance_residual": 0
+    },
+    "later75": {
+      "direct_deficit": -1234,
+      "printed_residual": -9,
+      "funding": 1234,
+      "finance_residual": -9
+    },
+    "early76": {
+      "direct_deficit": -616,
+      "printed_residual": 0,
+      "funding": 616,
+      "finance_residual": 0
+    },
+    "later76": {
+      "direct_deficit": -1689,
+      "printed_residual": 0,
+      "funding": 1689,
+      "finance_residual": 0
+    }
+  },
+  "scope": "FY75 1978 actual printed deficit−1243 vs direct−1234 and funding1234; nine-million discrepancy held, no assumption corrected. FY76 later preliminary closed, deficit−1689 vs prior estimate−616, delta−1073. Same fiscal year different vintage, not actual new payment. Historical no current authority.",
+  "strategy_dependency": "G0/G3/G4 distinguish estimate, preliminary, actual printed, realized cash and service entitlement. Gold base revenue zero.",
+  "limits": {
+    "actual_local_cash": null,
+    "actual_reconciliation_cause": null,
+    "actual_delivery": null,
+    "base_case_gold_revenue": 0
+  },
+  "next": "Find later actual FY76 and account definitional change; retain R294 printed conflict."
+}

@@ -1,0 +1,50 @@
+{
+  "packet": "LM-HIST-REL-R371",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "A-core historical finance",
+  "year": 1973,
+  "source": {
+    "creator": "World Bank, Bank of Thailand source",
+    "url": "https://documents1.worldbank.org/curated/en/912421468303648948/pdf/multi0page.pdf#page=111",
+    "locator": "1976 report1280a-TH Table3.15 end-year1972/1973, footnote4 explicit valuation, visually verified",
+    "rights": "public disclosure with historical restricted notice; numeric facts citation only"
+  },
+  "units": "tenths of million USD for stock and valuation; separate tenths million THB BoP",
+  "end1972": {
+    "monetary_authority": 10525,
+    "bank_net": -837,
+    "net_reserves": 9688,
+    "gold_value": 889
+  },
+  "end1973": {
+    "monetary_authority": 12952,
+    "bank_net": -2132,
+    "net_reserves": 10820,
+    "gold_value": 988
+  },
+  "delta": {
+    "monetary_authority": 2427,
+    "bank_net": -1295,
+    "net_reserves": 1132,
+    "gold_value": 99
+  },
+  "reported_revaluation": 760,
+  "non_revaluation_residual": 372,
+  "valuation_share": "190/283",
+  "separate_bop": {
+    "source": "https://documents1.worldbank.org/curated/en/912421468303648948/pdf/multi0page.pdf#page=90",
+    "reserve_change_increase_negative": -8642,
+    "average_report_exchange_baht_per_USD": "20.4",
+    "conditional_usd_equivalent": "4321/102",
+    "scope": "not a direct match to stock's residual, different basis/valuation and exchange timing; not proven flows"
+  },
+  "scope": "Stock increase 113.2m USD (76m attributed to revaluation per note) residual37.2, not verified cash. Gold value+9.9m USD not change in gold mass; no production or return inference.",
+  "strategy_dependency": "G0 separate price valuation stocks, flows and G3 realized receipts. Gold speculative base revenue zero.",
+  "limits": {
+    "actual_gold_mass_change": null,
+    "actual_private_cash": null,
+    "actual_residual_cause": null,
+    "actual_local_gold_revenue": 0
+  },
+  "next": "Compare 1974 different valuation method and stock vs flow; avoid price inference."
+}
