@@ -928,3 +928,5 @@ jobs:
       - run: python research/integration/scm/verify_r298_one_joint_support.py
 
       - run: python research/integration/verify_LM_STRATEGY_G0_R298_FY73_TRIPLE_VINTAGE.py
+
+      - run: python research/integration/verify_cross_project_integration_r298.py
