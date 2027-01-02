@@ -1,0 +1,133 @@
+{
+  "id": "SCM-R321",
+  "research_owner": "Kanutsanan Pongpanna",
+  "scope": "heterogeneous binary arm maps and uneven cell attrition, purely synthetic",
+  "cells": 4,
+  "maps_each": 16,
+  "drop_masks_each": 11,
+  "profiles": [
+    {
+      "dropA": 0,
+      "dropB": 0,
+      "cases": 256,
+      "contains": 256,
+      "empty_overlap": 0,
+      "overlap_mismatch": 0,
+      "complete_mismatch": 0,
+      "opposite": 0,
+      "identified": 186,
+      "identified_correct": 186
+    },
+    {
+      "dropA": 0,
+      "dropB": 1,
+      "cases": 1024,
+      "contains": 1024,
+      "empty_overlap": 0,
+      "overlap_mismatch": 280,
+      "complete_mismatch": 280,
+      "opposite": 0,
+      "identified": 464,
+      "identified_correct": 464
+    },
+    {
+      "dropA": 0,
+      "dropB": 2,
+      "cases": 1536,
+      "contains": 1536,
+      "empty_overlap": 0,
+      "overlap_mismatch": 612,
+      "complete_mismatch": 492,
+      "opposite": 48,
+      "identified": 336,
+      "identified_correct": 336
+    },
+    {
+      "dropA": 1,
+      "dropB": 0,
+      "cases": 1024,
+      "contains": 1024,
+      "empty_overlap": 0,
+      "overlap_mismatch": 280,
+      "complete_mismatch": 280,
+      "opposite": 0,
+      "identified": 464,
+      "identified_correct": 464
+    },
+    {
+      "dropA": 1,
+      "dropB": 1,
+      "cases": 4096,
+      "contains": 4096,
+      "empty_overlap": 0,
+      "overlap_mismatch": 1504,
+      "complete_mismatch": 1120,
+      "opposite": 96,
+      "identified": 896,
+      "identified_correct": 896
+    },
+    {
+      "dropA": 1,
+      "dropB": 2,
+      "cases": 6144,
+      "contains": 6144,
+      "empty_overlap": 0,
+      "overlap_mismatch": 2808,
+      "complete_mismatch": 2208,
+      "opposite": 264,
+      "identified": 384,
+      "identified_correct": 384
+    },
+    {
+      "dropA": 2,
+      "dropB": 0,
+      "cases": 1536,
+      "contains": 1536,
+      "empty_overlap": 0,
+      "overlap_mismatch": 612,
+      "complete_mismatch": 492,
+      "opposite": 48,
+      "identified": 336,
+      "identified_correct": 336
+    },
+    {
+      "dropA": 2,
+      "dropB": 1,
+      "cases": 6144,
+      "contains": 6144,
+      "empty_overlap": 0,
+      "overlap_mismatch": 2808,
+      "complete_mismatch": 2208,
+      "opposite": 264,
+      "identified": 384,
+      "identified_correct": 384
+    },
+    {
+      "dropA": 2,
+      "dropB": 2,
+      "cases": 9216,
+      "contains": 9216,
+      "empty_overlap": 1536,
+      "overlap_mismatch": 3780,
+      "complete_mismatch": 3672,
+      "opposite": 384,
+      "identified": 0,
+      "identified_correct": 0
+    }
+  ],
+  "totals": {
+    "cases": 30976,
+    "contains": 30976,
+    "empty_overlap": 1536,
+    "overlap_mismatch": 12684,
+    "complete_mismatch": 10752,
+    "opposite": 1104,
+    "identified": 3450,
+    "identified_correct": 3450
+  },
+  "proof": "Observed SA/SB with a/b missing have complete-case contrast SB/(4−b)−SA/(4−a). Full-design numerator F lies [SB−SA−a, SB−SA+b], shared overlap target is different and held if empty. All 16²×11² cases enumerated; sign mismatch counts exclude empty overlap for overlap comparisons only. Not physical measurement.",
+  "actual_effect": null,
+  "actual_sensing": null,
+  "actual_measurement": null,
+  "next": "Compare full partial-identification widths/coverage and sensitivity to stated missingness assumptions."
+}
