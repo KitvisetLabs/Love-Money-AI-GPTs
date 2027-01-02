@@ -1,0 +1,175 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "SCM-R302-ERROR-DEPENDENCE",
+  "scope": "Synthetic ordinary-source bounded measurement error; no actual device, measurement or physical threshold",
+  "prior": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/11152359d4cdd7f9a7e06f00d40618a696f1e67c/research/integration/scm/2027-01-02-r301-scm-rh-measurement-error-boundary.md",
+  "recorded_A": [
+    40,
+    40,
+    60,
+    60
+  ],
+  "recorded_B": [
+    40,
+    40,
+    60,
+    60
+  ],
+  "closed_band": [
+    45,
+    55
+  ],
+  "open_band": [
+    45,
+    55
+  ],
+  "closed_offset_intervals_40": [
+    5,
+    15
+  ],
+  "closed_offset_intervals_60": [
+    -15,
+    -5
+  ],
+  "rows": [
+    {
+      "epsilon": "0",
+      "common": [
+        0,
+        0
+      ],
+      "closed_arm": [
+        0,
+        0
+      ],
+      "closed_row": [
+        0,
+        0
+      ],
+      "open_arm": [
+        0,
+        0
+      ],
+      "open_row": [
+        0,
+        0
+      ]
+    },
+    {
+      "epsilon": "49/10",
+      "common": [
+        0,
+        0
+      ],
+      "closed_arm": [
+        0,
+        0
+      ],
+      "closed_row": [
+        0,
+        0
+      ],
+      "open_arm": [
+        0,
+        0
+      ],
+      "open_row": [
+        0,
+        0
+      ]
+    },
+    {
+      "epsilon": "5",
+      "common": [
+        0,
+        0
+      ],
+      "closed_arm": [
+        -2,
+        2
+      ],
+      "closed_row": [
+        -4,
+        4
+      ],
+      "open_arm": [
+        0,
+        0
+      ],
+      "open_row": [
+        0,
+        0
+      ]
+    },
+    {
+      "epsilon": "51/10",
+      "common": [
+        0,
+        0
+      ],
+      "closed_arm": [
+        -2,
+        2
+      ],
+      "closed_row": [
+        -4,
+        4
+      ],
+      "open_arm": [
+        -2,
+        2
+      ],
+      "open_row": [
+        -4,
+        4
+      ]
+    },
+    {
+      "epsilon": "10",
+      "common": [
+        0,
+        0
+      ],
+      "closed_arm": [
+        -2,
+        2
+      ],
+      "closed_row": [
+        -4,
+        4
+      ],
+      "open_arm": [
+        -2,
+        2
+      ],
+      "open_row": [
+        -4,
+        4
+      ]
+    }
+  ],
+  "witness_closed_arm": {
+    "offset_A": 0,
+    "offset_B": 5,
+    "contrast": 2
+  },
+  "witness_row": {
+    "A": [
+      40,
+      40,
+      60,
+      60
+    ],
+    "B": [
+      45,
+      45,
+      55,
+      55
+    ],
+    "contrast": 4
+  },
+  "actual_error_dependence": null,
+  "actual_threshold": null,
+  "actual_sensing": null,
+  "next": "Mixed common and row-specific error budgets, exact ordinary-source toy boundary."
+}

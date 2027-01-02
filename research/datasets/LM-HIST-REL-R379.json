@@ -1,0 +1,67 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "LM-HIST-REL-R379",
+  "scope": "Thailand 1980 annual gold valuation and IMF reserve-account change, stock vs flow distinct",
+  "source": {
+    "author": "World Bank 1983 report 4366-TH; BOT/NESDB original",
+    "date": "1983-08-31",
+    "stock": "https://documents1.worldbank.org/curated/en/415351468334300207/pdf/multi-page.pdf#page=84",
+    "nesdb": "https://documents1.worldbank.org/curated/en/415351468334300207/pdf/multi-page.pdf#page=48",
+    "bot": "https://documents1.worldbank.org/curated/en/415351468334300207/pdf/multi-page.pdf#page=65",
+    "rights": "public factual arithmetic and citation only",
+    "accessed": "2027-01-02"
+  },
+  "unit": "USD millions, tenths",
+  "fields": [
+    "gold",
+    "SDR",
+    "IMF",
+    "FX",
+    "authority",
+    "bank_assets",
+    "bank_liabs",
+    "bank_net",
+    "total"
+  ],
+  "dec1979": [
+    12862,
+    488,
+    null,
+    17940,
+    31290,
+    7182,
+    20981,
+    -13799,
+    17491
+  ],
+  "dec1980": [
+    14660,
+    82,
+    null,
+    15519,
+    30261,
+    7544,
+    16555,
+    -9011,
+    21250
+  ],
+  "delta": [
+    1798,
+    -406,
+    null,
+    -2421,
+    -1029,
+    362,
+    -4426,
+    4788,
+    3759
+  ],
+  "valuation_note": "Footnote f annual London market gold valuation beginning Jan1980; footnote g reports downward reserve adjustment Dec1980 from deletion of IMF subscription payment position. Adjustment magnitude is not identified.",
+  "nesdb_reserve_change_sign_negative_increase_tenth_usd": 3566,
+  "stock_minus_signed_flow_tenth_usd": 7325,
+  "bot_reserve_line_tenth_thb": -51793,
+  "gold_mass": null,
+  "common_scope": null,
+  "actual_cash": null,
+  "next": "1981 stock and separate flow scope, annual gold valuation caution."
+}
