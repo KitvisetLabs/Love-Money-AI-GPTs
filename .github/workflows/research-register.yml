@@ -866,3 +866,11 @@ jobs:
       - run: python research/integration/verify_LM_STRATEGY_G0_R290_HISTORICAL_PRODUCTIVITY_AND_SERVICE_BOUNDARY.py
 
       - run: python research/integration/verify_cross_project_integration_r290.py
+
+      - run: python research/verify_lm_hist_rel_r368.py
+
+      - run: python research/integration/scm/verify_r291_visibility_hinge_contrast_amplification.py
+
+      - run: python research/integration/verify_LM_STRATEGY_G0_R291_FY74_LOCAL_FINANCE_SCOPE.py
+
+      - run: python research/integration/verify_cross_project_integration_r291.py
