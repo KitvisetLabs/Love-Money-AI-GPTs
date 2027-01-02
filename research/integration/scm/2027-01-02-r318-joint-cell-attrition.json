@@ -1,0 +1,47 @@
+{
+  "id": "SCM-R318",
+  "research_owner": "Kanutsanan Pongpanna",
+  "scope": "ordinary synthetic stable-cell attrition, no actual device, people, or sensing",
+  "parent": "R313 exact jointly balanced occupancy; not a duplicate marginal balance test",
+  "cells": 4,
+  "stable_maps": 16,
+  "drop_pairs": 16,
+  "cases": 256,
+  "retention_each": "3/4",
+  "observed_difference_counts_thirds": {
+    "0": 160,
+    "1": 48,
+    "-1": 48
+  },
+  "overlap2": 192,
+  "overlap3": 64,
+  "bounds_contain_zero": 256,
+  "witness": {
+    "stable_map": [
+      1,
+      1,
+      0,
+      0
+    ],
+    "drop_A": 0,
+    "drop_B": 2,
+    "observed_A": 1,
+    "observed_B": 2,
+    "observed_difference": "1/3",
+    "matched_cells": [
+      1,
+      3
+    ],
+    "matched_contrast": "0",
+    "unrestricted_full_difference": [
+      "0",
+      "1/2"
+    ],
+    "stable_assumption_full_difference": "0"
+  },
+  "proof": "Observed sums A=S−f(a), B=S−f(b), complete-case difference=(f(a)−f(b))/3. Same common response retained cells give 0. Full-design B−A=(B+b_missing−A−a_missing)/4, bounds [(B−A−1)/4,(B−A+1)/4]. When stable common-cell response is stipulated, each missing outcome matches other arm's value if different dropped cells, or cancels if same; full-design contrast 0 under this assumption, not a real-world correction.",
+  "actual_effect": null,
+  "actual_sensing": null,
+  "actual_measurement": null,
+  "next": "Generalize attrition to unequal coverage, unknown heterogeneity, explicit overlap target; no physical inference."
+}
