@@ -1058,3 +1058,5 @@ jobs:
       - run: python research/integration/scm/verify_r314_three_way_joint_balance.py
 
       - run: python research/integration/verify_LM_STRATEGY_G0_R314_FY88_MATCHED_TABLES.py
+
+      - run: python research/integration/verify_cross_project_integration_r314.py
