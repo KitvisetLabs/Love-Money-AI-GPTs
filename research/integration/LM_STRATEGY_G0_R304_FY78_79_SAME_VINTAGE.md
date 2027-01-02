@@ -1,0 +1,2 @@
+# Strategy R304 — FY78→79 same-report fiscal scope
+Research-owner: Kanutsanan Pongpanna. [1983 World Bank Table5.6](https://documents1.worldbank.org/curated/en/415351468334300207/pdf/multi-page.pdf#page=97) original DLA/BOT; both actual labelled. Tax+486/current+2591/capital−466m THB; direct deficit−1639, financing+1639=transfers+1595, loans/reserves−288, cash+332. Registration dash not zero; scope aggregate and no actual local payment, project authorization or growth asserted. [JSON](./LM_STRATEGY_G0_R304_FY78_79_SAME_VINTAGE.json).

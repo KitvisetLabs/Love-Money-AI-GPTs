@@ -1,0 +1,3279 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "SCM-R304-ASYMMETRIC-ERROR-BUDGET",
+  "scope": "Synthetic ordinary-source uncertainty only; no real calibration or causal/sensing assertion",
+  "prior": "https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/8b8b809a67f6a33fc1a7e085709f421097fb07b0/research/integration/scm/2027-01-02-r303-scm-mixed-error-budget.md",
+  "recorded": [
+    40,
+    40,
+    60,
+    60
+  ],
+  "model": "shared common g in [-gamma,gamma], independent row errors per arm in [-delta_A/B,delta_A/B]",
+  "closed": [
+    45,
+    55
+  ],
+  "open": [
+    45,
+    55
+  ],
+  "method": "Evaluate exact breakpoints at 45/55 minus recorded value ± row error, plus every adjacent midpoint. At each g per arm sum min (entire interval contained) and max (intersects band); contrast extrema Bmin−Amax, Bmax−Amin.",
+  "rows": [
+    {
+      "gamma": 0,
+      "delta_A": 0,
+      "delta_B": 0,
+      "breakpoint_probes": 1,
+      "closed": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 0,
+      "delta_A": 0,
+      "delta_B": 1,
+      "breakpoint_probes": 1,
+      "closed": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 0,
+      "delta_A": 0,
+      "delta_B": 4,
+      "breakpoint_probes": 1,
+      "closed": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 0,
+      "delta_A": 0,
+      "delta_B": 5,
+      "breakpoint_probes": 1,
+      "closed": {
+        "bounds": [
+          0,
+          4
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 0,
+      "delta_A": 0,
+      "delta_B": 6,
+      "breakpoint_probes": 1,
+      "closed": {
+        "bounds": [
+          0,
+          4
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          4
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 0,
+      "delta_A": 1,
+      "delta_B": 0,
+      "breakpoint_probes": 1,
+      "closed": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 0,
+      "delta_A": 1,
+      "delta_B": 1,
+      "breakpoint_probes": 1,
+      "closed": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 0,
+      "delta_A": 1,
+      "delta_B": 4,
+      "breakpoint_probes": 1,
+      "closed": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 0,
+      "delta_A": 1,
+      "delta_B": 5,
+      "breakpoint_probes": 1,
+      "closed": {
+        "bounds": [
+          0,
+          4
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 0,
+      "delta_A": 1,
+      "delta_B": 6,
+      "breakpoint_probes": 1,
+      "closed": {
+        "bounds": [
+          0,
+          4
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          4
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 0,
+      "delta_A": 4,
+      "delta_B": 0,
+      "breakpoint_probes": 1,
+      "closed": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 0,
+      "delta_A": 4,
+      "delta_B": 1,
+      "breakpoint_probes": 1,
+      "closed": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 0,
+      "delta_A": 4,
+      "delta_B": 4,
+      "breakpoint_probes": 1,
+      "closed": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 0,
+      "delta_A": 4,
+      "delta_B": 5,
+      "breakpoint_probes": 1,
+      "closed": {
+        "bounds": [
+          0,
+          4
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 0,
+      "delta_A": 4,
+      "delta_B": 6,
+      "breakpoint_probes": 1,
+      "closed": {
+        "bounds": [
+          0,
+          4
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          4
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 0,
+      "delta_A": 5,
+      "delta_B": 0,
+      "breakpoint_probes": 1,
+      "closed": {
+        "bounds": [
+          -4,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 0,
+      "delta_A": 5,
+      "delta_B": 1,
+      "breakpoint_probes": 1,
+      "closed": {
+        "bounds": [
+          -4,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 0,
+      "delta_A": 5,
+      "delta_B": 4,
+      "breakpoint_probes": 1,
+      "closed": {
+        "bounds": [
+          -4,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 0,
+      "delta_A": 5,
+      "delta_B": 5,
+      "breakpoint_probes": 1,
+      "closed": {
+        "bounds": [
+          -4,
+          4
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 0,
+      "delta_A": 5,
+      "delta_B": 6,
+      "breakpoint_probes": 1,
+      "closed": {
+        "bounds": [
+          -4,
+          4
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          4
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 0,
+      "delta_A": 6,
+      "delta_B": 0,
+      "breakpoint_probes": 1,
+      "closed": {
+        "bounds": [
+          -4,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          -4,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 0,
+      "delta_A": 6,
+      "delta_B": 1,
+      "breakpoint_probes": 1,
+      "closed": {
+        "bounds": [
+          -4,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          -4,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 0,
+      "delta_A": 6,
+      "delta_B": 4,
+      "breakpoint_probes": 1,
+      "closed": {
+        "bounds": [
+          -4,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          -4,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 0,
+      "delta_A": 6,
+      "delta_B": 5,
+      "breakpoint_probes": 1,
+      "closed": {
+        "bounds": [
+          -4,
+          4
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          -4,
+          0
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 0,
+      "delta_A": 6,
+      "delta_B": 6,
+      "breakpoint_probes": 1,
+      "closed": {
+        "bounds": [
+          -4,
+          4
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          -4,
+          4
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 1,
+      "delta_A": 0,
+      "delta_B": 0,
+      "breakpoint_probes": 3,
+      "closed": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      }
+    },
+    {
+      "gamma": 1,
+      "delta_A": 0,
+      "delta_B": 1,
+      "breakpoint_probes": 3,
+      "closed": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      }
+    },
+    {
+      "gamma": 1,
+      "delta_A": 0,
+      "delta_B": 4,
+      "breakpoint_probes": 3,
+      "closed": {
+        "bounds": [
+          0,
+          2
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      }
+    },
+    {
+      "gamma": 1,
+      "delta_A": 0,
+      "delta_B": 5,
+      "breakpoint_probes": 5,
+      "closed": {
+        "bounds": [
+          0,
+          4
+        ],
+        "g_witness": [
+          -1,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          2
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      }
+    },
+    {
+      "gamma": 1,
+      "delta_A": 0,
+      "delta_B": 6,
+      "breakpoint_probes": 3,
+      "closed": {
+        "bounds": [
+          0,
+          4
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          4
+        ],
+        "g_witness": [
+          -1,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 1,
+      "delta_A": 1,
+      "delta_B": 0,
+      "breakpoint_probes": 3,
+      "closed": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      }
+    },
+    {
+      "gamma": 1,
+      "delta_A": 1,
+      "delta_B": 1,
+      "breakpoint_probes": 3,
+      "closed": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      }
+    },
+    {
+      "gamma": 1,
+      "delta_A": 1,
+      "delta_B": 4,
+      "breakpoint_probes": 3,
+      "closed": {
+        "bounds": [
+          0,
+          2
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      }
+    },
+    {
+      "gamma": 1,
+      "delta_A": 1,
+      "delta_B": 5,
+      "breakpoint_probes": 5,
+      "closed": {
+        "bounds": [
+          0,
+          4
+        ],
+        "g_witness": [
+          -1,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          2
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      }
+    },
+    {
+      "gamma": 1,
+      "delta_A": 1,
+      "delta_B": 6,
+      "breakpoint_probes": 3,
+      "closed": {
+        "bounds": [
+          0,
+          4
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          4
+        ],
+        "g_witness": [
+          -1,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 1,
+      "delta_A": 4,
+      "delta_B": 0,
+      "breakpoint_probes": 3,
+      "closed": {
+        "bounds": [
+          -2,
+          0
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      }
+    },
+    {
+      "gamma": 1,
+      "delta_A": 4,
+      "delta_B": 1,
+      "breakpoint_probes": 3,
+      "closed": {
+        "bounds": [
+          -2,
+          0
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      }
+    },
+    {
+      "gamma": 1,
+      "delta_A": 4,
+      "delta_B": 4,
+      "breakpoint_probes": 3,
+      "closed": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      }
+    },
+    {
+      "gamma": 1,
+      "delta_A": 4,
+      "delta_B": 5,
+      "breakpoint_probes": 5,
+      "closed": {
+        "bounds": [
+          -2,
+          4
+        ],
+        "g_witness": [
+          -1,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          2
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      }
+    },
+    {
+      "gamma": 1,
+      "delta_A": 4,
+      "delta_B": 6,
+      "breakpoint_probes": 3,
+      "closed": {
+        "bounds": [
+          -2,
+          4
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          4
+        ],
+        "g_witness": [
+          -1,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 1,
+      "delta_A": 5,
+      "delta_B": 0,
+      "breakpoint_probes": 5,
+      "closed": {
+        "bounds": [
+          -4,
+          0
+        ],
+        "g_witness": [
+          0,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          0
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      }
+    },
+    {
+      "gamma": 1,
+      "delta_A": 5,
+      "delta_B": 1,
+      "breakpoint_probes": 5,
+      "closed": {
+        "bounds": [
+          -4,
+          0
+        ],
+        "g_witness": [
+          0,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          0
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      }
+    },
+    {
+      "gamma": 1,
+      "delta_A": 5,
+      "delta_B": 4,
+      "breakpoint_probes": 5,
+      "closed": {
+        "bounds": [
+          -4,
+          2
+        ],
+        "g_witness": [
+          0,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          0
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      }
+    },
+    {
+      "gamma": 1,
+      "delta_A": 5,
+      "delta_B": 5,
+      "breakpoint_probes": 5,
+      "closed": {
+        "bounds": [
+          -4,
+          4
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      }
+    },
+    {
+      "gamma": 1,
+      "delta_A": 5,
+      "delta_B": 6,
+      "breakpoint_probes": 5,
+      "closed": {
+        "bounds": [
+          -4,
+          4
+        ],
+        "g_witness": [
+          0,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          4
+        ],
+        "g_witness": [
+          -1,
+          -0.5
+        ]
+      }
+    },
+    {
+      "gamma": 1,
+      "delta_A": 6,
+      "delta_B": 0,
+      "breakpoint_probes": 3,
+      "closed": {
+        "bounds": [
+          -4,
+          0
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          -4,
+          0
+        ],
+        "g_witness": [
+          0,
+          -1
+        ]
+      }
+    },
+    {
+      "gamma": 1,
+      "delta_A": 6,
+      "delta_B": 1,
+      "breakpoint_probes": 3,
+      "closed": {
+        "bounds": [
+          -4,
+          0
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          -4,
+          0
+        ],
+        "g_witness": [
+          0,
+          -1
+        ]
+      }
+    },
+    {
+      "gamma": 1,
+      "delta_A": 6,
+      "delta_B": 4,
+      "breakpoint_probes": 3,
+      "closed": {
+        "bounds": [
+          -4,
+          2
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          -4,
+          0
+        ],
+        "g_witness": [
+          0,
+          -1
+        ]
+      }
+    },
+    {
+      "gamma": 1,
+      "delta_A": 6,
+      "delta_B": 5,
+      "breakpoint_probes": 5,
+      "closed": {
+        "bounds": [
+          -4,
+          4
+        ],
+        "g_witness": [
+          -1,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          -4,
+          2
+        ],
+        "g_witness": [
+          -0.5,
+          -1
+        ]
+      }
+    },
+    {
+      "gamma": 1,
+      "delta_A": 6,
+      "delta_B": 6,
+      "breakpoint_probes": 3,
+      "closed": {
+        "bounds": [
+          -4,
+          4
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          -4,
+          4
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 4,
+      "delta_A": 0,
+      "delta_B": 0,
+      "breakpoint_probes": 3,
+      "closed": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          -4,
+          -4
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          -4,
+          -4
+        ]
+      }
+    },
+    {
+      "gamma": 4,
+      "delta_A": 0,
+      "delta_B": 1,
+      "breakpoint_probes": 3,
+      "closed": {
+        "bounds": [
+          0,
+          2
+        ],
+        "g_witness": [
+          -4,
+          -4
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          -4,
+          -4
+        ]
+      }
+    },
+    {
+      "gamma": 4,
+      "delta_A": 0,
+      "delta_B": 4,
+      "breakpoint_probes": 7,
+      "closed": {
+        "bounds": [
+          0,
+          2
+        ],
+        "g_witness": [
+          -4,
+          -4
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          2
+        ],
+        "g_witness": [
+          -4,
+          -4
+        ]
+      }
+    },
+    {
+      "gamma": 4,
+      "delta_A": 0,
+      "delta_B": 5,
+      "breakpoint_probes": 5,
+      "closed": {
+        "bounds": [
+          0,
+          4
+        ],
+        "g_witness": [
+          -4,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          2
+        ],
+        "g_witness": [
+          -4,
+          -4
+        ]
+      }
+    },
+    {
+      "gamma": 4,
+      "delta_A": 0,
+      "delta_B": 6,
+      "breakpoint_probes": 7,
+      "closed": {
+        "bounds": [
+          0,
+          4
+        ],
+        "g_witness": [
+          -4,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          4
+        ],
+        "g_witness": [
+          -4,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 4,
+      "delta_A": 1,
+      "delta_B": 0,
+      "breakpoint_probes": 3,
+      "closed": {
+        "bounds": [
+          -2,
+          0
+        ],
+        "g_witness": [
+          -4,
+          -4
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          -4,
+          -4
+        ]
+      }
+    },
+    {
+      "gamma": 4,
+      "delta_A": 1,
+      "delta_B": 1,
+      "breakpoint_probes": 3,
+      "closed": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -4,
+          -4
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          -4,
+          -4
+        ]
+      }
+    },
+    {
+      "gamma": 4,
+      "delta_A": 1,
+      "delta_B": 4,
+      "breakpoint_probes": 7,
+      "closed": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -4,
+          -4
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          2
+        ],
+        "g_witness": [
+          -4,
+          -4
+        ]
+      }
+    },
+    {
+      "gamma": 4,
+      "delta_A": 1,
+      "delta_B": 5,
+      "breakpoint_probes": 5,
+      "closed": {
+        "bounds": [
+          -2,
+          4
+        ],
+        "g_witness": [
+          -4,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          2
+        ],
+        "g_witness": [
+          -4,
+          -4
+        ]
+      }
+    },
+    {
+      "gamma": 4,
+      "delta_A": 1,
+      "delta_B": 6,
+      "breakpoint_probes": 7,
+      "closed": {
+        "bounds": [
+          -2,
+          4
+        ],
+        "g_witness": [
+          -4,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          4
+        ],
+        "g_witness": [
+          -4,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 4,
+      "delta_A": 4,
+      "delta_B": 0,
+      "breakpoint_probes": 7,
+      "closed": {
+        "bounds": [
+          -2,
+          0
+        ],
+        "g_witness": [
+          -4,
+          -4
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          0
+        ],
+        "g_witness": [
+          -4,
+          -4
+        ]
+      }
+    },
+    {
+      "gamma": 4,
+      "delta_A": 4,
+      "delta_B": 1,
+      "breakpoint_probes": 7,
+      "closed": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -4,
+          -4
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          0
+        ],
+        "g_witness": [
+          -4,
+          -4
+        ]
+      }
+    },
+    {
+      "gamma": 4,
+      "delta_A": 4,
+      "delta_B": 4,
+      "breakpoint_probes": 7,
+      "closed": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -4,
+          -4
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -4,
+          -4
+        ]
+      }
+    },
+    {
+      "gamma": 4,
+      "delta_A": 4,
+      "delta_B": 5,
+      "breakpoint_probes": 9,
+      "closed": {
+        "bounds": [
+          -2,
+          4
+        ],
+        "g_witness": [
+          -4,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -4,
+          -4
+        ]
+      }
+    },
+    {
+      "gamma": 4,
+      "delta_A": 4,
+      "delta_B": 6,
+      "breakpoint_probes": 7,
+      "closed": {
+        "bounds": [
+          -2,
+          4
+        ],
+        "g_witness": [
+          -4,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          4
+        ],
+        "g_witness": [
+          -4,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 4,
+      "delta_A": 5,
+      "delta_B": 0,
+      "breakpoint_probes": 5,
+      "closed": {
+        "bounds": [
+          -4,
+          0
+        ],
+        "g_witness": [
+          0,
+          -4
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          0
+        ],
+        "g_witness": [
+          -4,
+          -4
+        ]
+      }
+    },
+    {
+      "gamma": 4,
+      "delta_A": 5,
+      "delta_B": 1,
+      "breakpoint_probes": 5,
+      "closed": {
+        "bounds": [
+          -4,
+          2
+        ],
+        "g_witness": [
+          0,
+          -4
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          0
+        ],
+        "g_witness": [
+          -4,
+          -4
+        ]
+      }
+    },
+    {
+      "gamma": 4,
+      "delta_A": 5,
+      "delta_B": 4,
+      "breakpoint_probes": 9,
+      "closed": {
+        "bounds": [
+          -4,
+          2
+        ],
+        "g_witness": [
+          0,
+          -4
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -4,
+          -4
+        ]
+      }
+    },
+    {
+      "gamma": 4,
+      "delta_A": 5,
+      "delta_B": 5,
+      "breakpoint_probes": 5,
+      "closed": {
+        "bounds": [
+          -4,
+          4
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -4,
+          -4
+        ]
+      }
+    },
+    {
+      "gamma": 4,
+      "delta_A": 5,
+      "delta_B": 6,
+      "breakpoint_probes": 9,
+      "closed": {
+        "bounds": [
+          -4,
+          4
+        ],
+        "g_witness": [
+          0,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          4
+        ],
+        "g_witness": [
+          -4,
+          -0.5
+        ]
+      }
+    },
+    {
+      "gamma": 4,
+      "delta_A": 6,
+      "delta_B": 0,
+      "breakpoint_probes": 7,
+      "closed": {
+        "bounds": [
+          -4,
+          0
+        ],
+        "g_witness": [
+          -1,
+          -4
+        ]
+      },
+      "open": {
+        "bounds": [
+          -4,
+          0
+        ],
+        "g_witness": [
+          0,
+          -4
+        ]
+      }
+    },
+    {
+      "gamma": 4,
+      "delta_A": 6,
+      "delta_B": 1,
+      "breakpoint_probes": 7,
+      "closed": {
+        "bounds": [
+          -4,
+          2
+        ],
+        "g_witness": [
+          -1,
+          -4
+        ]
+      },
+      "open": {
+        "bounds": [
+          -4,
+          0
+        ],
+        "g_witness": [
+          0,
+          -4
+        ]
+      }
+    },
+    {
+      "gamma": 4,
+      "delta_A": 6,
+      "delta_B": 4,
+      "breakpoint_probes": 7,
+      "closed": {
+        "bounds": [
+          -4,
+          2
+        ],
+        "g_witness": [
+          -1,
+          -4
+        ]
+      },
+      "open": {
+        "bounds": [
+          -4,
+          2
+        ],
+        "g_witness": [
+          0,
+          -4
+        ]
+      }
+    },
+    {
+      "gamma": 4,
+      "delta_A": 6,
+      "delta_B": 5,
+      "breakpoint_probes": 9,
+      "closed": {
+        "bounds": [
+          -4,
+          4
+        ],
+        "g_witness": [
+          -1,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          -4,
+          2
+        ],
+        "g_witness": [
+          -0.5,
+          -4
+        ]
+      }
+    },
+    {
+      "gamma": 4,
+      "delta_A": 6,
+      "delta_B": 6,
+      "breakpoint_probes": 7,
+      "closed": {
+        "bounds": [
+          -4,
+          4
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          -4,
+          4
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 5,
+      "delta_A": 0,
+      "delta_B": 0,
+      "breakpoint_probes": 3,
+      "closed": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          -5,
+          -5
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          -5,
+          -5
+        ]
+      }
+    },
+    {
+      "gamma": 5,
+      "delta_A": 0,
+      "delta_B": 1,
+      "breakpoint_probes": 7,
+      "closed": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -5,
+          -4.5
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          2
+        ],
+        "g_witness": [
+          -5,
+          -5
+        ]
+      }
+    },
+    {
+      "gamma": 5,
+      "delta_A": 0,
+      "delta_B": 4,
+      "breakpoint_probes": 7,
+      "closed": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -5,
+          -3
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          2
+        ],
+        "g_witness": [
+          -5,
+          -5
+        ]
+      }
+    },
+    {
+      "gamma": 5,
+      "delta_A": 0,
+      "delta_B": 5,
+      "breakpoint_probes": 5,
+      "closed": {
+        "bounds": [
+          -2,
+          4
+        ],
+        "g_witness": [
+          -5,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          2
+        ],
+        "g_witness": [
+          -5,
+          -5
+        ]
+      }
+    },
+    {
+      "gamma": 5,
+      "delta_A": 0,
+      "delta_B": 6,
+      "breakpoint_probes": 7,
+      "closed": {
+        "bounds": [
+          -2,
+          4
+        ],
+        "g_witness": [
+          -5,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          4
+        ],
+        "g_witness": [
+          -5,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 5,
+      "delta_A": 1,
+      "delta_B": 0,
+      "breakpoint_probes": 7,
+      "closed": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -4.5,
+          -5
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          0
+        ],
+        "g_witness": [
+          -5,
+          -5
+        ]
+      }
+    },
+    {
+      "gamma": 5,
+      "delta_A": 1,
+      "delta_B": 1,
+      "breakpoint_probes": 7,
+      "closed": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -5,
+          -5
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -5,
+          -5
+        ]
+      }
+    },
+    {
+      "gamma": 5,
+      "delta_A": 1,
+      "delta_B": 4,
+      "breakpoint_probes": 11,
+      "closed": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -5,
+          -5
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -5,
+          -5
+        ]
+      }
+    },
+    {
+      "gamma": 5,
+      "delta_A": 1,
+      "delta_B": 5,
+      "breakpoint_probes": 9,
+      "closed": {
+        "bounds": [
+          -2,
+          4
+        ],
+        "g_witness": [
+          -5,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -5,
+          -5
+        ]
+      }
+    },
+    {
+      "gamma": 5,
+      "delta_A": 1,
+      "delta_B": 6,
+      "breakpoint_probes": 11,
+      "closed": {
+        "bounds": [
+          -2,
+          4
+        ],
+        "g_witness": [
+          -5,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          4
+        ],
+        "g_witness": [
+          -5,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 5,
+      "delta_A": 4,
+      "delta_B": 0,
+      "breakpoint_probes": 7,
+      "closed": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -3,
+          -5
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          0
+        ],
+        "g_witness": [
+          -5,
+          -5
+        ]
+      }
+    },
+    {
+      "gamma": 5,
+      "delta_A": 4,
+      "delta_B": 1,
+      "breakpoint_probes": 11,
+      "closed": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -5,
+          -5
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -5,
+          -5
+        ]
+      }
+    },
+    {
+      "gamma": 5,
+      "delta_A": 4,
+      "delta_B": 4,
+      "breakpoint_probes": 7,
+      "closed": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -5,
+          -5
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -5,
+          -5
+        ]
+      }
+    },
+    {
+      "gamma": 5,
+      "delta_A": 4,
+      "delta_B": 5,
+      "breakpoint_probes": 9,
+      "closed": {
+        "bounds": [
+          -2,
+          4
+        ],
+        "g_witness": [
+          -5,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -5,
+          -5
+        ]
+      }
+    },
+    {
+      "gamma": 5,
+      "delta_A": 4,
+      "delta_B": 6,
+      "breakpoint_probes": 7,
+      "closed": {
+        "bounds": [
+          -2,
+          4
+        ],
+        "g_witness": [
+          -5,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          4
+        ],
+        "g_witness": [
+          -5,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 5,
+      "delta_A": 5,
+      "delta_B": 0,
+      "breakpoint_probes": 5,
+      "closed": {
+        "bounds": [
+          -4,
+          2
+        ],
+        "g_witness": [
+          0,
+          -5
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          0
+        ],
+        "g_witness": [
+          -5,
+          -5
+        ]
+      }
+    },
+    {
+      "gamma": 5,
+      "delta_A": 5,
+      "delta_B": 1,
+      "breakpoint_probes": 9,
+      "closed": {
+        "bounds": [
+          -4,
+          2
+        ],
+        "g_witness": [
+          0,
+          -5
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -5,
+          -5
+        ]
+      }
+    },
+    {
+      "gamma": 5,
+      "delta_A": 5,
+      "delta_B": 4,
+      "breakpoint_probes": 9,
+      "closed": {
+        "bounds": [
+          -4,
+          2
+        ],
+        "g_witness": [
+          0,
+          -5
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -5,
+          -5
+        ]
+      }
+    },
+    {
+      "gamma": 5,
+      "delta_A": 5,
+      "delta_B": 5,
+      "breakpoint_probes": 5,
+      "closed": {
+        "bounds": [
+          -4,
+          4
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -5,
+          -5
+        ]
+      }
+    },
+    {
+      "gamma": 5,
+      "delta_A": 5,
+      "delta_B": 6,
+      "breakpoint_probes": 9,
+      "closed": {
+        "bounds": [
+          -4,
+          4
+        ],
+        "g_witness": [
+          0,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          4
+        ],
+        "g_witness": [
+          -5,
+          -0.5
+        ]
+      }
+    },
+    {
+      "gamma": 5,
+      "delta_A": 6,
+      "delta_B": 0,
+      "breakpoint_probes": 7,
+      "closed": {
+        "bounds": [
+          -4,
+          2
+        ],
+        "g_witness": [
+          -1,
+          -5
+        ]
+      },
+      "open": {
+        "bounds": [
+          -4,
+          0
+        ],
+        "g_witness": [
+          0,
+          -5
+        ]
+      }
+    },
+    {
+      "gamma": 5,
+      "delta_A": 6,
+      "delta_B": 1,
+      "breakpoint_probes": 11,
+      "closed": {
+        "bounds": [
+          -4,
+          2
+        ],
+        "g_witness": [
+          -1,
+          -5
+        ]
+      },
+      "open": {
+        "bounds": [
+          -4,
+          2
+        ],
+        "g_witness": [
+          0,
+          -5
+        ]
+      }
+    },
+    {
+      "gamma": 5,
+      "delta_A": 6,
+      "delta_B": 4,
+      "breakpoint_probes": 7,
+      "closed": {
+        "bounds": [
+          -4,
+          2
+        ],
+        "g_witness": [
+          -1,
+          -5
+        ]
+      },
+      "open": {
+        "bounds": [
+          -4,
+          2
+        ],
+        "g_witness": [
+          0,
+          -5
+        ]
+      }
+    },
+    {
+      "gamma": 5,
+      "delta_A": 6,
+      "delta_B": 5,
+      "breakpoint_probes": 9,
+      "closed": {
+        "bounds": [
+          -4,
+          4
+        ],
+        "g_witness": [
+          -1,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          -4,
+          2
+        ],
+        "g_witness": [
+          -0.5,
+          -5
+        ]
+      }
+    },
+    {
+      "gamma": 5,
+      "delta_A": 6,
+      "delta_B": 6,
+      "breakpoint_probes": 7,
+      "closed": {
+        "bounds": [
+          -4,
+          4
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          -4,
+          4
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 6,
+      "delta_A": 0,
+      "delta_B": 0,
+      "breakpoint_probes": 7,
+      "closed": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          -6,
+          -6
+        ]
+      },
+      "open": {
+        "bounds": [
+          0,
+          0
+        ],
+        "g_witness": [
+          -6,
+          -6
+        ]
+      }
+    },
+    {
+      "gamma": 6,
+      "delta_A": 0,
+      "delta_B": 1,
+      "breakpoint_probes": 11,
+      "closed": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -5.5,
+          -4.5
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -6,
+          -5
+        ]
+      }
+    },
+    {
+      "gamma": 6,
+      "delta_A": 0,
+      "delta_B": 4,
+      "breakpoint_probes": 11,
+      "closed": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -6,
+          -3
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -6,
+          -5
+        ]
+      }
+    },
+    {
+      "gamma": 6,
+      "delta_A": 0,
+      "delta_B": 5,
+      "breakpoint_probes": 9,
+      "closed": {
+        "bounds": [
+          -2,
+          4
+        ],
+        "g_witness": [
+          -6,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -6,
+          -5
+        ]
+      }
+    },
+    {
+      "gamma": 6,
+      "delta_A": 0,
+      "delta_B": 6,
+      "breakpoint_probes": 11,
+      "closed": {
+        "bounds": [
+          -2,
+          4
+        ],
+        "g_witness": [
+          -6,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          4
+        ],
+        "g_witness": [
+          -6,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 6,
+      "delta_A": 1,
+      "delta_B": 0,
+      "breakpoint_probes": 11,
+      "closed": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -4.5,
+          -5.5
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -5,
+          -6
+        ]
+      }
+    },
+    {
+      "gamma": 6,
+      "delta_A": 1,
+      "delta_B": 1,
+      "breakpoint_probes": 7,
+      "closed": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -5,
+          -5
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -6,
+          -6
+        ]
+      }
+    },
+    {
+      "gamma": 6,
+      "delta_A": 1,
+      "delta_B": 4,
+      "breakpoint_probes": 11,
+      "closed": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -6,
+          -5
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -6,
+          -6
+        ]
+      }
+    },
+    {
+      "gamma": 6,
+      "delta_A": 1,
+      "delta_B": 5,
+      "breakpoint_probes": 9,
+      "closed": {
+        "bounds": [
+          -2,
+          4
+        ],
+        "g_witness": [
+          -6,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -6,
+          -6
+        ]
+      }
+    },
+    {
+      "gamma": 6,
+      "delta_A": 1,
+      "delta_B": 6,
+      "breakpoint_probes": 11,
+      "closed": {
+        "bounds": [
+          -2,
+          4
+        ],
+        "g_witness": [
+          -6,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          4
+        ],
+        "g_witness": [
+          -6,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 6,
+      "delta_A": 4,
+      "delta_B": 0,
+      "breakpoint_probes": 11,
+      "closed": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -3,
+          -6
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -5,
+          -6
+        ]
+      }
+    },
+    {
+      "gamma": 6,
+      "delta_A": 4,
+      "delta_B": 1,
+      "breakpoint_probes": 11,
+      "closed": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -5,
+          -6
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -6,
+          -6
+        ]
+      }
+    },
+    {
+      "gamma": 6,
+      "delta_A": 4,
+      "delta_B": 4,
+      "breakpoint_probes": 7,
+      "closed": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -6,
+          -6
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -6,
+          -6
+        ]
+      }
+    },
+    {
+      "gamma": 6,
+      "delta_A": 4,
+      "delta_B": 5,
+      "breakpoint_probes": 9,
+      "closed": {
+        "bounds": [
+          -2,
+          4
+        ],
+        "g_witness": [
+          -6,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -6,
+          -6
+        ]
+      }
+    },
+    {
+      "gamma": 6,
+      "delta_A": 4,
+      "delta_B": 6,
+      "breakpoint_probes": 7,
+      "closed": {
+        "bounds": [
+          -2,
+          4
+        ],
+        "g_witness": [
+          -6,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          4
+        ],
+        "g_witness": [
+          -6,
+          0
+        ]
+      }
+    },
+    {
+      "gamma": 6,
+      "delta_A": 5,
+      "delta_B": 0,
+      "breakpoint_probes": 9,
+      "closed": {
+        "bounds": [
+          -4,
+          2
+        ],
+        "g_witness": [
+          0,
+          -6
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -5,
+          -6
+        ]
+      }
+    },
+    {
+      "gamma": 6,
+      "delta_A": 5,
+      "delta_B": 1,
+      "breakpoint_probes": 9,
+      "closed": {
+        "bounds": [
+          -4,
+          2
+        ],
+        "g_witness": [
+          0,
+          -6
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -6,
+          -6
+        ]
+      }
+    },
+    {
+      "gamma": 6,
+      "delta_A": 5,
+      "delta_B": 4,
+      "breakpoint_probes": 9,
+      "closed": {
+        "bounds": [
+          -4,
+          2
+        ],
+        "g_witness": [
+          0,
+          -6
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -6,
+          -6
+        ]
+      }
+    },
+    {
+      "gamma": 6,
+      "delta_A": 5,
+      "delta_B": 5,
+      "breakpoint_probes": 5,
+      "closed": {
+        "bounds": [
+          -4,
+          4
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          2
+        ],
+        "g_witness": [
+          -6,
+          -6
+        ]
+      }
+    },
+    {
+      "gamma": 6,
+      "delta_A": 5,
+      "delta_B": 6,
+      "breakpoint_probes": 9,
+      "closed": {
+        "bounds": [
+          -4,
+          4
+        ],
+        "g_witness": [
+          0,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          -2,
+          4
+        ],
+        "g_witness": [
+          -6,
+          -0.5
+        ]
+      }
+    },
+    {
+      "gamma": 6,
+      "delta_A": 6,
+      "delta_B": 0,
+      "breakpoint_probes": 11,
+      "closed": {
+        "bounds": [
+          -4,
+          2
+        ],
+        "g_witness": [
+          -1,
+          -6
+        ]
+      },
+      "open": {
+        "bounds": [
+          -4,
+          2
+        ],
+        "g_witness": [
+          0,
+          -6
+        ]
+      }
+    },
+    {
+      "gamma": 6,
+      "delta_A": 6,
+      "delta_B": 1,
+      "breakpoint_probes": 11,
+      "closed": {
+        "bounds": [
+          -4,
+          2
+        ],
+        "g_witness": [
+          -1,
+          -6
+        ]
+      },
+      "open": {
+        "bounds": [
+          -4,
+          2
+        ],
+        "g_witness": [
+          0,
+          -6
+        ]
+      }
+    },
+    {
+      "gamma": 6,
+      "delta_A": 6,
+      "delta_B": 4,
+      "breakpoint_probes": 7,
+      "closed": {
+        "bounds": [
+          -4,
+          2
+        ],
+        "g_witness": [
+          -1,
+          -6
+        ]
+      },
+      "open": {
+        "bounds": [
+          -4,
+          2
+        ],
+        "g_witness": [
+          0,
+          -6
+        ]
+      }
+    },
+    {
+      "gamma": 6,
+      "delta_A": 6,
+      "delta_B": 5,
+      "breakpoint_probes": 9,
+      "closed": {
+        "bounds": [
+          -4,
+          4
+        ],
+        "g_witness": [
+          -1,
+          0
+        ]
+      },
+      "open": {
+        "bounds": [
+          -4,
+          2
+        ],
+        "g_witness": [
+          -0.5,
+          -6
+        ]
+      }
+    },
+    {
+      "gamma": 6,
+      "delta_A": 6,
+      "delta_B": 6,
+      "breakpoint_probes": 7,
+      "closed": {
+        "bounds": [
+          -4,
+          4
+        ],
+        "g_witness": [
+          -1,
+          -1
+        ]
+      },
+      "open": {
+        "bounds": [
+          -4,
+          4
+        ],
+        "g_witness": [
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "actual_gamma": null,
+  "actual_delta_A": null,
+  "actual_delta_B": null,
+  "actual_sensing": null,
+  "next": "Analyze asymmetry of signed bounds and positive/negative witnesses under finite noise assumptions."
+}
