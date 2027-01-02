@@ -1,0 +1,59 @@
+{
+  "packet": "LM-STRATEGY-G0-R290",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "additive strategy, not duplicate A11/B5",
+  "source": {
+    "creator": "World Bank",
+    "url": "https://documents1.worldbank.org/curated/en/912421468303648948/pdf/multi0page.pdf#page=7",
+    "locator": "1976 report1280a-TH country data p7, 1975 sector value added and estimated labor force, visually verified; separate 1970 water and 1971 electricity",
+    "rights": "Public Disclosure Authorized historically restricted; selective data facts citation only"
+  },
+  "historical_context": {
+    "year": 1975,
+    "agriculture": {
+      "value_added_pct_tenths": 313,
+      "labor_pct_tenths": 757,
+      "published_value_added_per_worker_usd": 340
+    },
+    "industry": {
+      "value_added_pct_tenths": 304,
+      "labor_pct_tenths": 79,
+      "published_value_added_per_worker_usd": 3170
+    },
+    "services": {
+      "value_added_pct_tenths": 383,
+      "labor_pct_tenths": 164,
+      "published_value_added_per_worker_usd": 1930
+    },
+    "published_avg_per_worker": 820,
+    "water_urban_pct_1970": 45,
+    "water_rural_pct_1970": 15,
+    "access_electric_bangkok_pct_1971": 63,
+    "access_electric_other_provinces_pct_1971": 13
+  },
+  "derived": {
+    "industry_agri_va_per_worker_ratio": "317/34",
+    "industry_value_added_share_over_workforce_share": "304/79",
+    "agri_value_added_share_over_workforce_share": "313/757",
+    "services_value_added_share_over_workforce_share": "383/164",
+    "water_gap_percentage_points": 30,
+    "water_ratio": 3,
+    "electricity_gap_percentage_points": 50
+  },
+  "scope": "National historical value added per worker, current USD for 1975, estimated labor force; neither wages nor income nor local business return. Water, electricity compare distinct geography/years; not causal mechanism. Do not transport sector productivity ratios into local forecasts.",
+  "strategy_next": {
+    "G0": "Track local per-lot measured mass and externally verified payment; paid/not paid separate",
+    "G1": "Independent buyer criteria and lifecycle",
+    "G3": "Net retained local wages, grower income and reinvestment without double count; buffer no-high-grade market scenario",
+    "G4": "Local household water and utilities and cost data by baseline geography; voluntary participation"
+  },
+  "actual": {
+    "local_agriculture_income": null,
+    "local_industry_income": null,
+    "local_buyer_orders": null,
+    "local_paid_lot": null,
+    "local_water_service": null,
+    "local_gold_revenue": 0,
+    "city_growth": null
+  }
+}

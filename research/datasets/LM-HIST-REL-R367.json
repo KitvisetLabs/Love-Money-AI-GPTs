@@ -1,0 +1,85 @@
+{
+  "packet": "LM-HIST-REL-R367",
+  "research_owner": "Kanutsanan Pongpanna",
+  "track": "A-core historical finance",
+  "year": 1971,
+  "unit": "tenths of million THB",
+  "sources": [
+    {
+      "creator": "IBRD/IDA, Bank of Thailand printed source",
+      "url": "https://documents1.worldbank.org/curated/en/930061468334298503/pdf/multi0page.pdf#page=25",
+      "locator": "1974-10-11 report542-TH Table3.1 p25, visual 1971 column",
+      "rights": "Public Disclosure Authorized with historical restriction; numeric facts and citation only"
+    },
+    {
+      "creator": "World Bank, Bank of Thailand printed source",
+      "url": "https://documents1.worldbank.org/curated/en/912421468303648948/pdf/multi0page.pdf#page=90",
+      "locator": "1976-10-29 report1280a-TH Table3.1 p90, visual 1971 column",
+      "rights": "Public Disclosure Authorized historical restricted notice; no PDF/table republication"
+    }
+  ],
+  "first": {
+    "trade": -99850,
+    "services": 54041,
+    "transfers": 9041,
+    "capital": 17362,
+    "errors": 12572,
+    "reserves": 6334,
+    "exports": 166980,
+    "imports": 266064,
+    "nonmonetary_gold_imports": 266,
+    "private_capital": 14404,
+    "public_capital": 2958
+  },
+  "later": {
+    "trade": -99409,
+    "services": 54041,
+    "transfers": 9041,
+    "capital": 17331,
+    "errors": 12662,
+    "reserves": 6334,
+    "exports": 166921,
+    "imports": 266064,
+    "nonmonetary_gold_imports": 266,
+    "private_capital": 14631,
+    "public_capital": 2700
+  },
+  "first_derived": {
+    "trade_components": -99350,
+    "printed_trade_residual": -500,
+    "printed_closure": -500,
+    "component_closure": 0,
+    "capital_component_residual": 0
+  },
+  "later_derived": {
+    "trade_components": -99409,
+    "printed_trade_residual": 0,
+    "printed_closure": 0,
+    "component_closure": 0,
+    "capital_component_residual": 0
+  },
+  "edition_delta": {
+    "trade": 441,
+    "services": 0,
+    "transfers": 0,
+    "capital": -31,
+    "errors": 90,
+    "reserves": 0,
+    "exports": -59,
+    "imports": 0,
+    "nonmonetary_gold_imports": 0,
+    "private_capital": 227,
+    "public_capital": -258
+  },
+  "scope": "1974 printed trade -9985.0 vs components -9935.0; printed account closure -50.0, component closure zero. 1976 printed trade -9940.9 and component/printed closure zero. Difference +44.1 printed vs -5.9 component, exactly 50.0 mismatch. Capital changes -3.1 with private +22.7 and public -25.8; errors +9.0; no new flows implied.",
+  "gold_boundary": "Nonmonetary gold import 26.6 in both reports. This is a historical transaction category, not production, reserves, fusion capability or future gold income.",
+  "strategy_dependency": "G0 source consistency and G3 actual market/settlement before treating accounts as local retained value",
+  "limits": {
+    "actual_correction_mechanism": null,
+    "actual_trade_flow_revision_cause": null,
+    "actual_gold_production": null,
+    "actual_local_retained_value": null,
+    "actual_peace_effect": null
+  },
+  "next": "Compare 1972 vintage with 1976 report; distinguish source scope and category reclassifications."
+}
