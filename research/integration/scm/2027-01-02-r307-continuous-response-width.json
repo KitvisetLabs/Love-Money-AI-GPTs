@@ -1,0 +1,1367 @@
+{
+  "id": "SCM-R307",
+  "research_owner": "Kanutsanan Pongpanna",
+  "scope": "continuous trapezoid hypothetical toy only, no physical response or calibration, no people/devices",
+  "reported": [
+    40,
+    40,
+    60,
+    60
+  ],
+  "band": [
+    45,
+    55
+  ],
+  "definition": "f_w(x)=max(0,1-dist(x,[45,55])/w), w>0",
+  "constraints": "|A-q|,|B-q|≤δ; |A-B|≤κ",
+  "proof": "For q=40 and chosen δ, [40−δ,40+δ] ends at ≤46. Rising linear overlap L=max(0,min(40+δ,45)-max(40−δ,45−w)). Any paired contrast ≤min(κ,L)/w; attain with B at right overlap endpoint and A lower by min(κ,L). Reflect x↦100−x for q=60. All rows independent. Swapping A/B attains negative envelope.",
+  "rows": [
+    {
+      "delta": "49/10",
+      "kappa": "0",
+      "width": "1/10",
+      "rising_overlap": "0",
+      "contrast": "0",
+      "global_lipschitz_bound": "0",
+      "binary_closed_contrast": 0,
+      "witness_A": [
+        "40",
+        "40",
+        "60",
+        "60"
+      ],
+      "witness_B": [
+        "40",
+        "40",
+        "60",
+        "60"
+      ]
+    },
+    {
+      "delta": "49/10",
+      "kappa": "0",
+      "width": "1",
+      "rising_overlap": "9/10",
+      "contrast": "0",
+      "global_lipschitz_bound": "0",
+      "binary_closed_contrast": 0,
+      "witness_A": [
+        "449/10",
+        "449/10",
+        "551/10",
+        "551/10"
+      ],
+      "witness_B": [
+        "449/10",
+        "449/10",
+        "551/10",
+        "551/10"
+      ]
+    },
+    {
+      "delta": "49/10",
+      "kappa": "0",
+      "width": "5",
+      "rising_overlap": "49/10",
+      "contrast": "0",
+      "global_lipschitz_bound": "0",
+      "binary_closed_contrast": 0,
+      "witness_A": [
+        "449/10",
+        "449/10",
+        "551/10",
+        "551/10"
+      ],
+      "witness_B": [
+        "449/10",
+        "449/10",
+        "551/10",
+        "551/10"
+      ]
+    },
+    {
+      "delta": "49/10",
+      "kappa": "0",
+      "width": "10",
+      "rising_overlap": "49/5",
+      "contrast": "0",
+      "global_lipschitz_bound": "0",
+      "binary_closed_contrast": 0,
+      "witness_A": [
+        "449/10",
+        "449/10",
+        "551/10",
+        "551/10"
+      ],
+      "witness_B": [
+        "449/10",
+        "449/10",
+        "551/10",
+        "551/10"
+      ]
+    },
+    {
+      "delta": "49/10",
+      "kappa": "1/100",
+      "width": "1/10",
+      "rising_overlap": "0",
+      "contrast": "0",
+      "global_lipschitz_bound": "1/10",
+      "binary_closed_contrast": 0,
+      "witness_A": [
+        "40",
+        "40",
+        "60",
+        "60"
+      ],
+      "witness_B": [
+        "40",
+        "40",
+        "60",
+        "60"
+      ]
+    },
+    {
+      "delta": "49/10",
+      "kappa": "1/100",
+      "width": "1",
+      "rising_overlap": "9/10",
+      "contrast": "1/100",
+      "global_lipschitz_bound": "1/100",
+      "binary_closed_contrast": 0,
+      "witness_A": [
+        "4489/100",
+        "4489/100",
+        "5511/100",
+        "5511/100"
+      ],
+      "witness_B": [
+        "449/10",
+        "449/10",
+        "551/10",
+        "551/10"
+      ]
+    },
+    {
+      "delta": "49/10",
+      "kappa": "1/100",
+      "width": "5",
+      "rising_overlap": "49/10",
+      "contrast": "1/500",
+      "global_lipschitz_bound": "1/500",
+      "binary_closed_contrast": 0,
+      "witness_A": [
+        "4489/100",
+        "4489/100",
+        "5511/100",
+        "5511/100"
+      ],
+      "witness_B": [
+        "449/10",
+        "449/10",
+        "551/10",
+        "551/10"
+      ]
+    },
+    {
+      "delta": "49/10",
+      "kappa": "1/100",
+      "width": "10",
+      "rising_overlap": "49/5",
+      "contrast": "1/1000",
+      "global_lipschitz_bound": "1/1000",
+      "binary_closed_contrast": 0,
+      "witness_A": [
+        "4489/100",
+        "4489/100",
+        "5511/100",
+        "5511/100"
+      ],
+      "witness_B": [
+        "449/10",
+        "449/10",
+        "551/10",
+        "551/10"
+      ]
+    },
+    {
+      "delta": "49/10",
+      "kappa": "1/10",
+      "width": "1/10",
+      "rising_overlap": "0",
+      "contrast": "0",
+      "global_lipschitz_bound": "1",
+      "binary_closed_contrast": 0,
+      "witness_A": [
+        "40",
+        "40",
+        "60",
+        "60"
+      ],
+      "witness_B": [
+        "40",
+        "40",
+        "60",
+        "60"
+      ]
+    },
+    {
+      "delta": "49/10",
+      "kappa": "1/10",
+      "width": "1",
+      "rising_overlap": "9/10",
+      "contrast": "1/10",
+      "global_lipschitz_bound": "1/10",
+      "binary_closed_contrast": 0,
+      "witness_A": [
+        "224/5",
+        "224/5",
+        "276/5",
+        "276/5"
+      ],
+      "witness_B": [
+        "449/10",
+        "449/10",
+        "551/10",
+        "551/10"
+      ]
+    },
+    {
+      "delta": "49/10",
+      "kappa": "1/10",
+      "width": "5",
+      "rising_overlap": "49/10",
+      "contrast": "1/50",
+      "global_lipschitz_bound": "1/50",
+      "binary_closed_contrast": 0,
+      "witness_A": [
+        "224/5",
+        "224/5",
+        "276/5",
+        "276/5"
+      ],
+      "witness_B": [
+        "449/10",
+        "449/10",
+        "551/10",
+        "551/10"
+      ]
+    },
+    {
+      "delta": "49/10",
+      "kappa": "1/10",
+      "width": "10",
+      "rising_overlap": "49/5",
+      "contrast": "1/100",
+      "global_lipschitz_bound": "1/100",
+      "binary_closed_contrast": 0,
+      "witness_A": [
+        "224/5",
+        "224/5",
+        "276/5",
+        "276/5"
+      ],
+      "witness_B": [
+        "449/10",
+        "449/10",
+        "551/10",
+        "551/10"
+      ]
+    },
+    {
+      "delta": "49/10",
+      "kappa": "1",
+      "width": "1/10",
+      "rising_overlap": "0",
+      "contrast": "0",
+      "global_lipschitz_bound": "1",
+      "binary_closed_contrast": 0,
+      "witness_A": [
+        "40",
+        "40",
+        "60",
+        "60"
+      ],
+      "witness_B": [
+        "40",
+        "40",
+        "60",
+        "60"
+      ]
+    },
+    {
+      "delta": "49/10",
+      "kappa": "1",
+      "width": "1",
+      "rising_overlap": "9/10",
+      "contrast": "9/10",
+      "global_lipschitz_bound": "1",
+      "binary_closed_contrast": 0,
+      "witness_A": [
+        "44",
+        "44",
+        "56",
+        "56"
+      ],
+      "witness_B": [
+        "449/10",
+        "449/10",
+        "551/10",
+        "551/10"
+      ]
+    },
+    {
+      "delta": "49/10",
+      "kappa": "1",
+      "width": "5",
+      "rising_overlap": "49/10",
+      "contrast": "1/5",
+      "global_lipschitz_bound": "1/5",
+      "binary_closed_contrast": 0,
+      "witness_A": [
+        "439/10",
+        "439/10",
+        "561/10",
+        "561/10"
+      ],
+      "witness_B": [
+        "449/10",
+        "449/10",
+        "551/10",
+        "551/10"
+      ]
+    },
+    {
+      "delta": "49/10",
+      "kappa": "1",
+      "width": "10",
+      "rising_overlap": "49/5",
+      "contrast": "1/10",
+      "global_lipschitz_bound": "1/10",
+      "binary_closed_contrast": 0,
+      "witness_A": [
+        "439/10",
+        "439/10",
+        "561/10",
+        "561/10"
+      ],
+      "witness_B": [
+        "449/10",
+        "449/10",
+        "551/10",
+        "551/10"
+      ]
+    },
+    {
+      "delta": "5",
+      "kappa": "0",
+      "width": "1/10",
+      "rising_overlap": "1/10",
+      "contrast": "0",
+      "global_lipschitz_bound": "0",
+      "binary_closed_contrast": 0,
+      "witness_A": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "5",
+      "kappa": "0",
+      "width": "1",
+      "rising_overlap": "1",
+      "contrast": "0",
+      "global_lipschitz_bound": "0",
+      "binary_closed_contrast": 0,
+      "witness_A": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "5",
+      "kappa": "0",
+      "width": "5",
+      "rising_overlap": "5",
+      "contrast": "0",
+      "global_lipschitz_bound": "0",
+      "binary_closed_contrast": 0,
+      "witness_A": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "5",
+      "kappa": "0",
+      "width": "10",
+      "rising_overlap": "10",
+      "contrast": "0",
+      "global_lipschitz_bound": "0",
+      "binary_closed_contrast": 0,
+      "witness_A": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "5",
+      "kappa": "1/100",
+      "width": "1/10",
+      "rising_overlap": "1/10",
+      "contrast": "1/10",
+      "global_lipschitz_bound": "1/10",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "4499/100",
+        "4499/100",
+        "5501/100",
+        "5501/100"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "5",
+      "kappa": "1/100",
+      "width": "1",
+      "rising_overlap": "1",
+      "contrast": "1/100",
+      "global_lipschitz_bound": "1/100",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "4499/100",
+        "4499/100",
+        "5501/100",
+        "5501/100"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "5",
+      "kappa": "1/100",
+      "width": "5",
+      "rising_overlap": "5",
+      "contrast": "1/500",
+      "global_lipschitz_bound": "1/500",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "4499/100",
+        "4499/100",
+        "5501/100",
+        "5501/100"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "5",
+      "kappa": "1/100",
+      "width": "10",
+      "rising_overlap": "10",
+      "contrast": "1/1000",
+      "global_lipschitz_bound": "1/1000",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "4499/100",
+        "4499/100",
+        "5501/100",
+        "5501/100"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "5",
+      "kappa": "1/10",
+      "width": "1/10",
+      "rising_overlap": "1/10",
+      "contrast": "1",
+      "global_lipschitz_bound": "1",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "449/10",
+        "449/10",
+        "551/10",
+        "551/10"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "5",
+      "kappa": "1/10",
+      "width": "1",
+      "rising_overlap": "1",
+      "contrast": "1/10",
+      "global_lipschitz_bound": "1/10",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "449/10",
+        "449/10",
+        "551/10",
+        "551/10"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "5",
+      "kappa": "1/10",
+      "width": "5",
+      "rising_overlap": "5",
+      "contrast": "1/50",
+      "global_lipschitz_bound": "1/50",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "449/10",
+        "449/10",
+        "551/10",
+        "551/10"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "5",
+      "kappa": "1/10",
+      "width": "10",
+      "rising_overlap": "10",
+      "contrast": "1/100",
+      "global_lipschitz_bound": "1/100",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "449/10",
+        "449/10",
+        "551/10",
+        "551/10"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "5",
+      "kappa": "1",
+      "width": "1/10",
+      "rising_overlap": "1/10",
+      "contrast": "1",
+      "global_lipschitz_bound": "1",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "449/10",
+        "449/10",
+        "551/10",
+        "551/10"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "5",
+      "kappa": "1",
+      "width": "1",
+      "rising_overlap": "1",
+      "contrast": "1",
+      "global_lipschitz_bound": "1",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "44",
+        "44",
+        "56",
+        "56"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "5",
+      "kappa": "1",
+      "width": "5",
+      "rising_overlap": "5",
+      "contrast": "1/5",
+      "global_lipschitz_bound": "1/5",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "44",
+        "44",
+        "56",
+        "56"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "5",
+      "kappa": "1",
+      "width": "10",
+      "rising_overlap": "10",
+      "contrast": "1/10",
+      "global_lipschitz_bound": "1/10",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "44",
+        "44",
+        "56",
+        "56"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "51/10",
+      "kappa": "0",
+      "width": "1/10",
+      "rising_overlap": "1/10",
+      "contrast": "0",
+      "global_lipschitz_bound": "0",
+      "binary_closed_contrast": 0,
+      "witness_A": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "51/10",
+      "kappa": "0",
+      "width": "1",
+      "rising_overlap": "1",
+      "contrast": "0",
+      "global_lipschitz_bound": "0",
+      "binary_closed_contrast": 0,
+      "witness_A": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "51/10",
+      "kappa": "0",
+      "width": "5",
+      "rising_overlap": "5",
+      "contrast": "0",
+      "global_lipschitz_bound": "0",
+      "binary_closed_contrast": 0,
+      "witness_A": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "51/10",
+      "kappa": "0",
+      "width": "10",
+      "rising_overlap": "10",
+      "contrast": "0",
+      "global_lipschitz_bound": "0",
+      "binary_closed_contrast": 0,
+      "witness_A": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "51/10",
+      "kappa": "1/100",
+      "width": "1/10",
+      "rising_overlap": "1/10",
+      "contrast": "1/10",
+      "global_lipschitz_bound": "1/10",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "4499/100",
+        "4499/100",
+        "5501/100",
+        "5501/100"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "51/10",
+      "kappa": "1/100",
+      "width": "1",
+      "rising_overlap": "1",
+      "contrast": "1/100",
+      "global_lipschitz_bound": "1/100",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "4499/100",
+        "4499/100",
+        "5501/100",
+        "5501/100"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "51/10",
+      "kappa": "1/100",
+      "width": "5",
+      "rising_overlap": "5",
+      "contrast": "1/500",
+      "global_lipschitz_bound": "1/500",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "4499/100",
+        "4499/100",
+        "5501/100",
+        "5501/100"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "51/10",
+      "kappa": "1/100",
+      "width": "10",
+      "rising_overlap": "10",
+      "contrast": "1/1000",
+      "global_lipschitz_bound": "1/1000",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "4499/100",
+        "4499/100",
+        "5501/100",
+        "5501/100"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "51/10",
+      "kappa": "1/10",
+      "width": "1/10",
+      "rising_overlap": "1/10",
+      "contrast": "1",
+      "global_lipschitz_bound": "1",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "449/10",
+        "449/10",
+        "551/10",
+        "551/10"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "51/10",
+      "kappa": "1/10",
+      "width": "1",
+      "rising_overlap": "1",
+      "contrast": "1/10",
+      "global_lipschitz_bound": "1/10",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "449/10",
+        "449/10",
+        "551/10",
+        "551/10"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "51/10",
+      "kappa": "1/10",
+      "width": "5",
+      "rising_overlap": "5",
+      "contrast": "1/50",
+      "global_lipschitz_bound": "1/50",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "449/10",
+        "449/10",
+        "551/10",
+        "551/10"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "51/10",
+      "kappa": "1/10",
+      "width": "10",
+      "rising_overlap": "10",
+      "contrast": "1/100",
+      "global_lipschitz_bound": "1/100",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "449/10",
+        "449/10",
+        "551/10",
+        "551/10"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "51/10",
+      "kappa": "1",
+      "width": "1/10",
+      "rising_overlap": "1/10",
+      "contrast": "1",
+      "global_lipschitz_bound": "1",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "449/10",
+        "449/10",
+        "551/10",
+        "551/10"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "51/10",
+      "kappa": "1",
+      "width": "1",
+      "rising_overlap": "1",
+      "contrast": "1",
+      "global_lipschitz_bound": "1",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "44",
+        "44",
+        "56",
+        "56"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "51/10",
+      "kappa": "1",
+      "width": "5",
+      "rising_overlap": "5",
+      "contrast": "1/5",
+      "global_lipschitz_bound": "1/5",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "44",
+        "44",
+        "56",
+        "56"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "51/10",
+      "kappa": "1",
+      "width": "10",
+      "rising_overlap": "10",
+      "contrast": "1/10",
+      "global_lipschitz_bound": "1/10",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "44",
+        "44",
+        "56",
+        "56"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "6",
+      "kappa": "0",
+      "width": "1/10",
+      "rising_overlap": "1/10",
+      "contrast": "0",
+      "global_lipschitz_bound": "0",
+      "binary_closed_contrast": 0,
+      "witness_A": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "6",
+      "kappa": "0",
+      "width": "1",
+      "rising_overlap": "1",
+      "contrast": "0",
+      "global_lipschitz_bound": "0",
+      "binary_closed_contrast": 0,
+      "witness_A": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "6",
+      "kappa": "0",
+      "width": "5",
+      "rising_overlap": "5",
+      "contrast": "0",
+      "global_lipschitz_bound": "0",
+      "binary_closed_contrast": 0,
+      "witness_A": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "6",
+      "kappa": "0",
+      "width": "10",
+      "rising_overlap": "10",
+      "contrast": "0",
+      "global_lipschitz_bound": "0",
+      "binary_closed_contrast": 0,
+      "witness_A": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "6",
+      "kappa": "1/100",
+      "width": "1/10",
+      "rising_overlap": "1/10",
+      "contrast": "1/10",
+      "global_lipschitz_bound": "1/10",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "4499/100",
+        "4499/100",
+        "5501/100",
+        "5501/100"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "6",
+      "kappa": "1/100",
+      "width": "1",
+      "rising_overlap": "1",
+      "contrast": "1/100",
+      "global_lipschitz_bound": "1/100",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "4499/100",
+        "4499/100",
+        "5501/100",
+        "5501/100"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "6",
+      "kappa": "1/100",
+      "width": "5",
+      "rising_overlap": "5",
+      "contrast": "1/500",
+      "global_lipschitz_bound": "1/500",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "4499/100",
+        "4499/100",
+        "5501/100",
+        "5501/100"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "6",
+      "kappa": "1/100",
+      "width": "10",
+      "rising_overlap": "10",
+      "contrast": "1/1000",
+      "global_lipschitz_bound": "1/1000",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "4499/100",
+        "4499/100",
+        "5501/100",
+        "5501/100"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "6",
+      "kappa": "1/10",
+      "width": "1/10",
+      "rising_overlap": "1/10",
+      "contrast": "1",
+      "global_lipschitz_bound": "1",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "449/10",
+        "449/10",
+        "551/10",
+        "551/10"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "6",
+      "kappa": "1/10",
+      "width": "1",
+      "rising_overlap": "1",
+      "contrast": "1/10",
+      "global_lipschitz_bound": "1/10",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "449/10",
+        "449/10",
+        "551/10",
+        "551/10"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "6",
+      "kappa": "1/10",
+      "width": "5",
+      "rising_overlap": "5",
+      "contrast": "1/50",
+      "global_lipschitz_bound": "1/50",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "449/10",
+        "449/10",
+        "551/10",
+        "551/10"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "6",
+      "kappa": "1/10",
+      "width": "10",
+      "rising_overlap": "10",
+      "contrast": "1/100",
+      "global_lipschitz_bound": "1/100",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "449/10",
+        "449/10",
+        "551/10",
+        "551/10"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "6",
+      "kappa": "1",
+      "width": "1/10",
+      "rising_overlap": "1/10",
+      "contrast": "1",
+      "global_lipschitz_bound": "1",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "449/10",
+        "449/10",
+        "551/10",
+        "551/10"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "6",
+      "kappa": "1",
+      "width": "1",
+      "rising_overlap": "1",
+      "contrast": "1",
+      "global_lipschitz_bound": "1",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "44",
+        "44",
+        "56",
+        "56"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "6",
+      "kappa": "1",
+      "width": "5",
+      "rising_overlap": "5",
+      "contrast": "1/5",
+      "global_lipschitz_bound": "1/5",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "44",
+        "44",
+        "56",
+        "56"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    },
+    {
+      "delta": "6",
+      "kappa": "1",
+      "width": "10",
+      "rising_overlap": "10",
+      "contrast": "1/10",
+      "global_lipschitz_bound": "1/10",
+      "binary_closed_contrast": 1,
+      "witness_A": [
+        "44",
+        "44",
+        "56",
+        "56"
+      ],
+      "witness_B": [
+        "45",
+        "45",
+        "55",
+        "55"
+      ]
+    }
+  ],
+  "actual_measurements": null,
+  "actual_lipschitz_constant": null,
+  "next": "Compare fixed continuous widths under common versus differential shifts; use only new proof not R302 duplicate."
+}

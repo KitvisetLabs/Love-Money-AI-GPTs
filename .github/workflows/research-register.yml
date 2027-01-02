@@ -996,3 +996,9 @@ jobs:
       - run: python research/integration/verify_LM_STRATEGY_G0_R306_FY80_81_SAME_VINTAGE.py
 
       - run: python research/integration/verify_cross_project_integration_r306.py
+
+      - run: python research/verify_lm_hist_rel_r384.py
+
+      - run: python research/integration/scm/verify_r307_continuous_response_width.py
+
+      - run: python research/integration/verify_LM_STRATEGY_G0_R307_FY81_82_PRELIMINARY_SCOPE.py
