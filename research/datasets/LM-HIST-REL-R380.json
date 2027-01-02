@@ -1,0 +1,67 @@
+{
+  "research_owner": "Kanutsanan Pongpanna",
+  "task": "LM-HIST-REL-R380",
+  "scope": "Thailand 1981 annual gold valuation and reported reserve stocks, separate flow sources",
+  "source": {
+    "author": "World Bank 1983 report 4366-TH; BOT/NESDB original",
+    "date": "1983-08-31",
+    "stock": "https://documents1.worldbank.org/curated/en/415351468334300207/pdf/multi-page.pdf#page=84",
+    "nesdb": "https://documents1.worldbank.org/curated/en/415351468334300207/pdf/multi-page.pdf#page=48",
+    "bot": "https://documents1.worldbank.org/curated/en/415351468334300207/pdf/multi-page.pdf#page=65",
+    "rights": "public factual arithmetic and citation only",
+    "accessed": "2027-01-02"
+  },
+  "unit": "USD million, tenths",
+  "fields": [
+    "gold",
+    "SDR",
+    "IMF",
+    "FX",
+    "authority",
+    "bank_assets",
+    "bank_liabs",
+    "bank_net",
+    "total"
+  ],
+  "dec1980": [
+    14660,
+    82,
+    null,
+    15519,
+    30261,
+    7544,
+    16555,
+    -9011,
+    21250
+  ],
+  "dec1981": [
+    9947,
+    608,
+    null,
+    16706,
+    27261,
+    10602,
+    16296,
+    -5694,
+    21567
+  ],
+  "delta": [
+    -4713,
+    526,
+    null,
+    1187,
+    -3000,
+    3058,
+    -259,
+    3317,
+    317
+  ],
+  "valuation_note": "Annual London market gold price from Jan1980; values not mass. IMF dash stays unknown/nonnumeric.",
+  "nesdb_flow_increase_tenth_usd": 6010,
+  "stock_minus_flow_tenth_usd": -5693,
+  "bot_reserve_line_tenth_thb": -25312,
+  "common_scope": null,
+  "gold_mass": null,
+  "actual_cash": null,
+  "next": "1982 annual valuation and separate flow scope."
+}
